@@ -13,6 +13,8 @@ import type { AreaColorDimension } from '../../stores/mapStore';
 export interface OpenEntityOptions {
   dimension: Exclude<AreaColorDimension, 'population'>;
   name: string;
+  /** Identifiant de métadonnées, clé du corpus. */
+  id?: string;
   enwikiSlug?: string;
 }
 
@@ -39,6 +41,7 @@ export async function openEntityReader(options: OpenEntityOptions): Promise<void
     kind: 'entity',
     name: options.name,
     dimension: options.dimension,
+    ...(options.id ? { id: options.id } : {}),
     wiki: null,
   };
   store.open(provisional);

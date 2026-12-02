@@ -142,6 +142,33 @@ describe('PlaceReader', () => {
     expect(getEntityResearch).toHaveBeenCalledWith('ruler', 'france');
   });
 
+  it('charge le corpus quand la cible est une entité avec identifiant', async () => {
+    getEntityResearch.mockResolvedValue({
+      status: 'ok',
+      kind: 'ruler',
+      id: 'france',
+      name: 'France',
+      label: 'Royaume de France',
+      intro: 'Monarchie capétienne.',
+      sections: [],
+    });
+    render(<PlaceReader />);
+    act(() => {
+      usePlaceReaderStore.getState().open({
+        kind: 'entity',
+        name: 'France',
+        dimension: 'ruler',
+        id: 'france',
+        wiki: null,
+      });
+    });
+    await waitFor(() => {
+      expect(screen.getByText(/Monarchie capétienne/)).toBeInTheDocument();
+    });
+    expect(getEntityResearch).toHaveBeenCalledWith('ruler', 'france');
+    expect(window.location.search).toContain('readerId=france');
+  });
+
   it('signale une entité introuvable sans casser le lecteur', async () => {
     render(<PlaceReader />);
     act(() => {

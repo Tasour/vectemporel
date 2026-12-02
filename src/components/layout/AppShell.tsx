@@ -50,7 +50,11 @@ const DeepLinkReader: React.FC = () => {
     if (fromUrl.kind === 'province') {
       void openProvinceReader(fromUrl.name);
     } else {
-      void openEntityReader({ dimension: fromUrl.dimension, name: fromUrl.name });
+      void openEntityReader({
+        dimension: fromUrl.dimension,
+        name: fromUrl.name,
+        ...(fromUrl.id ? { id: fromUrl.id } : {}),
+      });
     }
   }, []);
   return null;

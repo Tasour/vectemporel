@@ -181,9 +181,19 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
           ? <ReaderBody key={`frise:${target.name}`} target={target} />
           : (
             <WikiPanel
-              key={entityView ? `entity:${entityView.dimension}:${entityView.id}` : `province:${target.name}`}
+              key={entityView
+                ? `entity:${entityView.dimension}:${entityView.id}`
+                : target.kind === 'entity'
+                  ? `entity:${target.dimension}:${target.id ?? target.name}`
+                  : `province:${target.name}`}
               target={target}
-              entity={entityView}
+              entity={entityView ?? (target.kind === 'entity'
+                ? {
+                  dimension: target.dimension,
+                  id: target.id ?? '',
+                  name: target.name,
+                }
+                : null)}
             />
           )}
 
@@ -225,7 +235,7 @@ function WikiPanel({ target, entity }: WikiPanelProps): React.JSX.Element {
       const corpusDate = manifest?.builtAt ? new Date(manifest.builtAt).toLocaleDateString('fr-FR') : undefined;
       // Entité : corpus d'abord, sinon lien Wikipédia direct.
       if (entity) {
-        const research = await getEntityResearch(entity.dimension, entity.id);
+        const research = entity.id ? await getEntityResearch(entity.dimension, entity.id) : null;
         if (cancelled) return;
         if (research) {
           setArticle(articleFromEntity(research, corpusDate));

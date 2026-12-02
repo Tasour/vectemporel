@@ -2123,6 +2123,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
             void openEntityReader({
               dimension: entity.dimension,
               name: entry?.name ?? entity.name,
+              id: entity.id,
               ...(entry?.wiki ? { enwikiSlug: entry.wiki } : {}),
             });
             if (picker.entity === null) return;

@@ -12,7 +12,14 @@ import type { WikiTarget } from './wikiTarget';
 
 export type ReaderTarget =
   | { kind: 'province'; name: string; wiki: WikiTarget | null }
-  | { kind: 'entity'; name: string; dimension: Exclude<AreaColorDimension, 'population'>; wiki: WikiTarget | null };
+  | {
+    kind: 'entity';
+    name: string;
+    dimension: Exclude<AreaColorDimension, 'population'>;
+    /** Identifiant de métadonnées : clé du corpus (`ruler:france`). */
+    id?: string;
+    wiki: WikiTarget | null;
+  };
 
 interface PlaceReaderState {
   target: ReaderTarget | null;
@@ -23,6 +30,7 @@ interface PlaceReaderState {
 const PARAM = 'reader';
 const VALUE = 'readerValue';
 const DIM = 'readerDim';
+const ID = 'readerId';
 
 function writeUrl(target: ReaderTarget | null): void {
   if (typeof window === 'undefined') return;
@@ -31,12 +39,19 @@ function writeUrl(target: ReaderTarget | null): void {
     if (target) {
       url.searchParams.set(PARAM, target.kind);
       url.searchParams.set(VALUE, target.name);
-      if (target.kind === 'entity') url.searchParams.set(DIM, target.dimension);
-      else url.searchParams.delete(DIM);
+      if (target.kind === 'entity') {
+        url.searchParams.set(DIM, target.dimension);
+        if (target.id) url.searchParams.set(ID, target.id);
+        else url.searchParams.delete(ID);
+      } else {
+        url.searchParams.delete(DIM);
+        url.searchParams.delete(ID);
+      }
     } else {
       url.searchParams.delete(PARAM);
       url.searchParams.delete(VALUE);
       url.searchParams.delete(DIM);
+      url.searchParams.delete(ID);
     }
     window.history.replaceState(window.history.state, '', url.toString());
   } catch {
@@ -58,7 +73,7 @@ export const usePlaceReaderStore = create<PlaceReaderState>()((set) => ({
 
 export type ReaderFromUrl =
   | { kind: 'province'; name: string }
-  | { kind: 'entity'; name: string; dimension: Exclude<AreaColorDimension, 'population'> };
+  | { kind: 'entity'; name: string; dimension: Exclude<AreaColorDimension, 'population'>; id?: string };
 
 /** Lit la cible décrite par l'URL, si elle existe. */
 export function readTargetFromUrl(): ReaderFromUrl | null {
@@ -72,7 +87,13 @@ export function readTargetFromUrl(): ReaderFromUrl | null {
     const dimension = params.get(DIM);
     const allowed: Exclude<AreaColorDimension, 'population'>[] = ['ruler', 'culture', 'religion', 'religionGeneral'];
     if (!dimension || !allowed.includes(dimension as Exclude<AreaColorDimension, 'population'>)) return null;
-    return { kind: 'entity', name: value, dimension: dimension as Exclude<AreaColorDimension, 'population'> };
+    const id = params.get(ID);
+    return {
+      kind: 'entity',
+      name: value,
+      dimension: dimension as Exclude<AreaColorDimension, 'population'>,
+      ...(id ? { id } : {}),
+    };
   } catch {
     return null;
   }
