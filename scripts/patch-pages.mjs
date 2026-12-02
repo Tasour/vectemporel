@@ -49,6 +49,17 @@ for (const file of fs.readdirSync(path.join(OUT, 'assets'))) {
   body = body.replaceAll('__BUILD_VERSION__', version);
   if (body !== before) fs.writeFileSync(target, body);
 }
+// Liste de précache : la coquille de l'app, pour qu'elle s'ouvre hors ligne.
+const precache = ['index.html', './', 'lieu/index.html'];
+for (const dir of ['assets', 'fonts']) {
+  const full = path.join(OUT, dir);
+  if (!fs.existsSync(full)) continue;
+  for (const entry of fs.readdirSync(full)) {
+    if (/\.(js|css|woff2?|json|svg|png)$/i.test(entry)) precache.push(`${dir}/${entry}`);
+  }
+}
+fs.writeFileSync(path.join(OUT, 'precache.json'), `${JSON.stringify([...new Set(precache)])}\n`);
+
 const swPath = path.join(OUT, 'mirror-sw.js');
 fs.writeFileSync(swPath, fs.readFileSync(swPath, 'utf8').replaceAll('__BUILD_VERSION__', version));
 console.log(`pages préparées : ${OUT}`);

@@ -8,6 +8,7 @@ import { SUPPORTED_LANGUAGES } from '@/i18n/i18n';
 import { getShareableURL } from '@/utils/urlStateUtils';
 import { getWebGLDiagnostics } from '@/utils/webglDiagnostics';
 import styles from './SettingsContent.module.css';
+import { TranslationSettings } from './TranslationSettings';
 import { detectHaptics, getLastHapticsStatus, playDetentClick, resetHapticsGuard, vibrateSafely } from '../../timeline/VisTimelineWrapper/haptics';
 
 interface SettingsContentProps {
@@ -283,6 +284,8 @@ export const SettingsContent: React.FC<SettingsContentProps> = ({ onClose: _onCl
           </button>
         </div>
       </div>
+
+      <TranslationSettings />
 
       {/* Bibliothèque locale — sélection hiérarchique */}
       <div className={styles['section']}>

@@ -3,14 +3,33 @@ const PREFIX = new URL('./api/v1/', self.location.href).pathname;
 const BUILD_VERSION = '__BUILD_VERSION__';
 const CACHE_NAME = `vectemporel-api-${BUILD_VERSION}`;
 const CACHE_PREFIX = 'vectemporel-api-';
+const SHELL_CACHE = `vectemporel-shell-${BUILD_VERSION}`;
+const SHELL_PREFIX = 'vectemporel-shell-';
 const MAX_DECOMPRESSED_CACHE = 12;
 const decompressedCache = new Map();
 
-self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('install', (event) => {
+  // Coquille de l'application : sans elle, la page ne s'ouvre pas hors ligne.
+  event.waitUntil((async () => {
+    try {
+      const listUrl = new URL('./precache.json', self.location.href).toString();
+      const response = await fetch(listUrl, { cache: 'no-store' });
+      const files = await response.json();
+      const cache = await caches.open(SHELL_CACHE);
+      await cache.addAll(files.map((file) => new URL(file, self.location.href).toString()));
+    } catch {
+      // Pas de liste : l'app fonctionnera en ligne seulement.
+    }
+    await self.skipWaiting();
+  })());
+});
 self.addEventListener('activate', (event) => event.waitUntil((async () => {
   const names = await caches.keys();
   await Promise.all(names
     .filter((name) => name.startsWith(CACHE_PREFIX) && name !== CACHE_NAME)
+    .map((name) => caches.delete(name)));
+  await Promise.all(names
+    .filter((name) => name.startsWith(SHELL_PREFIX) && name !== SHELL_CACHE)
     .map((name) => caches.delete(name)));
   decompressedCache.clear();
   await self.clients.claim();
@@ -28,6 +47,43 @@ function decompress(buffer) {
 
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
+
+  // Coquille : navigation et fichiers versionnés, servis depuis le cache
+  // quand le réseau manque. Les articles restent lisibles hors ligne.
+  if (url.origin === self.location.origin) {
+    if (event.request.mode === 'navigate') {
+      event.respondWith((async () => {
+        try {
+          return await fetch(event.request);
+        } catch {
+          const cache = await caches.open(SHELL_CACHE);
+          const hit = await cache.match(new URL('./index.html', self.location.href).toString());
+          return hit ?? Response.error();
+        }
+      })());
+      return;
+    }
+    if (url.pathname.includes('/assets/') || url.pathname.endsWith('/precache.json')) {
+      event.respondWith((async () => {
+        const cache = await caches.open(SHELL_CACHE);
+        const hit = await cache.match(event.request, { ignoreSearch: true });
+        if (hit) return hit;
+        return fetch(event.request);
+      })());
+      return;
+    }
+    if (url.pathname.includes('/research/')) {
+      event.respondWith((async () => {
+        const cache = await caches.open(SHELL_CACHE);
+        const hit = await cache.match(event.request);
+        if (hit) return hit;
+        const response = await fetch(event.request);
+        if (response.ok) await cache.put(event.request, response.clone());
+        return response;
+      })());
+      return;
+    }
+  }
   // Pack binaire de l'atlas : cache-first, disponible hors ligne.
   if (url.origin === self.location.origin && url.pathname.includes('/atlas-pack/')) {
     event.respondWith((async () => {
