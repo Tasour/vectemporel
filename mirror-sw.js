@@ -1,6 +1,6 @@
 /* Miroir API local — sert les réponses extraites de l'API Chronas, sans réseau externe. */
 const PREFIX = new URL('./api/v1/', self.location.href).pathname;
-const BUILD_VERSION = '7944565ee4';
+const BUILD_VERSION = '9682c3a5cf';
 const CACHE_NAME = `vectemporel-api-${BUILD_VERSION}`;
 const CACHE_PREFIX = 'vectemporel-api-';
 const SHELL_CACHE = `vectemporel-shell-${BUILD_VERSION}`;
@@ -120,11 +120,12 @@ self.addEventListener('fetch', (event) => {
   if (query) name = `${name}?${query}`;
   const safe = name.replace(/[^\w./-]/g, '_');
   const key = name.startsWith('areas/') ? name : `raw/${safe}`;
-  const candidates = [`${key}.json.gz`, `${key}.gz`, `${key}.json`, `${key}`, `${name}`];
+  const candidates = [];
+  // Pour les marqueurs, le fichier de l'année est le bon candidat : le tester
+  // en premier évite trois allers-retours 404 à chaque chargement.
   if (name.startsWith('markers')) {
     const base = name.split('?')[0];
     const year = new URLSearchParams(url.search).get('year');
-    // Les fichiers de l'année peuvent être servis compressés.
     if (year) {
       candidates.push(
         `raw/${base}_year_${year}.json.gz`,
@@ -134,6 +135,7 @@ self.addEventListener('fetch', (event) => {
       );
     }
   }
+  candidates.push(`${key}.json.gz`, `${key}.gz`, `${key}.json`, `${key}`, `${name}`);
   event.respondWith((async () => {
     // Le miroir est aussi une mémoire : une réponse déjà servie reste
     // disponible hors ligne, y compris après un redémarrage du navigateur.
