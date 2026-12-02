@@ -111,6 +111,20 @@ describe('placeModel — couches', () => {
     expect(lng[1]?.start).toBe(-120);
   });
 
+  it('écarte une couche au changement annuel et l’annonce instable', () => {
+    // Culture qui change chaque année : 4 000 segments, illisible en branches.
+    const noisy: AtlasSeriesPoint[] = [];
+    for (let year = -2000; year <= PLACE_END; year += 1) {
+      noisy.push(point(year, ['france', `c${String(year)}`, 'catholicism', 'Lugdunum', 1000]));
+    }
+    const payload = build({ series: noisy });
+    const cul = payload.segs.filter((segment) => segment.lane === 'cul');
+    expect(cul).toHaveLength(0);
+    const prov = payload.provenance.find((entry) => entry.lane === 'cul');
+    expect(prov?.level).toBe('unstable');
+    expect(prov?.note).toContain('trop instable');
+  });
+
   it('signale une couche langue heuristique et une couche absente', () => {
     const payload = build();
     const lngProv = payload.provenance.find((entry) => entry.lane === 'lng');

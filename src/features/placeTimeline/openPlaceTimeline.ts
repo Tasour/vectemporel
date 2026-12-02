@@ -104,13 +104,20 @@ export async function openPlaceTimeline(options: OpenPlaceTimelineOptions = {}):
   if (!getReadyMarkersPack()) await ensureMarkersPack();
   const markers = collectNearbyMarkers(lat, lon);
 
+  // Les métadonnées arrivent en asynchrone : si le clic tombe pendant un
+  // rechargement, les entités s'afficheraient sous leur identifiant brut.
+  let metadata = mapState.metadata;
+  if (!metadata || Object.keys(metadata.ruler).length === 0) {
+    metadata = (await useMapStore.getState().loadMetadata()) ?? mapState.metadata;
+  }
+
   const payload = buildPlacePayload({
     lat,
     lon,
     province,
     year,
     series,
-    metadata: mapState.metadata,
+    metadata,
     markers,
     markerRadiusKm: PLACE_MARKER_RADIUS_KM,
   });

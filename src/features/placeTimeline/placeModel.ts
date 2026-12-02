@@ -14,8 +14,15 @@ import type { EntityMetadata, Marker } from '../../api/types';
 export const PLACE_START = -2000;
 export const PLACE_END = 2000;
 
+/**
+ * Au-delà, la série n'est plus une histoire : c'est du bruit annuel (certaines
+ * provinces Chronas changent de « culture » à chaque année). Une telle couche
+ * est écartée et annoncée comme instable plutôt que rendue en 1 400 branches.
+ */
+export const MAX_LANE_SEGMENTS = 120;
+
 export type LaneId = 'sov' | 'lng' | 'cul' | 'rel' | 'foi';
-export type Provenance = 'data' | 'derived' | 'heuristic' | 'absent';
+export type Provenance = 'data' | 'derived' | 'heuristic' | 'absent' | 'unstable';
 export type EventLevel = 'major' | 'minor' | 'patch';
 
 export interface PlaceLane {
@@ -376,7 +383,21 @@ export function buildPlacePayload(input: PlaceModelInput): PlacePayload {
     return { value: language, label: language };
   }), (index) => `lng-${String(index)}`);
 
-  segments.push(...sov, ...lng, ...cul, ...rel, ...foi);
+  const rawLanes: { id: LaneId; list: PlaceSegment[] }[] = [
+    { id: 'sov', list: sov },
+    { id: 'lng', list: lng },
+    { id: 'cul', list: cul },
+    { id: 'rel', list: rel },
+    { id: 'foi', list: foi },
+  ];
+  const unstable = new Set<LaneId>();
+  for (const { id, list } of rawLanes) {
+    if (list.length > MAX_LANE_SEGMENTS) {
+      unstable.add(id);
+      continue;
+    }
+    segments.push(...list);
+  }
 
   const miles: PlaceMilestone[] = [];
   const seenMarkers = new Set<string>();
@@ -407,27 +428,53 @@ export function buildPlacePayload(input: PlaceModelInput): PlacePayload {
 
   const lanes = LANES.map((lane) => {
     const hasSegments = segments.some((segment) => segment.lane === lane.id);
-    return {
-      ...lane,
-      documented: hasSegments,
-      provenance: lane.id === 'lng' ? (hasSegments ? 'heuristic' : 'absent') : (hasSegments ? lane.provenance : 'absent'),
-    };
+    const level: Provenance = unstable.has(lane.id)
+      ? 'unstable'
+      : lane.id === 'lng'
+        ? (hasSegments ? 'heuristic' : 'absent')
+        : (hasSegments ? lane.provenance : 'absent');
+    return { ...lane, documented: level === 'data' || level === 'derived', provenance: level };
   });
 
   const seenIds = new Set(segments.map((segment) => segment.id));
   const deps = buildHeuristicDeps(segments, seenIds);
 
+  const countOf = (id: LaneId): number => rawLanes.find((entry) => entry.id === id)?.list.length ?? 0;
+  const unstableNote = (id: LaneId): string | undefined => (unstable.has(id)
+    ? `${String(countOf(id))} changements sur 4 000 ans : série trop instable pour un graphe de branches.`
+    : undefined);
+  const noteOf = (note?: string): { note?: string } => (note ? { note } : {});
   const provenance: PlaceProvenance[] = [
-    { lane: 'sov', level: lanes[0]?.provenance ?? 'absent', source: 'Chronas — entité politique de la province' },
+    {
+      lane: 'sov',
+      level: lanes[0]?.provenance ?? 'absent',
+      source: 'Chronas — entité politique de la province',
+      ...noteOf(unstableNote('sov')),
+    },
     {
       lane: 'lng',
       level: lanes[1]?.provenance ?? 'absent',
       source: 'Lecture de la culture comme groupe ethno-linguistique',
-      note: 'Non sourcé : la langue n\'existe pas comme champ dans les données.',
+      ...noteOf(unstableNote('lng') ?? 'Non sourcé : la langue n\'existe pas comme champ dans les données.'),
     },
-    { lane: 'cul', level: lanes[2]?.provenance ?? 'absent', source: 'Chronas — entité culturelle de la province' },
-    { lane: 'rel', level: lanes[3]?.provenance ?? 'absent', source: 'Chronas — famille religieuse (parent de la religion)' },
-    { lane: 'foi', level: lanes[4]?.provenance ?? 'absent', source: 'Chronas — confession religieuse de la province' },
+    {
+      lane: 'cul',
+      level: lanes[2]?.provenance ?? 'absent',
+      source: 'Chronas — entité culturelle de la province',
+      ...noteOf(unstableNote('cul')),
+    },
+    {
+      lane: 'rel',
+      level: lanes[3]?.provenance ?? 'absent',
+      source: 'Chronas — famille religieuse (parent de la religion)',
+      ...noteOf(unstableNote('rel')),
+    },
+    {
+      lane: 'foi',
+      level: lanes[4]?.provenance ?? 'absent',
+      source: 'Chronas — confession religieuse de la province',
+      ...noteOf(unstableNote('foi')),
+    },
   ];
 
   return {
