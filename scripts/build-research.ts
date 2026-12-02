@@ -1,19 +1,23 @@
 /**
- * Corpus de recherche v2 : langue la plus riche, contenu complet (texte,
- * images, liens), traduction locale en français via Argos.
+ * Corpus de recherche v3 : l'article entier, dans la langue la plus légitime.
  *
- *   npx tsx scripts/build-research.ts --limit 20
- *   npx tsx scripts/build-research.ts --resume --rate 2
+ *   npx tsx scripts/build-research.ts --witness
+ *   npx tsx scripts/build-research.ts --rate 3 --concurrency 3
  *
- * Le pont de traduction est un processus Python persistant
- * (`scripts/translate/argos_bridge.py`) alimenté en JSONL.
+ * Choix de langue (règle produit) :
+ *   1. langue officielle du pays moderne (Wikidata P17 → P37 → P424) ;
+ *   2. si son article atteint le seuil, il gagne ;
+ *   3. sinon, la page la plus longue toutes langues confondues ;
+ *   4. si rien n'atteint le seuil, l'item est « vide » (jamais un faux).
+ *
+ * Le contenu est stocké en HTML assaini (habillage retiré, texte/images/
+ * tableaux conservés). Aucune traduction ici : elle se fait à l'écran.
  */
 
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import crypto from 'node:crypto';
-import { spawn, type ChildProcessWithoutNullStreams } from 'node:child_process';
 import { JSDOM } from 'jsdom';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -22,41 +26,37 @@ const CACHE_DIR = path.join(ROOT, 'research/.cache');
 const PROVINCE_DIR = path.join(OUT_DIR, 'provinces');
 const ENTITY_DIR = path.join(OUT_DIR, 'entities');
 const MANIFEST = path.join(OUT_DIR, 'manifest.json');
-const PROGRESS = path.join(CACHE_DIR, 'progress.json');
-const METADATA_CACHE = path.join(CACHE_DIR, 'metadata.json');
-const TRANSLATION_CACHE = path.join(CACHE_DIR, 'translations.jsonl');
 const LINKS_CACHE = path.join(CACHE_DIR, 'sitelinks.json');
+const COUNTRIES_CACHE = path.join(CACHE_DIR, 'countries.json');
+const LANGUAGES_CACHE = path.join(CACHE_DIR, 'languages.json');
+const LENGTHS_CACHE = path.join(CACHE_DIR, 'lengths.json');
+const METADATA_CACHE = path.join(CACHE_DIR, 'metadata.json');
 
 const MIRROR = 'https://tasour.github.io/vectemporel/api/v1';
 const MIRROR_METADATA = `${MIRROR}/raw/metadata_type_g_f_provinces_ruler_culture_religion_capital_province_religionGeneral.json`;
 const WIKIDATA_API = 'https://www.wikidata.org/w/api.php';
-const USER_AGENT = 'Vectemporel-research/2.0 (https://github.com/tasour/vectemporel; corpus build)';
-const CORPUS_VERSION = 2;
-const ARGOS_PYTHON = process.env['ARGOS_PYTHON'] ?? '/var/tmp/argos-venv/bin/python';
-const ARGOS_BRIDGE = path.join(ROOT, 'scripts/translate/argos_bridge.py');
+const USER_AGENT = 'Vectemporel-research/3.0 (https://github.com/tasour/vectemporel; corpus build)';
+const CORPUS_VERSION = 3;
 
-/** Langues candidates : les plus riches, plus les aires historiques du jeu. */
+/** Langues examinées pour le classement « la plus longue ». */
 const CANDIDATE_LANGUAGES = [
   'fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'ru', 'uk', 'tr', 'fa', 'ar',
   'he', 'el', 'sv', 'da', 'nb', 'fi', 'cs', 'hu', 'ro', 'ja', 'zh', 'ko', 'hi', 'id', 'vi',
 ];
 
-/** Plafonds de poids : au-delà, on tronque proprement. */
-const MAX_BLOCKS = 220;
-const MAX_CHARS = 18_000;
-const MAX_IMAGES = 8;
+/** En dessous, l'article est une ébauche : on va chercher ailleurs. */
+const EMPTY_MAX_BYTES = 1_500;
 
 type Options = {
   limit: number;
   only: 'all' | 'provinces' | 'entities';
   resume: boolean;
-  concurrency: number;
-  rate: number;
-  events: boolean;
-  manifestOnly: boolean;
-  translate: boolean;
   force: boolean;
   max: number;
+  rate: number;
+  concurrency: number;
+  manifestOnly: boolean;
+  witness: boolean;
 };
 
 function parseArgs(argv: string[]): Options {
@@ -68,13 +68,12 @@ function parseArgs(argv: string[]): Options {
     limit: Number.parseInt(get('--limit') ?? '0', 10) || 0,
     only: (get('--only') as Options['only']) ?? 'all',
     resume: argv.includes('--resume'),
-    concurrency: Number.parseInt(get('--concurrency') ?? '2', 10) || 2,
-    rate: Number.parseFloat(get('--rate') ?? '2') || 2,
-    events: !argv.includes('--no-events'),
-    manifestOnly: argv.includes('--manifest-only'),
-    translate: !argv.includes('--no-translate'),
     force: argv.includes('--force'),
     max: Number.parseInt(get('--max') ?? '0', 10) || 0,
+    rate: Number.parseFloat(get('--rate') ?? '3') || 3,
+    concurrency: Number.parseInt(get('--concurrency') ?? '3', 10) || 3,
+    manifestOnly: argv.includes('--manifest-only'),
+    witness: argv.includes('--witness'),
   };
 }
 
@@ -130,106 +129,108 @@ async function fetchJson(url: string, rate: number, attempt = 0): Promise<unknow
 }
 
 /* ------------------------------------------------------------------ */
-/* Pont de traduction Argos                                            */
+/* Wikidata : pays, langues officielles, sitelinks                     */
 /* ------------------------------------------------------------------ */
 
-class Translator {
-  private process: ChildProcessWithoutNullStreams | null = null;
-  private pending = new Map<string, (value: string) => void>();
-  private buffer = '';
-  private counter = 0;
+type Claims = Record<string, { mainsnak?: { datavalue?: { value?: { id?: string } | string } }[] }>;
 
-  constructor(private readonly enabled: boolean) {}
-
-  private start(): void {
-    if (!this.enabled || this.process) return;
-    this.process = spawn(ARGOS_PYTHON, [ARGOS_BRIDGE], { stdio: ['pipe', 'pipe', 'pipe'] });
-    this.process.stdout.setEncoding('utf8');
-    this.process.stderr.on('data', (chunk: Buffer) => {
-      process.stderr.write(`  [argos] ${chunk.toString().trim()}\n`);
-    });
-    this.process.stdout.on('data', (chunk: string) => {
-      this.buffer += chunk;
-      let index = this.buffer.indexOf('\n');
-      while (index >= 0) {
-        const line = this.buffer.slice(0, index).trim();
-        this.buffer = this.buffer.slice(index + 1);
-        if (line) {
-          try {
-            const answer = JSON.parse(line) as { id?: string; text?: string; error?: string };
-            const resolve = answer.id ? this.pending.get(answer.id) : undefined;
-            if (answer.id && resolve) {
-              this.pending.delete(answer.id);
-              resolve(answer.text ?? '');
-            }
-          } catch {
-            // ligne illisible : ignorée
-          }
-        }
-        index = this.buffer.indexOf('\n');
-      }
-    });
+function claimIds(claims: Claims | undefined, property: string): string[] {
+  const out: string[] = [];
+  for (const claim of claims?.[property] ?? []) {
+    const value = claim.mainsnak?.datavalue?.value;
+    if (value && typeof value === 'object' && typeof value.id === 'string') out.push(value.id);
   }
-
-  async translate(text: string, lang: string): Promise<string> {
-    if (!this.enabled || lang === 'fr' || !text.trim()) return text;
-    this.start();
-    if (!this.process) return text;
-    const key = `${lang}\u0000${text}`;
-    const cached = translationCache.get(key);
-    if (cached !== undefined) return cached;
-
-    const id = `t${String(this.counter)}`;
-    this.counter += 1;
-    const promise = new Promise<string>((resolve) => {
-      this.pending.set(id, (value) => {
-        translationCache.set(key, value);
-        translationLog.write(`${JSON.stringify({ lang, source: text, translated: value })}\n`);
-        resolve(value);
-      });
-    });
-    this.process.stdin.write(`${JSON.stringify({ id, lang, text })}\n`);
-    return promise;
-  }
-
-  close(): void {
-    this.process?.stdin.end();
-    this.process?.kill();
-  }
+  return out;
 }
 
-const translationCache = new Map<string, string>();
-let translationLog: fs.WriteStream = fs.createWriteStream(TRANSLATION_CACHE, { flags: 'a' });
+/** Valeurs littérales (P424 code de langue) : la valeur est une chaîne. */
+function claimStrings(claims: Claims | undefined, property: string): string[] {
+  const out: string[] = [];
+  for (const claim of claims?.[property] ?? []) {
+    const value = claim.mainsnak?.datavalue?.value;
+    if (typeof value === 'string') out.push(value);
+  }
+  return out;
+}
 
-function loadTranslationCache(): void {
-  if (!fs.existsSync(TRANSLATION_CACHE)) return;
-  for (const line of fs.readFileSync(TRANSLATION_CACHE, 'utf8').split('\n')) {
-    if (!line.trim()) continue;
+interface EntityPayload {
+  entities?: Record<string, {
+    sitelinks?: Record<string, { title?: string }>;
+    claims?: Claims;
+  }>;
+}
+
+/** Un seul appel : sitelinks + claims (dont P17 pays). */
+async function entityData(qid: string, rate: number): Promise<{ titles: Record<string, string>; country: string | null }> {
+  const filter = CANDIDATE_LANGUAGES.map((lang) => `${lang}wiki`).join('|');
+  const url = `${WIKIDATA_API}?action=wbgetentities&format=json&props=sitelinks|claims&sitefilter=${filter}&ids=${qid}`;
+  const payload = (await fetchJson(url, rate)) as EntityPayload;
+  const entity = payload.entities?.[qid];
+  const titles: Record<string, string> = {};
+  for (const lang of CANDIDATE_LANGUAGES) {
+    const title = entity?.sitelinks?.[`${lang}wiki`]?.title;
+    if (typeof title === 'string' && title.length > 0) titles[lang] = title;
+  }
+  const country = claimIds(entity?.claims, 'P17')[0] ?? null;
+  return { titles, country };
+}
+
+/**
+ * Repli quand la métadonnée n'a pas de slug enwiki : on cherche l'entité par
+ * son nom en français. Le premier candidat qui possède au moins un article
+ * dans nos langues gagne ; sinon l'item reste vide.
+ */
+async function qidByName(name: string, rate: number): Promise<string | null> {
+  const searchUrl = `${WIKIDATA_API}?action=wbsearchentities&format=json&language=fr&uselang=fr&type=item&limit=5&search=${encodeURIComponent(name)}`;
+  const payload = (await fetchJson(searchUrl, rate)) as { search?: { id?: string }[] };
+  if (process.env['RESEARCH_DEBUG']) process.stderr.write(`    recherche "${name}" → ${String((payload.search ?? []).length)} candidats\n`);
+  for (const candidate of (payload.search ?? []).slice(0, 4)) {
+    if (!candidate.id) continue;
     try {
-      const entry = JSON.parse(line) as { lang: string; source: string; translated: string };
-      translationCache.set(`${entry.lang}\u0000${entry.source}`, entry.translated);
-    } catch {
-      // ligne partielle après interruption : ignorée
+      const filter = CANDIDATE_LANGUAGES.map((lang) => `${lang}wiki`).join('|');
+      const entityUrl = `${WIKIDATA_API}?action=wbgetentities&format=json&props=sitelinks|claims&sitefilter=${filter}&ids=${candidate.id}`;
+      const entity = (await fetchJson(entityUrl, rate)) as EntityPayload;
+      const links = entity.entities?.[candidate.id]?.sitelinks ?? {};
+      if (Object.keys(links).length > 0) return candidate.id;
+      if (process.env['RESEARCH_DEBUG']) process.stderr.write(`      ${String(candidate.id)} : ${String(Object.keys(links).length)} sitelink\n`);
+    } catch (error) {
+      if (process.env['RESEARCH_DEBUG']) process.stderr.write(`      ${String(candidate.id)} erreur: ${String(error)}\n`);
     }
   }
+  return null;
+}
+
+async function qidFromEnwiki(slug: string, rate: number): Promise<string | null> {
+  const url = `${WIKIDATA_API}?action=wbgetentities&format=json&redirects=yes&props=sitelinks&sitefilter=enwiki&sites=enwiki&titles=${encodeURIComponent(slug)}`;
+  const payload = (await fetchJson(url, rate)) as { entities?: Record<string, unknown> };
+  const id = Object.keys(payload.entities ?? {})[0];
+  return id && id !== '-1' ? id : null;
+}
+
+/** Langues officielles d'un pays, via P37 puis P424 (code wiki). */
+async function countryLanguages(countryQid: string, rate: number, languages: Record<string, string>): Promise<string[]> {
+  const url = `${WIKIDATA_API}?action=wbgetentities&format=json&props=claims&ids=${countryQid}`;
+  const payload = (await fetchJson(url, rate)) as EntityPayload;
+  const languageQids = claimIds(payload.entities?.[countryQid]?.claims, 'P37');
+
+  const missing = languageQids.filter((id) => languages[id] === undefined);
+  if (missing.length > 0) {
+    const langUrl = `${WIKIDATA_API}?action=wbgetentities&format=json&props=claims&ids=${missing.map((id) => id).join('|')}`;
+    const langPayload = (await fetchJson(langUrl, rate)) as EntityPayload;
+    for (const qid of missing) {
+      const claims = langPayload.entities?.[qid]?.claims;
+      const codes = claimStrings(claims, 'P424');
+      languages[qid] = codes[0] ?? '';
+    }
+  }
+  return languageQids.map((id) => languages[id] ?? '').filter((code) => code.length > 0);
 }
 
 /* ------------------------------------------------------------------ */
-/* Résolution et sélection de langue                                   */
+/* Longueurs                                                           */
 /* ------------------------------------------------------------------ */
 
-interface Sitelinks {
-  sitelinks?: Record<string, { title?: string }>;
-}
-
-async function sitelinks(ids: string, rate: number): Promise<Record<string, { title?: string }>> {
-  const filter = CANDIDATE_LANGUAGES.map((lang) => `${lang}wiki`).join('|');
-  const url = `${WIKIDATA_API}?action=wbgetentities&format=json&props=sitelinks&ids=${ids}&sitefilter=${filter}`;
-  const payload = (await fetchJson(url, rate)) as { entities?: Record<string, Sitelinks> };
-  return Object.values(payload.entities ?? {})[0]?.sitelinks ?? {};
-}
-
-interface Lengths {
+interface LengthsPayload {
   query?: {
     pages?: Record<string, { title?: string; length?: number; missing?: string }>;
     normalized?: { from?: string; to?: string }[];
@@ -237,33 +238,17 @@ interface Lengths {
   };
 }
 
-/**
- * Longueurs en octets d'un lot de titres, dans une langue donnée.
- *
- * Le médiawiki renvoie le titre *après* normalisation et redirection : on
- * reconstruit la correspondance pour rendre la longueur sous le titre demandé,
- * sinon la comparaison entre langues porterait sur des titres introuvables.
- */
 async function lengths(lang: string, titles: string[], rate: number): Promise<Map<string, number>> {
   const result = new Map<string, number>();
   const url = `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=info&titles=${encodeURIComponent(titles.join('|'))}`;
-  const payload = (await fetchJson(url, rate)) as Lengths;
-  const pages = payload.query?.pages ?? {};
-
+  const payload = (await fetchJson(url, rate)) as LengthsPayload;
   const byTitle = new Map<string, { length?: number; missing?: string }>();
-  for (const page of Object.values(pages)) {
+  for (const page of Object.values(payload.query?.pages ?? {})) {
     if (page.title) byTitle.set(page.title, page);
   }
-
-  // Chaîne demandé → normalisé → redirigé.
   const forward = new Map<string, string>();
-  for (const entry of payload.query?.normalized ?? []) {
-    if (entry.from && entry.to) forward.set(entry.from, entry.to);
-  }
-  for (const entry of payload.query?.redirects ?? []) {
-    if (entry.from && entry.to) forward.set(entry.from, entry.to);
-  }
-
+  for (const entry of payload.query?.normalized ?? []) if (entry.from && entry.to) forward.set(entry.from, entry.to);
+  for (const entry of payload.query?.redirects ?? []) if (entry.from && entry.to) forward.set(entry.from, entry.to);
   for (const original of titles) {
     let current = original;
     for (let hop = 0; hop < 4; hop += 1) {
@@ -277,214 +262,135 @@ async function lengths(lang: string, titles: string[], rate: number): Promise<Ma
   return result;
 }
 
-/** Titres candidats d'un item, par langue (borné aux langues du jeu). */
-function candidateTitles(links: Record<string, { title?: string }>): Record<string, string> {
-  const titles: Record<string, string> = {};
-  for (const lang of CANDIDATE_LANGUAGES) {
-    const title = links[`${lang}wiki`]?.title;
-    if (typeof title === 'string' && title.length > 0) titles[lang] = title;
-  }
-  return titles;
-}
-
 /* ------------------------------------------------------------------ */
-/* Extraction en blocs                                                 */
+/* Assainissement du HTML                                              */
 /* ------------------------------------------------------------------ */
 
-type Run = { t: string; href?: string };
-type Block =
-  | { t: 'h2'; text: string }
-  | { t: 'p'; runs: Run[] }
-  | { t: 'ul'; items: Run[][] }
-  | { t: 'img'; src: string; alt?: string; caption?: string; href?: string };
-
+/** Habillage : ce qui n'est pas l'article. Liste validée par mesure. */
 const DROP_SELECTORS = [
-  'style', 'script', 'sup.reference', '.references', '.reflist', '.navbox', '.navbox-styles',
-  '.vertical-navbox', '.mw-editsection', '.mw-jump-link', '.printfooter', '.catlinks',
-  '#toc', '.toc', '.metadata', '.ambox', '.hatnote', '.side-box', '.sistersitebox',
-  '.mw-empty-elt', 'table', '.gallery', '.thumbcaption .magnify', '.mw-cite-backlink',
+  'style', 'script', 'noscript', 'link', 'meta',
+  '.mw-editsection', '.mw-jump-link', '.mw-indicators', '.mw-headline-number', '.mw-empty-elt',
+  '.navbox', '.navbox-styles', '.vertical-navbox', '.navbox-inner', '.navbox-list',
+  '.reflist', 'ol.references', '.mw-references-wrap', 'sup.reference', '.mw-cite-backlink',
+  '.printfooter', '.catlinks', '#toc', '.toc', '.mw-table-of-contents',
+  '.hatnote', '.ambox', '.mbox-small', '.sistersitebox', '.portalbox', '.portal-bar',
+  '.shortdescription', '.mw-hidden-catlinks', '.mw-kartographer-maplink',
+  '.mw-editsection-bracket', '.metadata',
 ].join(',');
 
-const DROP_SECTIONS = /^(notes|références|references|voir aussi|liens externes|bibliographie|sources|annexes|galerie|palette)/i;
+const ALLOWED_TAGS = new Set([
+  'p', 'br', 'b', 'strong', 'i', 'em', 'u', 's', 'sub', 'sup', 'small', 'big',
+  'span', 'div', 'section', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6',
+  'ul', 'ol', 'li', 'dl', 'dt', 'dd', 'blockquote', 'q', 'cite', 'code', 'pre',
+  'figure', 'figcaption', 'img', 'a',
+  'table', 'thead', 'tbody', 'tfoot', 'tr', 'th', 'td', 'caption', 'colgroup', 'col',
+  'hr', 'abbr', 'time', 'mark',
+]);
 
-function absoluteUrl(href: string, lang: string): string {
-  if (href.startsWith('http')) return href;
-  if (href.startsWith('//')) return `https:${href}`;
-  if (href.startsWith('/wiki/')) return `https://${lang}.wikipedia.org${href}`;
-  return href;
+const ALLOWED_ATTRS = new Set([
+  'href', 'src', 'alt', 'title', 'colspan', 'rowspan', 'scope', 'lang', 'dir',
+  'width', 'height', 'id', 'datetime', 'data-kind', 'loading', 'decoding',
+]);
+
+export interface SanitizedArticle {
+  html: string;
+  chars: number;
+  images: number;
+  tables: number;
+  links: number;
 }
 
-function cleanText(value: string): string {
-  return value.replace(/\s+/g, ' ').replace(/\[\d+\]/g, '').trim();
-}
-
-/** Convertit le HTML d'un article en blocs compacts. */
-export function toBlocks(html: string, lang: string): { blocks: Block[]; chars: number; images: number } {
-  const dom = new JSDOM(`<body>${html}</body>`);
+/**
+ * Ne garde que le corps de l'article, sans habillage, sans classe ni style.
+ * Toutes les URL deviennent absolues ; les liens internes pointent vers
+ * l'article source (c'est lui qui fait foi).
+ */
+export function sanitizeArticle(rawHtml: string, lang: string): SanitizedArticle {
+  const dom = new JSDOM(`<body>${rawHtml}</body>`);
   const doc = dom.window.document;
-  for (const node of Array.from(doc.querySelectorAll(DROP_SELECTORS))) node.remove();
+  const root = doc.querySelector('.mw-parser-output') ?? doc.body;
 
-  const blocks: Block[] = [];
-  let chars = 0;
-  let images = 0;
-  let skip = false;
+  for (const node of Array.from(root.querySelectorAll(DROP_SELECTORS))) node.remove();
 
-  const runsOf = (element: Element): Run[] => {
-    const runs: Run[] = [];
-    const visit = (node: Node): void => {
-      if (node.nodeType === 3) {
-        const text = cleanText(node.textContent ?? '');
-        if (text) runs.push({ t: text });
-        return;
-      }
-      if (node.nodeType !== 1) return;
-      const element2 = node as Element;
-      if (element2.tagName === 'A') {
-        const href = element2.getAttribute('href') ?? '';
-        const text = cleanText(element2.textContent ?? '');
-        if (!text) return;
-        if (href.startsWith('/wiki/')) runs.push({ t: text, href: absoluteUrl(href, lang) });
-        else runs.push({ t: text });
-        return;
-      }
-      if (element2.tagName === 'BR') return;
-      for (const child of Array.from(element2.childNodes)) visit(child);
-    };
-    for (const child of Array.from(element.childNodes)) visit(child);
-    return runs;
-  };
-
-  const roots = Array.from(doc.body.children);
-  const walk = (element: Element): void => {
-    const tag = element.tagName.toLowerCase();
-    if (tag === 'h2' || tag === 'h3') {
-      const text = cleanText(element.textContent ?? '');
-      if (text) {
-        skip = DROP_SECTIONS.test(text);
-        if (!skip) blocks.push({ t: 'h2', text });
-      }
-      return;
-    }
-    if (skip) return;
-    if (tag === 'p') {
-      const runs = runsOf(element);
-      const text = runs.map((run) => run.t).join(' ');
-      if (text.length > 40) {
-        blocks.push({ t: 'p', runs });
-        chars += text.length;
-      }
-      return;
-    }
-    if (tag === 'ul' || tag === 'ol') {
-      const items = Array.from(element.querySelectorAll(':scope > li')).map((li) => runsOf(li)).filter((item) => item.length > 0);
-      if (items.length > 0 && items.length <= 12) {
-        blocks.push({ t: 'ul', items });
-        chars += items.reduce((sum, item) => sum + item.map((run) => run.t).join(' ').length, 0);
-      }
-      return;
-    }
-    if (tag === 'figure' || (tag === 'div' && /thumb|figure/.test(element.className))) {
-      const img = element.querySelector('img');
-      if (img && images < MAX_IMAGES) {
-        const source = img.getAttribute('src') ?? '';
-        if (source.startsWith('//') || source.startsWith('https://upload')) {
-          const caption = cleanText(element.querySelector('figcaption')?.textContent ?? '');
-          blocks.push({
-            t: 'img',
-            src: absoluteUrl(source, lang),
-            ...(img.getAttribute('alt') ? { alt: cleanText(img.getAttribute('alt') ?? '') } : {}),
-            ...(caption ? { caption } : {}),
-          });
-          images += 1;
+  const walk = (node: Element): void => {
+    for (const child of Array.from(node.children)) {
+      const tag = child.tagName.toLowerCase();
+      if (!ALLOWED_TAGS.has(tag)) {
+        // Balise inconnue : on garde son contenu, on jette l'enveloppe.
+        const parent = child.parentNode;
+        if (parent) {
+          while (child.firstChild) parent.insertBefore(child.firstChild, child);
+          child.remove();
+          continue;
         }
       }
-      return;
+      walk(child);
     }
-    for (const child of Array.from(element.children)) walk(child);
+
+    if (!ALLOWED_TAGS.has(node.tagName.toLowerCase())) return;
+
+    // Lue avant la purge des attributs : `class` disparaît juste après.
+    const classes = node.getAttribute('class') ?? '';
+
+    for (const attr of Array.from(node.attributes)) {
+      const name = attr.name.toLowerCase();
+      if (!ALLOWED_ATTRS.has(name)) {
+        node.removeAttribute(attr.name);
+        continue;
+      }
+      if (name === 'href') {
+        const href = attr.value;
+        if (href.startsWith('/wiki/')) {
+          node.setAttribute('href', `https://${lang}.wikipedia.org${href}`);
+        } else if (href.startsWith('#')) {
+          // Ancre interne : la cible a souvent disparu avec les références.
+          node.removeAttribute('href');
+        } else if (href.startsWith('//')) {
+          node.setAttribute('href', `https:${href}`);
+        }
+      }
+      if (name === 'src') {
+        const src = attr.value;
+        if (src.startsWith('//')) node.setAttribute('src', `https:${src}`);
+        else if (src.startsWith('/')) node.setAttribute('src', `https://${lang}.wikipedia.org${src}`);
+        node.setAttribute('loading', 'lazy');
+        node.setAttribute('decoding', 'async');
+      }
+    }
+
+    // Quelques classes porteuses de sens deviennent des attributs stables,
+    // puis tout le reste disparaît (le CSS de l'app fait le travail).
+    if (/\binfobox\b/.test(classes)) node.setAttribute('data-kind', 'infobox');
+    else if (/\bwikitable\b/.test(classes)) node.setAttribute('data-kind', 'table');
+    else if (/\bthumb\b/.test(classes)) node.setAttribute('data-kind', 'figure');
+    else if (/\bthumbcaption\b/.test(classes)) node.setAttribute('data-kind', 'caption');
+    node.removeAttribute('class');
+    node.removeAttribute('style');
+    node.removeAttribute('srcset');
+    node.removeAttribute('data-src');
   };
 
-  for (const root of roots) walk(root);
-  return { blocks, chars, images };
+  walk(root);
+
+  // Éléments devenus vides après nettoyage.
+  for (const node of Array.from(root.querySelectorAll('p, div, span, li, section'))) {
+    if (!node.textContent?.trim() && node.querySelectorAll('img, table').length === 0) node.remove();
+  }
+
+  const html = root.innerHTML.trim();
+  return {
+    html,
+    chars: (root.textContent ?? '').replace(/\s+/g, ' ').trim().length,
+    images: root.querySelectorAll('img').length,
+    tables: root.querySelectorAll('table').length,
+    links: root.querySelectorAll('a[href]').length,
+  };
 }
 
 async function parseArticle(lang: string, title: string, rate: number): Promise<string | null> {
   const url = `https://${lang}.wikipedia.org/w/api.php?action=parse&format=json&prop=text&redirects=1&page=${encodeURIComponent(title)}`;
   const payload = (await fetchJson(url, rate)) as { parse?: { text?: { '*': string } } };
   return payload.parse?.text?.['*'] ?? null;
-}
-
-/* ------------------------------------------------------------------ */
-/* Traduction des blocs                                                */
-/* ------------------------------------------------------------------ */
-
-const MARK = '\u0001';
-
-/**
- * Traduit un paragraphe d'un bloc : les fragments liés sont marqués, la phrase
- * entière part au traducteur (contexte conservé), puis les marqueurs sont
- * ré-affectés aux liens. Si le traducteur perd un marqueur, on retombe sur une
- * traduction fragment par fragment.
- */
-async function translateRuns(runs: Run[], lang: string, translator: Translator): Promise<Run[]> {
-  const links: string[] = [];
-  const payload = runs
-    .map((run) => {
-      if (!run.href) return run.t.trim();
-      links.push(run.href);
-      return `${MARK}${run.t.trim()}${MARK}`;
-    })
-    .join(' ')
-    .replace(/\s+/g, ' ');
-
-  const translated = await translator.translate(payload, lang);
-  const parts = translated.split(MARK);
-  // Marqueurs pairs → fragments index pairs : texte, lien, texte, lien…
-  if (parts.length === links.length * 2 + 1) {
-    const out: Run[] = [];
-    parts.forEach((part, index) => {
-      if (index % 2 === 0) {
-        const text = part.trim();
-        if (text) out.push({ t: text });
-      } else {
-        const href = links[(index - 1) / 2];
-        const text = part.trim();
-        if (text) out.push(href ? { t: text, href } : { t: text });
-      }
-    });
-    return out;
-  }
-
-  const fallback: Run[] = [];
-  for (const run of runs) {
-    const text = await translator.translate(run.t, lang);
-    fallback.push(run.href ? { t: text, href: run.href } : { t: text });
-  }
-  return fallback;
-}
-
-async function translateBlocks(blocks: Block[], lang: string, translator: Translator): Promise<Block[]> {
-  if (lang === 'fr') return blocks;
-  const out: Block[] = [];
-  for (const block of blocks) {
-    if (block.t === 'h2') {
-      out.push({ t: 'h2', text: await translator.translate(block.text, lang) });
-      continue;
-    }
-    if (block.t === 'p') {
-      out.push({ t: 'p', runs: await translateRuns(block.runs, lang, translator) });
-      continue;
-    }
-    if (block.t === 'ul') {
-      const items: Run[][] = [];
-      for (const item of block.items) {
-        items.push(await translateRuns(item, lang, translator));
-      }
-      out.push({ t: 'ul', items });
-      continue;
-    }
-    out.push(block);
-  }
-  return out;
 }
 
 /* ------------------------------------------------------------------ */
@@ -504,19 +410,33 @@ function saveGzip(file: string, value: unknown): { sha: string; bytes: number } 
   return { sha, bytes: buffer.length };
 }
 
-type Progress = { provinces: Record<string, string>; entities: Record<string, string> };
-
-function readProgress(): Progress {
+function readJson<T>(file: string, fallback: T): T {
   try {
-    return JSON.parse(fs.readFileSync(PROGRESS, 'utf8')) as Progress;
+    return JSON.parse(fs.readFileSync(file, 'utf8')) as T;
   } catch {
-    return { provinces: {}, entities: {} };
+    return fallback;
   }
 }
 
-function saveProgress(progress: Progress): void {
-  fs.mkdirSync(CACHE_DIR, { recursive: true });
-  fs.writeFileSync(PROGRESS, `${JSON.stringify(progress)}\n`);
+function writeJson(file: string, value: unknown): void {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, `${JSON.stringify(value)}\n`);
+}
+
+function isCorpusV3(file: string): boolean {
+  if (!fs.existsSync(file)) return false;
+  try {
+    const parsed = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString('utf8')) as { status?: string; html?: string };
+    return parsed.status !== 'ok' || typeof parsed.html === 'string';
+  } catch {
+    return false;
+  }
+}
+
+function chunk<T>(items: T[], size: number): T[][] {
+  const out: T[][] = [];
+  for (let index = 0; index < items.length; index += size) out.push(items.slice(index, index + size));
+  return out;
 }
 
 /* ------------------------------------------------------------------ */
@@ -533,11 +453,9 @@ interface MetadataPayload {
 
 async function loadMetadata(rate: number): Promise<MetadataPayload> {
   fs.mkdirSync(CACHE_DIR, { recursive: true });
-  if (fs.existsSync(METADATA_CACHE)) {
-    return JSON.parse(fs.readFileSync(METADATA_CACHE, 'utf8')) as MetadataPayload;
-  }
+  if (fs.existsSync(METADATA_CACHE)) return readJson<MetadataPayload>(METADATA_CACHE, {});
   const payload = (await fetchJson(MIRROR_METADATA, rate)) as MetadataPayload;
-  fs.writeFileSync(METADATA_CACHE, `${JSON.stringify(payload)}\n`);
+  writeJson(METADATA_CACHE, payload);
   return payload;
 }
 
@@ -555,20 +473,22 @@ function enwikiSlug(raw: string | undefined): string | null {
   return raw.trim() || null;
 }
 
-async function qidFromEnwiki(slug: string, rate: number): Promise<string | null> {
-  const url = `${WIKIDATA_API}?action=wbgetentities&format=json&redirects=yes&props=sitelinks&sitefilter=enwiki&sites=enwiki&titles=${encodeURIComponent(slug)}`;
-  const payload = (await fetchJson(url, rate)) as { entities?: Record<string, unknown> };
-  const id = Object.keys(payload.entities ?? {})[0];
-  return id && id !== '-1' ? id : null;
-}
+/* ------------------------------------------------------------------ */
+/* Boucle                                                              */
+/* ------------------------------------------------------------------ */
 
-/* ------------------------------------------------------------------ */
-/* Boucle principale                                                   */
-/* ------------------------------------------------------------------ */
+interface ItemRef {
+  kind: 'province' | 'entity';
+  key: string;
+  name: string;
+  enwiki: string;
+  slug: string;
+  extra: Record<string, unknown>;
+}
 
 async function mapLimit<T>(items: T[], limit: number, worker: (item: T, index: number) => Promise<void>): Promise<void> {
   let cursor = 0;
-  const runners = Array.from({ length: Math.max(1, limit) }, async () => {
+  await Promise.all(Array.from({ length: Math.max(1, limit) }, async () => {
     for (;;) {
       const index = cursor;
       cursor += 1;
@@ -576,8 +496,7 @@ async function mapLimit<T>(items: T[], limit: number, worker: (item: T, index: n
       if (item === undefined) return;
       await worker(item, index);
     }
-  });
-  await Promise.all(runners);
+  }));
 }
 
 function buildIndex(files: { kind: string; key: string; slug: string }[]): { provinces: Record<string, string>; entities: Record<string, string> } {
@@ -591,7 +510,7 @@ function buildIndex(files: { kind: string; key: string; slug: string }[]): { pro
 }
 
 function rebuildManifest(): void {
-  const files: { kind: 'province' | 'entity'; key: string; slug: string; sha: string; bytes: number }[] = [];
+  const files: { kind: 'province' | 'entity'; key: string; slug: string; sha: string; bytes: number; lang?: string; choice?: string }[] = [];
   const scan = (dir: string, kind: 'province' | 'entity'): void => {
     if (!fs.existsSync(dir)) return;
     for (const entry of fs.readdirSync(dir)) {
@@ -600,17 +519,38 @@ function rebuildManifest(): void {
       const buffer = fs.readFileSync(full);
       const slug = entry.replace(/\.json\.gz$/, '');
       let key = slug;
+      let lang: string | undefined;
+      let choice: string | undefined;
       try {
-        const parsed = JSON.parse(zlib.gunzipSync(buffer).toString('utf8')) as { name?: string; kind?: string; id?: string };
+        const parsed = JSON.parse(zlib.gunzipSync(buffer).toString('utf8')) as {
+          name?: string; kind?: string; id?: string; source?: { lang?: string; choice?: string };
+        };
         key = kind === 'province' ? (parsed.name ?? slug) : `${parsed.kind ?? ''}:${parsed.id ?? ''}`;
+        lang = parsed.source?.lang;
+        choice = parsed.source?.choice;
       } catch {
         key = slug;
       }
-      files.push({ kind, key, slug, sha: crypto.createHash('sha256').update(buffer).digest('hex').slice(0, 12), bytes: buffer.length });
+      files.push({
+        kind,
+        key,
+        slug,
+        sha: crypto.createHash('sha256').update(buffer).digest('hex').slice(0, 12),
+        bytes: buffer.length,
+        ...(lang ? { lang } : {}),
+        ...(choice ? { choice } : {}),
+      });
     }
   };
   scan(PROVINCE_DIR, 'province');
   scan(ENTITY_DIR, 'entity');
+
+  const byLang: Record<string, number> = {};
+  const byChoice: Record<string, number> = {};
+  for (const file of files) {
+    if (file.lang) byLang[file.lang] = (byLang[file.lang] ?? 0) + 1;
+    if (file.choice) byChoice[file.choice] = (byChoice[file.choice] ?? 0) + 1;
+  }
 
   const manifest = {
     version: CORPUS_VERSION,
@@ -620,63 +560,21 @@ function rebuildManifest(): void {
       entities: files.filter((file) => file.kind === 'entity').length,
     },
     bytes: files.reduce((sum, file) => sum + file.bytes, 0),
+    languages: byLang,
+    choices: byChoice,
     index: buildIndex(files),
-    files: files.map(({ kind, slug, sha, bytes }) => ({ kind, slug, sha, bytes })),
+    files: files.map(({ kind, slug, sha, bytes, lang, choice }) => ({ kind, slug, sha, bytes, lang, choice })),
   };
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.writeFileSync(MANIFEST, `${JSON.stringify(manifest)}\n`);
-  process.stdout.write(`manifeste reconstruit : ${String(files.length)} fichiers, ${(manifest.bytes / 1048576).toFixed(1)} Mo gz\n`);
+  process.stdout.write(
+    `manifeste v${String(CORPUS_VERSION)} : ${String(files.length)} fichiers, `
+    + `${(manifest.bytes / 1048576).toFixed(1)} Mo gz\n`,
+  );
 }
 
-interface ItemRef {
-  kind: 'province' | 'entity';
-  key: string;
-  name: string;
-  enwiki: string;
-  slug: string;
-  extra: Record<string, unknown>;
-}
+const WITNESSES = ['Dauphiné', 'Karaman', 'Mazandaran', 'Lappi', 'Togdheer', 'Nenets', 'Picardie'];
 
-type LinkEntry = { qid: string | null; titles: Record<string, string> };
-
-/**
- * Un fichier est à jour s'il contient des blocs structurés (corpus v2). Les
- * fichiers de la v1 (texte simple) sont donc régénérés automatiquement.
- */
-function isCorpusV2(file: string): boolean {
-  if (!fs.existsSync(file)) return false;
-  try {
-    return zlib.gunzipSync(fs.readFileSync(file)).toString('utf8').includes('"blocks"');
-  } catch {
-    return false;
-  }
-}
-
-function readJson<T>(file: string, fallback: T): T {
-  try {
-    return JSON.parse(fs.readFileSync(file, 'utf8')) as T;
-  } catch {
-    return fallback;
-  }
-}
-
-function writeJson(file: string, value: unknown): void {
-  fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, `${JSON.stringify(value)}\n`);
-}
-
-function chunk<T>(items: T[], size: number): T[][] {
-  const out: T[][] = [];
-  for (let index = 0; index < items.length; index += size) out.push(items.slice(index, index + size));
-  return out;
-}
-
-/**
- * Trois passes, parce que la sélection de langue coûte cher :
- *   A. QID + sitelinks (2 requêtes par item, mises en cache disque) ;
- *   B. longueurs par langue, par lots de 50 titres (28 langues × items/50) ;
- *   C. extraction + traduction + écriture, uniquement pour la langue gagnante.
- */
 async function main(): Promise<void> {
   const options = parseArgs(process.argv.slice(2));
   if (options.manifestOnly) {
@@ -684,10 +582,7 @@ async function main(): Promise<void> {
     return;
   }
 
-  loadTranslationCache();
-  const translator = new Translator(options.translate);
   const metadata = await loadMetadata(options.rate);
-
   const provinceWiki = new Map<string, string>();
   const provinceNames: string[] = [];
   for (const feature of metadata.provinces?.features ?? []) {
@@ -712,65 +607,85 @@ async function main(): Promise<void> {
     }
   }
 
-  const provinceItems: ItemRef[] = provinceNames.map((name) => ({
-    kind: 'province',
-    key: name,
-    name,
-    enwiki: provinceWiki.get(name) ?? '',
-    slug: slugify(name),
-    extra: {},
-  }));
-  const entityItems: ItemRef[] = entityEntries.map((entry) => ({
-    kind: 'entity',
-    key: entry.key,
-    name: entry.name,
-    enwiki: entry.enwiki,
-    slug: entry.slug,
-    extra: { kind: entry.kind, id: entry.id },
-  }));
-
   let items: ItemRef[] = [];
-  if (options.only !== 'entities') items = items.concat(provinceItems);
-  if (options.only !== 'provinces') items = items.concat(entityItems);
+  if (options.only !== 'entities') {
+    items = items.concat(provinceNames.map((name) => ({
+      kind: 'province' as const,
+      key: name,
+      name,
+      enwiki: provinceWiki.get(name) ?? '',
+      slug: slugify(name),
+      extra: {},
+    })));
+  }
+  if (options.only !== 'provinces') {
+    items = items.concat(entityEntries.map((entry) => ({
+      kind: 'entity' as const,
+      key: entry.key,
+      name: entry.name,
+      enwiki: entry.enwiki,
+      slug: entry.slug,
+      extra: { kind: entry.kind, id: entry.id },
+    })));
+  }
+  if (options.witness) {
+    const wanted = new Set(WITNESSES.map((name) => slugify(name)));
+    items = items.filter((item) => wanted.has(slugify(item.name)) || wanted.has(item.slug));
+  }
   if (options.limit > 0) items = items.slice(0, options.limit);
-
-  const progress = options.resume ? readProgress() : { provinces: {}, entities: {} };
-  const files: { kind: 'province' | 'entity'; key: string; slug: string; sha: string; bytes: number }[] = [];
 
   let pending = items.filter((item) => {
     if (options.force) return true;
     const file = path.join(item.kind === 'province' ? PROVINCE_DIR : ENTITY_DIR, `${item.slug}.json.gz`);
-    return !isCorpusV2(file);
+    return !isCorpusV3(file);
   });
   if (options.max > 0 && pending.length > options.max) pending = pending.slice(0, options.max);
+
   process.stdout.write(`corpus v${String(CORPUS_VERSION)} — ${String(items.length)} items, ${String(pending.length)} à produire\n`);
 
-  /* ---- Passe A : QID + sitelinks ---- */
-  const links = readJson<Record<string, LinkEntry>>(LINKS_CACHE, {});
-  const toResolve = pending.filter((item) => !links[item.key]);
+  /* ---- Passe A : QID, pays, sitelinks ---- */
+  const links = readJson<Record<string, { qid: string | null; country: string | null; titles: Record<string, string> }>>(LINKS_CACHE, {});
+  const countries = readJson<Record<string, string[]>>(COUNTRIES_CACHE, {});
+  const languages = readJson<Record<string, string>>(LANGUAGES_CACHE, {});
+  const sizes = readJson<Record<string, Record<string, number>>>(LENGTHS_CACHE, {});
+
+  // Une entrée sans le champ `country` vient du corpus v2 : elle est refaite.
+  const toResolve = pending.filter((item) => {
+    const entry = links[item.key];
+    if (!entry || !('country' in entry)) return true;
+    // Un item sans QID ou sans aucun article doit être retenté (nouveau repli).
+    return entry.qid === null || Object.keys(entry.titles ?? {}).length === 0;
+  });
   let resolved = 0;
   await mapLimit(toResolve, options.concurrency, async (item) => {
     try {
-      const qid = item.enwiki ? await qidFromEnwiki(item.enwiki, options.rate) : null;
-      const sl = qid ? await sitelinks(qid, options.rate) : {};
-      links[item.key] = { qid, titles: candidateTitles(sl) };
+      // Le slug enwiki peut être faux ou absent : le nom prend le relais.
+      let qid = item.enwiki ? await qidFromEnwiki(item.enwiki, options.rate) : null;
+      if (!qid) qid = await qidByName(item.name, options.rate);
+      const data = qid ? await entityData(qid, options.rate) : { titles: {}, country: null };
+      links[item.key] = { qid, country: data.country, titles: data.titles };
+      // Un cache vide vient d'un ancien bug (P424 lu comme une entité).
+      if (data.country && (countries[data.country] === undefined || countries[data.country]?.length === 0)) {
+        countries[data.country] = await countryLanguages(data.country, options.rate, languages);
+        writeJson(LANGUAGES_CACHE, languages);
+      }
     } catch {
-      links[item.key] = { qid: null, titles: {} };
+      links[item.key] = { qid: null, country: null, titles: {} };
     }
     resolved += 1;
     if (resolved % 50 === 0) {
       writeJson(LINKS_CACHE, links);
+      writeJson(COUNTRIES_CACHE, countries);
       process.stdout.write(`  sitelinks ${String(resolved)}/${String(toResolve.length)}\n`);
     }
   });
   writeJson(LINKS_CACHE, links);
+  writeJson(COUNTRIES_CACHE, countries);
 
-  /* ---- Passe B : longueurs par langue, par lots de 50 ---- */
-  const lengthsFile = path.join(CACHE_DIR, 'lengths.json');
-  const sizes = readJson<Record<string, Record<string, number>>>(lengthsFile, {});
+  /* ---- Passe B : longueurs, par langue et par lots ---- */
   for (const lang of CANDIDATE_LANGUAGES) {
     const bucket = (sizes[lang] ??= {});
-    const titles = [...new Set(items.map((item) => links[item.key]?.titles[lang]).filter((title): title is string => typeof title === 'string'))]
+    const titles = [...new Set(pending.map((item) => links[item.key]?.titles[lang]).filter((title): title is string => typeof title === 'string'))]
       .filter((title) => bucket[title] === undefined);
     if (titles.length === 0) continue;
     for (const batch of chunk(titles, 50)) {
@@ -778,91 +693,115 @@ async function main(): Promise<void> {
         const measured = await lengths(lang, batch, options.rate);
         for (const [title, bytes] of measured) bucket[title] = bytes;
       } catch {
-        // langue indisponible : on ignore
+        // langue indisponible : ignorée
       }
     }
-    writeJson(lengthsFile, sizes);
+    writeJson(LENGTHS_CACHE, sizes);
     process.stdout.write(`  longueurs ${lang} : ${String(Object.keys(bucket).length)}\n`);
   }
 
-  /* ---- Passe C : extraction, traduction, écriture ---- */
+  /* ---- Passe C : choix de langue, extraction, assainissement ---- */
+  const files: { kind: 'province' | 'entity'; key: string; slug: string; sha: string; bytes: number }[] = [];
+  const report: Record<string, unknown>[] = [];
   let done = 0;
+
   await mapLimit(pending, options.concurrency, async (item) => {
     const dir = item.kind === 'province' ? PROVINCE_DIR : ENTITY_DIR;
     const file = path.join(dir, `${item.slug}.json.gz`);
     try {
-      const entry = links[item.key] ?? { qid: null, titles: {} };
-      let best: { lang: string; title: string; bytes: number } | null = null;
-      for (const [lang, title] of Object.entries(entry.titles)) {
-        const bytes = sizes[lang]?.[title] ?? 0;
-        if (!best || bytes > best.bytes) best = { lang, title, bytes };
+      const entry = links[item.key] ?? { qid: null, country: null, titles: {} };
+      const localLanguages = entry.country ? (countries[entry.country] ?? []) : [];
+
+      const available = Object.entries(entry.titles)
+        .map(([lang, title]) => ({ lang, title, bytes: sizes[lang]?.[title] ?? 0 }))
+        .filter((candidate) => candidate.bytes > 0);
+
+      const local = available
+        .filter((candidate) => localLanguages.includes(candidate.lang))
+        .sort((a, b) => b.bytes - a.bytes)[0];
+      const longest = [...available].sort((a, b) => b.bytes - a.bytes)[0];
+
+      let choice: 'local' | 'longest' | 'empty' = 'empty';
+      let winner: { lang: string; title: string; bytes: number } | null = null;
+      if (local && local.bytes >= EMPTY_MAX_BYTES) {
+        choice = 'local';
+        winner = local;
+      } else if (longest && longest.bytes >= EMPTY_MAX_BYTES) {
+        choice = 'longest';
+        winner = longest;
       }
 
-      if (!best) {
-        saveGzip(file, { status: 'unresolved', name: item.name, ...item.extra });
-        progress[item.kind === 'province' ? 'provinces' : 'entities'][item.key] = 'unresolved';
+      if (!winner) {
+        saveGzip(file, { status: 'empty', name: item.name, slug: item.slug, ...item.extra });
+        report.push({
+          name: item.name,
+          status: 'empty',
+          qid: entry.qid,
+          reason: entry.qid === null ? 'aucun QID' : available.length === 0 ? 'aucun article dans les langues suivies' : 'tous sous le seuil',
+          localLanguages,
+          candidates: available.length,
+        });
         done += 1;
-        if (done % 5 === 0) process.stdout.write(`  ${String(done)}/${String(pending.length)} ∅ ${item.name}\n`);
         return;
       }
 
-      const html = await parseArticle(best.lang, best.title, options.rate);
-      if (!html) {
-        saveGzip(file, { status: 'unresolved', name: item.name, ...item.extra });
-        progress[item.kind === 'province' ? 'provinces' : 'entities'][item.key] = 'unresolved';
+      const raw = await parseArticle(winner.lang, winner.title, options.rate);
+      if (!raw) {
+        saveGzip(file, { status: 'empty', name: item.name, slug: item.slug, ...item.extra });
         done += 1;
         return;
       }
 
-      // Titre affiché : le titre français exact quand il existe, sinon une
-      // traduction du titre (les titres sont des noms propres courts).
+      const cleaned = sanitizeArticle(raw, winner.lang);
       const frTitle = entry.titles['fr'];
-      const displayTitle = best.lang === 'fr'
-        ? best.title
-        : (frTitle ?? await translator.translate(best.title, best.lang));
-      const frenchAlternative = best.lang !== 'fr' && frTitle
-        ? { title: frTitle, url: `https://fr.wikipedia.org/wiki/${encodeURIComponent(frTitle.replace(/ /g, '_'))}`, bytes: sizes['fr']?.[frTitle] ?? 0 }
-        : null;
-
-      const extracted = toBlocks(html, best.lang);
-      const truncated = extracted.chars > MAX_CHARS;
-      const blocks = await translateBlocks(extracted.blocks.slice(0, MAX_BLOCKS), best.lang, translator);
-
       const result = saveGzip(file, {
         status: 'ok',
         name: item.name,
         slug: item.slug,
-        displayTitle,
         ...item.extra,
+        displayTitle: frTitle ?? winner.title,
         source: {
-          lang: best.lang,
-          title: best.title,
-          url: `https://${best.lang}.wikipedia.org/wiki/${encodeURIComponent(best.title.replace(/ /g, '_'))}`,
-          bytes: best.bytes,
+          lang: winner.lang,
+          title: winner.title,
+          url: `https://${winner.lang}.wikipedia.org/wiki/${encodeURIComponent(winner.title.replace(/ /g, '_'))}`,
+          bytes: winner.bytes,
+          choice,
+          localLanguages,
         },
-        translated: best.lang !== 'fr',
-        ...(frenchAlternative ? { frenchAlternative } : {}),
-        ...(best.lang !== 'fr' ? { translation: { engine: 'argos', via: 'en', quality: 'automatique' } } : {}),
-        truncated,
-        blocks,
+        stats: {
+          chars: cleaned.chars,
+          images: cleaned.images,
+          tables: cleaned.tables,
+          links: cleaned.links,
+        },
+        html: cleaned.html,
       });
+
       files.push({ kind: item.kind, key: item.key, slug: item.slug, sha: result.sha, bytes: result.bytes });
-      progress[item.kind === 'province' ? 'provinces' : 'entities'][item.key] = 'done';
+      report.push({
+        name: item.name,
+        lang: winner.lang,
+        choice,
+        bytes: result.bytes,
+        chars: cleaned.chars,
+        images: cleaned.images,
+        tables: cleaned.tables,
+        links: cleaned.links,
+        localLanguages,
+      });
       done += 1;
       if (done % 5 === 0 || done === pending.length) {
-        process.stdout.write(`  ${String(done)}/${String(pending.length)} ${best.lang} ${item.name}\n`);
-        saveProgress(progress);
+        process.stdout.write(`  ${String(done)}/${String(pending.length)} ${choice} ${winner.lang} ${item.name}\n`);
       }
     } catch (error) {
-      progress[item.kind === 'province' ? 'provinces' : 'entities'][item.key] = 'failed';
       process.stderr.write(`  ✗ ${item.name}: ${String(error)}\n`);
       done += 1;
     }
   });
 
-  translator.close();
-  translationLog.end();
-  saveProgress(progress);
+  if (options.witness) {
+    process.stdout.write(`\n— témoins —\n${JSON.stringify(report, null, 1)}\n`);
+  }
   rebuildManifest();
   process.stdout.write(`terminé : ${String(files.length)} fichiers écrits\n`);
 }
