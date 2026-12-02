@@ -11,6 +11,8 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import styles from './PlaceReader.module.css';
 import { usePlaceReaderStore, type ReaderTarget } from './placeReaderStore';
+import { openEntityReader } from './openReaders';
+import type { AreaColorDimension } from '../../stores/mapStore';
 import { buildPlacePayloadFor } from './openPlaceTimeline';
 import { useTimelineStore } from '../../stores/timelineStore';
 import type { PlacePayload } from './placeModel';
@@ -72,12 +74,20 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
   // Les items de la frise demandent l'ouverture d'une entité.
   useEffect(() => {
     const onMessage = (event: MessageEvent): void => {
-      const data = event.data as { type?: string; name?: string; wiki?: string } | null;
+      const data = event.data as
+        | { type?: string; name?: string; wiki?: string; dimension?: string }
+        | null;
       if (data?.type !== 'vectemporel:open-entity' || !data.name) return;
-      const url = data.wiki
-        ? `https://fr.wikipedia.org/wiki/${encodeURIComponent(data.wiki.replace(/ /g, '_'))}`
-        : `https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(data.name)}`;
-      window.open(url, '_blank', 'noopener');
+      const allowed: AreaColorDimension[] = ['ruler', 'culture', 'religion', 'religionGeneral'];
+      const dimension = data.dimension && allowed.includes(data.dimension as AreaColorDimension)
+        ? (data.dimension as Exclude<AreaColorDimension, 'population'>)
+        : 'ruler';
+      // L'entité s'ouvre dans la même fenêtre : on ne quitte pas la frise.
+      void openEntityReader({
+        dimension,
+        name: data.name,
+        ...(data.wiki ? { enwikiSlug: data.wiki } : {}),
+      });
     };
     window.addEventListener('message', onMessage);
     return () => { window.removeEventListener('message', onMessage); };
