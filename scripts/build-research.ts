@@ -36,16 +36,9 @@ const MIRROR = 'https://tasour.github.io/vectemporel/api/v1';
 const MIRROR_METADATA = `${MIRROR}/raw/metadata_type_g_f_provinces_ruler_culture_religion_capital_province_religionGeneral.json`;
 const WIKIDATA_API = 'https://www.wikidata.org/w/api.php';
 const USER_AGENT = 'Vectemporel-research/3.0 (https://github.com/tasour/vectemporel; corpus build)';
-const CORPUS_VERSION = 3;
+const CORPUS_VERSION = 4;
 
-/** Langues examinées pour le classement « la plus longue ». */
-const CANDIDATE_LANGUAGES = [
-  'fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'ru', 'uk', 'tr', 'fa', 'ar',
-  'he', 'el', 'sv', 'da', 'nb', 'fi', 'cs', 'hu', 'ro', 'ja', 'zh', 'ko', 'hi', 'id', 'vi',
-];
-
-/** En dessous, l'article est une ébauche : on va chercher ailleurs. */
-const EMPTY_MAX_BYTES = 1_500;
+/** Toutes les langues des sitelinks sont mesurées : aucune liste fixe. */
 
 type Options = {
   limit: number;
@@ -168,16 +161,15 @@ interface EntityPayload {
   }>;
 }
 
-/** Un seul appel : sitelinks + claims (dont P17 pays). */
+/** Un seul appel : sitelinks complets + claims (dont P17 pays). */
 async function entityData(qid: string, rate: number): Promise<{ titles: Record<string, string>; country: string | null }> {
-  const filter = CANDIDATE_LANGUAGES.map((lang) => `${lang}wiki`).join('|');
-  const url = `${WIKIDATA_API}?action=wbgetentities&format=json&props=sitelinks|claims&sitefilter=${filter}&ids=${qid}`;
+  const url = `${WIKIDATA_API}?action=wbgetentities&format=json&props=sitelinks|claims&ids=${qid}`;
   const payload = (await fetchJson(url, rate)) as EntityPayload;
   const entity = payload.entities?.[qid];
   const titles: Record<string, string> = {};
-  for (const lang of CANDIDATE_LANGUAGES) {
-    const title = entity?.sitelinks?.[`${lang}wiki`]?.title;
-    if (typeof title === 'string' && title.length > 0) titles[lang] = title;
+  for (const [site, link] of Object.entries(entity?.sitelinks ?? {})) {
+    const code = site.replace(/wiki$/, '');
+    if (link.title && code.length > 0) titles[code] = link.title;
   }
   const country = claimIds(entity?.claims, 'P17')[0] ?? null;
   return { titles, country };
@@ -195,8 +187,7 @@ async function qidByName(name: string, rate: number): Promise<string | null> {
   for (const candidate of (payload.search ?? []).slice(0, 4)) {
     if (!candidate.id) continue;
     try {
-      const filter = CANDIDATE_LANGUAGES.map((lang) => `${lang}wiki`).join('|');
-      const entityUrl = `${WIKIDATA_API}?action=wbgetentities&format=json&props=sitelinks|claims&sitefilter=${filter}&ids=${candidate.id}`;
+      const entityUrl = `${WIKIDATA_API}?action=wbgetentities&format=json&props=sitelinks|claims&ids=${candidate.id}`;
       const entity = (await fetchJson(entityUrl, rate)) as EntityPayload;
       const links = entity.entities?.[candidate.id]?.sitelinks ?? {};
       if (Object.keys(links).length > 0) return candidate.id;
@@ -439,11 +430,39 @@ function writeJson(file: string, value: unknown): void {
   fs.writeFileSync(file, `${JSON.stringify(value)}\n`);
 }
 
-function isCorpusV3(file: string): boolean {
+/** Réécrit l'en-tête d'un article inchangé, sans réseau. */
+function reuseExisting(
+  file: string,
+  lang: string,
+  title: string,
+  candidates: number,
+): { sha: string; bytes: number } | null {
+  if (!fs.existsSync(file)) return null;
+  try {
+    const parsed = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString('utf8')) as {
+      status?: string;
+      source?: { lang?: string; title?: string; [key: string]: unknown };
+      [key: string]: unknown;
+    };
+    if (parsed.status !== 'ok') return null;
+    if (parsed.source?.lang !== lang || parsed.source.title !== title) return null;
+    const updated = {
+      ...parsed,
+      v: CORPUS_VERSION,
+      source: { ...parsed.source, candidates },
+    };
+    return saveGzip(file, updated);
+  } catch {
+    return null;
+  }
+}
+
+/** Un fichier appartient au corpus courant si sa version est la bonne. */
+function isCurrentCorpus(file: string): boolean {
   if (!fs.existsSync(file)) return false;
   try {
-    const parsed = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString('utf8')) as { status?: string; html?: string };
-    return parsed.status !== 'ok' || typeof parsed.html === 'string';
+    const parsed = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString('utf8')) as { v?: number };
+    return parsed.v === CORPUS_VERSION;
   } catch {
     return false;
   }
@@ -653,7 +672,7 @@ async function main(): Promise<void> {
   let pending = items.filter((item) => {
     if (options.force) return true;
     const file = path.join(item.kind === 'province' ? PROVINCE_DIR : ENTITY_DIR, `${item.slug}.json.gz`);
-    return !isCorpusV3(file);
+    return !isCurrentCorpus(file);
   });
   if (options.max > 0 && pending.length > options.max) pending = pending.slice(0, options.max);
 
@@ -698,8 +717,12 @@ async function main(): Promise<void> {
   writeJson(LINKS_CACHE, links);
   writeJson(COUNTRIES_CACHE, countries);
 
-  /* ---- Passe B : longueurs, par langue et par lots ---- */
-  for (const lang of CANDIDATE_LANGUAGES) {
+  /* ---- Passe B : longueurs, pour toutes les langues présentes ---- */
+  const everyLanguage = [...new Set(
+    pending.flatMap((item) => Object.keys(links[item.key]?.titles ?? {})),
+  )].sort();
+  process.stdout.write(`  langues à mesurer : ${String(everyLanguage.length)}\n`);
+  for (const lang of everyLanguage) {
     const bucket = (sizes[lang] ??= {});
     const titles = [...new Set(pending.map((item) => links[item.key]?.titles[lang]).filter((title): title is string => typeof title === 'string'))]
       .filter((title) => bucket[title] === undefined);
@@ -732,32 +755,54 @@ async function main(): Promise<void> {
         .map(([lang, title]) => ({ lang, title, bytes: sizes[lang]?.[title] ?? 0 }))
         .filter((candidate) => candidate.bytes > 0);
 
-      const local = available
+      // Règle unique : l'article le plus fourni gagne. La langue du pays n'est
+      // retenue que si elle est à égalité ; le français n'a aucun privilège —
+      // il n'arrive que par la traduction à l'écran.
+      const sorted = [...available].sort((a, b) => b.bytes - a.bytes);
+      const richest = sorted[0];
+      const localBest = available
         .filter((candidate) => localLanguages.includes(candidate.lang))
         .sort((a, b) => b.bytes - a.bytes)[0];
-      const longest = [...available].sort((a, b) => b.bytes - a.bytes)[0];
 
       let choice: 'local' | 'longest' | 'empty' = 'empty';
       let winner: { lang: string; title: string; bytes: number } | null = null;
-      if (local && local.bytes >= EMPTY_MAX_BYTES) {
-        choice = 'local';
-        winner = local;
-      } else if (longest && longest.bytes >= EMPTY_MAX_BYTES) {
-        choice = 'longest';
-        winner = longest;
+      if (richest && richest.bytes > 0) {
+        winner = localBest && localBest.bytes === richest.bytes ? localBest : richest;
+        choice = winner.lang && localLanguages.includes(winner.lang) ? 'local' : 'longest';
       }
 
       if (!winner) {
-        saveGzip(file, { status: 'empty', name: item.name, slug: item.slug, ...item.extra });
+        saveGzip(file, { v: CORPUS_VERSION, status: 'empty', name: item.name, slug: item.slug, ...item.extra });
         report.push({
           name: item.name,
           status: 'empty',
           qid: entry.qid,
-          reason: entry.qid === null ? 'aucun QID' : available.length === 0 ? 'aucun article dans les langues suivies' : 'tous sous le seuil',
+          reason: entry.qid === null ? 'aucun QID' : 'aucun article mesurable',
           localLanguages,
           candidates: available.length,
         });
         done += 1;
+        return;
+      }
+
+      // Même langue gagnante qu'avant : on réutilise l'article déjà extrait,
+      // sans retélécharger ni réassainir. Seule la version et le décompte des
+      // langues comparées changent.
+      const reused = reuseExisting(file, winner.lang, winner.title, available.length);
+      if (reused) {
+        files.push({ kind: item.kind, key: item.key, slug: item.slug, sha: reused.sha, bytes: reused.bytes });
+        report.push({
+          name: item.name,
+          lang: winner.lang,
+          choice,
+          bytes: reused.bytes,
+          reused: true,
+          localLanguages,
+        });
+        done += 1;
+        if (done % 25 === 0) {
+          process.stdout.write(`  ${String(done)}/${String(pending.length)} (réutilisés)\n`);
+        }
         return;
       }
 
@@ -771,6 +816,7 @@ async function main(): Promise<void> {
       const cleaned = sanitizeArticle(raw, winner.lang);
       const frTitle = entry.titles['fr'];
       const result = saveGzip(file, {
+        v: CORPUS_VERSION,
         status: 'ok',
         name: item.name,
         slug: item.slug,
@@ -783,6 +829,7 @@ async function main(): Promise<void> {
           bytes: winner.bytes,
           choice,
           localLanguages,
+          candidates: available.length,
         },
         stats: {
           chars: cleaned.chars,

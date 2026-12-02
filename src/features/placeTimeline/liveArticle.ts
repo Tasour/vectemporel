@@ -12,14 +12,8 @@
 
 const WIKIDATA = 'https://www.wikidata.org/w/api.php';
 
-/** En dessous, la version du pays est une ébauche : on compare les autres. */
-export const WEAK_ARTICLE_BYTES = 1_500;
-
 /** Mesures simultanées : au-delà, les wikis commencent à limiter. */
 const MEASURE_CONCURRENCY = 6;
-
-/** Ordre de départage à taille égale. */
-const TIE_BREAK = ['fr', 'en'];
 
 export interface LiveArticle {
   lang: string;
@@ -167,45 +161,31 @@ export async function fetchLiveArticle(name: string): Promise<LiveArticle | null
 
   const country = ids(data.claims, 'P17')[0];
   const locals = country ? await countryLanguages(country) : [];
-  const localLang = locals.find((code) => titles.has(code));
+  // Règle unique : l'article le plus fourni gagne, toutes langues mesurées.
+  // La langue du pays n'est retenue qu'à égalité de taille ; le français n'a
+  // aucun privilège, il n'arrive que par la traduction à l'écran.
+  const measured = await mapLimit([...titles.entries()], MEASURE_CONCURRENCY, async ([lang, title]) => ({
+    lang, title, bytes: await pageBytes(lang, title),
+  }));
+  const examined = measured.length;
+  const richest = measured
+    .filter((item) => item.bytes > 0)
+    .sort((a, b) => b.bytes - a.bytes)[0];
+  const localBest = measured
+    .filter((item) => item.bytes > 0 && locals.includes(item.lang))
+    .sort((a, b) => b.bytes - a.bytes)[0];
 
-  let chosen: { lang: string; title: string; bytes: number; choice: 'local' | 'longest' } | null = null;
+  const localWins = localBest?.bytes === richest?.bytes;
+  const pick: { lang: string; title: string; bytes: number } | null = localWins && localBest
+    ? localBest
+    : (richest ?? null);
 
-  // 1. La version du pays, si elle n'est pas une ébauche.
-  if (localLang) {
-    const title = titles.get(localLang) ?? '';
-    const bytes = title ? await pageBytes(localLang, title) : 0;
-    if (bytes >= WEAK_ARTICLE_BYTES) {
-      chosen = { lang: localLang, title, bytes, choice: 'local' };
-    }
-  }
-
-  // 2. Sinon, la plus fournie parmi toutes les langues disponibles.
-  let examined = 0;
-  if (!chosen) {
-    const candidates = [...titles.entries()];
-    const measured = await mapLimit(candidates, MEASURE_CONCURRENCY, async ([lang, title]) => ({
-      lang, title, bytes: await pageBytes(lang, title),
-    }));
-    examined = measured.length;
-    const rank = (lang: string): number => {
-      const localRank = locals.indexOf(lang);
-      if (localRank >= 0) return -1000 + localRank;
-      const tie = TIE_BREAK.indexOf(lang);
-      if (tie >= 0) return tie;
-      return 100;
-    };
-    const best = measured
-      .filter((item) => item.bytes > 0)
-      .sort((a, b) => (b.bytes - a.bytes) || (rank(a.lang) - rank(b.lang)))[0];
-    if (best) chosen = { ...best, choice: best.lang === localLang ? 'local' : 'longest' };
-  }
-
-  if (!chosen || chosen.bytes === 0) {
+  if (pick === null || pick.bytes === 0) {
     memory.set(name, null);
     return null;
   }
 
+  const chosen = { ...pick, choice: localWins ? ('local' as const) : ('longest' as const) };
   const parsed = await json<{ parse?: { text?: { '*': string } } }>(
     `https://${chosen.lang}.wikipedia.org/w/api.php?action=parse&format=json&origin=*&prop=text&redirects=1&page=${encodeURIComponent(chosen.title)}`,
   );
