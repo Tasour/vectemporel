@@ -114,6 +114,7 @@ export const ProvinceDrawerContent: React.FC<ProvinceDrawerContentProps> = ({
 }) => {
   const { t } = useTranslation();
   const [activeTab, setActiveTab] = useState<TabId>('ruler');
+  const [placeError, setPlaceError] = useState<string | null>(null);
   const entries = useCollectionsStore((state) => state.entries);
   const addCollection = useCollectionsStore((state) => state.add);
   const removeCollection = useCollectionsStore((state) => state.remove);
@@ -180,6 +181,27 @@ export const ProvinceDrawerContent: React.FC<ProvinceDrawerContentProps> = ({
 
   return (
     <div className={styles['container']} data-testid="province-drawer-content">
+      <button
+        type="button"
+        className={styles['localButton']}
+        data-testid="province-place-timeline"
+        onClick={() => {
+          setPlaceError(null);
+          // Import paresseux : le tiroir ne charge pas les packs tant qu'on ne
+          // demande pas la frise du lieu.
+          void import('@/features/placeTimeline/openPlaceTimeline')
+            .then(({ openPlaceTimeline }) => openPlaceTimeline({ province: provinceId }))
+            .then((opened) => {
+              if (!opened) setPlaceError('Frise indisponible pour ce point.');
+            })
+            .catch(() => setPlaceError('Frise indisponible pour ce point.'));
+        }}
+      >
+        ⌖ Frise du lieu — git log des civilisations
+      </button>
+      {placeError && (
+        <p className={styles['placeError']} role="status">{placeError}</p>
+      )}
       <div className={styles['entitySection']}>
         <button
           type="button"

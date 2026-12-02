@@ -1,0 +1,124 @@
+/**
+ * Ouvre la « frise du lieu » pour un point cliqué.
+ *
+ * Le payload est construit ici (l'app a déjà tout hors ligne : pack atlas +
+ * pack marqueurs + métadonnées), puis déposé dans `localStorage` — partagé
+ * entre onglets, contrairement à `sessionStorage` — et consommé par
+ * `public/lieu/index.html`.
+ */
+
+import { ensureAtlasPack } from '../atlasPack/atlasPack';
+import { ensureMarkersPack, getReadyMarkersPack } from '../atlasPack/markersPack';
+import { useMapStore } from '../../stores/mapStore';
+import { useTimelineStore } from '../../stores/timelineStore';
+import {
+  buildPlacePayload,
+  markerDistanceKm,
+  PLACE_END,
+  PLACE_MARKER_RADIUS_KM,
+  PLACE_START,
+  type NearbyMarker,
+  type PlacePayload,
+} from './placeModel';
+import { getPlaceClick } from './placeContext';
+
+const STORAGE_PREFIX = 'vectemporel.place.';
+const MAX_STORED_PAYLOADS = 3;
+
+function collectNearbyMarkers(lat: number, lon: number): NearbyMarker[] {
+  const pack = getReadyMarkersPack();
+  if (!pack) return [];
+  const found = new Map<string, NearbyMarker>();
+  for (let year = PLACE_START; year <= PLACE_END; year += 1) {
+    const markers = pack.getYear(year);
+    for (const marker of markers) {
+      if (marker._id === '' || found.has(marker._id)) continue;
+      const distanceKm = markerDistanceKm(lat, lon, marker);
+      if (distanceKm > PLACE_MARKER_RADIUS_KM) continue;
+      found.set(marker._id, { marker, distanceKm });
+    }
+  }
+  return Array.from(found.values()).sort((a, b) => a.distanceKm - b.distanceKm);
+}
+
+/** Ne garde que les derniers payloads : le stockage reste borné. */
+function pruneStoredPayloads(keepId: string): void {
+  try {
+    const keys: string[] = [];
+    for (let index = 0; index < localStorage.length; index += 1) {
+      const key = localStorage.key(index);
+      if (key?.startsWith(STORAGE_PREFIX) && key !== `${STORAGE_PREFIX}${keepId}`) keys.push(key);
+    }
+    keys.slice(0, Math.max(0, keys.length - MAX_STORED_PAYLOADS + 1)).forEach((key) => {
+      localStorage.removeItem(key);
+    });
+  } catch {
+    // Stockage indisponible : la page affichera son message d'absence de données.
+  }
+}
+
+function storePayload(payload: PlacePayload, id: string): boolean {
+  try {
+    localStorage.setItem(`${STORAGE_PREFIX}${id}`, JSON.stringify(payload));
+    pruneStoredPayloads(id);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export interface OpenPlaceTimelineOptions {
+  lat?: number;
+  lon?: number;
+  province?: string;
+  year?: number;
+}
+
+/**
+ * Construit et ouvre la page du lieu. Retourne false si la province est
+ * inconnue (rien à afficher).
+ */
+export async function openPlaceTimeline(options: OpenPlaceTimelineOptions = {}): Promise<boolean> {
+  const click = getPlaceClick();
+  const mapState = useMapStore.getState();
+  const viewport = mapState.viewport;
+
+  const lat = options.lat ?? click?.lat ?? viewport.latitude;
+  const lon = options.lon ?? click?.lon ?? viewport.longitude;
+  const province = options.province ?? click?.province ?? mapState.selectedProvince ?? '';
+  const year = options.year ?? click?.year ?? useTimelineStore.getState().selectedYear;
+
+  if (!province) return false;
+
+  const pack = await ensureAtlasPack();
+  let series = pack?.seriesForProvince(province) ?? [];
+  series = series.filter((point) => point.year >= PLACE_START && point.year <= PLACE_END);
+
+  // Repli sans pack : on n'a que l'année courante, la page restera très pauvre
+  // mais ne casse pas.
+  if (series.length === 0) {
+    const data = mapState.currentAreaData?.[province];
+    if (data) series = [{ year, data }];
+  }
+
+  if (!getReadyMarkersPack()) await ensureMarkersPack();
+  const markers = collectNearbyMarkers(lat, lon);
+
+  const payload = buildPlacePayload({
+    lat,
+    lon,
+    province,
+    year,
+    series,
+    metadata: mapState.metadata,
+    markers,
+    markerRadiusKm: PLACE_MARKER_RADIUS_KM,
+  });
+
+  const id = `${Date.now().toString(36)}${String(Math.round(lat * 1000))}${String(Math.round(lon * 1000))}`;
+  if (!storePayload(payload, id)) return false;
+
+  const url = new URL(`lieu/index.html#p=${id}`, document.baseURI).toString();
+  window.open(url, '_blank');
+  return true;
+}

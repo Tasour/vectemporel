@@ -29,6 +29,7 @@ import { updateURLState } from '../../../utils/urlStateUtils';
 import type { Marker } from '../../../api/types';
 import { ProvinceTooltip } from '../ProvinceTooltip/ProvinceTooltip';
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
+import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
 import styles from './MapView.module.css';
 import {
   type MapExpression,
@@ -1265,6 +1266,13 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
                          (feature.id !== undefined ? String(feature.id) : undefined);
       
       if (provinceId) {
+        // Point exact cliqué : la frise du lieu en a besoin.
+        rememberPlaceClick({
+          lat: event.lngLat.lat,
+          lon: event.lngLat.lng,
+          province: provinceId,
+          year: useTimelineStore.getState().selectedYear,
+        });
         // Update selected province in store
         selectProvince(provinceId);
         

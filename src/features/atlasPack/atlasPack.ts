@@ -11,6 +11,12 @@ import { ATLAS_PACK_VERSION } from './packVersion';
 export type AtlasProvinceData = [string, string, string, string | null, number];
 export type AtlasAreaData = Record<string, AtlasProvinceData>;
 
+/** Un point d'une série annuelle : `null` quand la province n'existe pas cette année. */
+export interface AtlasSeriesPoint {
+  year: number;
+  data: AtlasProvinceData | null;
+}
+
 interface Keyframe {
   year: number;
   offset: number;
@@ -227,6 +233,129 @@ class AtlasPack {
     this.lastYear = clamped;
     this.lastData = data;
     return data;
+  }
+
+  /**
+   * Série annuelle d'une seule province, en un seul parcours du flux binaire.
+   *
+   * `getYear` reconstruit les 2 429 provinces d'une année ; l'appeler 4 001 fois
+   * coûterait ~10 M d'écritures. Ici on suit uniquement la province demandée :
+   * le coût est proportionnel à la taille du flux, pas au produit.
+   */
+  seriesForProvince(name: string): AtlasSeriesPoint[] {
+    const province = this.index.provinceNames.indexOf(name);
+    if (province < 0) return [];
+    const { stream: view, keyframes } = this.index;
+    const rulers = this.index.dictionaries[0] ?? [];
+    const cultures = this.index.dictionaries[1] ?? [];
+    const religions = this.index.dictionaries[2] ?? [];
+    const capitals = this.index.dictionaries[3] ?? [];
+    const out: AtlasSeriesPoint[] = [];
+    let ruler = 0;
+    let culture = 0;
+    let religion = 0;
+    let capital = 0;
+    let population = 0;
+    let present = 0;
+
+    const push = (year: number): void => {
+      out.push({
+        year,
+        data: present
+          ? [
+            rulers[ruler] ?? '',
+            cultures[culture] ?? '',
+            religions[religion] ?? '',
+            capitals[capital] ?? '',
+            population,
+          ]
+          : null,
+      });
+    };
+
+    keyframes.forEach((frame, frameIndex) => {
+      const nextFrame = keyframes[frameIndex + 1];
+      const stopYear = nextFrame ? nextFrame.year : this.index.yearMax + 1;
+      let offset = frame.offset;
+      if (view.getUint8(offset) !== TAG_KEYFRAME) throw new Error('Keyframe atlas absent');
+      offset += 1;
+      const frameYear = view.getInt16(offset, true);
+      offset += 2;
+      const recordCount = view.getUint16(offset, true);
+      offset += 2;
+      if (frameYear !== frame.year) throw new Error('Keyframe atlas désaligné');
+
+      ruler = 0;
+      culture = 0;
+      religion = 0;
+      capital = 0;
+      population = 0;
+      present = 0;
+      for (let index = 0; index < recordCount; index += 1) {
+        const provinceIndex = view.getUint16(offset, true);
+        if (provinceIndex === province) {
+          ruler = view.getUint16(offset + 2, true);
+          culture = view.getUint16(offset + 4, true);
+          religion = view.getUint16(offset + 6, true);
+          capital = view.getUint16(offset + 8, true);
+          population = view.getUint32(offset + 10, true);
+          present = 1;
+        }
+        offset += 14;
+      }
+
+      let year = frameYear;
+      push(year);
+
+      while (year + 1 < stopYear) {
+        if (offset + 1 >= view.byteLength) break;
+        if (view.getUint8(offset) !== TAG_DELTA) break;
+        let cursor = offset + 1;
+        const deltaYear = view.getInt16(cursor, true);
+        cursor += 2;
+        const changeCount = view.getUint16(cursor, true);
+        cursor += 2;
+        for (let index = 0; index < changeCount; index += 1) {
+          const provinceIndex = view.getUint16(cursor, true);
+          const mask = view.getUint8(cursor + 2);
+          cursor += 3;
+          const target = provinceIndex === province;
+          if (mask & DELETED) {
+            if (target) present = 0;
+            continue;
+          }
+          if (target) present = 1;
+          if (mask & 1) {
+            if (target) ruler = view.getUint16(cursor, true);
+            cursor += 2;
+          }
+          if (mask & 2) {
+            if (target) culture = view.getUint16(cursor, true);
+            cursor += 2;
+          }
+          if (mask & 4) {
+            if (target) religion = view.getUint16(cursor, true);
+            cursor += 2;
+          }
+          if (mask & 8) {
+            if (target) capital = view.getUint16(cursor, true);
+            cursor += 2;
+          }
+          if (mask & 16) {
+            if (target) population = view.getUint32(cursor, true);
+            cursor += 4;
+          }
+        }
+        for (let y = year + 1; y < deltaYear; y += 1) push(y);
+        year = deltaYear;
+        push(year);
+        offset = cursor;
+        if (deltaYear >= stopYear - 1) break;
+      }
+      for (let y = year + 1; y < stopYear; y += 1) push(y);
+    });
+
+    return out;
   }
 }
 
