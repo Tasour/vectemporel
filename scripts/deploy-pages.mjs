@@ -14,6 +14,7 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -79,6 +80,27 @@ function syncTree(source, target, keepTopLevel = []) {
   return removed;
 }
 
+/**
+ * Compresse les réponses JSON du miroir : le service worker essaie les `.gz`
+ * en premier et les décompresse. Un seul exemplaire est publié (le `.gz`),
+ * ce qui allège le site et le transfert.
+ */
+function compressMirror(dir) {
+  const files = walk(dir).filter((file) => file.endsWith('.json') && !file.endsWith('MANIFEST.json'));
+  let saved = 0;
+  for (const file of files) {
+    const raw = fs.readFileSync(file);
+    const gzPath = `${file}.gz`;
+    if (!fs.existsSync(gzPath) || fs.statSync(gzPath).mtimeMs < fs.statSync(file).mtimeMs) {
+      const packed = zlib.gzipSync(raw, { level: 9 });
+      fs.writeFileSync(gzPath, packed);
+      saved += raw.length - packed.length;
+    }
+    fs.unlinkSync(file);
+  }
+  process.stdout.write(`  ${String(files.length)} fichiers compressés, ${(saved / 1048576).toFixed(1)} Mo économisés\n`);
+}
+
 function check(label, condition, detail) {
   if (condition) {
     process.stdout.write(`  ✓ ${label}${detail ? ` — ${detail}` : ''}\n`);
@@ -113,6 +135,8 @@ function main() {
   process.stdout.write(`  build copié, ${String(removed)} fichiers obsolètes retirés\n`);
   if (fs.existsSync(API)) {
     syncTree(API, path.join(WORKTREE, 'api'));
+    process.stdout.write('— compression du miroir\n');
+    compressMirror(path.join(WORKTREE, 'api/v1/raw'));
   }
 
   process.stdout.write('— contrôles\n');

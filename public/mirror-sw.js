@@ -124,7 +124,15 @@ self.addEventListener('fetch', (event) => {
   if (name.startsWith('markers')) {
     const base = name.split('?')[0];
     const year = new URLSearchParams(url.search).get('year');
-    if (year) candidates.push(`raw/${base}_year_${year}`, `raw/${base}_year_${year}.json`);
+    // Les fichiers de l'année peuvent être servis compressés.
+    if (year) {
+      candidates.push(
+        `raw/${base}_year_${year}.json.gz`,
+        `raw/${base}_year_${year}.gz`,
+        `raw/${base}_year_${year}.json`,
+        `raw/${base}_year_${year}`,
+      );
+    }
   }
   event.respondWith((async () => {
     // Le miroir est aussi une mémoire : une réponse déjà servie reste
