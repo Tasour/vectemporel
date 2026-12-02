@@ -1,3 +1,5 @@
+/* eslint-disable @typescript-eslint/require-await -- les espions de cache
+   renvoient volontairement des promesses immédiates. */
 import { describe, expect, it, vi, beforeEach } from 'vitest';
 import { render, screen, waitFor, fireEvent } from '@testing-library/react';
 

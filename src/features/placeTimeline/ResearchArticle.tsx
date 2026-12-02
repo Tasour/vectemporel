@@ -11,6 +11,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import styles from './ResearchArticle.module.css';
 import { hardenLinks, sanitizeHtml } from './sanitizeHtml';
 import { useArticleTranslation } from './useArticleTranslation';
+import { cacheArticleImages } from './offlineImages';
 import { getCorpusVersion } from './researchPack';
 import type { FrenchAlternative, ResearchBlock, ResearchEvent, ResearchSection, ResearchSource, ResearchStats } from './researchPack';
 
@@ -212,6 +213,21 @@ function ArticleBody({
   useEffect(() => {
     hardenLinks(ref.current);
     setContainer(ref.current);
+    // Les images suivent le texte hors ligne : collecte au repos, après
+    // l'affichage, pour ne pas retarder la lecture.
+    const node = ref.current;
+    if (!node) return;
+    const urls = [...node.querySelectorAll('img')]
+      .map((image) => image.getAttribute('src') ?? '')
+      .filter((src) => src.startsWith('https://'));
+    if (urls.length === 0) return;
+    const idle = typeof requestIdleCallback === 'function'
+      ? requestIdleCallback
+      : (callback: () => void) => setTimeout(callback, 800);
+    const handle = idle(() => { void cacheArticleImages(urls); });
+    return () => {
+      if (typeof cancelIdleCallback === 'function' && typeof handle === 'number') cancelIdleCallback(handle);
+    };
   }, [safe]);
 
   const translation = useArticleTranslation({

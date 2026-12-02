@@ -5,6 +5,8 @@ const CACHE_NAME = `vectemporel-api-${BUILD_VERSION}`;
 const CACHE_PREFIX = 'vectemporel-api-';
 const SHELL_CACHE = `vectemporel-shell-${BUILD_VERSION}`;
 const SHELL_PREFIX = 'vectemporel-shell-';
+// Images d'articles : cache séparé, non versionné (les URL sont stables).
+const IMAGE_CACHE = 'vectemporel-images-v1';
 const MAX_DECOMPRESSED_CACHE = 12;
 const decompressedCache = new Map();
 
@@ -47,6 +49,22 @@ function decompress(buffer) {
 
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
+
+  // Images Wikimedia : servies depuis le cache local, pour la lecture hors
+  // ligne des articles déjà consultés.
+  if (url.hostname.endsWith('wikimedia.org') && event.request.destination === 'image') {
+    event.respondWith((async () => {
+      const cache = await caches.open(IMAGE_CACHE);
+      const hit = await cache.match(event.request.url);
+      if (hit) return hit;
+      try {
+        return await fetch(event.request);
+      } catch {
+        return Response.error();
+      }
+    })());
+    return;
+  }
 
   // Coquille : navigation et fichiers versionnés, servis depuis le cache
   // quand le réseau manque. Les articles restent lisibles hors ligne.

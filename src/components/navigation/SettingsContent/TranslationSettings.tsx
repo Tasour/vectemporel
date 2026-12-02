@@ -6,6 +6,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import styles from './TranslationSettings.module.css';
 import { cacheStats, clearCache, DEFAULT_CAP_BYTES, type CacheStats } from '../../../features/placeTimeline/translationCache';
+import { clearImageCache, imageCacheStats, type ImageCacheStats } from '../../../features/placeTimeline/offlineImages';
 
 /** `navigator.storage.persisted()` n'existe pas partout. */
 async function persistedOrFalse(): Promise<boolean> {
@@ -28,11 +29,13 @@ function formatBytes(bytes: number): string {
 
 export function TranslationSettings(): React.JSX.Element {
   const [stats, setStats] = useState<CacheStats | null>(null);
+  const [images, setImages] = useState<ImageCacheStats | null>(null);
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const [busy, setBusy] = useState(false);
 
   const refresh = useCallback(async () => {
     setStats(await cacheStats());
+    setImages(await imageCacheStats());
     setPersisted(await persistedOrFalse());
   }, []);
 
@@ -41,6 +44,8 @@ export function TranslationSettings(): React.JSX.Element {
     void (async () => {
       const next = await cacheStats();
       if (guard.alive) setStats(next);
+      const pics = await imageCacheStats();
+      if (guard.alive) setImages(pics);
       const granted = await persistedOrFalse();
       if (guard.alive) setPersisted(granted);
     })();
@@ -54,6 +59,7 @@ export function TranslationSettings(): React.JSX.Element {
   const wipe = useCallback(async () => {
     setBusy(true);
     await clearCache();
+    await clearImageCache();
     await refresh();
     setBusy(false);
   }, [refresh]);
@@ -67,6 +73,12 @@ export function TranslationSettings(): React.JSX.Element {
           ? `${String(stats.complete)} article${stats.complete > 1 ? 's' : ''} en français · ${formatBytes(stats.bytes)} sur ${formatBytes(DEFAULT_CAP_BYTES)}`
           : 'Calcul du cache…'}
       </p>
+
+      {images && images.images > 0 && (
+        <p className={styles['stat']} data-testid="translation-images">
+          {`${String(images.images)} images d’articles · ${formatBytes(images.bytes)}`}
+        </p>
+      )}
 
       <p className={styles['hint']}>
         Les articles traduits à l’écran sont enregistrés sur cet appareil : ils se
