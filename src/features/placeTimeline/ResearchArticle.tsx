@@ -7,14 +7,18 @@
  * ouvrent un nouvel onglet et les images viennent du CDN Wikimedia.
  */
 
+import { useEffect, useRef } from 'react';
 import styles from './ResearchArticle.module.css';
-import type { FrenchAlternative, ResearchBlock, ResearchEvent, ResearchSection, ResearchSource } from './researchPack';
+import { hardenLinks, sanitizeHtml } from './sanitizeHtml';
+import type { FrenchAlternative, ResearchBlock, ResearchEvent, ResearchSection, ResearchSource, ResearchStats } from './researchPack';
 
 export interface ResearchArticleProps {
   title: string;
   intro?: string;
   sections?: ResearchSection[];
   blocks?: ResearchBlock[];
+  /** Corps d'article assaini (corpus v3). */
+  html?: string;
   events?: ResearchEvent[];
   wiki?: { url: string; license: string; title: string };
   source?: ResearchSource;
@@ -22,7 +26,7 @@ export interface ResearchArticleProps {
   truncated?: boolean;
   approximate?: boolean;
   frenchAlternative?: FrenchAlternative;
-  stats?: { sections: number; events: number };
+  stats?: ResearchStats;
   /** Date de génération du corpus, pour que la fraîcheur soit visible. */
   corpusDate?: string;
 }
@@ -32,6 +36,7 @@ export function ResearchArticle({
   intro,
   sections,
   blocks,
+  html,
   events,
   wiki,
   source,
@@ -42,10 +47,14 @@ export function ResearchArticle({
   stats,
   corpusDate,
 }: ResearchArticleProps): React.JSX.Element {
-  const sectionCount = stats?.sections ?? (blocks
-    ? blocks.filter((block) => block.t === 'h2').length
-    : sections?.length ?? 0);
-  const eventCount = stats?.events ?? events?.length ?? 0;
+  // `stats` décrit le poids du contenu source ; affiché en pied d'article.
+  const meta = stats ? `${String(stats.chars)} caractères · ${String(stats.images)} images · ${String(stats.tables)} tableaux` : null;
+  const sectionCount = html
+    ? undefined
+    : blocks
+      ? blocks.filter((block) => block.t === 'h2').length
+      : sections?.length ?? 0;
+  const eventCount = events?.length ?? 0;
   const sourceLang = source?.lang ?? (translated ? '??' : 'fr');
 
   return (
@@ -53,7 +62,7 @@ export function ResearchArticle({
       <header className={styles['head']}>
         <h2>{title}</h2>
         <p className={styles['stats']}>
-          {sectionCount} section{sectionCount > 1 ? 's' : ''}
+          {sectionCount !== undefined ? `${String(sectionCount)} section${sectionCount > 1 ? 's' : ''}` : ''}
           {eventCount > 0 ? ` · ${String(eventCount)} repère${eventCount > 1 ? 's' : ''} daté${eventCount > 1 ? 's' : ''}` : ''}
           {translated ? ` · traduit de l’article en ${LANG_NAMES[sourceLang] ?? sourceLang}` : ''}
           {approximate ? ' · rapprochement Wikidata approximatif' : ''}
@@ -75,6 +84,8 @@ export function ResearchArticle({
       {intro?.split('\n\n').map((paragraph, index) => (
         <p key={`intro-${String(index)}`} className={styles['para']}>{paragraph}</p>
       ))}
+
+      {html && <ArticleBody html={html} />}
 
       {blocks?.map((block, index) => renderBlock(block, index))}
 
@@ -101,6 +112,8 @@ export function ResearchArticle({
           </ul>
         </section>
       )}
+
+      {meta && <p className={styles['sourceStats']}>{meta}</p>}
 
       <footer className={styles['credit']}>
         <span>Texte extrait de Wikipédia</span>
@@ -167,6 +180,22 @@ function renderBlock(block: ResearchBlock, index: number): React.JSX.Element {
       </a>
       {block.caption && <figcaption>{block.caption}</figcaption>}
     </figure>
+  );
+}
+
+/** Corps d'article : HTML assaini, liens et images durcis après montage. */
+function ArticleBody({ html }: { html: string }): React.JSX.Element {
+  const ref = useRef<HTMLDivElement>(null);
+  const safe = sanitizeHtml(html);
+  useEffect(() => { hardenLinks(ref.current); }, [safe]);
+  return (
+    <div
+      ref={ref}
+      className={styles['body']}
+      data-testid="research-body"
+      // Contenu assaini deux fois : au build, puis ici avec une liste blanche.
+      dangerouslySetInnerHTML={{ __html: safe }}
+    />
   );
 }
 

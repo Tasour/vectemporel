@@ -166,3 +166,116 @@
   background: rgba(127, 184, 255, 0.08);
   font-size: 13px;
 }
+
+.body {
+  max-width: 78ch;
+}
+
+.body h2 {
+  margin: 28px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 18px;
+  color: #9fd0ff;
+}
+
+.body h3 {
+  margin: 22px 0 8px;
+  font-size: 15.5px;
+  color: #c7e2ff;
+}
+
+.body h4 {
+  margin: 18px 0 6px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.8;
+}
+
+.body p,
+.body li {
+  margin: 0 0 11px;
+  line-height: 1.62;
+}
+
+.body ul,
+.body ol {
+  padding-left: 22px;
+  margin: 0 0 14px;
+}
+
+.body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.body figure {
+  margin: 16px 0;
+}
+
+.body figcaption,
+.body [data-kind='caption'] {
+  margin-top: 6px;
+  font-size: 12px;
+  opacity: 0.68;
+  line-height: 1.45;
+}
+
+.body table {
+  width: 100%;
+  margin: 16px 0;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.body th,
+.body td {
+  padding: 6px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  text-align: left;
+  vertical-align: top;
+}
+
+.body th {
+  background: rgba(255, 255, 255, 0.05);
+  font-weight: 600;
+}
+
+.body [data-kind='infobox'] {
+  float: right;
+  width: min(340px, 42%);
+  margin: 0 0 16px 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 1000px) {
+  .body [data-kind='infobox'] {
+    float: none;
+    width: 100%;
+    margin: 0 0 18px;
+  }
+}
+
+.body blockquote {
+  margin: 14px 0;
+  padding: 8px 14px;
+  border-left: 3px solid rgba(127, 184, 255, 0.5);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.sourceStats {
+  margin: 26px 0 0;
+  font-size: 11.5px;
+  opacity: 0.5;
+}
+
+@media (max-width: 900px) {
+  .body table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

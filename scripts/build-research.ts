@@ -132,11 +132,17 @@ async function fetchJson(url: string, rate: number, attempt = 0): Promise<unknow
 /* Wikidata : pays, langues officielles, sitelinks                     */
 /* ------------------------------------------------------------------ */
 
-type Claims = Record<string, { mainsnak?: { datavalue?: { value?: { id?: string } | string } }[] }>;
+interface ClaimStatement {
+  mainsnak?: { datavalue?: { value?: { id?: string } | string } };
+}
+
+type Claims = Record<string, ClaimStatement[]>;
 
 function claimIds(claims: Claims | undefined, property: string): string[] {
   const out: string[] = [];
-  for (const claim of claims?.[property] ?? []) {
+  const statements = claims?.[property];
+  if (!statements) return out;
+  for (const claim of statements) {
     const value = claim.mainsnak?.datavalue?.value;
     if (value && typeof value === 'object' && typeof value.id === 'string') out.push(value.id);
   }
@@ -146,7 +152,9 @@ function claimIds(claims: Claims | undefined, property: string): string[] {
 /** Valeurs littérales (P424 code de langue) : la valeur est une chaîne. */
 function claimStrings(claims: Claims | undefined, property: string): string[] {
   const out: string[] = [];
-  for (const claim of claims?.[property] ?? []) {
+  const statements = claims?.[property];
+  if (!statements) return out;
+  for (const claim of statements) {
     const value = claim.mainsnak?.datavalue?.value;
     if (typeof value === 'string') out.push(value);
   }
@@ -269,7 +277,7 @@ async function lengths(lang: string, titles: string[], rate: number): Promise<Ma
 /** Habillage : ce qui n'est pas l'article. Liste validée par mesure. */
 const DROP_SELECTORS = [
   'style', 'script', 'noscript', 'link', 'meta',
-  '.mw-editsection', '.mw-jump-link', '.mw-indicators', '.mw-headline-number', '.mw-empty-elt',
+  '.mw-editsection', '[class*="mw-editsection"]', '.mw-jump-link', '.mw-indicators', '.mw-headline-number', '.mw-empty-elt',
   '.navbox', '.navbox-styles', '.vertical-navbox', '.navbox-inner', '.navbox-list',
   '.reflist', 'ol.references', '.mw-references-wrap', 'sup.reference', '.mw-cite-backlink',
   '.printfooter', '.catlinks', '#toc', '.toc', '.mw-table-of-contents',
@@ -371,6 +379,14 @@ export function sanitizeArticle(rawHtml: string, lang: string): SanitizedArticle
   };
 
   walk(root);
+
+  // Barre « modifier - modifier le code - voir Wikidata » : ce n'est pas du contenu.
+  for (const paragraph of Array.from(root.querySelectorAll('p'))) {
+    const text = (paragraph.textContent ?? '').trim();
+    if (text.length < 220 && /^modifier\b/i.test(text) && /modifier le code|voir Wikidata/i.test(text)) {
+      paragraph.remove();
+    }
+  }
 
   // Éléments devenus vides après nettoyage.
   for (const node of Array.from(root.querySelectorAll('p, div, span, li, section'))) {

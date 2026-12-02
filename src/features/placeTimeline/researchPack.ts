@@ -25,6 +25,16 @@ export interface ResearchSource {
   title: string;
   url: string;
   bytes?: number;
+  /** Pourquoi cette langue : langue locale, page la plus longue, ou vide. */
+  choice?: 'local' | 'longest' | 'empty';
+  localLanguages?: string[];
+}
+
+export interface ResearchStats {
+  chars: number;
+  images: number;
+  tables: number;
+  links: number;
 }
 
 /** Article français du même sujet, quand il existe mais qu'il est plus court. */
@@ -57,6 +67,9 @@ export interface ProvinceResearch {
   qid?: string | null;
   intro?: string;
   sections?: ResearchSection[];
+  /** Corpus v3 : corps d'article assaini, prêt à rendre. */
+  html?: string;
+  stats?: ResearchStats;
   /** Corpus v2 : blocs structurés (texte, liens, images). */
   blocks?: ResearchBlock[];
   source?: ResearchSource;
@@ -79,6 +92,8 @@ export interface EntityResearch {
   intro?: string;
   sections?: ResearchSection[];
   blocks?: ResearchBlock[];
+  html?: string;
+  stats?: ResearchStats;
   source?: ResearchSource;
   translated?: boolean;
   translation?: { engine: string; via: string; quality: string };
@@ -97,7 +112,7 @@ export interface ResearchManifest {
 }
 
 /** Le nom porte la version du corpus : un nouveau corpus invalide l'ancien. */
-const CACHE_NAME = 'vectemporel-research-v2';
+const CACHE_NAME = 'vectemporel-research-v3';
 const memory = new Map<string, unknown>();
 let manifestPromise: Promise<ResearchManifest | null> | null = null;
 
