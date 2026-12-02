@@ -24,6 +24,8 @@ import { getPlaceClick } from './placeContext';
 
 const STORAGE_PREFIX = 'vectemporel.place.';
 const MAX_STORED_PAYLOADS = 3;
+/** Un lieu n'a pas 5 000 jalons : on garde les plus proches. */
+const MAX_NEARBY_MARKERS = 40;
 
 function collectNearbyMarkers(lat: number, lon: number): NearbyMarker[] {
   const pack = getReadyMarkersPack();
@@ -34,11 +36,15 @@ function collectNearbyMarkers(lat: number, lon: number): NearbyMarker[] {
     for (const marker of markers) {
       if (marker._id === '' || found.has(marker._id)) continue;
       const distanceKm = markerDistanceKm(lat, lon, marker);
-      if (distanceKm > PLACE_MARKER_RADIUS_KM) continue;
+      // Coordonnées absentes → NaN : la comparaison serait fausse et le
+      // marqueur passerait le filtre. On l'écarte explicitement.
+      if (!Number.isFinite(distanceKm) || distanceKm > PLACE_MARKER_RADIUS_KM) continue;
       found.set(marker._id, { marker, distanceKm });
     }
   }
-  return Array.from(found.values()).sort((a, b) => a.distanceKm - b.distanceKm);
+  return Array.from(found.values())
+    .sort((a, b) => a.distanceKm - b.distanceKm)
+    .slice(0, MAX_NEARBY_MARKERS);
 }
 
 /** Ne garde que les derniers payloads : le stockage reste borné. */

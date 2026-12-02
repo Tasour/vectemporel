@@ -146,6 +146,15 @@ describe('placeModel — jalons et dépendances', () => {
     expect(segment?.end).toBeGreaterThan(-120);
   });
 
+  it('plafonne le nombre de jalons', () => {
+    const many: NearbyMarker[] = Array.from({ length: 80 }, (_, index) => ({
+      marker: { ...marker, _id: `m${String(index)}`, year: -120 },
+      distanceKm: index,
+    }));
+    const payload = build({ markers: many });
+    expect(payload.miles.length).toBe(40);
+  });
+
   it('ignore un marqueur qui tombe dans un trou de données', () => {
     // L'année 0 est sans souverain dans la série : aucun segment à rattacher.
     const payload = build({ markers: [{ marker: { ...marker, year: 0 }, distanceKm: 2 }] });

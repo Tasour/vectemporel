@@ -21,6 +21,9 @@ export const PLACE_END = 2000;
  */
 export const MAX_LANE_SEGMENTS = 120;
 
+/** Plafond de jalons affichés : au-delà, la colonne devient illisible. */
+export const MAX_MILESTONES = 40;
+
 export type LaneId = 'sov' | 'lng' | 'cul' | 'rel' | 'foi';
 export type Provenance = 'data' | 'derived' | 'heuristic' | 'absent' | 'unstable';
 export type EventLevel = 'major' | 'minor' | 'patch';
@@ -430,6 +433,7 @@ export function buildPlacePayload(input: PlaceModelInput): PlacePayload {
     });
   }
   miles.sort((a, b) => a.t - b.t);
+  if (miles.length > MAX_MILESTONES) miles.length = MAX_MILESTONES;
 
   const yearIndex = series.findIndex((point) => point.year === input.year);
   const current = yearIndex >= 0 ? series[yearIndex]?.data ?? null : null;
