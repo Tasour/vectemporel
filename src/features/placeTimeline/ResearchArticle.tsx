@@ -17,6 +17,8 @@ import type { FrenchAlternative, ResearchBlock, ResearchEvent, ResearchSection, 
 
 export interface ResearchArticleProps {
   title: string;
+  /** Titre dans la langue de l'article source, affiché en petit. */
+  titleAlt?: string;
   /** Identifiant de cache (slug du fichier corpus). */
   slug?: string;
   /** Langue de l'article source : la traduction ne s'applique pas au français. */
@@ -40,6 +42,7 @@ export interface ResearchArticleProps {
 
 export function ResearchArticle({
   title,
+  titleAlt,
   slug,
   sourceLang,
   intro,
@@ -69,11 +72,30 @@ export function ResearchArticle({
   return (
     <article className={styles['article']} data-testid="research-article">
       <header className={styles['head']}>
-        <h2>{title}</h2>
+        <h2>
+          {title}
+          {titleAlt && titleAlt !== title && (
+            <span className={styles['titleAlt']} lang={langName}>
+              {titleAlt}
+            </span>
+          )}
+        </h2>
+        {source?.url && (
+          <p className={styles['provenance']} data-testid="research-provenance">
+            {source.choice === 'longest' && source.candidates
+              ? `Version la plus complète parmi ${String(source.candidates)} langues · article en ${LANG_NAMES[langName] ?? langName}`
+              : `Article en ${LANG_NAMES[langName] ?? langName}`}
+            {langName !== 'fr' ? ' · traduit à l’écran' : ''}
+            {' · '}
+            <a href={source.url} target="_blank" rel="noopener noreferrer">
+              lire l’original
+            </a>
+          </p>
+        )}
         <p className={styles['stats']}>
           {sectionCount !== undefined ? `${String(sectionCount)} section${sectionCount > 1 ? 's' : ''}` : ''}
           {eventCount > 0 ? ` · ${String(eventCount)} repère${eventCount > 1 ? 's' : ''} daté${eventCount > 1 ? 's' : ''}` : ''}
-          {translated ? ` · traduit de l’article en ${LANG_NAMES[langName] ?? langName}` : ''}
+          {translated && !source?.url ? ` · traduit de l’article en ${LANG_NAMES[langName] ?? langName}` : ''}
           {approximate ? ' · rapprochement Wikidata approximatif' : ''}
           {truncated ? ' · extrait tronqué' : ''}
         </p>

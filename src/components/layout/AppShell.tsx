@@ -20,7 +20,7 @@ import { useTimelineStore } from '../../stores/timelineStore';
 import { useMapStore } from '../../stores/mapStore';
 import { clearURLParams } from '../../utils/urlStateUtils';
 import { PlaceReader } from '../../features/placeTimeline/PlaceReader';
-import { readTargetFromUrl } from '../../features/placeTimeline/placeReaderStore';
+import { readTargetFromUrl, usePlaceReaderStore } from '../../features/placeTimeline/placeReaderStore';
 import { openEntityReader, openProvinceReader } from '../../features/placeTimeline/openReaders';
 import styles from './AppShell.module.css';
 
@@ -57,6 +57,14 @@ const DeepLinkReader: React.FC = () => {
       });
     }
   }, []);
+
+  // Retour matériel : on referme le lecteur au lieu de quitter l'application.
+  useEffect(() => {
+    const onPop = (): void => { usePlaceReaderStore.getState().syncFromUrl(); };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
   return null;
 };
 

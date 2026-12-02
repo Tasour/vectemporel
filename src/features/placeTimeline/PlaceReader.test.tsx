@@ -22,6 +22,12 @@ vi.mock('./researchPack', () => ({
   loadResearchManifest: (...args: unknown[]) => loadResearchManifest(...args),
 }));
 
+vi.mock('./liveArticle', () => ({
+  // Le repli « article récupéré à la volée » a son propre test ; ici on vérifie
+  // le dernier recours (cadre Wikipédia).
+  fetchLiveArticle: () => Promise.resolve(null),
+}));
+
 vi.mock('./wikiTarget', () => ({
   resolveEntityTarget: (...args: unknown[]) => resolveEntityTarget(...args),
   resolveProvinceTitle: (...args: unknown[]) => resolveProvinceTitle(...args),

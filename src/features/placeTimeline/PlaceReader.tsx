@@ -17,6 +17,7 @@ import { buildPlacePayloadFor } from './openPlaceTimeline';
 import { useTimelineStore } from '../../stores/timelineStore';
 import type { PlacePayload } from './placeModel';
 import { getEntityResearch, getProvinceResearch, loadResearchManifest } from './researchPack';
+import { fetchLiveArticle, type LiveArticle } from './liveArticle';
 import { ResearchArticle, type ResearchArticleProps } from './ResearchArticle';
 import { articleFromEntity, articleFromProvince } from './researchArticleModel';
 import { resolveEntityTarget, resolveProvinceTitle, type WikiTarget } from './wikiTarget';
@@ -120,7 +121,12 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
 
   const showTabs = target.kind === 'province';
   const heading = tab === 'wiki' && entityView ? entityView.name : target.name;
-  const openOriginal = target.wiki?.url;
+  const [sourceUrl, setSourceUrl] = useState<string | null>(null);
+  const [sourceLang, setSourceLang] = useState<string | null>(null);
+  const openOriginal = sourceUrl ?? target.wiki?.url;
+  const originalLabel = sourceLang && sourceLang !== 'fr'
+    ? `Ouvrir l’original (${LANG_LABEL[sourceLang] ?? sourceLang}) ↗`
+    : 'Ouvrir l’original ↗';
 
   return createPortal(
     <div className={styles['backdrop']} data-testid="place-reader">
@@ -154,7 +160,7 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
               rel="noopener noreferrer"
               data-testid="place-reader-original"
             >
-              Ouvrir l’original ↗
+              {originalLabel}
             </a>
           )}
         </header>
@@ -188,6 +194,7 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
           ? <ReaderBody key={`frise:${target.name}`} target={target} />
           : (
             <WikiPanel
+              onSource={(info) => { setSourceUrl(info.url); setSourceLang(info.lang); }}
               key={entityView
                 ? `entity:${entityView.dimension}:${entityView.id}`
                 : target.kind === 'entity'
@@ -227,15 +234,33 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
 interface WikiPanelProps {
   target: ReaderTarget;
   entity: EntityView | null;
+  /** Prévenir l'en-tête de la source réelle (langue et URL d'origine). */
+  onSource: (info: { url: string; lang: string }) => void;
 }
 
-function WikiPanel({ target, entity }: WikiPanelProps): React.JSX.Element {
+const LANG_LABEL: Record<string, string> = {
+  fr: 'français', en: 'anglais', de: 'allemand', es: 'espagnol', it: 'italien',
+  pt: 'portugais', nl: 'néerlandais', ru: 'russe', uk: 'ukrainien', tr: 'turc',
+  fa: 'persan', ar: 'arabe', he: 'hébreu', el: 'grec', sv: 'suédois', da: 'danois',
+  nb: 'norvégien', fi: 'finnois', cs: 'tchèque', hu: 'hongrois', ro: 'roumain',
+  ja: 'japonais', zh: 'chinois', ko: 'coréen', hi: 'hindi', id: 'indonésien', vi: 'vietnamien',
+  so: 'somali', be: 'biélorusse', pl: 'polonais',
+};
+
+/** Garde de type : la règle type-aware de typescript-eslint perd le narrowing. */
+function hasLiveArticle(value: LiveArticle | null): value is LiveArticle {
+  return value !== null;
+}
+
+function WikiPanel({ target, entity, onSource }: WikiPanelProps): React.JSX.Element {
   const [article, setArticle] = useState<ResearchArticleProps | null>(null);
   const [fallback, setFallback] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    let cancelled = false;
+    const guard = { cancelled: false };
+    // Passe par une fonction : l'analyse de flux croit `cancelled` définitif.
+    const wasCancelled = (): boolean => guard.cancelled;
 
     const run = async (): Promise<void> => {
       const manifest = await loadResearchManifest();
@@ -243,9 +268,10 @@ function WikiPanel({ target, entity }: WikiPanelProps): React.JSX.Element {
       // Entité : corpus d'abord, sinon lien Wikipédia direct.
       if (entity) {
         const research = entity.id ? await getEntityResearch(entity.dimension, entity.id) : null;
-        if (cancelled) return;
+        if (wasCancelled()) return;
         if (research) {
           setArticle(articleFromEntity(research, corpusDate));
+          if (research.source?.url) onSource({ url: research.source.url, lang: research.source.lang });
           return;
         }
         try {
@@ -262,9 +288,32 @@ function WikiPanel({ target, entity }: WikiPanelProps): React.JSX.Element {
 
       // Province : corpus d'abord, sinon lien fourni par l'appelant.
       const research = await getProvinceResearch(target.name);
-      if (cancelled) return;
+      if (wasCancelled()) return;
       if (research) {
         setArticle(articleFromProvince(research, corpusDate));
+        if (research.source?.url) onSource({ url: research.source.url, lang: research.source.lang });
+        return;
+      }
+      // Corpus muet : on va chercher l'article dans la langue du pays, et la
+      // traduction se fait à l'écran comme pour le corpus.
+      const live: LiveArticle | null = await fetchLiveArticle(target.name);
+      if (wasCancelled()) return;
+      if (hasLiveArticle(live)) {
+        setArticle({
+          slug: `live:${live.lang}:${live.title}`,
+          title: target.name,
+          titleAlt: live.title,
+          html: live.html,
+          sourceLang: live.lang,
+          source: {
+            lang: live.lang,
+            title: live.title,
+            url: live.url,
+            choice: live.choice,
+            candidates: live.candidates,
+          },
+        });
+        onSource({ url: live.url, lang: live.lang });
         return;
       }
       try {
@@ -277,8 +326,8 @@ function WikiPanel({ target, entity }: WikiPanelProps): React.JSX.Element {
     };
 
     void run();
-    return () => { cancelled = true; };
-  }, [target, entity]);
+    return () => { guard.cancelled = true; };
+  }, [target, entity, onSource]);
 
   if (article) return <ResearchArticle {...article} />;
 
@@ -322,17 +371,19 @@ function ReaderBody({ target }: { target: ReaderTarget }): React.JSX.Element {
 
   useEffect(() => {
     if (target.kind !== 'province') return undefined;
-    let cancelled = false;
+    const guard = { cancelled: false };
+    // Passe par une fonction : l'analyse de flux croit `cancelled` définitif.
+    const wasCancelled = (): boolean => guard.cancelled;
     void buildPlacePayloadFor({ province: target.name, year })
       .then((built) => {
-        if (cancelled) return;
+        if (wasCancelled()) return;
         if (built) setPayload(built);
         else setFailed(true);
       })
       .catch(() => {
-        if (!cancelled) setFailed(true);
+        if (!wasCancelled()) setFailed(true);
       });
-    return () => { cancelled = true; };
+    return () => { guard.cancelled = true; };
   }, [target, year]);
 
   useEffect(() => {

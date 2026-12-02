@@ -29,6 +29,8 @@ interface PlaceReaderState {
   tab: ReaderTab | null;
   open: (target: ReaderTarget, tab?: ReaderTab) => void;
   close: () => void;
+  /** Recale l'état sur l'URL après un retour ou une avance du navigateur. */
+  syncFromUrl: () => void;
 }
 
 const PARAM = 'reader';
@@ -36,7 +38,10 @@ const VALUE = 'readerValue';
 const DIM = 'readerDim';
 const ID = 'readerId';
 
-function writeUrl(target: ReaderTarget | null): void {
+/** Marque posée dans l'état d'historique quand le lecteur est ouvert. */
+export const READER_STATE = 'vectemporelReader';
+
+function writeUrl(target: ReaderTarget | null, push = false): void {
   if (typeof window === 'undefined') return;
   try {
     const url = new URL(window.location.href);
@@ -57,7 +62,11 @@ function writeUrl(target: ReaderTarget | null): void {
       url.searchParams.delete(DIM);
       url.searchParams.delete(ID);
     }
-    window.history.replaceState(window.history.state, '', url.toString());
+    const state = target ? { ...(window.history.state as object | null), [READER_STATE]: true } : null;
+    // Ouvrir le lecteur crée une entrée d'historique : le retour du téléphone
+    // le referme au lieu de quitter l'application.
+    if (push) window.history.pushState(state, '', url.toString());
+    else window.history.replaceState(state, '', url.toString());
   } catch {
     // URL non manipulable (environnement de test) : l'état en mémoire suffit.
   }
@@ -67,12 +76,37 @@ export const usePlaceReaderStore = create<PlaceReaderState>()((set) => ({
   target: null,
   tab: null,
   open: (target, tab) => {
-    writeUrl(target);
+    writeUrl(target, true);
     set({ target, tab: tab ?? null });
   },
   close: () => {
+    // L'état est libéré tout de suite ; l'historique suit ensuite, pour que la
+    // croix et le retour matériel donnent le même résultat.
+    const marked = typeof window !== 'undefined'
+      && Boolean((window.history.state as Record<string, unknown> | null)?.[READER_STATE]);
     writeUrl(null);
     set({ target: null, tab: null });
+    if (marked) window.history.back();
+  },
+  /** Applique l'état décrit par l'URL (retour ou avance dans l'historique). */
+  syncFromUrl: () => {
+    const fromUrl = readTargetFromUrl();
+    if (!fromUrl) {
+      set({ target: null, tab: null });
+      return;
+    }
+    set({
+      target: fromUrl.kind === 'province'
+        ? { kind: 'province', name: fromUrl.name, wiki: null }
+        : {
+          kind: 'entity',
+          name: fromUrl.name,
+          dimension: fromUrl.dimension,
+          ...(fromUrl.id ? { id: fromUrl.id } : {}),
+          wiki: null,
+        },
+      tab: null,
+    });
   },
 }));
 

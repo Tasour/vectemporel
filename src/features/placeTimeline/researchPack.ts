@@ -28,6 +28,8 @@ export interface ResearchSource {
   /** Pourquoi cette langue : langue locale, page la plus longue, ou vide. */
   choice?: 'local' | 'longest' | 'empty';
   localLanguages?: string[];
+  /** Langues comparées quand la version locale était trop faible. */
+  candidates?: number;
 }
 
 export interface ResearchStats {

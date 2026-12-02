@@ -48,7 +48,7 @@ describe('ResearchArticle — blocs', () => {
       translated
       source={{ lang: 'ru', title: 'Западная Сибирь', url: 'https://ru.wikipedia.org/wiki/x' }}
     />);
-    expect(screen.getByText(/traduit de l’article en russe/)).toBeInTheDocument();
+    expect(screen.getByTestId('research-provenance').textContent).toContain('Article en russe');
     expect(screen.getByText(/traduction automatique locale/)).toBeInTheDocument();
   });
 
