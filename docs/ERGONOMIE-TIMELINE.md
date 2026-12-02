@@ -3,6 +3,41 @@
 Ce document décrit la cinématique `geste → date + zoom`, les raisons du
 calibrage et les tests qui la verrouillent.
 
+## 0. Invariant : le trait est une règle fixe
+
+Le trait rouge n'est pas un marqueur posé sur une année : c'est une **règle
+graduée immobile**, en CSS à `left: 50 %`. L'année sous le trait est, par
+construction, le centre de la fenêtre. Il en découle trois règles :
+
+1. **Un seul écrivain.** Le module de cinématique est le seul à écrire
+   `(centre, span)`. vis-timeline ne reçoit que `setWindow` et n'émet **jamais**
+   de position : `rangechange` / `rangechanged` ne sont plus écoutés. Une frame
+   vis en retard ne peut donc plus déplacer la frise, et le chargement des
+   données ne peut plus l'influencer.
+2. **Le contenu défile, le trait ne bouge pas.** Tout changement d'année
+   externe (clic sur la frise, dialogue d'année, URL, épopée, flèches, clic sur
+   une province) devient une **translation programmée** : la fenêtre anime vers
+   l'année demandée, durée proportionnelle à la distance écran
+   (`clamp(220 ms, 220 + 0,55·|Δpx|, 700 ms)`, sortie cubique). Un doigt qui
+   interrompt l'animation repart de l'état animé courant, sans saut.
+3. **Bornes statiques.** `min/max` couvrent `±(2000 + 2250 + 250)` ans, soit une
+   demi-fenêtre maximale de marge : toute année sélectionnable reste centrable à
+   n'importe quel zoom, et aucun `setOptions` n'est émis pendant l'usage.
+
+Conséquences mesurées (Playwright, build de production, 02/12/2026) :
+
+| Mesure | 1440×900 | 390×844 |
+|---|---:|---:|
+| Écart max du trait au centre pendant un geste | **0 px** | **0 px** |
+| Frames échantillonnées | 157 | 110 |
+| Année sous le trait = axe (après atterrissage) | **0,0 an** | **0,0 an** |
+| Glisser 60 px, fenêtre 500 ans | +20 ans | +77 ans |
+| 5 appuis rapides `→` | +5 ans | +5 ans |
+| Changement de format (mobile ↔ desktop) | année conservée | année conservée |
+
+Le badge d'année est écrit par `textContent` à la rAF : il n'est jamais
+réécrit par React, qui le remettrait à une valeur vieille de 250 ms.
+
 ## 1. Théorie : un seul intégrateur
 
 Le geste n'a pas deux étages (« déplacer, puis ajouter un zoom »). Il n'y a
@@ -23,8 +58,9 @@ g(v) = 1 + k · ln(1 + max(0, (|v| − v₀) / v₀))
 - Au relâchement, la cible de span est **gelée** : pas de retour de zoom.
   L'inertie décroît, puis l'échelle est réancrée à l'arrêt.
 - Le centre interne fait foi. Il n'est **jamais** réinitialisé depuis une
-  fenêtre vis-timeline en retard. Seules les actions externes (dialogue
-  d'année, autoplay, restauration) passent par `resetGestureToWindow`.
+  fenêtre vis-timeline en retard. Les actions externes (dialogue d'année,
+  autoplay, restauration) passent par `programTo` : elles animent la fenêtre au
+  lieu de déplacer le trait.
 
 Cette séparation supprime le défaut mesuré auparavant : la trace faisait
 `1128 → 1017 → 1128` après le relâchement, parce qu'une entrée tardive
@@ -48,7 +84,11 @@ réinitialisait le centre depuis une fenêtre en retard.
 | `WHEEL_GESTURE_GAP_MS` / `DRAG_GESTURE_GAP_MS` | 260 / 700 ms | fin logique du geste |
 | watchdog | `DRAG_GESTURE_GAP_MS + 300` ms | fin garantie même si les frames rAF sont rares |
 
-La fenêtre entière est bornée à `[-2250, 2250]` et le centre à `[-2000, 2000]`.
+La fenêtre entière reste dans les bornes vis statiques `[-4500, 4500]` ; le
+centre est borné à `[-2000, 2000]`, donc le trait reste centrable jusqu'aux
+extrémités. En butée, l'inertie de translation est coupée mais la vitesse est
+conservée si le geste visait aussi un élargissement : pousser au bord continue
+de dézoomer.
 `prefers-reduced-motion` supprime l'inertie et l'interpolation de zoom.
 
 ## 2. Tests
@@ -89,8 +129,9 @@ Pendant `isGestureActive`, la timeline garde la priorité :
 - le drapeau `isGestureActive` est piloté par pointeur/fin d'inertie, plus par
   un timer de 600 ms qui pouvait tomber entre deux frames et laisser une
   écriture d'année périmée (contrôle par convergence jusqu'à ±3 ans) ;
-- le commit d'année final est différé jusqu'au `rangechanged` de vis-timeline :
-  la frise est peinte avant que la carte ne reprenne le thread principal ;
+- le commit d'année dans le store est plafonné à **4 Hz** pendant le geste, et
+  effectué **exactement une fois** à l'atterrissage ; l'URL n'est réécrite
+  qu'après l'atterrissage (plus de `replaceState` en rafale) ;
 - la passe de mutation des 2 429 propriétés de provinces a été supprimée :
   les couleurs passent uniquement par `feature-state`.
 
@@ -127,11 +168,13 @@ les captures `zones-*.png` et `burst-*.png`.
 - **Sens molette** : glisser à droite fait passer les années antérieures sous
   le doigt (passé), glisser à gauche va vers le futur. La molette souris garde
   son sens (bas = futur).
-- **Ancrage au pointeur** : pendant l'interpolation du span, le temps sous le
-  curseur/doigt reste fixe (`anchorOffset` dans `GestureState`). Le zoom ne fait
-  plus glisser la date visée.
-- **Ctrl/⌘ + molette** : zoom explicite autour du curseur, sans déplacement
-  temporel. C'est le moyen de revenir en arrière après un dézoom par vitesse.
+- **Ancrage sur le trait** : pendant l'interpolation du span, le centre ne
+  bouge pas — donc l'année choisie reste strictement fixe. Un seul geste change
+  une seule variable : le zoom change l'échelle, le glissement change le temps.
+  Même comportement à la souris, au pavé tactile, au pincement, au clavier et
+  sur les boutons.
+- **Ctrl/⌘ + molette** : zoom explicite et réversible, lui aussi ancré sur le
+  trait. C'est le moyen de revenir en arrière après un dézoom par vitesse.
 - **Boutons** : `−` (zoom arrière), `500 ans` (échelle par défaut), `+` (zoom
   avant), placés au-dessus de la timeline pour ne pas intercepter les gestes.
 - **Annulation de l'inertie** : un nouveau pointerdown arrête la glisse net.
@@ -149,6 +192,28 @@ les captures `zones-*.png` et `burst-*.png`.
 
 Le zoom par vitesse reste l'accélérateur ; ces contrôles rendent l'échelle
 réversible et prévisible.
+
+## 3 bis. Commandes externes et API de la frise
+
+`VisTimelineWrapper` expose un contrat minimal :
+
+| Membre | Rôle |
+|---|---|
+| `programTo(year, { spanYears?, animate? })` | anime la fenêtre pour amener `year` sous le trait ; `animate: false` applique immédiatement (autoplay) |
+| `zoomBy(factor)` | zoome autour du trait, centre inchangé |
+| `getCenterYear()` | année au centre, à la frame près |
+| `getTargetYear()` | cible du programme en cours, sinon l'année au centre — permet d'empiler cinq appuis `→` en +5 ans |
+| `onFrame({ year, spanYears, phase })` | publié à la rAF, sans passer par React |
+| `onSettle(year)` | atterrissage : année exacte, une seule fois |
+
+`onFrame` alimente le badge (`textContent`), la surcouche de graduations
+(canvas) et le commit throttlé ; `onSettle` remet la surcouche en DOM, committe
+l'année exacte, vide le chargement de marqueurs différé et réécrit l'URL.
+
+`ProgramState` (dans `kinematics.ts`) est testé séparément : durée bornée et
+croissante avec la distance, trajectoire monotone sans dépassement, cible
+bornée aux extrémités, zoom à centre strictement fixe, annulation figée sur
+l'état courant.
 
 ## 4. Résultats mesurés (26/11/2026)
 

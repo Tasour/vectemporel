@@ -34,7 +34,6 @@ import {
   type MapExpression,
   type HoverInfo,
   MARKER_LIMIT_DEBOUNCE_MS,
-  YEAR_CHANGE_DEBOUNCE_MS,
   RIGHT_DRAWER_WIDTH_PERCENT,
   POPULATION_FILL_COLOR,
   POPULATION_OPACITY_MIN,
@@ -292,9 +291,10 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   // Get theme configuration
   const themeConfig = getThemeConfig(theme);
 
-  // Debounce the selected year to prevent excessive API calls during rapid timeline navigation
-  // Requirement 11.2: THE MapView SHALL debounce year change events (300ms)
-  const debouncedYear = useDebounce(selectedYear, YEAR_CHANGE_DEBOUNCE_MS);
+  // Le store n'est plus écrit à chaque frame : la timeline committe l'année
+  // 4×/s pendant un geste et exactement à l'atterrissage. Le debounce ajoutait
+  // une frame de retard pour rien.
+  const debouncedYear = selectedYear;
 
   // Debounce the marker limit so dragging the slider doesn't fire a request per px
   const markerLimit = useMapStore((state) => state.markerLimit);
@@ -666,8 +666,9 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       
       prevYearRef.current = debouncedYear;
       
-      // Update URL year parameter
-      updateYearInURL(debouncedYear);
+      // L'URL ne bouge qu'à l'atterrissage : pas de replaceState en rafale
+      // pendant un geste.
+      if (!useTimelineStore.getState().isGestureActive) updateYearInURL(debouncedYear);
       
       // Trigger area data fetch for the new year
       void loadAreaData(debouncedYear);
@@ -681,6 +682,12 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps -- selectedYear is intentionally omitted; we use debouncedYear to avoid excessive API calls (Requirement 11.2).
   }, [debouncedYear, loadAreaData, loadMarkers, cancelAreaDataRequest, cancelMarkersRequest]);
+
+  // L'URL suit l'atterrissage, jamais les frames intermédiaires d'un geste.
+  useEffect(() => {
+    if (timelineGestureActive) return;
+    updateYearInURL(selectedYear);
+  }, [selectedYear, timelineGestureActive]);
 
   // Refetch markers when the user changes the marker limit slider.
   // Skip the first render (initial mount) — the year-change effect already

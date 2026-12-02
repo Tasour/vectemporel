@@ -22,6 +22,28 @@ export const MIN_YEAR = -2000;
 export const MAX_YEAR = 2000;
 export const WINDOW_MARGIN_YEARS = 250;
 
+/** Années couvertes par la fenêtre la plus large (4 500). */
+export const MAX_SPAN_YEARS = MAX_SPAN_MS / YEAR_MS;
+
+/**
+ * Bornes vis **statiques** : le tapis est infini dans les deux sens.
+ *
+ * La marge vaut une demi-fenêtre maximale, donc **toute** année sélectionnable
+ * reste centrable à n'importe quel zoom — le trait rouge ne dérive jamais en
+ * butée. Les bornes ne changent plus pendant l'usage : plus aucun `setOptions`
+ * en cours de geste, donc plus de reflow de vis-timeline.
+ */
+export const MIN_VIEW_YEAR = MIN_YEAR - MAX_SPAN_YEARS / 2 - WINDOW_MARGIN_YEARS;
+export const MAX_VIEW_YEAR = MAX_YEAR + MAX_SPAN_YEARS / 2 + WINDOW_MARGIN_YEARS;
+
+/** Durée d'une translation programmée : proportionnelle à la distance écran. */
+export const PROGRAM_MIN_MS = 220;
+export const PROGRAM_MAX_MS = 700;
+export const PROGRAM_MS_PER_PX = 0.55;
+
+/** Durée d'un zoom programmé (le centre ne bouge pas). */
+export const PROGRAM_ZOOM_MS = 180;
+
 /** Règle virtuelle de la molette : même durée par cran sur tous les écrans. */
 export const WHEEL_REFERENCE_WIDTH = 700;
 export const MIN_WHEEL_DT_MS = 32;
@@ -99,6 +121,11 @@ export function msForYear(year: number): number {
   return date.getTime();
 }
 
+/** Année UTC d'un instant — cohérente avec \`msForYear\` sur tous les fuseaux. */
+export function yearForMs(ms: number): number {
+  return new Date(ms).getUTCFullYear();
+}
+
 /** Convertit les unités de molette en pixels virtuels. */
 export function normalizeWheelDelta(delta: number, mode: number, width: number): number {
   if (mode === 1) return delta * 20;
@@ -138,19 +165,31 @@ export function timeShift(deltaPx: number, referenceWidth: number, span: number)
 
 /** Le centre reste dans la plage sélectionnable. */
 export function clampCenterMs(ms: number): number {
-  const year = new Date(ms).getFullYear();
+  const year = new Date(ms).getUTCFullYear();
   const clamped = clamp(year, MIN_YEAR, MAX_YEAR);
   if (clamped === year) return ms;
   return msForYear(clamped);
 }
 
-/** La fenêtre entière reste dans les bornes vis-timeline (année ± marge). */
+/**
+ * La fenêtre entière reste dans les bornes vis **statiques**.
+ *
+ * Avec une marge d'une demi-fenêtre maximale, le centre sélectionnable
+ * [-2000, 2000] n'est jamais rogné : le trait peut donc rester au centre
+ * jusqu'aux extrémités.
+ */
 export function clampCenterForSpan(centerMs: number, spanMs: number): number {
-  const half = Math.min(spanMs, MAX_SPAN_MS) / 2;
-  const min = msForYear(MIN_YEAR - WINDOW_MARGIN_YEARS) + half;
-  const max = msForYear(MAX_YEAR + WINDOW_MARGIN_YEARS) - half;
-  if (min > max) return (min + max) / 2;
-  return clamp(centerMs, min, max);
+  const half = clamp(spanMs, MIN_SPAN_MS, MAX_SPAN_MS) / 2;
+  const slack = (MAX_VIEW_YEAR - MAX_YEAR) * YEAR_MS;
+  if (half > slack) {
+    // Filet de sécurité si la marge statique rétrécissait un jour.
+    const min = msForYear(MIN_VIEW_YEAR) + half;
+    const max = msForYear(MAX_VIEW_YEAR) - half;
+    return min > max ? (min + max) / 2 : clamp(centerMs, min, max);
+  }
+  // La marge absorbe toujours la demi-fenêtre : seule l'année du trait est
+  // bornée, donc le trait reste centrable jusqu'aux extrémités.
+  return clampCenterMs(centerMs);
 }
 
 export function createGestureState(): GestureState {
@@ -305,7 +344,12 @@ export function advanceMotion(state: GestureState, now: number): {
   );
 
   state.velocity = decayVelocity(state.velocity, dt);
-  if (shift !== 0 && nextCenter === state.center) state.velocity = 0;
+  // En butée, l'inertie de translation est inutile — mais si le geste visait
+  // aussi un élargissement, il faut la conserver : sinon la frise se bloque
+  // au bord alors que l'utilisateur continue de pousser pour dézoomer.
+  if (shift !== 0 && nextCenter === state.center && state.targetSpan === state.baseSpan) {
+    state.velocity = 0;
+  }
   state.center = nextCenter;
   state.span = nextSpan;
 
@@ -320,7 +364,7 @@ export function advanceMotion(state: GestureState, now: number): {
   if (settled) {
     state.velocity = 0;
     state.span = target;
-    state.center = msForYear(new Date(state.center).getFullYear());
+    state.center = msForYear(new Date(state.center).getUTCFullYear());
     state.targetSpan = target;
     state.baseSpan = target; // réancrage : le geste suivant part de l'échelle visible
     state.distance = 0;
@@ -331,4 +375,104 @@ export function advanceMotion(state: GestureState, now: number): {
   }
 
   return { center: state.center, span: state.span, active: true };
+}
+
+/* ------------------------------------------------------------------------- *
+ * Translations programmées (commandes externes : clic, dialogue, URL, épopée)
+ *
+ * Une commande externe ne déplace pas le trait : elle **anime la fenêtre**
+ * jusqu'à ce que l'année demandée passe sous le trait. Un seul intégrateur
+ * reste maître de `(centre, span)` — le programme ne fait que l'alimenter.
+ * ------------------------------------------------------------------------- */
+
+export interface ProgramState {
+  active: boolean;
+  fromCenter: number;
+  toCenter: number;
+  fromSpan: number;
+  toSpan: number;
+  start: number;
+  duration: number;
+}
+
+export interface ProgramSpec {
+  fromCenter: number;
+  toCenter: number;
+  fromSpan: number;
+  toSpan: number;
+  /** Largeur utile en pixels : convertit la distance temporelle en distance écran. */
+  width: number;
+  now: number;
+  /** Force la durée (zoom, ou commande instantanée). */
+  duration?: number;
+}
+
+export function createProgramState(): ProgramState {
+  return {
+    active: false,
+    fromCenter: 0,
+    toCenter: 0,
+    fromSpan: 0,
+    toSpan: 0,
+    start: 0,
+    duration: 0,
+  };
+}
+
+/** Durée proportionnelle à la distance parcourue à l'écran, bornée. */
+export function programDuration(
+  fromCenter: number,
+  toCenter: number,
+  spanMs: number,
+  width: number
+): number {
+  const distancePx = (Math.abs(toCenter - fromCenter) / Math.max(spanMs, 1)) * Math.max(width, 1);
+  return clamp(PROGRAM_MIN_MS + PROGRAM_MS_PER_PX * distancePx, PROGRAM_MIN_MS, PROGRAM_MAX_MS);
+}
+
+export function startProgram(state: ProgramState, spec: ProgramSpec): void {
+  const toSpan = clamp(spec.toSpan, MIN_SPAN_MS, MAX_SPAN_MS);
+  state.active = true;
+  state.fromCenter = spec.fromCenter;
+  state.toCenter = clampCenterForSpan(spec.toCenter, toSpan);
+  state.fromSpan = clamp(spec.fromSpan, MIN_SPAN_MS, MAX_SPAN_MS);
+  state.toSpan = toSpan;
+  state.start = spec.now;
+  state.duration = spec.duration ?? programDuration(spec.fromCenter, state.toCenter, state.fromSpan, spec.width);
+}
+
+/**
+ * Avance d'une frame. Courbe cubique sortante : la fenêtre démarre franchement
+ * puis se pose, ce qui donne une arrivée lisible sans rebond.
+ */
+export function advanceProgram(
+  state: ProgramState,
+  now: number
+): { center: number; span: number; active: boolean } {
+  if (!state.active) {
+    return { center: state.toCenter, span: state.toSpan, active: false };
+  }
+  const t = clamp((now - state.start) / Math.max(state.duration, 1), 0, 1);
+  if (t >= 1) {
+    state.active = false;
+    return { center: state.toCenter, span: state.toSpan, active: false };
+  }
+  const ease = 1 - (1 - t) ** 3;
+  return {
+    center: state.fromCenter + (state.toCenter - state.fromCenter) * ease,
+    span: state.fromSpan + (state.toSpan - state.fromSpan) * ease,
+    active: true,
+  };
+}
+
+/** Abandonne le programme sur l'état animé courant (le geste reprend sans saut). */
+export function cancelProgram(state: ProgramState, center: number, span: number): void {
+  state.active = false;
+  state.fromCenter = center;
+  state.toCenter = center;
+  const clamped = clamp(span, MIN_SPAN_MS, MAX_SPAN_MS);
+  state.fromSpan = clamped;
+  state.toSpan = clamped;
+  state.start = 0;
+  state.duration = 0;
 }

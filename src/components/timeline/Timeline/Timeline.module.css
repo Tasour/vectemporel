@@ -58,20 +58,24 @@
 }
 
 /* Trait central fixe : le temps défile derrière lui */
+/* Le trait est une règle fixe, pas un marqueur : il ne bouge jamais. */
 .centerLine {
   position: absolute;
   left: 50%;
   top: 0;
   bottom: 0;
   z-index: var(--z-timeline-center, 4);
-  width: 2px;
+  width: 3px;
   transform: translateX(-50%);
   background: #ff7f6e;
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, #ff7f6e 30%, transparent),
+    0 0 10px color-mix(in srgb, #ff7f6e 45%, transparent);
   pointer-events: none;
 }
 
 /* Badge d'année mobile, au-dessus du trait central */
-.mobileYearBadge {
+.playhead {
   position: absolute;
   top: -44px;
   left: 50%;
@@ -92,7 +96,7 @@
   font-variant-numeric: tabular-nums;
 }
 
-.mobileYearBadge:focus-visible {
+.playhead:focus-visible {
   outline: 3px solid rgba(173, 135, 27, 0.7);
   outline-offset: 2px;
 }

@@ -1,6 +1,15 @@
 /**
  * VisTimelineWrapper Component
  * React wrapper for vis-timeline library with epic item rendering support.
+ *
+ * **vis-timeline est un pur afficheur.** Le wrapper est le seul écrivain de la
+ * fenêtre : il ne réécoute jamais `rangechange`/`rangechanged` pour renvoyer une
+ * position, donc une frame en retard de vis ne peut pas déplacer la frise.
+ *
+ * Le trait rouge n'est pas un marqueur vis : c'est un élément CSS fixe au
+ * centre (voir Timeline). L'année sous le trait est donc, par construction,
+ * le centre de la fenêtre — y compris pendant un geste.
+ *
  * Requirements: 5.1, 10.1, 10.7, 10.8, 11.1, 11.2
  */
 
@@ -10,21 +19,39 @@ import { DataSet } from 'vis-data';
 import 'vis-timeline/styles/vis-timeline-graph2d.css';
 import {
   advanceMotion,
+  advanceProgram,
   applyGestureInput,
+  cancelProgram,
   clamp,
   clampCenterForSpan,
   createGestureState,
+  createProgramState,
   DRAG_GESTURE_GAP_MS,
   MAX_SPAN_MS,
+  MAX_YEAR,
   MIN_SPAN_MS,
+  MIN_YEAR,
+  msForYear,
   normalizeWheelDelta,
+  PROGRAM_ZOOM_MS,
   resetGestureToWindow,
+  startProgram,
   type GestureState,
+  type ProgramState,
+  yearForMs,
   YEAR_MS,
 } from './kinematics';
 import styles from './VisTimelineWrapper.module.css';
 
 export const EPIC_ITEM_CLASS = 'epic-item';
+
+/** Une frame de la frise : année sous le trait, largeur et phase. */
+export interface TimelineFrame {
+  /** Année au centre de la fenêtre — celle que le trait rouge désigne. */
+  year: number;
+  spanYears: number;
+  phase: 'user' | 'program';
+}
 
 function findTouch(
   list: { length: number; item(index: number): React.Touch | null },
@@ -90,9 +117,25 @@ export interface TimelineMouseEvent {
 }
 
 export interface VisTimelineRef {
-  setWindow: (start: Date, end: Date, options?: { animation?: boolean }) => void;
+  /**
+   * Anime la fenêtre pour amener `year` sous le trait. Le trait ne bouge pas :
+   * c'est le contenu qui défile. `animate: false` applique la commande
+   * immédiatement (autoplay).
+   */
+  programTo: (year: number, options?: { spanYears?: number; animate?: boolean }) => void;
+  /** Zoome autour du trait : le centre (donc l'année choisie) ne bouge pas. */
+  zoomBy: (factor: number) => void;
+  /** Écrit une fenêtre brute et réaligne la cinématique. */
+  setWindow: (start: Date, end: Date) => void;
   setSelection: (ids: string[]) => void;
   getWindow: () => { start: Date; end: Date };
+  /** Année au centre de la fenêtre. */
+  getCenterYear: () => number;
+  /**
+   * Année visée : la cible du programme en cours, sinon l'année au centre.
+   * Permet d'empiler des commandes rapides (flèches) sans les perdre.
+   */
+  getTargetYear: () => number;
   fit: () => void;
   moveTo: (time: Date, options?: { animation?: boolean }) => void;
   zoomIn: (percentage: number) => void;
@@ -106,17 +149,15 @@ export interface VisTimelineWrapperProps {
   groups?: TimelineGroup[];
   customTimes?: Record<string, string | Date>;
   onTimelineClick?: (event: TimelineClickEvent) => void;
-  onRangeChange?: () => void;
-  onRangeChanged?: () => void;
   onInitialWindowApplied?: () => void;
-  /** Signale l'état du geste : true dès la première entrée, false à la fin de l'inertie. */
+  /** Signale l'état du geste : true dès la première entrée, false à l'atterrissage. */
   onGestureActivity?: (active: boolean) => void;
-  /** Fin du geste : permet de committer l'année finale une seule fois. */
-  onGestureEnd?: (year: number) => void;
+  /** Frame de la frise, à la rAF, sans passer par React. */
+  onFrame?: (frame: TimelineFrame) => void;
+  /** Atterrissage : année exacte, une seule fois par geste. */
+  onSettle?: (year: number) => void;
   /** Cran haptique : appelé à chaque frame de geste. */
   onHaptic?: (year: number, spanYears: number, fine: boolean) => void;
-  /** Année et largeur de fenêtre atteintes par le geste, sans round-trip vis. */
-  onTimeShift?: (year: number, spanYears: number) => void;
   onMouseMove?: (event: TimelineMouseEvent) => void;
   onClick?: (event: TimelineClickEvent) => void;
   /** Fenêtre initiale appliquée à la création du timeline */
@@ -133,7 +174,7 @@ function VisTimelineWrapperComponent(
   props: VisTimelineWrapperProps,
   ref: ForwardedRef<VisTimelineRef>
 ): React.JSX.Element {
-  const { options, items = [], groups = [], customTimes = {}, initialStart, initialEnd, onTimelineClick, onRangeChange, onRangeChanged, onInitialWindowApplied, onGestureActivity, onGestureEnd, onHaptic, onTimeShift, onMouseMove, onClick, manualPan = false, onPanEnd, className } = props;
+  const { options, items = [], groups = [], customTimes = {}, initialStart, initialEnd, onTimelineClick, onInitialWindowApplied, onGestureActivity, onFrame, onSettle, onHaptic, onMouseMove, onClick, manualPan = false, onPanEnd, className } = props;
   const containerRef = useRef<HTMLDivElement>(null);
   const timelineRef = useRef<VisTimeline | null>(null);
   const itemsDataSetRef = useRef<DataSet<TimelineItem> | null>(null);
@@ -142,15 +183,16 @@ function VisTimelineWrapperComponent(
   const pointerRef = useRef<{ id: number; x: number; width: number } | null>(null);
   const touchRef = useRef<{ identifier: number; x: number; initialX: number; width: number } | null>(null);
   const motionRef = useRef<GestureState>(createGestureState());
+  const programRef = useRef<ProgramState>(createProgramState());
   const settleTimerRef = useRef(0);
   const precisionRef = useRef(false);
   const precisionTimerRef = useRef(0);
   const lastWindowCommitRef = useRef(0);
-  const callbacksRef = useRef({ onTimelineClick, onRangeChange, onRangeChanged, onInitialWindowApplied, onGestureActivity, onGestureEnd, onHaptic, onTimeShift, onMouseMove, onClick });
+  const callbacksRef = useRef({ onTimelineClick, onInitialWindowApplied, onGestureActivity, onFrame, onSettle, onHaptic, onMouseMove, onClick });
 
   useEffect(() => {
-    callbacksRef.current = { onTimelineClick, onRangeChange, onRangeChanged, onInitialWindowApplied, onGestureActivity, onGestureEnd, onHaptic, onTimeShift, onMouseMove, onClick };
-  }, [onGestureActivity, onGestureEnd, onHaptic, onInitialWindowApplied, onMouseMove, onClick, onRangeChange, onRangeChanged, onTimeShift, onTimelineClick]);
+    callbacksRef.current = { onTimelineClick, onInitialWindowApplied, onGestureActivity, onFrame, onSettle, onHaptic, onMouseMove, onClick };
+  }, [onGestureActivity, onFrame, onHaptic, onInitialWindowApplied, onMouseMove, onClick, onSettle, onTimelineClick]);
 
   const handleClick = useCallback((properties: { event: MouseEvent; time: Date; item: string | null }) => {
     const clickEvent: TimelineClickEvent = { event: properties.event, time: properties.time, item: properties.item };
@@ -162,15 +204,42 @@ function VisTimelineWrapperComponent(
     callbacksRef.current.onMouseMove?.({ time: properties.time });
   }, []);
 
-  /**
-   * Termine le geste même si les frames rAF sont rares (carte WebGL occupée) :
-   * sans ce garde-fou, l'animation peut durer plusieurs secondes de plus.
-   */
+  /** Géométrie courante : la cinématique fait foi, la fenêtre vis sert de secours. */
+  const geometry = useCallback((): { center: number; span: number } => {
+    const state = motionRef.current;
+    if (state.span > 0) return { center: state.center, span: state.span };
+    const range = timelineRef.current?.getWindow();
+    if (!range) return { center: msForYear(1000), span: 500 * YEAR_MS };
+    return {
+      center: (range.start.getTime() + range.end.getTime()) / 2,
+      span: Math.max(range.end.getTime() - range.start.getTime(), MIN_SPAN_MS),
+    };
+  }, []);
+
+  const writeWindow = useCallback((center: number, span: number) => {
+    timelineRef.current?.setWindow(
+      new Date(center - span / 2),
+      new Date(center + span / 2),
+      { animation: false }
+    );
+  }, []);
+
+  const publishFrame = useCallback((center: number, span: number, phase: 'user' | 'program') => {
+    callbacksRef.current.onFrame?.({
+      year: yearForMs(center),
+      spanYears: span / YEAR_MS,
+      phase,
+    });
+  }, []);
+
+  /** Arrête le geste sur l'année courante, puis committe une seule fois. */
   const finishMotion = useCallback(() => {
     const state = motionRef.current;
-    const timeline = timelineRef.current;
+    const program = programRef.current;
     window.clearTimeout(settleTimerRef.current);
-    if (!timeline || !state.active) return;
+    if (!timelineRef.current) return;
+    if (!state.active && !program.active) return;
+    cancelProgram(program, state.center, state.span);
     if (state.frame) {
       cancelAnimationFrame(state.frame);
       state.frame = 0;
@@ -182,44 +251,72 @@ function VisTimelineWrapperComponent(
     state.distance = 0;
     state.kind = null;
     state.active = false;
+    state.lastFrame = 0;
+    const year = yearForMs(state.center);
     if (containerRef.current) delete containerRef.current.dataset['gesture'];
-    timeline.setWindow(
-      new Date(state.center - state.span / 2),
-      new Date(state.center + state.span / 2),
-      { animation: false }
-    );
-    callbacksRef.current.onTimeShift?.(new Date(state.center).getFullYear(), state.span / YEAR_MS);
-    callbacksRef.current.onGestureEnd?.(new Date(state.center).getFullYear());
+    writeWindow(state.center, state.span);
+    publishFrame(state.center, state.span, 'user');
     callbacksRef.current.onGestureActivity?.(false);
-  }, []);
+    callbacksRef.current.onSettle?.(year);
+  }, [publishFrame, writeWindow]);
 
-  /** Déplace la fenêtre et détend le zoom dans l'unique boucle d'animation. */
-  const runMotion = useCallback(() => {
+  /**
+   * Boucle unique : geste (cinématique) ou programme (commande externe).
+   * Elle écrit la fenêtre, publie la frame à la rAF et n'appelle le store
+   * qu'à l'atterrissage.
+   */
+  const runLoop = useCallback(() => {
     const state = motionRef.current;
+    const program = programRef.current;
     const timeline = timelineRef.current;
     if (!timeline) return;
     const step = (now: number) => {
-      const motion = advanceMotion(state, now);
+      let center: number;
+      let span: number;
+      let active: boolean;
+      let phase: 'user' | 'program';
+
+      if (program.active) {
+        const motion = advanceProgram(program, now);
+        // La cinématique du geste suit l'état animé : un doigt qui interrompt
+        // le programme repart exactement d'où l'animation se trouve.
+        state.center = motion.center;
+        state.span = motion.span;
+        state.targetSpan = motion.span;
+        state.baseSpan = motion.span;
+        state.lastFrame = now;
+        state.seeded = true;
+        center = motion.center;
+        span = motion.span;
+        active = motion.active;
+        phase = 'program';
+        if (!active) state.lastFrame = 0;
+      } else {
+        const motion = advanceMotion(state, now);
+        center = motion.center;
+        span = motion.span;
+        active = motion.active;
+        phase = 'user';
+      }
+
       const held = pointerRef.current !== null || touchRef.current !== null;
-      callbacksRef.current.onGestureActivity?.(motion.active || held);
-      const motionYear = new Date(motion.center).getFullYear();
-      callbacksRef.current.onTimeShift?.(motionYear, motion.span / YEAR_MS);
-      callbacksRef.current.onHaptic?.(motionYear, motion.span / YEAR_MS, precisionRef.current);
-      // vis-timeline redessine son canvas à chaque setWindow : pendant le geste
-      // on plafonne à 30 Hz, le badge et nos graduations restent à la rAF.
-      if (now - lastWindowCommitRef.current >= (motion.active ? 30 : 0) || !motion.active) {
-        timeline.setWindow(
-          new Date(motion.center - motion.span / 2),
-          new Date(motion.center + motion.span / 2),
-          { animation: false }
-        );
+      callbacksRef.current.onGestureActivity?.(active || held);
+      publishFrame(center, span, phase);
+      callbacksRef.current.onHaptic?.(yearForMs(center), span / YEAR_MS, precisionRef.current);
+
+      // vis-timeline redessine son canvas à chaque setWindow : 30 Hz suffisent,
+      // le badge et les graduations restent à la rAF.
+      if (now - lastWindowCommitRef.current >= (active ? 30 : 0) || !active) {
+        writeWindow(center, span);
         lastWindowCommitRef.current = now;
       }
-      if (!motion.active) {
+
+      if (!active) {
         if (containerRef.current) delete containerRef.current.dataset['gesture'];
-        callbacksRef.current.onGestureEnd?.(new Date(motion.center).getFullYear());
-        callbacksRef.current.onGestureActivity?.(false);
+        const year = yearForMs(center);
         state.frame = 0;
+        callbacksRef.current.onGestureActivity?.(false);
+        callbacksRef.current.onSettle?.(year);
       } else {
         state.frame = requestAnimationFrame(step);
       }
@@ -228,6 +325,14 @@ function VisTimelineWrapperComponent(
       state.lastFrame = 0;
       state.frame = requestAnimationFrame(step);
     }
+  }, [publishFrame, writeWindow]);
+
+  /** Un geste interrompt un programme : il repart de l'état animé, sans saut. */
+  const cancelProgramForInput = useCallback(() => {
+    const program = programRef.current;
+    if (!program.active) return;
+    const state = motionRef.current;
+    cancelProgram(program, state.center, state.span);
   }, []);
 
   /** Applique une entrée au modèle et publie la fenêtre résultante. */
@@ -235,6 +340,7 @@ function VisTimelineWrapperComponent(
     const timeline = timelineRef.current;
     const container = containerRef.current;
     if (!timeline || !container) return;
+    cancelProgramForInput();
     const windowRange = timeline.getWindow();
     const rect = container.getBoundingClientRect();
     const anchorOffset = rect.width > 0 ? (clientX - rect.left) / rect.width - 0.5 : 0;
@@ -245,7 +351,9 @@ function VisTimelineWrapperComponent(
       width,
       now: performance.now(),
       kind,
-      anchorOffset,
+      // Le zoom est ancré sur le trait, jamais sous le curseur : un geste de
+      // zoom ne doit pas déplacer l'année choisie.
+      anchorOffset: kind === 'wheel' ? 0 : anchorOffset,
       fine,
     });
 
@@ -259,21 +367,15 @@ function VisTimelineWrapperComponent(
       result.span = result.targetSpan;
     }
 
-    // Marquer le geste avant toute écriture : le garde-fou de fenêtre lit ce
-    // drapeau de façon synchrone dans `rangechange`.
+    // Marquer le geste avant toute écriture : le gel de carte lit ce drapeau.
     callbacksRef.current.onGestureActivity?.(true);
-    timeline.setWindow(
-      new Date(result.center - result.span / 2),
-      new Date(result.center + result.span / 2),
-      { animation: false }
-    );
-    const resultYear = new Date(result.center).getFullYear();
-    callbacksRef.current.onTimeShift?.(resultYear, result.span / YEAR_MS);
-    callbacksRef.current.onHaptic?.(resultYear, result.span / YEAR_MS, fine);
-    runMotion();
+    writeWindow(result.center, result.span);
+    publishFrame(result.center, result.span, 'user');
+    callbacksRef.current.onHaptic?.(yearForMs(result.center), result.span / YEAR_MS, fine);
+    runLoop();
     window.clearTimeout(settleTimerRef.current);
     settleTimerRef.current = window.setTimeout(finishMotion, DRAG_GESTURE_GAP_MS + 300);
-  }, [finishMotion, runMotion]);
+  }, [cancelProgramForInput, finishMotion, publishFrame, runLoop, writeWindow]);
 
   /**
    * Capture native : vis-timeline arrête la propagation des pointerdown sur ses
@@ -286,6 +388,7 @@ function VisTimelineWrapperComponent(
     const container = containerRef.current;
     if (!container) return;
     const state = motionRef.current;
+    cancelProgramForInput();
     if (state.frame) {
       cancelAnimationFrame(state.frame);
       state.frame = 0;
@@ -305,7 +408,7 @@ function VisTimelineWrapperComponent(
     } catch {
       // Les événements synthétiques de test n'ont pas de capture active.
     }
-  }, [manualPan]);
+  }, [cancelProgramForInput, manualPan]);
 
   const handlePointerMove = useCallback((event: React.PointerEvent<HTMLDivElement>) => {
     const pointer = pointerRef.current;
@@ -329,9 +432,8 @@ function VisTimelineWrapperComponent(
       containerRef.current.releasePointerCapture(event.pointerId);
     }
     if (moved) onPanEnd?.();
-    // Le relâchement clôt le geste tout de suite : le dernier `setWindow`
-    // n'attend pas la fin de l'inertie (1 s), sinon la frise semblait revenir
-    // à sa position initiale avant de rattraper.
+    // Le relâchement clôt le geste tout de suite : le dernier setWindow
+    // n'attend pas la fin de l'inertie.
     finishMotion();
   }, [applyInput, finishMotion, onPanEnd]);
 
@@ -341,6 +443,7 @@ function VisTimelineWrapperComponent(
     if (!container) return;
     const touch = event.touches[0];
     if (!touch) return;
+    cancelProgramForInput();
     touchRef.current = {
       identifier: touch.identifier,
       x: touch.clientX,
@@ -355,7 +458,7 @@ function VisTimelineWrapperComponent(
       container.dataset['precision'] = 'on';
       if (typeof navigator.vibrate === 'function') navigator.vibrate(8);
     }, 300);
-  }, [manualPan]);
+  }, [cancelProgramForInput, manualPan]);
 
   const handleTouchMove = useCallback((event: React.TouchEvent<HTMLDivElement>) => {
     const pointer = touchRef.current;
@@ -397,28 +500,26 @@ function VisTimelineWrapperComponent(
     event.preventDefault();
     event.stopPropagation();
     const container = containerRef.current;
-    if (!container) return;
-    const rect = container.getBoundingClientRect();
-    const width = rect.width;
     const timeline = timelineRef.current;
-    if (!timeline) return;
+    if (!container || !timeline) return;
+    const width = container.getBoundingClientRect().width;
 
-    // Ctrl/⌘ + molette : zoom explicite et réversible, ancré sous le curseur.
+    // Ctrl/⌘ + molette : zoom explicite et réversible, ancré sur le trait.
     if (event.ctrlKey || event.metaKey) {
-      const range = timeline.getWindow();
-      const span = range.end.getTime() - range.start.getTime();
-      const center = (range.start.getTime() + range.end.getTime()) / 2;
-      const offset = width > 0 ? (event.clientX - rect.left) / width - 0.5 : 0;
+      const { center, span } = geometry();
       const nextSpan = clamp(span * Math.exp(event.deltaY * 0.0015), MIN_SPAN_MS, MAX_SPAN_MS);
       if (Math.abs(nextSpan - span) < 1) return;
-      const anchorTime = center + offset * span;
-      const nextCenter = clampCenterForSpan(anchorTime - offset * nextSpan, nextSpan);
-      resetGestureToWindow(motionRef.current, nextCenter, nextSpan);
-      timeline.setWindow(new Date(nextCenter - nextSpan / 2), new Date(nextCenter + nextSpan / 2), { animation: false });
+      startProgram(programRef.current, {
+        fromCenter: center,
+        toCenter: center,
+        fromSpan: span,
+        toSpan: nextSpan,
+        width,
+        now: performance.now(),
+        duration: PROGRAM_ZOOM_MS,
+      });
       callbacksRef.current.onGestureActivity?.(true);
-      callbacksRef.current.onTimeShift?.(new Date(nextCenter).getFullYear(), nextSpan / YEAR_MS);
-      callbacksRef.current.onGestureEnd?.(new Date(nextCenter).getFullYear());
-      callbacksRef.current.onGestureActivity?.(false);
+      runLoop();
       return;
     }
 
@@ -426,7 +527,7 @@ function VisTimelineWrapperComponent(
     const deltaPx = normalizeWheelDelta(rawDelta, event.deltaMode, width);
     if (deltaPx === 0) return;
     applyInput(deltaPx, 'wheel', width, event.clientX, event.shiftKey);
-  }, [applyInput]);
+  }, [applyInput, geometry, runLoop]);
 
   useEffect(() => {
     const element = containerRef.current;
@@ -438,8 +539,8 @@ function VisTimelineWrapperComponent(
       if (document.hidden) {
         cancelAnimationFrame(state.frame);
         state.frame = 0;
-      } else if (state.targetSpan > 0) {
-        runMotion();
+      } else if (state.targetSpan > 0 || programRef.current.active) {
+        runLoop();
       }
     };
     document.addEventListener('visibilitychange', onVisibilityChange);
@@ -450,40 +551,93 @@ function VisTimelineWrapperComponent(
       window.clearTimeout(settleTimerRef.current);
       window.clearTimeout(precisionTimerRef.current);
     };
-  }, [handlePointerDown, handleWheel, runMotion]);
+  }, [handlePointerDown, handleWheel, runLoop]);
+
+  /** Anime la fenêtre pour amener une année sous le trait. */
+  const programTo = useCallback((year: number, opts?: { spanYears?: number; animate?: boolean }) => {
+    const timeline = timelineRef.current;
+    if (!timeline) return;
+    const state = motionRef.current;
+    const { center, span } = geometry();
+    const targetSpan = opts?.spanYears !== undefined
+      ? clamp(opts.spanYears * YEAR_MS, MIN_SPAN_MS, MAX_SPAN_MS)
+      : span;
+    const targetCenter = clampCenterForSpan(msForYear(clamp(Math.round(year), MIN_YEAR, MAX_YEAR)), targetSpan);
+
+    // Commande instantanée : aucune animation, aucun gel de carte (autoplay).
+    if (opts?.animate === false) {
+      if (state.frame) {
+        cancelAnimationFrame(state.frame);
+        state.frame = 0;
+      }
+      resetGestureToWindow(state, targetCenter, targetSpan);
+      cancelProgram(programRef.current, targetCenter, targetSpan);
+      writeWindow(targetCenter, targetSpan);
+      publishFrame(targetCenter, targetSpan, 'program');
+      callbacksRef.current.onGestureActivity?.(false);
+      callbacksRef.current.onSettle?.(yearForMs(targetCenter));
+      return;
+    }
+
+    startProgram(programRef.current, {
+      fromCenter: center,
+      toCenter: targetCenter,
+      fromSpan: span,
+      toSpan: targetSpan,
+      width: containerRef.current?.getBoundingClientRect().width ?? 1,
+      now: performance.now(),
+    });
+    callbacksRef.current.onGestureActivity?.(true);
+    runLoop();
+  }, [geometry, publishFrame, runLoop, writeWindow]);
+
+  /** Zoome autour du trait : le centre, donc l'année, ne bouge pas. */
+  const zoomBy = useCallback((factor: number) => {
+    const { center, span } = geometry();
+    const targetSpan = clamp(span * factor, MIN_SPAN_MS, MAX_SPAN_MS);
+    if (Math.abs(targetSpan - span) < 1) return;
+    startProgram(programRef.current, {
+      fromCenter: center,
+      toCenter: center,
+      fromSpan: span,
+      toSpan: targetSpan,
+      width: containerRef.current?.getBoundingClientRect().width ?? 1,
+      now: performance.now(),
+      duration: PROGRAM_ZOOM_MS,
+    });
+    callbacksRef.current.onGestureActivity?.(true);
+    runLoop();
+  }, [geometry, runLoop]);
 
   useImperativeHandle(ref, () => ({
-    setWindow: (start: Date, end: Date, opts?: { animation?: boolean }) => {
-      resetGestureToWindow(
-        motionRef.current,
-        (start.getTime() + end.getTime()) / 2,
-        end.getTime() - start.getTime()
-      );
-      timelineRef.current?.setWindow(start, end, opts ?? { animation: false });
+    programTo,
+    zoomBy,
+    setWindow: (start: Date, end: Date) => {
+      const center = (start.getTime() + end.getTime()) / 2;
+      const span = end.getTime() - start.getTime();
+      resetGestureToWindow(motionRef.current, center, span);
+      cancelProgram(programRef.current, center, span);
+      writeWindow(center, span);
+      publishFrame(center, span, 'program');
     },
     setSelection: (ids: string[]) => timelineRef.current?.setSelection(ids),
     getWindow: () => timelineRef.current?.getWindow() ?? { start: new Date(), end: new Date() },
+    getCenterYear: () => yearForMs(geometry().center),
+    getTargetYear: () => {
+      const program = programRef.current;
+      if (program.active) return yearForMs(program.toCenter);
+      return yearForMs(geometry().center);
+    },
     fit: () => {
       const state = motionRef.current;
       state.seeded = false;
       timelineRef.current?.fit();
     },
-    moveTo: (time: Date, opts?: { animation?: boolean }) => {
-      const timeline = timelineRef.current;
-      if (timeline) {
-        const range = timeline.getWindow();
-        resetGestureToWindow(
-          motionRef.current,
-          time.getTime(),
-          range.end.getTime() - range.start.getTime()
-        );
-      }
-      timeline?.moveTo(time, opts);
-    },
-    zoomIn: (percentage: number) => timelineRef.current?.zoomIn(percentage),
-    zoomOut: (percentage: number) => timelineRef.current?.zoomOut(percentage),
+    moveTo: (time: Date) => programTo(time.getUTCFullYear()),
+    zoomIn: (percentage: number) => zoomBy(1 - percentage),
+    zoomOut: (percentage: number) => zoomBy(1 + percentage),
     setOptions: (options: TimelineOptions) => timelineRef.current?.setOptions(options),
-  }), []);
+  }), [geometry, programTo, publishFrame, writeWindow, zoomBy]);
 
   useEffect(() => {
     if (!containerRef.current) return;
@@ -492,25 +646,32 @@ function VisTimelineWrapperComponent(
     const timeline = new VisTimeline(containerRef.current, itemsDataSetRef.current, groupsDataSetRef.current, options);
     timelineRef.current = timeline;
     const applyInitialWindow = () => {
-      if (initialStart && initialEnd) timeline.setWindow(new Date(initialStart), new Date(initialEnd), { animation: false });
+      if (initialStart && initialEnd) {
+        const start = new Date(initialStart);
+        const end = new Date(initialEnd);
+        const center = (start.getTime() + end.getTime()) / 2;
+        const span = Math.max(end.getTime() - start.getTime(), MIN_SPAN_MS);
+        resetGestureToWindow(motionRef.current, center, span);
+        timeline.setWindow(start, end, { animation: false });
+        publishFrame(center, span, 'program');
+        // La frise est posée : on atterrit tout de suite, pour que la surcouche
+        // repasse en DOM et que l'axe corresponde à l'année affichée.
+        callbacksRef.current.onSettle?.(yearForMs(center));
+      }
       callbacksRef.current.onInitialWindowApplied?.();
     };
     const initialWindowTimer = window.setTimeout(applyInitialWindow, 0);
     // Store references so off() uses the same function objects as on()
-    const handleRangeChange = () => callbacksRef.current.onRangeChange?.();
-    const handleRangeChanged = () => callbacksRef.current.onRangeChanged?.();
-    timeline.on('click', handleClick);
-    timeline.on('rangechange', handleRangeChange);
-    timeline.on('rangechanged', handleRangeChanged);
-    timeline.on('mouseMove', handleMouseMove);
+    const handleClickHandler = handleClick;
+    const handleMouseMoveHandler = handleMouseMove;
+    timeline.on('click', handleClickHandler);
+    timeline.on('mouseMove', handleMouseMoveHandler);
     const customTimeIds = customTimeIdsRef.current;
     const motion = motionRef.current;
     return () => {
       window.clearTimeout(initialWindowTimer);
-      timeline.off('click', handleClick);
-      timeline.off('rangechange', handleRangeChange);
-      timeline.off('rangechanged', handleRangeChanged);
-      timeline.off('mouseMove', handleMouseMove);
+      timeline.off('click', handleClickHandler);
+      timeline.off('mouseMove', handleMouseMoveHandler);
       cancelAnimationFrame(motion.frame);
       motion.frame = 0;
       timeline.destroy();

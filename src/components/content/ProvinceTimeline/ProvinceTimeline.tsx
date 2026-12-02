@@ -169,7 +169,10 @@ export function ProvinceTimeline({ provinceId, metadata, testId = 'province-time
       if (item?.start) {
         const clickedYear = (item.start).getFullYear();
         if (clickedYear >= -2000 && clickedYear <= 2000) {
+          // Le trait est fixe : on demande le recentrage, la frise anime la
+          // fenêtre et committe l'année exacte à l'atterrissage.
           setYear(clickedYear);
+          useTimelineStore.getState().requestCenterOnYear(clickedYear);
         }
       }
     });

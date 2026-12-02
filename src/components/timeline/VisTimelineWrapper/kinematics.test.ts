@@ -1,18 +1,26 @@
 import { describe, expect, it } from 'vitest';
 import {
   advanceMotion,
+  advanceProgram,
   applyGestureInput,
+  cancelProgram,
   clamp,
   clampCenterForSpan,
   clampCenterMs,
   createGestureState,
+  createProgramState,
   decayVelocity,
   MAX_SPAN_MS,
   MIN_SPAN_MS,
   msForYear,
   normalizeWheelDelta,
+  PROGRAM_MAX_MS,
+  PROGRAM_MIN_MS,
+  PROGRAM_ZOOM_MS,
+  programDuration,
   smoothedVelocity,
   spanForSpeed,
+  startProgram,
   timeShift,
   YEAR_MS,
 } from './kinematics';
@@ -227,6 +235,91 @@ describe('timeline ergonomics — calibrated gestures', () => {
     expect(forwards.year).toBeLessThanOrEqual(2000);
     expect(backwards.year).toBeGreaterThanOrEqual(-2000);
     expect(forwards.spanYears).toBeLessThanOrEqual(MAX_SPAN_MS / YEAR_MS);
+  });
+
+  it('commande externe : le trait ne bouge pas, la fenêtre anime vers l’année', () => {
+    const state = createProgramState();
+    const from = msForYear(1000);
+    const to = msForYear(1500);
+    startProgram(state, {
+      fromCenter: from,
+      toCenter: to,
+      fromSpan: 500 * YEAR_MS,
+      toSpan: 500 * YEAR_MS,
+      width: 1658,
+      now: 0,
+    });
+    let previous = from;
+    let frames = 0;
+    for (let now = 0; now <= state.duration + 32; now += 16) {
+      const motion = advanceProgram(state, now);
+      frames += 1;
+      expect(motion.center).toBeGreaterThanOrEqual(from - 1);
+      expect(motion.center).toBeLessThanOrEqual(to + 1);
+      expect(motion.center).toBeGreaterThanOrEqual(previous - 1);
+      previous = motion.center;
+    }
+    expect(frames).toBeLessThan(60);
+    expect(state.active).toBe(false);
+    expect(state.toCenter).toBe(to);
+  });
+
+  it('commande externe : durée bornée et croissante avec la distance', () => {
+    const span = 500 * YEAR_MS;
+    const short = programDuration(msForYear(1000), msForYear(1010), span, 1658);
+    const long = programDuration(msForYear(1000), msForYear(1500), span, 1658);
+    expect(short).toBeGreaterThanOrEqual(PROGRAM_MIN_MS);
+    expect(long).toBeLessThanOrEqual(PROGRAM_MAX_MS);
+    expect(long).toBeGreaterThan(short);
+  });
+
+  it('commande externe : le zoom garde le centre strictement fixe', () => {
+    const state = createProgramState();
+    const center = msForYear(1200);
+    startProgram(state, {
+      fromCenter: center,
+      toCenter: center,
+      fromSpan: 500 * YEAR_MS,
+      toSpan: 1000 * YEAR_MS,
+      width: 1658,
+      now: 0,
+      duration: PROGRAM_ZOOM_MS,
+    });
+    const middle = advanceProgram(state, PROGRAM_ZOOM_MS / 2);
+    expect(middle.center).toBe(center);
+    expect(middle.span).toBeGreaterThan(500 * YEAR_MS);
+    expect(middle.span).toBeLessThan(1000 * YEAR_MS);
+  });
+
+  it('commande externe : annulation figée sur l’état courant', () => {
+    const state = createProgramState();
+    startProgram(state, {
+      fromCenter: msForYear(1000),
+      toCenter: msForYear(1400),
+      fromSpan: 500 * YEAR_MS,
+      toSpan: 500 * YEAR_MS,
+      width: 1658,
+      now: 0,
+    });
+    const middle = advanceProgram(state, 200);
+    cancelProgram(state, middle.center, middle.span);
+    const after = advanceProgram(state, 5000);
+    expect(after.active).toBe(false);
+    expect(after.center).toBe(middle.center);
+    expect(after.span).toBe(middle.span);
+  });
+
+  it('commande externe : cible bornée aux extrémités', () => {
+    const state = createProgramState();
+    startProgram(state, {
+      fromCenter: msForYear(1000),
+      toCenter: msForYear(5000),
+      fromSpan: 500 * YEAR_MS,
+      toSpan: 500 * YEAR_MS,
+      width: 1658,
+      now: 0,
+    });
+    expect(new Date(state.toCenter).getFullYear()).toBe(2000);
   });
 
   it('settles within one second after the last input', () => {

@@ -404,17 +404,26 @@ test.describe('Map Integration Checks', () => {
     expect(yearLabels).toBeGreaterThan(5);
   });
 
-  test('should have clickable year marker label', async ({ page }) => {
+  test('should have a fixed playhead with a clickable year label', async ({ page }) => {
     await page.goto(`${BASE_URL}/?year=1000`, { waitUntil: 'networkidle' });
 
     // Wait for vis-timeline to render
     await page.waitForTimeout(5000);
 
-    // Check that the year marker label exists
-    const yearMarker = page.locator('.vis-custom-time.selectedYear');
-    const count = await yearMarker.count();
-    console.log(`   Year marker elements found: ${String(count)}`);
-    expect(count).toBeGreaterThan(0);
+    // Le trait est une règle fixe (plus un marqueur vis-timeline) : il doit
+    // être exactement au centre de la frise, badge d'année cliquable au-dessus.
+    const playhead = page.locator('[data-testid="timeline-playhead"]');
+    expect(await playhead.count()).toBe(1);
+
+    const timelineBox = await page.locator('[data-testid="timeline"]').boundingBox();
+    const lineBox = await page.locator('[data-testid="timeline-center-line"]').boundingBox();
+    expect(timelineBox).not.toBeNull();
+    expect(lineBox).not.toBeNull();
+    const offset = Math.abs(
+      lineBox!.x + lineBox!.width / 2 - (timelineBox!.x + timelineBox!.width / 2)
+    );
+    console.log(`   Playhead offset from center: ${offset.toFixed(2)}px`);
+    expect(offset).toBeLessThan(2);
   });
 });
 

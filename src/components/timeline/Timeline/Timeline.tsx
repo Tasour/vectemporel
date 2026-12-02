@@ -1,9 +1,15 @@
 /**
  * Timeline Component
  *
- * Main container component for the timeline navigation bar.
- * Fixed at the bottom of the viewport with expandable height.
- * Uses React Portal to render outside the main DOM hierarchy.
+ * Barre de navigation temporelle fixée en bas du viewport.
+ *
+ * **Invariant central : le trait rouge est immobile.** C'est une règle CSS à
+ * 50 %, pas un marqueur vis : l'année sous le trait est, par construction, le
+ * centre de la fenêtre. Un changement d'année externe (clic, dialogue, URL,
+ * épopée, autoplay) **anime la fenêtre** — le contenu défile sous le trait.
+ *
+ * vis-timeline est un pur afficheur : il ne renvoie jamais de position, donc
+ * le chargement des données ne peut pas déplacer la frise.
  *
  * Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 6.2, 6.4, 6.5
  */
@@ -16,15 +22,14 @@ import type { EpicItem } from '../../../stores/timelineStore';
 import { useUIStore } from '../../../stores/uiStore';
 import { useMapStore } from '../../../stores/mapStore';
 import { useIsMobile } from '../../../hooks/useIsMobile';
-import { dateToYear, formatYearForDisplay, MAX_YEAR, MIN_YEAR, yearToDate } from '../../../utils/yearUtils';
-import { YEAR_MS } from '../VisTimelineWrapper/kinematics';
+import { clampYear, formatYearForDisplay, MAX_YEAR, MIN_YEAR } from '../../../utils/yearUtils';
+import { MIN_VIEW_YEAR, MAX_VIEW_YEAR } from '../VisTimelineWrapper/kinematics';
 import { hapticDetents } from '../VisTimelineWrapper/haptics';
 import { YearDialog } from '../YearDialog/YearDialog';
 import TimelineOverlay, { type TimelineOverlayHandle } from '../TimelineOverlay/TimelineOverlay';
 import { AutoplayMenu } from '../AutoplayMenu/AutoplayMenu';
 import { EpicSearchAutocomplete } from '../EpicSearchAutocomplete/EpicSearchAutocomplete';
-import { VisTimelineWrapper, type TimelineItem, type TimelineGroup, type TimelineOptions, type VisTimelineRef, type TimelineClickEvent } from '../VisTimelineWrapper/VisTimelineWrapper';
-import { YearMarkerLabel } from '../YearMarkerLabel';
+import { VisTimelineWrapper, type TimelineItem, type TimelineGroup, type TimelineFrame, type TimelineOptions, type VisTimelineRef, type TimelineClickEvent } from '../VisTimelineWrapper/VisTimelineWrapper';
 import styles from './Timeline.module.css';
 
 /**
@@ -56,6 +61,9 @@ export const TIMELINE_HEIGHT_EXPANDED = 280;
 export const TIMELINE_HEIGHT_COLLAPSED_MOBILE = 64;
 export const TIMELINE_HEIGHT_EXPANDED_MOBILE = 220;
 
+/** Cadence maximale d'écriture de l'année dans le store pendant un geste. */
+const LIVE_YEAR_COMMIT_MS = 250;
+
 /**
  * Color dot HTML for each epic type — used as a visual category indicator.
  */
@@ -72,12 +80,6 @@ const TYPE_DOT_COLORS: Record<string, string> = {
 /**
  * Timeline Component
  *
- * The main container component that orchestrates all timeline functionality.
- * - Fixed position at bottom of viewport
- * - Height transitions between 120px (collapsed) and 400px (expanded)
- * - Contains all sub-components
- * - Manages vis.js timeline instance lifecycle
- *
  * @param props - Timeline component props
  * @returns Timeline React component
  */
@@ -88,14 +90,12 @@ export const Timeline: React.FC<TimelineProps> = ({
 }) => {
   const {
     selectedYear,
-    suggestedYear,
     isExpanded,
     isAutoplayActive,
     isAutoplayMenuOpen,
     isSearchOpen,
     isYearDialogOpen,
     autoplayConfig,
-    setYear,
     setAutoplayConfig,
     startAutoplay,
     setNotDefaultView,
@@ -109,35 +109,25 @@ export const Timeline: React.FC<TimelineProps> = ({
 
   // Get right drawer state to shift timeline away from it
   const rightDrawerOpen = useUIStore((state) => state.rightDrawerOpen);
-  const hapticsMode = useUIStore((state) => state.hapticsMode);
-  const bottomToolsOpen = useUIStore((state) => state.bottomToolsOpen);
   // Get openRightDrawer from uiStore for epic click handling
   // Requirements: 6.3
   const openRightDrawer = useUIStore((state) => state.openRightDrawer);
-  // Ref for the vis-timeline wrapper
+
   const timelineRef = useRef<VisTimelineRef>(null);
-  const isMobile = useIsMobile();
-  const skipRangeSyncUntilRef = useRef(0);
-  const initialWindowReadyRef = useRef(false);
-  const lastWindowCenterRef = useRef(selectedYear);
-  const lastBufferRef = useRef(0);
-  const gestureTimerRef = useRef(0);
-  const guardWindowRef = useRef(true);
-  const suppressClickRef = useRef(false);
-  const mobileBadgeRef = useRef<HTMLButtonElement>(null);
-  const detentTimerRef = useRef(0);
-  const lastOverlayRef = useRef(0);
+  const playheadRef = useRef<HTMLButtonElement>(null);
   const overlayRef = useRef<TimelineOverlayHandle>(null);
+  const isMobile = useIsMobile();
+  const suppressClickRef = useRef(false);
+  const detentTimerRef = useRef(0);
+  /** Largeur de fenêtre de la dernière frame, en années. */
   const lastSpanRef = useRef(500);
-  const hasUserInteractedRef = useRef(false);
-  const lastYearCommitRef = useRef(0);
-  /** Commit d'année post-geste, déclenché par le `rangechanged` de vis-timeline. */
-  const pendingFinalYearRef = useRef<number | null>(null);
-  const pendingYearFrameRef = useRef(0);
-  const pendingYearTimerRef = useRef(0);
-  /** La fenêtre vis peut arriver en retard : on ignore ses écritures jusqu'à convergence. */
-  const suppressRangeYearRef = useRef(false);
-  const suppressRangeTimerRef = useRef(0);
+  /** Dernière écriture de l'année dans le store (throttle du geste). */
+  const lastCommitRef = useRef(0);
+
+  // Le texte du trait n'est jamais réécrit par React : React le remettrait à
+  // une valeur vieille de 250 ms à chaque rendu. Il est piloté à la rAF.
+  const [initialLabel] = useState(() => formatYearForDisplay(useTimelineStore.getState().selectedYear));
+  const [initialAria] = useState(() => `Choisir l’année ${initialLabel}`);
 
   // Zoom hint visibility — shown briefly on first render
   const [showZoomHint, setShowZoomHint] = useState(true);
@@ -168,7 +158,7 @@ export const Timeline: React.FC<TimelineProps> = ({
     const startYear = epic.start.getFullYear();
     const endYear = epic.end.getFullYear();
     const title = epic.content;
-    
+
     switch (epic.subtype) {
       case 'ew': // War - show year range
         return `<img class="tsTicks warIcon timelineTooltipIcon" src="/images/transparent.png" alt="" /><span style="padding-left: 20px">${String(startYear)}-${String(endYear)} </span>: <b>${title}</b>`;
@@ -184,7 +174,6 @@ export const Timeline: React.FC<TimelineProps> = ({
   /**
    * Transform EpicItem to TimelineItem format
    * Requirements: 6.2, 6.4, 6.5
-   * Matches production Map.js epic item formatting
    */
   const transformEpicToTimelineItem = useCallback((epic: EpicItem, _index: number): TimelineItem => {
     const dot = getDotHtml(epic.subtype);
@@ -208,38 +197,35 @@ export const Timeline: React.FC<TimelineProps> = ({
    */
   const timelineItems = useMemo((): TimelineItem[] => {
     const filteredEpics = getFilteredEpicItems();
-    console.log('[Timeline] Filtered epic items count:', filteredEpics.length);
-    const items = filteredEpics.map((epic, index) => transformEpicToTimelineItem(epic, index));
-    if (items.length > 0) {
-      console.log('[Timeline] Sample timeline item:', items[0]);
-    }
-    return items;
+    return filteredEpics.map((epic, index) => transformEpicToTimelineItem(epic, index));
   // eslint-disable-next-line react-hooks/exhaustive-deps -- epicItems and epicFilters trigger recompute when store data changes; getFilteredEpicItems reads them internally
   }, [getFilteredEpicItems, transformEpicToTimelineItem, epicItems, epicFilters]);
 
   /**
-   * Timeline options configuration
-   * Matches production MapTimeline.js settings
+   * Fenêtre initiale de la frise. Elle est recalculée à chaque rendu à partir
+   * de l'état courant : si le composant est remonté (changement de format
+   * mobile ↔ desktop), la frise repart de l'année et du zoom en cours, jamais
+   * de la valeur du premier montage.
    */
+  const initialSpanYears = overlayRange ? overlayRange.end - overlayRange.start : 500;
+  const initialStart = (() => {
+    const d = new Date(0);
+    d.setUTCFullYear(Math.round(selectedYear - initialSpanYears / 2), 0, 1);
+    return d.toISOString();
+  })();
+  const initialEnd = (() => {
+    const d = new Date(0);
+    d.setUTCFullYear(Math.round(selectedYear + initialSpanYears / 2), 0, 1);
+    return d.toISOString();
+  })();
+
   /**
-   * Compute a tighter default view window centered on the selected year (~500yr range)
+   * Timeline options configuration
+   *
+   * Les bornes sont **statiques** : la marge vaut une demi-fenêtre maximale,
+   * donc chaque année de [-2000, 2000] reste centrable à n'importe quel zoom.
+   * Plus aucun `setOptions` pendant l'usage, donc plus de reflow en geste.
    */
-  const viewStart = useMemo(() => {
-    const y = selectedYear - 250;
-    const d = new Date(0, 0, 1);
-    d.setFullYear(y);
-    return d.toISOString();
-  // eslint-disable-next-line react-hooks/exhaustive-deps -- intentionally computed once on mount; selectedYear changes should not reset the user's scroll position
-  }, []);
-
-  const viewEnd = useMemo(() => {
-    const y = selectedYear + 250;
-    const d = new Date(0, 0, 1);
-    d.setFullYear(y);
-    return d.toISOString();
-  // eslint-disable-next-line react-hooks/exhaustive-deps -- intentionally computed once on mount; selectedYear changes should not reset the user's scroll position
-  }, []);
-
   const timelineOptions = useMemo((): TimelineOptions => ({
     width: '100%',
     height: isExpanded
@@ -249,8 +235,8 @@ export const Timeline: React.FC<TimelineProps> = ({
       : isMobile
         ? TIMELINE_HEIGHT_COLLAPSED_MOBILE
         : TIMELINE_HEIGHT_COLLAPSED,
-    min: '-002500-01-01',
-    max: '2500-01-01',
+    min: new Date(new Date(0).setUTCFullYear(MIN_VIEW_YEAR, 0, 1)).toISOString(),
+    max: new Date(new Date(0).setUTCFullYear(MAX_VIEW_YEAR, 0, 1)).toISOString(),
     zoomMin: 315360000000,
     stack: isExpanded,
     showCurrentTime: false,
@@ -265,183 +251,110 @@ export const Timeline: React.FC<TimelineProps> = ({
     timeAxis: { scale: 'year', step: 100 },
   }), [isExpanded, isMobile]);
 
-  /**
-   * Custom time marker for current year
-   * Uses 'selectedYear' as the ID to match production CSS class .vis-custom-time.selectedYear
-   */
-  const customTimes = useMemo(() => ({
-    selectedYear: new Date(new Date(0, 1, 1).setFullYear(selectedYear)).toISOString(),
-  }), [selectedYear]);
+  /** Commande unique : anime la fenêtre pour amener `year` sous le trait. */
+  const commandYear = useCallback((year: number, options?: { spanYears?: number; animate?: boolean }) => {
+    timelineRef.current?.programTo(clampYear(year), options);
+  }, []);
 
   /**
    * Handle epic item click
    * Requirements: 6.3
    * Opens the right drawer with the epic's Wikipedia article
-   * Zooms timeline to show the epic's date range (like production _flyTo)
-   * Flies the map to show the epic's related locations
+   * Frames the epic's date range and flies the map to its locations
    */
   const handleEpicClick = useCallback((event: TimelineClickEvent) => {
     if (suppressClickRef.current) return;
-    if (event.item) {
-      // Find the clicked epic item
-      const filteredEpics = getFilteredEpicItems();
-      const clickedEpic = filteredEpics.find(epic => epic.id === event.item);
-      if (clickedEpic) {
-        // Call optional callback if provided
-        if (onEpicSelect) {
-          onEpicSelect(clickedEpic);
-        }
-        
-        // Zoom timeline to show the epic's date range — matches production _flyTo
-        // Padding scales with the epic duration (min 50 yrs, 20% of duration)
-        if (timelineRef.current) {
-          const startYear = clickedEpic.start.getFullYear();
-          const endYear = clickedEpic.end.getFullYear();
-          const duration = Math.max(1, endYear - startYear);
-          const padding = Math.max(50, Math.round(duration * 0.2));
-          const zoomStart = new Date(new Date(0, 1, 1).setFullYear(startYear - padding));
-          const zoomEnd = new Date(new Date(0, 1, 1).setFullYear(endYear + padding));
+    if (!event.item) return;
+    const filteredEpics = getFilteredEpicItems();
+    const clickedEpic = filteredEpics.find(epic => epic.id === event.item);
+    if (!clickedEpic) return;
 
-          timelineRef.current.setWindow(zoomStart, zoomEnd);
+    if (onEpicSelect) onEpicSelect(clickedEpic);
 
-          // Select the item after zoom animation
-          setTimeout(() => {
-            timelineRef.current?.setSelection([String(event.item)]);
-          }, 500);
-        }
-        
-        // Set year to the epic's start year
-        setYear(clickedEpic.start.getFullYear());
-        setNotDefaultView();
-        
-        // Fetch epic linked content and fly map to show coordinates
-        // This matches production behavior where clicking an epic flies the map
-        void fetchEpicCoordinates(clickedEpic.id).then((coordinates) => {
-          if (coordinates.length > 0) {
-            // Calculate center and bounds of all coordinates
-            const lngs = coordinates.map(c => c[0]);
-            const lats = coordinates.map(c => c[1]);
-            const minLng = Math.min(...lngs);
-            const maxLng = Math.max(...lngs);
-            const minLat = Math.min(...lats);
-            const maxLat = Math.max(...lats);
-            
-            // Calculate center
-            const centerLng = (minLng + maxLng) / 2;
-            const centerLat = (minLat + maxLat) / 2;
-            
-            // Calculate zoom level matching Mapbox fitBounds approximation:
-            // World is 360° wide. Viewport is ~1400px. Tile is 256px at zoom 0.
-            // zoom = log2(360 / spread) - log2(viewport/256) clamped to 2..7
-            const lngSpread = Math.max(maxLng - minLng, 0.1);
-            const latSpread = Math.max(maxLat - minLat, 0.1);
-            const zoomLng = Math.log2(360 / lngSpread) - Math.log2(1400 / 256);
-            const zoomLat = Math.log2(180 / latSpread) - Math.log2(900 / 256);
-            let zoom = Math.min(zoomLng, zoomLat) - 0.5; // -0.5 for padding
-            zoom = Math.max(2, Math.min(7, zoom));
-            
-            console.log('[Timeline] Flying map to epic coordinates:', { centerLng, centerLat, zoom, coordinateCount: coordinates.length });
-            
-            // Get flyTo from mapStore and fly to the center
-            const { flyTo } = useMapStore.getState();
-            flyTo({
-              latitude: centerLat,
-              longitude: centerLng,
-              zoom,
-              duration: 2000,
-            });
-          }
-        });
-        
-        // Open right drawer with epic content if wiki URL is available
-        // Requirements: 6.3 - WHEN an epic item is clicked, THE UIStore SHALL open the right drawer
-        if (clickedEpic.wiki) {
-          openRightDrawer({
-            type: 'epic',
-            epicId: clickedEpic.id,
-            epicName: clickedEpic.content,
-            wikiUrl: clickedEpic.wiki,
-          });
-        }
+    // Cadre l'épopée : le trait marque le milieu de sa durée.
+    const startYear = clickedEpic.start.getFullYear();
+    const endYear = clickedEpic.end.getFullYear();
+    const duration = Math.max(1, endYear - startYear);
+    const padding = Math.max(50, Math.round(duration * 0.2));
+    commandYear((startYear + endYear) / 2, { spanYears: duration + 2 * padding });
+
+    setTimeout(() => {
+      timelineRef.current?.setSelection([String(event.item)]);
+    }, 550);
+
+    setNotDefaultView();
+
+    // Fetch epic linked content and fly map to show coordinates
+    void fetchEpicCoordinates(clickedEpic.id).then((coordinates) => {
+      if (coordinates.length > 0) {
+        const lngs = coordinates.map(c => c[0]);
+        const lats = coordinates.map(c => c[1]);
+        const minLng = Math.min(...lngs);
+        const maxLng = Math.max(...lngs);
+        const minLat = Math.min(...lats);
+        const maxLat = Math.max(...lats);
+
+        const centerLng = (minLng + maxLng) / 2;
+        const centerLat = (minLat + maxLat) / 2;
+
+        // World is 360° wide. Viewport is ~1400px. Tile is 256px at zoom 0.
+        const lngSpread = Math.max(maxLng - minLng, 0.1);
+        const latSpread = Math.max(maxLat - minLat, 0.1);
+        const zoomLng = Math.log2(360 / lngSpread) - Math.log2(1400 / 256);
+        const zoomLat = Math.log2(180 / latSpread) - Math.log2(900 / 256);
+        let zoom = Math.min(zoomLng, zoomLat) - 0.5; // -0.5 for padding
+        zoom = Math.max(2, Math.min(7, zoom));
+
+        const { flyTo } = useMapStore.getState();
+        flyTo({ latitude: centerLat, longitude: centerLng, zoom, duration: 2000 });
       }
-    }
-  }, [getFilteredEpicItems, onEpicSelect, openRightDrawer, setNotDefaultView, setYear]);
+    });
 
-  /**
-   * Handle timeline click (not on an item) - set year
-   */
+    if (clickedEpic.wiki) {
+      openRightDrawer({
+        type: 'epic',
+        epicId: clickedEpic.id,
+        epicName: clickedEpic.content,
+        wikiUrl: clickedEpic.wiki,
+      });
+    }
+  }, [commandYear, getFilteredEpicItems, onEpicSelect, openRightDrawer, setNotDefaultView]);
+
+  /** Clic sur le fond : l'année cliquée vient sous le trait. */
   const handleTimelineClick = useCallback((event: TimelineClickEvent) => {
     if (suppressClickRef.current) return;
-    if (!event.item) {
-      const clickedYear = event.time.getFullYear();
-      setYear(clickedYear);
-      setNotDefaultView();
-    }
-  }, [setNotDefaultView, setYear]);
-
-  /** Recentre la fenêtre sur une année sans répercuter le mouvement sur le store. */
-  const centerOnYear = useCallback((year: number, animated = false) => {
-    const timeline = timelineRef.current;
-    if (!timeline) return;
-    skipRangeSyncUntilRef.current = performance.now() + (animated ? 450 : 60);
-    timeline.moveTo(yearToDate(year), { animation: animated });
-  }, []);
+    if (event.item) return;
+    commandYear(event.time.getUTCFullYear());
+    setNotDefaultView();
+  }, [commandYear, setNotDefaultView]);
 
   useEffect(() => {
     if (centerOnYearRequest === null) return;
-    centerOnYear(centerOnYearRequest);
+    commandYear(centerOnYearRequest);
     clearCenterOnYearRequest();
-  }, [centerOnYear, centerOnYearRequest, clearCenterOnYearRequest]);
+  }, [commandYear, centerOnYearRequest, clearCenterOnYearRequest]);
 
   const handleYearDialogClose = useCallback(() => {
     useTimelineStore.setState({ isYearDialogOpen: false });
   }, []);
 
   const handleYearDialogSubmit = useCallback((year: number) => {
-    lastWindowCenterRef.current = year;
-    setYear(year);
+    commandYear(year);
     useTimelineStore.setState({ isYearDialogOpen: false });
     setNotDefaultView();
-    // Move the timeline viewport to center on the new year
-    if (isMobile) centerOnYear(year, true);
-    else if (timelineRef.current) {
-      const targetDate = new Date(new Date(0, 1, 1).setFullYear(year));
-      timelineRef.current.moveTo(targetDate, { animation: true });
-    }
-  }, [centerOnYear, isMobile, setNotDefaultView, setYear]);
+  }, [commandYear, setNotDefaultView]);
 
   const zoomBy = useCallback((factor: number) => {
-    const timeline = timelineRef.current;
-    if (!timeline) return;
-    const range = timeline.getWindow();
-    const spanMs = range.end.getTime() - range.start.getTime();
-    const centerMs = (range.start.getTime() + range.end.getTime()) / 2;
-    const nextSpan = Math.min(4500 * YEAR_MS, Math.max(40 * YEAR_MS, spanMs * factor));
-    const minCenter = yearToDate(MIN_YEAR).getTime() + nextSpan / 2;
-    const maxCenter = yearToDate(MAX_YEAR).getTime() - nextSpan / 2;
-    const nextCenter = Math.max(minCenter, Math.min(maxCenter, centerMs));
-    const start = new Date(nextCenter - nextSpan / 2);
-    const end = new Date(nextCenter + nextSpan / 2);
-    timeline.setWindow(start, end);
-    const year = dateToYear(new Date(nextCenter));
-    setOverlayRange({ start: year - nextSpan / YEAR_MS / 2, end: year + nextSpan / YEAR_MS / 2 });
-    setYear(year);
-    setNotDefaultView();
-  }, [setNotDefaultView, setYear]);
+    timelineRef.current?.zoomBy(factor);
+  }, []);
 
   const stepYear = useCallback((delta: number) => {
-    const timeline = timelineRef.current;
-    const next = Math.max(MIN_YEAR, Math.min(MAX_YEAR, selectedYear + delta));
-    setYear(next);
+    // La cible du programme en cours sert de base : cinq appuis rapides
+    // avancent de cinq ans, même si l'animation précédente n'est pas finie.
+    const current = timelineRef.current?.getTargetYear() ?? selectedYear;
+    commandYear(clampYear(current + delta));
     setNotDefaultView();
-    if (!timeline) return;
-    const range = timeline.getWindow();
-    const span = range.end.getTime() - range.start.getTime();
-    const center = yearToDate(next).getTime();
-    skipRangeSyncUntilRef.current = performance.now() + 600;
-    timeline.setWindow(new Date(center - span / 2), new Date(center + span / 2));
-    setOverlayRange({ start: next - span / YEAR_MS / 2, end: next + span / YEAR_MS / 2 });
-  }, [selectedYear, setNotDefaultView, setYear]);
+  }, [commandYear, selectedYear, setNotDefaultView]);
 
   const handleTimelineKeyDown = useCallback((event: React.KeyboardEvent<HTMLDivElement>) => {
     if (event.target !== event.currentTarget) return;
@@ -459,28 +372,24 @@ export const Timeline: React.FC<TimelineProps> = ({
       zoomBy(1.5);
     } else if (event.key === 'Home') {
       event.preventDefault();
-      setYear(MIN_YEAR);
+      commandYear(MIN_YEAR);
       setNotDefaultView();
     } else if (event.key === 'End') {
       event.preventDefault();
-      setYear(MAX_YEAR);
+      commandYear(MAX_YEAR);
       setNotDefaultView();
     }
-  }, [setNotDefaultView, setYear, stepYear, zoomBy]);
+  }, [commandYear, setNotDefaultView, stepYear, zoomBy]);
 
   const pulseDetent = useCallback(() => {
-    const targets: Element[] = [];
-    const desktopLabel = document.querySelector('.vis-custom-time.selectedYear button');
-    if (desktopLabel) targets.push(desktopLabel);
-    if (mobileBadgeRef.current) targets.push(mobileBadgeRef.current);
-    for (const target of targets) {
-      target.classList.remove('timeline-detent-pulse');
-      target.getBoundingClientRect();
-      target.classList.add('timeline-detent-pulse');
-    }
+    const target = playheadRef.current;
+    if (!target) return;
+    target.classList.remove('timeline-detent-pulse');
+    void target.getBoundingClientRect();
+    target.classList.add('timeline-detent-pulse');
     window.clearTimeout(detentTimerRef.current);
     detentTimerRef.current = window.setTimeout(() => {
-      for (const target of targets) target.classList.remove('timeline-detent-pulse');
+      target.classList.remove('timeline-detent-pulse');
     }, 180);
   }, []);
 
@@ -499,155 +408,68 @@ export const Timeline: React.FC<TimelineProps> = ({
   }, []);
 
   const handleEpicSearchSelect = useCallback((epic: EpicItem, startYear: number, endYear: number) => {
-    lastWindowCenterRef.current = (startYear + endYear) / 2;
-    // Navigate timeline to the epic's date range
-    if (timelineRef.current) {
-      const startDate = new Date(new Date(0, 1, 1).setFullYear(startYear));
-      const endDate = new Date(new Date(0, 1, 1).setFullYear(endYear));
-      timelineRef.current.setWindow(startDate, endDate);
-    }
-    // Set year to the epic's start year
-    setYear(startYear);
+    const span = Math.max(60, endYear - startYear + 80);
+    commandYear((startYear + endYear) / 2, { spanYears: span });
     useTimelineStore.setState({ isSearchOpen: false });
     setNotDefaultView();
-    
-    // Call optional callback if provided
-    if (onEpicSelect) {
-      onEpicSelect(epic);
-    }
-  }, [setNotDefaultView, setYear, onEpicSelect]);
+    if (onEpicSelect) onEpicSelect(epic);
+  }, [commandYear, setNotDefaultView, onEpicSelect]);
 
   const handleAutoplayStart = useCallback(() => {
     startAutoplay();
     closeAutoplayMenu();
   }, [startAutoplay, closeAutoplayMenu]);
 
-  /** Élargit les bornes pour que chaque année sélectionnable puisse rester centrée. */
-  const applyDynamicBounds = useCallback((startYear: number, endYear: number) => {
-    const span = Math.max(1, endYear - startYear);
-    const margin = Math.max(250, Math.ceil(span / 2));
-    if (Math.abs(margin - lastBufferRef.current) < 25) return;
-    lastBufferRef.current = margin;
-    const timeline = timelineRef.current;
-    if (!timeline) return;
-    timeline.setOptions({
-      min: yearToDate(MIN_YEAR - margin).toISOString(),
-      max: yearToDate(MAX_YEAR + margin).toISOString(),
-    });
-  }, []);
-
-  const flushPendingYear = useCallback(() => {
-    const year = pendingFinalYearRef.current;
-    if (year === null) return;
-    pendingFinalYearRef.current = null;
-    window.clearTimeout(pendingYearTimerRef.current);
-    cancelAnimationFrame(pendingYearFrameRef.current);
-    pendingYearFrameRef.current = requestAnimationFrame(() => {
-      pendingYearFrameRef.current = 0;
-      if (useTimelineStore.getState().isGestureActive) return;
-      if (year !== useTimelineStore.getState().selectedYear) setYear(year);
-    });
-  }, [setYear]);
-
-  const handleOverlayRangeChanged = useCallback((updateBounds = true) => {
-    const windowRange = timelineRef.current?.getWindow();
-    if (!windowRange) return;
-    const startYear = dateToYear(windowRange.start);
-    const endYear = dateToYear(windowRange.end);
-    setOverlayRange({ start: startYear, end: endYear });
-    if (pendingFinalYearRef.current !== null) flushPendingYear();
-    if (updateBounds && !useTimelineStore.getState().isGestureActive) applyDynamicBounds(startYear, endYear);
-  }, [applyDynamicBounds, flushPendingYear]);
-
   /**
-   * Commit d'année post-geste : on laisse la frise peindre sa fenêtre finale
-   * avant de réveiller la carte. Sans ce décalage, le rendu MapLibre sature le
-   * thread principal et vis-timeline n'applique sa fenêtre qu'une seconde plus
-   * tard (la frise semblait revenir à sa position initiale).
+   * Frame de la frise : le trait et les graduations sont peints à la rAF, sans
+   * rendu React. L'année n'entre dans le store que 4 fois par seconde pendant
+   * un geste — et exactement à l'atterrissage.
    */
-  const commitYearAfterPaint = useCallback((year: number) => {
-    pendingFinalYearRef.current = year;
-    window.clearTimeout(pendingYearTimerRef.current);
-    // Repli si vis-timeline ne publie pas de `rangechanged` (fenêtre inchangée).
-    pendingYearTimerRef.current = window.setTimeout(flushPendingYear, 300);
-  }, [flushPendingYear]);
+  const handleFrame = useCallback((frame: TimelineFrame) => {
+    const { year, spanYears, phase } = frame;
+    lastSpanRef.current = spanYears;
+    if (playheadRef.current) playheadRef.current.textContent = formatYearForDisplay(year);
+    overlayRef.current?.draw(year - spanYears / 2, year + spanYears / 2);
+    if (phase === 'program') overlayRef.current?.setGesture(true);
 
-  useEffect(() => () => {
-    cancelAnimationFrame(pendingYearFrameRef.current);
-    window.clearTimeout(pendingYearTimerRef.current);
-    window.clearTimeout(suppressRangeTimerRef.current);
+    const now = performance.now();
+    if (now - lastCommitRef.current < LIVE_YEAR_COMMIT_MS) return;
+    lastCommitRef.current = now;
+    const store = useTimelineStore.getState();
+    if (year !== store.selectedYear) store.setYear(year);
   }, []);
 
-  /** Remet la fenêtre autour de l'année courante après un saut automatique. */
-  const restoreWindow = useCallback((year: number) => {
-    const timeline = timelineRef.current;
-    if (!timeline) return;
-    skipRangeSyncUntilRef.current = performance.now() + 80;
-    timeline.setWindow(yearToDate(year - 250), yearToDate(year + 250));
-    lastWindowCenterRef.current = year;
+  /** Atterrissage : année exacte, une seule écriture, remise en DOM de la frise. */
+  const handleSettle = useCallback((year: number) => {
+    lastCommitRef.current = 0;
+    const span = lastSpanRef.current;
+    setOverlayRange({ start: year - span / 2, end: year + span / 2 });
+    overlayRef.current?.setGesture(false);
+    const store = useTimelineStore.getState();
+    if (year !== store.selectedYear) store.setYear(year);
+    store.setNotDefaultView();
+    useMapStore.getState().flushGestureMarkers();
+    if (playheadRef.current) {
+      playheadRef.current.setAttribute('aria-label', `Choisir l’année ${formatYearForDisplay(year)}`);
+    }
   }, []);
 
-  // L'ajout des épopées peut faire recalculer la fenêtre par vis-timeline.
-  useEffect(() => {
-    if (
-      timelineItems.length === 0 ||
-      !initialWindowReadyRef.current ||
-      hasUserInteractedRef.current ||
-      useTimelineStore.getState().isGestureActive
-    ) return;
-    restoreWindow(useTimelineStore.getState().selectedYear);
-  }, [restoreWindow, timelineItems.length]);
-
-  /** Sur mobile, l'année est celle qui passe sous le trait central fixe. */
-  const handleRangeChange = useCallback(() => {
-    const timeline = timelineRef.current;
-    if (!timeline || !initialWindowReadyRef.current) return;
-    const windowRange = timeline.getWindow();
-    const center = new Date((windowRange.start.getTime() + windowRange.end.getTime()) / 2);
-    const year = dateToYear(center);
-    // Un saut brutal vers l'année courante est un défaut d'initialisation de
-    // vis-timeline, pas un geste utilisateur : on restaure la fenêtre voulue.
-    const gestureActive = useTimelineStore.getState().isGestureActive;
-    if (guardWindowRef.current && !gestureActive && Math.abs(year - lastWindowCenterRef.current) > 300) {
-      restoreWindow(useTimelineStore.getState().selectedYear);
-      return;
-    }
-    lastWindowCenterRef.current = year;
-    handleOverlayRangeChanged(false);
-    // Pendant un geste, `onTimeShift` est l'unique écrivain de l'année : lire
-    // ici la fenêtre vis-timeline, parfois en retard, provoquait un aller-retour.
-    if (gestureActive) return;
-    if (!isMobile || performance.now() < skipRangeSyncUntilRef.current) return;
-    if (suppressRangeYearRef.current) {
-      // La fenêtre vis est encore en retard sur l'année commitée au relâchement :
-      // l'écrire dans le store ferait revenir la carte en arrière.
-      if (Math.abs(year - useTimelineStore.getState().selectedYear) <= 3) {
-        suppressRangeYearRef.current = false;
-        window.clearTimeout(suppressRangeTimerRef.current);
-      } else return;
-    }
-    if (year !== useTimelineStore.getState().selectedYear) {
-      setYear(year);
-      setNotDefaultView();
-    }
-  }, [handleOverlayRangeChanged, isMobile, restoreWindow, setNotDefaultView, setYear]);
-
-  useEffect(() => {
-    const timer = window.setTimeout(() => {
-      guardWindowRef.current = false;
-    }, 8000);
-    return () => window.clearTimeout(timer);
+  const handleGestureActivity = useCallback((active: boolean) => {
+    useTimelineStore.getState().setGestureActive(active);
+    overlayRef.current?.setGesture(active);
   }, []);
 
-  useEffect(() => {
-    if (!isMobile) return;
-    centerOnYear(useTimelineStore.getState().selectedYear);
-  }, [centerOnYear, isMobile]);
+  const handleHaptic = useCallback((year: number, spanYears: number, fine: boolean) => {
+    const detent = hapticDetents.update(year, spanYears, fine, useUIStore.getState().hapticsMode);
+    if (detent) pulseDetent();
+  }, [pulseDetent]);
 
+  // Autoplay : chaque cran est une commande instantanée, sans animation ni gel.
   useEffect(() => {
-    if (!isMobile || !isAutoplayActive || performance.now() < skipRangeSyncUntilRef.current) return;
-    centerOnYear(selectedYear);
-  }, [centerOnYear, isAutoplayActive, isMobile, selectedYear]);
+    if (!isAutoplayActive) return;
+    if (useTimelineStore.getState().isGestureActive) return;
+    timelineRef.current?.programTo(selectedYear, { animate: false });
+  }, [isAutoplayActive, selectedYear]);
 
   // Create portal container for timeline
   const [portalContainer, setPortalContainer] = useState<HTMLElement | null>(null);
@@ -709,104 +531,32 @@ export const Timeline: React.FC<TimelineProps> = ({
       onKeyDown={handleTimelineKeyDown}
     >
       <div className={styles['content']}>
-        {/* Vis.js Timeline with epic items (Requirements 6.2, 6.4, 6.5) */}
         <VisTimelineWrapper
           key={isMobile ? 'mobile' : 'desktop'}
           ref={timelineRef}
           options={timelineOptions}
-          initialStart={viewStart}
-          initialEnd={viewEnd}
+          initialStart={initialStart}
+          initialEnd={initialEnd}
           items={timelineItems}
           groups={TIMELINE_GROUPS}
-          customTimes={isMobile ? {} : customTimes}
           onClick={handleEpicClick}
           onTimelineClick={handleTimelineClick}
-          onRangeChange={handleRangeChange}
-          onRangeChanged={handleOverlayRangeChanged}
-          onInitialWindowApplied={() => {
-            initialWindowReadyRef.current = true;
-          }}
-          onGestureActivity={(active) => {
-            if (active) {
-              pendingFinalYearRef.current = null;
-              suppressRangeYearRef.current = false;
-              window.clearTimeout(pendingYearTimerRef.current);
-              window.clearTimeout(suppressRangeTimerRef.current);
-            }
-            overlayRef.current?.setGesture(active);
-            guardWindowRef.current = false;
-            hasUserInteractedRef.current = true;
-            useTimelineStore.getState().setGestureActive(active);
-            window.clearTimeout(gestureTimerRef.current);
-            if (active) {
-              // Simple filet de sécurité : le drapeau est normalement remis à
-              // zéro explicitement par le wrapper à la fin de l'inertie. Un
-              // timer court (600 ms) pouvait tomber entre deux frames et
-              // laisser `handleRangeChange` réécrire une année périmée.
-              gestureTimerRef.current = window.setTimeout(() => {
-                useTimelineStore.getState().setGestureActive(false);
-                overlayRef.current?.setGesture(false);
-              }, 2500);
-            }
-          }}
-          onTimeShift={(year, spanYears) => {
-            const now = performance.now();
-            const active = useTimelineStore.getState().isGestureActive;
-            // Le badge suit la rAF sans rendu React ; les graduations et le
-            // store sont throttlés pour laisser la carte respirer.
-            const label = formatYearForDisplay(year);
-            if (mobileBadgeRef.current) mobileBadgeRef.current.textContent = label;
-            const desktopBadge = document.querySelector('.vis-custom-time.selectedYear button');
-            if (desktopBadge) desktopBadge.textContent = label;
-            lastSpanRef.current = spanYears;
-            if (active) {
-              overlayRef.current?.draw(year - spanYears / 2, year + spanYears / 2);
-            } else if (now - lastOverlayRef.current >= 16) {
-              lastOverlayRef.current = now;
-              setOverlayRange({ start: year - spanYears / 2, end: year + spanYears / 2 });
-            }
-            if (now - lastYearCommitRef.current < (active ? 250 : 80)) return;
-            lastYearCommitRef.current = now;
-            if (year !== useTimelineStore.getState().selectedYear) {
-              setYear(year);
-            }
-          }}
-          onHaptic={(year, spanYears, fine) => {
-            const detent = hapticDetents.update(year, spanYears, fine, hapticsMode);
-            if (detent) pulseDetent();
-          }}
-          onGestureEnd={(year) => {
-            window.clearTimeout(gestureTimerRef.current);
-            useTimelineStore.getState().setGestureActive(false);
-            useMapStore.getState().flushGestureMarkers();
-            // Fenêtre morte : le dernier `rangechange` de vis-timeline peut
-            // arriver après la fin du geste avec une fenêtre en retard.
-            skipRangeSyncUntilRef.current = performance.now() + 800;
-            suppressRangeYearRef.current = true;
-            window.clearTimeout(suppressRangeTimerRef.current);
-            suppressRangeTimerRef.current = window.setTimeout(() => {
-              suppressRangeYearRef.current = false;
-            }, 2000);
-            lastWindowCenterRef.current = year;
-            lastYearCommitRef.current = 0;
-            lastOverlayRef.current = 0;
-            setOverlayRange({
-              start: year - lastSpanRef.current / 2,
-              end: year + lastSpanRef.current / 2,
-            });
-            overlayRef.current?.setGesture(false);
-            commitYearAfterPaint(year);
-            setNotDefaultView();
-          }}
+          onFrame={handleFrame}
+          onSettle={handleSettle}
+          onGestureActivity={handleGestureActivity}
+          onHaptic={handleHaptic}
           manualPan
           onPanEnd={() => {
-                    suppressClickRef.current = true;
+            suppressClickRef.current = true;
             window.setTimeout(() => {
               suppressClickRef.current = false;
             }, 120);
           }}
           className={styles['visTimeline'] ?? ''}
         />
+
+        {/* Le trait est une règle fixe : le temps défile derrière lui. */}
+        <div className={styles['centerLine']} data-testid="timeline-center-line" aria-hidden="true" />
 
         {/* Zoom hint — fades after a few seconds */}
         {showZoomHint && (
@@ -817,27 +567,17 @@ export const Timeline: React.FC<TimelineProps> = ({
 
         <TimelineOverlay ref={overlayRef} start={overlayRange?.start ?? null} end={overlayRange?.end ?? null} />
 
-        {isMobile ? <div className={styles['centerLine']} aria-hidden="true" data-testid="timeline-center-line" /> : null}
-
-        {/* Year label on the red marker (like production) */}
-        <YearMarkerLabel
-          selectedYear={selectedYear}
-          suggestedYear={suggestedYear}
-          onYearClick={handleYearClick}
-        />
-
-        {isMobile && !bottomToolsOpen ? (
-          <button
-            ref={mobileBadgeRef}
-            type="button"
-            className={styles['mobileYearBadge']}
-            onClick={handleYearClick}
-            aria-label={`Choisir l’année ${formatYearForDisplay(selectedYear)}`}
-            data-testid="mobile-year-badge"
-          >
-            {formatYearForDisplay(selectedYear)}
-          </button>
-        ) : null}
+        {/* Année sous le trait : texte piloté à la rAF, jamais par React. */}
+        <button
+          ref={playheadRef}
+          type="button"
+          className={styles['playhead']}
+          onClick={handleYearClick}
+          aria-label={initialAria}
+          data-testid="timeline-playhead"
+        >
+          {initialLabel}
+        </button>
 
         {/* Autoplay menu (Requirement 9.1-9.7) */}
         {isAutoplayMenuOpen && (

@@ -175,6 +175,8 @@ function App() {
       const newYearFromURL = getYearFromURL();
       if (newYearFromURL !== null) {
         setYear(newYearFromURL);
+        // Le trait est fixe : la frise anime la fenêtre vers l'année de l'URL.
+        useTimelineStore.getState().requestCenterOnYear(newYearFromURL);
       }
       
       // Update drawer state based on URL

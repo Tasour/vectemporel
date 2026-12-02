@@ -410,19 +410,19 @@ describe('VisTimelineWrapper Component', () => {
       ).not.toThrow();
     });
 
-    it('accepts onRangeChange callback without error', () => {
-      const onRangeChange = vi.fn();
+    it('accepts onFrame callback without error', () => {
+      const onFrame = vi.fn();
 
       expect(() =>
-        render(<VisTimelineWrapper {...defaultProps} onRangeChange={onRangeChange} />)
+        render(<VisTimelineWrapper {...defaultProps} onFrame={onFrame} />)
       ).not.toThrow();
     });
 
-    it('accepts onRangeChanged callback without error', () => {
-      const onRangeChanged = vi.fn();
+    it('accepts onSettle callback without error', () => {
+      const onSettle = vi.fn();
 
       expect(() =>
-        render(<VisTimelineWrapper {...defaultProps} onRangeChanged={onRangeChanged} />)
+        render(<VisTimelineWrapper {...defaultProps} onSettle={onSettle} />)
       ).not.toThrow();
     });
 
@@ -437,8 +437,8 @@ describe('VisTimelineWrapper Component', () => {
     it('accepts all event handlers together without error', () => {
       const handlers = {
         onTimelineClick: vi.fn(),
-        onRangeChange: vi.fn(),
-        onRangeChanged: vi.fn(),
+        onFrame: vi.fn(),
+        onSettle: vi.fn(),
         onMouseMove: vi.fn(),
       };
 
@@ -504,8 +504,8 @@ describe('VisTimelineWrapper Component', () => {
         groups,
         customTimes,
         onTimelineClick: vi.fn(),
-        onRangeChange: vi.fn(),
-        onRangeChanged: vi.fn(),
+        onFrame: vi.fn(),
+        onSettle: vi.fn(),
         onMouseMove: vi.fn(),
         className: 'full-timeline',
       };
@@ -643,12 +643,8 @@ describe('VisTimelineWrapper Component', () => {
       }).not.toThrow();
     });
 
-    it('deregisters rangechange/rangechanged with the same function references used to register', () => {
-      const onRangeChange = vi.fn();
-      const onRangeChanged = vi.fn();
-      const { unmount } = render(
-        <VisTimelineWrapper {...defaultProps} onRangeChange={onRangeChange} onRangeChanged={onRangeChanged} />
-      );
+    it('ne branche aucun écouteur de position : vis-timeline est un pur afficheur', () => {
+      const { unmount } = render(<VisTimelineWrapper {...defaultProps} />);
 
       const instance = getLastTimelineInstance();
       expect(instance).not.toBeNull();
@@ -657,15 +653,12 @@ describe('VisTimelineWrapper Component', () => {
 
       type CallTuple = [string, (...args: unknown[]) => void];
       const onCalls = (instance!.on as ReturnType<typeof vi.fn>).mock.calls as CallTuple[];
-      const offCalls = (instance!.off as ReturnType<typeof vi.fn>).mock.calls as CallTuple[];
+      const events = onCalls.map((c) => c[0]);
 
-      const rangeChangeOn = onCalls.find((c) => c[0] === 'rangechange')?.[1];
-      const rangeChangeOff = offCalls.find((c) => c[0] === 'rangechange')?.[1];
-      expect(rangeChangeOn).toBe(rangeChangeOff);
-
-      const rangeChangedOn = onCalls.find((c) => c[0] === 'rangechanged')?.[1];
-      const rangeChangedOff = offCalls.find((c) => c[0] === 'rangechanged')?.[1];
-      expect(rangeChangedOn).toBe(rangeChangedOff);
+      // Une frame vis en retard ne doit jamais pouvoir déplacer la frise.
+      expect(events).not.toContain('rangechange');
+      expect(events).not.toContain('rangechanged');
+      expect(events).toContain('click');
     });
 
     it('handles prop changes without error', () => {
