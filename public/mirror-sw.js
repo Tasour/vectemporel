@@ -9,6 +9,7 @@ const SHELL_PREFIX = 'vectemporel-shell-';
 const IMAGE_CACHE = 'vectemporel-images-v1';
 const MAX_DECOMPRESSED_CACHE = 12;
 const decompressedCache = new Map();
+const resolvedCandidates = new Map();
 
 self.addEventListener('install', (event) => {
   // Coquille de l'application : sans elle, la page ne s'ouvre pas hors ligne.
@@ -34,6 +35,7 @@ self.addEventListener('activate', (event) => event.waitUntil((async () => {
     .filter((name) => name.startsWith(SHELL_PREFIX) && name !== SHELL_CACHE)
     .map((name) => caches.delete(name)));
   decompressedCache.clear();
+  resolvedCandidates.clear();
   await self.clients.claim();
   const clients = await self.clients.matchAll({ type: 'window' });
   for (const client of clients) {
@@ -142,29 +144,45 @@ self.addEventListener('fetch', (event) => {
     const cache = await caches.open(CACHE_NAME);
     const cached = await cache.match(url.toString());
     if (cached) return cached;
-    for (const candidate of candidates) {
-      const response = await fetch(new URL(`./api/v1/${candidate}`, self.location.href));
-      if (!response.ok) continue;
-      void cache.put(url.toString(), response.clone());
-      if (candidate.endsWith('.gz')) {
-        const cached = decompressedCache.get(candidate);
-        if (cached) {
-          return new Response(cached, { headers: { 'Content-Type': 'application/json' } });
-        }
-        const decompressed = decompress(await response.arrayBuffer());
+
+    // Les noms de fichiers du miroir ne suivent pas une règle unique : on
+    // interroge les candidats en parallèle, le premier qui répond gagne. Le
+    // gagnant est mémorisé pour que les requêtes suivantes n'en fassent qu'une.
+    const known = resolvedCandidates.get(name);
+    const ordered = known ? [known, ...candidates.filter((candidate) => candidate !== known)] : candidates;
+    const attempts = await Promise.all(ordered.map(async (candidate) => {
+      try {
+        const response = await fetch(new URL(`./api/v1/${candidate}`, self.location.href));
+        return response.ok ? { candidate, response } : null;
+      } catch {
+        return null;
+      }
+    }));
+    const hit = attempts.find((attempt) => attempt !== null);
+    if (!hit) {
+      return new Response(JSON.stringify({ error: 'missing local API response', path: name }), {
+        status: 404, headers: { 'Content-Type': 'application/json' },
+      });
+    }
+    resolvedCandidates.set(name, hit.candidate);
+    let payload = hit.response;
+    if (hit.candidate.endsWith('.gz')) {
+      const memory = decompressedCache.get(hit.candidate);
+      if (memory) {
+        payload = new Response(memory, { headers: { 'Content-Type': 'application/json' } });
+      } else {
+        const decompressed = decompress(await hit.response.arrayBuffer());
         if (decompressed) {
           const text = await decompressed.text();
-          decompressedCache.set(candidate, text);
+          decompressedCache.set(hit.candidate, text);
           while (decompressedCache.size > MAX_DECOMPRESSED_CACHE) {
             decompressedCache.delete(decompressedCache.keys().next().value);
           }
-          return new Response(text, { headers: { 'Content-Type': 'application/json' } });
+          payload = new Response(text, { headers: { 'Content-Type': 'application/json' } });
         }
       }
-      return response;
     }
-    return new Response(JSON.stringify({ error: 'missing local API response', path: name }), {
-      status: 404, headers: { 'Content-Type': 'application/json' },
-    });
+    void cache.put(url.toString(), payload.clone());
+    return payload;
   })());
 });
