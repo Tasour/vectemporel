@@ -135,3 +135,77 @@ research/
   déterminisme.
 - `ProvinceDrawerContent.place.test.tsx` : le bouton transmet la province et
   signale un échec sans casser le tiroir.
+
+---
+
+## Corpus v3 — l'article entier, dans la langue la plus légitime
+
+**Ce qui est stocké.** Le corps complet de l'article (`prop=text`), assaini :
+l'habillage (barre « modifier », sommaire, références, navboxes, bandeaux,
+portails) est retiré ; les paragraphes, titres, listes, **images légendées**,
+**tableaux** et **liens** sont conservés. Classes et styles disparaissent, remplacés
+par quelques `data-kind` (`infobox`, `table`, `figure`) ; les URL deviennent
+absolues. Les liens internes pointent vers l'article source, qui fait foi.
+
+**Quelle langue.** Règle produit, appliquée par `scripts/build-research.ts` :
+
+1. langue officielle du pays moderne du lieu — Wikidata `P17` (pays) puis
+   `P37` (langue officielle) puis `P424` (code wiki), le tout dans l'appel
+   `wbgetentities` déjà nécessaire ;
+2. si cet article dépasse le seuil d'**ébauche** (1 500 octets de wikitexte),
+   il gagne ;
+3. sinon, la page la plus longue parmi 28 langues ;
+4. si rien ne dépasse, l'item est marqué `empty` — jamais un faux.
+
+Quand la métadonnée Chronas n'a pas de slug enwiki, l'entité est retrouvée par
+son nom (`wbsearchentities`), ce qui a résolu Picardie et Mazandéran.
+
+**Contrôle « 100 % de l'article ».** Comparaison du texte conservé à l'extrait
+officiel (`prop=extracts`) : 108,9 % (Dauphiné), 160,5 % (Khazars), 128,5 %
+(Karaman), 107,4 % (Mazandéran) — on garde la prose *plus* les légendes et les
+tableaux. Contrôle négatif : `lostProse = 0`, aucun nœud supprimé ne contenait
+un paragraphe de plus de 150 caractères.
+
+**Poids.** 4 à 30 Ko gzip par article selon la taille (Dauphiné 18 Ko pour
+21 631 caractères, Mazandéran 59 Ko pour 70 132).
+
+## Traduction à l'écran
+
+Le corpus ne traduit rien. À l'ouverture d'un article non francophone :
+
+1. le texte source s'affiche immédiatement ;
+2. l'endpoint `translate_a/single` (`client=gtx`, `dj=1`) est appelé **depuis
+   le navigateur**, en lots de 1 800 caractères, langue détectée ;
+3. les fragments visibles sont traduits d'abord, le reste ensuite ;
+4. chaque réponse remplace son nœud de texte : liens, images et tableaux
+   restent en place ; les espaces de bord sont restitués (sinon les mots des
+   liens se collent) ;
+5. la barre indique la progression, puis « Traduit automatiquement · enregistré
+   hors ligne », avec bascule **Voir l'original**.
+
+**Disjoncteur** : trois échecs consécutifs ou une réponse non-JSON arrêtent la
+traduction, affichent « Traduction indisponible pour le moment » et un bouton
+**Réessayer**. Jamais de page vide, jamais de faux.
+
+## Cache hors ligne
+
+IndexedDB (`vectemporel-translations`), un enregistrement **par article** :
+
+- textes traduits dans l'ordre des fragments, **gzippés** dans un `Blob` ;
+- `complete` posé seulement quand tout est traduit : un article est disponible
+  entier hors ligne, ou pas du tout ;
+- invalidation par version de corpus et empreinte du HTML source ;
+- dictionnaire partagé des chaînes courtes (« Histoire », « Géographie »…) ;
+- purge LRU par article, plafond de 12 Mo par défaut.
+
+**Mesures** (Karaman, turc, 8 Ko gz, 304 fragments, 4,7 Ko de cache) :
+
+| Test | Résultat |
+|---|---|
+| Rechargement de l'article traduit | 0 appel à Google, français instantané |
+| Endpoint bloqué, article déjà traduit | 0 appel, français complet |
+| Endpoint bloqué, article jamais vu | source russse/turque affichée + « traduction indisponible » + Réessayer |
+| Réseau entièrement coupé, service worker actif | l'app s'ouvre et l'article s'affiche en français |
+
+Le service worker précache la coquille (`precache.json`) et les
+`research/*.json.gz` consultés — sans quoi la page ne s'ouvrirait pas hors ligne.
