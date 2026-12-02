@@ -76,6 +76,38 @@ function storePayload(payload: PlacePayload, id: string): boolean {
   }
 }
 
+/**
+ * Centre de la boîte englobante d'une province. Utilisé par les liens
+ * profonds : sans clic, on n'a que le nom, et les coordonnées du viewport
+ * n'ont aucun rapport avec la province ouverte.
+ */
+function provinceCentroid(province: string): [number, number] | null {
+  const collection = useMapStore.getState().provincesGeoJSON;
+  if (!collection) return null;
+  const feature = collection.features.find((item) => {
+    const props = item.properties as { name?: string } | null;
+    return props?.name === province;
+  });
+  if (!feature) return null;
+  const rings: number[][][] = feature.geometry.type === 'Polygon'
+    ? feature.geometry.coordinates
+    : feature.geometry.coordinates.flat();
+  let minLon = Infinity; let maxLon = -Infinity; let minLat = Infinity; let maxLat = -Infinity;
+  for (const ring of rings) {
+    for (const position of ring) {
+      const lon = position[0];
+      const lat = position[1];
+      if (lon === undefined || lat === undefined) continue;
+      if (lon < minLon) minLon = lon;
+      if (lon > maxLon) maxLon = lon;
+      if (lat < minLat) minLat = lat;
+      if (lat > maxLat) maxLat = lat;
+    }
+  }
+  if (!Number.isFinite(minLon) || !Number.isFinite(minLat)) return null;
+  return [(minLon + maxLon) / 2, (minLat + maxLat) / 2];
+}
+
 export interface OpenPlaceTimelineOptions {
   lat?: number;
   lon?: number;
@@ -94,12 +126,15 @@ export async function buildPlacePayloadFor(
   const mapState = useMapStore.getState();
   const viewport = mapState.viewport;
 
-  const lat = options.lat ?? click?.lat ?? viewport.latitude;
-  const lon = options.lon ?? click?.lon ?? viewport.longitude;
   const province = options.province ?? click?.province ?? mapState.selectedProvince ?? '';
-  const year = options.year ?? click?.year ?? useTimelineStore.getState().selectedYear;
-
   if (!province) return null;
+
+  // Sans clic (lien profond, tiroir), le centre de la province remplace le
+  // centre du viewport, qui n'a aucun rapport avec le lieu demandé.
+  const centroid = provinceCentroid(province);
+  const lat = options.lat ?? click?.lat ?? centroid?.[1] ?? viewport.latitude;
+  const lon = options.lon ?? click?.lon ?? centroid?.[0] ?? viewport.longitude;
+  const year = options.year ?? click?.year ?? useTimelineStore.getState().selectedYear;
 
   const pack = await ensureAtlasPack();
   let series = pack?.seriesForProvince(province) ?? [];
