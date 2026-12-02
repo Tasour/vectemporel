@@ -24,6 +24,7 @@ import {
   type PlacePayload,
 } from './placeModel';
 import { getPlaceClick } from './placeContext';
+import { METADATA } from '../../api/endpoints';
 
 const STORAGE_PREFIX = 'vectemporel.place.';
 const MAX_STORED_PAYLOADS = 3;
@@ -119,7 +120,9 @@ function bboxCenter(coordinates: unknown): [number, number] | null {
 export async function fetchProvinceCentroid(province: string): Promise<[number, number] | null> {
   if (centroidCache.has(province)) return centroidCache.get(province) ?? null;
   try {
-    const url = new URL('api/v1/metadata?type=g&f=provinces', document.baseURI).toString();
+    // Exactement la même requête que l'app : c'est la seule variante que le
+    // miroir hors ligne contient.
+    const url = new URL(`api/v1${METADATA.GET_INIT}`, document.baseURI).toString();
     const response = await fetch(url, { headers: { Accept: 'application/json' } });
     if (!response.ok) throw new Error(`HTTP ${String(response.status)}`);
     const payload = (await response.json()) as ProvincesGeoJson;
