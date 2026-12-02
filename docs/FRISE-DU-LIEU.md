@@ -46,6 +46,11 @@ la page l'annonce (« non documenté »).
 6. Chemin critique : corrélations temporelles entre changements majeurs de
    couches différentes (≤ 60 ans), plafonnées à 15, **étiquetées
    « heuristique »** dans le panneau.
+7. Garde-fous : une couche de plus de **120 segments** est écartée et annoncée
+   « instable » (certaines provinces Chronas changent de « culture » chaque
+   année) ; les jalons sont plafonnés à **40** (marqueurs sans coordonnées
+   écartés, tri par distance) ; si les métadonnées ne sont pas encore
+   chargées, elles sont attendues avant de construire le payload.
 
 ## Mesures (Dauphiné, point 45,1885 N / 5,7245 E)
 
