@@ -27,7 +27,9 @@ import { getThemeConfig, AREA_LABEL_CONFIG, getAreaLabelFonts, LOCAL_FONT_NAMES,
 import { updatePositionInURL } from '../../../utils/mapUtils';
 import { updateURLState } from '../../../utils/urlStateUtils';
 import type { Marker } from '../../../api/types';
-import { ProvinceTooltip } from '../ProvinceTooltip/ProvinceTooltip';
+import { PlaceHover, type HoverTarget } from '../../../features/placeTimeline/PlaceHover';
+import { actionsForProvince, buildLegendRows } from '../../../features/placeTimeline/placeTargets';
+import { warmResearchManifest } from '../../../features/placeTimeline/researchPack';
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
 import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
 import { PlacePicker, type PlacePickerEntity } from '../../../features/placeTimeline/PlacePicker';
@@ -214,7 +216,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   const [selectedMarker, setSelectedMarker] = useState<Marker | null>(null);
   
   // Hovered label state for label tooltip display
-  const [hoveredLabel, setHoveredLabel] = useState<{ name: string; entityId: string } | null>(null);
 
   // Get state from stores
   const viewport = useMapStore((state) => state.viewport);
@@ -525,6 +526,26 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   }, [hoveredProvinceId, currentAreaData, metadata]);
 
   /**
+   * Cible de la carte de survol : légende du point et actions disponibles.
+   * `null` tant qu'aucune province n'est survolée.
+   */
+  const hoverTarget = useMemo((): HoverTarget | null => {
+    if (!tooltipFeatureProps || !metadata) return null;
+    const province = tooltipFeatureProps.id;
+    return {
+      key: `province:${province}`,
+      province,
+      title: province,
+      kind: 'province',
+      population: tooltipFeatureProps.p,
+      rows: buildLegendRows(tooltipFeatureProps, metadata),
+      actions: actionsForProvince(province),
+      x: cursorPosition.x,
+      y: cursorPosition.y,
+    };
+  }, [tooltipFeatureProps, metadata, cursorPosition]);
+
+  /**
    * Handles retry action for failed data loading.
    * Requirement 12.3: Add retry button
    */
@@ -594,6 +615,10 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * Requirement 12.5: THE MapView SHALL add a passive resize event listener on mount
    * Requirement 12.6: THE MapView SHALL clean up the resize listener on unmount
    */
+  // Le manifeste du corpus est lu une fois, pour que la carte de survol sache
+  // quelles provinces ont un article sans attendre un clic.
+  useEffect(() => { warmResearchManifest(); }, []);
+
   useEffect(() => {
     /**
      * Calculate viewport dimensions accounting for sidebar offsets.
@@ -1064,7 +1089,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         setHoverInfo(null);
         setHoveredProvince(null);
         setHoveredMarker(null);
-        setHoveredLabel(null);
         return;
       }
       
@@ -1078,9 +1102,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       // Check if hovering over an area label (line or point)
       if (layerId === 'area-labels-layer' || layerId === 'area-labels-points') {
         const labelName = (properties['n'] as string | undefined) ?? (properties['name'] as string | undefined);
-        const entityId = properties['entityId'] as string | undefined;
         if (labelName) {
-          setHoveredLabel({ name: labelName, entityId: entityId ?? '' });
           // Clear other hover states when over label
           setHoveredMarker(null);
           setHoveredProvince(null);
@@ -1088,9 +1110,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
           return;
         }
       }
-      
-      // Clear label hover when not over a label
-      setHoveredLabel(null);
       
       // Check if hovering over a marker
       // Requirement 5.1, 5.2, 5.3: Marker hover highlight
@@ -1146,7 +1165,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
     setHoverInfo(null);
     setHoveredProvince(null);
     setHoveredMarker(null);
-    setHoveredLabel(null);
   }, [setHoveredProvince, setHoveredMarker]);
 
   /**
@@ -1173,43 +1191,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       const properties = normalizeFeatureProperties(feature.properties);
       const layerId = feature.layer.id;
 
-      // Check if clicked on an area label (line or point)
-      // When a label is clicked, open the right drawer with the entity's Wikipedia article
-      if (layerId === 'area-labels-layer' || layerId === 'area-labels-points') {
-        const labelName = (properties['n'] as string | undefined) ?? (properties['name'] as string | undefined);
-        const entityId = properties['entityId'] as string | undefined;
-        
-        if (labelName && entityId) {
-          // Get wiki URL from metadata for the entity
-          const metadataWiki = getEntityWiki(entityId, activeLabel);
-          
-          // Build wiki URL: prefer metadata wiki, fallback to entity name
-          const wikiUrl = metadataWiki 
-            ? `https://en.wikipedia.org/wiki/${encodeURIComponent(metadataWiki.replace(/ /g, '_'))}`
-            : `https://en.wikipedia.org/wiki/${encodeURIComponent(labelName.replace(/ /g, '_'))}`;
-          
-          // Open right drawer with entity content
-          // Label click shows the entity (ruler/culture/religion), not a specific province
-          // Use labelName as provinceName for display, entityId for outline calculation
-          openRightDrawer({
-            type: 'epic',
-            epicId: entityId,
-            epicName: labelName,
-            wikiUrl,
-          });
-          
-          // Update URL state
-          updateURLState({ type: 'area', value: entityId });
-          
-          // Calculate entity outline for the clicked label's entity
-          if (activeLabel !== 'population') {
-            calculateEntityOutline(entityId, activeLabel);
-          }
-          
-          return;
-        }
-      }
-      
       // Check if clicked on a cluster
       // Requirement 5.5: WHEN a cluster is clicked, THE MapView SHALL zoom to expand the cluster
       if (layerId === 'clusters' && properties['cluster_id'] !== undefined) {
@@ -1386,7 +1367,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         });
       }
     }
-  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, activeLabel, calculateEntityOutline, getEntityWiki, metadata, placePicker]);
+  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, calculateEntityOutline, getEntityWiki, metadata, placePicker]);
 
   /**
    * Generate GeoJSON for the area-hover source based on hovered feature.
@@ -1583,6 +1564,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         onMove={handleMove}
         onLoad={handleLoad}
         onStyleData={handleStyleData}
+        onMoveStart={() => { setPlacePicker(null); }}
         onMoveEnd={handleMoveEnd}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
@@ -2071,33 +2053,23 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       {/* Requirement 1.2, 1.3, 1.4, 1.5: Show entity info with color chips and icons */}
       {/* Requirement 1.6: Show province name and formatted population */}
       {/* Requirement 1.7: WHEN the user moves the cursor away, THE Tooltip SHALL disappear within 50ms */}
-      {tooltipFeatureProps && metadata && !placePicker && (
-        <ProvinceTooltip
-          feature={tooltipFeatureProps}
-          metadata={metadata}
-          activeColor={activeColor}
-          theme={theme}
-          position={cursorPosition}
-        />
-      )}
-
-      {/* Label hover tooltip */}
-      {/* Shows the entity name when hovering over a map label */}
-      {hoveredLabel && (
-        <div
-          className={styles['labelTooltip']}
-          style={{
-            position: 'fixed',
-            left: cursorPosition.x + 12,
-            top: cursorPosition.y + 12,
-            pointerEvents: 'none',
-            zIndex: 1000,
+      {!placePicker && (
+        <PlaceHover
+          target={hoverTarget}
+          onOpenArticle={(target) => { void openProvinceReader(target.province, 'wiki'); }}
+          onOpenTimeline={(target) => { void openProvinceReader(target.province, 'frise'); }}
+          onOpenEntity={(_target, row) => {
+            if (!row.entityId || row.dimension === 'population') return;
+            void openEntityReader({
+              dimension: row.dimension,
+              name: row.name,
+              id: row.entityId,
+            });
           }}
-        >
-          <div className={styles['labelTooltipContent']}>
-            {hoveredLabel.name}
-          </div>
-        </div>
+          onOpenDrawer={(target) => {
+            openRightDrawer({ type: 'area', provinceId: target.province, provinceName: target.province });
+          }}
+        />
       )}
 
       {/* Sélecteur du premier clic : province ou zone colorée */}
@@ -2107,10 +2079,16 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
           y={placePicker.y}
           province={placePicker.province}
           entity={placePicker.entity}
-          onChooseProvince={() => {
+          actions={actionsForProvince(placePicker.province)}
+          onOpenArticle={() => {
             const { province } = placePicker;
             setPlacePicker(null);
-            void openProvinceReader(province);
+            void openProvinceReader(province, 'wiki');
+          }}
+          onOpenTimeline={() => {
+            const { province } = placePicker;
+            setPlacePicker(null);
+            void openProvinceReader(province, 'frise');
           }}
           onChooseEntity={() => {
             const entity = placePicker.entity;

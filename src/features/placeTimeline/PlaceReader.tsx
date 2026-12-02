@@ -35,10 +35,14 @@ interface EntityView {
 
 export function PlaceReader(): React.JSX.Element | null {
   const target = usePlaceReaderStore((state) => state.target);
+  const tab = usePlaceReaderStore((state) => state.tab);
   const close = usePlaceReaderStore((state) => state.close);
 
   if (!target) return null;
-  return <ReaderShell target={target} onClose={close} />;
+  // La clé remonte le lecteur quand on demande un autre onglet : l'état interne
+  // repart de la demande, sans effet de synchronisation.
+  const key = `${target.kind}:${target.name}:${tab ?? 'defaut'}`;
+  return <ReaderShell key={key} target={target} onClose={close} />;
 }
 
 interface ReaderShellProps {
@@ -49,7 +53,10 @@ interface ReaderShellProps {
 function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
-  const [tab, setTab] = useState<'frise' | 'wiki'>(target.kind === 'entity' ? 'wiki' : 'frise');
+  const requestedTab = usePlaceReaderStore((state) => state.tab);
+  const [tab, setTab] = useState<'frise' | 'wiki'>(
+    requestedTab ?? (target.kind === 'entity' ? 'wiki' : 'frise'),
+  );
   const [entityView, setEntityView] = useState<EntityView | null>(null);
 
   useEffect(() => {

@@ -19,9 +19,9 @@ export interface OpenEntityOptions {
 }
 
 /** Ouvre la frise de la province, puis complète le lien Wikipédia. */
-export async function openProvinceReader(name: string): Promise<void> {
+export async function openProvinceReader(name: string, tab?: 'frise' | 'wiki'): Promise<void> {
   const store = usePlaceReaderStore.getState();
-  store.open({ kind: 'province', name, wiki: null });
+  store.open({ kind: 'province', name, wiki: null }, tab);
   try {
     const wiki = await resolveProvinceTitle(name);
     const current = usePlaceReaderStore.getState().target;

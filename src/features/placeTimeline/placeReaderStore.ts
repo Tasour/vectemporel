@@ -21,9 +21,13 @@ export type ReaderTarget =
     wiki: WikiTarget | null;
   };
 
+export type ReaderTab = 'frise' | 'wiki';
+
 interface PlaceReaderState {
   target: ReaderTarget | null;
-  open: (target: ReaderTarget) => void;
+  /** Onglet demandé à l'ouverture (« Article » ouvre directement Wikipédia). */
+  tab: ReaderTab | null;
+  open: (target: ReaderTarget, tab?: ReaderTab) => void;
   close: () => void;
 }
 
@@ -61,13 +65,14 @@ function writeUrl(target: ReaderTarget | null): void {
 
 export const usePlaceReaderStore = create<PlaceReaderState>()((set) => ({
   target: null,
-  open: (target) => {
+  tab: null,
+  open: (target, tab) => {
     writeUrl(target);
-    set({ target });
+    set({ target, tab: tab ?? null });
   },
   close: () => {
     writeUrl(null);
-    set({ target: null });
+    set({ target: null, tab: null });
   },
 }));
 

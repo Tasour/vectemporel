@@ -178,6 +178,24 @@ async function fetchJsonGz(path: string, version?: number): Promise<unknown> {
 
 let corpusVersion = 0;
 
+let loadedManifest: ResearchManifest | null = null;
+
+/**
+ * Disponibilité d'un article, sans réseau : vrai si le manifeste déjà chargé
+ * connaît la province, ou si son fichier est en mémoire.
+ */
+export function hasProvinceArticle(name: string): boolean {
+  if (!name) return false;
+  const manifest = loadedManifest;
+  if (manifest?.index?.provinces?.[name]) return true;
+  return memory.has(`provinces/${slugifyName(name)}.json.gz`);
+}
+
+/** Charge le manifeste en avance, pour que les survols connaissent le corpus. */
+export function warmResearchManifest(): void {
+  void loadResearchManifest();
+}
+
 /** Version du corpus chargée (0 tant que le manifeste n'est pas lu). */
 export function getCorpusVersion(): number {
   return corpusVersion;
@@ -190,7 +208,10 @@ export async function loadResearchManifest(): Promise<ResearchManifest | null> {
   const manifest = await manifestPromise;
   // Un échec ne doit pas être définitif : le prochain appel réessaiera.
   if (manifest === null) manifestPromise = null;
-  else corpusVersion = manifest.version;
+  else {
+    corpusVersion = manifest.version;
+    loadedManifest = manifest;
+  }
   return manifest;
 }
 
@@ -237,6 +258,7 @@ export async function getEntityResearch(kind: string, id: string): Promise<Entit
 export async function clearResearchCache(): Promise<void> {
   memory.clear();
   manifestPromise = null;
+  loadedManifest = null;
   if (typeof caches !== 'undefined') {
     try {
       await caches.delete(CACHE_NAME);

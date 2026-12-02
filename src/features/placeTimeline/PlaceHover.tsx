@@ -1,0 +1,208 @@
+/**
+ * Carte unique au survol : la légende du point et ce qu'on peut en ouvrir.
+ *
+ * Trois règles de conduite, qui font la différence entre une infobulle et une
+ * carte qu'on peut réellement utiliser :
+ *   1. apparition différée — un survol en balayage ne clignote pas ;
+ *   2. épinglage — dès que le pointeur entre dans la carte, sa position et son
+ *      contenu se figent, sinon elle disparaîtrait au moment du clic ;
+ *   3. rémanence — le temps d'aller du point vers la carte sans qu'elle se
+ *      dissipe ; un autre point la remplace immédiatement.
+ */
+
+import { useCallback, useEffect, useRef, useState } from 'react';
+import styles from './PlaceHover.module.css';
+import type { LegendRow, PlaceActions } from './placeTargets';
+
+const SHOW_DELAY_MS = 110;
+const HIDE_DELAY_MS = 160;
+
+export interface HoverTarget {
+  /** Clé de comparaison : province ou entité survolée. */
+  key: string;
+  province: string;
+  /** Nom affiché (province ou entité). */
+  title: string;
+  kind: 'province' | 'entity';
+  population?: number | null;
+  rows: LegendRow[];
+  actions: PlaceActions;
+  x: number;
+  y: number;
+}
+
+export interface PlaceHoverProps {
+  target: HoverTarget | null;
+  onOpenArticle: (target: HoverTarget) => void;
+  onOpenTimeline: (target: HoverTarget) => void;
+  onOpenEntity: (target: HoverTarget, row: LegendRow) => void;
+  onOpenDrawer?: (target: HoverTarget) => void;
+}
+
+interface Shown {
+  target: HoverTarget;
+  pinned: boolean;
+}
+
+function formatPopulation(value: number | null | undefined): string | null {
+  if (typeof value !== 'number' || !Number.isFinite(value) || value <= 0) return null;
+  return new Intl.NumberFormat('fr-FR').format(Math.round(value));
+}
+
+export function PlaceHover({
+  target,
+  onOpenArticle,
+  onOpenTimeline,
+  onOpenEntity,
+  onOpenDrawer,
+}: PlaceHoverProps): React.JSX.Element | null {
+  const [shown, setShownState] = useState<Shown | null>(null);
+  // Miroir synchrone de l'état : l'effet de survol ne dépend que de `target`,
+  // sinon chaque mise à jour relancerait les minuteries.
+  const shownRef = useRef<Shown | null>(null);
+  const setShown = useCallback((next: Shown | null) => {
+    shownRef.current = next;
+    setShownState(next);
+  }, []);
+  const cardRef = useRef<HTMLDivElement | null>(null);
+  const showTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const hideTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const clearTimers = useCallback(() => {
+    if (showTimer.current) { clearTimeout(showTimer.current); showTimer.current = null; }
+    if (hideTimer.current) { clearTimeout(hideTimer.current); hideTimer.current = null; }
+  }, []);
+
+  useEffect(() => {
+    clearTimers();
+    const current = shownRef.current;
+
+    if (target) {
+      // Même point : on rafraîchit le contenu (l'année ou la population peut
+      // changer) sans toucher à l'état d'épinglage.
+      if (current?.target.key === target.key) {
+        setShown({ target, pinned: current.pinned });
+        return;
+      }
+      // Un autre point arrive : s'il est épinglé, rien ne bouge sous la main.
+      if (current?.pinned) return;
+      showTimer.current = setTimeout(() => {
+        setShown({ target, pinned: false });
+      }, SHOW_DELAY_MS);
+      return;
+    }
+
+    // Plus rien sous le pointeur : rémanence avant de replier, sauf si épinglé.
+    if (!current || current.pinned) return;
+    hideTimer.current = setTimeout(() => { setShown(null); }, HIDE_DELAY_MS);
+  }, [target, clearTimers, setShown]);
+
+  useEffect(() => clearTimers, [clearTimers]);
+
+  /**
+   * Couloir d'approche : dès que le pointeur arrive à moins de 24 px de la
+   * carte, elle s'épingle et cesse de bouger. Sans ça, le trajet du point vers
+   * les boutons traverse d'autres provinces et la carte se remplace sous la
+   * main — on ne peut jamais cliquer.
+   */
+  const visible = shown !== null;
+  useEffect(() => {
+    if (!visible) return undefined;
+    const onMove = (event: PointerEvent): void => {
+      const node = cardRef.current;
+      const current = shownRef.current;
+      if (!node || !current) return;
+      const rect = node.getBoundingClientRect();
+      const margin = 24;
+      const near = event.clientX >= rect.left - margin && event.clientX <= rect.right + margin
+        && event.clientY >= rect.top - margin && event.clientY <= rect.bottom + margin;
+      if (near && !current.pinned) setShown({ target: current.target, pinned: true });
+      else if (!near && current.pinned && !node.contains(event.target as Node)) {
+        setShown({ target: current.target, pinned: false });
+      }
+    };
+    window.addEventListener('pointermove', onMove);
+    return () => window.removeEventListener('pointermove', onMove);
+  }, [visible, setShown]);
+
+  if (!shown) return null;
+
+  const { target: current, pinned } = shown;
+  const population = formatPopulation(current.population);
+  const left = Math.min(Math.max(12, current.x + 16), Math.max(12, window.innerWidth - 316));
+  const top = Math.min(Math.max(12, current.y + 16), Math.max(12, window.innerHeight - 260));
+
+  return (
+    <div
+      ref={cardRef}
+      className={[styles['card'], pinned ? styles['pinned'] : ''].filter(Boolean).join(' ')}
+      style={{ left, top }}
+      role="group"
+      aria-label={`Actions pour ${current.title}`}
+      data-testid="place-hover"
+      onPointerEnter={() => { setShown({ target: current, pinned: true }); }}
+      onPointerLeave={() => { setShown({ target: current, pinned: false }); }}
+    >
+      <header className={styles['head']}>
+        <span className={styles['title']}>{current.title}</span>
+        {population && <span className={styles['population']}>{population}</span>}
+      </header>
+
+      {current.rows.length > 0 && (
+        <ul className={styles['legend']}>
+          {current.rows.map((row) => (
+            <li key={`${row.dimension}:${row.entityId ?? row.name}`}>
+              <button
+                type="button"
+                className={styles['legendRow']}
+                onClick={() => { onOpenEntity(current, row); }}
+                title={`Ouvrir l’article de ${row.name}`}
+              >
+                <i className={styles['dot']} style={{ background: row.color ?? '#8899aa' }} aria-hidden="true" />
+                <span className={styles['label']}>{row.label}</span>
+                <span className={styles['name']}>{row.name}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {(current.actions.article || current.actions.timeline) && (
+        <div className={styles['actions']}>
+          {current.actions.article && (
+            <button
+              type="button"
+              className={styles['action']}
+              onClick={() => { onOpenArticle(current); }}
+              data-testid="hover-article"
+            >
+              Article
+            </button>
+          )}
+          {current.actions.timeline && (
+            <button
+              type="button"
+              className={styles['action']}
+              onClick={() => { onOpenTimeline(current); }}
+              data-testid="hover-timeline"
+            >
+              Frise
+            </button>
+          )}
+          {onOpenDrawer && (
+            <button
+              type="button"
+              className={styles['ghost']}
+              onClick={() => { onOpenDrawer(current); }}
+              data-testid="hover-drawer"
+            >
+              Fiche
+            </button>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default PlaceHover;
