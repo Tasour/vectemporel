@@ -7,10 +7,26 @@ versions `vMAJOR.MINOR.PATCH`.
 
 ## Déclenchement
 
-Clic sur la carte → tiroir de province → bouton **« ⌖ Frise du lieu »**
-(`data-testid="province-place-timeline"`). Le point exact du clic est mémorisé
-(`rememberPlaceClick`) et transmis ; sans clic (lien profond), le centre de la
-vue sert de repli.
+**Premier clic** sur la carte : un sélecteur nomme les deux cibles —
+la **province** et la **zone colorée** (entité de la dimension active :
+Souverain, Culture, Religion ou Foi), avec sa pastille de couleur.
+
+**Second clic** (ou clic direct sur une des deux lignes) : la cible s'ouvre
+dans une **fenêtre de l'onglet** (motif Noeta), jamais dans un nouvel onglet.
+
+- Province → la frise, dans une iframe sandboxée alimentée par `postMessage`.
+- Entité → sa page Wikipédia, dans la même fenêtre.
+- Dans la frise, chaque item (nœud de segment, cartouche de couche) ouvre
+  l'entité correspondante dans la même fenêtre.
+- « Fiche détaillée » ouvre le tiroir d'entité existant.
+
+Le point exact du clic est mémorisé (`rememberPlaceClick`). Sans clic (lien
+profond), le centre de la boîte englobante de la province est lu depuis la
+géométrie du miroir — jamais le centre du viewport.
+
+**Lien profond** : `?reader=province&readerValue=<nom>` ou
+`?reader=entity&readerValue=<nom>&readerDim=<dimension>` rouvre la cible ;
+`Échap` la ferme et nettoie l'URL.
 
 Le payload est construit dans le navigateur — **aucun appel réseau** — puis
 déposé dans `localStorage` (`vectemporel.place.<id>`, 3 derniers conservés) et
