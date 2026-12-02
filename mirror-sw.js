@@ -1,6 +1,6 @@
 /* Miroir API local — sert les réponses extraites de l'API Chronas, sans réseau externe. */
 const PREFIX = new URL('./api/v1/', self.location.href).pathname;
-const BUILD_VERSION = '819d357c8e';
+const BUILD_VERSION = '7944565ee4';
 const CACHE_NAME = `vectemporel-api-${BUILD_VERSION}`;
 const CACHE_PREFIX = 'vectemporel-api-';
 const SHELL_CACHE = `vectemporel-shell-${BUILD_VERSION}`;
@@ -124,7 +124,15 @@ self.addEventListener('fetch', (event) => {
   if (name.startsWith('markers')) {
     const base = name.split('?')[0];
     const year = new URLSearchParams(url.search).get('year');
-    if (year) candidates.push(`raw/${base}_year_${year}`, `raw/${base}_year_${year}.json`);
+    // Les fichiers de l'année peuvent être servis compressés.
+    if (year) {
+      candidates.push(
+        `raw/${base}_year_${year}.json.gz`,
+        `raw/${base}_year_${year}.gz`,
+        `raw/${base}_year_${year}.json`,
+        `raw/${base}_year_${year}`,
+      );
+    }
   }
   event.respondWith((async () => {
     // Le miroir est aussi une mémoire : une réponse déjà servie reste
