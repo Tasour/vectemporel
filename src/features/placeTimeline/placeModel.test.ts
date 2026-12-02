@@ -111,6 +111,22 @@ describe('placeModel — couches', () => {
     expect(lng[1]?.start).toBe(-120);
   });
 
+  it('signale une confession générique sans créer de retour en arrière', () => {
+    // 341 : « Christianity » (famille) intercalé entre deux « Catholicism ».
+    const mixed: AtlasSeriesPoint[] = [
+      point(-2000, ['rome', 'ligures', 'druidism', 'Arelate', 1000]),
+      point(0, ['rome', 'ligures', 'catholicism', 'Arelate', 1000]),
+      point(300, ['rome', 'ligures', 'christianity', 'Arelate', 1000]),
+      point(400, ['rome', 'ligures', 'catholicism', 'Arelate', 1000]),
+      point(PLACE_END, ['rome', 'ligures', 'catholicism', 'Arelate', 1000]),
+    ];
+    const payload = build({ series: mixed });
+    const foi = payload.segs.filter((segment) => segment.lane === 'foi');
+    const generic = foi.find((segment) => segment.generic === true);
+    expect(generic?.name).toBe('CHRISTIANITY');
+    expect(generic?.lv).toBe('patch');
+  });
+
   it('écarte une couche au changement annuel et l’annonce instable', () => {
     // Culture qui change chaque année : 4 000 segments, illisible en branches.
     const noisy: AtlasSeriesPoint[] = [];

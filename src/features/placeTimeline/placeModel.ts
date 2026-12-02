@@ -51,6 +51,12 @@ export interface PlaceSegment {
   lv?: EventLevel;
   /** Entité représentée : permet d'ouvrir sa page Wikipédia depuis la frise. */
   ent?: { dim: EntityDimension; id: string; wiki?: string };
+  /**
+   * La source ne distingue pas la confession de sa famille (ex. « Christianity »
+   * au lieu de « Catholicism »). Le segment est conservé mais n'est pas traité
+   * comme un changement majeur : cela évite un faux retour en arrière.
+   */
+  generic?: boolean;
 }
 
 export type EntityDimension = 'ruler' | 'culture' | 'religion' | 'religionGeneral';
@@ -266,6 +272,8 @@ interface ValuePoint {
   label: string | null;
   /** Entité source, quand il y en a une (pas pour la couche Langue). */
   ent?: { dim: EntityDimension; id: string; wiki?: string };
+  /** Valeur générique : confession non précisée par la source. */
+  generic?: boolean;
 }
 
 /**
@@ -278,7 +286,13 @@ function buildLaneSegments(
   makeId: (index: number) => string,
 ): PlaceSegment[] {
   const segments: PlaceSegment[] = [];
-  let current: { start: number; value: string; label: string; ent?: { dim: EntityDimension; id: string; wiki?: string } } | null = null;
+  let current: {
+    start: number;
+    value: string;
+    label: string;
+    ent?: { dim: EntityDimension; id: string; wiki?: string };
+    generic?: boolean;
+  } | null = null;
   let previousId: string | null = null;
   let index = 0;
 
@@ -294,11 +308,13 @@ function buildLaneSegments(
     const previous = segments[segments.length - 1];
     const level: EventLevel = isFirst
       ? 'major'
-      : lane === 'cul' || lane === 'lng'
-        ? 'minor'
-        : sameEntity(previous?.name ?? '', current.label)
+      : current.generic
+        ? 'patch'
+        : lane === 'cul' || lane === 'lng'
           ? 'minor'
-          : 'major';
+          : sameEntity(previous?.name ?? '', current.label)
+            ? 'minor'
+            : 'major';
     const segment: PlaceSegment = {
       id,
       lane,
@@ -309,6 +325,7 @@ function buildLaneSegments(
       ev: isFirst ? `État initial — ${current.label}` : `Devient ${current.label}`,
       lv: level,
       ...(current.ent ? { ent: current.ent } : {}),
+      ...(current.generic ? { generic: true } : {}),
     };
     // Filiation seulement si les segments se touchent : un trou n'est pas une
     // branche, c'est une absence de donnée.
@@ -327,14 +344,26 @@ function buildLaneSegments(
     }
     const label = point.label !== null && point.label !== '' ? point.label : value;
     if (!current) {
-      current = { start: point.year, value, label, ...(point.ent ? { ent: point.ent } : {}) };
+      current = {
+        start: point.year,
+        value,
+        label,
+        ...(point.ent ? { ent: point.ent } : {}),
+        ...(point.generic ? { generic: true } : {}),
+      };
       continue;
     }
-    if (point.value !== current.value || label !== current.label) {
+    if (point.value !== current.value || label !== current.label || (point.generic ?? false) !== (current.generic ?? false)) {
       close(point.year);
       const last = segments[segments.length - 1];
       previousId = last?.end === point.year ? last.id : null;
-      current = { start: point.year, value, label, ...(point.ent ? { ent: point.ent } : {}) };
+      current = {
+        start: point.year,
+        value,
+        label,
+        ...(point.ent ? { ent: point.ent } : {}),
+        ...(point.generic ? { generic: true } : {}),
+      };
     }
   }
   close(PLACE_END + 1);
@@ -343,7 +372,12 @@ function buildLaneSegments(
 
 function pointsFrom(
   series: AtlasSeriesPoint[],
-  pick: (data: AtlasProvinceData) => { value: string; label: string; ent?: { dim: EntityDimension; id: string; wiki?: string } },
+  pick: (data: AtlasProvinceData) => {
+    value: string;
+    label: string;
+    ent?: { dim: EntityDimension; id: string; wiki?: string };
+    generic?: boolean;
+  },
 ): ValuePoint[] {
   const points: ValuePoint[] = [];
   for (const point of series) {
@@ -352,7 +386,13 @@ function pointsFrom(
       continue;
     }
     const picked = pick(point.data);
-    points.push({ year: point.year, value: picked.value, label: picked.label, ...(picked.ent ? { ent: picked.ent } : {}) });
+    points.push({
+      year: point.year,
+      value: picked.value,
+      label: picked.label,
+      ...(picked.ent ? { ent: picked.ent } : {}),
+      ...(picked.generic ? { generic: true } : {}),
+    });
   }
   return points;
 }
@@ -420,11 +460,23 @@ export function buildPlacePayload(input: PlaceModelInput): PlacePayload {
     };
   }), (index) => `rel-${String(index)}`);
 
-  const foi = buildLaneSegments('foi', pointsFrom(series, (data) => ({
-    value: data[2],
-    label: entityLabel(metadata, 'religion', data[2]),
-    ...entSpread(metadata, 'religion', data[2]),
-  })), (index) => `foi-${String(index)}`);
+  const foi = buildLaneSegments('foi', pointsFrom(series, (data) => {
+    const religionId = data[2];
+    const familyId = metadata ? metadata.religion[religionId]?.parent : undefined;
+    const familyName = familyId && metadata ? metadata.religionGeneral[familyId]?.name : undefined;
+    const label = entityLabel(metadata, 'religion', religionId);
+    // La source emploie parfois la famille à la place de la confession
+    // (« Christianity » au lieu de « Catholicism ») : on le signale au lieu de
+    // fabriquer un retour en arrière.
+    const generic = religionId === familyId
+      || label.toLowerCase() === (familyName ?? '').toLowerCase();
+    return {
+      value: religionId,
+      label,
+      ...entSpread(metadata, 'religion', religionId),
+      ...(generic ? { generic: true } : {}),
+    };
+  }), (index) => `foi-${String(index)}`);
 
   const lng = buildLaneSegments('lng', pointsFrom(series, (data) => {
     const culture = data[1];

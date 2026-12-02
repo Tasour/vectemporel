@@ -56,3 +56,6 @@ screenshots/
 
 # Deployment config (contains distribution IDs)
 .deploy-config.json
+# Corpus de recherche (généré par scripts/build-research.ts, publié sur gh-pages)
+public/research/
+research/.cache/

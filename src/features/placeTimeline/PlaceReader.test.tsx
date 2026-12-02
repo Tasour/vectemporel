@@ -5,9 +5,23 @@ import { usePlaceReaderStore } from './placeReaderStore';
 import type { PlacePayload } from './placeModel';
 
 const buildPlacePayloadFor = vi.fn();
+const getProvinceResearch = vi.fn();
+const getEntityResearch = vi.fn();
+const resolveEntityTarget = vi.fn();
+const resolveProvinceTitle = vi.fn();
 
 vi.mock('./openPlaceTimeline', () => ({
   buildPlacePayloadFor: (...args: unknown[]) => buildPlacePayloadFor(...args),
+}));
+
+vi.mock('./researchPack', () => ({
+  getProvinceResearch: (...args: unknown[]) => getProvinceResearch(...args),
+  getEntityResearch: (...args: unknown[]) => getEntityResearch(...args),
+}));
+
+vi.mock('./wikiTarget', () => ({
+  resolveEntityTarget: (...args: unknown[]) => resolveEntityTarget(...args),
+  resolveProvinceTitle: (...args: unknown[]) => resolveProvinceTitle(...args),
 }));
 
 const payload: PlacePayload = {
@@ -21,10 +35,27 @@ const payload: PlacePayload = {
   generatedAt: '2026-12-02T00:00:00.000Z',
 };
 
+const provinceResearch = {
+  status: 'ok' as const,
+  name: 'Dauphiné',
+  wiki: { title: 'Dauphiné', url: 'https://fr.wikipedia.org/wiki/Dauphin%C3%A9', license: 'CC BY-SA 4.0' },
+  intro: 'Le Dauphiné est une région historique.',
+  sections: [{ h: 'Histoire', paras: ['Le Dauphiné est rattaché à la France en 1349.'] }],
+  events: [{ year: 1349, title: 'Dauphiné — date', qid: 'Q1', url: 'https://www.wikidata.org/wiki/Q1' }],
+};
+
 describe('PlaceReader', () => {
   beforeEach(() => {
     buildPlacePayloadFor.mockReset();
-    buildPlacePayloadFor.mockResolvedValue(null);
+    buildPlacePayloadFor.mockResolvedValue(payload);
+    getProvinceResearch.mockReset();
+    getProvinceResearch.mockResolvedValue(null);
+    getEntityResearch.mockReset();
+    getEntityResearch.mockResolvedValue(null);
+    resolveEntityTarget.mockReset();
+    resolveEntityTarget.mockResolvedValue(null);
+    resolveProvinceTitle.mockReset();
+    resolveProvinceTitle.mockResolvedValue(null);
     act(() => { usePlaceReaderStore.setState({ target: null }); });
   });
 
@@ -33,42 +64,87 @@ describe('PlaceReader', () => {
     expect(screen.queryByTestId('place-reader')).toBeNull();
   });
 
-  it('ouvre la frise d’une province dans une iframe', async () => {
-    buildPlacePayloadFor.mockResolvedValue(payload);
+  it('ouvre la frise d’une province dans une iframe, avec deux onglets', async () => {
     render(<PlaceReader />);
     act(() => { usePlaceReaderStore.getState().open({ kind: 'province', name: 'Dauphiné', wiki: null }); });
 
     await waitFor(() => {
       expect(screen.getByTestId('place-reader')).toBeInTheDocument();
     });
+    expect(screen.getByTestId('reader-tab-frise')).toHaveAttribute('aria-selected', 'true');
     const frame = screen.getByTitle<HTMLIFrameElement>(/Frise — Dauphiné/);
     expect(frame.src).toContain('lieu/index.html');
     expect(frame.getAttribute('sandbox')).toContain('allow-scripts');
     expect(buildPlacePayloadFor).toHaveBeenCalledWith({ province: 'Dauphiné', year: 1000 });
   });
 
-  it('affiche l’article Wikipédia d’une entité', () => {
+  it('affiche la prose du corpus dans l’onglet Wikipédia', async () => {
+    getProvinceResearch.mockResolvedValue(provinceResearch);
     render(<PlaceReader />);
-    act(() => {
-      usePlaceReaderStore.getState().open({
-        kind: 'entity',
-        name: 'Catholicisme',
-        dimension: 'religion',
-        wiki: { lang: 'fr', title: 'Catholicisme', url: 'https://fr.wikipedia.org/wiki/Catholicisme', source: 'metadata' },
-      });
-    });
+    act(() => { usePlaceReaderStore.getState().open({ kind: 'province', name: 'Dauphiné', wiki: null }); });
 
-    const frame = screen.getByTitle<HTMLIFrameElement>(/Wikipédia — Catholicisme/);
-    expect(frame.src).toBe('https://fr.wikipedia.org/wiki/Catholicisme');
-    expect(screen.getByTestId('place-reader-original')).toHaveAttribute('href', 'https://fr.wikipedia.org/wiki/Catholicisme');
+    fireEvent.click(screen.getByTestId('reader-tab-wiki'));
+
+    await waitFor(() => {
+      expect(screen.getByTestId('research-article')).toBeInTheDocument();
+    });
+    expect(screen.getByText(/région historique/)).toBeInTheDocument();
+    expect(screen.getByText('Histoire')).toBeInTheDocument();
+    expect(screen.getByText(/rattaché à la France en 1349/)).toBeInTheDocument();
+    expect(screen.getByText('1349')).toBeInTheDocument();
   });
 
-  it('signale une entité non résolue sans ouvrir d’iframe', () => {
+  it('encadre Wikipédia quand le corpus n’a pas l’article', async () => {
+    resolveProvinceTitle.mockResolvedValue({
+      lang: 'fr',
+      title: 'Dauphiné',
+      url: 'https://fr.wikipedia.org/wiki/Dauphin%C3%A9',
+      source: 'exact',
+    });
+    render(<PlaceReader />);
+    act(() => { usePlaceReaderStore.getState().open({ kind: 'province', name: 'Dauphiné', wiki: null }); });
+    fireEvent.click(screen.getByTestId('reader-tab-wiki'));
+
+    await waitFor(() => {
+      expect(screen.getByText(/non présent dans le corpus/)).toBeInTheDocument();
+    });
+    expect(screen.getByTitle<HTMLIFrameElement>(/Wikipédia — Dauphiné/).src).toContain('fr.wikipedia.org');
+  });
+
+  it('affiche un article d’entité demandé par la frise', async () => {
+    getEntityResearch.mockResolvedValue({
+      status: 'ok',
+      kind: 'ruler',
+      id: 'france',
+      name: 'France',
+      label: 'Royaume de France',
+      intro: 'Le royaume de France est une monarchie.',
+      sections: [],
+    });
+    render(<PlaceReader />);
+    act(() => { usePlaceReaderStore.getState().open({ kind: 'province', name: 'Dauphiné', wiki: null }); });
+
+    act(() => {
+      window.dispatchEvent(new MessageEvent('message', {
+        data: { type: 'vectemporel:open-entity', name: 'France', dimension: 'ruler', id: 'france', wiki: 'France' },
+      }));
+    });
+
+    await waitFor(() => {
+      expect(screen.getByText(/royaume de France est une monarchie/)).toBeInTheDocument();
+    });
+    expect(screen.getByTestId('reader-tab-wiki')).toHaveAttribute('aria-selected', 'true');
+    expect(getEntityResearch).toHaveBeenCalledWith('ruler', 'france');
+  });
+
+  it('signale une entité introuvable sans casser le lecteur', async () => {
     render(<PlaceReader />);
     act(() => {
       usePlaceReaderStore.getState().open({ kind: 'entity', name: 'Nizhe-Kolymsk', dimension: 'ruler', wiki: null });
     });
-    expect(screen.getByRole('status').textContent).toContain('non résolue');
+    await waitFor(() => {
+      expect(screen.getByRole('status').textContent).toContain('Aucun article');
+    });
   });
 
   it('se ferme avec Échap et libère l’URL', () => {

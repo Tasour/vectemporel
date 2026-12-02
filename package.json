@@ -33,7 +33,8 @@
     "pack:build": "node scripts/build-atlas-pack.mjs",
     "pack:verify": "tsx scripts/verify-atlas-pack.ts",
     "pack:markers": "node scripts/build-markers-pack.mjs",
-    "pack:markers:verify": "tsx scripts/verify-markers-pack.ts"
+    "pack:markers:verify": "tsx scripts/verify-markers-pack.ts",
+    "research:build": "tsx scripts/build-research.ts"
   },
   "overrides": {
     "fast-xml-parser": "^5.3.4"

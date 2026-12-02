@@ -1,0 +1,27 @@
+/**
+ * Transformation d'un article du corpus en props de rendu. Séparé du composant
+ * pour que le Fast Refresh ne recharge pas tout le module à chaque édition.
+ */
+
+import type { EntityResearch, ProvinceResearch } from './researchPack';
+import type { ResearchArticleProps } from './ResearchArticle';
+
+export function articleFromProvince(research: ProvinceResearch): ResearchArticleProps {
+  return {
+    title: research.wiki?.title ?? research.name,
+    ...(research.intro ? { intro: research.intro } : {}),
+    ...(research.sections ? { sections: research.sections } : {}),
+    ...(research.events ? { events: research.events } : {}),
+    ...(research.wiki ? { wiki: research.wiki } : {}),
+    ...(research.resolution === 'approximate' ? { approximate: true } : {}),
+  };
+}
+
+export function articleFromEntity(research: EntityResearch): ResearchArticleProps {
+  return {
+    title: research.label ?? research.wiki?.title ?? research.name,
+    ...(research.intro ? { intro: research.intro } : {}),
+    ...(research.sections ? { sections: research.sections } : {}),
+    ...(research.wiki ? { wiki: research.wiki } : {}),
+  };
+}

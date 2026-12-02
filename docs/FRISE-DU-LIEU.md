@@ -106,6 +106,28 @@ la page l'annonce (« non documenté »).
 13. **Pas de cache de page** : chaque clic régénère le payload (instantané,
     mais pas partagé entre appareils).
 
+## Corpus de recherche (`scripts/build-research.ts`)
+
+Le contenu vient d'un corpus pré-calculé, publié en gzip sur `gh-pages` :
+
+```
+research/
+  manifest.json                 ← index nom → fichier, couverture, tailles
+  provinces/<slug>.json.gz      ← intro + sections + repères datés
+  entities/<kind>-<slug>.json.gz ← prose partagée entre provinces
+```
+
+- Résolution : `wikiUrl` du miroir → sitelink Wikidata fr → titre exact →
+  recherche stricte → recherche d'entité Wikidata (marquée « rapprochement »).
+  Rien n'est retenu sans correspondance vérifiable.
+- Débit : 1 à 3,5 requêtes/s, backoff 30/60/120/240 s sur 429, checkpoint tous
+  les 25 items, reprise depuis les fichiers déjà écrits.
+- Écriture : gzip niveau 9, atomique, uniquement si le contenu change.
+- Mesures sur 60+60 : 82 % de provinces, 75 % d'entités résolues, ~6,3 Ko gz
+  par fichier.
+- Publication : `public/research/` est ignoré côté source (artefact
+  reproductible) et poussé sur `gh-pages` au déploiement.
+
 ## Tests
 
 - `placeModel.test.ts` : segmentation, trous, filiation, mapping

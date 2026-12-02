@@ -1,23 +1,37 @@
 /**
- * Lecteur intégré : la frise du lieu ou la page Wikipédia s'ouvrent dans une
- * fenêtre de l'onglet, jamais dans un nouvel onglet (motif Noeta).
+ * Lecteur intégré : la frise et la page Wikipédia s'ouvrent dans une fenêtre
+ * de l'onglet, jamais dans un nouvel onglet (motif Noeta).
  *
- * Province → iframe de `lieu/index.html`, payload envoyé par `postMessage`
- * (l'iframe est en origine opaque, donc sans accès au stockage).
- * Entité   → iframe de l'article Wikipédia, avec « Ouvrir l'original ».
+ * Onglets « Frise » et « Wikipédia » : cliquer un item de la frise ouvre son
+ * entité dans le second onglet sans perdre le premier.
+ *
+ * La prose vient du corpus local (`research/`), donc l'affichage ne dépend pas
+ * du cadrage d'un site tiers et fonctionne hors ligne.
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import styles from './PlaceReader.module.css';
 import { usePlaceReaderStore, type ReaderTarget } from './placeReaderStore';
-import { openEntityReader } from './openReaders';
-import type { AreaColorDimension } from '../../stores/mapStore';
 import { buildPlacePayloadFor } from './openPlaceTimeline';
 import { useTimelineStore } from '../../stores/timelineStore';
 import type { PlacePayload } from './placeModel';
+import { getEntityResearch, getProvinceResearch } from './researchPack';
+import { ResearchArticle, type ResearchArticleProps } from './ResearchArticle';
+import { articleFromEntity, articleFromProvince } from './researchArticleModel';
+import { resolveEntityTarget, resolveProvinceTitle, type WikiTarget } from './wikiTarget';
+import type { AreaColorDimension } from '../../stores/mapStore';
 
 const FOCUSABLE = 'a[href], button:not([disabled]), iframe, [tabindex]:not([tabindex="-1"])';
+
+type EntityDimension = Exclude<AreaColorDimension, 'population'>;
+
+interface EntityView {
+  dimension: EntityDimension;
+  id: string;
+  name: string;
+  enwikiSlug?: string;
+}
 
 export function PlaceReader(): React.JSX.Element | null {
   const target = usePlaceReaderStore((state) => state.target);
@@ -35,6 +49,8 @@ interface ReaderShellProps {
 function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
+  const [tab, setTab] = useState<'frise' | 'wiki'>(target.kind === 'entity' ? 'wiki' : 'frise');
+  const [entityView, setEntityView] = useState<EntityView | null>(null);
 
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null;
@@ -71,32 +87,34 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
     };
   }, [onClose]);
 
-  // Les items de la frise demandent l'ouverture d'une entité.
+  // Un item de la frise demande l'ouverture de son entité : on bascule
+  // d'onglet au lieu de remplacer la frise.
   useEffect(() => {
     const onMessage = (event: MessageEvent): void => {
       const data = event.data as
-        | { type?: string; name?: string; wiki?: string; dimension?: string }
+        | { type?: string; name?: string; wiki?: string; dimension?: string; id?: string }
         | null;
       if (data?.type !== 'vectemporel:open-entity' || !data.name) return;
-      const allowed: AreaColorDimension[] = ['ruler', 'culture', 'religion', 'religionGeneral'];
-      const dimension = data.dimension && allowed.includes(data.dimension as AreaColorDimension)
-        ? (data.dimension as Exclude<AreaColorDimension, 'population'>)
+      const allowed: EntityDimension[] = ['ruler', 'culture', 'religion', 'religionGeneral'];
+      const dimension = data.dimension && allowed.includes(data.dimension as EntityDimension)
+        ? (data.dimension as EntityDimension)
         : 'ruler';
-      // L'entité s'ouvre dans la même fenêtre : on ne quitte pas la frise.
-      void openEntityReader({
+      setEntityView({
         dimension,
+        id: data.id ?? data.name,
         name: data.name,
         ...(data.wiki ? { enwikiSlug: data.wiki } : {}),
       });
+      setTab('wiki');
     };
     window.addEventListener('message', onMessage);
     return () => { window.removeEventListener('message', onMessage); };
   }, []);
 
-  const eyebrow = target.kind === 'province' ? 'Frise du lieu' : 'Wikipédia';
+  const showTabs = target.kind === 'province';
+  const heading = tab === 'wiki' && entityView ? entityView.name : target.name;
+  const openOriginal = target.wiki?.url;
 
-  // Portail vers body : le shell de l'app peut porter un transform, qui
-  // rendrait `position: fixed` relatif au shell au lieu de la fenêtre.
   return createPortal(
     <div className={styles['backdrop']} data-testid="place-reader">
       <div
@@ -118,13 +136,13 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
             ✕
           </button>
           <div className={styles['heading']}>
-            <span className={styles['eyebrow']}>{eyebrow}</span>
-            <h2 id="place-reader-title">{target.name}</h2>
+            <span className={styles['eyebrow']}>{target.kind === 'province' ? 'Frise du lieu' : 'Wikipédia'}</span>
+            <h2 id="place-reader-title">{heading}</h2>
           </div>
-          {target.wiki && (
+          {openOriginal && (
             <a
               className={styles['original']}
-              href={target.wiki.url}
+              href={openOriginal}
               target="_blank"
               rel="noopener noreferrer"
               data-testid="place-reader-original"
@@ -134,7 +152,40 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
           )}
         </header>
 
-        <ReaderBody key={`${target.kind}:${target.name}`} target={target} />
+        {showTabs && (
+          <div className={styles['tabs']} role="tablist" aria-label="Vues du lieu">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'frise'}
+              className={`${styles['tab'] ?? ''} ${tab === 'frise' ? styles['tabActive'] ?? '' : ''}`.trim()}
+              onClick={() => { setTab('frise'); }}
+              data-testid="reader-tab-frise"
+            >
+              Frise
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'wiki'}
+              className={`${styles['tab'] ?? ''} ${tab === 'wiki' ? styles['tabActive'] ?? '' : ''}`.trim()}
+              onClick={() => { setTab('wiki'); }}
+              data-testid="reader-tab-wiki"
+            >
+              Wikipédia
+            </button>
+          </div>
+        )}
+
+        {tab === 'frise' && target.kind === 'province'
+          ? <ReaderBody key={`frise:${target.name}`} target={target} />
+          : (
+            <WikiPanel
+              key={entityView ? `entity:${entityView.dimension}:${entityView.id}` : `province:${target.name}`}
+              target={target}
+              entity={entityView}
+            />
+          )}
 
         <footer className={styles['foot']}>
           <span>Données Chronas</span>
@@ -151,6 +202,98 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
     document.body,
   );
 }
+
+/* ------------------------------------------------------------------ */
+/* Onglet Wikipédia                                                    */
+/* ------------------------------------------------------------------ */
+
+interface WikiPanelProps {
+  target: ReaderTarget;
+  entity: EntityView | null;
+}
+
+function WikiPanel({ target, entity }: WikiPanelProps): React.JSX.Element {
+  const [article, setArticle] = useState<ResearchArticleProps | null>(null);
+  const [fallback, setFallback] = useState<string | null>(null);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    const run = async (): Promise<void> => {
+      // Entité : corpus d'abord, sinon lien Wikipédia direct.
+      if (entity) {
+        const research = await getEntityResearch(entity.dimension, entity.id);
+        if (cancelled) return;
+        if (research) {
+          setArticle(articleFromEntity(research));
+          return;
+        }
+        try {
+          const wiki = await resolveEntityTarget({
+            name: entity.name,
+            ...(entity.enwikiSlug ? { enwikiSlug: entity.enwikiSlug } : {}),
+          });
+          setFallback(wiki.url);
+        } catch {
+          setFailed(true);
+        }
+        return;
+      }
+
+      // Province : corpus d'abord, sinon lien fourni par l'appelant.
+      const research = await getProvinceResearch(target.name);
+      if (cancelled) return;
+      if (research) {
+        setArticle(articleFromProvince(research));
+        return;
+      }
+      try {
+        const resolved: WikiTarget | null = target.wiki ?? await resolveProvinceTitle(target.name);
+        if (resolved === null) setFailed(true);
+        else setFallback(resolved.url);
+      } catch {
+        setFailed(true);
+      }
+    };
+
+    void run();
+    return () => { cancelled = true; };
+  }, [target, entity]);
+
+  if (article) return <ResearchArticle {...article} />;
+
+  if (fallback) {
+    return (
+      <div className={styles['body']}>
+        <p className={styles['notice']} role="status">
+          Article non présent dans le corpus local — page Wikipédia encadrée.
+        </p>
+        <iframe
+          className={styles['frame']}
+          src={fallback}
+          title={`Wikipédia — ${target.name}`}
+          sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms"
+          referrerPolicy="no-referrer"
+        />
+      </div>
+    );
+  }
+
+  return (
+    <div className={styles['body']}>
+      <p className={styles['status']} role="status">
+        {failed
+          ? 'Aucun article trouvé pour ce lieu — utilisez « Ouvrir l’original ».'
+          : 'Chargement de l’article…'}
+      </p>
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* Onglet Frise                                                        */
+/* ------------------------------------------------------------------ */
 
 function ReaderBody({ target }: { target: ReaderTarget }): React.JSX.Element {
   const year = useTimelineStore((state) => state.selectedYear);
@@ -173,7 +316,6 @@ function ReaderBody({ target }: { target: ReaderTarget }): React.JSX.Element {
     return () => { cancelled = true; };
   }, [target, year]);
 
-  // Le payload part dès qu'il est prêt, l'iframe étant peut-être déjà chargée.
   useEffect(() => {
     if (!payload) return;
     frameRef.current?.contentWindow?.postMessage({ type: 'vectemporel:place-payload', payload }, '*');
@@ -184,37 +326,22 @@ function ReaderBody({ target }: { target: ReaderTarget }): React.JSX.Element {
     frameRef.current?.contentWindow?.postMessage({ type: 'vectemporel:place-payload', payload }, '*');
   }, [payload]);
 
-  const frameSrc = target.kind === 'province'
-    ? new URL('lieu/index.html', document.baseURI).toString()
-    : (target.wiki?.url ?? '');
-
-  const loading = target.kind === 'province' && !payload && !failed;
-  const unresolved = target.kind === 'entity' && !target.wiki;
+  const frameSrc = new URL('lieu/index.html', document.baseURI).toString();
+  const loading = !payload && !failed;
 
   return (
     <div className={styles['body']}>
       {loading && <p className={styles['status']} role="status">Construction de la frise…</p>}
       {failed && <p className={styles['status']} role="status">Aucune donnée pour cette province.</p>}
-      {unresolved && (
-        <p className={styles['status']} role="status">
-          Page Wikipédia non résolue pour cette entité.
-        </p>
-      )}
-      {frameSrc && (
-        <iframe
-          ref={frameRef}
-          className={styles['frame']}
-          src={frameSrc}
-          title={target.kind === 'province' ? `Frise — ${target.name}` : `Wikipédia — ${target.name}`}
-          onLoad={sendPayload}
-          sandbox={
-            target.kind === 'province'
-              ? 'allow-scripts allow-popups allow-popups-to-escape-sandbox'
-              : 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms'
-          }
-          referrerPolicy="no-referrer"
-        />
-      )}
+      <iframe
+        ref={frameRef}
+        className={styles['frame']}
+        src={frameSrc}
+        title={`Frise — ${target.name}`}
+        onLoad={sendPayload}
+        sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+        referrerPolicy="no-referrer"
+      />
     </div>
   );
 }

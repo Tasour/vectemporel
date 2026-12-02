@@ -184,7 +184,7 @@ svg text{fill:var(--ink)}
   </div>
   <svg id="mini"></svg>
   <aside id="side" class="closed">
-    <h3>HEAD — <span id="headYear">−2000</span></h3>
+    <h3>HEAD — <span id="headYear" role="status" aria-live="polite">−2000</span></h3>
     <div id="headBox"></div>
     <h3>Sélection</h3>
     <div id="selBox"></div>
@@ -580,6 +580,8 @@ function render(animate){
   const nE=nd.enter().append("g").attr("class","node").attr("transform",d=>"translate("+d.x+","+d.y+")");
   nE.append("circle").attr("class","pulse");nE.append("circle").attr("class","ring");nE.append("circle").attr("class","core");
   nE.on("mouseenter",(ev,d)=>hover(d,ev)).on("mousemove",moveTip).on("mouseleave",()=>hover(null)).on("click",(ev,d)=>select(d));
+  nE.attr("tabindex",0).attr("role","button")
+    .attr("aria-label",d=>d.name+", "+fmtY(d.t,d.ap)+" — "+LBY[d.lane].name);
   nE.each(function(d){
     const r=d.kind==="root"?7.5:d.lv==="major"?7:d.lv==="minor"?5.5:4;
     const g=d3.select(this);
@@ -637,7 +639,9 @@ function drawHeader(animate){
   hGroup.append("text").attr("class","hsmall").attr("x",16).attr("y",56).text("git log --graph");
   hGroup.append("text").attr("class","hsmall").attr("x",16).attr("y",72).text((GEO.lat!==undefined?Number(GEO.lat).toFixed(4).replace(".",",")+"°N ":"")+(GEO.lon!==undefined?Number(GEO.lon).toFixed(4).replace(".",",")+"°E":""));
   const lh=hGroup.selectAll("g.lh").data(vl,d=>d.id).enter().append("g").attr("class","lh");
-  lh.attr("transform",d=>"translate("+LG[d.id].x0+",0)");
+  lh.attr("transform",d=>"translate("+LG[d.id].x0+",0)")
+    .attr("tabindex",0).attr("role","button")
+    .attr("aria-label",d=>d.name+", courbe des changements");
   lh.append("rect").attr("class","card").attr("x",4).attr("y",8).attr("rx",12).attr("height",HEAD_H-18).attr("width",d=>LG[d.id].w-8).attr("stroke",d=>d.color);
   lh.append("rect").attr("x",4).attr("y",8).attr("rx",3).attr("height",4).attr("width",d=>LG[d.id].w-8).attr("fill",d=>d.color);
   lh.append("text").attr("class","hn").attr("x",d=>LG[d.id].w/2).attr("y",31).attr("fill",d=>d.color).text(d=>d.name);
@@ -908,6 +912,10 @@ function emitEntity(seg){
   else if(seg.ent.wiki)window.open("https://fr.wikipedia.org/wiki/"+encodeURIComponent(seg.ent.wiki.replace(/ /g,"_")),"_blank","noopener");
 }
 document.addEventListener("click",ev=>{
+  if(openEntity(ev.target)){ev.preventDefault();ev.stopPropagation();}
+},true);
+document.addEventListener("keydown",ev=>{
+  if(ev.key!=="Enter"&&ev.key!==" ")return;
   if(openEntity(ev.target)){ev.preventDefault();ev.stopPropagation();}
 },true);
 }
