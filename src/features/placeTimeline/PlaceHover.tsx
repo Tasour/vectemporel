@@ -63,7 +63,6 @@ export function PlaceHover({
   onOpenArticle,
   onOpenTimeline,
   onOpenEntity,
-  onOpenDrawer,
 }: PlaceHoverProps): React.JSX.Element | null {
   const [shown, setShownState] = useState<Shown | null>(null);
   const [measured, setMeasured] = useState(0);
@@ -265,16 +264,6 @@ export function PlaceHover({
               data-testid="hover-timeline"
             >
               Frise
-            </button>
-          )}
-          {onOpenDrawer && (
-            <button
-              type="button"
-              className={styles['ghost']}
-              onClick={() => { onOpenDrawer(current); }}
-              data-testid="hover-drawer"
-            >
-              Fiche
             </button>
           )}
         </div>

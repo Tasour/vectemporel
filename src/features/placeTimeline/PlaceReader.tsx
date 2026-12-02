@@ -267,7 +267,9 @@ function WikiPanel({ target, entity, onSource }: WikiPanelProps): React.JSX.Elem
       const corpusDate = manifest?.builtAt ? new Date(manifest.builtAt).toLocaleDateString('fr-FR') : undefined;
       // Entité : corpus d'abord, sinon lien Wikipédia direct.
       if (entity) {
-        const research = entity.id ? await getEntityResearch(entity.dimension, entity.id) : null;
+        // L'entité peut être désignée par son identifiant Chronas ou par son
+        // nom (français) : la résolution essaie les deux, puis les alias.
+        const research = await getEntityResearch(entity.dimension, entity.id, entity.name);
         if (wasCancelled()) return;
         if (research) {
           setArticle(articleFromEntity(research, corpusDate));

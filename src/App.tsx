@@ -12,53 +12,9 @@ import { ensureAtlasPack } from './features/atlasPack/atlasPack';
 import { ensureMarkersPack } from './features/atlasPack/markersPack';
 import { startYearDriver } from './features/timeline/yearDriver';
 
-/**
- * Builds a wiki URL for a province based on metadata.
- * Uses the entity's wiki URL from metadata if available, otherwise falls back to province name.
- *
- * @param provinceId - The province ID
- * @param activeColor - The active color dimension
- * @param currentAreaData - The current area data
- * @param getEntityWiki - Function to get wiki URL from metadata
- * @returns The wiki URL
- */
-function buildWikiUrl(
-  provinceId: string,
-  activeColor: string,
-  currentAreaData: Record<string, [string, string, string, string | null, number]> | null,
-  getEntityWiki: (value: string, dimension: 'ruler' | 'culture' | 'religion' | 'religionGeneral' | 'population') => string | undefined
-): string {
-  const provinceData = currentAreaData?.[provinceId];
-  if (!provinceData) {
-    return `https://en.wikipedia.org/wiki/${encodeURIComponent(provinceId.replace(/ /g, '_'))}`;
-  }
-
-  // Get the entity value based on active color dimension
-  // For religionGeneral, we use index 2 (religion) because we need the religion ID
-  // to look up its parent (religionGeneral ID) in the metadata
-  const dimension = activeColor as 'ruler' | 'culture' | 'religion' | 'religionGeneral' | 'population';
-  const entityValue = provinceData[dimension === 'ruler' ? 0 : 
-                                   dimension === 'culture' ? 1 : 
-                                   dimension === 'religion' ? 2 :
-                                   dimension === 'religionGeneral' ? 2 : 0];
-
-  // Get wiki URL from metadata for the active entity
-  const metadataWiki = dimension !== 'population' && entityValue 
-    ? getEntityWiki(entityValue, dimension)
-    : undefined;
-
-  // Build wiki URL: prefer metadata wiki, fallback to province name
-  return metadataWiki 
-    ? `https://en.wikipedia.org/wiki/${encodeURIComponent(metadataWiki.replace(/ /g, '_'))}`
-    : `https://en.wikipedia.org/wiki/${encodeURIComponent(provinceId.replace(/ /g, '_'))}`;
-}
-
 function App() {
   const loadFromStorage = useAuthStore((state) => state.loadFromStorage);
   const loadMetadata = useMapStore((state) => state.loadMetadata);
-  const currentAreaData = useMapStore((state) => state.currentAreaData);
-  const activeColor = useMapStore((state) => state.activeColor);
-  const getEntityWiki = useMapStore((state) => state.getEntityWiki);
   const setViewport = useMapStore((state) => state.setViewport);
   const selectedYear = useTimelineStore((state) => state.selectedYear);
   const setYear = useTimelineStore((state) => state.setYear);
@@ -142,15 +98,8 @@ function App() {
     const urlState = parseURLState();
     if (urlState.type && urlState.value) {
       if (urlState.type === 'area') {
-        // Open right drawer with province content
-        // Wiki URL will be updated when area data loads
-        const wikiUrl = buildWikiUrl(urlState.value, activeColor, currentAreaData, getEntityWiki);
-        openRightDrawer({
-          type: 'area',
-          provinceId: urlState.value,
-          provinceName: urlState.value,
-          wikiUrl,
-        });
+        // Une aire restaurée depuis l'URL n'ouvre plus de tiroir : la carte de
+        // survol suffit, et l'ancien panneau dupliquait ses actions.
       } else {
         // Open right drawer with marker content (type === 'marker')
         // Note: We don't have the full marker data here, so we create a minimal marker object
@@ -184,13 +133,7 @@ function App() {
       const newUrlState = parseURLState();
       if (newUrlState.type && newUrlState.value) {
         if (newUrlState.type === 'area') {
-          const wikiUrl = buildWikiUrl(newUrlState.value, activeColor, currentAreaData, getEntityWiki);
-          openRightDrawer({
-            type: 'area',
-            provinceId: newUrlState.value,
-            provinceName: newUrlState.value,
-            wikiUrl,
-          });
+          // Voir plus haut : plus de tiroir pour une aire.
         } else {
           // type === 'marker'
           openRightDrawer({

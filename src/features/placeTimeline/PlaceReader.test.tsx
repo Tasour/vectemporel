@@ -145,7 +145,7 @@ describe('PlaceReader', () => {
       expect(screen.getByText(/royaume de France est une monarchie/)).toBeInTheDocument();
     });
     expect(screen.getByTestId('reader-tab-wiki')).toHaveAttribute('aria-selected', 'true');
-    expect(getEntityResearch).toHaveBeenCalledWith('ruler', 'france');
+    expect(getEntityResearch).toHaveBeenCalledWith('ruler', 'france', expect.any(String));
   });
 
   it('charge le corpus quand la cible est une entité avec identifiant', async () => {
@@ -171,7 +171,7 @@ describe('PlaceReader', () => {
     await waitFor(() => {
       expect(screen.getByText(/Monarchie capétienne/)).toBeInTheDocument();
     });
-    expect(getEntityResearch).toHaveBeenCalledWith('ruler', 'france');
+    expect(getEntityResearch).toHaveBeenCalledWith('ruler', 'france', expect.any(String));
     expect(window.location.search).toContain('readerId=france');
   });
 

@@ -1321,8 +1321,8 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
           }
         }
         
-        // Requirement 2.3: Update URL with type=area&value={provinceName}
-        updateURLState({ type: 'area', value: provinceId });
+        // Le tap n'ouvre plus le tiroir latéral : la carte de survol est la
+        // seule surface, et l'URL ne porte plus de sélection d'aire.
 
         // Même carte que le survol, ouverte au point touché et maintenue :
         // c'est la seule surface sur mobile, il n'y a pas de sélecteur séparé.
@@ -2052,9 +2052,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
             name: row.name,
             id: row.entityId,
           });
-        }}
-        onOpenDrawer={(target) => {
-          openRightDrawer({ type: 'area', provinceId: target.province, provinceName: target.province });
         }}
       />
 

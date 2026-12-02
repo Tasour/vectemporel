@@ -240,14 +240,46 @@ export async function getProvinceResearch(name: string): Promise<ProvinceResearc
   }
 }
 
+/** Normalise un nom pour retrouver une entrée quel que soit son orthographe. */
+export function normalizeName(name: string): string {
+  return name
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+/**
+ * Résout l'article d'une entité quelle que soit la façon dont on la nomme :
+ * identifiant Chronas, libellé français, titre anglais ou titre d'origine.
+ * L'index porte ces alias pour chaque entité.
+ */
+export function resolveEntitySlug(kind: string, id?: string | null, name?: string | null): string | undefined {
+  const index = loadedManifest?.index?.entities;
+  if (!index) return undefined;
+  const tries = [id, name].filter((value): value is string => typeof value === 'string' && value.length > 0);
+  for (const value of tries) {
+    const direct = index[`${kind}:${value}`];
+    if (direct) return direct;
+    const normalized = index[`${kind}:${normalizeName(value)}`];
+    if (normalized) return normalized;
+  }
+  return undefined;
+}
+
+/** L'entité a-t-elle un article dans le corpus, quel que soit son nom ? */
+export function hasEntityArticle(kind: string, id?: string | null, name?: string | null): boolean {
+  return resolveEntitySlug(kind, id, name) !== undefined;
+}
+
 /** Article d'une entité, ou `null` si le corpus n'en a pas. */
-export async function getEntityResearch(kind: string, id: string): Promise<EntityResearch | null> {
+export async function getEntityResearch(kind: string, id: string, name?: string): Promise<EntityResearch | null> {
   const manifest = await loadResearchManifest();
-  const key = `${kind}:${id}`;
-  const slug = manifest?.index?.entities?.[key];
+  const slug = resolveEntitySlug(kind, id, name);
   if (!slug) return null;
   try {
-    const value = await fetchJsonGz(`entities/${slug}.json.gz`, manifest.version);
+    const value = await fetchJsonGz(`entities/${slug}.json.gz`, manifest?.version);
     if (!value || typeof value !== 'object') return null;
     const research = value as EntityResearch;
     return research.status === 'ok' ? research : null;

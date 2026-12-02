@@ -593,7 +593,18 @@ function buildIndex(files: { kind: string; key: string; slug: string }[]): { pro
   const entities: Record<string, string> = {};
   for (const file of files) {
     if (file.kind === 'province') provinces[file.key] = file.slug;
-    else entities[file.key] = file.slug;
+    else {
+      entities[file.key] = file.slug;
+      // Alias de nom : la carte et la frise désignent une entité par son
+      // libellé (« Petchénègues »), le corpus la nomme « Pechenegs » et son
+      // titre d'origine peut être dans une autre langue. On indexe les trois,
+      // normalisés, sous « dimension:alias ».
+      const dimension = file.key.split(':')[0] ?? '';
+      for (const alias of entityAliases(file.slug, dimension)) {
+        const key = `${dimension}:${alias}`;
+        if (!entities[key]) entities[key] = file.slug;
+      }
+    }
   }
   // La carte nomme les provinces par leur libellé (« Khazars ») alors que le
   // corpus les indexe par identifiant (« Khazaria »). On ajoute l'alias pour
@@ -612,6 +623,33 @@ function buildIndex(files: { kind: string; key: string; slug: string }[]): { pro
     // métadonnées absentes : index par identifiant seulement
   }
   return { provinces, entities };
+}
+
+/** Noms sous lesquels une entité peut être désignée, normalisés. */
+function entityAliases(slug: string, dimension: string): string[] {
+  const file = path.join(ENTITY_DIR, `${slug}.json.gz`);
+  try {
+    const parsed = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString('utf8')) as {
+      name?: string;
+      displayTitle?: string;
+      source?: { title?: string };
+    };
+    const raw = [parsed.name, parsed.displayTitle, parsed.source?.title, dimension];
+    const out = new Set<string>();
+    for (const value of raw) {
+      if (typeof value !== 'string' || value.length === 0) continue;
+      const normalized = value
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+      if (normalized.length > 0) out.add(normalized);
+    }
+    return [...out];
+  } catch {
+    return [];
+  }
 }
 
 function rebuildManifest(): void {
