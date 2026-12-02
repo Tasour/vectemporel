@@ -12,6 +12,28 @@ export interface ResearchSection {
   paras: string[];
 }
 
+export interface ResearchRun { t: string; href?: string }
+
+export type ResearchBlock =
+  | { t: 'h2'; text: string }
+  | { t: 'p'; runs: ResearchRun[] }
+  | { t: 'ul'; items: ResearchRun[][] }
+  | { t: 'img'; src: string; alt?: string; caption?: string };
+
+export interface ResearchSource {
+  lang: string;
+  title: string;
+  url: string;
+  bytes?: number;
+}
+
+/** Article français du même sujet, quand il existe mais qu'il est plus court. */
+export interface FrenchAlternative {
+  title: string;
+  url: string;
+  bytes?: number;
+}
+
 export interface ResearchEvent {
   year: number;
   title: string;
@@ -28,17 +50,27 @@ export interface ResearchWiki {
 export interface ProvinceResearch {
   status: 'ok' | 'unresolved' | 'failed';
   name: string;
+  /** Titre affiché : français exact ou traduction du titre source. */
+  displayTitle?: string;
   resolution?: 'exact' | 'approximate';
   wiki?: ResearchWiki;
   qid?: string | null;
   intro?: string;
   sections?: ResearchSection[];
+  /** Corpus v2 : blocs structurés (texte, liens, images). */
+  blocks?: ResearchBlock[];
+  source?: ResearchSource;
+  translated?: boolean;
+  translation?: { engine: string; via: string; quality: string };
+  truncated?: boolean;
+  frenchAlternative?: FrenchAlternative;
   events?: ResearchEvent[];
 }
 
 export interface EntityResearch {
   status: 'ok' | 'unresolved' | 'failed';
   kind: string;
+  displayTitle?: string;
   id: string;
   name: string;
   label?: string;
@@ -46,6 +78,12 @@ export interface EntityResearch {
   qid?: string | null;
   intro?: string;
   sections?: ResearchSection[];
+  blocks?: ResearchBlock[];
+  source?: ResearchSource;
+  translated?: boolean;
+  translation?: { engine: string; via: string; quality: string };
+  truncated?: boolean;
+  frenchAlternative?: FrenchAlternative;
 }
 
 export interface ResearchManifest {
@@ -58,7 +96,8 @@ export interface ResearchManifest {
   };
 }
 
-const CACHE_NAME = 'vectemporel-research-v1';
+/** Le nom porte la version du corpus : un nouveau corpus invalide l'ancien. */
+const CACHE_NAME = 'vectemporel-research-v2';
 const memory = new Map<string, unknown>();
 let manifestPromise: Promise<ResearchManifest | null> | null = null;
 
@@ -85,14 +124,17 @@ async function parseBody(response: Response): Promise<unknown> {
   return JSON.parse(text) as unknown;
 }
 
-async function fetchJsonGz(path: string): Promise<unknown> {
+async function fetchJsonGz(path: string, version?: number): Promise<unknown> {
   const key = `research/${path}`;
+  // La version du corpus entre dans l'URL : un nouveau corpus contourne
+  // proprement les caches HTTP et Cache API.
+  const query = version ? `?v=${String(version)}` : '';
   if (memory.has(key)) return memory.get(key);
 
   if (typeof caches !== 'undefined') {
     try {
       const cache = await caches.open(CACHE_NAME);
-      const hit = await cache.match(base() + path);
+      const hit = await cache.match(base() + path + query);
       if (hit) {
         const value = await parseBody(hit.clone());
         memory.set(key, value);
@@ -103,12 +145,12 @@ async function fetchJsonGz(path: string): Promise<unknown> {
     }
   }
 
-  const response = await fetch(base() + path);
+  const response = await fetch(base() + path + query);
   if (!response.ok) return null;
   if (typeof caches !== 'undefined') {
     try {
       const cache = await caches.open(CACHE_NAME);
-      await cache.put(base() + path, response.clone());
+      await cache.put(base() + path + query, response.clone());
     } catch {
       // Quota : on garde seulement le cache mémoire.
     }
@@ -122,7 +164,10 @@ export async function loadResearchManifest(): Promise<ResearchManifest | null> {
   manifestPromise ??= fetch(new URL('research/manifest.json', document.baseURI).toString())
     .then((response) => (response.ok ? (response.json() as Promise<ResearchManifest>) : null))
     .catch(() => null);
-  return manifestPromise;
+  const manifest = await manifestPromise;
+  // Un échec ne doit pas être définitif : le prochain appel réessaiera.
+  if (manifest === null) manifestPromise = null;
+  return manifest;
 }
 
 export function slugifyName(value: string): string {
@@ -139,7 +184,7 @@ export async function getProvinceResearch(name: string): Promise<ProvinceResearc
   const manifest = await loadResearchManifest();
   const slug = manifest?.index?.provinces?.[name] ?? slugifyName(name);
   try {
-    const value = await fetchJsonGz(`provinces/${slug}.json.gz`);
+    const value = await fetchJsonGz(`provinces/${slug}.json.gz`, manifest?.version);
     if (!value || typeof value !== 'object') return null;
     const research = value as ProvinceResearch;
     return research.status === 'ok' ? research : null;
@@ -155,7 +200,7 @@ export async function getEntityResearch(kind: string, id: string): Promise<Entit
   const slug = manifest?.index?.entities?.[key];
   if (!slug) return null;
   try {
-    const value = await fetchJsonGz(`entities/${slug}.json.gz`);
+    const value = await fetchJsonGz(`entities/${slug}.json.gz`, manifest.version);
     if (!value || typeof value !== 'object') return null;
     const research = value as EntityResearch;
     return research.status === 'ok' ? research : null;

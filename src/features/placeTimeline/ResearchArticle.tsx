@@ -1,19 +1,27 @@
 /**
- * Rendu d'un article du corpus : intro, sections, repères datés, attribution.
- * Tout vient du texte extrait de Wikipédia (CC BY-SA 4.0) — aucune phrase
- * n'est ajoutée par l'application.
+ * Rendu d'un article du corpus : blocs structurés (titres, paragraphes, liens,
+ * images, listes), traduits en français quand la source est dans une autre
+ * langue.
+ *
+ * Aucun HTML n'est injecté : chaque bloc devient un composant React, les liens
+ * ouvrent un nouvel onglet et les images viennent du CDN Wikimedia.
  */
 
 import styles from './ResearchArticle.module.css';
-import type { ResearchEvent, ResearchSection } from './researchPack';
+import type { FrenchAlternative, ResearchBlock, ResearchEvent, ResearchSection, ResearchSource } from './researchPack';
 
 export interface ResearchArticleProps {
   title: string;
   intro?: string;
   sections?: ResearchSection[];
+  blocks?: ResearchBlock[];
   events?: ResearchEvent[];
   wiki?: { url: string; license: string; title: string };
+  source?: ResearchSource;
+  translated?: boolean;
+  truncated?: boolean;
   approximate?: boolean;
+  frenchAlternative?: FrenchAlternative;
   stats?: { sections: number; events: number };
   /** Date de génération du corpus, pour que la fraîcheur soit visible. */
   corpusDate?: string;
@@ -23,14 +31,22 @@ export function ResearchArticle({
   title,
   intro,
   sections,
+  blocks,
   events,
   wiki,
+  source,
+  translated,
+  truncated,
   approximate,
+  frenchAlternative,
   stats,
   corpusDate,
 }: ResearchArticleProps): React.JSX.Element {
-  const sectionCount = stats?.sections ?? sections?.length ?? 0;
+  const sectionCount = stats?.sections ?? (blocks
+    ? blocks.filter((block) => block.t === 'h2').length
+    : sections?.length ?? 0);
   const eventCount = stats?.events ?? events?.length ?? 0;
+  const sourceLang = source?.lang ?? (translated ? '??' : 'fr');
 
   return (
     <article className={styles['article']} data-testid="research-article">
@@ -39,12 +55,36 @@ export function ResearchArticle({
         <p className={styles['stats']}>
           {sectionCount} section{sectionCount > 1 ? 's' : ''}
           {eventCount > 0 ? ` · ${String(eventCount)} repère${eventCount > 1 ? 's' : ''} daté${eventCount > 1 ? 's' : ''}` : ''}
+          {translated ? ` · traduit de l’article en ${LANG_NAMES[sourceLang] ?? sourceLang}` : ''}
           {approximate ? ' · rapprochement Wikidata approximatif' : ''}
+          {truncated ? ' · extrait tronqué' : ''}
         </p>
       </header>
 
+      {frenchAlternative && (
+        <p className={styles['alternative']}>
+          Un article français existe :{' '}
+          <a href={frenchAlternative.url} target="_blank" rel="noopener noreferrer">
+            {frenchAlternative.title}
+          </a>{' '}
+          ({Math.max(1, Math.round((frenchAlternative.bytes ?? 0) / 1024))} Ko contre{' '}
+          {Math.max(1, Math.round((source?.bytes ?? 0) / 1024))} Ko à la source).
+        </p>
+      )}
+
       {intro?.split('\n\n').map((paragraph, index) => (
         <p key={`intro-${String(index)}`} className={styles['para']}>{paragraph}</p>
+      ))}
+
+      {blocks?.map((block, index) => renderBlock(block, index))}
+
+      {!blocks && sections?.map((section, index) => (
+        <section key={`${section.h}-${String(index)}`} className={styles['section']}>
+          <h3>{section.h}</h3>
+          {section.paras.map((paragraph, position) => (
+            <p key={`p-${String(position)}`} className={styles['para']}>{paragraph}</p>
+          ))}
+        </section>
       ))}
 
       {events && events.length > 0 && (
@@ -62,25 +102,22 @@ export function ResearchArticle({
         </section>
       )}
 
-      {sections?.map((section, index) => (
-        <section key={`${section.h}-${String(index)}`} className={styles['section']}>
-          <h3>{section.h}</h3>
-          {section.paras.map((paragraph, position) => (
-            <p key={`p-${String(position)}`} className={styles['para']}>{paragraph}</p>
-          ))}
-        </section>
-      ))}
-
       <footer className={styles['credit']}>
         <span>Texte extrait de Wikipédia</span>
         <span aria-hidden="true">·</span>
-        <a href={wiki?.url ?? 'https://fr.wikipedia.org'} target="_blank" rel="noopener noreferrer">
-          {wiki?.title ?? 'article source'}
+        <a href={source?.url ?? wiki?.url ?? 'https://fr.wikipedia.org'} target="_blank" rel="noopener noreferrer">
+          {source?.title ?? wiki?.title ?? 'article source'}
         </a>
         <span aria-hidden="true">·</span>
         <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
           {wiki?.license ?? 'CC BY-SA 4.0'}
         </a>
+        {translated && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span>traduction automatique locale (Argos)</span>
+          </>
+        )}
         {corpusDate && (
           <>
             <span aria-hidden="true">·</span>
@@ -90,6 +127,64 @@ export function ResearchArticle({
       </footer>
     </article>
   );
+}
+
+const LANG_NAMES: Record<string, string> = {
+  fr: 'français', en: 'anglais', de: 'allemand', es: 'espagnol', it: 'italien',
+  pt: 'portugais', nl: 'néerlandais', pl: 'polonais', ru: 'russe', uk: 'ukrainien',
+  tr: 'turc', fa: 'persan', ar: 'arabe', he: 'hébreu', el: 'grec', sv: 'suédois',
+  da: 'danois', nb: 'norvégien', fi: 'finnois', cs: 'tchèque', hu: 'hongrois',
+  ro: 'roumain', ja: 'japonais', zh: 'chinois', ko: 'coréen', hi: 'hindi',
+  id: 'indonésien', vi: 'vietnamien',
+};
+
+function renderBlock(block: ResearchBlock, index: number): React.JSX.Element {
+  if (block.t === 'h2') {
+    return <h3 key={`h-${String(index)}`} className={styles['sectionTitle']}>{block.text}</h3>;
+  }
+  if (block.t === 'p') {
+    return (
+      <p key={`p-${String(index)}`} className={styles['para']}>
+        {renderRuns(block.runs)}
+      </p>
+    );
+  }
+  if (block.t === 'ul') {
+    return (
+      <ul key={`ul-${String(index)}`} className={styles['list']}>
+        {block.items.map((item, position) => (
+          <li key={position}>
+            {renderRuns(item)}
+          </li>
+        ))}
+      </ul>
+    );
+  }
+  return (
+    <figure key={`img-${String(index)}`} className={styles['figure']}>
+      <a href={block.src} target="_blank" rel="noopener noreferrer">
+        <img src={block.src} alt={block.alt ?? block.caption ?? ''} loading="lazy" referrerPolicy="no-referrer" />
+      </a>
+      {block.caption && <figcaption>{block.caption}</figcaption>}
+    </figure>
+  );
+}
+
+/** Rend des fragments en gardant exactement un espace entre eux. */
+function renderRuns(runs: { t: string; href?: string }[]): React.JSX.Element[] {
+  return runs.map((run, index) => {
+    const text = run.t.trim();
+    const needsSpace = index < runs.length - 1;
+    if (run.href) {
+      return (
+        <span key={index}>
+          <a href={run.href} target="_blank" rel="noopener noreferrer">{text}</a>
+          {needsSpace ? ' ' : ''}
+        </span>
+      );
+    }
+    return <span key={index}>{text}{needsSpace ? ' ' : ''}</span>;
+  });
 }
 
 function formatYear(year: number): string {

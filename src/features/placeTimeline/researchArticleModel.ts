@@ -8,7 +8,12 @@ import type { ResearchArticleProps } from './ResearchArticle';
 
 export function articleFromProvince(research: ProvinceResearch, corpusDate?: string): ResearchArticleProps {
   return {
-    title: research.wiki?.title ?? research.name,
+    title: research.displayTitle ?? research.source?.title ?? research.wiki?.title ?? research.name,
+    ...(research.blocks ? { blocks: research.blocks } : {}),
+    ...(research.source ? { source: research.source } : {}),
+    ...(research.translated ? { translated: true } : {}),
+    ...(research.truncated ? { truncated: true } : {}),
+    ...(research.frenchAlternative ? { frenchAlternative: research.frenchAlternative } : {}),
     ...(research.intro ? { intro: research.intro } : {}),
     ...(research.sections ? { sections: research.sections } : {}),
     ...(research.events ? { events: research.events } : {}),
@@ -20,7 +25,12 @@ export function articleFromProvince(research: ProvinceResearch, corpusDate?: str
 
 export function articleFromEntity(research: EntityResearch, corpusDate?: string): ResearchArticleProps {
   return {
-    title: research.label ?? research.wiki?.title ?? research.name,
+    title: research.displayTitle ?? research.source?.title ?? research.label ?? research.wiki?.title ?? research.name,
+    ...(research.blocks ? { blocks: research.blocks } : {}),
+    ...(research.source ? { source: research.source } : {}),
+    ...(research.translated ? { translated: true } : {}),
+    ...(research.truncated ? { truncated: true } : {}),
+    ...(research.frenchAlternative ? { frenchAlternative: research.frenchAlternative } : {}),
     ...(research.intro ? { intro: research.intro } : {}),
     ...(research.sections ? { sections: research.sections } : {}),
     ...(research.wiki ? { wiki: research.wiki } : {}),
