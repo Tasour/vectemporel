@@ -8,6 +8,7 @@
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import styles from './PlaceReader.module.css';
 import { usePlaceReaderStore, type ReaderTarget } from './placeReaderStore';
 import { buildPlacePayloadFor } from './openPlaceTimeline';
@@ -84,7 +85,9 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
 
   const eyebrow = target.kind === 'province' ? 'Frise du lieu' : 'Wikipédia';
 
-  return (
+  // Portail vers body : le shell de l'app peut porter un transform, qui
+  // rendrait `position: fixed` relatif au shell au lieu de la fenêtre.
+  return createPortal(
     <div className={styles['backdrop']} data-testid="place-reader">
       <div
         ref={dialogRef}
@@ -134,7 +137,8 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
           </span>
         </footer>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 
