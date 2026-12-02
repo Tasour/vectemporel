@@ -414,9 +414,14 @@ describe('RightDrawer', () => {
         />
       );
 
-      // Le tiroir n'embarque aucun iframe externe : l'épopée reste locale.
+      // Le tiroir n'embarque aucun iframe externe : l'épopée reste locale,
+      // mais le lecteur peut poursuivre la recherche sur Wikipédia.
       expect(screen.queryByTestId('article-iframe-container')).not.toBeInTheDocument();
-      expect(screen.getByText(/Aucun article local associé/)).toBeInTheDocument();
+      expect(screen.getByText(/Aucun article local pour cette épopée/)).toBeInTheDocument();
+      expect(screen.getByRole('link', { name: /Chercher/ })).toHaveAttribute(
+        'href',
+        expect.stringContaining('fr.wikipedia.org'),
+      );
     });
 
     it('should pass correct wikiUrl to ArticleIframe for epic content', () => {

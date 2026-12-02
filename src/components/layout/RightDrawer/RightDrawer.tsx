@@ -284,7 +284,18 @@ export const RightDrawer: React.FC<RightDrawerProps> = ({
             {content.type === 'epic' && (
               <div className={placeholderClass}>
                 <p>Épopée : {content.epicName}</p>
-                <p className={placeholderNoteClass}>Aucun article local associé à cette épopée.</p>
+                <p className={placeholderNoteClass}>
+                  Aucun article local pour cette épopée. La recherche reste possible.
+                </p>
+                <p>
+                  <a
+                    href={`https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(content.epicName)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Chercher « {content.epicName} » sur Wikipédia
+                  </a>
+                </p>
               </div>
             )}
           </div>

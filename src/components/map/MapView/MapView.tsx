@@ -1099,16 +1099,13 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       const properties = normalizeFeatureProperties(feature.properties);
       const layerId = feature.layer.id;
 
-      // Check if hovering over an area label (line or point)
+      // Une étiquette n'a pas de contenu propre : on la traite comme la zone
+      // qu'elle surplombe, pour que le survol et le sélecteur s'appliquent.
       if (layerId === 'area-labels-layer' || layerId === 'area-labels-points') {
-        const labelName = (properties['n'] as string | undefined) ?? (properties['name'] as string | undefined);
-        if (labelName) {
-          // Clear other hover states when over label
-          setHoveredMarker(null);
-          setHoveredProvince(null);
-          setHoverInfo(null);
-          return;
-        }
+        setHoveredMarker(null);
+        setHoveredProvince(null);
+        setHoverInfo(null);
+        return;
       }
       
       // Check if hovering over a marker
@@ -1178,9 +1175,20 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * Requirement 3.9: WHEN a province click opens the RightDrawer, THE System SHALL close any existing marker popup
    */
   const handleClick = useCallback((event: MapMouseEvent) => {
-    // Check if we have features under the cursor
-    const features = event.features;
-    
+    // Un clic sur une étiquette vaut un clic sur la zone qu'elle surplombe :
+    // on résout la zone sous le pointeur, sinon le clic ne mène nulle part.
+    let features = event.features;
+    const firstLayer = features?.[0]?.layer.id;
+    if (firstLayer === 'area-labels-layer' || firstLayer === 'area-labels-points') {
+      const under = mapRef.current?.queryRenderedFeatures(event.point, {
+        layers: [
+          'area-fill', 'provinces-fill', 'ruler-fill', 'culture-fill',
+          'religion-fill', 'religionGeneral-fill', 'population-fill',
+        ],
+      }) ?? [];
+      if (under.length > 0) features = under;
+    }
+
     if (features && features.length > 0) {
       const feature = features[0];
       if (!feature) {
