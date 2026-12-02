@@ -3,9 +3,11 @@
   z-index: 1100;
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  width: 300px;
-  padding: 10px;
+  gap: 4px;
+  width: 288px;
+  max-height: calc(100vh - 24px);
+  overflow-y: auto;
+  padding: 8px;
   border-radius: 12px;
   border: 1px solid var(--color-border, rgba(255, 255, 255, 0.14));
   background: color-mix(in srgb, var(--color-surface, #1e1e1e) 96%, transparent);
@@ -26,13 +28,14 @@
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 10px;
-  padding: 0 2px 2px;
+  gap: 8px;
+  padding: 0 2px;
 }
 
 .title {
   font-weight: 600;
-  font-size: 14px;
+  font-size: 13.5px;
+  line-height: 1.2;
   letter-spacing: 0.01em;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -71,7 +74,7 @@
 .legend {
   display: flex;
   flex-direction: column;
-  gap: 1px;
+  gap: 0;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -79,11 +82,13 @@
 
 .legendRow {
   display: grid;
-  grid-template-columns: 10px 74px 1fr;
+  grid-template-columns: 8px 62px 1fr;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   width: 100%;
-  padding: 6px 4px;
+  min-height: 30px;
+  padding: 5px 4px;
+  line-height: 1.25;
   border: 0;
   border-radius: 7px;
   background: transparent;
@@ -100,21 +105,21 @@
 }
 
 .dot {
-  width: 10px;
-  height: 10px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45) inset;
 }
 
 .label {
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   opacity: 0.55;
 }
 
 .name {
-  font-size: 12.5px;
+  font-size: 12px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -122,19 +127,19 @@
 
 .actions {
   display: flex;
-  gap: 6px;
-  padding-top: 8px;
+  gap: 5px;
+  padding-top: 5px;
   border-top: 1px solid var(--color-border, rgba(255, 255, 255, 0.1));
 }
 
 .action,
 .ghost {
   flex: 1;
-  min-height: 34px;
-  padding: 7px 10px;
+  min-height: 36px;
+  padding: 6px 9px;
   border-radius: 8px;
   font: inherit;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
   cursor: pointer;
 }
@@ -170,15 +175,22 @@
 /* Sur écran tactile, la carte s'ouvre au tap : elle reste affichée. */
 @media (pointer: coarse) {
   .card {
-    width: min(320px, calc(100vw - 24px));
+    width: min(280px, calc(100vw - 16px));
+    padding: 7px;
   }
 
+  /* 36 px : le minimum du gate Apple, contre 44 px avant. */
   .legendRow {
-    min-height: 44px;
+    min-height: 36px;
+    padding: 4px;
   }
 
-  .action,
+  .action {
+    min-height: 36px;
+  }
+
+  /* « Fiche » duplique l'onglet du lecteur : inutile au doigt. */
   .ghost {
-    min-height: 44px;
+    display: none;
   }
 }

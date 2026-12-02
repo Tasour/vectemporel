@@ -185,6 +185,11 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * le survol, ouverte sans survol et maintenue jusqu'à fermeture.
    */
   const [tapTarget, setTapTarget] = useState<HoverTarget | null>(null);
+  /**
+   * Province dont la carte a été fermée volontairement : tant que le pointeur
+   * reste dessus, le survol ne la rouvre pas.
+   */
+  const [dismissedFor, setDismissedFor] = useState<string | null>(null);
   const provinceStateRef = useRef<{
     data: AreaData | null;
     dimension: string;
@@ -525,6 +530,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   const hoverTarget = useMemo((): HoverTarget | null => {
     if (!tooltipFeatureProps || !metadata) return null;
     const province = tooltipFeatureProps.id;
+    if (province === dismissedFor) return null;
     return {
       key: `province:${province}`,
       province,
@@ -536,7 +542,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       x: cursorPosition.x,
       y: cursorPosition.y,
     };
-  }, [tooltipFeatureProps, metadata, cursorPosition]);
+  }, [tooltipFeatureProps, metadata, cursorPosition, dismissedFor]);
 
   /**
    * Handles retry action for failed data loading.
@@ -1182,7 +1188,13 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       if (under.length > 0) features = under;
     }
 
-    if (features && features.length > 0) {
+    // Clic dans le vide (océan, fond de carte) : on referme la carte épinglée.
+    if (!features || features.length === 0) {
+      setTapTarget(null);
+      return;
+    }
+
+    if (features.length > 0) {
       const feature = features[0];
       if (!feature) {
         return;
@@ -2021,9 +2033,16 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
 
       {/* Carte unique : survol à la souris, tap sur mobile, même contenu. */}
       <PlaceHover
+        // La clé remonte la carte à chaque fermeture volontaire : l'état de
+        // survol (position figée, cible affichée) repart à zéro, sinon la
+        // carte restait épinglée après un clic sur la croix.
+        key={`hover-${dismissedFor ?? 'none'}`}
         target={hoverTarget}
         pinnedTarget={tapTarget}
-        onDismiss={() => { setTapTarget(null); }}
+        onDismiss={() => {
+          setDismissedFor(tapTarget?.province ?? hoverTarget?.province ?? null);
+          setTapTarget(null);
+        }}
         onOpenArticle={(target) => { void openProvinceReader(target.province, 'wiki'); }}
         onOpenTimeline={(target) => { void openProvinceReader(target.province, 'frise'); }}
         onOpenEntity={(_target, row) => {

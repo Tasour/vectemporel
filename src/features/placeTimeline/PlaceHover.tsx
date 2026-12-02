@@ -10,7 +10,7 @@
  *      dissipe ; un autre point la remplace immédiatement.
  */
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import styles from './PlaceHover.module.css';
 import type { LegendRow, PlaceActions } from './placeTargets';
 
@@ -66,6 +66,7 @@ export function PlaceHover({
   onOpenDrawer,
 }: PlaceHoverProps): React.JSX.Element | null {
   const [shown, setShownState] = useState<Shown | null>(null);
+  const [measured, setMeasured] = useState(0);
   // Miroir synchrone de l'état : l'effet de survol ne dépend que de `target`,
   // sinon chaque mise à jour relancerait les minuteries.
   const shownRef = useRef<Shown | null>(null);
@@ -110,6 +111,19 @@ export function PlaceHover({
 
   useEffect(() => clearTimers, [clearTimers]);
 
+  // Fermeture au tap hors de la carte : au doigt, Échap n'existe pas.
+  const dismissible = Boolean(onDismiss && pinnedTarget);
+  useEffect(() => {
+    if (!dismissible || !onDismiss) return undefined;
+    const onPointerDown = (event: PointerEvent): void => {
+      const node = cardRef.current;
+      if (node && event.target instanceof Node && node.contains(event.target)) return;
+      onDismiss();
+    };
+    document.addEventListener('pointerdown', onPointerDown, true);
+    return () => document.removeEventListener('pointerdown', onPointerDown, true);
+  }, [dismissible, onDismiss]);
+
   useEffect(() => {
     if (!onDismiss) return undefined;
     const onKey = (event: KeyboardEvent): void => {
@@ -148,20 +162,46 @@ export function PlaceHover({
     return () => window.removeEventListener('pointermove', onMove);
   }, [visible, setShown]);
 
+  useLayoutEffect(() => {
+    const node = cardRef.current;
+    if (!node) return;
+    const height = node.getBoundingClientRect().height;
+    if (Math.abs(height - measured) > 1) setMeasured(height);
+  }, [measured, view?.target.key, view?.target.rows.length, view?.pinned]);
+
+  const stop = useCallback((event: React.PointerEvent | React.MouseEvent) => {
+    // Sans ça, le clic remonte jusqu'à la carte : elle sélectionne la zone
+    // située sous le bouton et repose aussitôt la carte — la croix ne fermait
+    // jamais rien.
+    event.stopPropagation();
+  }, []);
+
   if (!view) return null;
 
   const { target: current, pinned } = view;
   const population = formatPopulation(current.population);
-  const height = 210;
-  const left = Math.min(Math.max(12, current.x + 16), Math.max(12, window.innerWidth - 316));
+  // La hauteur vient de la mesure, pas d'une constante : au-delà de quatre
+  // lignes, une valeur fixe laissait la carte sortir de l'écran.
+  const height = measured > 0 ? measured : 210;
+  const margin = 12;
+  const left = Math.min(
+    Math.max(margin, current.x + 16),
+    Math.max(margin, window.innerWidth - 300 - margin),
+  );
   const above = current.y - height - 20;
-  const top = pinned && above > 12
+  const top = pinned && above > margin
     ? above
-    : Math.min(Math.max(12, current.y + 16), Math.max(12, window.innerHeight - height - 12));
+    : Math.min(Math.max(margin, current.y + 16), Math.max(margin, window.innerHeight - height - margin));
+
+
 
   return (
     <div
       ref={cardRef}
+      onPointerDown={stop}
+      onPointerUp={stop}
+      onClick={stop}
+      onDoubleClick={stop}
       className={[styles['card'], pinned ? styles['pinned'] : ''].filter(Boolean).join(' ')}
       style={{ left, top }}
       role="group"

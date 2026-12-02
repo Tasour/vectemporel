@@ -99,6 +99,23 @@ describe('PlaceHover', () => {
     expect(screen.queryByTestId('place-hover')).toBeNull();
   });
 
+  it('n’envoie pas ses clics à la carte en dessous', () => {
+    vi.useFakeTimers();
+    const parentClick = vi.fn();
+    render(
+      <div onClick={parentClick}>
+        <PlaceHover target={target()} {...props} onDismiss={vi.fn()} />
+      </div>,
+    );
+    act(() => { vi.advanceTimersByTime(150); });
+    const close = screen.getByTestId('hover-close');
+    fireEvent.pointerDown(close);
+    fireEvent.pointerUp(close);
+    fireEvent.click(close);
+    expect(parentClick).not.toHaveBeenCalled();
+    vi.useRealTimers();
+  });
+
   it('disparaît après la rémanence quand on quitte la province', () => {
     vi.useFakeTimers();
     const { rerender } = render(<PlaceHover target={target()} {...props} />);
