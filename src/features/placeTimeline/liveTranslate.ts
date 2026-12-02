@@ -117,6 +117,8 @@ export async function translateProgressively(
     onUpdate?: (state: LiveTranslationState) => void;
     translate?: TranslateFn;
     maxFailures?: number;
+    /** Lots traduits en parallèle : la latence réseau domine. */
+    concurrency?: number;
   } = {},
 ): Promise<LiveTranslationState> {
   const translate = options.translate ?? translateTexts;
@@ -126,54 +128,73 @@ export async function translateProgressively(
     ...texts.map((_, index) => index),
   ].filter((index, position, list) => list.indexOf(index) === position);
 
-  const state: LiveTranslationState = {
-    results,
-    complete: false,
+  // Les lots sont découpés une fois, dans l'ordre de priorité : plusieurs
+  // requêtes peuvent ensuite partir ensemble sans changer l'ordre d'affichage.
+  const batches: number[][] = [];
+  let current: number[] = [];
+  let size = 0;
+  for (const index of order) {
+    const text = texts[index] ?? '';
+    if (current.length > 0 && size + text.length > CHUNK_CHARS) {
+      batches.push(current);
+      current = [];
+      size = 0;
+    }
+    current.push(index);
+    size += text.length + SEP.length;
+  }
+  if (current.length > 0) batches.push(current);
+
+  const state = {
     blocked: false,
     progress: { done: 0, total: texts.length },
   };
-
-  const queue = [...order];
   const maxFailures = options.maxFailures ?? 3;
+  const concurrency = Math.max(1, Math.min(options.concurrency ?? 3, batches.length || 1));
+
+  let cursor = 0;
   let failures = 0;
 
-  while (queue.length > 0) {
-    if (options.signal?.aborted) break;
-    const batch: number[] = [];
-    let size = 0;
-    while (queue.length > 0 && size < CHUNK_CHARS) {
-      const index = queue[0];
-      if (index === undefined) break;
-      const text = texts[index] ?? '';
-      if (batch.length > 0 && size + text.length > CHUNK_CHARS) break;
-      batch.push(index);
-      size += text.length + SEP.length;
-      queue.shift();
-    }
-    if (batch.length === 0) break;
+  const publish = (): void => {
+    state.progress = { done: results.filter((value) => value !== null).length, total: texts.length };
+    options.onUpdate?.({
+      results: [...results],
+      complete: false,
+      blocked: state.blocked,
+      progress: state.progress,
+    });
+  };
 
-    try {
-      const translated = await translate(batch.map((index) => texts[index] ?? ''), lang, options.signal);
-      batch.forEach((index, position) => {
-        results[index] = translated[position] ?? null;
-      });
-      failures = 0;
-      state.progress = { done: results.filter((value) => value !== null).length, total: texts.length };
-      options.onUpdate?.({ ...state, results: [...results] });
-    } catch (error) {
-      failures += 1;
-      if (error instanceof TranslationBlocked || failures >= maxFailures) {
-        state.blocked = true;
-        options.onUpdate?.({ ...state, results: [...results] });
-        break;
+  const worker = async (): Promise<void> => {
+    for (;;) {
+      if (options.signal?.aborted || state.blocked) return;
+      const position = cursor;
+      cursor += 1;
+      const batch = batches[position];
+      if (!batch) return;
+      try {
+        const translated = await translate(batch.map((index) => texts[index] ?? ''), lang, options.signal);
+        batch.forEach((index, slot) => {
+          results[index] = translated[slot] ?? null;
+        });
+        failures = 0;
+        publish();
+      } catch (error) {
+        failures += 1;
+        if (error instanceof TranslationBlocked || failures >= maxFailures) {
+          state.blocked = true;
+          publish();
+          return;
+        }
       }
     }
-  }
+  };
 
-  const complete: boolean = results.every((value) => value !== null);
+  await Promise.all(Array.from({ length: concurrency }, async () => worker()));
+
   const final: LiveTranslationState = {
     results: [...results],
-    complete,
+    complete: results.every((value) => value !== null),
     blocked: state.blocked,
     progress: state.progress,
   };

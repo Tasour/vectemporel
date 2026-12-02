@@ -83,6 +83,7 @@ describe('translateProgressively', () => {
     const texts = Array.from({ length: 8 }, () => 'x'.repeat(600));
     const state = await translateProgressively(texts, 'en', {
       maxFailures: 3,
+      concurrency: 1,
       translate: async () => {
         calls += 1;
         throw new Error('réseau');
@@ -98,6 +99,26 @@ describe('translateProgressively', () => {
       translate: async () => { throw new TranslationBlocked(); },
     });
     expect(state.blocked).toBe(true);
+  });
+
+  it('traduit plusieurs lots en parallèle sans changer l’ordre', async () => {
+    const texts = Array.from({ length: 9 }, (_, index) => `texte ${String(index)} `.repeat(30));
+    let active = 0;
+    let peak = 0;
+    const state = await translateProgressively(texts, 'en', {
+      concurrency: 3,
+      translate: async (batch) => {
+        active += 1;
+        peak = Math.max(peak, active);
+        await new Promise((resolve) => { setTimeout(resolve, 5); });
+        active -= 1;
+        return batch.map((text) => text.toUpperCase());
+      },
+    });
+    expect(peak).toBeGreaterThan(1);
+    expect(state.complete).toBe(true);
+    expect(state.results[0]).toBe((texts[0] ?? '').toUpperCase());
+    expect(state.results[8]).toBe((texts[8] ?? '').toUpperCase());
   });
 
   it('n’appelle rien quand la liste est vide', async () => {
