@@ -89,20 +89,28 @@ function provinceCentroid(province: string): [number, number] | null {
     return props?.name === province;
   });
   if (!feature) return null;
-  const rings: number[][][] = feature.geometry.type === 'Polygon'
-    ? feature.geometry.coordinates
-    : feature.geometry.coordinates.flat();
-  let minLon = Infinity; let maxLon = -Infinity; let minLat = Infinity; let maxLat = -Infinity;
-  for (const ring of rings) {
-    for (const position of ring) {
-      const lon = position[0];
-      const lat = position[1];
-      if (lon === undefined || lat === undefined) continue;
-      if (lon < minLon) minLon = lon;
-      if (lon > maxLon) maxLon = lon;
-      if (lat < minLat) minLat = lat;
-      if (lat > maxLat) maxLat = lat;
+  // Polygon = anneaux, MultiPolygon = polygones d'anneaux : on descend
+  // récursivement jusqu'aux couples [lon, lat] plutôt que de deviner la forme.
+  const points: number[][] = [];
+  const walk = (node: unknown): void => {
+    if (!Array.isArray(node)) return;
+    const [first, second] = node as [unknown, unknown];
+    if (typeof first === 'number' && typeof second === 'number') {
+      points.push(node as number[]);
+      return;
     }
+    for (const child of node) walk(child);
+  };
+  walk(feature.geometry.coordinates);
+  let minLon = Infinity; let maxLon = -Infinity; let minLat = Infinity; let maxLat = -Infinity;
+  for (const position of points) {
+    const lon = position[0];
+    const lat = position[1];
+    if (lon === undefined || lat === undefined) continue;
+    if (lon < minLon) minLon = lon;
+    if (lon > maxLon) maxLon = lon;
+    if (lat < minLat) minLat = lat;
+    if (lat > maxLat) maxLat = lat;
   }
   if (!Number.isFinite(minLon) || !Number.isFinite(minLat)) return null;
   return [(minLon + maxLon) / 2, (minLat + maxLat) / 2];
