@@ -13,7 +13,7 @@
 .dialog {
   display: flex;
   flex-direction: column;
-  width: min(1240px, 100%);
+  width: min(1560px, 100%);
   height: min(92vh, 100%);
   overflow: hidden;
   border-radius: 14px;

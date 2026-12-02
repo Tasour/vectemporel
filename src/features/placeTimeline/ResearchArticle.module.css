@@ -168,26 +168,9 @@
 }
 
 .body {
-  /* La mesure de lecture s'applique au texte, pas à la colonne entière :
-     l'infobox flottante mange 340 px à droite. */
+  /* L'article occupe toute la largeur du lecteur ; l'infobox flotte à droite
+     et le texte s'écoule autour d'elle. */
   max-width: 100%;
-}
-
-.body > p,
-.body > ul,
-.body > ol,
-.body > blockquote,
-.body > h2,
-.body > h3,
-.body > h4 {
-  max-width: 74ch;
-}
-
-@media (min-width: 1100px) {
-  .body {
-    /* Texte (≈74 ch) + infobox (340 px) + gouttière. */
-    max-width: 960px;
-  }
 }
 
 .body h2 {
