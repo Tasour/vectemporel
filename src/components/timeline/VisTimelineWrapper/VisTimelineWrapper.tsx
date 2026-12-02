@@ -45,11 +45,15 @@ import styles from './VisTimelineWrapper.module.css';
 
 export const EPIC_ITEM_CLASS = 'epic-item';
 
-/** Une frame de la frise : année sous le trait, largeur et phase. */
+/** Une frame de la frise : année sous le trait, largeur, vitesse et phase. */
 export interface TimelineFrame {
   /** Année au centre de la fenêtre — celle que le trait rouge désigne. */
   year: number;
   spanYears: number;
+  /** Vitesse du geste en années par seconde (0 hors geste). */
+  velocityYearsPerSecond: number;
+  /** Largeur utile de la frise en pixels. */
+  width: number;
   phase: 'user' | 'program';
 }
 
@@ -188,6 +192,8 @@ function VisTimelineWrapperComponent(
   const precisionRef = useRef(false);
   const precisionTimerRef = useRef(0);
   const lastWindowCommitRef = useRef(0);
+  /** Largeur utile, mise à jour par ResizeObserver (jamais lue en layout). */
+  const widthRef = useRef(1);
   const callbacksRef = useRef({ onTimelineClick, onInitialWindowApplied, onGestureActivity, onFrame, onSettle, onHaptic, onMouseMove, onClick });
 
   useEffect(() => {
@@ -224,10 +230,14 @@ function VisTimelineWrapperComponent(
     );
   }, []);
 
-  const publishFrame = useCallback((center: number, span: number, phase: 'user' | 'program') => {
+  const publishFrame = useCallback((center: number, span: number, phase: 'user' | 'program', velocityPxPerSecond = 0) => {
+    const width = widthRef.current;
+    const spanYears = span / YEAR_MS;
     callbacksRef.current.onFrame?.({
       year: yearForMs(center),
-      spanYears: span / YEAR_MS,
+      spanYears,
+      velocityYearsPerSecond: (velocityPxPerSecond * spanYears) / width,
+      width,
       phase,
     });
   }, []);
@@ -286,6 +296,9 @@ function VisTimelineWrapperComponent(
         state.baseSpan = motion.span;
         state.lastFrame = now;
         state.seeded = true;
+        // Une translation programmée n'a pas de vitesse de geste : la carte
+        // vise l'année courante, sans avance.
+        state.velocity = 0;
         center = motion.center;
         span = motion.span;
         active = motion.active;
@@ -301,7 +314,7 @@ function VisTimelineWrapperComponent(
 
       const held = pointerRef.current !== null || touchRef.current !== null;
       callbacksRef.current.onGestureActivity?.(active || held);
-      publishFrame(center, span, phase);
+      publishFrame(center, span, phase, state.velocity);
       callbacksRef.current.onHaptic?.(yearForMs(center), span / YEAR_MS, precisionRef.current);
 
       // vis-timeline redessine son canvas à chaque setWindow : 30 Hz suffisent,
@@ -370,7 +383,7 @@ function VisTimelineWrapperComponent(
     // Marquer le geste avant toute écriture : le gel de carte lit ce drapeau.
     callbacksRef.current.onGestureActivity?.(true);
     writeWindow(result.center, result.span);
-    publishFrame(result.center, result.span, 'user');
+    publishFrame(result.center, result.span, 'user', motionRef.current.velocity);
     callbacksRef.current.onHaptic?.(yearForMs(result.center), result.span / YEAR_MS, fine);
     runLoop();
     window.clearTimeout(settleTimerRef.current);
@@ -528,6 +541,21 @@ function VisTimelineWrapperComponent(
     if (deltaPx === 0) return;
     applyInput(deltaPx, 'wheel', width, event.clientX, event.shiftKey);
   }, [applyInput, geometry, runLoop]);
+
+  useEffect(() => {
+    const element = containerRef.current;
+    if (!element) return undefined;
+    const updateWidth = () => {
+      widthRef.current = Math.max(element.getBoundingClientRect().width, 1);
+    };
+    updateWidth();
+    // jsdom (tests) n'implémente pas ResizeObserver : la largeur reste celle
+    // mesurée au montage, suffisante pour les tests unitaires.
+    if (typeof ResizeObserver === 'undefined') return undefined;
+    const observer = new ResizeObserver(updateWidth);
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const element = containerRef.current;

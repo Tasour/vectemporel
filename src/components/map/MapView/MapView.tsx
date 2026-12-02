@@ -24,7 +24,7 @@ import { useTimelineStore } from '../../../stores/timelineStore';
 import { citiesToGeoJSON } from '../../../utils/cityNames';
 import { useNavigationStore } from '../../../stores/navigationStore';
 import { getThemeConfig, AREA_LABEL_CONFIG, getAreaLabelFonts, LOCAL_FONT_NAMES, DEFAULT_FONT, DEFAULT_BOLD_FONT } from '../../../config/mapTheme';
-import { updatePositionInURL, updateYearInURL } from '../../../utils/mapUtils';
+import { updatePositionInURL } from '../../../utils/mapUtils';
 import { updateURLState } from '../../../utils/urlStateUtils';
 import type { Marker } from '../../../api/types';
 import { ProvinceTooltip } from '../ProvinceTooltip/ProvinceTooltip';
@@ -194,13 +194,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   // Cursor position for tooltip positioning
   // Requirement 1.1: Tooltip appears at cursor position
   const [cursorPosition, setCursorPosition] = useState({ x: 0, y: 0 });
-  
-  // Track previous year to detect changes
-  const prevYearRef = useRef<number | null>(null);
-  
-  // Track if initial data load has been done (after URL year is processed)
-  // This prevents loading data before URL year is applied
-  const initialLoadDoneRef = useRef(false);
   
   // Selected marker state for popup display
   // Requirement 5.4: WHEN a marker is clicked, THE MapView SHALL display marker details
@@ -617,81 +610,24 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   }, [setViewport]);
 
   /**
-   * Subscribe to selectedYear changes and trigger data fetch.
-   * Requirement 3.1: WHEN the selectedYear changes in Timeline_Store,
-   * THE MapView SHALL fetch new area data from the chronas-api
-   * Requirement 3.4: THE MapStore SHALL subscribe to Timeline_Store selectedYear changes
-   * Requirement 3.6: WHEN the year changes, THE MapView SHALL update the URL query parameter 'year'
-   * Requirement 5.1: WHEN the selectedYear changes, THE MapView SHALL fetch markers
-   * Requirement 9.5: Cancel in-flight requests on new year change
-   * Requirement 11.2: THE MapView SHALL debounce year change events (300ms)
+   * Le chargement par année appartient au **pilote d'année**
+   * (`features/timeline/yearDriver.ts`) : il consomme les frames de la frise et
+   * le store, vise l'année prédite pendant un geste et committe l'année exacte
+   * à l'atterrissage. MapView ne déclenche plus aucun chargement sur
+   * `selectedYear` — c'est ce qui garantit qu'aucune donnée en retard ne peut
+   * écrire la position de la frise.
    */
-  useEffect(() => {
-    // Handle initial render - load data for the initial year
-    // Note: selectedYear is now initialized from URL synchronously in timelineStore,
-    // so debouncedYear will have the correct value from the start
-    
-    // Debug: Log the current state to help diagnose URL year issues
-    console.log('[MapView] Initial render check:', {
-      initialLoadDone: initialLoadDoneRef.current,
-      debouncedYear,
-      selectedYear,
-      prevYear: prevYearRef.current,
-      urlSearch: window.location.search,
-      urlHash: window.location.hash,
-    });
-    
-    if (!initialLoadDoneRef.current) {
-      initialLoadDoneRef.current = true;
-      prevYearRef.current = debouncedYear;
-      
-      // Always ensure the URL has the year parameter
-      // This handles the case where user navigates to the app without a year in URL
-      updateYearInURL(debouncedYear);
-      
-      // Load initial data for the current year (already set from URL in store)
-      console.log('[MapView] Loading initial data for year:', debouncedYear);
-      void loadAreaData(debouncedYear);
-      void loadMarkers(debouncedYear);
-      return;
-    }
 
-    // Only trigger if debounced year actually changed
-    if (prevYearRef.current !== debouncedYear) {
-      // Cancel any in-flight requests before starting new ones
-      // Requirement 9.5, 11.2: Cancel in-flight requests on new year change
-      console.log('[MapView] Year changed from', prevYearRef.current, 'to', debouncedYear, '- canceling in-flight requests');
-      cancelAreaDataRequest();
-      cancelMarkersRequest();
-      
-      prevYearRef.current = debouncedYear;
-      
-      // L'URL ne bouge qu'à l'atterrissage : pas de replaceState en rafale
-      // pendant un geste.
-      if (!useTimelineStore.getState().isGestureActive) updateYearInURL(debouncedYear);
-      
-      // Trigger area data fetch for the new year
-      void loadAreaData(debouncedYear);
-      
-      // Trigger markers fetch for the new year
-      // Requirement 5.1: WHEN the selectedYear changes, THE MapView SHALL fetch markers
-      void loadMarkers(debouncedYear);
-      
-      // Clear selected marker when year changes
-      setSelectedMarker(null);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- selectedYear is intentionally omitted; we use debouncedYear to avoid excessive API calls (Requirement 11.2).
-  }, [debouncedYear, loadAreaData, loadMarkers, cancelAreaDataRequest, cancelMarkersRequest]);
-
-  // L'URL suit l'atterrissage, jamais les frames intermédiaires d'un geste.
-  useEffect(() => {
-    if (timelineGestureActive) return;
-    updateYearInURL(selectedYear);
-  }, [selectedYear, timelineGestureActive]);
+  // Le marqueur sélectionné ne survit pas à un changement d'année : on ajuste
+  // l'état pendant le rendu (motif React recommandé) plutôt que dans un effet.
+  const [markerYear, setMarkerYear] = useState(selectedYear);
+  if (markerYear !== selectedYear) {
+    setMarkerYear(selectedYear);
+    setSelectedMarker(null);
+  }
 
   // Refetch markers when the user changes the marker limit slider.
-  // Skip the first render (initial mount) — the year-change effect already
-  // loads markers with the initial limit.
+  // Skip the first render (initial mount) — the driver loads the first year.
   const prevMarkerLimitRef = useRef<number | null>(null);
   useEffect(() => {
     if (prevMarkerLimitRef.current === null) {

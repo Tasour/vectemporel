@@ -25,6 +25,7 @@ import { useIsMobile } from '../../../hooks/useIsMobile';
 import { clampYear, formatYearForDisplay, MAX_YEAR, MIN_YEAR } from '../../../utils/yearUtils';
 import { MIN_VIEW_YEAR, MAX_VIEW_YEAR } from '../VisTimelineWrapper/kinematics';
 import { hapticDetents } from '../VisTimelineWrapper/haptics';
+import { publishTimelineFrame } from '../../../features/timeline/timelineSignal';
 import { YearDialog } from '../YearDialog/YearDialog';
 import TimelineOverlay, { type TimelineOverlayHandle } from '../TimelineOverlay/TimelineOverlay';
 import { AutoplayMenu } from '../AutoplayMenu/AutoplayMenu';
@@ -60,9 +61,6 @@ export const TIMELINE_HEIGHT_COLLAPSED = 110;
 export const TIMELINE_HEIGHT_EXPANDED = 280;
 export const TIMELINE_HEIGHT_COLLAPSED_MOBILE = 64;
 export const TIMELINE_HEIGHT_EXPANDED_MOBILE = 220;
-
-/** Cadence maximale d'écriture de l'année dans le store pendant un geste. */
-const LIVE_YEAR_COMMIT_MS = 250;
 
 /**
  * Color dot HTML for each epic type — used as a visual category indicator.
@@ -121,8 +119,8 @@ export const Timeline: React.FC<TimelineProps> = ({
   const detentTimerRef = useRef(0);
   /** Largeur de fenêtre de la dernière frame, en années. */
   const lastSpanRef = useRef(500);
-  /** Dernière écriture de l'année dans le store (throttle du geste). */
-  const lastCommitRef = useRef(0);
+
+
 
   // Le texte du trait n'est jamais réécrit par React : React le remettrait à
   // une valeur vieille de 250 ms à chaque rendu. Il est piloté à la rAF.
@@ -422,8 +420,9 @@ export const Timeline: React.FC<TimelineProps> = ({
 
   /**
    * Frame de la frise : le trait et les graduations sont peints à la rAF, sans
-   * rendu React. L'année n'entre dans le store que 4 fois par seconde pendant
-   * un geste — et exactement à l'atterrissage.
+   * rendu React. L'intention part sur le canal de la frise ; le store n'est
+   * écrit qu'à l'atterrissage, donc aucun composant ne se re-rend pendant le
+   * geste.
    */
   const handleFrame = useCallback((frame: TimelineFrame) => {
     const { year, spanYears, phase } = frame;
@@ -431,18 +430,19 @@ export const Timeline: React.FC<TimelineProps> = ({
     if (playheadRef.current) playheadRef.current.textContent = formatYearForDisplay(year);
     overlayRef.current?.draw(year - spanYears / 2, year + spanYears / 2);
     if (phase === 'program') overlayRef.current?.setGesture(true);
-
-    const now = performance.now();
-    if (now - lastCommitRef.current < LIVE_YEAR_COMMIT_MS) return;
-    lastCommitRef.current = now;
-    const store = useTimelineStore.getState();
-    if (year !== store.selectedYear) store.setYear(year);
+    publishTimelineFrame({
+      center: year,
+      span: spanYears,
+      velocity: frame.velocityYearsPerSecond,
+      width: frame.width,
+      phase,
+    });
   }, []);
 
   /** Atterrissage : année exacte, une seule écriture, remise en DOM de la frise. */
   const handleSettle = useCallback((year: number) => {
-    lastCommitRef.current = 0;
     const span = lastSpanRef.current;
+    publishTimelineFrame({ center: year, span, velocity: 0, phase: 'idle' });
     setOverlayRange({ start: year - span / 2, end: year + span / 2 });
     overlayRef.current?.setGesture(false);
     const store = useTimelineStore.getState();

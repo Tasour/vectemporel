@@ -10,6 +10,7 @@ import { parseURLState } from './utils/urlStateUtils';
 import { DETAIL_LEVEL_PRESETS } from './utils/detailLevelUtils';
 import { ensureAtlasPack } from './features/atlasPack/atlasPack';
 import { ensureMarkersPack } from './features/atlasPack/markersPack';
+import { startYearDriver } from './features/timeline/yearDriver';
 
 /**
  * Builds a wiki URL for a province based on metadata.
@@ -213,7 +214,12 @@ function App() {
     window.addEventListener('hashchange', handleURLStateChange);
     window.addEventListener('popstate', handleURLStateChange);
     
+    // Le pilote d'année est l'unique autorité de chargement : il consomme les
+    // frames de la frise et le store, et mesure sa propre latence.
+    const stopYearDriver = startYearDriver();
+
     return () => {
+      stopYearDriver();
       window.removeEventListener('hashchange', handleURLStateChange);
       window.removeEventListener('popstate', handleURLStateChange);
     };

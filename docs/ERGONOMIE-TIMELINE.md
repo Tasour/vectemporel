@@ -129,9 +129,10 @@ Pendant `isGestureActive`, la timeline garde la priorité :
 - le drapeau `isGestureActive` est piloté par pointeur/fin d'inertie, plus par
   un timer de 600 ms qui pouvait tomber entre deux frames et laisser une
   écriture d'année périmée (contrôle par convergence jusqu'à ±3 ans) ;
-- le commit d'année dans le store est plafonné à **4 Hz** pendant le geste, et
-  effectué **exactement une fois** à l'atterrissage ; l'URL n'est réécrite
-  qu'après l'atterrissage (plus de `replaceState` en rafale) ;
+- le commit d'année dans le store est **inexistant pendant le geste** : la frise
+  publie une intention sur un canal hors React, et `selectedYear` n'est écrit
+  qu'une fois, à l'atterrissage ; l'URL suit le même rythme (plus de
+  `replaceState` en rafale) ;
 - la passe de mutation des 2 429 propriétés de provinces a été supprimée :
   les couleurs passent uniquement par `feature-state`.
 
@@ -214,6 +215,64 @@ l'année exacte, vide le chargement de marqueurs différé et réécrit l'URL.
 croissante avec la distance, trajectoire monotone sans dépassement, cible
 bornée aux extrémités, zoom à centre strictement fixe, annulation figée sur
 l'état courant.
+
+## 3 ter. Convergence : la carte suit la frise, sans la ralentir
+
+La timeline est le **producteur** (la volonté), la carte le **consommateur**
+(l'état affiché). Un seul module, `features/timeline/yearDriver.ts`, déclenche
+les chargements ; il écoute les frames de la frise **et** le store (changements
+hors geste : URL, autoplay, atterrissage, clic sur une province).
+
+### Feed-forward de vitesse
+
+```
+H = clamp(moyenne + écart-type des coûts mesurés, 40, 300 ms)
+u = c + v · H/1000            (année prédite quand le rendu atterrira)
+```
+
+`H` est mesuré, pas supposé : chaque `loadAreaData` est chronométré et intégré
+par une EWMA (α = 0,2) qui suit aussi la variance — un commit irrégulier vise
+plus loin qu'un commit régulier de même moyenne.
+
+### Ratchet directionnel
+
+```
+d = sign(v)                   (direction du geste)
+si d·(u − y_appliqué) < 0  →  u = y_appliqué     (jamais de retour en arrière)
+appliquer si |u − y_appliqué| ≥ max(1, 1,5 px en années)
+```
+
+C'est ce qui interdit le rebond classique du prédicteur : une réponse en retard
+ne peut pas ramener la carte derrière le doigt. Une inversion réelle du geste
+change `d` et autorise immédiatement le retour.
+
+### Cadence asservie au budget de frame
+
+Un commit toutes les `n` frames. `n` double quand une frame dépasse 22 ms et
+revient à 1 après huit frames sous 12 ms. La frise garde donc ses 60 fps même
+quand la carte décroche. La visée est en outre bornée à ±35 % du span, et
+ramenée dans `[-2000, 2000]`.
+
+### Atterrissage
+
+À `onSettle`, l'année **exacte** est appliquée, les marqueurs différés sont
+rechargés et l'URL est réécrite. L'année du store ne change qu'à ce moment.
+
+### Mesures (1440×900, build de production, 02/12/2026)
+
+| Mesure | Glisser lent (10 px/frame) | Glisser rapide (60 px/frame) |
+|---|---:|---:|
+| Écritures du store pendant le geste | **0** | **0** |
+| Commits de provinces | 14 | 8 |
+| Premier commit (avance sur le trait) | 1003 à 8 ms | 1037 à 9 ms |
+| Dernier commit | 1048, exact | 2000, exact |
+| Frame p95 | 8,3 ms | 18,9 ms |
+| Frame max | 16,2 ms | 43,2 ms |
+| Frames > 50 ms | **0** | **0** |
+
+Sur le glisser rapide, la cadence passe d'elle-même à un commit toutes les 2 à
+4 frames : la frise reste fluide et la carte arrive malgré tout sur l'année
+finale.
 
 ## 4. Résultats mesurés (26/11/2026)
 
