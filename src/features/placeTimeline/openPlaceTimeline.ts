@@ -77,20 +77,20 @@ function storePayload(payload: PlacePayload, id: string): boolean {
 }
 
 /**
- * Centre de la boîte englobante d'une province. Utilisé par les liens
- * profonds : sans clic, on n'a que le nom, et les coordonnées du viewport
- * n'ont aucun rapport avec la province ouverte.
+ * Centre de la boîte englobante d'une province.
+ *
+ * Les liens profonds arrivent sans clic : sans coordonnées, la frise
+ * afficherait le centre du viewport, qui n'a aucun rapport avec le lieu. On
+ * lit donc la géométrie des provinces (servie par le miroir, donc hors ligne)
+ * et on mémorise le résultat.
  */
-function provinceCentroid(province: string): [number, number] | null {
-  const collection = useMapStore.getState().provincesGeoJSON;
-  if (!collection) return null;
-  const feature = collection.features.find((item) => {
-    const props = item.properties as { name?: string } | null;
-    return props?.name === province;
-  });
-  if (!feature) return null;
-  // Polygon = anneaux, MultiPolygon = polygones d'anneaux : on descend
-  // récursivement jusqu'aux couples [lon, lat] plutôt que de deviner la forme.
+const centroidCache = new Map<string, [number, number] | null>();
+
+interface ProvincesGeoJson {
+  provinces?: { features?: { properties?: { name?: string } | null; geometry?: { coordinates?: unknown } }[] };
+}
+
+function bboxCenter(coordinates: unknown): [number, number] | null {
   const points: number[][] = [];
   const walk = (node: unknown): void => {
     if (!Array.isArray(node)) return;
@@ -101,7 +101,7 @@ function provinceCentroid(province: string): [number, number] | null {
     }
     for (const child of node) walk(child);
   };
-  walk(feature.geometry.coordinates);
+  walk(coordinates);
   let minLon = Infinity; let maxLon = -Infinity; let minLat = Infinity; let maxLat = -Infinity;
   for (const position of points) {
     const lon = position[0];
@@ -114,6 +114,23 @@ function provinceCentroid(province: string): [number, number] | null {
   }
   if (!Number.isFinite(minLon) || !Number.isFinite(minLat)) return null;
   return [(minLon + maxLon) / 2, (minLat + maxLat) / 2];
+}
+
+export async function fetchProvinceCentroid(province: string): Promise<[number, number] | null> {
+  if (centroidCache.has(province)) return centroidCache.get(province) ?? null;
+  try {
+    const url = new URL('api/v1/metadata?type=g&f=provinces', document.baseURI).toString();
+    const response = await fetch(url, { headers: { Accept: 'application/json' } });
+    if (!response.ok) throw new Error(`HTTP ${String(response.status)}`);
+    const payload = (await response.json()) as ProvincesGeoJson;
+    const feature = payload.provinces?.features?.find((item) => item.properties?.name === province);
+    const center = feature ? bboxCenter(feature.geometry?.coordinates) : null;
+    centroidCache.set(province, center);
+    return center;
+  } catch {
+    centroidCache.set(province, null);
+    return null;
+  }
 }
 
 export interface OpenPlaceTimelineOptions {
@@ -155,7 +172,7 @@ export async function buildPlacePayloadFor(
   // Sans clic (lien profond, tiroir), le centre de la province remplace le
   // centre du viewport — calculé ici, une fois la géométrie chargée.
   if (options.lat === undefined && click?.lat === undefined) {
-    const centroid = provinceCentroid(province);
+    const centroid = await fetchProvinceCentroid(province);
     if (centroid) {
       lon = centroid[0];
       lat = centroid[1];
