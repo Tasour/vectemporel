@@ -240,8 +240,9 @@ const miles = P.miles.slice();
 const DEPS = P.deps.slice();
 const GEO = P.geo || {};
 LANES.forEach(L => {
-  if (!L.documented) L.desc = (L.desc || "") + " · non documenté";
-  else if (L.provenance === "heuristic") L.desc = (L.desc || "") + " · heuristique";
+  if (L.provenance === "heuristic") L.desc = (L.desc || "") + " · heuristique";
+  else if (L.provenance === "unstable") L.desc = (L.desc || "") + " · instable";
+  else if (!L.documented) L.desc = (L.desc || "") + " · non documenté";
 });
 
 /* En-tête : titre, coordonnées, lien carte. */
@@ -282,7 +283,7 @@ LANES.forEach(L => {
 (function applyProvenance(){
   const side = document.querySelector("#side");
   if (!side || !P.provenance) return;
-  const LEVEL = { data: "donnée source", derived: "dérivé", heuristic: "heuristique", absent: "absent" };
+  const LEVEL = { data: "donnée source", derived: "dérivé", heuristic: "heuristique", absent: "absent", unstable: "instable" };
   const rows = P.provenance.map(p => {
     const lane = LBY[p.lane];
     return '<div class="hs" style="color:var(--mut)"><i style="background:' + (lane ? lane.color : "#666") + '"></i>'
@@ -299,8 +300,10 @@ LANES.forEach(L => {
     const documented = P.provenance.filter(x => x.level === "data" || x.level === "derived").length;
     const heuristic = P.provenance.filter(x => x.level === "heuristic").length;
     const absent = P.provenance.filter(x => x.level === "absent").length;
+    const unstable = P.provenance.filter(x => x.level === "unstable").length;
     line.textContent = "Couches documentées : " + documented + "/" + P.provenance.length
       + (heuristic ? " · " + heuristic + " heuristique" : "")
+      + (unstable ? " · " + unstable + " instable" : "")
       + (absent ? " · " + absent + " absente" : "")
       + " · chemin critique heuristique";
   }
