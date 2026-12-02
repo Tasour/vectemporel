@@ -49,7 +49,11 @@ export interface PlaceSegment {
   p?: string;
   d?: string;
   lv?: EventLevel;
+  /** Entité représentée : permet d'ouvrir sa page Wikipédia depuis la frise. */
+  ent?: { dim: EntityDimension; id: string; wiki?: string };
 }
+
+export type EntityDimension = 'ruler' | 'culture' | 'religion' | 'religionGeneral';
 
 export interface PlaceMilestone {
   id: string;
@@ -217,6 +221,28 @@ function tidyLabel(value: string): string {
   return value.charAt(0).toUpperCase() + value.slice(1);
 }
 
+
+/** Identité Wikipédia d'une entité, quand son identifiant existe. */
+function entOf(
+  metadata: EntityMetadata | null,
+  dim: EntityDimension,
+  id: string,
+): { dim: EntityDimension; id: string; wiki?: string } | undefined {
+  if (!id) return undefined;
+  const entry = metadata ? metadata[dim][id] : undefined;
+  return entry?.wiki ? { dim, id, wiki: entry.wiki } : { dim, id };
+}
+
+/** Enveloppe `ent` prête à étaler dans un point de valeur. */
+function entSpread(
+  metadata: EntityMetadata | null,
+  dim: EntityDimension,
+  id: string,
+): { ent?: { dim: EntityDimension; id: string; wiki?: string } } {
+  const value = entOf(metadata, dim, id);
+  return value ? { ent: value } : {};
+}
+
 /** Nom lisible d'une entité, avec repli sur l'identifiant brut. */
 function entityLabel(metadata: EntityMetadata | null, kind: 'ruler' | 'culture' | 'religion', id: string): string {
   if (!id) return '';
@@ -238,6 +264,8 @@ interface ValuePoint {
   /** `null` = donnée absente pour cette année. */
   value: string | null;
   label: string | null;
+  /** Entité source, quand il y en a une (pas pour la couche Langue). */
+  ent?: { dim: EntityDimension; id: string; wiki?: string };
 }
 
 /**
@@ -250,7 +278,7 @@ function buildLaneSegments(
   makeId: (index: number) => string,
 ): PlaceSegment[] {
   const segments: PlaceSegment[] = [];
-  let current: { start: number; value: string; label: string } | null = null;
+  let current: { start: number; value: string; label: string; ent?: { dim: EntityDimension; id: string; wiki?: string } } | null = null;
   let previousId: string | null = null;
   let index = 0;
 
@@ -280,6 +308,7 @@ function buildLaneSegments(
       name: current.label,
       ev: isFirst ? `État initial — ${current.label}` : `Devient ${current.label}`,
       lv: level,
+      ...(current.ent ? { ent: current.ent } : {}),
     };
     // Filiation seulement si les segments se touchent : un trou n'est pas une
     // branche, c'est une absence de donnée.
@@ -298,14 +327,14 @@ function buildLaneSegments(
     }
     const label = point.label !== null && point.label !== '' ? point.label : value;
     if (!current) {
-      current = { start: point.year, value, label };
+      current = { start: point.year, value, label, ...(point.ent ? { ent: point.ent } : {}) };
       continue;
     }
     if (point.value !== current.value || label !== current.label) {
       close(point.year);
       const last = segments[segments.length - 1];
       previousId = last?.end === point.year ? last.id : null;
-      current = { start: point.year, value, label };
+      current = { start: point.year, value, label, ...(point.ent ? { ent: point.ent } : {}) };
     }
   }
   close(PLACE_END + 1);
@@ -314,7 +343,7 @@ function buildLaneSegments(
 
 function pointsFrom(
   series: AtlasSeriesPoint[],
-  pick: (data: AtlasProvinceData) => { value: string; label: string },
+  pick: (data: AtlasProvinceData) => { value: string; label: string; ent?: { dim: EntityDimension; id: string; wiki?: string } },
 ): ValuePoint[] {
   const points: ValuePoint[] = [];
   for (const point of series) {
@@ -323,7 +352,7 @@ function pointsFrom(
       continue;
     }
     const picked = pick(point.data);
-    points.push({ year: point.year, value: picked.value, label: picked.label });
+    points.push({ year: point.year, value: picked.value, label: picked.label, ...(picked.ent ? { ent: picked.ent } : {}) });
   }
   return points;
 }
@@ -372,21 +401,29 @@ export function buildPlacePayload(input: PlaceModelInput): PlacePayload {
   const sov = buildLaneSegments('sov', pointsFrom(series, (data) => ({
     value: data[0],
     label: entityLabel(metadata, 'ruler', data[0]),
+    ...entSpread(metadata, 'ruler', data[0]),
   })), (index) => `sov-${String(index)}`);
 
   const cul = buildLaneSegments('cul', pointsFrom(series, (data) => ({
     value: data[1],
     label: entityLabel(metadata, 'culture', data[1]),
+    ...entSpread(metadata, 'culture', data[1]),
   })), (index) => `cul-${String(index)}`);
 
-  const rel = buildLaneSegments('rel', pointsFrom(series, (data) => ({
-    value: religionGeneralLabel(metadata, data[2]),
-    label: religionGeneralLabel(metadata, data[2]),
-  })), (index) => `rel-${String(index)}`);
+  const rel = buildLaneSegments('rel', pointsFrom(series, (data) => {
+    const parentId = metadata?.religion[data[2]]?.parent ?? '';
+    const label = religionGeneralLabel(metadata, data[2]);
+    return {
+      value: label,
+      label,
+      ...entSpread(metadata, 'religionGeneral', parentId),
+    };
+  }), (index) => `rel-${String(index)}`);
 
   const foi = buildLaneSegments('foi', pointsFrom(series, (data) => ({
     value: data[2],
     label: entityLabel(metadata, 'religion', data[2]),
+    ...entSpread(metadata, 'religion', data[2]),
   })), (index) => `foi-${String(index)}`);
 
   const lng = buildLaneSegments('lng', pointsFrom(series, (data) => {

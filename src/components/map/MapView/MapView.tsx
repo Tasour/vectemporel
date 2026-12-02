@@ -30,6 +30,8 @@ import type { Marker } from '../../../api/types';
 import { ProvinceTooltip } from '../ProvinceTooltip/ProvinceTooltip';
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
 import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
+import { PlacePicker, type PlacePickerEntity } from '../../../features/placeTimeline/PlacePicker';
+import { openEntityReader, openProvinceReader } from '../../../features/placeTimeline/openReaders';
 import styles from './MapView.module.css';
 import {
   type MapExpression,
@@ -176,6 +178,17 @@ export interface MapViewProps {
 export function MapView({ className, isBlurred = false }: MapViewProps) {
   const mapRef = useRef<MapRef>(null);
   const [mapInstance, setMapInstance] = useState<MapLibreMap | null>(null);
+  /**
+   * Sélecteur ouvert au premier clic : deux cibles nommées (province, zone
+   * colorée) et la fonction qui rouvre le tiroir d'entité existant.
+   */
+  const [placePicker, setPlacePicker] = useState<{
+    x: number;
+    y: number;
+    province: string;
+    entity: PlacePickerEntity | null;
+    openDrawer: () => void;
+  } | null>(null);
   const provinceStateRef = useRef<{
     data: AreaData | null;
     dimension: string;
@@ -802,6 +815,9 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       setMapInstance(null);
       return;
     }
+    // Le re-clic ouvre une cible : le zoom automatique de MapLibre ferait
+    // deux choses pour un seul geste.
+    map.doubleClickZoom.disable();
     if (iconsInstalledRef.current) return;
     iconsInstalledRef.current = true;
     setMapInstance(map);
@@ -1266,6 +1282,13 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
                          (feature.id !== undefined ? String(feature.id) : undefined);
       
       if (provinceId) {
+        // Deuxième clic au même endroit : on ouvre la cible du sélecteur.
+        if (placePicker?.province === provinceId) {
+          setPlacePicker(null);
+          void openProvinceReader(provinceId);
+          return;
+        }
+
         // Point exact cliqué : la frise du lieu en a besoin.
         rememberPlaceClick({
           lat: event.lngLat.lat,
@@ -1304,51 +1327,66 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
           }
         }
         
-        // Requirement 2.1: Open right drawer with province content
         // Requirement 2.3: Update URL with type=area&value={provinceName}
-        if (provinceData) {
-          // Get the entity value based on active color dimension
-          // For religionGeneral, we use index 2 (religion) because we need the religion ID
-          // to look up its parent (religionGeneral ID) in the metadata
-          const entityValue = provinceData[activeColor === 'ruler' ? 0 : 
-                                           activeColor === 'culture' ? 1 : 
-                                           activeColor === 'religion' ? 2 :
-                                           activeColor === 'religionGeneral' ? 2 : 0];
-          
-          // Get wiki URL from metadata for the active entity
-          // Production uses metadata[dimension][entityValue][2] for wiki URL
-          const metadataWiki = activeColor !== 'population' && entityValue 
-            ? getEntityWiki(entityValue, activeColor)
-            : undefined;
-          
-          // Build wiki URL: prefer metadata wiki, fallback to province name
-          const wikiUrl = metadataWiki 
-            ? `https://en.wikipedia.org/wiki/${encodeURIComponent(metadataWiki.replace(/ /g, '_'))}`
-            : `https://en.wikipedia.org/wiki/${encodeURIComponent(provinceId.replace(/ /g, '_'))}`;
-          
-          openRightDrawer({
-            type: 'area',
-            provinceId,
-            provinceName: provinceId,
-            wikiUrl,
-          });
-          
-          // Update URL state
-          updateURLState({ type: 'area', value: provinceId });
-        } else {
-          // Even without province data, open drawer with basic info
-          openRightDrawer({
-            type: 'area',
-            provinceId,
-            provinceName: provinceId,
-          });
-          
-          // Update URL state
-          updateURLState({ type: 'area', value: provinceId });
+        updateURLState({ type: 'area', value: provinceId });
+
+        // Le tiroir ne s'ouvre plus au premier clic : le sélecteur nomme les
+        // deux cibles (province, zone colorée) et la fiche reste accessible.
+        const entityValue = provinceData
+          ? provinceData[activeColor === 'ruler' ? 0
+            : activeColor === 'culture' ? 1
+              : activeColor === 'religion' ? 2
+                : activeColor === 'religionGeneral' ? 2 : 0]
+          : undefined;
+
+        const metadataWiki = activeColor !== 'population' && entityValue
+          ? getEntityWiki(entityValue, activeColor)
+          : undefined;
+
+        const wikiUrl = metadataWiki
+          ? `https://en.wikipedia.org/wiki/${encodeURIComponent(metadataWiki.replace(/ /g, '_'))}`
+          : `https://en.wikipedia.org/wiki/${encodeURIComponent(provinceId.replace(/ /g, '_'))}`;
+
+        let entityFace: PlacePickerEntity | null = null;
+        if (activeColor !== 'population' && entityValue) {
+          if (activeColor === 'religionGeneral') {
+            const religionEntry = metadata ? metadata.religion[entityValue] : undefined;
+            const parentId = religionEntry?.parent;
+            const general = metadata && parentId ? metadata.religionGeneral[parentId] : undefined;
+            entityFace = {
+              dimension: 'religionGeneral',
+              id: parentId ?? entityValue,
+              name: general?.name ?? parentId ?? entityValue,
+              ...(general?.color ? { color: general.color } : {}),
+            };
+          } else {
+            const entry = metadata?.[activeColor][entityValue];
+            entityFace = {
+              dimension: activeColor,
+              id: entityValue,
+              name: entry?.name ?? entityValue,
+              ...(entry?.color ? { color: entry.color } : {}),
+            };
+          }
         }
+
+        const drawerPayload = provinceData
+          ? { type: 'area' as const, provinceId, provinceName: provinceId, wikiUrl }
+          : { type: 'area' as const, provinceId, provinceName: provinceId };
+
+        setPlacePicker({
+          x: event.originalEvent.clientX,
+          y: event.originalEvent.clientY,
+          province: provinceId,
+          entity: entityFace,
+          openDrawer: () => {
+            openRightDrawer(drawerPayload);
+            setPlacePicker(null);
+          },
+        });
       }
     }
-  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, activeLabel, calculateEntityOutline, getEntityWiki]);
+  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, activeLabel, calculateEntityOutline, getEntityWiki, metadata, placePicker]);
 
   /**
    * Generate GeoJSON for the area-hover source based on hovered feature.
@@ -2060,6 +2098,38 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
             {hoveredLabel.name}
           </div>
         </div>
+      )}
+
+      {/* Sélecteur du premier clic : province ou zone colorée */}
+      {placePicker && (
+        <PlacePicker
+          x={placePicker.x}
+          y={placePicker.y}
+          province={placePicker.province}
+          entity={placePicker.entity}
+          onChooseProvince={() => {
+            const { province } = placePicker;
+            setPlacePicker(null);
+            void openProvinceReader(province);
+          }}
+          onChooseEntity={() => {
+            const entity = placePicker.entity;
+            const picker = placePicker;
+            setPlacePicker(null);
+            if (!entity || entity.dimension === 'population') return;
+            const entry = entity.dimension === 'religionGeneral'
+              ? metadata?.religionGeneral[entity.id]
+              : metadata?.[entity.dimension]?.[entity.id];
+            void openEntityReader({
+              dimension: entity.dimension,
+              name: entry?.name ?? entity.name,
+              ...(entry?.wiki ? { enwikiSlug: entry.wiki } : {}),
+            });
+            if (picker.entity === null) return;
+          }}
+          onOpenDrawer={placePicker.openDrawer}
+          onClose={() => { setPlacePicker(null); }}
+        />
       )}
 
       {/* Theme-based overlay for styling */}

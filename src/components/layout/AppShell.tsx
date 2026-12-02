@@ -1,5 +1,5 @@
 import type React from 'react';
-import { lazy, Suspense, useCallback, useEffect } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { MainContent } from './MainContent';
 import { BottomDock } from '../navigation/BottomDock';
@@ -19,6 +19,9 @@ import { useNavigationStore } from '../../stores/navigationStore';
 import { useTimelineStore } from '../../stores/timelineStore';
 import { useMapStore } from '../../stores/mapStore';
 import { clearURLParams } from '../../utils/urlStateUtils';
+import { PlaceReader } from '../../features/placeTimeline/PlaceReader';
+import { readTargetFromUrl } from '../../features/placeTimeline/placeReaderStore';
+import { openEntityReader, openProvinceReader } from '../../features/placeTimeline/openReaders';
 import styles from './AppShell.module.css';
 
 const Timeline = lazy(() => import('../timeline/Timeline/Timeline').then((m) => ({ default: m.Timeline })));
@@ -32,6 +35,27 @@ export interface AppShellProps {
  * AppShell component - Main layout wrapper combining all layout areas.
  * Requirements: 2.1, 2.4, 2.7, 2.8, 2.9
  */
+
+/**
+ * Rouvre la cible décrite par l'URL (`reader=province|entity`) une seule fois
+ * au montage. Le lecteur reste ensuite piloté par son store.
+ */
+const DeepLinkReader: React.FC = () => {
+  const opened = useRef(false);
+  useEffect(() => {
+    if (opened.current) return;
+    opened.current = true;
+    const fromUrl = readTargetFromUrl();
+    if (!fromUrl) return;
+    if (fromUrl.kind === 'province') {
+      void openProvinceReader(fromUrl.name);
+    } else {
+      void openEntityReader({ dimension: fromUrl.dimension, name: fromUrl.name });
+    }
+  }, []);
+  return null;
+};
+
 export const AppShell: React.FC<AppShellProps> = ({ children, className }) => {
   const { t } = useTranslation();
   const { rightDrawerOpen, rightDrawerContent, closeRightDrawer, loginDialogOpen, closeLoginDialog, infoDialogOpen, infoDialogTab, closeInfoDialog, bottomToolsOpen, setBottomToolsOpen } = useUIStore();
@@ -171,8 +195,13 @@ export const AppShell: React.FC<AppShellProps> = ({ children, className }) => {
 
       <BottomDock />
 
+      {/* Lien profond : une cible dans l'URL rouvre le lecteur au chargement. */}
+      <DeepLinkReader />
+
       <LoginDialog isOpen={loginDialogOpen} onClose={closeLoginDialog} />
       <InfoDialog isOpen={infoDialogOpen} onClose={closeInfoDialog} initialTab={infoDialogTab} />
+
+      <PlaceReader />
     </div>
   );
 };

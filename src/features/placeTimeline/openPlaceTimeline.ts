@@ -1,10 +1,13 @@
 /**
- * Ouvre la « frise du lieu » pour un point cliqué.
+ * Construit la « frise du lieu » pour un point cliqué.
  *
- * Le payload est construit ici (l'app a déjà tout hors ligne : pack atlas +
- * pack marqueurs + métadonnées), puis déposé dans `localStorage` — partagé
- * entre onglets, contrairement à `sessionStorage` — et consommé par
- * `public/lieu/index.html`.
+ * Deux sorties :
+ *   - `buildPlacePayloadFor()` : le payload, remis au lecteur intégré ;
+ *   - `openPlaceTimeline()`    : la même page ouverte dans un onglet, avec son
+ *     payload déposé dans `localStorage` et un identifiant `#p=<id>`.
+ *
+ * L'app possède déjà tout hors ligne (pack atlas + pack marqueurs +
+ * métadonnées) : aucune requête réseau n'est nécessaire pour ce payload.
  */
 
 import { ensureAtlasPack } from '../atlasPack/atlasPack';
@@ -81,10 +84,12 @@ export interface OpenPlaceTimelineOptions {
 }
 
 /**
- * Construit et ouvre la page du lieu. Retourne false si la province est
- * inconnue (rien à afficher).
+ * Construit le payload sans rien ouvrir. Retourne `null` quand la province est
+ * inconnue.
  */
-export async function openPlaceTimeline(options: OpenPlaceTimelineOptions = {}): Promise<boolean> {
+export async function buildPlacePayloadFor(
+  options: OpenPlaceTimelineOptions = {},
+): Promise<PlacePayload | null> {
   const click = getPlaceClick();
   const mapState = useMapStore.getState();
   const viewport = mapState.viewport;
@@ -94,7 +99,7 @@ export async function openPlaceTimeline(options: OpenPlaceTimelineOptions = {}):
   const province = options.province ?? click?.province ?? mapState.selectedProvince ?? '';
   const year = options.year ?? click?.year ?? useTimelineStore.getState().selectedYear;
 
-  if (!province) return false;
+  if (!province) return null;
 
   const pack = await ensureAtlasPack();
   let series = pack?.seriesForProvince(province) ?? [];
@@ -117,7 +122,7 @@ export async function openPlaceTimeline(options: OpenPlaceTimelineOptions = {}):
     metadata = (await useMapStore.getState().loadMetadata()) ?? mapState.metadata;
   }
 
-  const payload = buildPlacePayload({
+  return buildPlacePayload({
     lat,
     lon,
     province,
@@ -127,11 +132,20 @@ export async function openPlaceTimeline(options: OpenPlaceTimelineOptions = {}):
     markers,
     markerRadiusKm: PLACE_MARKER_RADIUS_KM,
   });
+}
 
-  const id = `${Date.now().toString(36)}${String(Math.round(lat * 1000))}${String(Math.round(lon * 1000))}`;
+/**
+ * Construit et ouvre la page du lieu dans un onglet. Retourne false si la
+ * province est inconnue ou si le stockage refuse le payload.
+ */
+export async function openPlaceTimeline(options: OpenPlaceTimelineOptions = {}): Promise<boolean> {
+  const payload = await buildPlacePayloadFor(options);
+  if (!payload) return false;
+
+  const id = `${Date.now().toString(36)}${String(Math.round(payload.geo.lat * 1000))}${String(Math.round(payload.geo.lon * 1000))}`;
   if (!storePayload(payload, id)) return false;
 
   const url = new URL(`lieu/index.html#p=${id}`, document.baseURI).toString();
-  window.open(url, '_blank');
+  window.open(url, '_blank', 'noopener');
   return true;
 }

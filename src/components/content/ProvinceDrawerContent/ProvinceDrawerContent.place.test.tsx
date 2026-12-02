@@ -8,10 +8,10 @@ import { describe, expect, it, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
 import type { EntityMetadata, ProvinceData } from '@/api/types';
 
-const openPlaceTimeline = vi.fn();
+const openProvinceReader = vi.fn();
 
-vi.mock('@/features/placeTimeline/openPlaceTimeline', () => ({
-  openPlaceTimeline: (...args: unknown[]) => openPlaceTimeline(...args),
+vi.mock('@/features/placeTimeline/openReaders', () => ({
+  openProvinceReader: (...args: unknown[]) => openProvinceReader(...args),
 }));
 
 vi.mock('@/components/library/LocalArticleReader', () => ({
@@ -44,23 +44,23 @@ async function renderDrawer() {
 
 describe('ProvinceDrawerContent — frise du lieu', () => {
   beforeEach(() => {
-    openPlaceTimeline.mockReset();
+    openProvinceReader.mockReset();
   });
 
   it('ouvre la frise du lieu pour la province affichée', async () => {
-    openPlaceTimeline.mockResolvedValue(true);
+    openProvinceReader.mockResolvedValue(undefined);
     await renderDrawer();
 
     fireEvent.click(screen.getByTestId('province-place-timeline'));
 
     await waitFor(() => {
-      expect(openPlaceTimeline).toHaveBeenCalledWith({ province: 'Dauphiné' });
+      expect(openProvinceReader).toHaveBeenCalledWith('Dauphiné');
     });
     expect(screen.queryByRole('status')).toBeNull();
   });
 
-  it('affiche un message quand la frise est indisponible', async () => {
-    openPlaceTimeline.mockResolvedValue(false);
+  it('affiche un message quand la frise échoue', async () => {
+    openProvinceReader.mockRejectedValue(new Error('boom'));
     await renderDrawer();
 
     fireEvent.click(screen.getByTestId('province-place-timeline'));
@@ -71,7 +71,7 @@ describe('ProvinceDrawerContent — frise du lieu', () => {
   });
 
   it('le bouton reste accessible au clavier', async () => {
-    openPlaceTimeline.mockResolvedValue(true);
+    openProvinceReader.mockResolvedValue(undefined);
     await renderDrawer();
     const button = screen.getByTestId('province-place-timeline');
     expect(button.tagName).toBe('BUTTON');

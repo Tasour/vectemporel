@@ -224,13 +224,11 @@ function loadPlace(){
   if (!id) return null;
   try { return JSON.parse(localStorage.getItem(PLACE_KEY_PREFIX + id) || "null"); } catch (e) { return null; }
 }
-const P = loadPlace();
-if (!P) {
-  document.body.innerHTML = '<div style="padding:40px;font:14px/1.6 system-ui,sans-serif;color:#e9f2f9">'
-    + '<h1 style="font-size:18px;margin:0 0 8px">Aucune donnée pour cette page</h1>'
-    + '<p style="color:#8ea9c0;margin:0">Ouvrez la frise depuis la carte Vectemporel : cliquez sur un point, puis sur « Frise du lieu ».</p></div>';
-  throw new Error("place payload absent");
-}
+/**
+ * Démarrage : le payload arrive soit du lecteur intégré (postMessage, iframe
+ * en origine opaque), soit de l'ouverture directe (#p=<id> + localStorage).
+ */
+function boot(P){
 const LANES = P.lanes;
 const LIDX = Object.fromEntries(LANES.map((l, i) => [l.id, i]));
 const LBY = Object.fromEntries(LANES.map(l => [l.id, l]));
@@ -889,6 +887,57 @@ const safeStart = Number.isFinite(startYear) ? Math.max(START, Math.min(END, sta
 setCursor(safeStart,false);
 if (safeStart > START + 1) scrollToY(Y(safeStart),false,0);
 window.__timeline={st:st,events:events,segs:segs,relayout:relayout,G:G,setCursor:setCursor,select:select};
+
+/* Chaque item de la frise ouvre sa page Wikipédia dans le lecteur du parent. */
+function openEntity(node){
+  let el=node;
+  while(el&&el!==document.body){
+    const d=el.__data__;
+    if(d&&d.ent){emitEntity(d);return true;}
+    if(el.__data__&&el.__data__.id&&el.classList&&el.classList.contains("lh")){
+      const act=stateAt(el.__data__.id,st.cursor).act;
+      if(act.length){emitEntity(act[0]);return true;}
+    }
+    el=el.parentElement;
+  }
+  return false;
+}
+function emitEntity(seg){
+  const payload={type:"vectemporel:open-entity",name:seg.name,dimension:seg.ent.dim,id:seg.ent.id,wiki:seg.ent.wiki||null};
+  if(window.parent!==window)window.parent.postMessage(payload,"*");
+  else if(seg.ent.wiki)window.open("https://fr.wikipedia.org/wiki/"+encodeURIComponent(seg.ent.wiki.replace(/ /g,"_")),"_blank","noopener");
+}
+document.addEventListener("click",ev=>{
+  if(openEntity(ev.target)){ev.preventDefault();ev.stopPropagation();}
+},true);
+}
+
+const inlinePayload = loadPlace();
+if (inlinePayload) {
+  boot(inlinePayload);
+} else {
+  const waiting = document.createElement("div");
+  waiting.id = "bootwait";
+  waiting.style.cssText = "position:fixed;inset:0;z-index:999;display:flex;align-items:center;"
+    + "justify-content:center;padding:40px;background:#0b2236;color:#8ea9c0;"
+    + "font:14px/1.6 system-ui,sans-serif;text-align:center";
+  waiting.textContent = "Chargement de la frise…";
+  document.body.appendChild(waiting);
+  let booted = false;
+  window.addEventListener("message", (event) => {
+    if (event.source !== window.parent) return;
+    const data = event.data;
+    if (!data || data.type !== "vectemporel:place-payload" || !data.payload || booted) return;
+    booted = true;
+    waiting.remove();
+    boot(data.payload);
+  });
+  setTimeout(() => {
+    if (booted) return;
+    waiting.innerHTML = '<div><h1 style="font-size:18px;margin:0 0 10px;color:#e9f2f9">Aucune donnée pour cette page</h1>'
+      + '<p style="margin:0">Ouvrez la frise depuis la carte Vectemporel : cliquez sur un point, puis choisissez « Province ».</p></div>';
+  }, 4000);
+}
 })();
 </script>
 </body>

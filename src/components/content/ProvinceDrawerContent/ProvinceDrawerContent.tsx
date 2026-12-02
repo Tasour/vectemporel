@@ -189,11 +189,8 @@ export const ProvinceDrawerContent: React.FC<ProvinceDrawerContentProps> = ({
           setPlaceError(null);
           // Import paresseux : le tiroir ne charge pas les packs tant qu'on ne
           // demande pas la frise du lieu.
-          void import('@/features/placeTimeline/openPlaceTimeline')
-            .then(({ openPlaceTimeline }) => openPlaceTimeline({ province: provinceId }))
-            .then((opened) => {
-              if (!opened) setPlaceError('Frise indisponible pour ce point.');
-            })
+          void import('@/features/placeTimeline/openReaders')
+            .then(({ openProvinceReader }) => openProvinceReader(provinceId))
             .catch(() => setPlaceError('Frise indisponible pour ce point.'));
         }}
       >
