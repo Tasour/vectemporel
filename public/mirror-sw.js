@@ -127,9 +127,15 @@ self.addEventListener('fetch', (event) => {
     if (year) candidates.push(`raw/${base}_year_${year}`, `raw/${base}_year_${year}.json`);
   }
   event.respondWith((async () => {
+    // Le miroir est aussi une mémoire : une réponse déjà servie reste
+    // disponible hors ligne, y compris après un redémarrage du navigateur.
+    const cache = await caches.open(CACHE_NAME);
+    const cached = await cache.match(url.toString());
+    if (cached) return cached;
     for (const candidate of candidates) {
       const response = await fetch(new URL(`./api/v1/${candidate}`, self.location.href));
       if (!response.ok) continue;
+      void cache.put(url.toString(), response.clone());
       if (candidate.endsWith('.gz')) {
         const cached = decompressedCache.get(candidate);
         if (cached) {
