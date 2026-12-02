@@ -14,9 +14,12 @@ vi.mock('./openPlaceTimeline', () => ({
   buildPlacePayloadFor: (...args: unknown[]) => buildPlacePayloadFor(...args),
 }));
 
+const loadResearchManifest = vi.fn();
+
 vi.mock('./researchPack', () => ({
   getProvinceResearch: (...args: unknown[]) => getProvinceResearch(...args),
   getEntityResearch: (...args: unknown[]) => getEntityResearch(...args),
+  loadResearchManifest: (...args: unknown[]) => loadResearchManifest(...args),
 }));
 
 vi.mock('./wikiTarget', () => ({
@@ -56,6 +59,8 @@ describe('PlaceReader', () => {
     resolveEntityTarget.mockResolvedValue(null);
     resolveProvinceTitle.mockReset();
     resolveProvinceTitle.mockResolvedValue(null);
+    loadResearchManifest.mockReset();
+    loadResearchManifest.mockResolvedValue({ version: 1, builtAt: '2026-12-02T00:00:00.000Z', counts: { provinces: 1, entities: 1, provincesResolved: 1, entitiesResolved: 1 } });
     act(() => { usePlaceReaderStore.setState({ target: null }); });
   });
 

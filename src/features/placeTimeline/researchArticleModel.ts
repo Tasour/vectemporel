@@ -6,7 +6,7 @@
 import type { EntityResearch, ProvinceResearch } from './researchPack';
 import type { ResearchArticleProps } from './ResearchArticle';
 
-export function articleFromProvince(research: ProvinceResearch): ResearchArticleProps {
+export function articleFromProvince(research: ProvinceResearch, corpusDate?: string): ResearchArticleProps {
   return {
     title: research.wiki?.title ?? research.name,
     ...(research.intro ? { intro: research.intro } : {}),
@@ -14,14 +14,16 @@ export function articleFromProvince(research: ProvinceResearch): ResearchArticle
     ...(research.events ? { events: research.events } : {}),
     ...(research.wiki ? { wiki: research.wiki } : {}),
     ...(research.resolution === 'approximate' ? { approximate: true } : {}),
+    ...(corpusDate ? { corpusDate } : {}),
   };
 }
 
-export function articleFromEntity(research: EntityResearch): ResearchArticleProps {
+export function articleFromEntity(research: EntityResearch, corpusDate?: string): ResearchArticleProps {
   return {
     title: research.label ?? research.wiki?.title ?? research.name,
     ...(research.intro ? { intro: research.intro } : {}),
     ...(research.sections ? { sections: research.sections } : {}),
     ...(research.wiki ? { wiki: research.wiki } : {}),
+    ...(corpusDate ? { corpusDate } : {}),
   };
 }

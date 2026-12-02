@@ -48,8 +48,9 @@ export interface EntityResearch {
   sections?: ResearchSection[];
 }
 
-interface ResearchManifest {
+export interface ResearchManifest {
   version: number;
+  builtAt?: string;
   counts: { provinces: number; entities: number; provincesResolved: number; entitiesResolved: number };
   index?: {
     provinces?: Record<string, string>;

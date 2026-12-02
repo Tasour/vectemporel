@@ -16,7 +16,7 @@ import { usePlaceReaderStore, type ReaderTarget } from './placeReaderStore';
 import { buildPlacePayloadFor } from './openPlaceTimeline';
 import { useTimelineStore } from '../../stores/timelineStore';
 import type { PlacePayload } from './placeModel';
-import { getEntityResearch, getProvinceResearch } from './researchPack';
+import { getEntityResearch, getProvinceResearch, loadResearchManifest } from './researchPack';
 import { ResearchArticle, type ResearchArticleProps } from './ResearchArticle';
 import { articleFromEntity, articleFromProvince } from './researchArticleModel';
 import { resolveEntityTarget, resolveProvinceTitle, type WikiTarget } from './wikiTarget';
@@ -221,12 +221,14 @@ function WikiPanel({ target, entity }: WikiPanelProps): React.JSX.Element {
     let cancelled = false;
 
     const run = async (): Promise<void> => {
+      const manifest = await loadResearchManifest();
+      const corpusDate = manifest?.builtAt ? new Date(manifest.builtAt).toLocaleDateString('fr-FR') : undefined;
       // Entité : corpus d'abord, sinon lien Wikipédia direct.
       if (entity) {
         const research = await getEntityResearch(entity.dimension, entity.id);
         if (cancelled) return;
         if (research) {
-          setArticle(articleFromEntity(research));
+          setArticle(articleFromEntity(research, corpusDate));
           return;
         }
         try {
@@ -245,7 +247,7 @@ function WikiPanel({ target, entity }: WikiPanelProps): React.JSX.Element {
       const research = await getProvinceResearch(target.name);
       if (cancelled) return;
       if (research) {
-        setArticle(articleFromProvince(research));
+        setArticle(articleFromProvince(research, corpusDate));
         return;
       }
       try {

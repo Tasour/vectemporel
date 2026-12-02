@@ -15,6 +15,8 @@ export interface ResearchArticleProps {
   wiki?: { url: string; license: string; title: string };
   approximate?: boolean;
   stats?: { sections: number; events: number };
+  /** Date de génération du corpus, pour que la fraîcheur soit visible. */
+  corpusDate?: string;
 }
 
 export function ResearchArticle({
@@ -25,6 +27,7 @@ export function ResearchArticle({
   wiki,
   approximate,
   stats,
+  corpusDate,
 }: ResearchArticleProps): React.JSX.Element {
   const sectionCount = stats?.sections ?? sections?.length ?? 0;
   const eventCount = stats?.events ?? events?.length ?? 0;
@@ -78,6 +81,12 @@ export function ResearchArticle({
         <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
           {wiki?.license ?? 'CC BY-SA 4.0'}
         </a>
+        {corpusDate && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span>corpus du {corpusDate}</span>
+          </>
+        )}
       </footer>
     </article>
   );
