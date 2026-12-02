@@ -85,6 +85,20 @@ describe('PlaceHover', () => {
     vi.useRealTimers();
   });
 
+  it('s’affiche immédiatement quand un tap l’épingle, et se ferme', () => {
+    const onDismiss = vi.fn();
+    const { rerender } = render(
+      <PlaceHover target={null} pinnedTarget={target()} {...props} onDismiss={onDismiss} />,
+    );
+    expect(screen.getByTestId('place-hover')).toBeInTheDocument();
+    expect(screen.getByTestId('hover-article')).toBeInTheDocument();
+    fireEvent.click(screen.getByTestId('hover-close'));
+    expect(onDismiss).toHaveBeenCalledTimes(1);
+
+    rerender(<PlaceHover target={null} pinnedTarget={null} {...props} onDismiss={onDismiss} />);
+    expect(screen.queryByTestId('place-hover')).toBeNull();
+  });
+
   it('disparaît après la rémanence quand on quitte la province', () => {
     vi.useFakeTimers();
     const { rerender } = render(<PlaceHover target={target()} {...props} />);

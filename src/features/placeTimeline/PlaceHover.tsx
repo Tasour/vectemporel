@@ -32,7 +32,14 @@ export interface HoverTarget {
 }
 
 export interface PlaceHoverProps {
+  /** Cible survolée (souris). */
   target: HoverTarget | null;
+  /**
+   * Cible épinglée par un tap : elle s'affiche immédiatement, reste ouverte et
+   * ignore le survol. C'est la même carte que sur desktop, sans le survol.
+   */
+  pinnedTarget?: HoverTarget | null;
+  onDismiss?: () => void;
   onOpenArticle: (target: HoverTarget) => void;
   onOpenTimeline: (target: HoverTarget) => void;
   onOpenEntity: (target: HoverTarget, row: LegendRow) => void;
@@ -51,6 +58,8 @@ function formatPopulation(value: number | null | undefined): string | null {
 
 export function PlaceHover({
   target,
+  pinnedTarget,
+  onDismiss,
   onOpenArticle,
   onOpenTimeline,
   onOpenEntity,
@@ -74,6 +83,8 @@ export function PlaceHover({
   }, []);
 
   useEffect(() => {
+    // Une cible épinglée par un tap ignore complètement le survol.
+    if (pinnedTarget !== null && pinnedTarget !== undefined) return;
     clearTimers();
     const current = shownRef.current;
 
@@ -95,9 +106,18 @@ export function PlaceHover({
     // Plus rien sous le pointeur : rémanence avant de replier, sauf si épinglé.
     if (!current || current.pinned) return;
     hideTimer.current = setTimeout(() => { setShown(null); }, HIDE_DELAY_MS);
-  }, [target, clearTimers, setShown]);
+  }, [target, pinnedTarget, clearTimers, setShown]);
 
   useEffect(() => clearTimers, [clearTimers]);
+
+  useEffect(() => {
+    if (!onDismiss) return undefined;
+    const onKey = (event: KeyboardEvent): void => {
+      if (event.key === 'Escape') onDismiss();
+    };
+    document.addEventListener('keydown', onKey, true);
+    return () => document.removeEventListener('keydown', onKey, true);
+  }, [onDismiss]);
 
   /**
    * Couloir d'approche : dès que le pointeur arrive à moins de 24 px de la
@@ -105,7 +125,10 @@ export function PlaceHover({
    * les boutons traverse d'autres provinces et la carte se remplace sous la
    * main — on ne peut jamais cliquer.
    */
-  const visible = shown !== null;
+  // Une cible épinglée par un tap a la priorité : elle s'affiche sans délai et
+  // sans passer par l'état de survol.
+  const view = pinnedTarget ? { target: pinnedTarget, pinned: true } : shown;
+  const visible = view !== null;
   useEffect(() => {
     if (!visible) return undefined;
     const onMove = (event: PointerEvent): void => {
@@ -125,12 +148,16 @@ export function PlaceHover({
     return () => window.removeEventListener('pointermove', onMove);
   }, [visible, setShown]);
 
-  if (!shown) return null;
+  if (!view) return null;
 
-  const { target: current, pinned } = shown;
+  const { target: current, pinned } = view;
   const population = formatPopulation(current.population);
+  const height = 210;
   const left = Math.min(Math.max(12, current.x + 16), Math.max(12, window.innerWidth - 316));
-  const top = Math.min(Math.max(12, current.y + 16), Math.max(12, window.innerHeight - 260));
+  const above = current.y - height - 20;
+  const top = pinned && above > 12
+    ? above
+    : Math.min(Math.max(12, current.y + 16), Math.max(12, window.innerHeight - height - 12));
 
   return (
     <div
@@ -146,6 +173,17 @@ export function PlaceHover({
       <header className={styles['head']}>
         <span className={styles['title']}>{current.title}</span>
         {population && <span className={styles['population']}>{population}</span>}
+        {onDismiss && (
+          <button
+            type="button"
+            className={styles['close']}
+            onClick={onDismiss}
+            aria-label="Fermer"
+            data-testid="hover-close"
+          >
+            ×
+          </button>
+        )}
       </header>
 
       {current.rows.length > 0 && (

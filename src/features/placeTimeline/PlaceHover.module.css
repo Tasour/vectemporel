@@ -46,6 +46,28 @@
   white-space: nowrap;
 }
 
+.close {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  margin: -6px -4px 0 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font-size: 18px;
+  line-height: 1;
+  opacity: 0.55;
+  cursor: pointer;
+}
+
+.close:hover,
+.close:focus-visible {
+  opacity: 1;
+  background: rgba(127, 184, 255, 0.14);
+  outline: none;
+}
+
 .legend {
   display: flex;
   flex-direction: column;
@@ -145,8 +167,18 @@
   outline: none;
 }
 
+/* Sur écran tactile, la carte s'ouvre au tap : elle reste affichée. */
 @media (pointer: coarse) {
   .card {
-    display: none;
+    width: min(320px, calc(100vw - 24px));
+  }
+
+  .legendRow {
+    min-height: 44px;
+  }
+
+  .action,
+  .ghost {
+    min-height: 44px;
   }
 }

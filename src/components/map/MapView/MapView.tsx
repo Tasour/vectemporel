@@ -27,12 +27,12 @@ import { getThemeConfig, AREA_LABEL_CONFIG, getAreaLabelFonts, LOCAL_FONT_NAMES,
 import { updatePositionInURL } from '../../../utils/mapUtils';
 import { updateURLState } from '../../../utils/urlStateUtils';
 import type { Marker } from '../../../api/types';
-import { PlaceHover, type HoverTarget } from '../../../features/placeTimeline/PlaceHover';
+import { PlaceHover } from '../../../features/placeTimeline/PlaceHover';
 import { actionsForProvince, buildLegendRows } from '../../../features/placeTimeline/placeTargets';
 import { warmResearchManifest } from '../../../features/placeTimeline/researchPack';
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
 import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
-import { PlacePicker, type PlacePickerEntity } from '../../../features/placeTimeline/PlacePicker';
+import type { HoverTarget } from '../../../features/placeTimeline/PlaceHover';
 import { openEntityReader, openProvinceReader } from '../../../features/placeTimeline/openReaders';
 import styles from './MapView.module.css';
 import {
@@ -181,16 +181,10 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   const mapRef = useRef<MapRef>(null);
   const [mapInstance, setMapInstance] = useState<MapLibreMap | null>(null);
   /**
-   * Sélecteur ouvert au premier clic : deux cibles nommées (province, zone
-   * colorée) et la fonction qui rouvre le tiroir d'entité existant.
+   * Carte épinglée par un tap (mobile, ou clic volontaire) : la même carte que
+   * le survol, ouverte sans survol et maintenue jusqu'à fermeture.
    */
-  const [placePicker, setPlacePicker] = useState<{
-    x: number;
-    y: number;
-    province: string;
-    entity: PlacePickerEntity | null;
-    openDrawer: () => void;
-  } | null>(null);
+  const [tapTarget, setTapTarget] = useState<HoverTarget | null>(null);
   const provinceStateRef = useRef<{
     data: AreaData | null;
     dimension: string;
@@ -270,7 +264,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   // Requirement 5.1, 5.2, 5.3: Marker hover highlight
   const hoveredMarkerId = useMapStore((state) => state.hoveredMarkerId);
   const setHoveredMarker = useMapStore((state) => state.setHoveredMarker);
-  const getEntityWiki = useMapStore((state) => state.getEntityWiki);
   const theme = useUIStore((state) => state.theme);
   const locale = useUIStore((state) => state.locale);
   const openRightDrawer = useUIStore((state) => state.openRightDrawer);
@@ -1271,10 +1264,10 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
                          (feature.id !== undefined ? String(feature.id) : undefined);
       
       if (provinceId) {
-        // Deuxième clic au même endroit : on ouvre la cible du sélecteur.
-        if (placePicker?.province === provinceId) {
-          setPlacePicker(null);
-          void openProvinceReader(provinceId);
+        // Second clic sur la même zone : ouverture de la frise.
+        if (tapTarget?.province === provinceId) {
+          setTapTarget(null);
+          void openProvinceReader(provinceId, 'frise');
           return;
         }
 
@@ -1319,63 +1312,33 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         // Requirement 2.3: Update URL with type=area&value={provinceName}
         updateURLState({ type: 'area', value: provinceId });
 
-        // Le tiroir ne s'ouvre plus au premier clic : le sélecteur nomme les
-        // deux cibles (province, zone colorée) et la fiche reste accessible.
-        const entityValue = provinceData
-          ? provinceData[activeColor === 'ruler' ? 0
-            : activeColor === 'culture' ? 1
-              : activeColor === 'religion' ? 2
-                : activeColor === 'religionGeneral' ? 2 : 0]
-          : undefined;
-
-        const metadataWiki = activeColor !== 'population' && entityValue
-          ? getEntityWiki(entityValue, activeColor)
-          : undefined;
-
-        const wikiUrl = metadataWiki
-          ? `https://en.wikipedia.org/wiki/${encodeURIComponent(metadataWiki.replace(/ /g, '_'))}`
-          : `https://en.wikipedia.org/wiki/${encodeURIComponent(provinceId.replace(/ /g, '_'))}`;
-
-        let entityFace: PlacePickerEntity | null = null;
-        if (activeColor !== 'population' && entityValue) {
-          if (activeColor === 'religionGeneral') {
-            const religionEntry = metadata ? metadata.religion[entityValue] : undefined;
-            const parentId = religionEntry?.parent;
-            const general = metadata && parentId ? metadata.religionGeneral[parentId] : undefined;
-            entityFace = {
-              dimension: 'religionGeneral',
-              id: parentId ?? entityValue,
-              name: general?.name ?? parentId ?? entityValue,
-              ...(general?.color ? { color: general.color } : {}),
-            };
-          } else {
-            const entry = metadata?.[activeColor][entityValue];
-            entityFace = {
-              dimension: activeColor,
-              id: entityValue,
-              name: entry?.name ?? entityValue,
-              ...(entry?.color ? { color: entry.color } : {}),
-            };
+        // Même carte que le survol, ouverte au point touché et maintenue :
+        // c'est la seule surface sur mobile, il n'y a pas de sélecteur séparé.
+        const clickedFeature = provinceData
+          ? {
+            id: provinceId,
+            r: provinceData[0],
+            c: provinceData[1],
+            e: provinceData[2],
+            g: metadata?.religion[provinceData[2]]?.parent ?? provinceData[2],
+            p: provinceData[4],
           }
-        }
+          : null;
 
-        const drawerPayload = provinceData
-          ? { type: 'area' as const, provinceId, provinceName: provinceId, wikiUrl }
-          : { type: 'area' as const, provinceId, provinceName: provinceId };
-
-        setPlacePicker({
+        setTapTarget({
+          key: `province:${provinceId}`,
+          province: provinceId,
+          title: provinceId,
+          kind: 'province',
+          population: provinceData ? provinceData[4] : null,
+          rows: buildLegendRows(clickedFeature, metadata),
+          actions: actionsForProvince(provinceId),
           x: event.originalEvent.clientX,
           y: event.originalEvent.clientY,
-          province: provinceId,
-          entity: entityFace,
-          openDrawer: () => {
-            openRightDrawer(drawerPayload);
-            setPlacePicker(null);
-          },
         });
       }
     }
-  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, calculateEntityOutline, getEntityWiki, metadata, placePicker]);
+  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, calculateEntityOutline, metadata, tapTarget]);
 
   /**
    * Generate GeoJSON for the area-hover source based on hovered feature.
@@ -1572,7 +1535,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         onMove={handleMove}
         onLoad={handleLoad}
         onStyleData={handleStyleData}
-        onMoveStart={() => { setPlacePicker(null); }}
+        onMoveStart={() => { setTapTarget(null); }}
         onMoveEnd={handleMoveEnd}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
@@ -2056,68 +2019,25 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         resolveReligionGeneral={getReligionGeneral}
       />
 
-      {/* Province hover tooltip */}
-      {/* Requirement 1.1: WHEN the user hovers over a province, THE Tooltip SHALL appear within 100ms at the cursor position */}
-      {/* Requirement 1.2, 1.3, 1.4, 1.5: Show entity info with color chips and icons */}
-      {/* Requirement 1.6: Show province name and formatted population */}
-      {/* Requirement 1.7: WHEN the user moves the cursor away, THE Tooltip SHALL disappear within 50ms */}
-      {!placePicker && (
-        <PlaceHover
-          target={hoverTarget}
-          onOpenArticle={(target) => { void openProvinceReader(target.province, 'wiki'); }}
-          onOpenTimeline={(target) => { void openProvinceReader(target.province, 'frise'); }}
-          onOpenEntity={(_target, row) => {
-            if (!row.entityId || row.dimension === 'population') return;
-            void openEntityReader({
-              dimension: row.dimension,
-              name: row.name,
-              id: row.entityId,
-            });
-          }}
-          onOpenDrawer={(target) => {
-            openRightDrawer({ type: 'area', provinceId: target.province, provinceName: target.province });
-          }}
-        />
-      )}
-
-      {/* Sélecteur du premier clic : province ou zone colorée */}
-      {placePicker && (
-        <PlacePicker
-          x={placePicker.x}
-          y={placePicker.y}
-          province={placePicker.province}
-          entity={placePicker.entity}
-          actions={actionsForProvince(placePicker.province)}
-          onOpenArticle={() => {
-            const { province } = placePicker;
-            setPlacePicker(null);
-            void openProvinceReader(province, 'wiki');
-          }}
-          onOpenTimeline={() => {
-            const { province } = placePicker;
-            setPlacePicker(null);
-            void openProvinceReader(province, 'frise');
-          }}
-          onChooseEntity={() => {
-            const entity = placePicker.entity;
-            const picker = placePicker;
-            setPlacePicker(null);
-            if (!entity || entity.dimension === 'population') return;
-            const entry = entity.dimension === 'religionGeneral'
-              ? metadata?.religionGeneral[entity.id]
-              : metadata?.[entity.dimension]?.[entity.id];
-            void openEntityReader({
-              dimension: entity.dimension,
-              name: entry?.name ?? entity.name,
-              id: entity.id,
-              ...(entry?.wiki ? { enwikiSlug: entry.wiki } : {}),
-            });
-            if (picker.entity === null) return;
-          }}
-          onOpenDrawer={placePicker.openDrawer}
-          onClose={() => { setPlacePicker(null); }}
-        />
-      )}
+      {/* Carte unique : survol à la souris, tap sur mobile, même contenu. */}
+      <PlaceHover
+        target={hoverTarget}
+        pinnedTarget={tapTarget}
+        onDismiss={() => { setTapTarget(null); }}
+        onOpenArticle={(target) => { void openProvinceReader(target.province, 'wiki'); }}
+        onOpenTimeline={(target) => { void openProvinceReader(target.province, 'frise'); }}
+        onOpenEntity={(_target, row) => {
+          if (!row.entityId || row.dimension === 'population') return;
+          void openEntityReader({
+            dimension: row.dimension,
+            name: row.name,
+            id: row.entityId,
+          });
+        }}
+        onOpenDrawer={(target) => {
+          openRightDrawer({ type: 'area', provinceId: target.province, provinceName: target.province });
+        }}
+      />
 
       {/* Theme-based overlay for styling */}
       <div
