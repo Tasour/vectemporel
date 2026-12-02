@@ -7,13 +7,19 @@
  * ouvrent un nouvel onglet et les images viennent du CDN Wikimedia.
  */
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import styles from './ResearchArticle.module.css';
 import { hardenLinks, sanitizeHtml } from './sanitizeHtml';
+import { useArticleTranslation } from './useArticleTranslation';
+import { getCorpusVersion } from './researchPack';
 import type { FrenchAlternative, ResearchBlock, ResearchEvent, ResearchSection, ResearchSource, ResearchStats } from './researchPack';
 
 export interface ResearchArticleProps {
   title: string;
+  /** Identifiant de cache (slug du fichier corpus). */
+  slug?: string;
+  /** Langue de l'article source : la traduction ne s'applique pas au français. */
+  sourceLang?: string;
   intro?: string;
   sections?: ResearchSection[];
   blocks?: ResearchBlock[];
@@ -33,6 +39,8 @@ export interface ResearchArticleProps {
 
 export function ResearchArticle({
   title,
+  slug,
+  sourceLang,
   intro,
   sections,
   blocks,
@@ -55,7 +63,7 @@ export function ResearchArticle({
       ? blocks.filter((block) => block.t === 'h2').length
       : sections?.length ?? 0;
   const eventCount = events?.length ?? 0;
-  const sourceLang = source?.lang ?? (translated ? '??' : 'fr');
+  const langName = sourceLang ?? source?.lang ?? (translated ? '??' : 'fr');
 
   return (
     <article className={styles['article']} data-testid="research-article">
@@ -64,7 +72,7 @@ export function ResearchArticle({
         <p className={styles['stats']}>
           {sectionCount !== undefined ? `${String(sectionCount)} section${sectionCount > 1 ? 's' : ''}` : ''}
           {eventCount > 0 ? ` · ${String(eventCount)} repère${eventCount > 1 ? 's' : ''} daté${eventCount > 1 ? 's' : ''}` : ''}
-          {translated ? ` · traduit de l’article en ${LANG_NAMES[sourceLang] ?? sourceLang}` : ''}
+          {translated ? ` · traduit de l’article en ${LANG_NAMES[langName] ?? langName}` : ''}
           {approximate ? ' · rapprochement Wikidata approximatif' : ''}
           {truncated ? ' · extrait tronqué' : ''}
         </p>
@@ -85,7 +93,7 @@ export function ResearchArticle({
         <p key={`intro-${String(index)}`} className={styles['para']}>{paragraph}</p>
       ))}
 
-      {html && <ArticleBody html={html} />}
+      {html && <ArticleBody html={html} slug={slug ?? title} sourceLang={langName} />}
 
       {blocks?.map((block, index) => renderBlock(block, index))}
 
@@ -183,19 +191,73 @@ function renderBlock(block: ResearchBlock, index: number): React.JSX.Element {
   );
 }
 
-/** Corps d'article : HTML assaini, liens et images durcis après montage. */
-function ArticleBody({ html }: { html: string }): React.JSX.Element {
+/**
+ * Corps d'article : HTML assaini, liens et images durcis après montage, puis
+ * traduction à l'écran quand la source n'est pas en français.
+ */
+function ArticleBody({
+  html,
+  slug,
+  sourceLang,
+}: {
+  html: string;
+  slug: string;
+  sourceLang: string;
+}): React.JSX.Element {
   const ref = useRef<HTMLDivElement>(null);
-  const safe = sanitizeHtml(html);
-  useEffect(() => { hardenLinks(ref.current); }, [safe]);
+  const [container, setContainer] = useState<HTMLDivElement | null>(null);
+  const safe = useMemo(() => sanitizeHtml(html), [html]);
+  const needsTranslation = Boolean(sourceLang && sourceLang !== 'fr');
+
+  useEffect(() => {
+    hardenLinks(ref.current);
+    setContainer(ref.current);
+  }, [safe]);
+
+  const translation = useArticleTranslation({
+    container,
+    html: safe,
+    lang: sourceLang,
+    slug,
+    version: getCorpusVersion(),
+    enabled: needsTranslation,
+  });
+
+  const label = needsTranslation
+    ? translation.status === 'working'
+      ? `Traduction en cours — ${String(translation.progress.done)}/${String(translation.progress.total)}`
+      : translation.status === 'done'
+        ? translation.showSource ? 'Original affiché' : 'Traduit automatiquement · enregistré hors ligne'
+        : translation.status === 'blocked'
+          ? 'Traduction indisponible pour le moment'
+          : translation.status === 'unavailable'
+            ? 'Traduction partielle'
+            : ''
+    : '';
+
   return (
-    <div
-      ref={ref}
-      className={styles['body']}
-      data-testid="research-body"
-      // Contenu assaini deux fois : au build, puis ici avec une liste blanche.
-      dangerouslySetInnerHTML={{ __html: safe }}
-    />
+    <>
+      {needsTranslation && label && (
+        <div className={styles['translationBar']} data-testid="translation-bar">
+          <span>{label}</span>
+          {translation.status === 'blocked' && (
+            <button type="button" onClick={translation.retry}>Réessayer</button>
+          )}
+          {translation.status === 'done' && (
+            <button type="button" onClick={translation.toggleSource}>
+              {translation.showSource ? 'Voir la traduction' : 'Voir l’original'}
+            </button>
+          )}
+        </div>
+      )}
+      <div
+        ref={ref}
+        className={styles['body']}
+        data-testid="research-body"
+        // Contenu assaini deux fois : au build, puis ici avec une liste blanche.
+        dangerouslySetInnerHTML={{ __html: safe }}
+      />
+    </>
   );
 }
 

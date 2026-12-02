@@ -8,6 +8,8 @@ import type { ResearchArticleProps } from './ResearchArticle';
 
 export function articleFromProvince(research: ProvinceResearch, corpusDate?: string): ResearchArticleProps {
   return {
+    slug: research.slug ?? research.name,
+    ...(research.source?.lang ? { sourceLang: research.source.lang } : {}),
     title: research.displayTitle ?? research.source?.title ?? research.wiki?.title ?? research.name,
     ...(research.html ? { html: research.html } : {}),
     ...(research.stats ? { stats: research.stats } : {}),
@@ -27,6 +29,8 @@ export function articleFromProvince(research: ProvinceResearch, corpusDate?: str
 
 export function articleFromEntity(research: EntityResearch, corpusDate?: string): ResearchArticleProps {
   return {
+    slug: `${research.kind}-${research.id}`,
+    ...(research.source?.lang ? { sourceLang: research.source.lang } : {}),
     title: research.displayTitle ?? research.source?.title ?? research.label ?? research.wiki?.title ?? research.name,
     ...(research.html ? { html: research.html } : {}),
     ...(research.stats ? { stats: research.stats } : {}),

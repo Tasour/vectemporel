@@ -60,6 +60,7 @@ export interface ResearchWiki {
 export interface ProvinceResearch {
   status: 'ok' | 'unresolved' | 'failed';
   name: string;
+  slug?: string;
   /** Titre affiché : français exact ou traduction du titre source. */
   displayTitle?: string;
   resolution?: 'exact' | 'approximate';
@@ -175,6 +176,13 @@ async function fetchJsonGz(path: string, version?: number): Promise<unknown> {
   return value;
 }
 
+let corpusVersion = 0;
+
+/** Version du corpus chargée (0 tant que le manifeste n'est pas lu). */
+export function getCorpusVersion(): number {
+  return corpusVersion;
+}
+
 export async function loadResearchManifest(): Promise<ResearchManifest | null> {
   manifestPromise ??= fetch(new URL('research/manifest.json', document.baseURI).toString())
     .then((response) => (response.ok ? (response.json() as Promise<ResearchManifest>) : null))
@@ -182,6 +190,7 @@ export async function loadResearchManifest(): Promise<ResearchManifest | null> {
   const manifest = await manifestPromise;
   // Un échec ne doit pas être définitif : le prochain appel réessaiera.
   if (manifest === null) manifestPromise = null;
+  else corpusVersion = manifest.version;
   return manifest;
 }
 
