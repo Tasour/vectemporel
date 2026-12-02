@@ -36,9 +36,61 @@ const MIRROR = 'https://tasour.github.io/vectemporel/api/v1';
 const MIRROR_METADATA = `${MIRROR}/raw/metadata_type_g_f_provinces_ruler_culture_religion_capital_province_religionGeneral.json`;
 const WIKIDATA_API = 'https://www.wikidata.org/w/api.php';
 const USER_AGENT = 'Vectemporel-research/3.0 (https://github.com/tasour/vectemporel; corpus build)';
-const CORPUS_VERSION = 4;
+const CORPUS_VERSION = 5;
 
 /** Toutes les langues des sitelinks sont mesurées : aucune liste fixe. */
+
+/**
+ * Codes de langue officiels de Wikimedia (sitematrix), pour ne pas confondre
+ * une langue avec un autre projet (« iswikibooks », « enwikisource »).
+ * Repli sur un motif plausible si la liste n'a pas été récupérée.
+ */
+const OFFICIAL_CODES: Set<string> = (() => {
+  try {
+    return new Set(JSON.parse(fs.readFileSync(path.join(CACHE_DIR, 'languages-official.json'), 'utf8')) as string[]);
+  } catch {
+    return new Set<string>();
+  }
+})();
+
+/** Une clé de sitelink désigne-t-elle bien un Wikipédia linguistique ? */
+function languageOfSite(site: string): string | null {
+  if (!site.endsWith('wiki')) return null;
+  const code = site.slice(0, -4);
+  if (OFFICIAL_CODES.size > 0) return OFFICIAL_CODES.has(code) ? code : null;
+  return /^[a-z]{2,3}(-[a-z0-9]+)*$/.test(code) || code === 'simple' ? code : null;
+}
+
+/**
+ * Wikis à dominante générée par robot (Lsjbot et apparentés) : leurs articles
+ * sont longs et réguliers, donc ils gagnent au nombre de caractères sans être
+ * plus riches. Ils ne peuvent détrôner la langue du pays ou l'anglais que s'ils
+ * sont nettement plus longs.
+ */
+const ROBOT_WIKIS = new Set(['ceb', 'war', 'min', 'uz', 'kk']);
+
+/** Marge exigée pour qu'un wiki robotisé l'emporte. */
+const ROBOT_MARGIN = 1.5;
+
+/**
+ * Applique le garde-fou de plausibilité : si le gagnant vient d'un wiki
+ * robotisé, on lui préfère la meilleure version « humaine » (langue du pays ou
+ * anglais) sauf s'il est au moins 1,5 fois plus long.
+ */
+function plausibleWinner<T extends { lang: string; bytes: number }>(
+  richest: T,
+  measured: T[],
+  locals: string[],
+): T {
+  if (!ROBOT_WIKIS.has(richest.lang)) return richest;
+  const reference = measured
+    .filter((candidate) => candidate.bytes > 0
+      && !ROBOT_WIKIS.has(candidate.lang)
+      && (locals.includes(candidate.lang) || candidate.lang === 'en'))
+    .sort((a, b) => b.bytes - a.bytes)[0];
+  if (!reference) return richest;
+  return richest.bytes >= reference.bytes * ROBOT_MARGIN ? richest : reference;
+}
 
 type Options = {
   limit: number;
@@ -168,8 +220,10 @@ async function entityData(qid: string, rate: number): Promise<{ titles: Record<s
   const entity = payload.entities?.[qid];
   const titles: Record<string, string> = {};
   for (const [site, link] of Object.entries(entity?.sitelinks ?? {})) {
-    const code = site.replace(/wiki$/, '');
-    if (link.title && code.length > 0) titles[code] = link.title;
+    // Uniquement les Wikipédias linguistiques : les clés « fiwikiquote »,
+    // « enwikisource » ou « commonswiki » ne sont pas des langues.
+    const code = languageOfSite(site);
+    if (code && link.title) titles[code] = link.title;
   }
   const country = claimIds(entity?.claims, 'P17')[0] ?? null;
   return { titles, country };
@@ -541,6 +595,22 @@ function buildIndex(files: { kind: string; key: string; slug: string }[]): { pro
     if (file.kind === 'province') provinces[file.key] = file.slug;
     else entities[file.key] = file.slug;
   }
+  // La carte nomme les provinces par leur libellé (« Khazars ») alors que le
+  // corpus les indexe par identifiant (« Khazaria »). On ajoute l'alias pour
+  // que le survol et le lecteur retrouvent le même article.
+  try {
+    const metadata = JSON.parse(fs.readFileSync(METADATA_CACHE, 'utf8')) as {
+      province?: Record<string, string>;
+    };
+    for (const [id, label] of Object.entries(metadata.province ?? {})) {
+      const slug = provinces[id];
+      if (slug && typeof label === 'string' && label.length > 0 && !provinces[label]) {
+        provinces[label] = slug;
+      }
+    }
+  } catch {
+    // métadonnées absentes : index par identifiant seulement
+  }
   return { provinces, entities };
 }
 
@@ -759,7 +829,7 @@ async function main(): Promise<void> {
       // retenue que si elle est à égalité ; le français n'a aucun privilège —
       // il n'arrive que par la traduction à l'écran.
       const sorted = [...available].sort((a, b) => b.bytes - a.bytes);
-      const richest = sorted[0];
+      const richest = sorted[0] ? plausibleWinner(sorted[0], available, localLanguages) : sorted[0];
       const localBest = available
         .filter((candidate) => localLanguages.includes(candidate.lang))
         .sort((a, b) => b.bytes - a.bytes)[0];

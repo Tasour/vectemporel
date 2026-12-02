@@ -12,6 +12,13 @@
 
 const WIKIDATA = 'https://www.wikidata.org/w/api.php';
 
+/**
+ * Wikis à dominante générée par robot : ils ne peuvent détrôner la langue du
+ * pays ou l'anglais que s'ils sont nettement plus longs.
+ */
+const ROBOT_WIKIS = new Set(['ceb', 'war', 'min', 'uz', 'kk']);
+const ROBOT_MARGIN = 1.5;
+
 /** Mesures simultanées : au-delà, les wikis commencent à limiter. */
 const MEASURE_CONCURRENCY = 6;
 
@@ -154,8 +161,12 @@ export async function fetchLiveArticle(name: string): Promise<LiveArticle | null
 
   const titles = new Map<string, string>();
   for (const [site, link] of Object.entries(data.sitelinks ?? {})) {
-    const code = site.replace(/wiki$/, '');
-    if (link.title) titles.set(code, link.title);
+    // Seulement les Wikipédias linguistiques : « iswikibooks » ou
+    // « commonswiki » ne sont pas des langues.
+    if (!site.endsWith('wiki')) continue;
+    const code = site.slice(0, -4);
+    const plausible = /^[a-z]{2,3}(-[a-z0-9]+)*$/.test(code) || code === 'simple';
+    if (plausible && link.title) titles.set(code, link.title);
   }
   if (titles.size === 0) return null;
 
@@ -175,10 +186,21 @@ export async function fetchLiveArticle(name: string): Promise<LiveArticle | null
     .filter((item) => item.bytes > 0 && locals.includes(item.lang))
     .sort((a, b) => b.bytes - a.bytes)[0];
 
-  const localWins = localBest?.bytes === richest?.bytes;
+  // Garde-fou : un wiki robotisé ne l'emporte que s'il est 1,5 fois plus long
+  // que la meilleure version « humaine » (langue du pays ou anglais).
+  const reference = measured
+    .filter((item) => item.bytes > 0 && !ROBOT_WIKIS.has(item.lang) && (locals.includes(item.lang) || item.lang === 'en'))
+    .sort((a, b) => b.bytes - a.bytes)[0];
+  const robotDemoted = richest !== undefined
+    && ROBOT_WIKIS.has(richest.lang)
+    && reference !== undefined
+    && richest.bytes < reference.bytes * ROBOT_MARGIN;
+
+  const effective = robotDemoted ? reference : richest;
+  const localWins = localBest?.bytes === effective?.bytes;
   const pick: { lang: string; title: string; bytes: number } | null = localWins && localBest
     ? localBest
-    : (richest ?? null);
+    : (effective ?? null);
 
   if (pick === null || pick.bytes === 0) {
     memory.set(name, null);
