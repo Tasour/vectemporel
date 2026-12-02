@@ -1,6 +1,6 @@
 .picker {
   position: fixed;
-  z-index: 60;
+  z-index: 1500;
   min-width: 236px;
   max-width: 280px;
   padding: 8px;
