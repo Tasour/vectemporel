@@ -129,11 +129,8 @@ export async function buildPlacePayloadFor(
   const province = options.province ?? click?.province ?? mapState.selectedProvince ?? '';
   if (!province) return null;
 
-  // Sans clic (lien profond, tiroir), le centre de la province remplace le
-  // centre du viewport, qui n'a aucun rapport avec le lieu demandé.
-  const centroid = provinceCentroid(province);
-  const lat = options.lat ?? click?.lat ?? centroid?.[1] ?? viewport.latitude;
-  const lon = options.lon ?? click?.lon ?? centroid?.[0] ?? viewport.longitude;
+  let lat = options.lat ?? click?.lat ?? viewport.latitude;
+  let lon = options.lon ?? click?.lon ?? viewport.longitude;
   const year = options.year ?? click?.year ?? useTimelineStore.getState().selectedYear;
 
   const pack = await ensureAtlasPack();
@@ -145,6 +142,16 @@ export async function buildPlacePayloadFor(
   if (series.length === 0) {
     const data = mapState.currentAreaData?.[province];
     if (data) series = [{ year, data }];
+  }
+
+  // Sans clic (lien profond, tiroir), le centre de la province remplace le
+  // centre du viewport — calculé ici, une fois la géométrie chargée.
+  if (options.lat === undefined && click?.lat === undefined) {
+    const centroid = provinceCentroid(province);
+    if (centroid) {
+      lon = centroid[0];
+      lat = centroid[1];
+    }
   }
 
   if (!getReadyMarkersPack()) await ensureMarkersPack();
