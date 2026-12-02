@@ -56,7 +56,12 @@ export function PlacePicker({
       }
     };
     const onPointerDown = (event: PointerEvent): void => {
-      if (!node.contains(event.target as Node)) onClose();
+      const target = event.target as Element | null;
+      if (target && node.contains(target)) return;
+      // Un clic sur la carte n'est pas « ailleurs » : MapView l'interprète
+      // comme le second clic (ouvrir la cible) ou comme un changement de cible.
+      if (target instanceof Element && target.closest('.maplibregl-canvas')) return;
+      onClose();
     };
     document.addEventListener('keydown', onKey, true);
     document.addEventListener('pointerdown', onPointerDown, true);
