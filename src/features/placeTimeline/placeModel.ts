@@ -204,11 +204,21 @@ function sameEntity(previous: string, next: string): boolean {
   return a === b || a.includes(b) || b.includes(a);
 }
 
+/**
+ * Les libellés d'entités arrivent parfois en minuscules (« lazi », « alan ») :
+ * ce sont des noms propres, une majuscule initiale ne change pas le fait.
+ */
+function tidyLabel(value: string): string {
+  if (!value) return value;
+  if (value !== value.toLowerCase()) return value;
+  return value.charAt(0).toUpperCase() + value.slice(1);
+}
+
 /** Nom lisible d'une entité, avec repli sur l'identifiant brut. */
 function entityLabel(metadata: EntityMetadata | null, kind: 'ruler' | 'culture' | 'religion', id: string): string {
   if (!id) return '';
   const name = metadata ? metadata[kind][id]?.name : undefined;
-  return name !== undefined && name !== '' ? name : id;
+  return name !== undefined && name !== '' ? tidyLabel(name) : tidyLabel(id);
 }
 
 /** religionGeneral = parent de l'entité religion. */
@@ -217,7 +227,7 @@ function religionGeneralLabel(metadata: EntityMetadata | null, religionId: strin
   const parent = metadata ? metadata.religion[religionId]?.parent : undefined;
   if (parent === undefined || parent === '') return '';
   const name = metadata ? metadata.religionGeneral[parent]?.name : undefined;
-  return name !== undefined && name !== '' ? name : parent;
+  return name !== undefined && name !== '' ? tidyLabel(name) : tidyLabel(parent);
 }
 
 interface ValuePoint {
