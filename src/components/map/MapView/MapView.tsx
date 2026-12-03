@@ -1245,12 +1245,19 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   const handleClick = useCallback((event: MapMouseEvent) => {
     // Un clic sur une étiquette vaut un clic sur la zone qu'elle surplombe :
     // on résout la zone sous le pointeur, sinon le clic ne mène nulle part.
+    // Les étiquettes passent au-dessus des polygones mais ne sont pas toujours
+    // la première feature du clic : on les interroge explicitement.
+    const labelHits = mapRef.current?.queryRenderedFeatures(event.point, {
+      layers: ['area-labels-layer', 'area-labels-points'],
+    }) ?? [];
+    const labelHit = labelHits[0];
+
     let features = event.features;
     const firstLayer = features?.[0]?.layer.id;
-    if (firstLayer === 'area-labels-layer' || firstLayer === 'area-labels-points') {
+    if (labelHit || firstLayer === 'area-labels-layer' || firstLayer === 'area-labels-points') {
       // L'étiquette nomme une entité : on ouvre son article (onglets Wikipédia
       // et Frise dans le lecteur), pas la province qu'elle surplombe.
-      const labelProps = normalizeFeatureProperties(features?.[0]?.properties ?? {});
+      const labelProps = normalizeFeatureProperties(labelHit?.properties ?? features?.[0]?.properties ?? {});
       const labelName = (labelProps['name'] as string | undefined) ?? (labelProps['n'] as string | undefined);
       const labelId = labelProps['entityId'] as string | undefined;
       const labelDimension = labelProps['dimension'] as string | undefined;
