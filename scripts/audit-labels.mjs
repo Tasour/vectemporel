@@ -131,6 +131,9 @@ for (const year of SAMPLE_YEARS) {
       const junk = /^(na|n\.?a\.?|xxx|bar|-+|\?+)$/i;
       // Un libellé de remplissage n'est pas affiché : hors décompte.
       if (junk.test(String(rawName).trim()) || junk.test(String(id).trim())) continue;
+      // Sans nom dans les métadonnées, la carte n'affiche pas l'identifiant
+      // brut : cette entité n'est donc pas une étiquette.
+      if (typeof rawName !== 'string' || rawName.trim().length === 0) continue;
       const key = `${dimension}:${id}`;
       labelTotal += 1;
       if (manifest.index.entities[key] || aliases[normalize(key)] || fullAliases[normalize(key)]) {

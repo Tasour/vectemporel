@@ -2515,7 +2515,10 @@ export const useMapStore = create<MapStore>((set, get) => ({
       try {
         const metadataKey = dimension === 'religionGeneral' ? 'religionGeneral' : dimension;
         const dimensionMetadata = state.metadata[metadataKey];
-        const entityName = dimensionMetadata[entityId]?.name ?? entityId;
+        // Sans nom dans les métadonnées, on n'affiche pas l'identifiant brut
+        // (« CLY », « DMC ») : un code sur la carte n'apprend rien.
+        const entityName = dimensionMetadata[entityId]?.name ?? '';
+        if (!entityName.trim()) continue;
         // Libellés de remplissage du jeu de données (« na », « XXX », « bar ») :
         // les afficher en grand sur la carte n'apporte rien.
         if (/^(na|n\.?a\.?|xxx|bar|-+|\?+)$/i.test(entityName.trim())) continue;
