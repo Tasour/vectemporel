@@ -846,6 +846,9 @@ function viewCenterY(){const ch=scroller.clientHeight||600;return (scroller.scro
 
 function applyFit(){
   const cw=(scroller.clientWidth||G.W)-2;
+  // Échelle calée sur la largeur. Descendre plus bas pour faire tenir les cinq
+  // couloirs rendait le texte illisible (mesuré : 265 px de haut, police
+  // minuscule) : mieux vaut un léger défilement horizontal et des noms lisibles.
   fit=Math.max(.6,Math.min(1.25,cw/G.W));
   // L'échelle reste calée sur la largeur : agrandir pour remplir la hauteur
   // ferait déborder les couloirs horizontalement, obligeant à faire défiler
