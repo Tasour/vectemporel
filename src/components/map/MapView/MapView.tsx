@@ -2144,6 +2144,8 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
               dimension: target.entity.dimension as Exclude<AreaColorDimension, 'population'>,
               name: target.entity.name,
               id: target.entity.id,
+              // La province d'où l'on vient donne accès à l'onglet Frise.
+              ...(target.province ? { province: target.province } : {}),
             });
             return;
           }
