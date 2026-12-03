@@ -16,7 +16,7 @@ import { useCallback, useEffect, useRef, useState, useMemo } from 'react';
 import Map, { type MapRef, type ViewStateChangeEvent, type MapMouseEvent, Source, Layer, Popup } from 'react-map-gl/maplibre';
 import type { GeoJSONSource, Map as MapLibreMap, ProjectionSpecification, StyleSpecification } from 'maplibre-gl';
 import type { FeatureCollection, Feature, Point, Polygon, MultiPolygon } from 'geojson';
-import { useMapStore, FALLBACK_COLOR, BASEMAP_STYLES, DIMENSION_INDEX, type AreaData, type LabelFeatureCollection, type LabelLineFeatureCollection } from '../../../stores/mapStore';
+import { useMapStore, FALLBACK_COLOR, BASEMAP_STYLES, DIMENSION_INDEX, type AreaColorDimension, type AreaData, type LabelFeatureCollection, type LabelLineFeatureCollection } from '../../../stores/mapStore';
 import { getProvinceStyle } from './provinceStyle';
 import { MapGestureOverlay } from './MapGestureOverlay';
 import { useUIStore } from '../../../stores/uiStore';
@@ -29,6 +29,8 @@ import { updateURLState } from '../../../utils/urlStateUtils';
 import type { Marker } from '../../../api/types';
 import { PlaceHover } from '../../../features/placeTimeline/PlaceHover';
 import { actionsForProvince, buildLegendRows } from '../../../features/placeTimeline/placeTargets';
+import type { LegendRow } from '../../../features/placeTimeline/placeTargets';
+import { hasEntityArticle } from '../../../features/placeTimeline/researchPack';
 import { warmAliases, warmResearchManifest } from '../../../features/placeTimeline/researchPack';
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
 import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
@@ -190,6 +192,28 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * reste dessus, le survol ne la rouvre pas.
    */
   const [dismissedFor, setDismissedFor] = useState<string | null>(null);
+  /**
+   * Étiquette survolée : le nom affiché sur la carte appartient à une entité
+   * (souverain, culture, religion), pas à la province qu'elle surplombe.
+   */
+  /**
+   * Province représentative d'une entité : la première qui lui appartient.
+   * Sert d'onglet « Frise » quand on ouvre une étiquette, sans dépendre d'une
+   * requête spatiale au pixel près.
+   */
+  const provinceOfEntity = useCallback((entityId: string, dimension: string): string | null => {
+    const data = useMapStore.getState().currentAreaData;
+    if (!data) return null;
+    const index = DIMENSION_INDEX[dimension as AreaColorDimension];
+    for (const [province, values] of Object.entries(data)) {
+      if (values[index] === entityId) return province;
+    }
+    return null;
+  }, []);
+
+  const [labelTarget, setLabelTarget] = useState<{
+    dimension: string; id: string; name: string; province: string | null; x: number; y: number;
+  } | null>(null);
   const provinceStateRef = useRef<{
     data: AreaData | null;
     dimension: string;
@@ -529,6 +553,30 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * `null` tant qu'aucune province n'est survolée.
    */
   const hoverTarget = useMemo((): HoverTarget | null => {
+    // L'étiquette nomme une entité : c'est elle qu'on propose, pas la province.
+    if (labelTarget) {
+      const key = `label:${labelTarget.dimension}:${labelTarget.id}`;
+      if (key === dismissedFor) return null;
+      const available = hasEntityArticle(labelTarget.dimension, labelTarget.id, labelTarget.name);
+      return {
+        key,
+        province: labelTarget.province ?? '',
+        title: labelTarget.name,
+        kind: 'entity',
+        entity: { dimension: labelTarget.dimension, id: labelTarget.id, name: labelTarget.name },
+        rows: [{
+          dimension: labelTarget.dimension as LegendRow['dimension'],
+          label: labelTarget.dimension === 'ruler' ? 'Souverain'
+            : labelTarget.dimension === 'culture' ? 'Culture'
+            : labelTarget.dimension === 'religionGeneral' ? 'Foi' : 'Religion',
+          name: labelTarget.name,
+          entityId: labelTarget.id,
+        }],
+        actions: { article: available, timeline: Boolean(labelTarget.province) },
+        x: labelTarget.x,
+        y: labelTarget.y,
+      };
+    }
     if (!tooltipFeatureProps || !metadata) return null;
     const province = tooltipFeatureProps.id;
     if (province === dismissedFor) return null;
@@ -543,7 +591,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       x: cursorPosition.x,
       y: cursorPosition.y,
     };
-  }, [tooltipFeatureProps, metadata, cursorPosition, dismissedFor]);
+  }, [tooltipFeatureProps, metadata, cursorPosition, dismissedFor, labelTarget]);
 
   /**
    * Handles retry action for failed data loading.
@@ -1104,14 +1152,29 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       const properties = normalizeFeatureProperties(feature.properties);
       const layerId = feature.layer.id;
 
-      // Une étiquette n'a pas de contenu propre : on la traite comme la zone
-      // qu'elle surplombe, pour que le survol et le sélecteur s'appliquent.
+      // Étiquette : elle nomme une entité. On garde cette entité comme cible et
+      // on résout la province dessous, pour l'action « Frise ».
       if (layerId === 'area-labels-layer' || layerId === 'area-labels-points') {
-        setHoveredMarker(null);
-        setHoveredProvince(null);
-        setHoverInfo(null);
-        return;
+        const labelName = (properties['name'] as string | undefined) ?? (properties['n'] as string | undefined);
+        const entityId = properties['entityId'] as string | undefined;
+        const dimension = properties['dimension'] as string | undefined;
+        if (labelName && entityId && dimension) {
+          const provinceUnder = provinceOfEntity(entityId, dimension);
+          setHoveredMarker(null);
+          setHoveredProvince(null);
+          setHoverInfo(null);
+          setLabelTarget({
+            dimension,
+            id: entityId,
+            name: labelName,
+            province: provinceUnder,
+            x: event.originalEvent.clientX,
+            y: event.originalEvent.clientY,
+          });
+          return;
+        }
       }
+      setLabelTarget(null);
       
       // Check if hovering over a marker
       // Requirement 5.1, 5.2, 5.3: Marker hover highlight
@@ -1155,7 +1218,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       setHoveredProvince(null);
       setHoveredMarker(null);
     }
-  }, [setHoveredProvince, setHoveredMarker]);
+  }, [setHoveredProvince, setHoveredMarker, provinceOfEntity]);
 
   /**
    * Handles mouse leave from the map.
@@ -1185,6 +1248,24 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
     let features = event.features;
     const firstLayer = features?.[0]?.layer.id;
     if (firstLayer === 'area-labels-layer' || firstLayer === 'area-labels-points') {
+      // L'étiquette nomme une entité : on ouvre son article (onglets Wikipédia
+      // et Frise dans le lecteur), pas la province qu'elle surplombe.
+      const labelProps = normalizeFeatureProperties(features?.[0]?.properties ?? {});
+      const labelName = (labelProps['name'] as string | undefined) ?? (labelProps['n'] as string | undefined);
+      const labelId = labelProps['entityId'] as string | undefined;
+      const labelDimension = labelProps['dimension'] as string | undefined;
+      if (labelName && labelId && labelDimension) {
+        const provinceUnder = provinceOfEntity(labelId, labelDimension);
+        void openEntityReader({
+          dimension: labelDimension as Exclude<AreaColorDimension, 'population'>,
+          name: labelName,
+          id: labelId,
+          ...(provinceUnder ? { province: provinceUnder } : {}),
+        });
+        calculateEntityOutline(labelId, labelDimension as AreaColorDimension);
+        requestAnimationFrame(() => { fitToEntityOutline(60); });
+        return;
+      }
       const under = mapRef.current?.queryRenderedFeatures(event.point, {
         layers: [
           'area-fill', 'provinces-fill', 'ruler-fill', 'culture-fill',
@@ -1357,7 +1438,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         });
       }
     }
-  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, calculateEntityOutline, fitToEntityOutline, metadata, tapTarget]);
+  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, calculateEntityOutline, fitToEntityOutline, metadata, tapTarget, provinceOfEntity]);
 
   /**
    * Generate GeoJSON for the area-hover source based on hovered feature.
@@ -2050,8 +2131,20 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
           setDismissedFor(tapTarget?.province ?? hoverTarget?.province ?? null);
           setTapTarget(null);
         }}
-        onOpenArticle={(target) => { void openProvinceReader(target.province, 'wiki'); }}
-        onOpenTimeline={(target) => { void openProvinceReader(target.province, 'frise'); }}
+        onOpenArticle={(target) => {
+          if (target.entity) {
+            void openEntityReader({
+              dimension: target.entity.dimension as Exclude<AreaColorDimension, 'population'>,
+              name: target.entity.name,
+              id: target.entity.id,
+            });
+            return;
+          }
+          void openProvinceReader(target.province, 'wiki');
+        }}
+        onOpenTimeline={(target) => {
+          if (target.province) void openProvinceReader(target.province, 'frise');
+        }}
         onOpenEntity={(_target, row) => {
           if (!row.entityId || row.dimension === 'population') return;
           // La carte suit le choix : l'entité choisie est cadrée avant d'ouvrir

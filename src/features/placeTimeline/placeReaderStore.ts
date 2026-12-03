@@ -18,6 +18,8 @@ export type ReaderTarget =
     dimension: Exclude<AreaColorDimension, 'population'>;
     /** Identifiant de métadonnées : clé du corpus (`ruler:france`). */
     id?: string;
+    /** Province sous l'étiquette : elle donne accès à l'onglet Frise. */
+    province?: string;
     wiki: WikiTarget | null;
   };
 

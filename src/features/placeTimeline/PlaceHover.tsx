@@ -24,6 +24,8 @@ export interface HoverTarget {
   /** Nom affiché (province ou entité). */
   title: string;
   kind: 'province' | 'entity';
+  /** Entité nommée par une étiquette de carte, quand la cible en est une. */
+  entity?: { dimension: string; id: string; name: string };
   population?: number | null;
   rows: LegendRow[];
   actions: PlaceActions;
@@ -168,7 +170,7 @@ export function PlaceHover({
     if (Math.abs(height - measured) > 1) setMeasured(height);
   }, [measured, view?.target.key, view?.target.rows.length, view?.pinned]);
 
-  const stop = useCallback((event: React.PointerEvent | React.MouseEvent) => {
+  const stop = useCallback((event: { stopPropagation: () => void }) => {
     // Sans ça, le clic remonte jusqu'à la carte : elle sélectionne la zone
     // située sous le bouton et repose aussitôt la carte — la croix ne fermait
     // jamais rien.
@@ -199,6 +201,9 @@ export function PlaceHover({
       ref={cardRef}
       onPointerDown={stop}
       onPointerUp={stop}
+      onMouseDown={stop}
+      onTouchStart={stop}
+      onWheel={stop}
       onClick={stop}
       onDoubleClick={stop}
       className={[styles['card'], pinned ? styles['pinned'] : ''].filter(Boolean).join(' ')}

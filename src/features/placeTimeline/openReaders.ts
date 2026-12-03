@@ -15,6 +15,8 @@ export interface OpenEntityOptions {
   name: string;
   /** Identifiant de métadonnées, clé du corpus. */
   id?: string;
+  /** Province d'où l'on vient : ouvre aussi l'onglet Frise. */
+  province?: string;
   enwikiSlug?: string;
 }
 
@@ -42,6 +44,7 @@ export async function openEntityReader(options: OpenEntityOptions): Promise<void
     name: options.name,
     dimension: options.dimension,
     ...(options.id ? { id: options.id } : {}),
+    ...(options.province ? { province: options.province } : {}),
     wiki: null,
   };
   store.open(provisional);

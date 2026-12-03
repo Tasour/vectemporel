@@ -109,6 +109,7 @@ describe('PlaceHover', () => {
     );
     act(() => { vi.advanceTimersByTime(150); });
     const close = screen.getByTestId('hover-close');
+    fireEvent.mouseDown(close);
     fireEvent.pointerDown(close);
     fireEvent.pointerUp(close);
     fireEvent.click(close);

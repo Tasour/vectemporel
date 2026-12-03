@@ -125,7 +125,10 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
     return () => { window.removeEventListener('message', onMessage); };
   }, []);
 
-  const showTabs = target.kind === 'province';
+  // Onglets dès qu'une frise est possible : une entité ouverte depuis une
+  // étiquette connaît la province qu'elle surplombe.
+  const friseProvince = target.kind === 'province' ? target.name : target.province;
+  const showTabs = Boolean(friseProvince);
   const heading = tab === 'wiki' && entityView ? entityView.name : target.name;
   const [sourceUrl, setSourceUrl] = useState<string | null>(null);
   const [sourceLang, setSourceLang] = useState<string | null>(null);
@@ -196,8 +199,8 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
           </div>
         )}
 
-        {tab === 'frise' && target.kind === 'province'
-          ? <ReaderBody key={`frise:${target.name}`} target={target} />
+        {tab === 'frise' && friseProvince
+          ? <ReaderBody key={`frise:${friseProvince}`} target={{ kind: 'province', name: friseProvince, wiki: null }} />
           : (
             <WikiPanel
               onSource={(info) => { setSourceUrl(info.url); setSourceLang(info.lang); }}

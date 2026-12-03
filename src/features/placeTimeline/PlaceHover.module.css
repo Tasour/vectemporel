@@ -16,11 +16,12 @@
   font: 13px/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif;
   backdrop-filter: blur(6px);
   /* Tant que le pointeur n'est pas entré, la carte ne capte pas la souris. */
-  pointer-events: none;
+  /* Cliquable dès qu'elle est visible : sinon un clic rapide traversait la
+     carte et atteignait la sphère, sélectionnant la zone derrière. */
+  pointer-events: auto;
 }
 
 .pinned {
-  pointer-events: auto;
   border-color: rgba(127, 184, 255, 0.55);
 }
 
