@@ -306,3 +306,50 @@
   0%, 100% { filter: brightness(1); }
   35% { filter: brightness(1.55); }
 }
+
+/* Crans d'un an, de part et d'autre du badge d'année. */
+.step {
+  position: absolute;
+  top: -44px;
+  z-index: var(--z-year-marker, 6);
+  width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--tl-border);
+  border-radius: 10px;
+  background: var(--tl-bg-elevated);
+  color: var(--tl-text);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 14px -6px rgba(40, 30, 10, 0.4);
+  touch-action: manipulation;
+}
+
+.stepBack {
+  left: calc(50% - 104px);
+}
+
+.stepForward {
+  left: calc(50% + 60px);
+}
+
+@media (max-width: 480px) {
+  .stepBack {
+    left: calc(50% - 96px);
+  }
+
+  .stepForward {
+    left: calc(50% + 52px);
+  }
+}
+
+.step:hover {
+  background: var(--tl-bg-hover, rgba(0, 0, 0, 0.06));
+}
+
+.step:focus-visible {
+  outline: 3px solid rgba(173, 135, 27, 0.7);
+  outline-offset: 2px;
+}

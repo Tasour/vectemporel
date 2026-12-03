@@ -359,7 +359,10 @@ export const Timeline: React.FC<TimelineProps> = ({
   }, [commandYear, selectedYear, setNotDefaultView]);
 
   const handleTimelineKeyDown = useCallback((event: React.KeyboardEvent<HTMLDivElement>) => {
-    if (event.target !== event.currentTarget) return;
+    // Les flèches doivent marcher même quand le focus est sur un élément
+    // interne (frise vis, badge d'année), sauf dans un champ de saisie.
+    const target = event.target as HTMLElement;
+    if (target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement) return;
     if (event.key === 'ArrowLeft') {
       event.preventDefault();
       stepYear(event.shiftKey ? -10 : -1);
@@ -574,6 +577,18 @@ export const Timeline: React.FC<TimelineProps> = ({
 
         <TimelineOverlay ref={overlayRef} start={overlayRange?.start ?? null} end={overlayRange?.end ?? null} />
 
+        {/* Pas d'un an : deux crans explicites, utilisables au doigt comme au
+            clavier. Sans eux, avancer d'un an demandait de viser au pixel. */}
+        <button
+          type="button"
+          className={[styles['step'], styles['stepBack']].filter(Boolean).join(' ')}
+          onClick={() => { stepYear(-1); }}
+          aria-label="Année précédente"
+          data-testid="year-step-back"
+        >
+          ‹
+        </button>
+
         {/* Année sous le trait : texte piloté à la rAF, jamais par React. */}
         <button
           ref={playheadRef}
@@ -584,6 +599,16 @@ export const Timeline: React.FC<TimelineProps> = ({
           data-testid="timeline-playhead"
         >
           {initialLabel}
+        </button>
+
+        <button
+          type="button"
+          className={[styles['step'], styles['stepForward']].filter(Boolean).join(' ')}
+          onClick={() => { stepYear(1); }}
+          aria-label="Année suivante"
+          data-testid="year-step-forward"
+        >
+          ›
         </button>
 
         {/* Autoplay menu (Requirement 9.1-9.7) */}

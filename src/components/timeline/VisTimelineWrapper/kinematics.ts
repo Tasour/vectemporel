@@ -15,7 +15,7 @@
 
 export const YEAR_MS = 365.25 * 24 * 3600 * 1000;
 
-export const MIN_SPAN_MS = 40 * YEAR_MS;
+export const MIN_SPAN_MS = 10 * YEAR_MS;
 export const MAX_SPAN_MS = 4500 * YEAR_MS;
 
 export const MIN_YEAR = -2000;
