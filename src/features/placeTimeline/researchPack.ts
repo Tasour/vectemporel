@@ -115,7 +115,7 @@ export interface ResearchManifest {
 }
 
 /** Le nom porte la version du corpus : un nouveau corpus invalide l'ancien. */
-const CACHE_NAME = 'vectemporel-research-v5';
+const CACHE_NAME = 'vectemporel-research-v9';
 const memory = new Map<string, unknown>();
 let manifestPromise: Promise<ResearchManifest | null> | null = null;
 
@@ -188,8 +188,8 @@ let loadedManifest: ResearchManifest | null = null;
  */
 export function hasProvinceArticle(name: string): boolean {
   if (!name) return false;
-  const manifest = loadedManifest;
-  if (manifest?.index?.provinces?.[name]) return true;
+  if (aliases.compact?.[`province:${normalizeName(name)}`]) return true;
+  if (loadedManifest?.index?.provinces?.[name]) return true;
   return memory.has(`provinces/${slugifyName(name)}.json.gz`);
 }
 
@@ -229,7 +229,10 @@ export function slugifyName(value: string): string {
 /** Article d'une province, ou `null` si le corpus n'en a pas. */
 export async function getProvinceResearch(name: string): Promise<ProvinceResearch | null> {
   const manifest = await loadResearchManifest();
-  const slug = manifest?.index?.provinces?.[name] ?? slugifyName(name);
+  const map = await loadAliases();
+  const slug = map[`province:${normalizeName(name)}`]
+    ?? manifest?.index?.provinces?.[name]
+    ?? slugifyName(name);
   try {
     const value = await fetchJsonGz(`provinces/${slug}.json.gz`, manifest?.version);
     if (!value || typeof value !== 'object') return null;
@@ -238,6 +241,39 @@ export async function getProvinceResearch(name: string): Promise<ProvinceResearc
   } catch {
     return null;
   }
+}
+
+type AliasMap = Record<string, string>;
+
+const aliases = { compact: null as AliasMap | null, full: null as AliasMap | null };
+let aliasesPromise: Promise<AliasMap> | null = null;
+let fullAliasesPromise: Promise<AliasMap> | null = null;
+
+/** Table compacte : identifiants, libellés, titres français et anglais. */
+async function loadAliases(): Promise<AliasMap> {
+  aliasesPromise ??= (async (): Promise<AliasMap> => {
+    const manifest = await loadResearchManifest();
+    const payload = await fetchJsonGz('aliases.json.gz', manifest?.version) as { map?: AliasMap } | null;
+    aliases.compact = payload?.map ?? {};
+    return aliases.compact;
+  })();
+  return aliasesPromise;
+}
+
+/** Table complète, toutes langues : chargée seulement après un échec du compact. */
+async function loadFullAliases(): Promise<AliasMap> {
+  fullAliasesPromise ??= (async (): Promise<AliasMap> => {
+    const manifest = await loadResearchManifest();
+    const payload = await fetchJsonGz('aliases-full.json.gz', manifest?.version) as { map?: AliasMap } | null;
+    aliases.full = payload?.map ?? {};
+    return aliases.full;
+  })();
+  return fullAliasesPromise;
+}
+
+/** Charge la table compacte en avance, sans bloquer le rendu. */
+export function warmAliases(): void {
+  void loadAliases();
 }
 
 /** Normalise un nom pour retrouver une entrée quel que soit son orthographe. */
@@ -256,14 +292,34 @@ export function normalizeName(name: string): string {
  * L'index porte ces alias pour chaque entité.
  */
 export function resolveEntitySlug(kind: string, id?: string | null, name?: string | null): string | undefined {
+  const map = aliases.compact;
   const index = loadedManifest?.index?.entities;
-  if (!index) return undefined;
   const tries = [id, name].filter((value): value is string => typeof value === 'string' && value.length > 0);
   for (const value of tries) {
-    const direct = index[`${kind}:${value}`];
-    if (direct) return direct;
-    const normalized = index[`${kind}:${normalizeName(value)}`];
-    if (normalized) return normalized;
+    if (map) {
+      const alias = map[`${kind}:${normalizeName(value)}`];
+      if (alias) return alias;
+    }
+    if (index) {
+      const direct = index[`${kind}:${value}`];
+      if (direct) return direct;
+    }
+  }
+  return undefined;
+}
+
+/** Même résolution, en interrogeant la table complète si le compact a échoué. */
+async function resolveEntitySlugDeep(kind: string, id?: string | null, name?: string | null): Promise<string | undefined> {
+  const quick = resolveEntitySlug(kind, id, name);
+  if (quick) return quick;
+  await loadAliases();
+  const afterCompact = resolveEntitySlug(kind, id, name);
+  if (afterCompact) return afterCompact;
+  const map = await loadFullAliases();
+  for (const value of [id, name]) {
+    if (typeof value !== 'string' || value.length === 0) continue;
+    const alias = map[`${kind}:${normalizeName(value)}`];
+    if (alias) return alias;
   }
   return undefined;
 }
@@ -276,7 +332,7 @@ export function hasEntityArticle(kind: string, id?: string | null, name?: string
 /** Article d'une entité, ou `null` si le corpus n'en a pas. */
 export async function getEntityResearch(kind: string, id: string, name?: string): Promise<EntityResearch | null> {
   const manifest = await loadResearchManifest();
-  const slug = resolveEntitySlug(kind, id, name);
+  const slug = await resolveEntitySlugDeep(kind, id, name);
   if (!slug) return null;
   try {
     const value = await fetchJsonGz(`entities/${slug}.json.gz`, manifest?.version);
@@ -291,6 +347,10 @@ export async function getEntityResearch(kind: string, id: string, name?: string)
 /** Vide les caches (réglages et tests). */
 export async function clearResearchCache(): Promise<void> {
   memory.clear();
+  aliases.compact = null;
+  aliases.full = null;
+  aliasesPromise = null;
+  fullAliasesPromise = null;
   manifestPromise = null;
   loadedManifest = null;
   if (typeof caches !== 'undefined') {

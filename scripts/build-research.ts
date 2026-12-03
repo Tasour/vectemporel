@@ -36,7 +36,7 @@ const MIRROR = 'https://tasour.github.io/vectemporel/api/v1';
 const MIRROR_METADATA = `${MIRROR}/raw/metadata_type_g_f_provinces_ruler_culture_religion_capital_province_religionGeneral.json`;
 const WIKIDATA_API = 'https://www.wikidata.org/w/api.php';
 const USER_AGENT = 'Vectemporel-research/3.0 (https://github.com/tasour/vectemporel; corpus build)';
-const CORPUS_VERSION = 5;
+const CORPUS_VERSION = 9;
 
 /** Toutes les langues des sitelinks sont mesurées : aucune liste fixe. */
 
@@ -593,18 +593,7 @@ function buildIndex(files: { kind: string; key: string; slug: string }[]): { pro
   const entities: Record<string, string> = {};
   for (const file of files) {
     if (file.kind === 'province') provinces[file.key] = file.slug;
-    else {
-      entities[file.key] = file.slug;
-      // Alias de nom : la carte et la frise désignent une entité par son
-      // libellé (« Petchénègues »), le corpus la nomme « Pechenegs » et son
-      // titre d'origine peut être dans une autre langue. On indexe les trois,
-      // normalisés, sous « dimension:alias ».
-      const dimension = file.key.split(':')[0] ?? '';
-      for (const alias of entityAliases(file.slug, dimension)) {
-        const key = `${dimension}:${alias}`;
-        if (!entities[key]) entities[key] = file.slug;
-      }
-    }
+    else entities[file.key] = file.slug;
   }
   // La carte nomme les provinces par leur libellé (« Khazars ») alors que le
   // corpus les indexe par identifiant (« Khazaria »). On ajoute l'alias pour
@@ -625,32 +614,196 @@ function buildIndex(files: { kind: string; key: string; slug: string }[]): { pro
   return { provinces, entities };
 }
 
-/** Noms sous lesquels une entité peut être désignée, normalisés. */
-function entityAliases(slug: string, dimension: string): string[] {
-  const file = path.join(ENTITY_DIR, `${slug}.json.gz`);
-  try {
-    const parsed = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString('utf8')) as {
-      name?: string;
-      displayTitle?: string;
-      source?: { title?: string };
-    };
-    const raw = [parsed.name, parsed.displayTitle, parsed.source?.title, dimension];
-    const out = new Set<string>();
-    for (const value of raw) {
-      if (typeof value !== 'string' || value.length === 0) continue;
-      const normalized = value
-        .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '')
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, '-')
-        .replace(/^-+|-+$/g, '');
-      if (normalized.length > 0) out.add(normalized);
+/**
+ * Le rapprochement est-il plausible ? On compare le nom Chronas aux titres des
+ * articles de l'élément Wikidata retenu : sans un fragment commun d'au moins
+ * six caractères, c'est un homonyme et on préfère « aucune page » à un article
+ * faux (cas réel : la culture « Garjati » pointait sur une chanteuse).
+ */
+/** Distance d'édition bornée : suffit pour tolérer une coquille. */
+function editDistance(a: string, b: string): number {
+  if (Math.abs(a.length - b.length) > 4) return 99;
+  const previous = Array.from({ length: b.length + 1 }, (_value, index) => index);
+  for (let i = 1; i <= a.length; i += 1) {
+    let last = previous[0] ?? 0;
+    previous[0] = i;
+    for (let j = 1; j <= b.length; j += 1) {
+      const current = previous[j] ?? 0;
+      previous[j] = Math.min(
+        (previous[j] ?? 0) + 1,
+        (previous[j - 1] ?? 0) + 1,
+        last + (a[i - 1] === b[j - 1] ? 0 : 1),
+      );
+      last = current;
     }
-    return [...out];
-  } catch {
-    return [];
   }
+  return previous[b.length] ?? 99;
 }
+
+function plausibleMatch(name: string, titles: Record<string, string>, enwiki?: string): boolean {
+  const target = normalizeAlias(name).replace(/-/g, '');
+  if (target.length < 4) return true;
+  // Le slug Chronas est une piste de plus, pas une preuve : le jeu de données
+  // contient des slugs faux (« garjati » → « Aarya_Ambekar »). Il doit donc
+  // lui aussi ressembler au libellé pour être retenu.
+  if (enwiki) {
+    const slug = normalizeAlias(enwiki.replace(/_/g, ' ')).replace(/-/g, '');
+    if (slug.length >= 3 && closeMatch(target, slug)) return true;
+  }
+  for (const title of Object.values(titles)) {
+    const candidate = normalizeAlias(title).replace(/-/g, '');
+    // Un titre vide ferait réussir `includes` : on l'écarte explicitement.
+    if (candidate.length < 3) continue;
+    if (closeMatch(target, candidate)) return true;
+  }
+  return false;
+}
+
+/** Deux libellés désignent-ils plausiblement la même chose ? */
+function closeMatch(target: string, candidate: string): boolean {
+  if (candidate.length < 3) return false;
+  if (candidate.includes(target) || target.includes(candidate)) return true;
+  if (editDistance(target, candidate) <= Math.max(2, Math.floor(target.length * 0.25))) return true;
+  // Plus long fragment commun : tolère « Petchénègues » / « Pechenegs ».
+  let best = 0;
+  for (let i = 0; i < target.length; i += 1) {
+    for (let j = 0; j < candidate.length; j += 1) {
+      let k = 0;
+      while (target[i + k] && candidate[j + k] && target[i + k] === candidate[j + k]) k += 1;
+      if (k > best) best = k;
+    }
+  }
+  return best >= 6;
+}
+
+/** Normalise un nom : minuscules, sans accents, ponctuation réduite. */
+function normalizeAlias(value: string): string {
+  return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+/**
+ * Construit la table d'alias : tout nom sous lequel la carte peut désigner un
+ * élément, dans n'importe quelle langue, vers son fichier du corpus.
+ *
+ * Deux fichiers :
+ *   aliases.json.gz       — compact (~100 Ko) : identifiants, libellés, titre
+ *                           de la source, titres français et anglais ;
+ *   aliases-full.json.gz  — toutes les langues (~780 Ko), chargé seulement
+ *                           quand le compact n'a pas suffi.
+ */
+function buildAliases(): { compact: number; full: number } {
+  const manifest = JSON.parse(fs.readFileSync(MANIFEST, 'utf8')) as {
+    index: { provinces: Record<string, string>; entities: Record<string, string> };
+  };
+  const compact: Record<string, string> = {};
+  const full: Record<string, string> = {};
+
+  let conflicts = 0;
+  const add = (key: string, slug: string): void => {
+    if (!compact[key]) compact[key] = slug;
+    else if (compact[key] !== slug) conflicts += 1;
+    if (!full[key]) full[key] = slug;
+  };
+
+  for (const [id, slug] of Object.entries(manifest.index.provinces)) {
+    add(`province:${normalizeAlias(id)}`, slug);
+  }
+  for (const [key, slug] of Object.entries(manifest.index.entities)) {
+    add(normalizeAlias(key), slug);
+    const [, id] = key.split(':');
+    if (id) add(normalizeAlias(key), slug);
+  }
+
+  // Métadonnées Chronas : libellé et slug anglais de chaque élément.
+  try {
+    const metadata = JSON.parse(fs.readFileSync(METADATA_CACHE, 'utf8')) as Record<string, unknown>;
+    const dimensions: Record<string, string> = {
+      province: 'province', ruler: 'ruler', culture: 'culture',
+      religion: 'religion', religionGeneral: 'religionGeneral',
+    };
+    for (const [metaKey, dimension] of Object.entries(dimensions)) {
+      const data = metadata[metaKey];
+      if (!data || typeof data !== 'object') continue;
+      for (const [id, value] of Object.entries(data as Record<string, unknown>)) {
+        const slug = dimension === 'province'
+          ? manifest.index.provinces[id] ?? manifest.index.provinces[id]
+          : manifest.index.entities[`${dimension}:${id}`];
+        if (!slug) continue;
+        const list = Array.isArray(value) ? value : [value];
+        const label = typeof list[0] === 'string' ? list[0] : '';
+        const englishSlug = typeof list[2] === 'string' ? list[2] : '';
+        if (label) add(`${dimension}:${normalizeAlias(label)}`, slug);
+        if (englishSlug) add(`${dimension}:${normalizeAlias(englishSlug.replace(/_/g, ' '))}`, slug);
+      }
+    }
+  } catch {
+    // métadonnées absentes : la table reste utile
+  }
+
+  // Noms internes des fichiers : nom, titre affiché, titre de la source.
+  for (const [kind, dir] of [['province', PROVINCE_DIR], ['entity', ENTITY_DIR]] as const) {
+    if (!fs.existsSync(dir)) continue;
+    for (const entry of fs.readdirSync(dir)) {
+      if (!entry.endsWith('.json.gz')) continue;
+      const file = path.join(dir, entry);
+      try {
+        const parsed = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString('utf8')) as {
+          name?: string; displayTitle?: string; source?: { title?: string; lang?: string };
+          slug?: string;
+        };
+        const slug = parsed.slug ?? entry.replace('.json.gz', '');
+        const dimension = kind === 'province' ? 'province' : slug.split('-')[0] ?? '';
+        for (const value of [parsed.name, parsed.displayTitle, parsed.source?.title]) {
+          if (typeof value === 'string' && value.length > 0) {
+            add(`${dimension}:${normalizeAlias(value)}`, slug);
+          }
+        }
+      } catch {
+        // fichier illisible : ignoré
+      }
+    }
+  }
+
+  // Titres des sitelinks : français et anglais dans le compact, tout le reste
+  // dans la table complète.
+  try {
+    const links = JSON.parse(fs.readFileSync(LINKS_CACHE, 'utf8')) as Record<string, { titles?: Record<string, string> }>;
+    for (const [key, entry] of Object.entries(links)) {
+      const [dimension, ...rest] = key.split(':');
+      if (!dimension || rest.length === 0) continue;
+      const slug = dimension === 'province'
+        ? manifest.index.provinces[rest.join(':')]
+        : manifest.index.entities[key];
+      if (!slug) continue;
+      for (const [lang, title] of Object.entries(entry.titles ?? {})) {
+        const alias = `${dimension}:${normalizeAlias(title)}`;
+        if (!full[alias]) full[alias] = slug;
+        if (lang === 'fr' || lang === 'en') {
+          if (!compact[alias]) compact[alias] = slug;
+        }
+      }
+    }
+  } catch {
+    // cache de sitelinks absent : table partielle
+  }
+
+  const version = CORPUS_VERSION;
+  savePlainGzip(path.join(OUT_DIR, 'aliases.json.gz'), { v: version, map: compact, conflicts });
+  savePlainGzip(path.join(OUT_DIR, 'aliases-full.json.gz'), { v: version, map: full });
+  return { compact: Object.keys(compact).length, full: Object.keys(full).length };
+}
+
+/** Écrit un JSON gzippé sans passer par le format des articles. */
+function savePlainGzip(file: string, value: unknown): void {
+  const raw = JSON.stringify(value);
+  fs.writeFileSync(file, zlib.gzipSync(Buffer.from(raw, 'utf8'), { level: 9 }));
+}
+
 
 function rebuildManifest(): void {
   const files: { kind: 'province' | 'entity'; key: string; slug: string; sha: string; bytes: number; lang?: string; choice?: string }[] = [];
@@ -796,8 +949,10 @@ async function main(): Promise<void> {
   const toResolve = pending.filter((item) => {
     const entry = links[item.key];
     if (!entry || !('country' in entry)) return true;
-    // Un item sans QID ou sans aucun article doit être retenté (nouveau repli).
-    return entry.qid === null || Object.keys(entry.titles ?? {}).length === 0;
+    // Un item sans QID ou sans aucun article doit être retenté (nouveau repli),
+    // et un lien incohérent est réexaminé pour être écarté.
+    if (entry.qid === null || Object.keys(entry.titles ?? {}).length === 0) return true;
+    return !plausibleMatch(item.name, entry.titles ?? {}, item.enwiki);
   });
   let resolved = 0;
   await mapLimit(toResolve, options.concurrency, async (item) => {
@@ -805,8 +960,19 @@ async function main(): Promise<void> {
       // Le slug enwiki peut être faux ou absent : le nom prend le relais.
       let qid = item.enwiki ? await qidFromEnwiki(item.enwiki, options.rate) : null;
       if (!qid) qid = await qidByName(item.name, options.rate);
+      // Dernier recours : l'identifiant Chronas peut être plus juste que le nom.
+      const chronasId = item.key.includes(':') ? item.key.split(':').slice(1).join(':') : '';
+      if (!qid && chronasId.length > 2 && chronasId !== item.name) {
+        qid = await qidByName(chronasId, options.rate);
+      }
       const data = qid ? await entityData(qid, options.rate) : { titles: {}, country: null };
-      links[item.key] = { qid, country: data.country, titles: data.titles };
+      const coherent = qid !== null
+        && Object.keys(data.titles).length > 0
+        && plausibleMatch(item.name, data.titles, item.enwiki);
+      // Rappel : sans repli fiable, on garde « aucune page » plutôt qu'un lien faux.
+      links[item.key] = coherent
+        ? { qid, country: data.country, titles: data.titles }
+        : { qid: null, country: null, titles: {} };
       // Un cache vide vient d'un ancien bug (P424 lu comme une entité).
       if (data.country && (countries[data.country] === undefined || countries[data.country]?.length === 0)) {
         countries[data.country] = await countryLanguages(data.country, options.rate, languages);
@@ -974,6 +1140,10 @@ async function main(): Promise<void> {
     process.stdout.write(`\n— témoins —\n${JSON.stringify(report, null, 1)}\n`);
   }
   rebuildManifest();
+  const aliases = buildAliases();
+  process.stdout.write(
+    `alias : ${String(aliases.compact)} compact, ${String(aliases.full)} toutes langues\n`,
+  );
   process.stdout.write(`terminé : ${String(files.length)} fichiers écrits\n`);
 }
 

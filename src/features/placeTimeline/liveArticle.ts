@@ -122,6 +122,40 @@ async function mapLimit<T, R>(items: T[], limit: number, worker: (item: T) => Pr
   return results;
 }
 
+/**
+ * Le nom demandé ressemble-t-il aux titres de l'élément retenu ? Sans fragment
+ * commun d'au moins six caractères, c'est un homonyme : on préfère « aucune
+ * page » à un article faux.
+ */
+function plausible(name: string, titles: Map<string, string>): boolean {
+  const target = normalizeLabel(name);
+  if (target.length < 4) return true;
+  for (const title of titles.values()) {
+    const candidate = normalizeLabel(title);
+    if (candidate.length < 3) continue;
+    if (candidate.includes(target) || target.includes(candidate)) return true;
+    let best = 0;
+    for (let i = 0; i < target.length; i += 1) {
+      for (let j = 0; j < candidate.length; j += 1) {
+        let k = 0;
+        while (target[i + k] && candidate[j + k] && target[i + k] === candidate[j + k]) k += 1;
+        if (k > best) best = k;
+      }
+    }
+    if (best >= 6) return true;
+  }
+  return false;
+}
+
+/** Normalisation identique à celle de l'index du corpus. */
+function normalizeLabel(value: string): string {
+  return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '');
+}
+
 function stripChrome(root: Element): void {
   const drop = [
     '.mw-editsection', '.navbox', '.navbox-styles', '.vertical-navbox', '.reflist',
@@ -169,6 +203,10 @@ export async function fetchLiveArticle(name: string): Promise<LiveArticle | null
     if (plausible && link.title) titles.set(code, link.title);
   }
   if (titles.size === 0) return null;
+  if (!plausible(name, titles)) {
+    memory.set(name, null);
+    return null;
+  }
 
   const country = ids(data.claims, 'P17')[0];
   const locals = country ? await countryLanguages(country) : [];

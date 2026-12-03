@@ -29,7 +29,7 @@ import { updateURLState } from '../../../utils/urlStateUtils';
 import type { Marker } from '../../../api/types';
 import { PlaceHover } from '../../../features/placeTimeline/PlaceHover';
 import { actionsForProvince, buildLegendRows } from '../../../features/placeTimeline/placeTargets';
-import { warmResearchManifest } from '../../../features/placeTimeline/researchPack';
+import { warmAliases, warmResearchManifest } from '../../../features/placeTimeline/researchPack';
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
 import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
 import type { HoverTarget } from '../../../features/placeTimeline/PlaceHover';
@@ -616,7 +616,12 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    */
   // Le manifeste du corpus est lu une fois, pour que la carte de survol sache
   // quelles provinces ont un article sans attendre un clic.
-  useEffect(() => { warmResearchManifest(); }, []);
+  useEffect(() => {
+    warmResearchManifest();
+    // La table d'alias arrive après le manifeste : le survol doit déjà savoir
+    // quels articles existent quand la carte est interactive.
+    warmAliases();
+  }, []);
 
   useEffect(() => {
     /**

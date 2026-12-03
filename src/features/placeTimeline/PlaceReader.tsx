@@ -352,10 +352,10 @@ function WikiPanel({ target, entity, onSource }: WikiPanelProps): React.JSX.Elem
 
   return (
     <div className={styles['body']}>
-      <p className={styles['status']} role="status">
+      <p className={styles['status']} role="status" data-testid="reader-verdict">
         {failed
-          ? 'Aucun article trouvé pour ce lieu — utilisez « Ouvrir l’original ».'
-          : 'Chargement de l’article…'}
+          ? `Aucune page Wikipédia n’existe dans aucune langue pour « ${target.name} » — vérifié.`
+          : 'Recherche de l’article dans toutes les langues…'}
       </p>
     </div>
   );

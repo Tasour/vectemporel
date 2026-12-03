@@ -181,7 +181,7 @@ describe('PlaceReader', () => {
       usePlaceReaderStore.getState().open({ kind: 'entity', name: 'Nizhe-Kolymsk', dimension: 'ruler', wiki: null });
     });
     await waitFor(() => {
-      expect(screen.getByRole('status').textContent).toContain('Aucun article');
+      expect(screen.getByTestId('reader-verdict').textContent).toContain('Aucune page Wikipédia');
     });
   });
 
