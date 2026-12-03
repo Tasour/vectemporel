@@ -15,6 +15,7 @@
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import styles from './PlaceHover.module.css';
 import type { LegendRow, PlaceActions } from './placeTargets';
 
@@ -23,6 +24,12 @@ const HIDE_DELAY_MS = 160;
 /** Largeur de la carte : sert au calcul de position, le CSS la fixe. */
 const CARD_WIDTH = 300;
 const EDGE = 12;
+/** Durée d'appui avant de passer en déplacement, au doigt. */
+const LONG_PRESS_MS = 350;
+/** Au-delà, le geste est un déplacement : le clic qui suit est avalé. */
+const DRAG_THRESHOLD_PX = 4;
+/** Pas de déplacement au clavier. */
+const KEY_STEP_PX = 16;
 
 export interface HoverTarget {
   /** Clé de comparaison : province ou entité survolée. */
@@ -91,6 +98,29 @@ export function PlaceHover({
     setShownState(next);
   }, []);
   const cardRef = useRef<HTMLDivElement | null>(null);
+  /** Déplacement choisi par l'utilisateur, remis à zéro à chaque nouvelle cible. */
+  /**
+   * Déplacement de la carte, rangé avec la clé de la cible qu'il concerne :
+   * une autre cible repart donc naturellement à zéro, sans effet ni état
+   * ajusté pendant le rendu.
+   */
+  const [dragOffset, setDragOffset] = useState<{ key: string | null; x: number; y: number }>({
+    key: null,
+    x: 0,
+    y: 0,
+  });
+  const dragRef = useRef<{
+    pointerId: number;
+    startX: number;
+    startY: number;
+    originX: number;
+    originY: number;
+    moved: boolean;
+  } | null>(null);
+  const longPressRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  /** Vrai juste après un glissement : le clic suivant ne doit rien déclencher. */
+  const swallowClickRef = useRef(false);
+  const [dragging, setDragging] = useState(false);
   const showTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const hideTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   /** Une fermeture explicite interdit toute réapparition jusqu'au prochain point. */
@@ -141,6 +171,86 @@ export function PlaceHover({
 
   useEffect(() => clearTimers, [clearTimers]);
 
+  const clearLongPress = useCallback(() => {
+    if (longPressRef.current) {
+      clearTimeout(longPressRef.current);
+      longPressRef.current = null;
+    }
+  }, []);
+
+  // Une cible épinglée par un tap a la priorité : elle s'affiche sans délai.
+  const view: Shown | null = pinnedTarget
+    ? { target: pinnedTarget, pinned: true, anchor: { x: pinnedTarget.x, y: pinnedTarget.y } }
+    : shown;
+  const viewKey = view?.target.key ?? null;
+  // Une autre cible n'hérite pas du déplacement de la précédente.
+  const offset = dragOffset.key === viewKey ? dragOffset : { x: 0, y: 0 };
+  const moveTo = useCallback((x: number, y: number) => {
+    setDragOffset({ key: viewKey, x, y });
+  }, [viewKey]);
+
+  /** Démarre un déplacement : le pointeur est capturé jusqu'au relâchement. */
+  const startDrag = useCallback((event: React.PointerEvent<HTMLDivElement>) => {
+    const node = cardRef.current;
+    if (!node) return;
+    dragRef.current = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startY: event.clientY,
+      originX: offset.x,
+      originY: offset.y,
+      moved: false,
+    };
+    setDragging(true);
+    try { node.setPointerCapture(event.pointerId); } catch { /* déjà relâché */ }
+  }, [offset.x, offset.y]);
+
+  const onCardPointerDown = useCallback((event: React.PointerEvent<HTMLDivElement>) => {
+    event.stopPropagation();
+    // Un bouton, un champ ou un lien garde son rôle : jamais de déplacement.
+    const interactive = (event.target as HTMLElement).closest('button, input, a, select, textarea');
+    if (interactive) return;
+    const onHandle = Boolean((event.target as HTMLElement).closest('[data-drag-handle]'));
+    if (event.pointerType === 'mouse' || onHandle) {
+      startDrag(event);
+      return;
+    }
+    // Au doigt : appui long, sinon c'est un simple contact.
+    clearLongPress();
+    const pending = event;
+    longPressRef.current = setTimeout(() => {
+      longPressRef.current = null;
+      startDrag(pending);
+    }, LONG_PRESS_MS);
+  }, [clearLongPress, startDrag]);
+
+  const onCardPointerMove = useCallback((event: React.PointerEvent<HTMLDivElement>) => {
+    const drag = dragRef.current;
+    if (drag?.pointerId !== event.pointerId) return;
+    const dx = event.clientX - drag.startX;
+    const dy = event.clientY - drag.startY;
+    if (!drag.moved && Math.hypot(dx, dy) < DRAG_THRESHOLD_PX) return;
+    drag.moved = true;
+    moveTo(drag.originX + dx, drag.originY + dy);
+  }, [moveTo]);
+
+  const endDrag = useCallback((event: React.PointerEvent<HTMLDivElement>) => {
+    clearLongPress();
+    const drag = dragRef.current;
+    if (!drag) return;
+    dragRef.current = null;
+    setDragging(false);
+    try { cardRef.current?.releasePointerCapture(event.pointerId); } catch { /* déjà relâché */ }
+    if (drag.moved) {
+      // Le clic qui suit un glissement ne doit pas activer un bouton.
+      swallowClickRef.current = true;
+      // Une carte que l'on a déplacée reste en place : sinon elle disparaît
+      // dès que le pointeur la quitte, et le geste semble n'avoir servi à rien.
+      const current = shownRef.current;
+      if (current && !current.pinned) setShown({ ...current, pinned: true });
+    }
+  }, [clearLongPress, setShown]);
+
   /** Fermeture : l'état passe à « rien » tout de suite, sans rémanence. */
   const handleClose = useCallback(() => {
     clearTimers();
@@ -172,10 +282,6 @@ export function PlaceHover({
     return () => document.removeEventListener('keydown', onKey, true);
   }, [handleClose, pinnedTarget]);
 
-  // Une cible épinglée par un tap a la priorité : elle s'affiche sans délai.
-  const view: Shown | null = pinnedTarget
-    ? { target: pinnedTarget, pinned: true, anchor: { x: pinnedTarget.x, y: pinnedTarget.y } }
-    : shown;
   const visible = view !== null;
 
   /**
@@ -241,24 +347,43 @@ export function PlaceHover({
   const viewportHeight = typeof window === 'undefined' ? 768 : window.innerHeight;
   const width = Math.min(size.width, viewportWidth - 2 * EDGE);
   const height = size.height;
-  const left = clamp(anchor.x + 16, EDGE, viewportWidth - width - EDGE);
-  const below = anchor.y + 16;
-  const above = anchor.y - height - 16;
-  const top = below + height > viewportHeight - EDGE && above >= EDGE
-    ? above
-    : clamp(below, EDGE, viewportHeight - height - EDGE);
+  const anchoredLeft = anchor.x + 16;
+  const anchoredBelow = anchor.y + 16;
+  const anchoredAbove = anchor.y - height - 16;
+  const anchoredTop = anchoredBelow + height > viewportHeight - EDGE && anchoredAbove >= EDGE
+    ? anchoredAbove
+    : anchoredBelow;
+  // Le déplacement de l'utilisateur s'ajoute à l'ancrage, puis on borne :
+  // la carte ne peut jamais sortir de la fenêtre.
+  const left = clamp(anchoredLeft + offset.x, EDGE, viewportWidth - width - EDGE);
+  const top = clamp(anchoredTop + offset.y, EDGE, viewportHeight - height - EDGE);
 
-  return (
+  const card = (
     <div
       ref={cardRef}
-      onPointerDown={stop}
-      onPointerUp={stop}
+      onPointerDown={onCardPointerDown}
+      onPointerMove={onCardPointerMove}
+      onPointerUp={endDrag}
+      onPointerCancel={endDrag}
       onMouseDown={stop}
       onTouchStart={stop}
       onWheel={stop}
+      onClickCapture={(event) => {
+        // Après un glissement, on avale le clic : sinon relâcher sur un bouton
+        // ouvrirait un article que l'utilisateur n'a pas visé.
+        if (swallowClickRef.current) {
+          swallowClickRef.current = false;
+          event.stopPropagation();
+          event.preventDefault();
+        }
+      }}
       onClick={stop}
       onDoubleClick={stop}
-      className={[styles['card'], view.pinned ? styles['pinned'] : ''].filter(Boolean).join(' ')}
+      className={[
+        styles['card'],
+        view.pinned ? styles['pinned'] : '',
+        dragging ? styles['dragging'] : '',
+      ].filter(Boolean).join(' ')}
       style={{ left, top }}
       role="group"
       aria-label={`Actions pour ${current.title}`}
@@ -266,7 +391,29 @@ export function PlaceHover({
       onPointerEnter={() => { setShown({ target: current, pinned: true, anchor }); }}
       onPointerLeave={() => { setShown({ target: current, pinned: false, anchor }); }}
     >
-      <header className={styles['head']}>
+      <header
+        className={styles['head']}
+        data-drag-handle=""
+        tabIndex={0}
+        role="button"
+        aria-label={`Déplacer la carte de ${current.title} — glisser, ou flèches avec Maj`}
+        title="Glisser pour déplacer — double-clic pour recentrer"
+        onKeyDown={(event) => {
+          const step = event.shiftKey ? KEY_STEP_PX * 4 : KEY_STEP_PX;
+          const deltas: Record<string, [number, number]> = {
+            ArrowLeft: [-step, 0],
+            ArrowRight: [step, 0],
+            ArrowUp: [0, -step],
+            ArrowDown: [0, step],
+          };
+          const delta = deltas[event.key];
+          if (!delta) return;
+          event.preventDefault();
+          moveTo(offset.x + delta[0], offset.y + delta[1]);
+        }}
+        onDoubleClick={() => { moveTo(0, 0); }}
+      >
+        <span className={styles['grip']} aria-hidden="true" />
         <span className={styles['title']}>{current.title}</span>
         {population && <span className={styles['population']}>{population}</span>}
         {onDismiss && (
@@ -327,4 +474,9 @@ export function PlaceHover({
       )}
     </div>
   );
+
+  // Portail : sans lui, la carte reste enfermée dans le contexte d'empilement
+  // de la carte MapLibre (z-index 1) et passe DERRIÈRE la frise dès qu'on la
+  // déplace dessus — le geste semblait alors annuler la carte.
+  return typeof document === 'undefined' ? card : createPortal(card, document.body);
 }

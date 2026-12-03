@@ -15,6 +15,11 @@
   color: var(--color-text, #f1ece1);
   font: 13px/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif;
   backdrop-filter: blur(6px);
+  /* Glisser la carte ne doit pas sélectionner son texte. */
+  user-select: none;
+  -webkit-user-select: none;
+  /* Ni halo bleu au tap sur mobile, ni glisser d'un fragment de texte. */
+  -webkit-tap-highlight-color: transparent;
   /* Tant que le pointeur n'est pas entré, la carte ne capte pas la souris. */
   /* Cliquable dès qu'elle est visible : sinon un clic rapide traversait la
      carte et atteignait la sphère, sélectionnant la zone derrière. */
@@ -26,11 +31,41 @@
 }
 
 .head {
+  position: relative;
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 8px;
-  padding: 0 2px;
+  padding: 6px 2px 2px;
+  cursor: grab;
+  border-radius: 8px;
+  touch-action: none;
+}
+
+.head:focus-visible {
+  outline: 2px solid rgba(127, 184, 255, 0.9);
+  outline-offset: 2px;
+}
+
+.dragging .head {
+  cursor: grabbing;
+}
+
+.dragging {
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.42);
+}
+
+/* Poignée de préhension : indique que la carte se déplace. */
+.grip {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 26px;
+  height: 3px;
+  border-radius: 2px;
+  background: currentColor;
+  opacity: 0.28;
+  transform: translateX(-50%);
 }
 
 .title {
@@ -194,4 +229,13 @@
   .ghost {
     display: none;
   }
+}
+
+/* Ceinture et bretelles : aucun texte de la carte ne se sélectionne, et un
+   glissement sur un bouton ne commence jamais une sélection. */
+.card,
+.card * {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
