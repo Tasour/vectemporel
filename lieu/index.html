@@ -128,22 +128,78 @@ svg text{fill:var(--ink)}
 .hyear{font:800 22px var(--mono);fill:var(--crit)}
 .hsmall{font:10.5px var(--mono);fill:var(--faint)}
 
+/* Barre d'actions mobile : masquée sur bureau. */
+#mbar{display:none}
+
 /* ====================== MOBILE ====================== */
 @media (max-width: 900px){
-  #top{padding:8px 10px;gap:8px}
-  .brand{gap:9px}
-  .brand p{font-size:11px}
-  h1{font-size:15px}
-  #bar{padding:6px 10px;gap:6px 10px}
-  #mini{display:none}
-  #side{position:fixed;right:0;top:0;bottom:0;z-index:30;width:min(92vw,340px);box-shadow:-12px 0 40px rgba(0,0,0,.5)}
-  #tip{max-width:78vw}
+  /* Le document défile : on peut enfin descendre jusqu'au bas de la frise. */
+  html,body{height:auto;min-height:100%}
+  body{overflow:auto;-webkit-text-size-adjust:100%;min-height:100dvh;
+    padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+
+  /* En-tête : une ligne, 44 px. Les détails passent derrière ⓘ. */
+  #top{padding:4px 8px;gap:6px;flex-wrap:nowrap;position:sticky;top:0;z-index:25}
+  .brand{gap:8px;min-width:0}
+  .logo{width:28px;height:28px;border-radius:8px;font-size:15px}
+  h1{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  h1 em{display:none}
+  .brand p{display:none}
+  .geo{display:none}
+  #top.open{padding-bottom:8px}
+  #top.open .brand p{display:block;font-size:11px;margin:3px 0 0}
+  #top.open .geo{display:flex;width:100%;margin-top:6px}
+  #moretop{margin-left:auto;flex:none;width:30px;height:30px;border-radius:8px;padding:0;font-size:14px}
+
+  /* La barre de contrôles devient une feuille qui monte du bas. */
+  #bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:40;
+    max-height:74vh;overflow:auto;
+    padding:10px 12px calc(74px + env(safe-area-inset-bottom));
+    gap:10px 12px;border-top:1px solid var(--grid);border-bottom:0;
+    border-radius:16px 16px 0 0;
+    box-shadow:0 -18px 40px rgba(0,0,0,.45);
+    transform:translateY(104%);transition:transform .22s ease;
+  }
+  #bar.open{transform:translateY(0)}
   #bar .grp{flex-wrap:wrap;max-width:100%}
   #bar input[type=text]{width:100%;min-width:0}
   #lanechips{flex-wrap:wrap;max-width:100%}
+  /* L'année sélectionnée n'a pas de sens dans cette vue : on la retire. */
+  #bar .grp.year{display:none}
+  #bar .sheetHead{display:flex;justify-content:space-between;width:100%;margin-bottom:2px}
+  #bar .sheetHead .lbl{font-size:11px}
+  #bar #sheetClose{width:32px;height:32px;padding:0;border-radius:8px}
+  #bar .hiddenBtn{display:none}
+
+  /* Barre d'actions permanente, au-dessus de la feuille. */
+  #mbar{
+    display:flex;position:fixed;left:0;right:0;bottom:0;z-index:41;
+    gap:6px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));
+    background:var(--bg2);border-top:1px solid var(--grid);
+  }
+  #mbar button{
+    flex:1;min-height:44px;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;gap:2px;font-size:10.5px;padding:4px 2px;border-radius:10px;
+  }
+  #mbar button span{font-size:16px;line-height:1}
+  #mbar button.on{background:var(--bg3);border-color:#3d9bff;color:var(--ink)}
+
+  /* La frise garde le reste de l'écran, sans bande vide. */
+  #wrap{flex:1 1 auto;display:flex;min-height:0}
+  #scroller{flex:1;min-height:58vh;overflow:auto;touch-action:pan-y;
+    scrollbar-width:thin;scrollbar-color:var(--grid) transparent}
+  #side{position:fixed;inset:0;z-index:45;width:100%;height:100%;overflow:auto;padding:10px 16px calc(80px + env(safe-area-inset-bottom));box-shadow:none}
+  #side .closeSide{display:inline-flex !important}
+  #mini{display:none}
+  #tip{max-width:78vw}
   .geo{gap:6px;padding:5px 9px}
   .geo b{font-size:12px}
+  #sidebtn{display:none}
 }
+.closeSide{display:none;align-items:center;gap:6px;margin:6px 0 2px;min-height:40px}
+/* L'intitulé de la feuille n'existe que sur mobile. */
+.sheetHead{display:none}
 </style>
 </head>
 <body>
@@ -156,6 +212,7 @@ svg text{fill:var(--ink)}
       <p class="mut" id="provline" style="margin:2px 0 0;font-size:11.5px;color:var(--faint)"></p>
     </div>
   </div>
+  <button id="moretop" title="Détails du lieu" aria-label="Détails du lieu" aria-expanded="false">ⓘ</button>
   <div class="geo">
     <span class="pin">⌖</span>
     <div><b>—</b><small>—</small></div>
@@ -164,6 +221,7 @@ svg text{fill:var(--ink)}
 </header>
 
 <div id="bar">
+  <div class="grp sheetHead"><span class="lbl">Réglages de la frise</span><button id="sheetClose" aria-label="Fermer les réglages">✕</button></div>
   <div class="grp"><span class="lbl">Vue</span>
     <div class="sw" data-k="view"><button data-v="branch" class="on">Branches</button><button data-v="gantt">Gantt</button></div></div>
   <div class="grp"><span class="lbl">Échelle</span>
@@ -173,9 +231,17 @@ svg text{fill:var(--ink)}
   <div class="grp"><label class="chk"><input type="checkbox" id="crit"> Chemin critique</label></div>
   <div class="grp"><span class="lbl">Zoom</span><input type="range" id="zoom" min="40" max="260" value="100"></div>
   <div class="grp" id="lanechips"></div>
-  <div class="grp"><input type="text" id="q" placeholder="Rechercher…  ( / )"><input type="text" id="yr" placeholder="Année" style="width:76px"><button id="go">Aller</button></div>
+  <div class="grp"><input type="text" id="q" placeholder="Rechercher…  ( / )"></div>
+  <div class="grp year"><input type="text" id="yr" placeholder="Année" style="width:76px"><button id="go">Aller</button></div>
   <div class="grp"><button id="play">▶ Rejouer l’histoire</button><button id="theme" title="Thème clair / sombre">◐</button><button id="sidebtn" title="Panneau latéral">◧ Panneau</button></div>
 </div>
+
+<nav id="mbar" aria-label="Actions de la frise">
+  <button id="mOpts" aria-expanded="false"><span>⚙</span>Options</button>
+  <button id="mSearch"><span>🔍</span>Chercher</button>
+  <button id="mPlay"><span>▶</span>Rejouer</button>
+  <button id="mSide"><span>◧</span>Panneau</button>
+</nav>
 
 <div id="wrap">
   <div id="scroller">
@@ -184,6 +250,7 @@ svg text{fill:var(--ink)}
   </div>
   <svg id="mini"></svg>
   <aside id="side" class="closed">
+    <button class="closeSide" id="sideClose" aria-label="Fermer le panneau">✕ Fermer</button>
     <h3>HEAD — <span id="headYear" role="status" aria-live="polite">−2000</span></h3>
     <div id="headBox"></div>
     <h3>Sélection</h3>
@@ -780,6 +847,9 @@ function viewCenterY(){const ch=scroller.clientHeight||600;return (scroller.scro
 function applyFit(){
   const cw=(scroller.clientWidth||G.W)-2;
   fit=Math.max(.6,Math.min(1.25,cw/G.W));
+  // L'échelle reste calée sur la largeur : agrandir pour remplir la hauteur
+  // ferait déborder les couloirs horizontalement, obligeant à faire défiler
+  // la frise dans les deux sens sur un téléphone.
   svg.attr("width",G.W*fit).attr("height",G.H*fit).attr("viewBox","0 0 "+G.W+" "+G.H);
   head.attr("width",G.W*fit).attr("height",HEAD_H*fit).attr("viewBox","0 0 "+G.W+" "+HEAD_H);
   drawMini();
@@ -872,6 +942,30 @@ $("#yr").addEventListener("keydown",e=>{if(e.key==="Enter")goYear();});
 $("#play").addEventListener("click",play);
 $("#theme").addEventListener("click",()=>document.body.classList.toggle("light"));
 $("#sidebtn").addEventListener("click",()=>{$("#side").classList.toggle("closed");applyFit();});
+
+/* ====================== MOBILE : feuille d'options ====================== */
+const sheet = $("#bar");
+const mOpts = $("#mOpts");
+const setSheet = (open) => {
+  sheet.classList.toggle("open", open);
+  mOpts.classList.toggle("on", open);
+  mOpts.setAttribute("aria-expanded", String(open));
+};
+mOpts.addEventListener("click", () => setSheet(!sheet.classList.contains("open")));
+$("#sheetClose").addEventListener("click", () => setSheet(false));
+$("#mSearch").addEventListener("click", () => { setSheet(true); $("#q").focus(); });
+$("#mPlay").addEventListener("click", () => { setSheet(false); play(); });
+$("#mSide").addEventListener("click", () => { $("#side").classList.remove("closed"); applyFit(); });
+$("#sideClose").addEventListener("click", () => { $("#side").classList.add("closed"); applyFit(); });
+$("#moretop").addEventListener("click", () => {
+  const open = $("#top").classList.toggle("open");
+  $("#moretop").setAttribute("aria-expanded", String(open));
+});
+/* Fermer la feuille dès qu'un réglage est touché : on veut voir l'effet. */
+sheet.addEventListener("click", (event) => {
+  if (!window.matchMedia("(max-width: 900px)").matches) return;
+  if (event.target.closest("button")) setSheet(false);
+});
 document.addEventListener("keydown",e=>{
   const tg=(e.target.tagName||"").toLowerCase();if(tg==="input")return;
   if(e.key==="/"){e.preventDefault();$("#q").focus();}
