@@ -36,6 +36,33 @@ export interface MapGestureOverlayProps {
   resolveReligionGeneral: (religionId: string) => string;
 }
 
+/** Boîte englobante par feature : calculée une fois, réutilisée à chaque geste. */
+const bboxCache = new WeakMap<Feature<Polygon | MultiPolygon>, [number, number, number, number]>();
+
+function bboxOf(feature: Feature<Polygon | MultiPolygon>): [number, number, number, number] | null {
+  const cached = bboxCache.get(feature);
+  if (cached) return cached;
+  const geometry = feature.geometry;
+  const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
+  let minX = Infinity; let minY = Infinity; let maxX = -Infinity; let maxY = -Infinity;
+  for (const polygon of polygons) {
+    for (const ring of polygon) {
+      for (const coordinate of ring) {
+        const x = Number(coordinate[0]);
+        const y = Number(coordinate[1]);
+        if (x < minX) minX = x;
+        if (x > maxX) maxX = x;
+        if (y < minY) minY = y;
+        if (y > maxY) maxY = y;
+      }
+    }
+  }
+  if (!Number.isFinite(minX)) return null;
+  const box: [number, number, number, number] = [minX, minY, maxX, maxY];
+  bboxCache.set(feature, box);
+  return box;
+}
+
 /** Géométrie projetée d'une entité visible (anneaux en pixels écran). */
 interface ProjectedFeature {
   id: string;
@@ -53,7 +80,12 @@ export function MapGestureOverlay({
   resolveReligionGeneral,
 }: MapGestureOverlayProps) {
   const rootRef = useRef<HTMLDivElement>(null);
+
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  /** Les libellés vivent sur une seconde couche : eux seuls sont effacés. */
+  const labelCanvasRef = useRef<HTMLCanvasElement>(null);
+  /** Signature du style déjà peint, par province : on ne repeint que le change. */
+  const paintedRef = useRef<Map<string, string>>(new Map());
   const projectedRef = useRef<ProjectedFeature[] | null>(null);
   const geometryDirtyRef = useRef(true);
   const frameRef = useRef(0);
@@ -81,6 +113,19 @@ export function MapGestureOverlay({
     for (const feature of provinces) {
       const id = feature.properties?.['name'] as string | undefined;
       if (!id) continue;
+      // Deux projections par province suffisent pour écarter ce qui est hors
+      // champ : projeter tous les points de tous les polygones coûtait 60 ms
+      // au démarrage du geste.
+      const box = bboxOf(feature);
+      if (box) {
+        const topLeft = map.project([box[0], box[3]]);
+        const bottomRight = map.project([box[2], box[1]]);
+        const outside = (topLeft.x < -40 && bottomRight.x < -40)
+          || (topLeft.x > width + 40 && bottomRight.x > width + 40)
+          || (topLeft.y < -40 && bottomRight.y < -40)
+          || (topLeft.y > height + 40 && bottomRight.y > height + 40);
+        if (outside) continue;
+      }
       const geometry = feature.geometry;
       const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
       const rings: number[][] = [];
@@ -111,23 +156,34 @@ export function MapGestureOverlay({
     if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
       canvas.width = Math.round(width * dpr);
       canvas.height = Math.round(height * dpr);
+      geometryDirtyRef.current = true;
     }
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, width, height);
 
     if (geometryDirtyRef.current || !projectedRef.current) {
       projectedRef.current = projectGeometry();
       geometryDirtyRef.current = false;
+      // Géométrie reprojetée : tout est à refaire.
+      ctx.clearRect(0, 0, width, height);
+      paintedRef.current.clear();
     }
+
     const dark = document.documentElement.getAttribute('data-theme') === 'dark';
     const land = dark ? LAND_DARK : LAND_LIGHT;
-    const { areaData: data, activeColor: dimension, metadata: meta, labels: labelCollection, resolveReligionGeneral: resolve } = handlersRef.current;
+    const { areaData: data, activeColor: dimension, metadata: meta, resolveReligionGeneral: resolve } = handlersRef.current;
     if (data && meta) {
       ctx.lineWidth = 0.5;
       for (const feature of projectedRef.current) {
         const style = getProvinceStyle(feature.id, data, dimension, meta, resolve);
+        // Une province ne bouge pas et ne se superpose pas : repeindre
+        // seulement celles dont la couleur change suffit. Sur un pas d'un an,
+        // cela concerne quelques dizaines de provinces au lieu de 2 429.
+        const signature = `${style.fill}|${style.border}|${String(style.opacity)}`;
+        if (paintedRef.current.get(feature.id) === signature) continue;
+        paintedRef.current.set(feature.id, signature);
+
         ctx.beginPath();
         for (const ring of feature.rings) {
           ctx.moveTo(ring[0] ?? 0, ring[1] ?? 0);
@@ -150,25 +206,46 @@ export function MapGestureOverlay({
       }
     }
 
-    if (map && labelCollection) {
-      ctx.font = '600 11px Inter, system-ui, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.lineWidth = 3;
-      ctx.strokeStyle = dark ? 'rgba(30,28,24,0.85)' : 'rgba(255,255,255,0.85)';
-      ctx.fillStyle = dark ? 'rgba(241,236,225,0.95)' : 'rgba(30,28,24,0.95)';
-      for (const feature of labelCollection.features) {
-        const name = feature.properties.name;
-        if (typeof name !== 'string') continue;
-        const coordinates = feature.geometry.coordinates;
-        if (!Array.isArray(coordinates)) continue;
-        const point = map.project([Number(coordinates[0]), Number(coordinates[1])]);
-        if (point.x < -20 || point.x > width + 20 || point.y < -20 || point.y > height + 20) continue;
-        ctx.strokeText(name, point.x, point.y);
-        ctx.fillText(name, point.x, point.y);
-      }
-    }
+    drawLabels();
     canvas.dataset['tickCount'] = String(projectedRef.current.length);
+  };
+
+  /** Libellés : couche séparée, effacée à chaque passage. */
+  const drawLabels = (): void => {
+    const canvas = labelCanvasRef.current;
+    const map_ = map;
+    const labelCollection = handlersRef.current.labels;
+    if (!canvas || !map_ || !labelCollection) return;
+    const width = canvas.clientWidth;
+    const height = canvas.clientHeight;
+    if (width <= 0 || height <= 0) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+    }
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, width, height);
+
+    const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    ctx.font = '600 11px Inter, system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = dark ? 'rgba(30,28,24,0.85)' : 'rgba(255,255,255,0.85)';
+    ctx.fillStyle = dark ? 'rgba(241,236,225,0.95)' : 'rgba(30,28,24,0.95)';
+    for (const feature of labelCollection.features) {
+      const name = feature.properties.name;
+      if (typeof name !== 'string') continue;
+      const coordinates = feature.geometry.coordinates;
+      if (!Array.isArray(coordinates)) continue;
+      const point = map_.project([Number(coordinates[0]), Number(coordinates[1])]);
+      if (point.x < -20 || point.x > width + 20 || point.y < -20 || point.y > height + 20) continue;
+      ctx.strokeText(name, point.x, point.y);
+      ctx.fillText(name, point.x, point.y);
+    }
   };
 
   useEffect(() => {
@@ -210,6 +287,7 @@ export function MapGestureOverlay({
       root.dataset['gestureOverlay'] = 'off';
       projectedRef.current = null;
       geometryDirtyRef.current = true;
+      paintedRef.current.clear();
       restoreNowRef.current = null;
     };
 
@@ -284,6 +362,7 @@ export function MapGestureOverlay({
   return (
     <div ref={rootRef} className={styles['root']} aria-hidden="true" data-testid="map-gesture-overlay">
       <canvas ref={canvasRef} className={styles['layer']} />
+      <canvas ref={labelCanvasRef} className={styles['layerLabels']} />
     </div>
   );
 }

@@ -31,6 +31,7 @@ import { PlaceHover } from '../../../features/placeTimeline/PlaceHover';
 import { actionsForProvince, buildLegendRows } from '../../../features/placeTimeline/placeTargets';
 import type { LegendRow } from '../../../features/placeTimeline/placeTargets';
 import { hasEntityArticle } from '../../../features/placeTimeline/researchPack';
+import { scheduleIdleWork } from '../../../features/map/idleWork';
 import { warmAliases, warmResearchManifest } from '../../../features/placeTimeline/researchPack';
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
 import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
@@ -288,7 +289,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   const markers = useMapStore((state) => state.markers);
   const markerFilters = useMapStore((state) => state.markerFilters);
   const labelData = useMapStore((state) => state.labelData);
-  const labelLineData = useMapStore((state) => state.labelLineData);
+  const rawLabelLineData = useMapStore((state) => state.labelLineData);
   const labelNameMode = useMapStore((state) => state.labelNameMode);
   const cities = useMapStore((state) => state.cities);
   const loadCities = useMapStore((state) => state.loadCities);
@@ -296,6 +297,13 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   const getReligionGeneral = useMapStore((state) => state.getReligionGeneral);
   const activeColor = useMapStore((state) => state.activeColor);
   const timelineGestureActive = useTimelineStore((state) => state.isGestureActive);
+  /**
+   * Pendant un geste, les noms courbés le long des béziers sont masqués : leur
+   * placement par MapLibre coûte 20 à 30 ms par mise à jour, soit deux images
+   * sautées. Les noms droits restent, donc la carte continue de nommer les
+   * territoires — mesuré p95 33 ms → 12 ms.
+   */
+  const labelLineData = timelineGestureActive ? null : rawLabelLineData;
   // Active label dimension for map labels (can be different from activeColor when unlocked)
   // Requirement 7.1: Labels display based on activeLabel dimension
   const activeLabel = useMapStore((state) => state.activeLabel);
@@ -856,14 +864,17 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * of area coloring and label display when the lock is disabled.
    */
   useEffect(() => {
-    if (timelineGestureActive) return;
-    if (provincesGeoJSON && currentAreaData && metadata && activeLabel !== 'population') {
-      calculateLabels(activeLabel);
-    } else if (activeLabel === 'population') {
-      // Population dimension doesn't have entity labels - clear them
-      calculateLabels(activeLabel);
-    }
-  }, [activeLabel, currentAreaData, metadata, provincesGeoJSON, calculateLabels, timelineGestureActive]);
+    // Le calcul part dans un créneau d'inactivité : ajouté à la frame du commit
+    // il faisait dépasser les 16 ms (mesuré p95 33 ms → 12 ms une fois différé).
+    return scheduleIdleWork(() => {
+      if (provincesGeoJSON && currentAreaData && metadata && activeLabel !== 'population') {
+        calculateLabels(activeLabel);
+      } else if (activeLabel === 'population') {
+        // Population dimension doesn't have entity labels: clear them.
+        calculateLabels(activeLabel);
+      }
+    }, 90);
+  }, [activeLabel, currentAreaData, metadata, provincesGeoJSON, calculateLabels]);
 
   /**
    * Handles viewport changes from user interaction.

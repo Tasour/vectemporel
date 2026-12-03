@@ -9,22 +9,17 @@
 
 import { create } from 'zustand';
 import {
-  area as turfArea,
   bbox as turfBbox,
-  bezierSpline as turfBezierSpline,
-  centroid as turfCentroid,
   featureCollection as turfFeatureCollection,
-  length as turfLength,
-  lineString as turfLineString,
   union as turfUnion,
   unkinkPolygon as turfUnkinkPolygon,
 } from '@turf/turf';
-import type { Feature, Polygon, MultiPolygon, FeatureCollection, Point, LineString } from 'geojson';
+import type { Feature, Polygon, MultiPolygon, FeatureCollection, Point } from 'geojson';
 import type GeoJSON from 'geojson';
 import { apiClient } from '../api/client';
 import { useTimelineStore } from './timelineStore';
-import { AREA_LABEL_CONFIG } from '../config/mapTheme';
-import { computeAdjacencyGraph, findConnectedComponents } from '../utils/geoLabelUtils';
+import { computeAdjacencyGraph } from '../utils/geoLabelUtils';
+import { LabelEngine } from '../features/map/labelEngine';
 import type { AdjacencyGraph } from '../utils/geoLabelUtils';
 import { AREAS, METADATA, MARKERS } from '../api/endpoints';
 import type { MapAreaData, Marker, MarkerFilterState, MarkerType } from '../api/types';
@@ -44,37 +39,10 @@ const prefetchingYears = new Set<number>();
  */
 let areaRequestSeq = 0;
 
-/** Géométrie statique des provinces : centroïde, surface et anneaux. */
-interface ProvinceGeometry {
-  centroid: [number, number];
-  area: number;
-  coords: number[][][];
-}
-const geometryCache = new WeakMap<Feature, ProvinceGeometry>();
-
-/** Libellés déjà calculés pour une année et une dimension de libellé. */
-interface LabelCacheEntry {
-  labelData: LabelFeatureCollection;
-  labelLineData: LabelLineFeatureCollection;
-}
-const labelCache = new WeakMap<
-  AreaData,
-  WeakMap<EntityMetadata, Map<AreaColorDimension, LabelCacheEntry>>
->();
-
-/** Cache incrémental : on ne recalcule que les entités dont les provinces changent. */
-interface EntityLabelCacheEntry {
-  signature: string;
-  point: LabelFeatureCollection['features'];
-  line: LabelLineFeatureCollection['features'];
-}
-interface EntityLabelCache {
-  dimension: AreaColorDimension;
-  metadata: EntityMetadata;
-  featureRef: unknown;
-  entities: Map<string, EntityLabelCacheEntry>;
-}
-let entityLabelCache: EntityLabelCache | null = null;
+/** Moteur d'étiquettes : reconstruit les seules entités dont le territoire bouge. */
+const labelEngine = new LabelEngine();
+/** Noms d'entités par métadonnées et par dimension, stables entre les appels. */
+const labelNamesCache = new WeakMap<object, Map<string, Record<string, { name?: string }>>>();
 
 /** Les annulations de requêtes ne sont pas des erreurs utilisateur. */
 function isRequestCanceled(error: unknown): boolean {
@@ -1053,36 +1021,14 @@ export function clampZoom(zoom: number, minZoom = 0, maxZoom = 22): number {
  * Font size calculation constants for label sizing.
  * Requirement 7.6: THE MapView SHALL use appropriate font sizing based on the entity's territory size
  */
-export const LABEL_FONT_SIZE_MIN = 8;
-export const LABEL_FONT_SIZE_MAX = 28;
-export const LABEL_AREA_MIN = 1e9;  // 1,000 km² in square meters
-export const LABEL_AREA_MAX = 1e12; // 1,000,000 km² in square meters
+export {
+  LABEL_FONT_SIZE_MIN,
+  LABEL_FONT_SIZE_MAX,
+  LABEL_AREA_MIN,
+  LABEL_AREA_MAX,
+  calculateFontSize,
+} from '../features/map/labelFont';
 
-/**
- * Calculates font size for entity labels based on territory area.
- * Requirement 7.6: THE MapView SHALL use appropriate font sizing based on the entity's territory size
- *
- * Uses logarithmic scaling to map area to font size:
- * - Small territories (< 1,000 km²): 8px
- * - Large territories (> 1,000,000 km²): 24px
- *
- * @param area - Territory area in square meters
- * @returns Font size in pixels
- */
-export function calculateFontSize(area: number): number {
-  // Clamp area to valid range
-  const clampedArea = Math.max(LABEL_AREA_MIN, Math.min(LABEL_AREA_MAX, area));
-  
-  // Use logarithmic scaling for better distribution
-  const normalized = Math.log10(clampedArea);
-  const minLog = Math.log10(LABEL_AREA_MIN);
-  const maxLog = Math.log10(LABEL_AREA_MAX);
-  
-  // Linear interpolation in log space
-  const ratio = (normalized - minLog) / (maxLog - minLog);
-  
-  return LABEL_FONT_SIZE_MIN + (LABEL_FONT_SIZE_MAX - LABEL_FONT_SIZE_MIN) * ratio;
-}
 
 /**
  * Zustand map store
@@ -2405,265 +2351,35 @@ export const useMapStore = create<MapStore>((set, get) => ({
       return;
     }
 
-    const areaData = state.currentAreaData;
-    const metadata = state.metadata;
-    const cached = labelCache.get(areaData)?.get(metadata)?.get(dimension);
-    if (cached) {
-      set({ labelData: cached.labelData, labelLineData: cached.labelLineData });
-      return;
-    }
-
     performance.mark('atlas-labels-start');
-    const dimensionIndex = DIMENSION_INDEX[dimension];
-    const features = state.provincesGeoJSON.features;
-
-    // Build province index → feature index mapping, grouped by entity
-    interface ProvinceInfo {
-      featureIndex: number;
-      provinceId: string;
-      centroid: [number, number];
-      area: number;
-      coords: number[][][];
-    }
-    const entityProvinces = new Map<string, ProvinceInfo[]>();
-
-    for (let fi = 0; fi < features.length; fi++) {
-      const feature = features[fi];
-      if (!feature) continue;
-      const provinceId = (feature.properties?.['id'] as string | undefined) ??
-                         (feature.properties?.['name'] as string | undefined);
-      if (!provinceId) continue;
-
-      const data = state.currentAreaData[provinceId];
-      if (!data || !Array.isArray(data)) continue;
-
-      let entityValue = data[dimensionIndex] as string | undefined;
-      if (!entityValue) continue;
-
-      if (dimension === 'religionGeneral') {
-        entityValue = get().getReligionGeneral(entityValue);
+    const metadataKey = dimension === 'religionGeneral' ? 'religionGeneral' : dimension;
+    const source = state.metadata[metadataKey];
+    // Le moteur compare les identités : on garde le même objet tant que les
+    // métadonnées ne changent pas, sinon tout serait reconstruit à chaque appel.
+    let names = labelNamesCache.get(state.metadata)?.get(dimension);
+    if (!names) {
+      names = {};
+      for (const [id, entry] of Object.entries(source)) names[id] = { name: entry.name };
+      let byDimension = labelNamesCache.get(state.metadata);
+      if (!byDimension) {
+        byDimension = new Map();
+        labelNamesCache.set(state.metadata, byDimension);
       }
-
-      try {
-        let geometry = geometryCache.get(feature);
-        if (!geometry) {
-          const centroid = turfCentroid(feature);
-          const geom = feature.geometry;
-          let coords: number[][][] = [];
-          if (geom.type === 'Polygon') {
-            coords = geom.coordinates;
-          } else {
-            for (const poly of geom.coordinates) {
-              coords.push(...(poly as number[][][]));
-            }
-          }
-          geometry = {
-            centroid: centroid.geometry.coordinates as [number, number],
-            area: turfArea(feature),
-            coords,
-          };
-          geometryCache.set(feature, geometry);
-        }
-
-        const info: ProvinceInfo = {
-          featureIndex: fi,
-          provinceId,
-          centroid: geometry.centroid,
-          area: geometry.area,
-          coords: geometry.coords,
-        };
-
-        const existing = entityProvinces.get(entityValue);
-        if (existing) {
-          existing.push(info);
-        } else {
-          entityProvinces.set(entityValue, [info]);
-        }
-      } catch {
-        continue;
-      }
+      byDimension.set(dimension, names);
     }
 
-    if (
-      entityLabelCache?.dimension !== dimension ||
-      entityLabelCache.metadata !== metadata ||
-      entityLabelCache.featureRef !== features[0]
-    ) {
-      entityLabelCache = {
-        dimension,
-        metadata,
-        featureRef: features[0],
-        entities: new Map(),
-      };
-    }
+    const output = labelEngine.update({
+      areaData: state.currentAreaData,
+      dimensionIndex: DIMENSION_INDEX[dimension],
+      dimension,
+      metadataNames: names,
+      resolveParent: (value) => get().getReligionGeneral(value),
+      provinces: state.provincesGeoJSON.features,
+      adjacency: state.adjacencyGraph,
+    });
 
-    const labelFeatures: Feature<Point, LabelFeatureProperties>[] = [];
-    const labelLineFeatures: Feature<LineString, LabelLineFeatureProperties>[] = [];
-
-    const adjacency = state.adjacencyGraph;
-
-    for (const [entityId, provinces] of entityProvinces) {
-      const signature = provinces.map((province) => province.provinceId).sort().join('|');
-      const cachedEntity = entityLabelCache.entities.get(entityId);
-      if (cachedEntity?.signature === signature) {
-        labelFeatures.push(...cachedEntity.point);
-        labelLineFeatures.push(...cachedEntity.line);
-        continue;
-      }
-      const entityPoint: Feature<Point, LabelFeatureProperties>[] = [];
-      const entityLine: Feature<LineString, LabelLineFeatureProperties>[] = [];
-      try {
-        const metadataKey = dimension === 'religionGeneral' ? 'religionGeneral' : dimension;
-        const dimensionMetadata = state.metadata[metadataKey];
-        // Sans nom dans les métadonnées, on n'affiche pas l'identifiant brut
-        // (« CLY », « DMC ») : un code sur la carte n'apprend rien.
-        const entityName = dimensionMetadata[entityId]?.name ?? '';
-        if (!entityName.trim()) continue;
-        // Libellés de remplissage du jeu de données (« na », « XXX », « bar ») :
-        // les afficher en grand sur la carte n'apporte rien.
-        if (/^(na|n\.?a\.?|xxx|bar|-+|\?+)$/i.test(entityName.trim())) continue;
-
-        // Split into connected components using adjacency graph
-        let clusters: ProvinceInfo[][];
-        if (adjacency) {
-          const featureIndices = provinces.map((p) => p.featureIndex);
-          const components = findConnectedComponents(featureIndices, adjacency);
-          const indexToProvince = new Map(provinces.map((p) => [p.featureIndex, p]));
-          clusters = components.map((comp) =>
-            comp.map((idx) => indexToProvince.get(idx)).filter(
-              (p): p is ProvinceInfo => p !== undefined
-            )
-          );
-        } else {
-          clusters = [provinces];
-        }
-
-        // Filter out tiny clusters (< 5% of entity's total area)
-        const entityTotalArea = provinces.reduce((sum, p) => sum + p.area, 0);
-        const MIN_CLUSTER_FRACTION = 0.05;
-        clusters = clusters.filter((cluster) => {
-          const clusterArea = cluster.reduce((sum, p) => sum + p.area, 0);
-          return clusterArea >= entityTotalArea * MIN_CLUSTER_FRACTION;
-        });
-
-        // Generate a label for each connected cluster
-        for (const cluster of clusters) {
-          let totalArea = 0;
-          let weightedLng = 0;
-          let weightedLat = 0;
-
-          for (const province of cluster) {
-            totalArea += province.area;
-            weightedLng += province.centroid[0] * province.area;
-            weightedLat += province.centroid[1] * province.area;
-          }
-
-          if (totalArea === 0) continue;
-
-          const centroidLng = weightedLng / totalArea;
-          const centroidLat = weightedLat / totalArea;
-          const fontSize = calculateFontSize(totalArea);
-
-          // Point feature (fallback)
-          entityPoint.push({
-            type: 'Feature',
-            geometry: {
-              type: 'Point',
-              coordinates: [centroidLng, centroidLat],
-            },
-            properties: {
-              name: entityName,
-              fontSize,
-              entityId,
-              dimension,
-            },
-          });
-
-          // LineString feature (bezier curve — old Chronas style)
-          // Compute extrema from the cluster's provinces
-          let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
-          let minXPt: [number, number] = [0, 0];
-          let maxXPt: [number, number] = [0, 0];
-          let minYPt: [number, number] = [0, 0];
-          let maxYPt: [number, number] = [0, 0];
-
-          for (const province of cluster) {
-            for (const ring of province.coords) {
-              for (const coord of ring) {
-                const cx = coord[0] ?? 0;
-                const cy = coord[1] ?? 0;
-                if (cx < minX) { minX = cx; minXPt = [cx, cy]; }
-                if (cx > maxX) { maxX = cx; maxXPt = [cx, cy]; }
-                if (cy < minY) { minY = cy; minYPt = [cx, cy]; }
-                if (cy > maxY) { maxY = cy; maxYPt = [cx, cy]; }
-              }
-            }
-          }
-
-          // Label path: horizontal if wider, vertical if taller
-          const xSpan = maxX - minX;
-          const ySpan = maxY - minY;
-          let lineCoords: [number, number][];
-          if (xSpan > ySpan) {
-            lineCoords = [minXPt, [centroidLng, centroidLat], maxXPt];
-          } else {
-            if (minYPt[0] - maxYPt[0] < 1) {
-              lineCoords = [minYPt, [centroidLng, centroidLat], maxYPt];
-            } else {
-              lineCoords = [maxYPt, [centroidLng, centroidLat], minYPt];
-            }
-          }
-
-          try {
-            const bareLine = turfLineString(lineCoords);
-            const bezierLine = turfBezierSpline(bareLine, AREA_LABEL_CONFIG.bezierOptions);
-            const lineDistance = turfLength(bareLine, { units: 'kilometers' });
-            const d = lineDistance / Math.pow(entityName.length, 0.2);
-
-            entityLine.push({
-              type: 'Feature',
-              geometry: bezierLine.geometry,
-              properties: {
-                n: entityName,
-                d,
-                entityId,
-              },
-            });
-          } catch {
-            // bezier failed — point feature is still available
-          }
-        }
-      } catch (error) {
-        console.warn(`calculateLabels: Failed to process entity ${entityId}`, error);
-      }
-      entityLabelCache.entities.set(entityId, { signature, point: entityPoint, line: entityLine });
-      labelFeatures.push(...entityPoint);
-      labelLineFeatures.push(...entityLine);
-    }
-
-    const entry: LabelCacheEntry = {
-      labelData: {
-        type: 'FeatureCollection',
-        features: labelFeatures,
-      },
-      labelLineData: {
-        type: 'FeatureCollection',
-        features: labelLineFeatures,
-      },
-    };
-    let byMetadata = labelCache.get(areaData);
-    if (!byMetadata) {
-      byMetadata = new WeakMap();
-      labelCache.set(areaData, byMetadata);
-    }
-    let byDimension = byMetadata.get(metadata);
-    if (!byDimension) {
-      byDimension = new Map();
-      byMetadata.set(metadata, byDimension);
-    }
-    byDimension.set(dimension, entry);
     performance.measure('atlas-labels', 'atlas-labels-start');
-    set(entry);
+    set({ labelData: output.labelData, labelLineData: output.labelLineData });
   },
 
   /**

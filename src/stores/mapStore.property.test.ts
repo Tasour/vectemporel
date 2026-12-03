@@ -2821,7 +2821,14 @@ describe('Property 12: Label Positioning by Dimension', () => {
    * Arbitrary for generating metadata entry.
    */
   const metadataEntryArb = fc.record({
-    name: fc.string({ minLength: 1, maxLength: 30 }),
+    // Un nom uniquement composé d'espaces n'est pas affiché sur la carte (règle
+    // des libellés vides) : on génère donc des noms réellement lisibles.
+    name: fc.string({ minLength: 1, maxLength: 30 }).map((value) => {
+      // Les libellés vides ou de remplissage (« na », « xxx », « - ») ne
+      // s'affichent pas : on génère des noms réellement lisibles.
+      const junk = /^(na|n\.?a\.?|xxx|bar|-+|\?+)$/i;
+      return value.trim().length > 0 && !junk.test(value.trim()) ? value : `entité${String(value.length)}`;
+    }),
     color: fc.constantFrom('rgba(255,0,0,0.5)', 'rgba(0,255,0,0.5)', 'rgba(0,0,255,0.5)'),
   });
 

@@ -11,6 +11,7 @@ import type React from 'react';
 import { useEffect, useRef, useCallback } from 'react';
 import styles from './YearNotification.module.css';
 import { formatYearWithEra } from './YearNotification.utils';
+import { subscribeTimelineFrame } from '../../../features/timeline/timelineSignal';
 
 /**
  * Auto-hide delay in milliseconds
@@ -86,6 +87,26 @@ export const YearNotification: React.FC<YearNotificationProps> = ({
   // Format year for display
   const { value: yearValue, era } = formatYearWithEra(year);
 
+  /**
+   * Pendant un geste, l'année du store ne bouge pas (elle n'est écrite qu'à
+   * l'atterrissage) : le badge affichait donc une année périmée, en désaccord
+   * avec le cran de la frise. On le met à jour à la même cadence que le cran,
+   * sans passer par React.
+   */
+  const valueRef = useRef<HTMLSpanElement>(null);
+  const eraRef = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    let last = Number.NaN;
+    return subscribeTimelineFrame((frame) => {
+      const live = Math.round(frame.center);
+      if (live === last) return;
+      last = live;
+      const formatted = formatYearWithEra(live);
+      if (valueRef.current) valueRef.current.textContent = formatted.value;
+      if (eraRef.current) eraRef.current.textContent = `(${formatted.era})`;
+    });
+  }, []);
+
   // Build container class names
   const containerClasses = [
     styles['yearNotification'],
@@ -103,10 +124,10 @@ export const YearNotification: React.FC<YearNotificationProps> = ({
       aria-live="polite"
       aria-hidden={!isVisible}
     >
-      <span className={styles['yearValue']} data-testid="year-value">
+      <span ref={valueRef} className={styles['yearValue']} data-testid="year-value">
         {yearValue}
       </span>
-      <span className={styles['yearEra']} data-testid="year-era">
+      <span ref={eraRef} className={styles['yearEra']} data-testid="year-era">
         ({era})
       </span>
     </div>
