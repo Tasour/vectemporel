@@ -29,6 +29,7 @@ import { publishTimelineFrame } from '../../../features/timeline/timelineSignal'
 import { YearDialog } from '../YearDialog/YearDialog';
 import TimelineOverlay, { type TimelineOverlayHandle } from '../TimelineOverlay/TimelineOverlay';
 import { AutoplayMenu } from '../AutoplayMenu/AutoplayMenu';
+import { ChangeTicks } from './ChangeTicks';
 import { EpicSearchAutocomplete } from '../EpicSearchAutocomplete/EpicSearchAutocomplete';
 import { VisTimelineWrapper, type TimelineItem, type TimelineGroup, type TimelineFrame, type TimelineOptions, type VisTimelineRef, type TimelineClickEvent } from '../VisTimelineWrapper/VisTimelineWrapper';
 import styles from './Timeline.module.css';
@@ -557,6 +558,9 @@ export const Timeline: React.FC<TimelineProps> = ({
           }}
           className={styles['visTimeline'] ?? ''}
         />
+
+        {/* Années où la carte change : la frise montre où le décor bouge. */}
+        <ChangeTicks />
 
         {/* Le trait est une règle fixe : le temps défile derrière lui. */}
         <div className={styles['centerLine']} data-testid="timeline-center-line" aria-hidden="true" />

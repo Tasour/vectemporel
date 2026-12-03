@@ -28,24 +28,36 @@ function base(): string {
   return typeof document !== 'undefined' ? document.baseURI : 'http://localhost/';
 }
 
-async function decompress(buffer: ArrayBuffer): Promise<string> {
-  if (typeof DecompressionStream === 'undefined') return new TextDecoder().decode(buffer);
+/**
+ * Lit la réponse, gzippée ou non : le service worker peut déjà l'avoir
+ * décompressée selon le candidat qui a répondu.
+ */
+async function readJson(response: Response): Promise<YearIndex> {
+  const buffer = await response.arrayBuffer();
+  const text = new TextDecoder().decode(buffer);
+  if (text.trimStart().startsWith('{')) return JSON.parse(text) as YearIndex;
+  if (typeof DecompressionStream === 'undefined') return JSON.parse(text) as YearIndex;
   const stream = new Blob([buffer]).stream().pipeThrough(new DecompressionStream('gzip'));
-  return new Response(stream).text();
+  return JSON.parse(await new Response(stream).text()) as YearIndex;
 }
 
 /** Charge l'index une seule fois ; les échecs laissent le comportement d'avant. */
 export function loadYearIndex(): Promise<void> {
+  if (index) return Promise.resolve();
   loading ??= (async () => {
     try {
       const response = await fetch(new URL('api/v1/areas/index.json.gz', base()).toString());
-      if (!response.ok) return;
-      const text = await decompress(await response.arrayBuffer());
-      const parsed = JSON.parse(text) as YearIndex;
+      if (!response.ok) throw new Error(`HTTP ${String(response.status)}`);
+      const parsed = await readJson(response);
       // Un index vide ne remplace pas le comportement par défaut.
-      if (Object.keys(parsed.dimensions).length > 0) index = parsed;
+      if (Object.keys(parsed.dimensions).length > 0) {
+        index = parsed;
+      }
     } catch {
-      // Index indisponible : on chargera chaque année, comme avant.
+      // Échec transitoire (service worker en cours d'installation, réseau) :
+      // on autorise une nouvelle tentative au prochain appel.
+      // Échec transitoire : une nouvelle tentative reste possible.
+      loading = null;
     }
   })();
   return loading;
@@ -84,6 +96,18 @@ export function hasVisualChange(from: number, to: number, dimension: YearDimensi
   const b = rangeAt(to, dimension);
   if (!a || !b) return true;
   return a[0] !== b[0];
+}
+
+/** Années de début d'intervalle comprises dans [from, to] : là où ça bouge. */
+export function changeYears(dimension: YearDimension, from: number, to: number): number[] {
+  const list = index?.dimensions[dimension];
+  if (!list || list.length === 0) return [];
+  const out: number[] = [];
+  for (const range of list) {
+    if (range[0] > to) break;
+    if (range[0] >= from) out.push(range[0]);
+  }
+  return out;
 }
 
 /** Première année de l'intervalle courant : son contenu est identique. */
