@@ -1318,7 +1318,7 @@ describe('Property 19: Entity Outline Viewport Fit', () => {
     );
   });
 
-  it('should constrain zoom to minimum 4.5 for any entity outline', () => {
+  it('should keep the framing zoom inside the readable range', () => {
     fc.assert(
       fc.property(polygonBboxArb, zoomArb, paddingArb, ({ coordinates }, initialZoom, padding) => {
         // Reset state
@@ -1340,16 +1340,18 @@ describe('Property 19: Entity Outline Viewport Fit', () => {
 
         const state = useMapStore.getState();
 
-        // Property: zoom should be at least 4.5 (MIN_ENTITY_ZOOM)
+        // Le cadrage doit montrer toute l'entité : jamais plus près qu'une vue
+        // continentale, jamais plus loin qu'un plan de détail.
         if (state.flyToTarget?.zoom !== undefined) {
-          expect(state.flyToTarget.zoom).toBeGreaterThanOrEqual(4.5);
+          expect(state.flyToTarget.zoom).toBeGreaterThanOrEqual(1.4);
+          expect(state.flyToTarget.zoom).toBeLessThanOrEqual(6);
         }
       }),
       { numRuns: 100 }
     );
   });
 
-  it('should constrain zoom to at most (current zoom - 1) for any entity outline', () => {
+  it('should never frame a large entity closer than a continent view', () => {
     fc.assert(
       fc.property(
         polygonBboxArb,
@@ -1374,9 +1376,10 @@ describe('Property 19: Entity Outline Viewport Fit', () => {
 
           const state = useMapStore.getState();
 
-          // Property: zoom should be at most (initialZoom - 1) or 4.5, whichever is greater
+          // Une entité large ne peut pas être cadrée en gros plan : la borne
+          // haute du cadrage vaut 6, quel que soit le zoom courant.
           if (state.flyToTarget?.zoom !== undefined) {
-            const maxAllowedZoom = Math.max(4.5, initialZoom - 1);
+            const maxAllowedZoom = 6;
             expect(state.flyToTarget.zoom).toBeLessThanOrEqual(maxAllowedZoom);
           }
         }

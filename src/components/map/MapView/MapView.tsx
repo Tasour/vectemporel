@@ -259,6 +259,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   // Entity outline calculation
   // Requirement 8.1: Calculate entity outline for display
   const calculateEntityOutline = useMapStore((state) => state.calculateEntityOutline);
+  const fitToEntityOutline = useMapStore((state) => state.fitToEntityOutline);
   // Note: fitToEntityOutline is available in mapStore but not used here.
   // Production behavior: clicking a province does NOT zoom to entity bounds.
   // Hovered province state for tooltip display
@@ -1320,9 +1321,10 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
           // Calculate entity outline for the current dimension (for display only, no zoom)
           if (entityValue && activeColor !== 'population') {
             calculateEntityOutline(entityValue, activeColor);
-            // Note: We intentionally do NOT call fitToEntityOutline here.
-            // Production behavior: clicking a province does not zoom to entity bounds.
-            // The entity outline is displayed but the viewport stays where the user clicked.
+            // Zoom automatique sur l'entité qui gouverne la zone touchée :
+            // sans lui, cliquer une province ne montrait qu'un contour hors
+            // écran quand l'entité est vaste.
+            requestAnimationFrame(() => { fitToEntityOutline(60); });
           }
         }
         
@@ -1355,7 +1357,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         });
       }
     }
-  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, calculateEntityOutline, metadata, tapTarget]);
+  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, calculateEntityOutline, fitToEntityOutline, metadata, tapTarget]);
 
   /**
    * Generate GeoJSON for the area-hover source based on hovered feature.
@@ -2052,6 +2054,10 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         onOpenTimeline={(target) => { void openProvinceReader(target.province, 'frise'); }}
         onOpenEntity={(_target, row) => {
           if (!row.entityId || row.dimension === 'population') return;
+          // La carte suit le choix : l'entité choisie est cadrée avant d'ouvrir
+          // son article, sinon on lit un article sans voir de quoi il parle.
+          calculateEntityOutline(row.entityId, row.dimension);
+          requestAnimationFrame(() => { fitToEntityOutline(60); });
           void openEntityReader({
             dimension: row.dimension,
             name: row.name,

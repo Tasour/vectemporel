@@ -1825,10 +1825,15 @@ export const useMapStore = create<MapStore>((set, get) => ({
       const paddingFactor = 1 - (padding / 500);
       calculatedZoom = calculatedZoom * paddingFactor;
 
-      // Requirement 8.6: Constrain zoom between 4.5 and (current zoom - 1)
-      const currentZoom = state.viewport.zoom;
-      const maxZoom = Math.max(MIN_ENTITY_ZOOM, currentZoom - 1);
-      const constrainedZoom = Math.max(MIN_ENTITY_ZOOM, Math.min(maxZoom, calculatedZoom));
+      // Cadrage : on veut voir toute l'entité, pas seulement son centre.
+      // Un plancher à 4.5 recadrait un empire de 3 000 km en gros plan ; on
+      // borne donc entre une vue continentale et un zoom de détail.
+      const ENTITY_MIN_ZOOM = 1.4;
+      const ENTITY_MAX_ZOOM = 6;
+      const constrainedZoom = Math.max(
+        ENTITY_MIN_ZOOM,
+        Math.min(ENTITY_MAX_ZOOM, calculatedZoom),
+      );
 
       // Use flyTo to animate to the new viewport
       get().flyTo({
