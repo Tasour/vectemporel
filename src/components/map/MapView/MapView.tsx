@@ -197,6 +197,29 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * (souverain, culture, religion), pas à la province qu'elle surplombe.
    */
   /**
+   * Carte d'une étiquette, réutilisable au clic tactile : sur mobile, un tap
+   * n'ouvre pas l'article directement, il montre d'abord les actions.
+   */
+  const labelCard = useCallback((dimension: string, id: string, name: string, province: string | null, x: number, y: number) => ({
+    key: `label:${dimension}:${id}`,
+    province: province ?? '',
+    title: name,
+    kind: 'entity' as const,
+    entity: { dimension, id, name },
+    rows: [{
+      dimension: dimension as LegendRow['dimension'],
+      label: dimension === 'ruler' ? 'Souverain'
+        : dimension === 'culture' ? 'Culture'
+          : dimension === 'religionGeneral' ? 'Foi' : 'Religion',
+      name,
+      entityId: id,
+    }],
+    actions: { article: hasEntityArticle(dimension, id, name), timeline: Boolean(province) },
+    x,
+    y,
+  }), []);
+
+  /**
    * Province représentative d'une entité : la première qui lui appartient.
    * Sert d'onglet « Frise » quand on ouvre une étiquette, sans dépendre d'une
    * requête spatiale au pixel près.
@@ -1163,6 +1186,8 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
           setHoveredMarker(null);
           setHoveredProvince(null);
           setHoverInfo(null);
+          const labelKey = `${dimension}:${entityId}`;
+          setDismissedFor((previous) => (previous !== null && !previous.includes(labelKey) && !previous.includes(entityId) ? null : previous));
           setLabelTarget({
             dimension,
             id: entityId,
@@ -1212,11 +1237,15 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       // Update hoveredProvinceId in mapStore for tooltip display
       // Requirement 1.1, 1.7: Province hover triggers tooltip
       setHoveredProvince(provinceId ?? null);
+      // Changer de zone lève la fermeture précédente : revenir sur un point
+      // qu'on a fermé doit rouvrir sa carte.
+      setDismissedFor((previous) => (previous !== null && previous !== provinceId ? null : previous));
     } else {
       // No features under cursor, clear hover state
       setHoverInfo(null);
       setHoveredProvince(null);
       setHoveredMarker(null);
+      setDismissedFor(null);
     }
   }, [setHoveredProvince, setHoveredMarker, provinceOfEntity]);
 
@@ -1263,6 +1292,20 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       const labelDimension = labelProps['dimension'] as string | undefined;
       if (labelName && labelId && labelDimension) {
         const provinceUnder = provinceOfEntity(labelId, labelDimension);
+        // Au doigt, on montre d'abord la carte : ouvrir l'article d'un tap
+        // serait irréversible et surprenant sur une grande étiquette.
+        const pointerType = (event.originalEvent as PointerEvent & { pointerType?: string }).pointerType;
+        if (pointerType === 'touch') {
+          setTapTarget(labelCard(
+            labelDimension,
+            labelId,
+            labelName,
+            provinceUnder,
+            event.originalEvent.clientX,
+            event.originalEvent.clientY,
+          ));
+          return;
+        }
         void openEntityReader({
           dimension: labelDimension as Exclude<AreaColorDimension, 'population'>,
           name: labelName,
@@ -1445,7 +1488,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         });
       }
     }
-  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, calculateEntityOutline, fitToEntityOutline, metadata, tapTarget, provinceOfEntity]);
+  }, [selectProvince, markers, currentAreaData, openRightDrawer, activeColor, calculateEntityOutline, fitToEntityOutline, metadata, tapTarget, provinceOfEntity, labelCard]);
 
   /**
    * Generate GeoJSON for the area-hover source based on hovered feature.
