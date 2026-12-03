@@ -1,4 +1,12 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+
+// L'index d'années est simulé : la carte ne change pas entre 1000 et 1005.
+vi.mock('../map/yearIndex', () => ({
+  loadYearIndex: () => Promise.resolve(),
+  isYearIndexReady: () => true,
+  hasVisualChange: (from: number, to: number) => Math.abs(to - from) > 5,
+  segmentStart: (year: number) => year,
+}));
 import { useMapStore } from '../../stores/mapStore';
 import { useTimelineStore } from '../../stores/timelineStore';
 import { publishTimelineFrame, resetTimelineFrame } from './timelineSignal';
@@ -27,9 +35,24 @@ describe('yearDriver — une seule autorité de chargement', () => {
   });
 
   it('charge l’année initiale dès le démarrage', () => {
+    vi.useFakeTimers();
     stop = startYearDriver();
     expect(loadAreaData).toHaveBeenCalledWith(1000);
+    // Les marqueurs partent après un court silence : ils ne retardent jamais la frise.
+    expect(loadMarkers).not.toHaveBeenCalled();
+    vi.advanceTimersByTime(300);
     expect(loadMarkers).toHaveBeenCalledWith(1000);
+    vi.useRealTimers();
+  });
+
+  it('n’affiche pas de fenêtre de chargement pour un an sans changement', () => {
+    stop = startYearDriver();
+    const before = appliedYears().length;
+    useTimelineStore.setState({ selectedYear: 1003, isGestureActive: false });
+    // 1000 → 1003 : l'index dit que rien ne change, aucune requête n'est faite.
+    expect(appliedYears().length).toBe(before);
+    useTimelineStore.setState({ selectedYear: 1010, isGestureActive: false });
+    expect(appliedYears().length).toBe(before + 1);
   });
 
   it('vise devant le doigt pendant le geste', () => {
@@ -65,10 +88,13 @@ describe('yearDriver — une seule autorité de chargement', () => {
   });
 
   it('applique l’année exacte au changement de store hors geste', () => {
+    vi.useFakeTimers();
     stop = startYearDriver();
     useTimelineStore.setState({ isGestureActive: false, selectedYear: 1500 });
     expect(loadAreaData).toHaveBeenCalledWith(1500);
+    vi.advanceTimersByTime(300);
     expect(loadMarkers).toHaveBeenCalledWith(1500);
+    vi.useRealTimers();
   });
 
   it('arrête d’écouter après stop()', () => {

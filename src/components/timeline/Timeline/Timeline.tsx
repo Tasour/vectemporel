@@ -350,7 +350,10 @@ export const Timeline: React.FC<TimelineProps> = ({
     // La cible du programme en cours sert de base : cinq appuis rapides
     // avancent de cinq ans, même si l'animation précédente n'est pas finie.
     const current = timelineRef.current?.getTargetYear() ?? selectedYear;
-    commandYear(clampYear(current + delta));
+    // Un pas court se ressent comme un cran de molette : il doit être
+    // instantané. Au-delà, l'animation garde son sens (on voit où l'on va).
+    const instant = Math.abs(delta) <= 2;
+    commandYear(clampYear(current + delta), instant ? { animate: false } : undefined);
     setNotDefaultView();
   }, [commandYear, selectedYear, setNotDefaultView]);
 

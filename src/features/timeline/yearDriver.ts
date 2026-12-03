@@ -25,6 +25,24 @@ import {
   type LatencyEstimate,
 } from './convergence';
 import { subscribeTimelineFrame } from './timelineSignal';
+import { hasVisualChange, loadYearIndex, type YearDimension } from '../map/yearIndex';
+
+/** La couleur active décide de ce qui est visible sur la carte. */
+function activeDimension(): YearDimension {
+  const color = useMapStore.getState().activeColor;
+  if (color === 'culture') return 'culture';
+  if (color === 'religion' || color === 'religionGeneral') return 'religion';
+  if (color === 'population') return 'population';
+  return 'ruler';
+}
+
+/** Année dont les données sont réellement chargées (peut être en retard). */
+let loadedYear: number | null = null;
+
+/** L'année affichée mais non chargée : le survol s'en sert pour se rafraîchir. */
+export function getLoadedYear(): number | null {
+  return loadedYear;
+}
 
 /**
  * Démarre le pilote. Retourne la fonction d'arrêt (React StrictMode monte et
@@ -43,19 +61,47 @@ export function startYearDriver(): () => void {
     latency = updateLatency(latency, performance.now() - started);
   };
 
-  /** Charge les provinces d'une année, sans jamais reculer devant un commit. */
-  const applyArea = (year: number): void => {
+  /**
+   * Charge les provinces d'une année, sauf si la carte ne change pas : dans un
+   * intervalle sans événement, avancer d'un an ne doit coûter ni requête ni
+   * repeint. C'est tout l'intérêt de la frise au pas d'un an.
+   */
+  const applyArea = (year: number, force = false): void => {
     if (year === applied) return;
+    if (!force && loadedYear !== null && !hasVisualChange(loadedYear, year, activeDimension())) {
+      return;
+    }
     applied = year;
+    loadedYear = year;
     const started = performance.now();
     const result = useMapStore.getState().loadAreaData(year);
     void result.then(() => measure(started), () => measure(started));
   };
 
+  /** Recharge l'année affichée même si sa teinte n'a pas changé (survol). */
+  const refreshForDetail = (): void => {
+    const year = useTimelineStore.getState().selectedYear;
+    if (loadedYear === year) return;
+    applied = year;
+    loadedYear = year;
+    void useMapStore.getState().loadAreaData(year);
+  };
+
+  // Les marqueurs changent presque chaque année : ils ne doivent jamais
+  // retarder la frise, donc ils partent après un court silence.
+  let markersTimer: ReturnType<typeof setTimeout> | null = null;
+  const scheduleMarkers = (year: number): void => {
+    if (markersTimer !== null) clearTimeout(markersTimer);
+    markersTimer = setTimeout(() => {
+      markersTimer = null;
+      void useMapStore.getState().loadMarkers(year);
+    }, 220);
+  };
+
   /** Changement d'année hors geste : provinces, marqueurs et URL ensemble. */
   const commitYear = (year: number): void => {
     applyArea(year);
-    void useMapStore.getState().loadMarkers(year);
+    scheduleMarkers(year);
     updateYearInURL(year);
   };
 
@@ -105,10 +151,20 @@ export function startYearDriver(): () => void {
 
   // Chargement initial : aucune frame n'a encore été publiée.
   const initial = useTimelineStore.getState().selectedYear;
+  void loadYearIndex();
   commitYear(initial);
+
+  // Le survol montre quatre champs alors que la carte n'en colore qu'un : si
+  // l'année affichée n'est pas chargée, on la charge au moment du détail.
+  const unsubscribeHover = useMapStore.subscribe((state, previous) => {
+    const becameHovered = state.hoveredProvinceId !== null && previous.hoveredProvinceId === null;
+    if (becameHovered) refreshForDetail();
+  });
 
   return () => {
     unsubscribeStore();
     unsubscribeFrame();
+    unsubscribeHover();
+    if (markersTimer !== null) clearTimeout(markersTimer);
   };
 }
