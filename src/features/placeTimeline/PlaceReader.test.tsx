@@ -16,9 +16,14 @@ vi.mock('./openPlaceTimeline', () => ({
 
 const loadResearchManifest = vi.fn();
 
+const getProvinceVerdict = vi.fn();
+const getEntityVerdict = vi.fn();
+
 vi.mock('./researchPack', () => ({
   getProvinceResearch: (...args: unknown[]) => getProvinceResearch(...args),
   getEntityResearch: (...args: unknown[]) => getEntityResearch(...args),
+  getProvinceVerdict: (...args: unknown[]) => getProvinceVerdict(...args),
+  getEntityVerdict: (...args: unknown[]) => getEntityVerdict(...args),
   loadResearchManifest: (...args: unknown[]) => loadResearchManifest(...args),
 }));
 
@@ -106,6 +111,7 @@ describe('PlaceReader', () => {
   });
 
   it('encadre Wikipédia quand le corpus n’a pas l’article', async () => {
+    getProvinceVerdict.mockResolvedValue('unknown');
     resolveProvinceTitle.mockResolvedValue({
       lang: 'fr',
       title: 'Dauphiné',
@@ -176,6 +182,7 @@ describe('PlaceReader', () => {
   });
 
   it('signale une entité introuvable sans casser le lecteur', async () => {
+    getEntityVerdict.mockResolvedValue('unknown');
     render(<PlaceReader />);
     act(() => {
       usePlaceReaderStore.getState().open({ kind: 'entity', name: 'Nizhe-Kolymsk', dimension: 'ruler', wiki: null });

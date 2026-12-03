@@ -16,7 +16,13 @@ import { usePlaceReaderStore, type ReaderTarget } from './placeReaderStore';
 import { buildPlacePayloadFor } from './openPlaceTimeline';
 import { useTimelineStore } from '../../stores/timelineStore';
 import type { PlacePayload } from './placeModel';
-import { getEntityResearch, getProvinceResearch, loadResearchManifest } from './researchPack';
+import {
+  getEntityResearch,
+  getEntityVerdict,
+  getProvinceResearch,
+  getProvinceVerdict,
+  loadResearchManifest,
+} from './researchPack';
 import { fetchLiveArticle, type LiveArticle } from './liveArticle';
 import { ResearchArticle, type ResearchArticleProps } from './ResearchArticle';
 import { articleFromEntity, articleFromProvince } from './researchArticleModel';
@@ -276,6 +282,13 @@ function WikiPanel({ target, entity, onSource }: WikiPanelProps): React.JSX.Elem
           if (research.source?.url) onSource({ url: research.source.url, lang: research.source.lang });
           return;
         }
+        // Le corpus a vérifié qu'aucune page n'existe : on s'arrête là plutôt
+        // que de proposer une page encadrée au hasard.
+        if (await getEntityVerdict(entity.dimension, entity.id, entity.name) === 'empty') {
+          if (wasCancelled()) return;
+          setFailed(true);
+          return;
+        }
         try {
           const wiki = await resolveEntityTarget({
             name: entity.name,
@@ -294,6 +307,11 @@ function WikiPanel({ target, entity, onSource }: WikiPanelProps): React.JSX.Elem
       if (research) {
         setArticle(articleFromProvince(research, corpusDate));
         if (research.source?.url) onSource({ url: research.source.url, lang: research.source.lang });
+        return;
+      }
+      if (await getProvinceVerdict(target.name) === 'empty') {
+        if (wasCancelled()) return;
+        setFailed(true);
         return;
       }
       // Corpus muet : on va chercher l'article dans la langue du pays, et la

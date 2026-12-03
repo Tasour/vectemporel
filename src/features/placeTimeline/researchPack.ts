@@ -324,6 +324,40 @@ async function resolveEntitySlugDeep(kind: string, id?: string | null, name?: st
   return undefined;
 }
 
+export type PageVerdict = 'ok' | 'empty' | 'unknown';
+
+/**
+ * Verdict du corpus pour une entité : article présent, aucune page (vérifié au
+ * build), ou entité inconnue du corpus.
+ */
+export async function getEntityVerdict(kind: string, id: string, name?: string): Promise<PageVerdict> {
+  const manifest = await loadResearchManifest();
+  const slug = await resolveEntitySlugDeep(kind, id, name);
+  if (!slug) return 'unknown';
+  try {
+    const value = await fetchJsonGz(`entities/${slug}.json.gz`, manifest?.version) as { status?: string } | null;
+    if (!value) return 'unknown';
+    return value.status === 'ok' ? 'ok' : 'empty';
+  } catch {
+    return 'unknown';
+  }
+}
+
+/** Même verdict pour une province. */
+export async function getProvinceVerdict(name: string): Promise<PageVerdict> {
+  const manifest = await loadResearchManifest();
+  const map = await loadAliases();
+  const slug = map[`province:${normalizeName(name)}`] ?? manifest?.index?.provinces?.[name];
+  if (!slug) return 'unknown';
+  try {
+    const value = await fetchJsonGz(`provinces/${slug}.json.gz`, manifest?.version) as { status?: string } | null;
+    if (!value) return 'unknown';
+    return value.status === 'ok' ? 'ok' : 'empty';
+  } catch {
+    return 'unknown';
+  }
+}
+
 /** L'entité a-t-elle un article dans le corpus, quel que soit son nom ? */
 export function hasEntityArticle(kind: string, id?: string | null, name?: string | null): boolean {
   return resolveEntitySlug(kind, id, name) !== undefined;
