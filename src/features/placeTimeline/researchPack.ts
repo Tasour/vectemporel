@@ -115,7 +115,7 @@ export interface ResearchManifest {
 }
 
 /** Le nom porte la version du corpus : un nouveau corpus invalide l'ancien. */
-const CACHE_NAME = 'vectemporel-research-v9';
+const CACHE_NAME = 'vectemporel-research-v11';
 const memory = new Map<string, unknown>();
 let manifestPromise: Promise<ResearchManifest | null> | null = null;
 

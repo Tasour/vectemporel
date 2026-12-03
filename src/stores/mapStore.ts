@@ -2516,6 +2516,9 @@ export const useMapStore = create<MapStore>((set, get) => ({
         const metadataKey = dimension === 'religionGeneral' ? 'religionGeneral' : dimension;
         const dimensionMetadata = state.metadata[metadataKey];
         const entityName = dimensionMetadata[entityId]?.name ?? entityId;
+        // Libellés de remplissage du jeu de données (« na », « XXX », « bar ») :
+        // les afficher en grand sur la carte n'apporte rien.
+        if (/^(na|n\.?a\.?|xxx|bar|-+|\?+)$/i.test(entityName.trim())) continue;
 
         // Split into connected components using adjacency graph
         let clusters: ProvinceInfo[][];

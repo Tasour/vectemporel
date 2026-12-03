@@ -109,12 +109,54 @@ for (const [dimension, label] of DIMENSIONS) {
   for (const name of unknown.slice(0, 5)) process.stdout.write(`   · non résolu : ${name}\n`);
 }
 
+/* ---- Étiquettes réellement affichées sur la carte ---- */
+// Les grands noms (« Royaume de France », « Fezzan ») sont des entités
+// dessinées sur la carte : ce sont eux que l'utilisateur clique.
+const SAMPLE_YEARS = [1000, 1200, 1400, 1600, 1800];
+const DIMENSIONS_BY_INDEX = { 0: 'ruler', 1: 'culture', 2: 'religion' };
+let labelTotal = 0;
+let labelKnown = 0;
+const labelMissing = new Map();
+
+for (const year of SAMPLE_YEARS) {
+  const file = path.join(ROOT, 'api/v1/areas', `${year}.gz`);
+  if (!fs.existsSync(file)) continue;
+  const areas = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString('utf8'));
+  for (const [index, dimension] of Object.entries(DIMENSIONS_BY_INDEX)) {
+    const ids = new Set(Object.values(areas).map((row) => row[Number(index)]).filter(Boolean));
+    const names = metadata[dimension] ?? {};
+    for (const id of ids) {
+      // Même règle que l'interface : les libellés de remplissage ne s'affichent pas.
+      const rawName = Array.isArray(names[id]) ? names[id][0] : '';
+      const junk = /^(na|n\.?a\.?|xxx|bar|-+|\?+)$/i;
+      // Un libellé de remplissage n'est pas affiché : hors décompte.
+      if (junk.test(String(rawName).trim()) || junk.test(String(id).trim())) continue;
+      const key = `${dimension}:${id}`;
+      labelTotal += 1;
+      if (manifest.index.entities[key] || aliases[normalize(key)] || fullAliases[normalize(key)]) {
+        labelKnown += 1;
+      } else {
+        labelMissing.set(key, (labelMissing.get(key) ?? 0) + 1);
+      }
+    }
+  }
+}
+
+const labelCoverage = labelTotal === 0 ? 100 : (labelKnown / labelTotal) * 100;
+process.stdout.write(
+  `\nétiquettes de carte (${SAMPLE_YEARS.join(', ')}) : ${String(labelKnown)}/${String(labelTotal)} ` +
+  `entités liées — ${labelCoverage.toFixed(2)} %\n`,
+);
+for (const [key, count] of [...labelMissing].sort((a, b) => b[1] - a[1]).slice(0, 5)) {
+  process.stdout.write(`   · ${key} (${String(count)} année(s))\n`);
+}
+
 const coverage = totalAll === 0 ? 100 : (okAll / totalAll) * 100;
 process.stdout.write(`\ntotal ${String(totalAll)} libellés · couverture ${coverage.toFixed(2)} %\n`);
 
 const conflicts = manifest.aliasConflicts ?? 0;
 if (conflicts > 0) process.stdout.write(`alias ambigus : ${String(conflicts)}\n`);
 
-const failed = coverage < MIN || unknownAll > 0;
+const failed = coverage < MIN || unknownAll > 0 || labelCoverage < MIN;
 process.stdout.write(failed ? `\n✗ seuil non atteint (${String(MIN)} %)\n` : '\n✓ couverture complète\n');
 process.exit(failed ? 1 : 0);

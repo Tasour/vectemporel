@@ -36,7 +36,7 @@ const MIRROR = 'https://tasour.github.io/vectemporel/api/v1';
 const MIRROR_METADATA = `${MIRROR}/raw/metadata_type_g_f_provinces_ruler_culture_religion_capital_province_religionGeneral.json`;
 const WIKIDATA_API = 'https://www.wikidata.org/w/api.php';
 const USER_AGENT = 'Vectemporel-research/3.0 (https://github.com/tasour/vectemporel; corpus build)';
-const CORPUS_VERSION = 9;
+const CORPUS_VERSION = 11;
 
 /** Toutes les langues des sitelinks sont mesurées : aucune liste fixe. */
 
@@ -490,6 +490,7 @@ function reuseExisting(
   lang: string,
   title: string,
   candidates: number,
+  identity: Record<string, unknown>,
 ): { sha: string; bytes: number } | null {
   if (!fs.existsSync(file)) return null;
   try {
@@ -502,6 +503,10 @@ function reuseExisting(
     if (parsed.source?.lang !== lang || parsed.source.title !== title) return null;
     const updated = {
       ...parsed,
+      // L'identité vient du jeu de données courant, jamais du fichier : un
+      // ancien corpus peut porter un identifiant Chronas obsolète, ce qui
+      // cassait le lien entre le libellé affiché et l'article.
+      ...identity,
       v: CORPUS_VERSION,
       source: { ...parsed.source, candidates },
     };
@@ -819,8 +824,11 @@ function rebuildManifest(): void {
       let choice: string | undefined;
       try {
         const parsed = JSON.parse(zlib.gunzipSync(buffer).toString('utf8')) as {
-          name?: string; kind?: string; id?: string; source?: { lang?: string; choice?: string };
+          v?: number; name?: string; kind?: string; id?: string; source?: { lang?: string; choice?: string };
         };
+        // Un fichier d'une ancienne version est un vestige : il ne doit pas
+        // entrer dans l'index (ni être publié).
+        if (parsed.v !== CORPUS_VERSION) continue;
         key = kind === 'province' ? (parsed.name ?? slug) : `${parsed.kind ?? ''}:${parsed.id ?? ''}`;
         lang = parsed.source?.lang;
         choice = parsed.source?.choice;
@@ -898,7 +906,10 @@ async function main(): Promise<void> {
         id,
         name: value[0] || id,
         enwiki: enwikiSlug(value[2]) ?? '',
-        slug: `${kind === 'religionGeneral' ? 'foi' : kind}-${slugify(value[2] || value[0] || id)}`,
+        // Un fichier par identifiant Chronas : deux entités peuvent partager
+        // le même article anglais (« celts », « outline_of_culture ») et
+        // s'écrasaient mutuellement.
+        slug: `${kind === 'religionGeneral' ? 'foi' : kind}-${slugify(id)}`,
       });
     }
   }
@@ -1062,7 +1073,12 @@ async function main(): Promise<void> {
       // Même langue gagnante qu'avant : on réutilise l'article déjà extrait,
       // sans retélécharger ni réassainir. Seule la version et le décompte des
       // langues comparées changent.
-      const reused = reuseExisting(file, winner.lang, winner.title, available.length);
+      const reused = reuseExisting(file, winner.lang, winner.title, available.length, {
+        status: 'ok',
+        name: item.name,
+        slug: item.slug,
+        ...item.extra,
+      });
       if (reused) {
         files.push({ kind: item.kind, key: item.key, slug: item.slug, sha: reused.sha, bytes: reused.bytes });
         report.push({
