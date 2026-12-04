@@ -1,0 +1,79 @@
+/* Fil d'Ariane : bouton discret, liste dépliable. */
+.root {
+  position: fixed;
+  left: 12px;
+  bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.toggle {
+  width: 34px;
+  height: 34px;
+  border-radius: 17px;
+  border: 1px solid var(--color-border, rgba(255, 255, 255, 0.18));
+  background: color-mix(in srgb, var(--color-surface, #1e1e1e) 92%, transparent);
+  color: var(--color-text, #f1ece1);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.toggle:hover,
+.toggle:focus-visible {
+  border-color: rgba(127, 184, 255, 0.6);
+  outline: none;
+}
+
+.list {
+  max-height: min(46vh, 320px);
+  overflow-y: auto;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 190px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border, rgba(255, 255, 255, 0.14));
+  background: color-mix(in srgb, var(--color-surface, #1e1e1e) 96%, transparent);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.34);
+  backdrop-filter: blur(6px);
+}
+
+.step {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 9px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: inherit;
+  font: 12.5px/1.3 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  text-align: left;
+  cursor: pointer;
+}
+
+.step:hover,
+.step:focus-visible {
+  background: rgba(127, 184, 255, 0.16);
+  outline: none;
+}
+
+.label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.year {
+  color: var(--color-text-muted, rgba(241, 236, 225, 0.6));
+  font-variant-numeric: tabular-nums;
+}

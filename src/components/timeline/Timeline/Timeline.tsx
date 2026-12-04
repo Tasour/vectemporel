@@ -127,18 +127,11 @@ export const Timeline: React.FC<TimelineProps> = ({
   // une valeur vieille de 250 ms à chaque rendu. Il est piloté à la rAF.
   const [initialLabel] = useState(() => formatYearForDisplay(useTimelineStore.getState().selectedYear));
   const [initialAria] = useState(() => `Choisir l’année ${initialLabel}`);
-
-  // Zoom hint visibility — shown briefly on first render
-  const [showZoomHint, setShowZoomHint] = useState(true);
   const [overlayRange, setOverlayRange] = useState<{ start: number; end: number } | null>(() => ({
     start: selectedYear - 250,
     end: selectedYear + 250,
   }));
 
-  useEffect(() => {
-    const timer = setTimeout(() => setShowZoomHint(false), 6000);
-    return () => clearTimeout(timer);
-  }, []);
 
   const closeAutoplayMenu = useCallback(() => {
     useTimelineStore.setState({ isAutoplayMenuOpen: false });
@@ -567,13 +560,6 @@ export const Timeline: React.FC<TimelineProps> = ({
 
         {/* Le trait est une règle fixe : le temps défile derrière lui. */}
         <div className={styles['centerLine']} data-testid="timeline-center-line" aria-hidden="true" />
-
-        {/* Zoom hint — fades after a few seconds */}
-        {showZoomHint && (
-          <div className={styles['zoomHint']} aria-hidden="true">
-            glisser pour explorer &middot; pincer pour zoomer
-          </div>
-        )}
 
         <TimelineOverlay ref={overlayRef} start={overlayRange?.start ?? null} end={overlayRange?.end ?? null} />
 

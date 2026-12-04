@@ -12,6 +12,7 @@
 
 import { ensureAtlasPack } from '../atlasPack/atlasPack';
 import { ensureMarkersPack, getReadyMarkersPack } from '../atlasPack/markersPack';
+import { ensureEntityAreas, pickAreaSeries } from './entityAreas';
 import { useMapStore } from '../../stores/mapStore';
 import { useTimelineStore } from '../../stores/timelineStore';
 import {
@@ -192,7 +193,7 @@ export async function buildPlacePayloadFor(
     metadata = (await useMapStore.getState().loadMetadata()) ?? mapState.metadata;
   }
 
-  return buildPlacePayload({
+  const payload = buildPlacePayload({
     lat,
     lon,
     province,
@@ -202,6 +203,19 @@ export async function buildPlacePayloadFor(
     markers,
     markerRadiusKm: PLACE_MARKER_RADIUS_KM,
   });
+
+  // Aires de territoire : séries des entités présentes dans les branches,
+  // chargées à la demande et bornées à celles du lieu.
+  const areas = await ensureEntityAreas();
+  if (areas) {
+    const keys = new Set<string>();
+    for (const segment of payload.segs) {
+      const ent = segment.ent;
+      if (ent?.dim && ent.id) keys.add(`${ent.dim}:${ent.id}`);
+    }
+    payload.areas = pickAreaSeries([...keys]);
+  }
+  return payload;
 }
 
 /**

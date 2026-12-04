@@ -7,6 +7,9 @@
  */
 
 import { create } from 'zustand';
+import { useTrailStore } from '../navigation/trailStore';
+import { useMapStore } from '../../stores/mapStore';
+import { useTimelineStore } from '../../stores/timelineStore';
 import type { AreaColorDimension } from '../../stores/mapStore';
 import type { WikiTarget } from './wikiTarget';
 
@@ -80,6 +83,25 @@ export const usePlaceReaderStore = create<PlaceReaderState>()((set) => ({
   open: (target, tab) => {
     writeUrl(target, true);
     set({ target, tab: tab ?? null });
+    // Fil d'Ariane : on retient où l'on était avant d'ouvrir ce lecteur.
+    const viewport = useMapStore.getState().viewport;
+    useTrailStore.getState().push({
+      label: target.name,
+      year: useTimelineStore.getState().selectedYear,
+      camera: {
+        lng: viewport.longitude,
+        lat: viewport.latitude,
+        zoom: viewport.zoom,
+      },
+      reader: {
+        kind: target.kind,
+        name: target.name,
+        tab: tab ?? null,
+        ...(target.kind === 'entity'
+          ? { dimension: target.dimension, id: target.id }
+          : {}),
+      },
+    });
   },
   close: () => {
     // L'état est libéré tout de suite ; l'historique suit ensuite, pour que la

@@ -131,6 +131,14 @@ svg text{fill:var(--ink)}
 /* Barre d'actions mobile : masquée sur bureau. */
 #mbar{display:none}
 
+/* Profil de territoire : colonne de gauche. */
+.profArea{fill:color-mix(in srgb,#3d9bff 26%, transparent);stroke:#8cc4ff;stroke-width:1}
+.profPeak{stroke:var(--crit);stroke-width:1.5;stroke-dasharray:3 3}
+.profPeakTx{font:700 9.5px var(--mono);fill:var(--crit);paint-order:stroke;stroke:var(--bg);stroke-width:2.5}
+.profPeakHit{fill:transparent;cursor:pointer}
+.profTitle{font:700 9px var(--mono);fill:var(--faint);letter-spacing:.06em}
+.profEmpty{font:12px var(--mono);fill:var(--faint)}
+
 /* Bandes de vide : hachures discrètes, jamais au premier plan. */
 .gap rect{fill:var(--band);stroke:var(--grid);stroke-dasharray:4 4}
 .gap .gapTx{font:600 9.5px var(--mono);fill:var(--faint);letter-spacing:.02em;text-anchor:start}
@@ -237,6 +245,8 @@ svg text{fill:var(--ink)}
   <div class="grp"><span class="lbl">Sens</span>
     <div class="sw" data-k="flip"><button data-v="0" class="on">Passé en haut</button><button data-v="1">Récent en haut</button></div></div>
   <div class="grp"><label class="chk"><input type="checkbox" id="crit"> Chemin critique</label></div>
+  <div class="grp"><span class="lbl">Territoire</span>
+    <div class="sw" data-k="profile"><button data-v="ruler" class="on">Souverain</button><button data-v="culture">Culture</button><button data-v="religion">Religion</button></div></div>
   <div class="grp"><span class="lbl">Zoom</span><input type="range" id="zoom" min="40" max="260" value="100"></div>
   <div class="grp" id="lanechips"></div>
   <div class="grp"><input type="text" id="q" placeholder="Rechercher…  ( / )"></div>
@@ -450,12 +460,15 @@ function fmtLab(e){return (e.ap?"≈":"")+fmtShort(e.t);}
 function fmtTick(t){return t<0?Math.abs(t)+" av. J.-C.":(t<1000?t+" ap. J.-C.":String(t));}
 
 /* ====================== ÉTAT ====================== */
-const st={view:"gantt",scale:"adaptive",flip:false,zoom:1,crit:false,
+const st={profile:"ruler",view:"gantt",scale:"adaptive",flip:false,zoom:1,crit:false,
   lanes:Object.fromEntries(LANES.map(l=>[l.id,true])),q:"",cursor:START,sel:null,hover:null};
+const MOBILE=()=>window.matchMedia("(max-width: 900px)").matches;
+const PROFILE_W=()=>MOBILE()?52:92;
+const DATE_W=()=>MOBILE()?74:122;
 const G={left:122,labelW:640,graphEnd:0,logX:0,W:0,H:0,subGap:22};
 let labelFitDone=false;
 const TOP0=74;
-let LG={},Y=null,YF=true,Hr=0,fit=1,miniK=1,vevents=[],vsegs=[],conns=[],GAPS=[];
+let LG={},Y=null,YF=true,Hr=0,fit=1,miniK=1,vevents=[],vsegs=[],conns=[],GAPS=[],CHIP_PLACED=[];
 
 const scroller=$("#scroller");
 const svg=d3.select("#main"),head=d3.select("#head");
@@ -463,7 +476,7 @@ const defs=svg.append("defs");
 defs.html('<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ffd166"/></marker>'+
   '<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>');
 const gBands=svg.append("g"),gTicks=svg.append("g"),gRow=svg.append("g"),gLead=svg.append("g"),gConn=svg.append("g"),
-  gGap=svg.append("g"),gSeg=svg.append("g"),gDeps=svg.append("g"),gHeadm=svg.append("g"),gNode=svg.append("g"),gLab=svg.append("g"),gCur=svg.append("g").attr("class","cur");
+  gProfile=svg.append("g"),gGap=svg.append("g"),gSeg=svg.append("g"),gDeps=svg.append("g"),gHeadm=svg.append("g"),gNode=svg.append("g"),gLab=svg.append("g"),gCur=svg.append("g").attr("class","cur");
 gRow.append("rect").attr("class","rowhl");
 const hGroup=head.append("g");
 
@@ -534,17 +547,66 @@ function ticks(){
 }
 function layout(){
   buildScale();
+  // Le profil de territoire occupe le bord gauche : la colonne des dates et le
+  // graphe se décalent d'autant.
+  G.left=PROFILE_W()+DATE_W();
   const vl=LANES.filter(L=>st.lanes[L.id]);
   const sg=st.view==="gantt"?32:22;G.subGap=sg;
+  const laneMin=MOBILE()?92:116;
   let x=G.left+14;LG={};
-  vl.forEach(L=>{const w=Math.max(116,L.subs*sg+40);LG[L.id]={x0:x,w:w,b:x+(w-(L.subs-1)*sg)/2};x+=w;});
+  vl.forEach(L=>{const w=Math.max(laneMin,L.subs*sg+36);LG[L.id]={x0:x,w:w,b:x+(w-(L.subs-1)*sg)/2};x+=w;});
   G.graphEnd=x;G.logX=x+34;G.W=G.logX+G.labelW;
   const sx=(l,s)=>LG[l].b+s*sg;
   const dirB=st.flip?1:-1;
   vevents=events.filter(e=>st.lanes[e.lane]);
   vevents.forEach(e=>{e.x=sx(e.lane,e.sub);e.y=Y(e.t);});
-  // Pastilles de nom : une sur deux à droite du nœud, les autres à gauche.
-  vevents.slice().sort((a,b)=>a.y-b.y).forEach((e,i)=>{e.chipSide=i%2?1:-1;});
+  /* Pastilles : une seule par (couloir, année). Les suivantes sont comptées
+     dans « ×N » plutôt que superposées, et un placement par rails évite les
+     collisions entre couloirs voisins. */
+  const groups=new Map();
+  vevents.slice().sort((a,b)=>a.y-b.y).forEach(e=>{
+    const key=e.lane+"@"+Math.round(e.t);
+    const group=groups.get(key);
+    if(group){group.count+=1;e.chipHidden=true;return;}
+    const entry={lead:e,count:1};
+    groups.set(key,entry);
+    e.chipGroup=entry;
+  });
+  const placed=[];
+  vevents.forEach(e=>{
+    if(e.chipHidden||!e.chipGroup)return;
+    const label=pretty(e.title||e.name||"").trim();
+    const short=label.length>(MOBILE()?18:30)?label.slice(0,MOBILE()?17:29)+"…":label;
+    const text=short+(e.chipGroup.count>1?" ×"+e.chipGroup.count:"");
+    const w=Math.max(28,text.length*(MOBILE()?5.6:6.2)+16);
+    const lane=LANES.find(L=>L.id===e.lane);
+    const laneW=lane&&LG[e.lane]?LG[e.lane].w:120;
+    const candidates=[[9,0],[-w-9,0],[9,-15],[9,15],[-w-9,-15],[-w-9,15]];
+    let chosen=null;
+    for(const [dx,dy] of candidates){
+      const x=e.x+dx, y=e.y+dy-9;
+      if(x<G.left+4||x+w>e.x+laneW)continue;
+      const hit=placed.some(r=>Math.abs(r.y-y)<20&&x<r.x+r.w+3&&x+w>r.x-3);
+      if(hit)continue;
+      chosen={x,y,dx,dy};break;
+    }
+    if(!chosen){e.chipHidden=true;return;}
+    placed.push({x:chosen.x,y:chosen.y,w});
+    e.chipText=text;e.chipX=chosen.dx;e.chipY=chosen.dy;e.chipW=w;
+  });
+  /* Filet de sécurité : aucune paire de pastilles ne se recouvre, quel que
+     soit l'ordre de placement. La seconde est masquée. */
+  const visible=vevents.filter(e=>!e.chipHidden&&e.chipText);
+  for(let i=0;i<visible.length;i+=1){
+    for(let j=i+1;j<visible.length;j+=1){
+      const a=visible[i],b=visible[j];
+      if(b.chipHidden)continue;
+      const ax=a.x+(a.chipX??9), ay=a.y+(a.chipY??0)-9;
+      const bx=b.x+(b.chipX??9), by=b.y+(b.chipY??0)-9;
+      const overlap=ax<bx+(b.chipW??0)+2&&ax+(a.chipW??0)>bx-2&&Math.abs(ay-by)<20;
+      if(overlap)b.chipHidden=true;
+    }
+  }
   vsegs=segs.filter(s=>st.lanes[s.lane]);conns=[];
   vsegs.forEach(s=>{
     const x0=sx(s.lane,s.sub);let ya=Y(s.start),yb=Y(s.end);
@@ -563,6 +625,83 @@ function layout(){
   placeLabels(items,22);
   let maxLy=0;items.forEach(it=>{it.e.ly=it.y;if(it.y>maxLy)maxLy=it.y;});
   G.H=Math.max(TOP0+Hr,maxLy)+110;
+}
+
+/* ====================== PROFIL DE TERRITOIRE ====================== */
+/** Couloir correspondant à la dimension d'aire choisie. */
+const DIM_LANE={ruler:"sov",culture:"cul",religion:"rel"};
+/** Entité du couloir à une année donnée, d'après les segments. */
+function entityAt(laneId,t){
+  const lane=DIM_LANE[st.profile];
+  if(!lane||lane!==laneId)return null;
+  let best=null;
+  segs.forEach(s=>{
+    if(s.lane!==lane||!s.ent)return;
+    // Le dernier changement connu avant l'année fait foi : dans ces données,
+    // une entité perdure jusqu'au changement suivant, même si la frise montre
+    // un long silence.
+    if(s.start<=t&&(!best||s.start>best.start))best=s;
+  });
+  return best;
+}
+/** Aire (km²) d'une série à une année, en escalier. */
+function areaAt(series,t){
+  let value=0;
+  for(const [year,area] of series){ if(year>t) break; value=area; }
+  return value;
+}
+function drawProfile(){
+  const g=gProfile; g.selectAll("*").remove();
+  const current=entityAt(DIM_LANE[st.profile],st.cursor);
+  const key=current&&current.ent?st.profile+":"+current.ent.id:"";
+  const series=key?(P.areas||{})[key]:null;
+  const w=PROFILE_W();
+  // Cadre
+  g.append("rect").attr("x",0).attr("y",0).attr("width",w).attr("height",G.H+TOP0)
+    .attr("fill","var(--band)").attr("stroke","var(--grid)");
+  g.append("text").attr("class","profTitle").attr("x",w/2).attr("y",-TOP0+38)
+    .attr("text-anchor","middle").text(w>=80?"territoire":"km²");
+  if(!series||series.length<2){
+    g.append("text").attr("class","profEmpty").attr("x",w/2).attr("y",G.H/2+TOP0)
+      .attr("text-anchor","middle").text("—");
+    return;
+  }
+  let max=0; for(const [,area] of series) if(area>max) max=area;
+  if(max<=0)return;
+  const pad=6;
+  const usableX=w-pad*2;
+  const xOf=area=>pad+(area/max)*usableX;
+  // Aire remplie, en escalier temporel.
+  let d="";
+  for(let i=0;i<series.length;i+=1){
+    const [year,area]=series[i];
+    const y0=Y(year);
+    const yEnd=Y(i+1<series.length?series[i+1][0]:END);
+    const x=xOf(area);
+    if(i===0)d+="M"+(w-pad)+","+y0;
+    d+="L"+x+","+y0+" L"+x+","+yEnd;
+  }
+  d+="L"+(w-pad)+","+Y(END)+" Z";
+  g.append("path").attr("class","profArea").attr("d",d);
+  // Maximum : ligne + étiquette
+  let peak=series[0];
+  for(const p of series) if(p[1]>peak[1]) peak=p;
+  const yMax=Y(peak[0]);
+  g.append("line").attr("class","profPeak").attr("x1",pad).attr("x2",w-pad).attr("y1",yMax).attr("y2",yMax);
+  g.append("text").attr("class","profPeakTx").attr("x",pad+2).attr("y",yMax-4)
+    .text(w>=80?fmtShort(peak[0])+" · "+fmtAreaShort(peak[1]):String(Math.round(peak[1]/1e6)));
+  g.append("rect").attr("class","profPeakHit").attr("x",0).attr("y",yMax-12).attr("width",w).attr("height",24)
+    .on("click",()=>{setCursor(peak[0],true);scrollToY(Y(peak[0]),true,.4);});
+}
+function fmtAreaShort(km2){
+  if(km2>=1e6)return (km2/1e6).toFixed(1).replace(".",",")+" M";
+  if(km2>=1e3)return Math.round(km2/1e3)+" k";
+  return String(Math.round(km2));
+}
+function fmtArea(km2){
+  if(km2>=1e6)return (km2/1e6).toFixed(1).replace(".",",")+" M km²";
+  if(km2>=1e3)return Math.round(km2/1e3)+" k km²";
+  return Math.round(km2)+" km²";
 }
 
 /* ====================== RENDU ====================== */
@@ -621,6 +760,9 @@ function render(animate){
     this.__init=1;
   });
 
+  /* profil de territoire : surface de l'entité le long des années */
+  drawProfile();
+
   /* vides : bandes hachurées « N ans sans changement » */
   const gp=gGap.selectAll("g.gap").data(GAPS,d=>d.a+"-"+d.b);
   gp.exit().remove();
@@ -646,7 +788,7 @@ function render(animate){
   const sE=sg.enter().append("g").attr("class","sgm");
   sE.append("rect");sE.append("text").attr("class","gt");
   sE.on("mouseenter",(ev,d)=>hover(evById.get(d.id),ev)).on("mousemove",moveTip).on("mouseleave",()=>hover(null))
-    .on("click",(ev,d)=>select(evById.get(d.id)));
+    .on("click",(ev,d)=>{ev.stopPropagation();const evt=evById.get(d.id);select(evt);if(evt)focusMap(evt);});
   sE.merge(sg).classed("c",d=>d.crit).each(function(d){
     const tr=mk(this),g=d3.select(this),w=gantt?28:(d.sub===0?6:4.5);
     const r=g.select("rect").attr("fill",d.col);
@@ -686,6 +828,7 @@ function render(animate){
   });
 
   /* nœuds */
+  CHIP_PLACED=[];
   const nd=gNode.selectAll("g.node").data(vevents,d=>d.id);
   nd.exit().remove();
   const nE=nd.enter().append("g").attr("class","node").attr("transform",d=>"translate("+d.x+","+d.y+")");
@@ -693,7 +836,8 @@ function render(animate){
   /* Pastille du nom de l'événement, posée sur le nœud. */
   nE.append("rect").attr("class","chipbg");
   nE.append("text").attr("class","chiptx");
-  nE.on("mouseenter",(ev,d)=>hover(d,ev)).on("mousemove",moveTip).on("mouseleave",()=>hover(null)).on("click",(ev,d)=>select(d));
+  nE.on("mouseenter",(ev,d)=>hover(d,ev)).on("mousemove",moveTip).on("mouseleave",()=>hover(null))
+    .on("click",(ev,d)=>{ev.stopPropagation();select(d);focusMap(d);});
   /* Cliquer le rectangle ouvre l'article Wikipédia de l'entité du changement. */
   nE.selectAll(".chipbg, .chiptx").on("click",(ev,d)=>{
     ev.stopPropagation();
@@ -738,6 +882,27 @@ function render(animate){
       .style("stroke",String(d.col));
     tx.attr("x",x0+8).attr("y",4).attr("text-anchor","start");
   });
+
+  /* Filet final, sur les positions réellement dessinées : la deuxième pastille
+     d'une paire qui se recouvre est effacée. */
+  (function dedupeChips(){
+    const seen=[];
+    gNode.selectAll("g.node").each(function(){
+      const g=d3.select(this);
+      const bg=g.select(".chipbg");
+      const w=Number(bg.attr("width"))||0;
+      if(w<=1)return;
+      const m=/translate\(([-\d.]+),([-\d.]+)\)/.exec(this.getAttribute("transform")||"");
+      const ax=(m?Number(m[1]):0)+(Number(bg.attr("x"))||0);
+      const ay=(m?Number(m[2]):0)+(Number(bg.attr("y"))||0);
+      if(seen.some(r=>Math.abs(r.y-ay)<20&&ax<r.x+r.w+2&&ax+w>r.x-2)){
+        bg.attr("width",0).style("opacity",0);
+        g.select(".chiptx").text("").style("opacity",0);
+        return;
+      }
+      seen.push({x:ax,y:ay,w:w});
+    });
+  })();
 
   /* journal (étiquettes) */
   const lb=gLab.selectAll("g.lab").data(vevents,d=>d.id);
@@ -829,6 +994,8 @@ function setCursor(t,follow){
   t=Math.max(START,Math.min(END,t));st.cursor=t;
   const y=Y(t);
   gCur.attr("transform","translate(0,"+y+")");
+  // L'entité du profil dépend de l'année : on la remet à jour avec le curseur.
+  if(typeof drawProfile==="function")drawProfile();
   gCur.select(".hd text").text(fmtShort(t));
   updateHeader();updateHeadBox();updateMiniCursor();
   if(follow)scrollToY(y,false,.4);
@@ -994,6 +1161,7 @@ document.querySelectorAll(".sw").forEach(sw=>sw.addEventListener("click",e=>{
   sw.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
   const k=sw.dataset.k,v=b.dataset.v;
   if(k==="view")st.view=v;if(k==="scale")st.scale=v;if(k==="flip")st.flip=v==="1";
+  if(k==="profile")st.profile=v;
   relayout(true,true);
 }));
 $("#zoom").addEventListener("input",e=>{st.zoom=e.target.value/100;relayout(false,true);});
@@ -1095,6 +1263,15 @@ function openEntity(node){
     el=el.parentElement;
   }
   return false;
+}
+/** Demande à l'app d'afficher la carte sur l'entité, à cette année. */
+function focusMap(event){
+  if(!event)return;
+  if(event.__sent)return; event.__sent=true;
+  const ent=(event.seg&&event.seg.ent)||(event.ent)||null;
+  if(!ent)return;
+  const payload={type:"vectemporel:focus-map",name:ent.name||event.title||"",dimension:ent.dim,id:ent.id,year:Math.round(event.t||st.cursor)};
+  if(window.parent!==window)window.parent.postMessage(payload,"*");
 }
 function emitEntity(seg){
   const payload={type:"vectemporel:open-entity",name:seg.name,dimension:seg.ent.dim,id:seg.ent.id,wiki:seg.ent.wiki||null};

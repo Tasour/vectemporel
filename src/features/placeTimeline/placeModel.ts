@@ -102,6 +102,8 @@ export interface PlacePayload {
   deps: [string, string, string][];
   provenance: PlaceProvenance[];
   generatedAt: string;
+  /** Aire des entités du lieu, par année : « dimension:id » → [[an, km²]]. */
+  areas?: Record<string, [number, number][]>;
 }
 
 export interface PlaceModelInput {

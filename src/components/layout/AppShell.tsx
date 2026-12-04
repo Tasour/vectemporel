@@ -2,6 +2,7 @@ import type React from 'react';
 import { lazy, Suspense, useCallback, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { MainContent } from './MainContent';
+import { TrailButton } from '../navigation/TrailButton';
 import { BottomDock } from '../navigation/BottomDock';
 import { BottomMenu } from './BottomMenu/BottomMenu';
 import { ToolsPanel } from '../navigation/ToolsPanel/ToolsPanel';
@@ -214,6 +215,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children, className }) => {
       <InfoDialog isOpen={infoDialogOpen} onClose={closeInfoDialog} initialTab={infoDialogTab} />
 
       <PlaceReader />
+      <TrailButton />
     </div>
   );
 };

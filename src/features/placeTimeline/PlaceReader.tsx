@@ -15,6 +15,8 @@ import styles from './PlaceReader.module.css';
 import { usePlaceReaderStore, type ReaderTarget } from './placeReaderStore';
 import { buildPlacePayloadFor } from './openPlaceTimeline';
 import { useTimelineStore } from '../../stores/timelineStore';
+import { useMapStore } from '../../stores/mapStore';
+import { useTrailStore } from '../navigation/trailStore';
 import type { PlacePayload } from './placeModel';
 import {
   getEntityResearch,
@@ -106,8 +108,45 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
   useEffect(() => {
     const onMessage = (event: MessageEvent): void => {
       const data = event.data as
-        | { type?: string; name?: string; wiki?: string; dimension?: string; id?: string }
+        | { type?: string; name?: string; wiki?: string; dimension?: string; id?: string; year?: number }
         | null;
+      // La frise demande la carte : on ferme le lecteur, on cale l'année et on
+      // cadre l'entité cliquée — c'est le geste « voir cet endroit ».
+      if (data?.type === 'vectemporel:focus-map' && data.name) {
+        const allowedDims: EntityDimension[] = ['ruler', 'culture', 'religion', 'religionGeneral'];
+        const dimension = data.dimension && allowedDims.includes(data.dimension as EntityDimension)
+          ? (data.dimension as EntityDimension)
+          : 'ruler';
+        const year = typeof data.year === 'number' ? data.year : useTimelineStore.getState().selectedYear;
+        useTimelineStore.getState().setYear(year);
+        useTimelineStore.getState().requestCenterOnYear(year);
+        useTrailStore.getState().push({
+          label: `${data.name} · carte`,
+          year,
+          camera: null,
+          reader: null,
+        });
+        onClose();
+        const entityId = data.id;
+        if (entityId && dimension !== 'religionGeneral') {
+          // La carte doit d'abord disposer des données de la nouvelle année :
+          // on réessaie tant que l'année n'est pas appliquée (8 × 150 ms max).
+          let tries = 0;
+          const fit = (): void => {
+            tries += 1;
+            const map = useMapStore.getState();
+            const applied = useTimelineStore.getState().selectedYear === year;
+            if (applied && map.currentAreaData) {
+              map.calculateEntityOutline(entityId, dimension);
+              map.fitToEntityOutline(60);
+              return;
+            }
+            if (tries < 8) window.setTimeout(fit, 150);
+          };
+          window.setTimeout(fit, 200);
+        }
+        return;
+      }
       if (data?.type !== 'vectemporel:open-entity' || !data.name) return;
       const allowed: EntityDimension[] = ['ruler', 'culture', 'religion', 'religionGeneral'];
       const dimension = data.dimension && allowed.includes(data.dimension as EntityDimension)
@@ -123,7 +162,7 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
     };
     window.addEventListener('message', onMessage);
     return () => { window.removeEventListener('message', onMessage); };
-  }, []);
+  }, [onClose]);
 
   // Onglets dès qu'une frise est possible : une entité ouverte depuis une
   // étiquette connaît la province qu'elle surplombe.
