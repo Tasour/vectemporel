@@ -19,7 +19,8 @@ const META_FILE = path.join(
   ROOT,
   'api/v1/raw/metadata_type_g_f_provinces_ruler_culture_religion_capital_province_religionGeneral.json',
 );
-const OUT_FILE = path.join(ROOT, 'public/api/v1/entity-areas.json.gz');
+// À la racine du miroir : le déploiement copie `api/` tel quel.
+const OUT_FILE = path.join(ROOT, 'api/v1/entity-areas.json.gz');
 const VERSION = 1;
 const EARTH_R2 = 6371008.8 ** 2;
 
