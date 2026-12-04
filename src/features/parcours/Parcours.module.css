@@ -430,6 +430,41 @@
   color: var(--text-secondary, #a6adb8);
 }
 
+/* Journal des écus : rien ne doit apparaître sans explication. */
+.journal {
+  margin-top: 14px;
+  border-top: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
+  padding-top: 10px;
+}
+
+.journalTitle {
+  cursor: pointer;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary, #a6adb8);
+}
+
+.journalList {
+  list-style: none;
+  margin: 10px 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.journalList li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.spend {
+  color: #ffb3a7;
+  font-variant-numeric: tabular-nums;
+}
+
 /* Encart cartographique : il suit le bloc lu, mais seulement sur grand écran. */
 .mapPanel {
   display: none;

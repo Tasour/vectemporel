@@ -13,8 +13,8 @@ import {
   canUnlockBlock,
   computeProgress,
 } from './economy';
-import type { BlockRef, Parcours, ParcoursBlock } from './types';
-import { flattenBlocks, parcoursStats } from './types';
+import type { BlockRef, Parcours, ParcoursBlock, Quiz } from './types';
+import { flattenBlocks, isPlayable, parcoursStats } from './types';
 import { useParcoursStore } from './progressStore';
 import { gradeSession, startSession, type QuizSession } from './quiz';
 import { loadBlockArticle, type BlockArticle } from './blockArticle';
@@ -25,6 +25,19 @@ type View =
   | { kind: 'list' }
   | { kind: 'module'; moduleId: string }
   | { kind: 'block'; target: BlockRef };
+
+/** Libellés du journal des transactions. */
+const JOURNAL_LABELS: Record<string, string> = {
+  grant: 'Dotation initiale',
+  module: 'Module ouvert',
+  unlock: 'Bloc ouvert',
+  block: 'Bloc validé',
+  axis: 'Axe terminé',
+  chapter: 'Chapitre terminé',
+  'module-complete': 'Module terminé',
+  perfect: 'Sans-faute',
+  streak: 'Série de 3 blocs',
+};
 
 function formatYear(year: number): string {
   if (year < 0) return `${String(Math.abs(year))} av. J.-C.`;
@@ -68,6 +81,7 @@ export function ParcoursPage(): React.ReactElement {
   const buyBlock = useParcoursStore((s) => s.buyBlock);
   const buyModule = useParcoursStore((s) => s.buyModule);
   const markOpened = useParcoursStore((s) => s.markOpened);
+  const resetProgress = useParcoursStore((s) => s.reset);
   const state = useParcoursStore((s) => s.state);
 
   useEffect(() => {
@@ -188,7 +202,7 @@ export function ParcoursPage(): React.ReactElement {
 
   const openBlock = (ref: BlockRef): void => {
     setNotice(null);
-    if (!ref.block.quiz) {
+    if (!isPlayable(ref.block)) {
       // Pas de quizz : la page reste lisible, sans achat ni progression.
       setView({ kind: 'block', target: ref });
       return;
@@ -243,7 +257,7 @@ export function ParcoursPage(): React.ReactElement {
               last={(refs.find((r) => r.block.id === state.lastBlockId) ?? null)}
               onResume={(blockRef) => {
                 setNotice(null);
-                if (state.blocks[blockRef.block.id]?.unlocked || !blockRef.block.quiz) {
+                if (state.blocks[blockRef.block.id]?.unlocked || !isPlayable(blockRef.block)) {
                   setView({ kind: 'block', target: blockRef });
                 } else {
                   setPending({ kind: 'block', target: blockRef });
@@ -340,6 +354,36 @@ export function ParcoursPage(): React.ReactElement {
             une fois validé à {ECONOMY.passScore}/10 minimum. Un échec ne coûte rien : les
             tentatives sont illimitées.
           </p>
+          <details className={styles['journal']}>
+            <summary className={styles['journalTitle']}>
+              Journal des écus ({state.journal.length})
+            </summary>
+            <ul className={styles['journalList']}>
+              {[...state.journal].slice(-14).reverse().map((tx, index) => (
+                <li key={`${String(tx.at)}-${String(index)}`}>
+                  <span>{JOURNAL_LABELS[tx.kind] ?? tx.kind}</span>
+                  <span className={tx.amount < 0 ? styles['spend'] : styles['gain']}>
+                    {tx.amount > 0 ? '+' : ''}{String(tx.amount)} É
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <button
+              type="button"
+              className={styles['secondary']}
+              onClick={() => {
+                if (window.confirm('Réinitialiser la progression et le solde de ce parcours ?')) {
+                  resetProgress();
+                  setReward(null);
+                  setPending(null);
+                  setView({ kind: 'list' });
+                }
+              }}
+            >
+              Réinitialiser la progression
+            </button>
+          </details>
+
           {stats.withoutQuiz.length > 0 && (
             <p className={styles['notice']}>
               {stats.withoutQuiz.length} bloc(s) sans quizz : ils ne sont pas jouables et ne
@@ -476,7 +520,7 @@ function ModuleView({ parcours, moduleId, refs, progress, state, onOpenBlock }: 
                 const validated = best >= ECONOMY.passScore;
                 const unlocked = record?.unlocked ?? false;
                 const verdict = canUnlockBlock(state, parcours, ref);
-                const playable = Boolean(block.quiz);
+                const playable = isPlayable(block);
                 const lockedBySequence = !unlocked && verdict.reason === 'prerequisite';
                 return (
                   <button
@@ -543,7 +587,9 @@ interface BlockViewProps {
 }
 
 function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): React.ReactElement {
+  const block: ParcoursBlock = target.block;
   const [article, setArticle] = useState<BlockArticle | null>(null);
+  const [quiz, setQuiz] = useState<Quiz | null>(block.quiz ?? null);
   const [session, setSession] = useState<QuizSession | null>(null);
   const [answers, setAnswers] = useState<(number | null)[]>([]);
   const [result, setResult] = useState<{ score: number; earned: number } | null>(null);
@@ -554,7 +600,6 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
   const [attempt, setAttempt] = useState(0);
 
   const submit = useParcoursStore((s) => s.attempt);
-  const block: ParcoursBlock = target.block;
 
   useEffect(() => {
     const guard = { cancelled: false };
@@ -565,19 +610,39 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
     return () => { guard.cancelled = true; };
   }, [block.lang, block.title]);
 
+  // Le quizz est servi à part : on ne le télécharge qu'à l'ouverture du bloc.
+  useEffect(() => {
+    if (block.quiz || !block.quizFile) return;
+    const quizFile = block.quizFile;
+    const guard = { cancelled: false };
+    void (async () => {
+      try {
+        const url = new URL(`parcours/${parcours.slug}/quiz/${quizFile}`, document.baseURI);
+        const response = await fetch(url);
+        if (!response.ok) return;
+        const data = (await response.json()) as Quiz;
+        if (!guard.cancelled) setQuiz(data);
+      } catch {
+        // Pas de quizz : l'écran proposera seulement la lecture.
+      }
+    })();
+    return () => { guard.cancelled = true; };
+  }, [block.quiz, block.quizFile, parcours.slug]);
+
   const begin = useCallback((): void => {
-    if (!block.quiz) return;
-    setSession(startSession(block.quiz, block.id, attempt));
+    if (!quiz) return;
+    setSession(startSession(quiz, block.id, attempt));
     setAnswers(Array.from({ length: 10 }, () => null));
     setResult(null);
-  }, [block.id, block.quiz, attempt]);
+    setCorrections([]);
+  }, [block.id, quiz, attempt]);
 
   const validate = (): void => {
     if (!session) return;
     const { score, wrong } = gradeSession(session, answers);
     setCorrections(wrong.map((index) => {
       const question = session.questions[index];
-      const source = block.quiz?.questions.find((q) => q.question === question?.question);
+      const source = quiz?.questions.find((q) => q.question === question?.question);
       return {
         question: question?.question ?? '',
         answer: source ? source.options[source.answer] : '',
@@ -640,14 +705,16 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
       <section className={styles['quiz']} aria-label="Quizz du bloc">
         {!session && !result && (
           <>
-            <p className={styles['question']}>Quizz : 10 questions sur ce bloc</p>
+            <p className={styles['question']}>
+              {quiz ? 'Quizz : 10 questions sur ce bloc' : 'Chargement du quizz…'}
+            </p>
             <p className={styles['notice']}>
               {ECONOMY.passScore}/10 minimum pour valider. Une seconde tentative est gratuite et
               redistribue les questions et les réponses.
             </p>
             <div className={styles['actions']}>
-              <button type="button" className={styles['primary']} onClick={begin}>
-                Commencer le quizz
+              <button type="button" className={styles['primary']} onClick={begin} disabled={!quiz}>
+                {quiz ? 'Commencer le quizz' : 'Préparation…'}
               </button>
             </div>
           </>

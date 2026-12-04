@@ -76,12 +76,18 @@ for (const module of parcours.modules) {
         blockIds.add(scoped);
         blocks += 1;
         minutes += Number(block.minutes ?? 0);
+        // Le quizz n'est pas embarqué dans le manifeste : il est servi à part
+        // et chargé à l'ouverture du bloc. Le manifeste reste léger.
         const quiz = quizzes.get(original);
         if (validQuiz(quiz)) {
-          block.quiz = quiz;
+          delete block.quiz;
+          block.hasQuiz = true;
+          block.quizFile = `${original}.json`;
           playable += 1;
         } else {
           delete block.quiz;
+          delete block.hasQuiz;
+          delete block.quizFile;
           withoutQuiz.push(scoped);
         }
         block.id = scoped;

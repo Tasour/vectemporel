@@ -55,8 +55,12 @@ export interface ParcoursBlock {
   /** Ce que l'apprenant doit savoir après lecture. */
   objective: string;
   focus?: ParcoursFocus;
-  /** Absent tant que la génération n'a pas produit dix questions valides. */
+  /** Quizz embarqué (rare : les quizz sont servis à part). */
   quiz?: Quiz;
+  /** Un quizz existe-t-il pour ce bloc ? */
+  hasQuiz?: boolean;
+  /** Nom du fichier de quizz, chargé seulement à l'ouverture du bloc. */
+  quizFile?: string;
 }
 
 /** Un axe regroupe les blocs d'une même question historique. */
@@ -140,7 +144,7 @@ export function flattenBlocks(parcours: Parcours): BlockRef[] {
 /** Compteurs du parcours, calculés — jamais saisis à la main. */
 export function parcoursStats(parcours: Parcours): ParcoursStats {
   const refs = flattenBlocks(parcours);
-  const withoutQuiz = refs.filter((ref) => !isQuizComplete(ref.block.quiz)).map((ref) => ref.block.id);
+  const withoutQuiz = refs.filter((ref) => !isPlayable(ref.block)).map((ref) => ref.block.id);
   return {
     modules: parcours.modules.length,
     chapters: parcours.modules.reduce((sum, m) => sum + m.chapters.length, 0),
@@ -156,6 +160,11 @@ export function parcoursStats(parcours: Parcours): ParcoursStats {
 }
 
 /** Un quizz est complet quand il porte exactement dix questions valides. */
+/** Le bloc est-il jouable (quizz embarqué ou disponible à la demande) ? */
+export function isPlayable(block: ParcoursBlock): boolean {
+  return block.hasQuiz === true || isQuizComplete(block.quiz);
+}
+
 export function isQuizComplete(quiz: Quiz | undefined): quiz is Quiz {
   if (quiz?.questions.length !== 10) return false;
   return quiz.questions.every((q) => (

@@ -11,7 +11,7 @@
  *    les 70 % de l'axe précédent du même chapitre.
  */
 import type { BlockRef, Parcours } from './types';
-import { flattenBlocks } from './types';
+import { flattenBlocks, isPlayable } from './types';
 
 /** Barème. Toute modification ici doit être répercutée dans la simulation. */
 export const ECONOMY = {
@@ -107,7 +107,7 @@ export function computeProgress(state: EconomyState, parcours: Parcours): Progre
   // Seuls les blocs **jouables** comptent : un bloc sans quizz ne peut pas être
   // validé, donc l'inclure dans un dénominateur rendrait le 100 % impossible et
   // la récompense de module inatteignable.
-  const refs = flattenBlocks(parcours).filter((ref) => ref.block.quiz !== undefined);
+  const refs = flattenBlocks(parcours).filter((ref) => isPlayable(ref.block));
   const validated = new Set<string>();
   for (const ref of refs) {
     if ((state.blocks[ref.block.id]?.best ?? 0) >= ECONOMY.passScore) validated.add(ref.block.id);
@@ -210,7 +210,7 @@ export function canUnlockBlock(
   if (!state.modules[ref.moduleId]?.unlocked) {
     return { ok: false, reason: 'module', detail: 'module non ouvert' };
   }
-  if (!ref.block.quiz) {
+  if (!isPlayable(ref.block)) {
     return { ok: false, reason: 'quiz', detail: 'quizz indisponible pour ce bloc' };
   }
 
