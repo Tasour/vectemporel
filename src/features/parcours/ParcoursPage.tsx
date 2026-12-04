@@ -5,7 +5,7 @@
  * une colonne de progression reste visible ; sur téléphone, la même information
  * est en haut du module.
  */
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import styles from './Parcours.module.css';
 import {
@@ -29,6 +29,16 @@ type View =
 function formatYear(year: number): string {
   if (year < 0) return `${String(Math.abs(year))} av. J.-C.`;
   return String(year);
+}
+
+/** URL de l'encart pour un ancrage donné (chargement initial de l'iframe). */
+function mapUrl(focus: NonNullable<ParcoursBlock['focus']>): string {
+  const params = new URLSearchParams();
+  params.set('embed', '1');
+  if (focus.year !== undefined) params.set('year', String(focus.year));
+  const place = focus.place ?? [2.2, 46.6];
+  params.set('pos', `${place[1].toFixed(2)},${place[0].toFixed(2)},${focus.place ? '4.5' : '4'}`);
+  return new URL(`index.html?${params.toString()}`, document.baseURI).toString();
 }
 
 function formatRange(from: number, to: number): string {
@@ -57,6 +67,7 @@ export function ParcoursPage(): React.ReactElement {
   const open = useParcoursStore((s) => s.open);
   const buyBlock = useParcoursStore((s) => s.buyBlock);
   const buyModule = useParcoursStore((s) => s.buyModule);
+  const markOpened = useParcoursStore((s) => s.markOpened);
   const state = useParcoursStore((s) => s.state);
 
   useEffect(() => {
@@ -84,6 +95,22 @@ export function ParcoursPage(): React.ReactElement {
   );
   const stats = useMemo(() => (parcours ? parcoursStats(parcours) : null), [parcours]);
   const refs = useMemo(() => (parcours ? flattenBlocks(parcours) : []), [parcours]);
+
+  const activeFocus = view.kind === 'block' ? view.target.block.focus : null;
+  const mapFrame = useRef<HTMLIFrameElement | null>(null);
+  const [mapReady, setMapReady] = useState(false);
+
+  // Le bloc change : on pilote la carte déjà chargée, sans recharger l'iframe.
+  useEffect(() => {
+    if (!activeFocus) return;
+    const place = activeFocus.place ?? [2.2, 46.6];
+    mapFrame.current?.contentWindow?.postMessage({
+      type: 'vectemporel:goto',
+      year: activeFocus.year,
+      pos: [place[1], place[0], activeFocus.place ? 4.5 : 4],
+    }, '*');
+  }, [activeFocus]);
+
 
   if (error) {
     return (
@@ -152,6 +179,7 @@ export function ParcoursPage(): React.ReactElement {
     }
     const target = pending.target;
     setPending(null);
+    markOpened(target.block.id);
     setView({ kind: 'block', target });
   };
 
@@ -161,7 +189,8 @@ export function ParcoursPage(): React.ReactElement {
   const openBlock = (ref: BlockRef): void => {
     setNotice(null);
     if (!ref.block.quiz) {
-      setNotice(`« ${ref.block.title} » n’a pas de quizz validé : il n’est pas jouable.`);
+      // Pas de quizz : la page reste lisible, sans achat ni progression.
+      setView({ kind: 'block', target: ref });
       return;
     }
     const already = state.blocks[ref.block.id]?.unlocked;
@@ -211,6 +240,15 @@ export function ParcoursPage(): React.ReactElement {
               minutes={stats.minutes}
               progress={progress}
               balance={state.balance}
+              last={(refs.find((r) => r.block.id === state.lastBlockId) ?? null)}
+              onResume={(blockRef) => {
+                setNotice(null);
+                if (state.blocks[blockRef.block.id]?.unlocked || !blockRef.block.quiz) {
+                  setView({ kind: 'block', target: blockRef });
+                } else {
+                  setPending({ kind: 'block', target: blockRef });
+                }
+              }}
               onOpen={(moduleId) => {
                 setNotice(null);
                 if (state.modules[moduleId]?.unlocked) {
@@ -255,12 +293,33 @@ export function ParcoursPage(): React.ReactElement {
                   (r) => r.axisId === view.target.axisId && r.index > view.target.index,
                 );
                 const target = siblings[0];
-                if (target) setView({ kind: 'block', target });
-                else setView({ kind: 'module', moduleId: view.target.moduleId });
+                if (!target) {
+                  setView({ kind: 'module', moduleId: view.target.moduleId });
+                  return;
+                }
+                if (state.blocks[target.block.id]?.unlocked) {
+                  setView({ kind: 'block', target });
+                } else {
+                  // Le passage au bloc suivant reste un achat : il ne doit pas
+                  // exister de chemin qui ouvre un bloc sans le payer.
+                  setPending({ kind: 'block', target });
+                }
               }}
             />
           )}
         </div>
+
+        {view.kind === 'block' && (
+          <div className={styles['mapPanel']} data-ready={mapReady ? '1' : '0'}>
+            <iframe
+              ref={mapFrame}
+              title="Carte du bloc"
+              loading="lazy"
+              src={view.target.block.focus ? mapUrl(view.target.block.focus) : undefined}
+              onLoad={() => { setMapReady(true); }}
+            />
+          </div>
+        )}
 
         <aside className={styles['side']}>
           <p className={styles['meta']}>
@@ -317,6 +376,8 @@ export function ParcoursPage(): React.ReactElement {
 interface ModuleListProps {
   parcours: Parcours;
   openModules: Record<string, { unlocked: boolean }>;
+  last: BlockRef | null;
+  onResume: (ref: BlockRef) => void;
   done: number;
   total: number;
   percent: number;
@@ -326,7 +387,7 @@ interface ModuleListProps {
   onOpen: (moduleId: string) => void;
 }
 
-function ModuleList({ parcours, openModules, done, total, percent, minutes, progress, balance, onOpen }: ModuleListProps): React.ReactElement {
+function ModuleList({ parcours, openModules, last, onResume, done, total, percent, minutes, progress, balance, onOpen }: ModuleListProps): React.ReactElement {
   return (
     <>
       <p className={styles['subtitle']}>{parcours.subtitle}</p>
@@ -338,6 +399,16 @@ function ModuleList({ parcours, openModules, done, total, percent, minutes, prog
         <span>{String(Math.round(minutes / 60))} h de lecture</span>
         <span>solde {balance} É</span>
       </p>
+      {last && (
+        <button
+          type="button"
+          className={styles['resume']}
+          onClick={() => { onResume(last); }}
+        >
+          <span className={styles['resumeLabel']}>Reprendre la lecture</span>
+          <span className={styles['resumeTitle']}>{last.block.title}</span>
+        </button>
+      )}
       <div style={{ marginTop: 16 }}>
         {parcours.modules.map((module) => {
           const counter = progress.perModule.get(module.id) ?? { done: 0, total: 0 };
@@ -412,7 +483,7 @@ function ModuleView({ parcours, moduleId, refs, progress, state, onOpenBlock }: 
                     key={block.id}
                     type="button"
                     className={styles['blockRow']}
-                    disabled={!playable || (!unlocked && verdict.reason === 'prerequisite')}
+                    disabled={playable && !unlocked && verdict.reason === 'prerequisite'}
                     onClick={() => { onOpenBlock(ref); }}
                     title={playable ? block.objective : 'Aucun quizz validé pour ce bloc'}
                   >
@@ -476,6 +547,10 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
   const [session, setSession] = useState<QuizSession | null>(null);
   const [answers, setAnswers] = useState<(number | null)[]>([]);
   const [result, setResult] = useState<{ score: number; earned: number } | null>(null);
+  /** Erreurs de la dernière tentative, avec la phrase qui prouve la réponse. */
+  const [corrections, setCorrections] = useState<
+    { question: string; answer: string; evidence: string }[]
+  >([]);
   const [attempt, setAttempt] = useState(0);
 
   const submit = useParcoursStore((s) => s.attempt);
@@ -499,7 +574,16 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
 
   const validate = (): void => {
     if (!session) return;
-    const { score } = gradeSession(session, answers);
+    const { score, wrong } = gradeSession(session, answers);
+    setCorrections(wrong.map((index) => {
+      const question = session.questions[index];
+      const source = block.quiz?.questions.find((q) => q.question === question?.question);
+      return {
+        question: question?.question ?? '',
+        answer: source ? source.options[source.answer] : '',
+        evidence: source?.evidence ?? '',
+      };
+    }));
     const earned = submit(parcours, target, score);
     const amount = earned.reduce((sum, t) => sum + t.amount, 0);
     setResult({ score, earned: amount });
@@ -527,21 +611,7 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
   };
 
   const focus = block.focus;
-  // L'encart suit le bloc : année, lieu et zoom, dans un iframe de la carte
-  // en mode « embed » (sans frise ni barre d'outils).
-  const mapSrc = focus
-    ? (() => {
-      const params = new URLSearchParams();
-      params.set('embed', '1');
-      if (focus.year !== undefined) params.set('year', String(focus.year));
-      // Sans point précis (une période, un concept), on cadre la France : le
-      // cours est français, et une carte vide n'apprend rien.
-      const place = focus.place ?? [2.2, 46.6];
-      params.set('pos', `${place[1].toFixed(2)},${place[0].toFixed(2)},${focus.place ? '4.5' : '4'}`);
-      return new URL(`index.html?${params.toString()}`, document.baseURI).toString();
-    })()
-    : null;
-  const mapHref = mapSrc;
+  const mapHref = focus ? mapUrl(focus) : null;
 
   return (
     <>
@@ -549,12 +619,6 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
         <span>{block.minutes} min</span>
         <span>{block.objective}</span>
       </p>
-      {mapSrc && (
-        <div className={styles['mapPanel']}>
-          <iframe src={mapSrc} title={`Carte — ${block.title}`} loading="lazy" />
-        </div>
-      )}
-
       {focus && (
         <p className={styles['meta']}>
           <span>
@@ -628,6 +692,21 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
             </div>
           </>
         )}
+
+        {result && corrections.length > 0 && (
+          <section className={styles['corrections']} aria-label="Correction">
+            <h3 className={styles['correctionsTitle']}>Ce qu’il faut retenir</h3>
+            <ol>
+              {corrections.map((item) => (
+                <li key={item.question}>
+                  <p className={styles['correctionQuestion']}>{item.question}</p>
+                  <p className={styles['correctionAnswer']}>Réponse : {item.answer}</p>
+                  <blockquote className={styles['correctionEvidence']}>{item.evidence}</blockquote>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
       </section>
 
       {article && (
@@ -649,6 +728,24 @@ interface QuizRunnerProps {
 
 function QuizRunner({ session, answers, onAnswer, onValidate }: QuizRunnerProps): React.ReactElement {
   const [current, setCurrent] = useState(0);
+
+  // Clavier : 1–4 choisit une réponse, Entrée avance ou valide.
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent): void => {
+      const index = Number.parseInt(event.key, 10);
+      if (index >= 1 && index <= 4) {
+        onAnswer(current, index - 1);
+        return;
+      }
+      if (event.key !== 'Enter') return;
+      const target = event.target as HTMLElement | null;
+      if (target && ['INPUT', 'TEXTAREA'].includes(target.tagName)) return;
+      if (current < session.questions.length - 1) setCurrent(current + 1);
+      else if (answers.every((a) => a !== null)) onValidate();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => { window.removeEventListener('keydown', onKey); };
+  }, [answers, current, onAnswer, onValidate, session.questions.length]);
   const question = session.questions[current];
   const answered = answers.filter((a) => a !== null).length;
 

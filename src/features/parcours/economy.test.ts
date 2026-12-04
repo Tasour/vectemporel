@@ -208,6 +208,32 @@ describe('économie du parcours', () => {
     expect(worstCaseBalance(parcoursFixture())).toBeGreaterThan(0);
   });
 
+  it('refuse une tentative sur un bloc qui n’a pas été payé', () => {
+    const parcours = parcoursFixture();
+    let state = initialEconomy();
+    state = unlockModule(state, 'm1').state;
+    // bloc jamais ouvert : la tentative ne doit ni compter ni rapporter
+    const result = submitAttempt(state, parcours, ref(parcours, 'b1'), 10);
+    expect(result.refused).toBe('bloc non ouvert');
+    expect(result.earned).toHaveLength(0);
+    expect(result.state.blocks['b1']).toBeUndefined();
+    expect(result.state.balance).toBe(state.balance);
+  });
+
+  it('ignore les blocs sans quizz dans la progression', () => {
+    const parcours = parcoursFixture();
+    // b2 n'a pas de quizz : l'axe ne compte plus qu'un bloc jouable
+    const axis = parcours.modules[0]?.chapters[0]?.axes[0];
+    if (axis?.blocks[1]) delete axis.blocks[1].quiz;
+    let state = initialEconomy();
+    state = unlockModule(state, 'm1').state;
+    state = unlockBlock(state, parcours, ref(parcours, 'b1')).state;
+    state = submitAttempt(state, parcours, ref(parcours, 'b1'), 9).state;
+    const progress = computeProgress(state, parcours);
+    const counter = progress.perAxis.get('a1');
+    expect(counter).toEqual({ done: 1, total: 1 });
+  });
+
   it('refuse un bloc sans quizz', () => {
     const parcours = parcoursFixture();
     const target = parcours.modules[0]?.chapters[0]?.axes[0]?.blocks[0];

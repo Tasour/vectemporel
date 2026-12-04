@@ -58,6 +58,18 @@ for (const dir of ['assets', 'fonts']) {
     if (/\.(js|css|woff2?|json|svg|png)$/i.test(entry)) precache.push(`${dir}/${entry}`);
   }
 }
+// Les parcours (cours) sont du JSON : sans eux, la page de cours est
+// indisponible hors ligne alors que le reste de l'application fonctionne.
+function collectParcours(dir, prefix = '') {
+  if (!fs.existsSync(dir)) return;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const rel = `${prefix}${entry.name}`;
+    if (entry.isDirectory()) collectParcours(path.join(dir, entry.name), `${rel}/`);
+    else if (/\.json$/i.test(entry.name)) precache.push(`parcours/${rel}`);
+  }
+}
+collectParcours(path.join(OUT, 'parcours'));
+
 fs.writeFileSync(path.join(OUT, 'precache.json'), `${JSON.stringify([...new Set(precache)])}\n`);
 
 const swPath = path.join(OUT, 'mirror-sw.js');

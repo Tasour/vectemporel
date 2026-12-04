@@ -946,6 +946,29 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   }, []);
 
   /**
+   * Mode intégré : la page hôte (le cours) pilote l'année et la caméra par
+   * `postMessage`, sans recharger l'iframe à chaque bloc.
+   */
+  useEffect(() => {
+    const onMessage = (event: MessageEvent): void => {
+      const data = event.data as { type?: string; year?: number; pos?: [number, number, number] } | null;
+      if (data?.type !== 'vectemporel:goto') return;
+      const map = mapRef.current?.getMap();
+      if (typeof data.year === 'number') {
+        useTimelineStore.setState({ selectedYear: data.year, isGestureActive: false });
+      }
+      if (map && Array.isArray(data.pos)) {
+        const [lat, lng, zoom] = data.pos;
+        if ([lat, lng, zoom].every((value) => typeof value === 'number' && Number.isFinite(value))) {
+          map.jumpTo({ center: [lng, lat], zoom });
+        }
+      }
+    };
+    window.addEventListener('message', onMessage);
+    return () => { window.removeEventListener('message', onMessage); };
+  }, []);
+
+  /**
    * Ref callback for `<Map>`, used instead of passing `mapRef` directly so the
    * marker-icon resolver can be installed the instant the MapLibre instance
    * exists. React invokes this during the commit in which react-map-gl

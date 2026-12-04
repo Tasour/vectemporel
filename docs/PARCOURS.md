@@ -76,6 +76,21 @@ node scripts/build-parcours.mjs content/parcours/france.json  # manifeste publi�
 `build-parcours.mjs` refuse d'écrire un parcours incohérent (identifiants
 dupliqués, quizz mal formé) et écrit `public/parcours/<slug>/index.json`.
 
+## Défenses de l'économie
+
+- **Un bloc non payé ne peut pas être joué** : `submitAttempt` refuse et
+  n'écrit rien, même si l'écran du bloc est atteint autrement ;
+- **« Bloc suivant » repasse par la confirmation d'achat** : il n'existe aucun
+  chemin qui ouvre gratuitement le bloc d'après ;
+- **les blocs sans quizz ne comptent pas** dans les dénominateurs : un module
+  reste terminable, et sa récompense atteignable. Ils restent lisibles, sans
+  achat ni progression.
+
+## Hors ligne
+
+Le déploiement précache `parcours/<slug>/index.json` et tous les quizz : la
+page de cours s'ouvre sans réseau, comme le reste de l'application.
+
 ## Ce qui n'est pas fait
 
 - **Le globe embarqué à côté du lecteur** : le module affiche un lien « Voir sur

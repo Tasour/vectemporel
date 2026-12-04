@@ -79,6 +79,8 @@ export interface EconomyState {
   claimed: Record<string, true>;
   /** Série courante de blocs validés sans échec. */
   streak: number;
+  /** Dernier bloc ouvert : sert au bouton « Reprendre ». */
+  lastBlockId?: string;
   journal: Transaction[];
 }
 
@@ -102,7 +104,10 @@ export interface Progress {
 }
 
 export function computeProgress(state: EconomyState, parcours: Parcours): Progress {
-  const refs = flattenBlocks(parcours);
+  // Seuls les blocs **jouables** comptent : un bloc sans quizz ne peut pas être
+  // validé, donc l'inclure dans un dénominateur rendrait le 100 % impossible et
+  // la récompense de module inatteignable.
+  const refs = flattenBlocks(parcours).filter((ref) => ref.block.quiz !== undefined);
   const validated = new Set<string>();
   for (const ref of refs) {
     if ((state.blocks[ref.block.id]?.best ?? 0) >= ECONOMY.passScore) validated.add(ref.block.id);
@@ -296,6 +301,11 @@ export function submitAttempt(
   score: number,
 ): ApplyResult {
   const record = state.blocks[ref.block.id] ?? { best: 0, attempts: 0, unlocked: false };
+  // Le paiement est la seule porte d'entrée : sans cette garde, atteindre
+  // l'écran d'un bloc (par « Bloc suivant », par exemple) suffirait à jouer.
+  if (!record.unlocked) {
+    return { state, earned: [], refused: 'bloc non ouvert' };
+  }
   const best = Math.max(record.best, score);
   const next: EconomyState = {
     ...state,
@@ -336,13 +346,15 @@ export function submitAttempt(
   // Bonus de niveau, calculés après enregistrement du score.
   const progress = computeProgress(next, parcours);
   const axis = progress.perAxis.get(ref.axisId);
-  if (axis && axis.done === axis.total) pay('axis', ECONOMY.axisReward, `axis:${ref.axisId}`);
+  if (axis && axis.total > 0 && axis.done === axis.total) {
+    pay('axis', ECONOMY.axisReward, `axis:${ref.axisId}`);
+  }
   const chapter = progress.perChapter.get(ref.chapterId);
-  if (chapter && chapter.done === chapter.total) {
+  if (chapter && chapter.total > 0 && chapter.done === chapter.total) {
     pay('chapter', ECONOMY.chapterReward, `chapter:${ref.chapterId}`);
   }
   const module = progress.perModule.get(ref.moduleId);
-  if (module && module.done === module.total) {
+  if (module && module.total > 0 && module.done === module.total) {
     pay('module-complete', ECONOMY.moduleReward, `module:${ref.moduleId}`);
   }
 

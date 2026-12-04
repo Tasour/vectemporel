@@ -92,6 +92,18 @@ self.addEventListener('fetch', (event) => {
       })());
       return;
     }
+    if (url.pathname.includes('/parcours/')) {
+      // Cours : manifeste et quizz sont petits et doivent être là hors ligne.
+      event.respondWith((async () => {
+        const cache = await caches.open(SHELL_CACHE);
+        const hit = await cache.match(event.request);
+        if (hit) return hit;
+        const response = await fetch(event.request);
+        if (response.ok) await cache.put(event.request, response.clone());
+        return response;
+      })());
+      return;
+    }
     if (url.pathname.includes('/research/')) {
       event.respondWith((async () => {
         const cache = await caches.open(SHELL_CACHE);

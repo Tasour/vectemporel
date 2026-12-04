@@ -62,6 +62,8 @@ interface ParcoursStore {
   buyModule: (moduleId: string) => string | null;
   buyBlock: (parcours: Parcours, ref: BlockRef) => string | null;
   attempt: (parcours: Parcours, ref: BlockRef, score: number) => Transaction[];
+  /** Retient le bloc ouvert, pour proposer « Reprendre » au retour. */
+  markOpened: (blockId: string) => void;
   reset: () => void;
 }
 
@@ -99,6 +101,14 @@ export const useParcoursStore = create<ParcoursStore>((set, get) => ({
     if (slug) saveEconomy(slug, version, result.state);
     set({ state: result.state });
     return result.earned;
+  },
+
+  markOpened: (blockId) => {
+    const { state, slug, version } = get();
+    if (state.lastBlockId === blockId) return;
+    const next = { ...state, lastBlockId: blockId };
+    if (slug) saveEconomy(slug, version, next);
+    set({ state: next });
   },
 
   reset: () => {
