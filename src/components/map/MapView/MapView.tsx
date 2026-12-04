@@ -15,7 +15,7 @@
 import { useCallback, useEffect, useRef, useState, useMemo } from 'react';
 import Map, { type MapRef, type ViewStateChangeEvent, type MapMouseEvent, Source, Layer, Popup } from 'react-map-gl/maplibre';
 import type { GeoJSONSource, Map as MapLibreMap, ProjectionSpecification, StyleSpecification } from 'maplibre-gl';
-import type { FeatureCollection, Feature, Point, Polygon, MultiPolygon } from 'geojson';
+import type { FeatureCollection, Polygon, MultiPolygon } from 'geojson';
 import { useMapStore, FALLBACK_COLOR, BASEMAP_STYLES, DIMENSION_INDEX, type AreaColorDimension, type AreaData, type LabelFeatureCollection, type LabelLineFeatureCollection } from '../../../stores/mapStore';
 import { getProvinceStyle } from './provinceStyle';
 import { MapGestureOverlay } from './MapGestureOverlay';
@@ -1292,6 +1292,22 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
     }
   }, [setHoveredProvince, setHoveredMarker, provinceOfEntity]);
 
+  /** Province actuellement mise en surbrillance (feature-state). */
+  const hoverStateRef = useRef<string | null>(null);
+  useEffect(() => {
+    const map = mapRef.current?.getMap();
+    if (!map || !isLoaded) return;
+    const previous = hoverStateRef.current;
+    if (previous === hoveredProvinceId) return;
+    if (previous) {
+      try { map.setFeatureState({ source: 'provinces', id: previous }, { hover: false }); } catch { /* couche absente */ }
+    }
+    if (hoveredProvinceId) {
+      try { map.setFeatureState({ source: 'provinces', id: hoveredProvinceId }, { hover: true }); } catch { /* couche absente */ }
+    }
+    hoverStateRef.current = hoveredProvinceId;
+  }, [hoveredProvinceId, isLoaded]);
+
   /**
    * Le curseur sur le globe, hors de toute zone : on nomme le point.
    *
@@ -1572,32 +1588,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * Generate GeoJSON for the area-hover source based on hovered feature.
    * Requirement 7.4: THE MapView SHALL update the area-hover source with that province's geometry
    */
-  const getHoverGeoJSON = useCallback((): FeatureCollection<Point> => {
-    // Return empty feature collection if no hover info
-    if (!hoverInfo) {
-      return {
-        type: 'FeatureCollection',
-        features: [],
-      };
-    }
-    
-    // If we have feature geometry from the hover event, use it
-    // For now, return a point at the hover location as a placeholder
-    // The actual province geometry would come from the map's source data
-    const pointFeature: Feature<Point> = {
-      type: 'Feature',
-      properties: hoverInfo.feature,
-      geometry: {
-        type: 'Point',
-        coordinates: hoverInfo.lngLat,
-      },
-    };
-    
-    return {
-      type: 'FeatureCollection',
-      features: [pointFeature],
-    };
-  }, [hoverInfo]);
+
 
   /**
    * Intercept glyph requests to serve locally-hosted fonts (Cinzel Regular,
@@ -1763,7 +1754,12 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         onMove={handleMove}
         onLoad={handleLoad}
         onStyleData={handleStyleData}
-        onMoveStart={() => { setTapTarget(null); }}
+        onMoveStart={(event) => {
+          // Seul un déplacement voulu par l'utilisateur referme l'épingle : un
+          // recadrage automatique (cadrage d'entité) ne doit pas l'annuler.
+          const original = (event as unknown as { originalEvent?: unknown }).originalEvent;
+          if (original) setTapTarget(null);
+        }}
         onMoveEnd={handleMoveEnd}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
@@ -1888,20 +1884,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
 
         {/* Area hover highlight source and layer */}
         {/* Requirement 7.3, 7.4: Province hover highlighting */}
-        <Source id="area-hover" type="geojson" data={getHoverGeoJSON()}>
-          <Layer
-            id="area-hover-highlight"
-            type="circle"
-            paint={{
-              'circle-radius': 8,
-              'circle-color': themeConfig.highlightColors[0],
-              'circle-opacity': hoverInfo ? 0.8 : 0,
-              'circle-stroke-width': 2,
-              'circle-stroke-color': themeConfig.foreColors[0],
-            }}
-          />
-        </Source>
-
         {/* Markers GeoJSON source and layer */}
         {/* Requirement 5.2: THE MapView SHALL display markers as icons on the map using a GeoJSON point source */}
         {/* Requirement 5.3: THE MapView SHALL support marker types: battles, cities, capitals, people */}
@@ -2123,6 +2105,29 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
 
         {/* Area labels - bezier curve line labels (old Chronas-style) */}
         {/* Labels flow along bezier curves through territory using symbol-placement: line-center */}
+        {/* Surbrillance de la zone survolée : le contour de la province
+            elle-même, piloté par feature-state — plus fiable qu'un filtre sur
+            une propriété, et sans disque posé sur le centroïde. */}
+        <Layer
+          id="hover-outline"
+          type="line"
+          source="provinces"
+          paint={{
+            'line-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#ffffff', 'rgba(0,0,0,0)'],
+            'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 2.4, 0],
+            'line-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0],
+          }}
+        />
+        <Layer
+          id="hover-fill"
+          type="fill"
+          source="provinces"
+          paint={{
+            'fill-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#ffd166', 'rgba(0,0,0,0)'],
+            'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.18, 0],
+          }}
+        />
+
         <Source id="area-label-lines" type="geojson" data={labelLineData ?? emptyLabelLinesGeoJSON}>
           <Layer
             id="area-labels-layer"

@@ -93,6 +93,12 @@ export function PlaceHover({
   onOpenEntity,
 }: PlaceHoverProps): React.JSX.Element | null {
   const [shown, setShownState] = useState<Shown | null>(null);
+  /**
+   * Épingle posée par un clic sur la carte : la carte reste à cet endroit,
+   * quels que soient les mouvements du pointeur ou de la carte. C'est le seul
+   * moyen d'atteindre les boutons quand la carte suit la souris.
+   */
+  const [pinnedAt, setPinnedAt] = useState<Shown | null>(null);
   const [, setSize] = useState({ width: CARD_WIDTH, height: 200 });
   // Miroir synchrone de l'état : l'effet de survol ne dépend que de `target`,
   // sinon chaque mise à jour relancerait les minuteries.
@@ -105,7 +111,6 @@ export function PlaceHover({
   const leaderPathRef = useRef<SVGPathElement | null>(null);
   /** Position du pointeur, lue à chaque image : le point suit le curseur au pixel. */
   const pointerRef = useRef({ x: Number.NaN, y: Number.NaN });
-  const leaderDotRef = useRef<SVGCircleElement | null>(null);
   /** Déplacement choisi par l'utilisateur, remis à zéro à chaque nouvelle cible. */
   /**
    * Déplacement de la carte, rangé avec la clé de la cible qu'il concerne :
@@ -188,10 +193,23 @@ export function PlaceHover({
   }, []);
 
   // Une cible épinglée par un tap a la priorité : elle s'affiche sans délai.
-  const view: Shown | null = pinnedTarget
+  const view: Shown | null = pinnedAt ?? (pinnedTarget
     ? { target: pinnedTarget, pinned: true, anchor: { x: pinnedTarget.x ?? 0, y: pinnedTarget.y ?? 0 } }
-    : shown;
+    : shown);
   const viewKey = view?.target.key ?? null;
+  /** Épingle réelle : la carte ne doit plus suivre le pointeur du tout. */
+  const pinnedRef = useRef(false);
+  /** Point d'ancrage de l'épingle : l'endroit cliqué, pas le pointeur. */
+  const pinnedAnchorRef = useRef({ x: Number.NaN, y: Number.NaN });
+  // Tenir à jour l'état d'épingle et son point d'ancrage pour la boucle.
+  useEffect(() => {
+    pinnedRef.current = Boolean(view?.pinned);
+    const anchor = view?.anchor;
+    if (anchor && Number.isFinite(anchor.x) && Number.isFinite(anchor.y)) {
+      pinnedAnchorRef.current = { x: anchor.x, y: anchor.y };
+    }
+  }, [view?.pinned, view?.anchor]);
+
   // Une autre cible n'hérite pas du déplacement de la précédente.
   const offset = dragOffset.key === viewKey ? dragOffset : { x: 0, y: 0 };
   const moveTo = useCallback((x: number, y: number) => {
@@ -265,12 +283,13 @@ export function PlaceHover({
   const handleClose = useCallback(() => {
     clearTimers();
     closedRef.current = true;
+    setPinnedAt(null);
     setShown(null);
     onDismiss?.();
   }, [clearTimers, onDismiss, setShown]);
 
   // Fermeture au tap hors de la carte : au doigt, Échap n'existe pas.
-  const dismissible = Boolean(onDismiss && pinnedTarget);
+  const dismissible = Boolean(onDismiss && (pinnedTarget ?? pinnedAt));
   useEffect(() => {
     if (!dismissible) return undefined;
     const onPointerDown = (event: PointerEvent): void => {
@@ -338,6 +357,39 @@ export function PlaceHover({
     return () => observer.disconnect();
   }, [visible, view?.target.key, view?.target.rows.length]);
 
+  // Épingle au clic : on écoute le canevas de la carte, pas nos propres
+  // surfaces, pour ne pas épingler quand on interagit avec la carte.
+  useEffect(() => {
+    let downAt: { x: number; y: number; stamp: number } | null = null;
+    const isMapSurface = (target: EventTarget | null): boolean => {
+      const element = target instanceof Element ? target : null;
+      if (!element) return false;
+      if (element.closest(`[data-testid="place-hover"]`)) return false;
+      return Boolean(element.closest('.maplibregl-canvas'));
+    };
+    const onDown = (event: PointerEvent): void => {
+      if (!isMapSurface(event.target)) return;
+      downAt = { x: event.clientX, y: event.clientY, stamp: performance.now() };
+    };
+    const onUp = (event: PointerEvent): void => {
+      if (!downAt) return;
+      const moved = Math.hypot(event.clientX - downAt.x, event.clientY - downAt.y);
+      const quick = performance.now() - downAt.stamp < 600;
+      downAt = null;
+      if (moved > 6 || !quick) return;
+      const current = shownRef.current;
+      if (!current) return;
+      // Le point d'épingle est le lieu exact du clic.
+      setPinnedAt({ target: current.target, pinned: true, anchor: { x: event.clientX, y: event.clientY } });
+    };
+    window.addEventListener('pointerdown', onDown, true);
+    window.addEventListener('pointerup', onUp, true);
+    return () => {
+      window.removeEventListener('pointerdown', onDown, true);
+      window.removeEventListener('pointerup', onUp, true);
+    };
+  }, []);
+
   // Le pointeur est enregistré une fois pour toutes, sans état React.
   useEffect(() => {
     const onMove = (event: PointerEvent): void => {
@@ -368,8 +420,14 @@ export function PlaceHover({
       // pixel ; sphère tournée ou zoomée → il reste sur le même lieu.
       let ax = Number.NaN;
       let ay = Number.NaN;
+      // Une carte épinglée ne suit plus rien : elle reste où l'on a cliqué.
+      if (pinnedRef.current) {
+        const anchor = pinnedAnchorRef.current;
+        ax = anchor.x;
+        ay = anchor.y;
+      }
       const pointer = pointerRef.current;
-      if (Number.isFinite(pointer.x) && Number.isFinite(pointer.y)) {
+      if (!pinnedRef.current && Number.isFinite(pointer.x) && Number.isFinite(pointer.y)) {
         const geo = geoPointAt(pointer.x, pointer.y);
         const screen = geo ? screenPointFor(geo.lng, geo.lat) : null;
         if (screen) { ax = screen.x; ay = screen.y; }
@@ -412,7 +470,7 @@ export function PlaceHover({
       // souris sans coller à la main, ce qui garde les boutons atteignables.
       if (!Number.isFinite(smooth.x)) { smooth.x = desiredX; smooth.y = desiredY; }
       // Pointeur dans la carte : on fige pour laisser cliquer.
-      if (!shownRef.current?.pinned) {
+      if (!pinnedRef.current) {
         smooth.x += (desiredX - smooth.x) * 0.35;
         smooth.y += (desiredY - smooth.y) * 0.35;
       }
@@ -423,11 +481,7 @@ export function PlaceHover({
 
       // Ligne de rappel : courbe douce du point jusqu'au bord de la carte.
       const path = leaderPathRef.current;
-      const dot = leaderDotRef.current;
-      if (path && dot) {
-        // Le point est le curseur lui-même, sans lissage.
-        dot.setAttribute('cx', String(Math.round(ax)));
-        dot.setAttribute('cy', String(Math.round(ay)));
+      if (path) {
         // Entrée de la ligne sur le bord le plus proche du point.
         const onRight = ax >= x + w / 2;
         // Le point est à droite de la carte : on entre par le bord droit.
@@ -588,7 +642,6 @@ export function PlaceHover({
     <>
       <svg className={styles['leader']} aria-hidden="true" data-testid="hover-leader">
         <path ref={leaderPathRef} className={styles['leaderPath']} d="" />
-        <circle ref={leaderDotRef} className={styles['leaderDot']} r="3" cx="-99" cy="-99" />
       </svg>
       {card}
     </>

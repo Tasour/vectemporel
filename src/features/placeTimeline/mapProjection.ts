@@ -12,6 +12,7 @@
 interface MapLike {
   project: (lngLat: [number, number]) => { x: number; y: number };
   unproject: (point: [number, number]) => { lng: number; lat: number };
+  getCanvas: () => HTMLCanvasElement;
 }
 
 let getMap: (() => MapLike | null) | null = null;
@@ -21,12 +22,19 @@ export function registerMapProjection(getter: () => MapLike | null): void {
   getMap = getter;
 }
 
-/** Point géographique sous un pixel, ou `null` si la carte est absente. */
+/**
+ * Point géographique sous un pixel **de l'écran** (clientX/clientY).
+ *
+ * `unproject` attend des coordonnées relatives au canevas : sans retirer le
+ * décalage du canevas, le point se posait à côté du curseur — et semblait
+ * « coller » au polygone voisin.
+ */
 export function geoPointAt(x: number, y: number): { lng: number; lat: number } | null {
   const map = getMap?.();
   if (!map) return null;
   try {
-    const point = map.unproject([x, y]);
+    const rect = map.getCanvas().getBoundingClientRect();
+    const point = map.unproject([x - rect.left, y - rect.top]);
     if (!Number.isFinite(point.lng) || !Number.isFinite(point.lat)) return null;
     return { lng: point.lng, lat: point.lat };
   } catch {
