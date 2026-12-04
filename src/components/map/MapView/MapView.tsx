@@ -36,6 +36,7 @@ import { warmAliases, warmResearchManifest } from '../../../features/placeTimeli
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
 import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
 import type { HoverTarget } from '../../../features/placeTimeline/PlaceHover';
+import { registerMapProjection } from '../../../features/placeTimeline/mapProjection';
 import { openEntityReader, openProvinceReader } from '../../../features/placeTimeline/openReaders';
 import styles from './MapView.module.css';
 import {
@@ -188,6 +189,9 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * le survol, ouverte sans survol et maintenue jusqu'à fermeture.
    */
   const [tapTarget, setTapTarget] = useState<HoverTarget | null>(null);
+  /** Cible affichée quand le curseur est sur le globe mais hors de toute zone. */
+  const [sphereTarget, setSphereTarget] = useState<HoverTarget | null>(null);
+  const sphereStampRef = useRef(0);
   /**
    * Province dont la carte a été fermée volontairement : tant que le pointeur
    * reste dessus, le survol ne la rouvre pas.
@@ -612,7 +616,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         lat: labelTarget.lat,
       };
     }
-    if (!tooltipFeatureProps || !metadata) return null;
+    if (!tooltipFeatureProps || !metadata) return sphereTarget;
     const province = tooltipFeatureProps.id;
     if (province === dismissedFor) return null;
     return {
@@ -625,7 +629,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       actions: actionsForProvince(province),
       ...(hoverInfo ? { lng: hoverInfo.lngLat[0], lat: hoverInfo.lngLat[1] } : {}),
     };
-  }, [tooltipFeatureProps, metadata, dismissedFor, labelTarget, hoverInfo]);
+  }, [tooltipFeatureProps, metadata, dismissedFor, labelTarget, hoverInfo, sphereTarget]);
 
   /**
    * Handles retry action for failed data loading.
@@ -937,6 +941,9 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    */
   const attachMap = useCallback((instance: MapRef | null) => {
     mapRef.current = instance;
+    // Le point d'annotation a besoin de savoir sous quel lieu du globe est le
+    // curseur, et où ce lieu se projette ensuite.
+    registerMapProjection(() => mapRef.current?.getMap() ?? null);
 
     const map = instance?.getMap();
     if (!map) {
@@ -1260,7 +1267,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       // Même province : on ne réécrit pas l'état, sinon chaque pixel survolé
       // déclenche un rendu React de toute la carte.
       setHoverInfo((previous) => {
-        if (previous && previous.provinceId === provinceId) return previous;
+        if (previous?.provinceId === provinceId) return previous;
         return {
           lngLat: [event.lngLat.lng, event.lngLat.lat],
           feature: properties,
@@ -1268,6 +1275,8 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         };
       });
       
+      setSphereTarget(null);
+
       // Update hoveredProvinceId in mapStore for tooltip display
       // Requirement 1.1, 1.7: Province hover triggers tooltip
       setHoveredProvince(provinceId ?? null);
@@ -1282,6 +1291,41 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       setDismissedFor(null);
     }
   }, [setHoveredProvince, setHoveredMarker, provinceOfEntity]);
+
+  /**
+   * Le curseur sur le globe, hors de toute zone : on nomme le point.
+   *
+   * Écouteur indépendant de la couche de rendu — sans lui, survoler l'océan ne
+   * produisait aucun événement, donc aucune annotation. Limité à 6 mises à
+   * jour par seconde : la carte n'est pas repeinte à chaque pixel.
+   */
+  useEffect(() => {
+    const map = mapRef.current?.getMap();
+    if (!map) return undefined;
+    const canvas = map.getCanvas();
+    const onMove = (event: PointerEvent): void => {
+      if (event.pointerType === 'touch') return;
+      const stamp = performance.now();
+      if (stamp - sphereStampRef.current < 160) return;
+      sphereStampRef.current = stamp;
+      const rect = canvas.getBoundingClientRect();
+      const point = map.unproject([event.clientX - rect.left, event.clientY - rect.top]);
+      const ns = `${Math.abs(point.lat).toFixed(2).replace('.', ',')}° ${point.lat >= 0 ? 'N' : 'S'}`;
+      const ew = `${Math.abs(point.lng).toFixed(2).replace('.', ',')}° ${point.lng >= 0 ? 'E' : 'O'}`;
+      setSphereTarget((previous) => (previous?.key === `sphere:${ns}:${ew}`
+        ? previous
+        : {
+          key: `sphere:${ns}:${ew}`,
+          province: '',
+          title: 'Point du globe',
+          kind: 'province',
+          rows: [{ dimension: 'ruler', label: 'Coordonnées', name: `${ns} · ${ew}` }],
+          actions: { article: false, timeline: false },
+        }));
+    };
+    canvas.addEventListener('pointermove', onMove, { passive: true });
+    return () => { canvas.removeEventListener('pointermove', onMove); };
+  }, [isLoaded]);
 
   /**
    * Handles mouse leave from the map.

@@ -17,6 +17,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import styles from './PlaceHover.module.css';
+import { geoPointAt, screenPointFor } from './mapProjection';
 import type { LegendRow, PlaceActions } from './placeTargets';
 
 const SHOW_DELAY_MS = 110;
@@ -362,10 +363,18 @@ export function PlaceHover({
       const target = shownRef.current?.target;
       if (!target) return;
 
-      // Le point est exactement le curseur : aucun lissage, sinon le suivi
-      // « au pixel » ne serait qu'une impression.
-      let ax = pointerRef.current.x;
-      let ay = pointerRef.current.y;
+      // Le point est collé à la surface du globe : on lit le lieu sous le
+      // curseur puis on le reprojette. Carte immobile → il suit le curseur au
+      // pixel ; sphère tournée ou zoomée → il reste sur le même lieu.
+      let ax = Number.NaN;
+      let ay = Number.NaN;
+      const pointer = pointerRef.current;
+      if (Number.isFinite(pointer.x) && Number.isFinite(pointer.y)) {
+        const geo = geoPointAt(pointer.x, pointer.y);
+        const screen = geo ? screenPointFor(geo.lng, geo.lat) : null;
+        if (screen) { ax = screen.x; ay = screen.y; }
+        else { ax = pointer.x; ay = pointer.y; }
+      }
       if (!Number.isFinite(ax) || !Number.isFinite(ay)) {
         ax = shownRef.current?.anchor.x ?? 0;
         ay = shownRef.current?.anchor.y ?? 0;
