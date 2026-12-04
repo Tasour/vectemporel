@@ -36,6 +36,7 @@ import { warmAliases, warmResearchManifest } from '../../../features/placeTimeli
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
 import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
 import type { HoverTarget } from '../../../features/placeTimeline/PlaceHover';
+import { registerMapProjection } from '../../../features/placeTimeline/mapProjection';
 import { openEntityReader, openProvinceReader } from '../../../features/placeTimeline/openReaders';
 import styles from './MapView.module.css';
 import {
@@ -236,7 +237,8 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   }, []);
 
   const [labelTarget, setLabelTarget] = useState<{
-    dimension: string; id: string; name: string; province: string | null; x: number; y: number;
+    dimension: string; id: string; name: string; province: string | null;
+    x: number; y: number; lng: number; lat: number;
   } | null>(null);
   const provinceStateRef = useRef<{
     data: AreaData | null;
@@ -256,7 +258,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
   
   // Cursor position for tooltip positioning
   // Requirement 1.1: Tooltip appears at cursor position
-  const [cursorPosition, setCursorPosition] = useState({ x: 0, y: 0 });
   
   // Selected marker state for popup display
   // Requirement 5.4: WHEN a marker is clicked, THE MapView SHALL display marker details
@@ -606,6 +607,8 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         actions: { article: available, timeline: Boolean(labelTarget.province) },
         x: labelTarget.x,
         y: labelTarget.y,
+        lng: labelTarget.lng,
+        lat: labelTarget.lat,
       };
     }
     if (!tooltipFeatureProps || !metadata) return null;
@@ -619,10 +622,9 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       population: tooltipFeatureProps.p,
       rows: buildLegendRows(tooltipFeatureProps, metadata),
       actions: actionsForProvince(province),
-      x: cursorPosition.x,
-      y: cursorPosition.y,
+      ...(hoverInfo ? { lng: hoverInfo.lngLat[0], lat: hoverInfo.lngLat[1] } : {}),
     };
-  }, [tooltipFeatureProps, metadata, cursorPosition, dismissedFor, labelTarget]);
+  }, [tooltipFeatureProps, metadata, dismissedFor, labelTarget, hoverInfo]);
 
   /**
    * Handles retry action for failed data loading.
@@ -916,6 +918,8 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    */
   const attachMap = useCallback((instance: MapRef | null) => {
     mapRef.current = instance;
+    // La carte de survol a besoin de projeter un point géographique à l'écran.
+    registerMapProjection(() => mapRef.current?.getMap() ?? null);
 
     const map = instance?.getMap();
     if (!map) {
@@ -1162,10 +1166,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * Requirement 5.1, 5.2, 5.3: Marker hover highlight with size increase and highlight stroke
    */
   const handleMouseMove = useCallback((event: MapMouseEvent) => {
-    // Update cursor position for tooltip positioning
-    // Use clientX/clientY for viewport-relative positioning with position: fixed
-    // This ensures the tooltip follows the cursor regardless of container position changes
-    setCursorPosition({ x: event.originalEvent.clientX, y: event.originalEvent.clientY });
     
     // Check if we have features under the cursor
     const features = event.features;
@@ -1206,6 +1206,8 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
             province: provinceUnder,
             x: event.originalEvent.clientX,
             y: event.originalEvent.clientY,
+            lng: event.lngLat.lng,
+            lat: event.lngLat.lat,
           });
           return;
         }
@@ -1238,11 +1240,15 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
                          (properties['provinceId'] as string | undefined) ??
                          (feature.id !== undefined ? String(feature.id) : undefined);
       
-      // Update hover info state
-      setHoverInfo({
-        lngLat: [event.lngLat.lng, event.lngLat.lat],
-        feature: properties,
-        provinceId: provinceId,
+      // Même province : on ne réécrit pas l'état, sinon chaque pixel survolé
+      // déclenche un rendu React de toute la carte.
+      setHoverInfo((previous) => {
+        if (previous && previous.provinceId === provinceId) return previous;
+        return {
+          lngLat: [event.lngLat.lng, event.lngLat.lat],
+          feature: properties,
+          provinceId: provinceId,
+        };
       });
       
       // Update hoveredProvinceId in mapStore for tooltip display

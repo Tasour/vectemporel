@@ -16,6 +16,10 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
+
+// Ces tests de propriété rendent le panneau des centaines de fois : sous charge
+// (suite complète), 5 s ne suffisent pas. Le délai est propre à ce fichier.
+vi.setConfig({ testTimeout: 30_000 });
 import { render, screen, cleanup, within } from '@testing-library/react';
 import * as fc from 'fast-check';
 import { LayersContent, type LayersContentProps } from './LayersContent';

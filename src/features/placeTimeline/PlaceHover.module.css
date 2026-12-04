@@ -239,3 +239,35 @@
   -webkit-user-select: none;
   -webkit-tap-highlight-color: transparent;
 }
+
+/* Ligne de rappel : du point exact jusqu'au bord de la carte. */
+.leader {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1099;
+  overflow: visible;
+}
+
+.leaderPath {
+  fill: none;
+  stroke: #ffffff;
+  stroke-opacity: 0.92;
+  stroke-width: 2;
+  stroke-linecap: round;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.55));
+}
+
+.leaderDot {
+  fill: #ff7f6e;
+  stroke: #ffffff;
+  stroke-width: 2;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+
+/* Au doigt, le point est sous la main : la ligne n'apporte rien. */
+@media (max-width: 900px) {
+  .leader { display: none; }
+}

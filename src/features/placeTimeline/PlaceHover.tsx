@@ -17,6 +17,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import styles from './PlaceHover.module.css';
+import { screenPointFor } from './mapProjection';
 import type { LegendRow, PlaceActions } from './placeTargets';
 
 const SHOW_DELAY_MS = 110;
@@ -43,8 +44,11 @@ export interface HoverTarget {
   population?: number | null;
   rows: LegendRow[];
   actions: PlaceActions;
-  x: number;
-  y: number;
+  x?: number;
+  y?: number;
+  /** Point géographique exact : la carte et sa ligne de rappel s'y accrochent. */
+  lng?: number;
+  lat?: number;
 }
 
 export interface PlaceHoverProps {
@@ -65,7 +69,7 @@ export interface PlaceHoverProps {
 interface Shown {
   target: HoverTarget;
   pinned: boolean;
-  /** Point d'ancrage figé à l'apparition : la carte ne suit plus la souris. */
+  /** Ancrage écran de secours quand la projection géographique est absente. */
   anchor: { x: number; y: number };
 }
 
@@ -89,7 +93,7 @@ export function PlaceHover({
   onOpenEntity,
 }: PlaceHoverProps): React.JSX.Element | null {
   const [shown, setShownState] = useState<Shown | null>(null);
-  const [size, setSize] = useState({ width: CARD_WIDTH, height: 200 });
+  const [, setSize] = useState({ width: CARD_WIDTH, height: 200 });
   // Miroir synchrone de l'état : l'effet de survol ne dépend que de `target`,
   // sinon chaque mise à jour relancerait les minuteries.
   const shownRef = useRef<Shown | null>(null);
@@ -98,6 +102,8 @@ export function PlaceHover({
     setShownState(next);
   }, []);
   const cardRef = useRef<HTMLDivElement | null>(null);
+  const leaderPathRef = useRef<SVGPathElement | null>(null);
+  const leaderDotRef = useRef<SVGCircleElement | null>(null);
   /** Déplacement choisi par l'utilisateur, remis à zéro à chaque nouvelle cible. */
   /**
    * Déplacement de la carte, rangé avec la clé de la cible qu'il concerne :
@@ -109,6 +115,7 @@ export function PlaceHover({
     x: 0,
     y: 0,
   });
+  const dragOffsetRef = useRef<{ key: string | null; x: number; y: number }>({ key: null, x: 0, y: 0 });
   const dragRef = useRef<{
     pointerId: number;
     startX: number;
@@ -154,7 +161,7 @@ export function PlaceHover({
       if (current?.pinned) return;
       showTimer.current = setTimeout(() => {
         showTimer.current = null;
-        setShown({ target, pinned: false, anchor: { x: target.x, y: target.y } });
+        setShown({ target, pinned: false, anchor: { x: target.x ?? 0, y: target.y ?? 0 } });
       }, SHOW_DELAY_MS);
       return;
     }
@@ -180,12 +187,13 @@ export function PlaceHover({
 
   // Une cible épinglée par un tap a la priorité : elle s'affiche sans délai.
   const view: Shown | null = pinnedTarget
-    ? { target: pinnedTarget, pinned: true, anchor: { x: pinnedTarget.x, y: pinnedTarget.y } }
+    ? { target: pinnedTarget, pinned: true, anchor: { x: pinnedTarget.x ?? 0, y: pinnedTarget.y ?? 0 } }
     : shown;
   const viewKey = view?.target.key ?? null;
   // Une autre cible n'hérite pas du déplacement de la précédente.
   const offset = dragOffset.key === viewKey ? dragOffset : { x: 0, y: 0 };
   const moveTo = useCallback((x: number, y: number) => {
+    dragOffsetRef.current = { key: viewKey, x, y };
     setDragOffset({ key: viewKey, x, y });
   }, [viewKey]);
 
@@ -328,6 +336,79 @@ export function PlaceHover({
     return () => observer.disconnect();
   }, [visible, view?.target.key, view?.target.rows.length]);
 
+  /**
+   * Suivi à l'image : la carte et sa ligne de rappel restent collées au point
+   * géographique, même pendant un zoom ou un déplacement de la carte. Tout est
+   * écrit en impératif — aucun rendu React par image.
+   */
+  useEffect(() => {
+    if (!visible) return undefined;
+    let frame = 0;
+    const smooth = { x: Number.NaN, y: Number.NaN };
+    const step = (): void => {
+      frame = requestAnimationFrame(step);
+      const card = cardRef.current;
+      if (!card) return;
+      const target = shownRef.current?.target;
+      if (!target) return;
+
+      // Point d'ancrage : projection réelle, sinon position d'écran d'origine.
+      let ax = Number.NaN;
+      let ay = Number.NaN;
+      if (typeof target.lng === 'number' && typeof target.lat === 'number') {
+        const point = screenPointFor(target.lng, target.lat);
+        if (point) { ax = point.x; ay = point.y; }
+      }
+      if (!Number.isFinite(ax) || !Number.isFinite(ay)) {
+        ax = shownRef.current?.anchor.x ?? 0;
+        ay = shownRef.current?.anchor.y ?? 0;
+      }
+      // Lissage court : la cible bouge par sauts (changement de province,
+      // zoom), la carte glisse vers sa nouvelle place en ~120 ms.
+      if (!Number.isFinite(smooth.x)) { smooth.x = ax; smooth.y = ay; }
+      smooth.x += (ax - smooth.x) * 0.28;
+      smooth.y += (ay - smooth.y) * 0.28;
+
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      const w = card.offsetWidth || CARD_WIDTH;
+      const h = card.offsetHeight || 200;
+      const drag = dragOffsetRef.current;
+      const dx = drag.key === target.key ? drag.x : 0;
+      const dy = drag.key === target.key ? drag.y : 0;
+
+      // Assez loin du point pour que la ligne de rappel soit lisible, et du
+      // côté où la carte a de la place.
+      const gap = 104;
+      const left = smooth.x + gap;
+      const below = smooth.y - 34;
+      const top = below + h > vh - EDGE ? Math.max(EDGE, vh - h - EDGE) : Math.max(EDGE, below);
+      const x = clamp(left + dx, EDGE, vw - w - EDGE);
+      const y = clamp(top + dy, EDGE, vh - h - EDGE);
+      card.style.transform = `translate3d(${String(Math.round(x))}px, ${String(Math.round(y))}px, 0)`;
+
+      // Ligne de rappel : courbe douce du point jusqu'au bord de la carte.
+      const path = leaderPathRef.current;
+      const dot = leaderDotRef.current;
+      if (path && dot) {
+        dot.setAttribute('cx', String(Math.round(smooth.x)));
+        dot.setAttribute('cy', String(Math.round(smooth.y)));
+        const targetX = Math.round(x);
+        const targetY = Math.round(y + Math.min(h * 0.32, 52));
+        const fromX = Math.round(smooth.x);
+        const fromY = Math.round(smooth.y);
+        const midX = Math.round((fromX + targetX) / 2);
+        path.setAttribute(
+          'd',
+          `M${String(fromX)},${String(fromY)} C${String(midX)},${String(fromY)} `
+            + `${String(midX)},${String(targetY)} ${String(targetX)},${String(targetY)}`,
+        );
+      }
+    };
+    frame = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(frame);
+  }, [visible, dragOffset]);
+
   const stop = useCallback((event: { stopPropagation: () => void }) => {
     // Sans ça, le clic remonte jusqu'à la carte : elle sélectionne la zone
     // située sous le bouton et repose aussitôt la carte — la croix ne fermait
@@ -343,20 +424,6 @@ export function PlaceHover({
   // Placement à partir de l'ancrage figé : à droite du point, ou au-dessus
   // quand le bas de l'écran n'a pas la place. Le calcul ne dépend pas de
   // l'épinglage, donc la carte ne sursaute pas quand elle s'épingle.
-  const viewportWidth = typeof window === 'undefined' ? 1024 : window.innerWidth;
-  const viewportHeight = typeof window === 'undefined' ? 768 : window.innerHeight;
-  const width = Math.min(size.width, viewportWidth - 2 * EDGE);
-  const height = size.height;
-  const anchoredLeft = anchor.x + 16;
-  const anchoredBelow = anchor.y + 16;
-  const anchoredAbove = anchor.y - height - 16;
-  const anchoredTop = anchoredBelow + height > viewportHeight - EDGE && anchoredAbove >= EDGE
-    ? anchoredAbove
-    : anchoredBelow;
-  // Le déplacement de l'utilisateur s'ajoute à l'ancrage, puis on borne :
-  // la carte ne peut jamais sortir de la fenêtre.
-  const left = clamp(anchoredLeft + offset.x, EDGE, viewportWidth - width - EDGE);
-  const top = clamp(anchoredTop + offset.y, EDGE, viewportHeight - height - EDGE);
 
   const card = (
     <div
@@ -384,7 +451,7 @@ export function PlaceHover({
         view.pinned ? styles['pinned'] : '',
         dragging ? styles['dragging'] : '',
       ].filter(Boolean).join(' ')}
-      style={{ left, top }}
+      style={{ left: 0, top: 0 }}
       role="group"
       aria-label={`Actions pour ${current.title}`}
       data-testid="place-hover"
@@ -478,5 +545,14 @@ export function PlaceHover({
   // Portail : sans lui, la carte reste enfermée dans le contexte d'empilement
   // de la carte MapLibre (z-index 1) et passe DERRIÈRE la frise dès qu'on la
   // déplace dessus — le geste semblait alors annuler la carte.
-  return typeof document === 'undefined' ? card : createPortal(card, document.body);
+  const layer = (
+    <>
+      <svg className={styles['leader']} aria-hidden="true" data-testid="hover-leader">
+        <path ref={leaderPathRef} className={styles['leaderPath']} d="" />
+        <circle ref={leaderDotRef} className={styles['leaderDot']} r="3" cx="-99" cy="-99" />
+      </svg>
+      {card}
+    </>
+  );
+  return typeof document === 'undefined' ? layer : createPortal(layer, document.body);
 }
