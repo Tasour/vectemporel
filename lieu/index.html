@@ -131,6 +131,14 @@ svg text{fill:var(--ink)}
 /* Barre d'actions mobile : masquée sur bureau. */
 #mbar{display:none}
 
+/* Bandes de vide : hachures discrètes, jamais au premier plan. */
+.gap rect{fill:var(--band);stroke:var(--grid);stroke-dasharray:4 4}
+.gap .gapTx{font:600 9.5px var(--mono);fill:var(--faint);letter-spacing:.02em;text-anchor:start}
+
+/* Pastille du nom d'événement, posée sur le nœud. */
+.node .chipbg{stroke-width:1;stroke-opacity:.75;fill-opacity:.92}
+.node .chiptx{font:600 10.5px Inter,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:none;pointer-events:auto}
+
 /* ====================== MOBILE ====================== */
 @media (max-width: 900px){
   /* Le document défile : on peut enfin descendre jusqu'au bas de la frise. */
@@ -387,6 +395,12 @@ LANES.forEach(L=>{
   ls.forEach((s,i)=>{const h=d3.hsl(L.color);h.h+=s.sub*16;h.l=Math.min(.74,Math.max(.4,h.l+((i%3)-1)*.06));s.col=h.formatHex();});
 });
 const events=[],evById=new Map();
+/* Certains libellés arrivent encodés (« Andr%C3%A9 », tiret %E2%80%93). */
+function pretty(text){
+  let v=String(text??"");
+  if(v.includes("%")){try{v=decodeURIComponent(v);}catch{}}
+  return v.replace(/_/g," ");
+}
 const addEv=e=>{events.push(e);evById.set(e.id,e);return e;};
 segs.forEach(s=>{
   let kind="root";
@@ -436,11 +450,12 @@ function fmtLab(e){return (e.ap?"≈":"")+fmtShort(e.t);}
 function fmtTick(t){return t<0?Math.abs(t)+" av. J.-C.":(t<1000?t+" ap. J.-C.":String(t));}
 
 /* ====================== ÉTAT ====================== */
-const st={view:"branch",scale:"adaptive",flip:false,zoom:1,crit:false,
+const st={view:"gantt",scale:"adaptive",flip:false,zoom:1,crit:false,
   lanes:Object.fromEntries(LANES.map(l=>[l.id,true])),q:"",cursor:START,sel:null,hover:null};
 const G={left:122,labelW:640,graphEnd:0,logX:0,W:0,H:0,subGap:22};
+let labelFitDone=false;
 const TOP0=74;
-let LG={},Y=null,YF=true,Hr=0,fit=1,miniK=1,vevents=[],vsegs=[],conns=[];
+let LG={},Y=null,YF=true,Hr=0,fit=1,miniK=1,vevents=[],vsegs=[],conns=[],GAPS=[];
 
 const scroller=$("#scroller");
 const svg=d3.select("#main"),head=d3.select("#head");
@@ -448,7 +463,7 @@ const defs=svg.append("defs");
 defs.html('<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ffd166"/></marker>'+
   '<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>');
 const gBands=svg.append("g"),gTicks=svg.append("g"),gRow=svg.append("g"),gLead=svg.append("g"),gConn=svg.append("g"),
-  gSeg=svg.append("g"),gDeps=svg.append("g"),gHeadm=svg.append("g"),gNode=svg.append("g"),gLab=svg.append("g"),gCur=svg.append("g").attr("class","cur");
+  gGap=svg.append("g"),gSeg=svg.append("g"),gDeps=svg.append("g"),gHeadm=svg.append("g"),gNode=svg.append("g"),gLab=svg.append("g"),gCur=svg.append("g").attr("class","cur");
 gRow.append("rect").attr("class","rowhl");
 const hGroup=head.append("g");
 
@@ -467,6 +482,15 @@ function buildScale(){
   if(st.scale==="git"){base=t=>gS(t);H=gH;}
   else if(st.scale==="linear"){const k=2*z;H=(END-START)*k;base=t=>(t-START)*k;}
   else{H=gH*1.3;base=t=>H*(0.28*(t-START)/(END-START)+0.72*gS(t)/gH);}
+  // Vides de plus de 80 ans : on les montre, sinon la carte n'affiche qu'une
+  // grande plage muette dont on ne sait pas si elle est vide ou cassée.
+  GAPS=[];
+  if(st.scale!=="git"){
+    for(let i=1;i<times.length;i++){
+      const a=times[i-1],b=times[i];
+      if(b-a>=80)GAPS.push({a,b,years:b-a});
+    }
+  }
   Hr=H;YF=!st.flip;
   const flip=st.flip;
   Y=t=>{t=Math.max(START,Math.min(END,t));return TOP0+(flip?H-base(t):base(t));};
@@ -511,7 +535,7 @@ function ticks(){
 function layout(){
   buildScale();
   const vl=LANES.filter(L=>st.lanes[L.id]);
-  const sg=st.view==="gantt"?30:22;G.subGap=sg;
+  const sg=st.view==="gantt"?32:22;G.subGap=sg;
   let x=G.left+14;LG={};
   vl.forEach(L=>{const w=Math.max(116,L.subs*sg+40);LG[L.id]={x0:x,w:w,b:x+(w-(L.subs-1)*sg)/2};x+=w;});
   G.graphEnd=x;G.logX=x+34;G.W=G.logX+G.labelW;
@@ -519,6 +543,8 @@ function layout(){
   const dirB=st.flip?1:-1;
   vevents=events.filter(e=>st.lanes[e.lane]);
   vevents.forEach(e=>{e.x=sx(e.lane,e.sub);e.y=Y(e.t);});
+  // Pastilles de nom : une sur deux à droite du nœud, les autres à gauche.
+  vevents.slice().sort((a,b)=>a.y-b.y).forEach((e,i)=>{e.chipSide=i%2?1:-1;});
   vsegs=segs.filter(s=>st.lanes[s.lane]);conns=[];
   vsegs.forEach(s=>{
     const x0=sx(s.lane,s.sub);let ya=Y(s.start),yb=Y(s.end);
@@ -595,6 +621,24 @@ function render(animate){
     this.__init=1;
   });
 
+  /* vides : bandes hachurées « N ans sans changement » */
+  const gp=gGap.selectAll("g.gap").data(GAPS,d=>d.a+"-"+d.b);
+  gp.exit().remove();
+  const gpe=gp.enter().append("g").attr("class","gap");
+  gpe.append("rect");gpe.append("text").attr("class","gapTx");
+  gpe.merge(gp).each(function(d){
+    const y0=Y(d.a),y1=Y(d.b);
+    const y=Math.min(y0,y1),h=Math.max(14,Math.abs(y1-y0));
+    const g=d3.select(this);
+    g.select("rect").attr("x",G.left-2).attr("y",y).attr("width",G.graphEnd-G.left+4).attr("height",h).attr("rx",4);
+    const tx=g.select(".gapTx");
+    if(h>=26){
+      tx.attr("x",G.left+6).attr("y",y+h/2+3.5).text("— "+d.years+" ans sans changement —").style("opacity",1);
+    }else{
+      tx.text("").style("opacity",0);
+    }
+  });
+
   /* segments (lignes de branche / barres Gantt) */
   const gantt=st.view==="gantt";
   const sg=gSeg.selectAll("g.sgm").data(vsegs,d=>d.id);
@@ -604,7 +648,7 @@ function render(animate){
   sE.on("mouseenter",(ev,d)=>hover(evById.get(d.id),ev)).on("mousemove",moveTip).on("mouseleave",()=>hover(null))
     .on("click",(ev,d)=>select(evById.get(d.id)));
   sE.merge(sg).classed("c",d=>d.crit).each(function(d){
-    const tr=mk(this),g=d3.select(this),w=gantt?22:(d.sub===0?6:4.5);
+    const tr=mk(this),g=d3.select(this),w=gantt?28:(d.sub===0?6:4.5);
     const r=g.select("rect").attr("fill",d.col);
     const rx=gantt?6:w/2;
     if(this.__init)tr(r).attr("x",d.g.x-w/2).attr("y",d.g.y).attr("width",w).attr("height",Math.max(d.g.h,.5)).attr("rx",rx);
@@ -646,7 +690,16 @@ function render(animate){
   nd.exit().remove();
   const nE=nd.enter().append("g").attr("class","node").attr("transform",d=>"translate("+d.x+","+d.y+")");
   nE.append("circle").attr("class","pulse");nE.append("circle").attr("class","ring");nE.append("circle").attr("class","core");
+  /* Pastille du nom de l'événement, posée sur le nœud. */
+  nE.append("rect").attr("class","chipbg");
+  nE.append("text").attr("class","chiptx");
   nE.on("mouseenter",(ev,d)=>hover(d,ev)).on("mousemove",moveTip).on("mouseleave",()=>hover(null)).on("click",(ev,d)=>select(d));
+  /* Cliquer le rectangle ouvre l'article Wikipédia de l'entité du changement. */
+  nE.selectAll(".chipbg, .chiptx").on("click",(ev,d)=>{
+    ev.stopPropagation();
+    if(d.seg&&d.seg.ent){emitEntity(d.seg);return;}
+    select(d);
+  }).style("cursor","pointer");
   nE.attr("tabindex",0).attr("role","button")
     .attr("aria-label",d=>d.name+", "+fmtY(d.t,d.ap)+" — "+LBY[d.lane].name);
   nE.each(function(d){
@@ -657,12 +710,33 @@ function render(animate){
     const c=g.select(".core").attr("r",d.kind==="end"?r-.5:r);
     if(d.kind==="end")c.attr("fill","var(--bg)").style("stroke",d.col).style("stroke-width",2.6);
     else c.attr("fill",d.col);
+
   });
   nE.merge(nd).classed("c",d=>d.crit).each(function(d){
     const tr=mk(this);
     if(this.__init)tr(d3.select(this)).attr("transform","translate("+d.x+","+d.y+")");
     else d3.select(this).attr("transform","translate("+d.x+","+d.y+")");
     this.__init=1;
+
+    /* Pastille du nom, à cheval sur le nœud, alternée droite/gauche. */
+    const g=d3.select(this);
+    const label=pretty(d.title||d.name||"").trim();
+    const short=label.length>30?label.slice(0,29)+"…":label;
+    const tx=g.select(".chiptx").text(short);
+    const node=tx.node();
+    const tw=node&&node.getComputedTextLength?node.getComputedTextLength():short.length*6.2;
+    let side=d.chipSide===undefined?1:d.chipSide;
+    let x0=side>0?9:-(tw+18);
+    // Une pastille ne sort jamais du cadre : si elle déborde à gauche, on la
+    // bascule à droite du nœud.
+    // Rester à droite de la colonne des dates (G.left), sinon la pastille
+    // recouvrirait les années.
+    if(d.x+x0<G.left+4){side=1;x0=9;}
+    g.select(".chipbg")
+      .attr("x",x0).attr("y",-10).attr("width",tw+16).attr("height",19).attr("rx",7)
+      .style("fill","color-mix(in srgb,"+d.col+" 24%, var(--bg))")
+      .style("stroke",String(d.col));
+    tx.attr("x",x0+8).attr("y",4).attr("text-anchor","start");
   });
 
   /* journal (étiquettes) */
@@ -673,12 +747,13 @@ function render(animate){
   bE2.append("text").attr("class","pt").attr("x",23).attr("y",3.5).text(d=>LBY[d.lane].short);
   bE2.append("text").attr("class","ld").attr("x",56).attr("y",4).text(d=>fmtLab(d));
   bE2.append("text").attr("class","lvv").attr("x",118).attr("y",4).attr("fill",d=>LBY[d.lane].color).text(d=>d.ver);
-  bE2.append("text").attr("class","lt").attr("x",176).attr("y",4).text(d=>d.title);
+  bE2.append("text").attr("class","lt").attr("x",176).attr("y",4).text(d=>pretty(d.title));
   bE2.append("rect").attr("class","hit").attr("x",-4).attr("y",-11).attr("width",G.labelW).attr("height",22);
   bE2.on("mouseenter",(ev,d)=>hover(d,ev)).on("mousemove",moveTip).on("mouseleave",()=>hover(null)).on("click",(ev,d)=>select(d));
   bE2.merge(lb).classed("c",d=>d.crit).each(function(d){
     const tr=mk(this);
     const tf="translate("+G.logX+","+d.ly+")";
+    d3.select(this).select(".lt").text(pretty(d.title));
     if(this.__init)tr(d3.select(this)).attr("transform",tf);else d3.select(this).attr("transform",tf);
     this.__init=1;
   });
@@ -908,6 +983,11 @@ function play(){
   });
 }
 
+/* L'interface reflète l'état réel : la vue Gantt est celle par défaut. */
+document.querySelectorAll('.sw[data-k="view"] button').forEach(b=>{
+  b.classList.toggle("on",b.dataset.v===st.view);
+});
+
 /* ====================== BARRE D'OUTILS ====================== */
 document.querySelectorAll(".sw").forEach(sw=>sw.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
@@ -983,6 +1063,19 @@ if(window.ResizeObserver)new ResizeObserver(()=>applyFit()).observe(scroller);
 buildCritBox();renderSel();
 if(window.innerWidth>1700)$("#side").classList.remove("closed");
 layout();render(false);applyFit();
+/* Largeur de la colonne journal : mesurée sur le texte réel, une seule fois.
+   Sans cela, un titre long était coupé à droite (640 px codés en dur). */
+(function fitLabelColumn(){
+  if(labelFitDone)return;
+  labelFitDone=true;
+  const svgEl=svg.node();
+  if(!svgEl)return;
+  let need=0;
+  document.querySelectorAll("#main .lab .lt").forEach((n)=>{const w=n.getComputedTextLength?n.getComputedTextLength():0;if(w>need)need=w;});
+  if(!need)return;
+  const target=Math.max(380,Math.min(900,176+need+28));
+  if(Math.abs(target-G.labelW)>8){G.labelW=target;layout();render(false);applyFit();}
+})();
 const startYear = Number(GEO.year);
 const safeStart = Number.isFinite(startYear) ? Math.max(START, Math.min(END, startYear)) : START;
 setCursor(safeStart,false);
