@@ -50,7 +50,9 @@ export function ParcoursPage(): React.ReactElement {
     const guard = { cancelled: false };
     void (async () => {
       try {
-        const response = await fetch(`${import.meta.env.BASE_URL}parcours/${slug}/index.json`);
+        // `document.baseURI` tient compte du sous-dossier de publication
+        // (/vectemporel/ sur GitHub Pages) ; `BASE_URL` ne le fait pas ici.
+        const response = await fetch(new URL(`parcours/${slug}/index.json`, document.baseURI).toString());
         if (!response.ok) throw new Error(String(response.status));
         const data = (await response.json()) as Parcours;
         if (guard.cancelled) return;
