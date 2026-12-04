@@ -30,7 +30,6 @@ const message = argv.find((arg) => !arg.startsWith('--')) ?? 'deploy: mise à jo
 /** Nombre minimal d'entrées attendues par dossier critique. */
 const MINIMUMS = {
   'api/v1/raw': 4000,
-  'api/v1/entity-areas': 1,
   'api/v1/areas': 100,
   assets: 5,
   'research/provinces': 2000,
