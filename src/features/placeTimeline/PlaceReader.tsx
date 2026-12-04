@@ -147,6 +147,12 @@ function ReaderShell({ target, onClose }: ReaderShellProps): React.JSX.Element {
         }
         return;
       }
+      // Voyage dans le temps : déplacer le curseur de la frise change l'année
+      // de la carte derrière le lecteur.
+      if (data?.type === 'vectemporel:cursor' && typeof data.year === 'number') {
+        useTimelineStore.getState().setYear(Math.round(data.year));
+        return;
+      }
       if (data?.type !== 'vectemporel:open-entity' || !data.name) return;
       const allowed: EntityDimension[] = ['ruler', 'culture', 'religion', 'religionGeneral'];
       const dimension = data.dimension && allowed.includes(data.dimension as EntityDimension)

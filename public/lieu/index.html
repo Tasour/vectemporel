@@ -131,6 +131,13 @@ svg text{fill:var(--ink)}
 /* Barre d'actions mobile : masquée sur bureau. */
 #mbar{display:none}
 
+/* Récit & population dans le panneau latéral. */
+.storyList{list-style:none;margin:6px 0 0;padding:0;font-size:12px}
+.storyRow{padding:5px 7px;border-left:3px solid #3d9bff;margin:5px 0;background:var(--band);border-radius:0 7px 7px 0}
+.storyRow b{display:block;color:var(--ink)}
+.storyRow em{display:block;color:var(--faint);font-style:normal;font-family:var(--mono);font-size:10.5px}
+#popBox svg{display:block}
+
 /* Profil de territoire : colonne de gauche. */
 .profArea{fill:color-mix(in srgb,#3d9bff 26%, transparent);stroke:#8cc4ff;stroke-width:1}
 .profPeak{stroke:var(--crit);stroke-width:1.5;stroke-dasharray:3 3}
@@ -275,6 +282,10 @@ svg text{fill:var(--ink)}
     <div id="selBox"></div>
     <h3>Dépendances critiques</h3>
     <div id="critBox"></div>
+    <h3>Récit</h3>
+    <div id="storyBox"></div>
+    <h3>Population</h3>
+    <div id="popBox"></div>
     <h3>Légende</h3>
     <div class="leg">
       <svg width="22" height="16"><circle cx="11" cy="8" r="7" fill="#3d9bff" stroke="#3d9bff" stroke-opacity=".4" stroke-width="3"/></svg><span>version majeure (changement de souverain, de religion, de langue…)</span>
@@ -704,6 +715,66 @@ function fmtArea(km2){
   return Math.round(km2)+" km²";
 }
 
+/* ====================== RÉCIT & POPULATION ====================== */
+/** Phrase de situation à une année : ce qui gouverne, la culture, la religion. */
+function situationAt(t){
+  const parts=[];
+  LANES.forEach(L=>{
+    const seg=entityAt(L.id,t)||segs.filter(s=>s.lane===L.id&&s.start<=t).sort((a,b)=>b.start-a.start)[0];
+    if(seg)parts.push({lane:L,seg});
+  });
+  return parts;
+}
+/** Récit : les périodes du couloir souverain, en phrases. */
+function buildStory(){
+  const box=document.getElementById("storyBox");
+  if(!box)return;
+  const lane=LANES.find(L=>L.id==="sov");
+  const list=segs.filter(s=>s.lane==="sov").sort((a,b)=>a.start-b.start);
+  if(!list.length){box.innerHTML='<p class="mut">Aucune période documentée.</p>';return;}
+  // On fusionne les périodes consécutives de même entité.
+  const merged=[];
+  list.forEach(s=>{
+    const last=merged[merged.length-1];
+    if(last&&last.ent&&s.ent&&last.ent.id===s.ent.id&&Math.abs(last.end-s.start)<1){last.end=s.end;return;}
+    merged.push({start:s.start,end:s.end,name:s.name,ent:s.ent,lane:s.lane});
+  });
+  const longest=merged.slice().sort((a,b)=>(b.end-b.start)-(a.end-a.start)).slice(0,6);
+  const rows=longest.map(p=>{
+    const years=fmtShort(p.start)+" → "+fmtShort(p.end);
+    const dur=Math.round(p.end-p.start);
+    return '<li class="storyRow"><b>'+esc(p.name)+'</b><em>'+years+' · '+dur+' ans</em></li>';
+  }).join("");
+  const now=situationAt(st.cursor).map(p=>p.lane.name.toLowerCase()+" : <b>"+esc(p.seg.name)+"</b>").join(" · ");
+  box.innerHTML='<p class="mut">En '+fmtShort(st.cursor)+' — '+now+'.</p>'+
+    '<ol class="storyList">'+rows+'</ol>'+
+    '<p class="mut" style="font-size:11px">Les six périodes les plus longues.</p>';
+}
+/** Courbe de population de la province, avec le curseur. */
+function drawPopulation(){
+  const box=document.getElementById("popBox");
+  if(!box)return;
+  const data=(P.population||[]).filter(([,v])=>v>0);
+  if(data.length<2){box.innerHTML='<p class="mut">Population non documentée.</p>';return;}
+  const W=286,H=84,pad=6;
+  const t0=data[0][0],t1=data[data.length-1][0];
+  let max=0;data.forEach(([,v])=>{if(v>max)max=v;});
+  const x=t=>pad+((t-t0)/(t1-t0||1))*(W-pad*2);
+  const y=v=>H-pad-(v/max)*(H-pad*2);
+  const line=data.map(([t,v])=>(x(t).toFixed(1)+","+y(v).toFixed(1))).join(" ");
+  let peak=data[0];data.forEach(p=>{if(p[1]>peak[1])peak=p;});
+  const cx=x(st.cursor);
+  box.innerHTML=
+    '<svg viewBox="0 0 '+W+' '+H+'" width="100%" height="'+H+'" role="img" aria-label="Population de la province au fil du temps">'+
+    '<polyline points="'+line+'" fill="none" stroke="#2ed3b7" stroke-width="1.6"/>'+
+    '<line x1="'+cx+'" x2="'+cx+'" y1="0" y2="'+H+'" stroke="#ff7f6e" stroke-width="1.2"/>'+
+    '<circle cx="'+x(peak[0])+'" cy="'+y(peak[1])+'" r="3" fill="#ffd166"/>'+
+    '<text x="'+x(peak[0])+'" y="'+(y(peak[1])-6)+'" font-size="9" fill="#ffd166" text-anchor="middle">'+fmtShort(peak[0])+' · '+peak[1].toLocaleString("fr-FR")+'</text>'+
+    '<text x="'+pad+'" y="'+(H-1)+'" font-size="9" fill="#8ea9c0">'+fmtShort(t0)+'</text>'+
+    '<text x="'+(W-pad)+'" y="'+(H-1)+'" font-size="9" fill="#8ea9c0" text-anchor="end">'+fmtShort(t1)+'</text>'+
+    '</svg>';
+}
+
 /* ====================== RENDU ====================== */
 function render(animate){
   const T=d3.transition().duration(animate?650:0).ease(d3.easeCubicInOut);
@@ -762,6 +833,8 @@ function render(animate){
 
   /* profil de territoire : surface de l'entité le long des années */
   drawProfile();
+  buildStory();
+  drawPopulation();
 
   /* vides : bandes hachurées « N ans sans changement » */
   const gp=gGap.selectAll("g.gap").data(GAPS,d=>d.a+"-"+d.b);
@@ -996,6 +1069,15 @@ function setCursor(t,follow){
   gCur.attr("transform","translate(0,"+y+")");
   // L'entité du profil dépend de l'année : on la remet à jour avec le curseur.
   if(typeof drawProfile==="function")drawProfile();
+  if(typeof buildStory==="function")buildStory();
+  if(typeof drawPopulation==="function")drawPopulation();
+  // Voyage dans le temps : la carte suit le curseur de la frise.
+  if(!window.__cursorSent){window.__cursorSent=0;}
+  const now=Date.now();
+  if(now-window.__cursorSent>140){
+    window.__cursorSent=now;
+    if(window.parent!==window)window.parent.postMessage({type:"vectemporel:cursor",year:Math.round(t)},"*");
+  }
   gCur.select(".hd text").text(fmtShort(t));
   updateHeader();updateHeadBox();updateMiniCursor();
   if(follow)scrollToY(y,false,.4);

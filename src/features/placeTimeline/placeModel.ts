@@ -104,6 +104,8 @@ export interface PlacePayload {
   generatedAt: string;
   /** Aire des entités du lieu, par année : « dimension:id » → [[an, km²]]. */
   areas?: Record<string, [number, number][]>;
+  /** Population de la province, année par année (0 quand inconnue). */
+  population?: [number, number][];
 }
 
 export interface PlaceModelInput {
@@ -583,6 +585,9 @@ export function buildPlacePayload(input: PlaceModelInput): PlacePayload {
   ];
 
   return {
+    population: series
+      .map((point) => [point.year, point.data?.[4] ?? 0] as [number, number])
+      .filter(([, value]) => value > 0),
     geo: {
       lat: input.lat,
       lon: input.lon,
