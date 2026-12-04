@@ -1,6 +1,6 @@
 /* Miroir API local — sert les réponses extraites de l'API Chronas, sans réseau externe. */
 const PREFIX = new URL('./api/v1/', self.location.href).pathname;
-const BUILD_VERSION = '8d2312e00f';
+const BUILD_VERSION = '59556bcb3d';
 const CACHE_NAME = `vectemporel-api-${BUILD_VERSION}`;
 const CACHE_PREFIX = 'vectemporel-api-';
 const SHELL_CACHE = `vectemporel-shell-${BUILD_VERSION}`;
@@ -89,6 +89,18 @@ self.addEventListener('fetch', (event) => {
         const hit = await cache.match(event.request, { ignoreSearch: true });
         if (hit) return hit;
         return fetch(event.request);
+      })());
+      return;
+    }
+    if (url.pathname.includes('/parcours/')) {
+      // Cours : manifeste et quizz sont petits et doivent être là hors ligne.
+      event.respondWith((async () => {
+        const cache = await caches.open(SHELL_CACHE);
+        const hit = await cache.match(event.request);
+        if (hit) return hit;
+        const response = await fetch(event.request);
+        if (response.ok) await cache.put(event.request, response.clone());
+        return response;
       })());
       return;
     }
