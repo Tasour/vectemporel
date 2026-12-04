@@ -391,9 +391,21 @@ function BlockView({ parcours, target, onDone }: BlockViewProps): React.ReactEle
   };
 
   const focus = block.focus;
-  const mapHref = focus
-    ? `/#/?year=${String(focus.year ?? '')}`
+  // L'encart suit le bloc : année, lieu et zoom, dans un iframe de la carte
+  // en mode « embed » (sans frise ni barre d'outils).
+  const mapSrc = focus
+    ? (() => {
+      const params = new URLSearchParams();
+      params.set('embed', '1');
+      if (focus.year !== undefined) params.set('year', String(focus.year));
+      // Sans point précis (une période, un concept), on cadre la France : le
+      // cours est français, et une carte vide n'apprend rien.
+      const place = focus.place ?? [2.2, 46.6];
+      params.set('pos', `${place[1].toFixed(2)},${place[0].toFixed(2)},${focus.place ? '4.5' : '4'}`);
+      return new URL(`index.html?${params.toString()}`, document.baseURI).toString();
+    })()
     : null;
+  const mapHref = mapSrc;
 
   return (
     <>
@@ -401,6 +413,12 @@ function BlockView({ parcours, target, onDone }: BlockViewProps): React.ReactEle
         <span>{block.minutes} min</span>
         <span>{block.objective}</span>
       </p>
+      {mapSrc && (
+        <div className={styles['mapPanel']}>
+          <iframe src={mapSrc} title={`Carte — ${block.title}`} loading="lazy" />
+        </div>
+      )}
+
       {focus && (
         <p className={styles['meta']}>
           <span>

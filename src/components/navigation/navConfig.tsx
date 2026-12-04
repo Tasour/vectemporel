@@ -21,7 +21,7 @@ import type React from 'react';
 import {
   LayersIcon,
   DiscoverIcon,
-  RandomIcon,
+  CourseIcon,
   SettingsIcon,
   CollectionsIcon,
   PlayIcon,
@@ -32,6 +32,7 @@ import {
  * Action types for navigation items that don't navigate to a route.
  */
 export type NavAction =
+  | 'cours'
   | 'layers'
   | 'collections'
   | 'discover'
@@ -92,10 +93,12 @@ export const NAV_ITEMS: NavItemConfig[] = [
     section: 'top',
   },
   {
-    id: 'random',
-    icon: <RandomIcon />,
-    label: 'Random Article',
-    action: 'random',
+    id: 'cours',
+    icon: <CourseIcon />,
+    label: 'Cours',
+    action: 'cours',
+    // Route directe : le parcours est une page plein écran, pas un tiroir.
+    to: '/parcours/france',
     section: 'top',
   },
   {

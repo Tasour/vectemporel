@@ -8,7 +8,7 @@
  * all required navigation items SHALL be present:
  * - Layers icon
  * - Discover icon (compass)
- * - Random icon (dice)
+ * - Cours icon (livre)
  * - Settings icon
  * - Collections icon
  * - Play icon (gamepad)
@@ -48,13 +48,13 @@ const mockUseNavigationStore = useNavigationStore as unknown as ReturnType<typeo
  * These match the production sidebar at https://chronas.org
  * 
  * Local v0 order:
- * Top: Layers, Discover, Random, Settings
+ * Top: Layers, Discover, Cours, Settings
  * Bottom: Collections, Play, Help
  */
 const REQUIRED_NAV_ITEMS = [
   { id: 'layers', label: 'Layers' },
   { id: 'discover', label: 'Discover' },
-  { id: 'random', label: 'Random Article' },
+  { id: 'cours', label: 'Cours' },
   { id: 'settings', label: 'Configuration' },
   { id: 'collections', label: 'Collections' },
   { id: 'play', label: 'Play' },
@@ -162,7 +162,7 @@ describe('Sidebar Property Tests', () => {
      *
      * For any rendered Left_Sidebar in collapsed state, all required navigation items
      * SHALL be present matching production (https://chronas.org):
-     * Top: Layers, Discover, Random, Settings
+     * Top: Layers, Discover, Cours, Settings
      * Bottom: Support, Collections, Play, Help, Logout
      */
 
@@ -208,7 +208,7 @@ describe('Sidebar Property Tests', () => {
       );
     });
 
-    it('should contain Random navigation item for any sidebar state', () => {
+    it('should contain Cours navigation item for any sidebar state', () => {
       fc.assert(
         fc.property(
           sidebarPropsArbitrary,
@@ -219,8 +219,8 @@ describe('Sidebar Property Tests', () => {
             setupMocks(uiState, authState, navState);
             const { unmount } = renderSidebar(props);
 
-            const randomItem = screen.getByTestId('nav-item-random');
-            expect(randomItem).toBeInTheDocument();
+            const courseItem = screen.getByTestId('nav-item-cours');
+            expect(courseItem).toBeInTheDocument();
 
             unmount();
           }
@@ -472,12 +472,12 @@ describe('Sidebar Property Tests', () => {
             setupMocks(uiState, authState, navState);
             const { container, unmount } = renderSidebar(props);
 
-            // Top section items: layers, discover, random, settings
+            // Top section items: layers, discover, cours, settings
             const topSection = container.querySelector('[aria-label="Primary navigation"]');
             expect(topSection).toBeInTheDocument();
             expect(topSection?.querySelector('[data-testid="nav-item-layers"]')).toBeInTheDocument();
             expect(topSection?.querySelector('[data-testid="nav-item-discover"]')).toBeInTheDocument();
-            expect(topSection?.querySelector('[data-testid="nav-item-random"]')).toBeInTheDocument();
+            expect(topSection?.querySelector('[data-testid="nav-item-cours"]')).toBeInTheDocument();
             expect(topSection?.querySelector('[data-testid="nav-item-settings"]')).toBeInTheDocument();
 
             // Bottom section items: collections, play, help

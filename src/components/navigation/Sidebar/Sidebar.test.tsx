@@ -123,7 +123,7 @@ describe('Sidebar', () => {
       // Production-matching icons: Layers, Discover, Random, Settings
       expect(screen.getByTestId('nav-item-layers')).toBeInTheDocument();
       expect(screen.getByTestId('nav-item-discover')).toBeInTheDocument();
-      expect(screen.getByTestId('nav-item-random')).toBeInTheDocument();
+      expect(screen.getByTestId('nav-item-cours')).toBeInTheDocument();
       expect(screen.getByTestId('nav-item-settings')).toBeInTheDocument();
     });
 

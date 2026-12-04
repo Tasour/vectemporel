@@ -89,7 +89,12 @@ export async function loadBlockArticle(lang: string, title: string): Promise<Blo
       const data = (await response.json()) as { parse?: { text?: { '*': string } } };
       const raw = data.parse?.text?.['*'];
       if (raw) {
-        const article: BlockArticle = { title, lang, url: pageUrl, html: sanitizeHtml(raw) };
+        // Les feuilles de style embarquées par Wikipédia sortent en texte brut
+        // dans le rendu : on les retire avant l'assainissement.
+        const cleaned = raw
+          .replace(/<style[\s\S]*?<\/style>/giu, '')
+          .replace(/<link[^>]*>/giu, '');
+        const article: BlockArticle = { title, lang, url: pageUrl, html: sanitizeHtml(cleaned) };
         memory.set(key, article);
         return article;
       }

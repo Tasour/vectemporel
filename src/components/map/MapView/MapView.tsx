@@ -927,6 +927,22 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    */
   const handleLoad = useCallback(() => {
     setIsLoaded(true);
+    // Mode intégré (encart du cours) : la position demandée doit être
+    // appliquée explicitement, sinon la carte revient à sa vue par défaut
+    // et réécrit `pos` dans l'URL.
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('embed') !== '1') return;
+    const raw = params.get('pos');
+    if (!raw) return;
+    const parts = raw.split(',').map((v) => Number.parseFloat(v));
+    const lat = parts[0];
+    const lng = parts[1];
+    const zoom = parts[2];
+    if (lat === undefined || lng === undefined || zoom === undefined) return;
+    if (!Number.isFinite(lat) || !Number.isFinite(lng) || !Number.isFinite(zoom)) return;
+    const map = mapRef.current?.getMap();
+    if (!map) return;
+    map.jumpTo({ center: [lng, lat], zoom });
   }, []);
 
   /**

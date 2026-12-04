@@ -677,10 +677,30 @@ export type MapStore = MapState & MapActions;
  * Requirement 2.2: THE MapStore SHALL initialize viewport with default values
  * (latitude: 37, longitude: 37, zoom: 2.5, minZoom: 2, bearing: 0, pitch: 0)
  */
+/**
+ * Position demandée dans l'URL (`pos=lat,lng,zoom`), lue **au chargement**.
+ *
+ * La carte est créée avec `initialViewState` : la position doit être connue
+ * avant le montage. Un effet React arrive trop tard et la carte revient à sa
+ * vue par défaut — c'est ce qui faisait démarrer l'encart du cours sur le
+ * Moyen-Orient.
+ */
+function viewportFromUrl(): Partial<ViewportState> | null {
+  if (typeof window === 'undefined') return null;
+  const raw = new URLSearchParams(window.location.search).get('pos');
+  if (!raw) return null;
+  const [lat, lng, zoom] = raw.split(',').map((v) => Number.parseFloat(v));
+  if (lat === undefined || lng === undefined || zoom === undefined) return null;
+  if (!Number.isFinite(lat) || !Number.isFinite(lng) || !Number.isFinite(zoom)) return null;
+  return { latitude: lat, longitude: lng, zoom };
+}
+
+const urlViewport = viewportFromUrl();
+
 export const defaultViewport: ViewportState = {
-  latitude: 37,
-  longitude: 37,
-  zoom: 2.5,
+  latitude: urlViewport?.latitude ?? 37,
+  longitude: urlViewport?.longitude ?? 37,
+  zoom: urlViewport?.zoom ?? 2.5,
   minZoom: 2,
   bearing: 0,
   pitch: 0,

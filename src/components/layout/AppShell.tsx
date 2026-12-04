@@ -27,6 +27,12 @@ import styles from './AppShell.module.css';
 
 const Timeline = lazy(() => import('../timeline/Timeline/Timeline').then((m) => ({ default: m.Timeline })));
 
+/** Mode intégré : la carte seule, pour l'encart du cours. */
+function useEmbedMode(): boolean {
+  return typeof window !== 'undefined'
+    && new URLSearchParams(window.location.search).get('embed') === '1';
+}
+
 export interface AppShellProps {
   children: React.ReactNode;
   className?: string;
@@ -160,10 +166,13 @@ export const AppShell: React.FC<AppShellProps> = ({ children, className }) => {
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [bottomToolsOpen, closeDrawer, closeInfoDialog, closeLoginDialog, drawerOpen, handleRightDrawerClose, infoDialogOpen, isAutoplayMenuOpen, isSearchOpen, isYearDialogOpen, loginDialogOpen, rightDrawerOpen, setBottomToolsOpen]);
 
+  const embed = useEmbedMode();
+
   return (
     <div
       data-testid="app-shell"
       className={`${styles['shell'] ?? ''} ${className ?? ''}`.trim()}
+      data-embed={embed ? '1' : undefined}
     >
       <h1 className={styles['srOnly']}>Vectemporel — Atlas historique interactif</h1>
       {/* Header hidden - production uses sidebar logo as branding */}
@@ -188,9 +197,11 @@ export const AppShell: React.FC<AppShellProps> = ({ children, className }) => {
         />
       </div>
       
-      <Suspense fallback={null}>
-        <Timeline />
-      </Suspense>
+      {!embed && (
+        <Suspense fallback={null}>
+          <Timeline />
+        </Suspense>
+      )}
 
       <BottomMenu open={drawerOpen || bottomToolsOpen} title={menuTitle} onClose={closeBottomMenu}>
         {bottomToolsOpen ? (
@@ -206,7 +217,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children, className }) => {
         )}
       </BottomMenu>
 
-      <BottomDock />
+      {!embed && <BottomDock />}
 
       {/* Lien profond : une cible dans l'URL rouvre le lecteur au chargement. */}
       <DeepLinkReader />

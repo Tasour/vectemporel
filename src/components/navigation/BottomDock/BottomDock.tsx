@@ -85,7 +85,7 @@ export const BottomDock: React.FC<BottomDockProps> = ({ testId = 'bottom-dock' }
     onItemClick(item);
   };
 
-  const directItems = NAV_ITEMS.filter((item) => ['discover', 'random', 'layers', 'collections'].includes(item.id));
+  const directItems = NAV_ITEMS.filter((item) => ['discover', 'cours', 'layers', 'collections'].includes(item.id));
 
   return (
     <div className={styles['dock']} data-testid={testId}>
