@@ -63,6 +63,8 @@ export interface PurchaseRequest {
   balance: number;
   /** Détail affiché sous le titre (chapitres, blocs, durée…). */
   detail?: string;
+  /** Phrase d'explication adaptée à l'objet acheté. */
+  hint?: string;
 }
 
 interface PurchaseDialogProps {
@@ -94,8 +96,7 @@ export function PurchaseDialog({ request, onCancel, onConfirm }: PurchaseDialogP
 
       {request.detail && <p className={styles['detail']}>{request.detail}</p>}
       <p className={styles['hint']}>
-        Dix questions pour valider. Les tentatives sont illimitées et gratuites :
-        un échec ne coûte rien.
+        {request.hint ?? 'Dix questions pour valider. Les tentatives sont illimitées et gratuites : un échec ne coûte rien.'}
       </p>
 
       <div className={styles['actions']}>

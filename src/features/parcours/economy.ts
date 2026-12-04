@@ -50,7 +50,8 @@ export type TransactionKind =
   | 'chapter'
   | 'module-complete'
   | 'perfect'
-  | 'streak';
+  | 'streak'
+  | 'cosmetic';
 
 export interface Transaction {
   kind: TransactionKind;
@@ -83,7 +84,33 @@ export interface EconomyState {
   streak: number;
   /** Dernier bloc ouvert : sert au bouton « Reprendre ». */
   lastBlockId?: string;
+  /** Objets achetés (thème, sceau) : destination des écus en fin de parcours. */
+  purchases?: string[];
+  /** Statistiques par question : repérer les énoncés ambigus. */
+  questionStats?: Record<string, { seen: number; wrong: number; blockId: string }>;
   journal: Transaction[];
+}
+
+/** Boutique : les écus servent enfin à quelque chose. */
+export const BOUTIQUE = [
+  { id: 'theme-cuivre', label: 'Thème cuivre', cost: 150, detail: 'Accent cuivré sur le parcours' },
+  { id: 'sceau', label: 'Sceau du parcours', cost: 300, detail: 'Marque de complétion près du titre' },
+] as const;
+
+export function buyCosmetic(state: EconomyState, id: string): { state: EconomyState; refused?: string } {
+  const item = BOUTIQUE.find((entry) => entry.id === id);
+  if (!item) return { state, refused: 'objet inconnu' };
+  if (state.purchases?.includes(id)) return { state, refused: 'déjà acheté' };
+  if (state.balance < item.cost) {
+    return { state, refused: `il manque ${String(item.cost - state.balance)} É` };
+  }
+  const next: EconomyState = {
+    ...state,
+    balance: state.balance - item.cost,
+    purchases: [...(state.purchases ?? []), id],
+    journal: [...state.journal, { kind: 'cosmetic', amount: -item.cost, ref: id, at: Date.now() }],
+  };
+  return { state: next };
 }
 
 export function initialEconomy(): EconomyState {

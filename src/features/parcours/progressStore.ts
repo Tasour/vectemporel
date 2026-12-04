@@ -10,6 +10,7 @@ import { create } from 'zustand';
 import {
   type EconomyState,
   type Transaction,
+  buyCosmetic,
   initialEconomy,
   submitAttempt,
   unlockBlock,
@@ -64,6 +65,13 @@ interface ParcoursStore {
   attempt: (parcours: Parcours, ref: BlockRef, score: number) => Transaction[];
   /** Retient le bloc ouvert, pour proposer « Reprendre » au retour. */
   markOpened: (blockId: string) => void;
+  /** Achat d'un objet de la boutique (thème, sceau). */
+  buyCosmetic: (id: string) => string | null;
+  /** Enregistre les réponses d'une tentative, pour repérer les questions ambiguës. */
+  recordAnswers: (
+    blockId: string,
+    items: { key: string; correct: boolean }[],
+  ) => void;
   reset: () => void;
 }
 
@@ -101,6 +109,32 @@ export const useParcoursStore = create<ParcoursStore>((set, get) => ({
     if (slug) saveEconomy(slug, version, result.state);
     set({ state: result.state });
     return result.earned;
+  },
+
+  buyCosmetic: (id) => {
+    const { state, slug, version } = get();
+    const result = buyCosmetic(state, id);
+    if (result.refused) return result.refused;
+    if (slug) saveEconomy(slug, version, result.state);
+    set({ state: result.state });
+    return null;
+  },
+
+  recordAnswers: (blockId, items) => {
+    const { state, slug, version } = get();
+    if (items.length === 0) return;
+    const stats = { ...(state.questionStats ?? {}) };
+    for (const item of items) {
+      const previous = stats[item.key] ?? { seen: 0, wrong: 0, blockId };
+      stats[item.key] = {
+        seen: previous.seen + 1,
+        wrong: previous.wrong + (item.correct ? 0 : 1),
+        blockId,
+      };
+    }
+    const next = { ...state, questionStats: stats };
+    if (slug) saveEconomy(slug, version, next);
+    set({ state: next });
   },
 
   markOpened: (blockId) => {

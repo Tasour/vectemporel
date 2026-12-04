@@ -9,6 +9,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import styles from './Parcours.module.css';
 import {
+  BOUTIQUE,
   ECONOMY,
   canUnlockBlock,
   computeProgress,
@@ -70,6 +71,7 @@ export function ParcoursPage(): React.ReactElement {
   const [pending, setPending] = useState<
     { kind: 'module'; moduleId: string; title: string; detail: string }
     | { kind: 'block'; target: BlockRef }
+    | { kind: 'cosmetic'; id: string; title: string; cost: number; detail: string }
     | null
   >(null);
   /** Récompense à afficher après une tentative. */
@@ -85,12 +87,16 @@ export function ParcoursPage(): React.ReactElement {
   const buyModule = useParcoursStore((s) => s.buyModule);
   const markOpened = useParcoursStore((s) => s.markOpened);
   const resetProgress = useParcoursStore((s) => s.reset);
+  const buyCosmeticItem = useParcoursStore((s) => s.buyCosmetic);
   const state = useParcoursStore((s) => s.state);
 
   const revision = useMemo(
     () => (parcours ? dueForRevision(state, parcours) : []),
     [parcours, state],
   );
+
+  const openBlockRef = (ref: BlockRef): void => { onResumeFromAside(ref); };
+
   const onResumeFromAside = (ref: BlockRef): void => {
     setNotice(null);
     if (state.blocks[ref.block.id]?.unlocked || !isPlayable(ref.block)) {
@@ -125,6 +131,19 @@ export function ParcoursPage(): React.ReactElement {
   );
   const stats = useMemo(() => (parcours ? parcoursStats(parcours) : null), [parcours]);
   const refs = useMemo(() => (parcours ? flattenBlocks(parcours) : []), [parcours]);
+
+  /** Questions souvent ratées : un énoncé ambigu se repère ici. */
+  const hardQuestions = useMemo(() => {
+    const stats = state.questionStats ?? {};
+    return Object.entries(stats)
+      .filter(([, value]) => value.seen >= 3 && value.wrong / value.seen >= 0.5)
+      .map(([key, value]) => {
+        const blockRef = refs.find((r) => r.block.id === value.blockId) ?? null;
+        return { key, label: key.slice(0, 70), ref: blockRef };
+      })
+      .filter((item): item is { key: string; label: string; ref: BlockRef } => item.ref !== null)
+      .slice(0, 6);
+  }, [refs, state.questionStats]);
 
   const activeFocus = view.kind === 'block' ? view.target.block.focus : null;
   const mapFrame = useRef<HTMLIFrameElement | null>(null);
@@ -176,6 +195,17 @@ export function ParcoursPage(): React.ReactElement {
         cost: ECONOMY.moduleCost,
         balance: state.balance,
         detail: pending.detail,
+        hint: 'Achat définitif, conservé avec votre progression.',
+      };
+    }
+    if (pending.kind === 'cosmetic') {
+      return {
+        kind: 'block',
+        title: pending.title,
+        cost: pending.cost,
+        balance: state.balance,
+        detail: pending.detail,
+        hint: 'Achat définitif, conservé avec votre progression.',
       };
     }
     const block = pending.target.block;
@@ -199,6 +229,12 @@ export function ParcoursPage(): React.ReactElement {
       }
       setPending(null);
       setView({ kind: 'module', moduleId: pending.moduleId });
+      return;
+    }
+    if (pending.kind === 'cosmetic') {
+      const refused = buyCosmeticItem(pending.id);
+      setPending(null);
+      if (refused) setNotice(refused);
       return;
     }
     const refused = buyBlock(parcours, pending.target);
@@ -231,8 +267,11 @@ export function ParcoursPage(): React.ReactElement {
     setView({ kind: 'block', target: ref });
   };
 
+  const theme = state.purchases?.includes('theme-cuivre') ?? false;
+  const sealed = state.purchases?.includes('sceau') ?? false;
+
   return (
-    <div className={styles['page']}>
+    <div className={[styles['page'], theme ? styles['copper'] : ''].filter(Boolean).join(' ')}>
       <header className={styles['header']}>
         <button
           type="button"
@@ -250,6 +289,7 @@ export function ParcoursPage(): React.ReactElement {
           {view.kind === 'list' ? parcours.title : view.kind === 'module'
             ? (parcours.modules.find((m) => m.id === view.moduleId)?.title ?? parcours.title)
             : view.target.block.title}
+          {sealed && <span className={styles['seal']} title="Sceau du parcours"> ✦</span>}
         </h1>
         <span className={styles['wallet']} aria-label={`Solde ${String(state.balance)} écus`}>
           {state.balance} É
@@ -370,6 +410,59 @@ export function ParcoursPage(): React.ReactElement {
             une fois validé à 8/10 minimum (4/5 pour un bloc court). Un échec ne coûte rien : les
             tentatives sont illimitées.
           </p>
+          <section className={styles['shop']} aria-label="Boutique">
+            <h2 className={styles['shopTitle']}>Boutique</h2>
+            <ul className={styles['shopList']}>
+              {BOUTIQUE.map((item) => {
+                const owned = state.purchases?.includes(item.id) ?? false;
+                return (
+                  <li key={item.id}>
+                    <span>
+                      {item.label}
+                      <small>{item.detail}</small>
+                    </span>
+                    {owned ? (
+                      <span className={styles['owned']}>acquis</span>
+                    ) : (
+                      <button
+                        type="button"
+                        className={styles['shopBuy']}
+                        onClick={() => {
+                          setPending({
+                            kind: 'cosmetic',
+                            id: item.id,
+                            title: item.label,
+                            cost: item.cost,
+                            detail: item.detail,
+                          });
+                        }}
+                      >
+                        {item.cost} É
+                      </button>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+
+          {hardQuestions.length > 0 && (
+            <section className={styles['revision']} aria-label="Questions à revoir">
+              <h2 className={styles['revisionTitle']}>
+                Questions à revoir ({hardQuestions.length})
+              </h2>
+              <ul className={styles['revisionList']}>
+                {hardQuestions.slice(0, 4).map((item) => (
+                  <li key={item.key}>
+                    <button type="button" onClick={() => { openBlockRef(item.ref); }}>
+                      {item.label}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {revision.length > 0 && (
             <section className={styles['revision']} aria-label="À réviser">
               <h2 className={styles['revisionTitle']}>À réviser ({revision.length})</h2>
@@ -632,6 +725,7 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
   const [attempt, setAttempt] = useState(0);
 
   const submit = useParcoursStore((s) => s.attempt);
+  const recordAnswers = useParcoursStore((s) => s.recordAnswers);
 
   useEffect(() => {
     const guard = { cancelled: false };
@@ -672,6 +766,11 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
   const validate = (): void => {
     if (!session) return;
     const { score, wrong } = gradeSession(session, answers);
+    recordAnswers(block.id, session.questions.map((question, index) => ({
+      key: question.question,
+      correct: answers[index] === question.correct,
+    })));
+
     setCorrections(wrong.map((index) => {
       const question = session.questions[index];
       const source = quiz?.questions.find((q) => q.question === question?.question);

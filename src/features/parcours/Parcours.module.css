@@ -430,6 +430,78 @@
   color: var(--text-secondary, #a6adb8);
 }
 
+/* Thème cuivre : achat cosmétique, appliqué à la page du parcours. */
+.copper {
+  --accent-parcours: #c98b5e;
+}
+
+.copper .primary,
+.copper [class*="primary"] {
+  background: #c98b5e;
+}
+
+.seal {
+  color: #ffc46b;
+  font-size: 0.8em;
+}
+
+/* Boutique : une destination pour les écus. */
+.shop {
+  margin: 14px 0 4px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.12));
+}
+
+.shopTitle {
+  margin: 0 0 8px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary, #a6adb8);
+}
+
+.shopList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.shopList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.shopList small {
+  display: block;
+  color: var(--text-secondary, #a6adb8);
+  font-size: 11px;
+}
+
+.shopBuy {
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, #ffc46b 45%, transparent);
+  background: color-mix(in srgb, #ffc46b 12%, transparent);
+  color: #ffc46b;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.owned {
+  color: #7ddc9b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
 /* Révision espacée : ce qui est validé revient, plus tard. */
 .revision {
   margin: 12px 0 4px;
