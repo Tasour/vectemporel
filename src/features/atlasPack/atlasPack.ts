@@ -139,6 +139,7 @@ class AtlasPack {
 
   /** Retourne les données d'une année, décodées depuis le keyframe précédent. */
   getYear(year: number): AtlasAreaData {
+    const started = typeof performance === 'undefined' ? 0 : performance.now();
     const clamped = Math.max(this.index.yearMin, Math.min(this.index.yearMax, Math.round(year)));
     if (clamped === this.lastYear && this.lastData) return this.lastData;
 
@@ -232,6 +233,9 @@ class AtlasPack {
     }
     this.lastYear = clamped;
     this.lastData = data;
+    if (import.meta.env.DEV && performance.now() - started > 8) {
+      console.debug(`[Perf] décodage année ${String(clamped)} : ${String(Math.round(performance.now() - started))} ms`);
+    }
     return data;
   }
 

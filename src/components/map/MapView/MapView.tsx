@@ -240,6 +240,8 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
     dimension: string; id: string; name: string; province: string | null;
     x: number; y: number; lng: number; lat: number;
   } | null>(null);
+  /** Numéro du dernier recalcul : une nouvelle année annule l'ancienne passe. */
+  const recolorEpochRef = useRef(0);
   const provinceStateRef = useRef<{
     data: AreaData | null;
     dimension: string;
@@ -795,27 +797,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
     }
   }, [flyToTarget]);
 
-  /**
-   * Update province properties when provincesGeoJSON becomes available after area data is loaded.
-   * This handles the race condition where loadAreaData completes before loadMetadata.
-   * Requirement 4.2: WHEN area data changes, THE MapView SHALL update the province feature properties
-   */
-  const updateProvinceProperties = useMapStore((state) => state.updateProvinceProperties);
-  
-  useEffect(() => {
-    // If we have both provincesGeoJSON and currentAreaData, ensure properties are updated
-    // This handles the case where loadAreaData completed before loadMetadata
-    if (provincesGeoJSON && currentAreaData) {
-      // Check if properties need to be updated by looking at the first feature
-      const firstFeature = provincesGeoJSON.features[0];
-      const hasProperties = firstFeature?.properties?.['r'] !== undefined;
-      
-      if (!hasProperties) {
-        // Properties haven't been set yet, update them now
-        updateProvinceProperties(currentAreaData);
-      }
-    }
-  }, [provincesGeoJSON, currentAreaData, updateProvinceProperties]);
 
   /**
    * Couleurs des provinces par feature-state : seules les provinces modifiées
@@ -830,27 +811,66 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
     const previous = provinceStateRef.current;
     const full = !previous.data || previous.dimension !== dimension || previous.metadata !== metadata;
     const dimensionIndex = DIMENSION_INDEX[activeColor];
+    const features = provincesGeoJSON.features;
+    const epoch = (recolorEpochRef.current += 1);
 
-    for (const feature of provincesGeoJSON.features) {
-      const provinceId = feature.properties?.['name'] as string | undefined;
-      if (!provinceId) continue;
-      const style = getProvinceStyle(
-        provinceId, currentAreaData, activeColor, metadata, getReligionGeneral,
-      );
-
-      if (!full) {
-        const previousValue = dimension === 'population'
-          ? previous.data?.[provinceId]?.[4]
-          : previous.data?.[provinceId]?.[dimensionIndex];
-        if (previousValue === style.value) continue;
+    /**
+     * Application par tranches : une année qui change repeint jusqu'à 2 429
+     * provinces. Les écrire d'un bloc produisait une tâche de ~100 ms (mesurée).
+     * On s'arrête dès 6 ms consommées et on reprend à l'image suivante : la
+     * carte se recolore en quelques images sans jamais bloquer la frise.
+     */
+    let index = 0;
+    let frame = 0;
+    const step = (): void => {
+      if (epoch !== recolorEpochRef.current) return;
+      const started = performance.now();
+      while (index < features.length) {
+        const feature = features[index];
+        index += 1;
+        if (!feature) continue;
+        const provinceId = feature.properties?.['name'] as string | undefined;
+        if (!provinceId) continue;
+        // Propriétés du GeoJSON (légende au survol) et couleur : même passe,
+        // pour ne pas parcourir 2 429 provinces deux fois.
+        const row = currentAreaData[provinceId];
+        const props = feature.properties as Record<string, unknown>;
+        if (row) {
+          const religion = row[2];
+          const religionGeneral = getReligionGeneral(religion);
+          if (props['r'] !== row[0] || props['c'] !== row[1] || props['e'] !== religion
+            || props['g'] !== religionGeneral || props['p'] !== row[4] || props['id'] !== provinceId) {
+            props['id'] = provinceId;
+            props['r'] = row[0];
+            props['c'] = row[1];
+            props['e'] = religion;
+            props['g'] = religionGeneral;
+            props['p'] = row[4];
+          }
+        }
+        const style = getProvinceStyle(
+          provinceId, currentAreaData, activeColor, metadata, getReligionGeneral,
+        );
+        if (!full) {
+          const previousValue = dimension === 'population'
+            ? previous.data?.[provinceId]?.[4]
+            : previous.data?.[provinceId]?.[dimensionIndex];
+          if (previousValue === style.value) continue;
+        }
+        map.setFeatureState(
+          { source: 'provinces', id: provinceId },
+          { fill: style.fill, border: style.border, opacity: style.opacity },
+        );
+        if (performance.now() - started > 6) break;
       }
-
-      map.setFeatureState(
-        { source: 'provinces', id: provinceId },
-        { fill: style.fill, border: style.border, opacity: style.opacity },
-      );
-    }
-    provinceStateRef.current = { data: currentAreaData, dimension, metadata };
+      if (index < features.length) {
+        frame = requestAnimationFrame(step);
+        return;
+      }
+      provinceStateRef.current = { data: currentAreaData, dimension, metadata };
+    };
+    step();
+    return () => { cancelAnimationFrame(frame); };
   }, [activeColor, currentAreaData, getReligionGeneral, isLoaded, metadata, provincesGeoJSON, timelineGestureActive]);
 
   /**

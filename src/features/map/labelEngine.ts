@@ -54,6 +54,8 @@ export interface LabelOutput {
   labelLineData: FeatureCollection<LineString, LabelLineFeatureProperties>;
   /** Nombre d'entités reconstruites — 0 quand rien n'a bougé. */
   rebuilt: number;
+  /** Vrai quand il reste des entités à reconstruire : rappeler `update`. */
+  pending?: boolean;
 }
 
 export interface LabelInput {
@@ -251,12 +253,54 @@ function buildEntity(
   return { provinces: provinceIds, point, line, area: totalArea };
 }
 
+interface PendingWork {
+  dimension: LabelDimension;
+  metadataNames: Record<string, { name?: string } | undefined>;
+  adjacency: LabelInput['adjacency'];
+  remaining: string[];
+  rebuilt: number;
+}
+
 export class LabelEngine {
   private state: EngineState = createState();
+  /** Travail interrompu par le budget : repris au prochain appel. */
+  private pendingWork: PendingWork | null = null;
+  private last: { labelData: LabelOutput['labelData']; labelLineData: LabelOutput['labelLineData'] } = {
+    labelData: { type: 'FeatureCollection', features: [] },
+    labelLineData: { type: 'FeatureCollection', features: [] },
+  };
 
   /** Étiquettes à jour pour l'état fourni ; ne recalcule que ce qui a bougé. */
-  update(input: LabelInput): LabelOutput {
+  update(input: LabelInput, budgetMs = Number.POSITIVE_INFINITY): LabelOutput {
     const { dimension, metadataNames, provinces, adjacency } = input;
+    const started = typeof performance === 'undefined' ? 0 : performance.now();
+
+    // Reprise d'un calcul interrompu : les entités restantes sont traitées
+    // avant tout autre travail.
+    if (this.pendingWork?.dimension === dimension
+      && this.pendingWork.metadataNames === metadataNames) {
+      const work = this.pendingWork;
+      while (work.remaining.length > 0) {
+        const entityId = work.remaining.pop();
+        if (!entityId) continue;
+        const labels = this.state.byEntity.get(entityId);
+        if (!labels || labels.provinces.size === 0) {
+          this.state.byEntity.delete(entityId);
+        } else {
+          this.state.byEntity.set(entityId, buildEntity(
+            entityId, labels.provinces, this.state, metadataNames, adjacency, dimension,
+          ));
+        }
+        work.rebuilt += 1;
+        if (typeof performance !== 'undefined' && performance.now() - started > budgetMs) {
+          return { ...this.last, rebuilt: 0, pending: true };
+        }
+      }
+      this.pendingWork = null;
+      const assembled = this.assemble(this.state.byEntity, work.rebuilt);
+      this.last = { labelData: assembled.labelData, labelLineData: assembled.labelLineData };
+      return assembled;
+    }
     const firstFeature = provinces[0] ?? null;
     const baseChanged = this.state.dimension !== dimension
       || this.state.metadataNames !== metadataNames
@@ -312,23 +356,43 @@ export class LabelEngine {
       }
     }
 
-    for (const entityId of dirty) {
+    const remaining = [...dirty];
+    let rebuilt = 0;
+    while (remaining.length > 0) {
+      const entityId = remaining.pop();
+      if (!entityId) continue;
       const labels = byEntity.get(entityId);
       if (!labels || labels.provinces.size === 0) {
         byEntity.delete(entityId);
-        continue;
+      } else {
+        byEntity.set(entityId, buildEntity(
+          entityId,
+          labels.provinces,
+          this.state,
+          metadataNames,
+          adjacency,
+          dimension,
+        ));
       }
-      byEntity.set(entityId, buildEntity(
-        entityId,
-        labels.provinces,
-        this.state,
-        metadataNames,
-        adjacency,
-        dimension,
-      ));
+      rebuilt += 1;
+      // Budget dépassé : on rend la main, la suite viendra à l'image suivante.
+      if (typeof performance !== 'undefined' && performance.now() - started > budgetMs
+        && remaining.length > 0) {
+        this.pendingWork = {
+          dimension,
+          metadataNames,
+          adjacency,
+          remaining,
+          rebuilt,
+        };
+        return { ...this.last, rebuilt, pending: true };
+      }
     }
 
-    return this.assemble(byEntity, dirty.size);
+    if (this.pendingWork) this.pendingWork = null;
+    const assembled = this.assemble(byEntity, rebuilt);
+    this.last = { labelData: assembled.labelData, labelLineData: assembled.labelLineData };
+    return assembled;
   }
 
   /**

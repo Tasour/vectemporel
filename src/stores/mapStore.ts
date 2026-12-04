@@ -2368,6 +2368,9 @@ export const useMapStore = create<MapStore>((set, get) => ({
       byDimension.set(dimension, names);
     }
 
+    const labelStart = typeof performance === 'undefined' ? 0 : performance.now();
+    // Budget de 6 ms par appel : le calcul se poursuit à l'image suivante au
+    // lieu de bloquer une tâche de 95 ms (mesuré sur un saut de 700 ans).
     const output = labelEngine.update({
       areaData: state.currentAreaData,
       dimensionIndex: DIMENSION_INDEX[dimension],
@@ -2376,10 +2379,23 @@ export const useMapStore = create<MapStore>((set, get) => ({
       resolveParent: (value) => get().getReligionGeneral(value),
       provinces: state.provincesGeoJSON.features,
       adjacency: state.adjacencyGraph,
-    });
+    }, 6);
 
     performance.measure('atlas-labels', 'atlas-labels-start');
+    if (import.meta.env.DEV && performance.now() - labelStart > 8) {
+      console.debug(`[Perf] étiquettes ${String(Math.round(performance.now() - labelStart))} ms (${dimension})`);
+    }
     set({ labelData: output.labelData, labelLineData: output.labelLineData });
+    // Calcul interrompu par le budget : on le reprend avant l'image suivante,
+    // sans jamais dépasser 6 ms par passe.
+    if (output.pending) {
+      requestAnimationFrame(() => {
+        const fresh = get();
+        if (fresh.currentAreaData === state.currentAreaData && fresh.metadata === state.metadata) {
+          fresh.calculateLabels(dimension);
+        }
+      });
+    }
   },
 
   /**
