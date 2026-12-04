@@ -228,6 +228,33 @@ function accepts(question) {
 /** Question de date, adossée à une phrase contenant une seule année. */
 const RESIDUE = /(Vous lisez|article de qualité|modifier|collections|Chibanien|Pla |Gel |Cal |Chi )/u;
 
+/** Une phrase qui parle de l'article et non du sujet. */
+const META = /(cet article|expression|auteur|référence|source|wikipédia|catégorie|article de qualité|page de discussion|wikisource|sommaire|bibliographie|annexe)/iu;
+
+/** Tournures : varier évite l'effet « formulaire » sur dix questions. */
+const DATE_PHRASINGS = [
+  'Quelle année complète cette phrase ?',
+  'En quelle année cela se passe-t-il ?',
+  'À quelle date se rapporte ce passage ?',
+  'Quand cet événement a-t-il eu lieu ?',
+];
+const NAME_PHRASINGS = [
+  'Quel nom complète cette phrase ?',
+  'Qui ou quoi désigne ce passage ?',
+  'Quel acteur complète ce récit ?',
+];
+const PLACE_PHRASINGS = [
+  'Où se déroule',
+  'Sur quel lieu porte',
+  'Quel lieu est le théâtre de',
+];
+
+/** Choix déterministe : même entrée, même sortie (les quizz sont régénérables). */
+function pick(list, seed) {
+  const n = Number.isFinite(seed) ? Math.abs(Math.trunc(seed)) : 0;
+  return list[n % list.length] ?? list[0];
+}
+
 function dateQuestion(sentence, allYears, used) {
   if (RESIDUE.test(sentence)) return null;
   // Plus de deux nombres : c'est une ligne d'infobox, pas une phrase.
@@ -238,6 +265,9 @@ function dateQuestion(sentence, allYears, used) {
   if (year < 100 || year > 2026) return null;
   const clause = sentence.replace(/\.$/u, '');
   if (clause.length < 80) return null;
+  // Une phrase qui parle de l'article (auteur, expression, source) n'apprend
+  // rien sur l'histoire : on l'écarte.
+  if (META.test(clause)) return null;
   if (!/[A-ZÉÈÀÂÎÔÛÇ][\wÀ-ÿ-]{3,}/u.test(clause)) return null;
   const pool = [...new Set(allYears)]
     .filter((y) => y !== year && Math.abs(y - year) <= 120)
@@ -250,7 +280,7 @@ function dateQuestion(sentence, allYears, used) {
   const masked = clause.replace(new RegExp(String(year), 'gu'), '…');
   const excerpt = masked.length > 88 ? `${masked.slice(0, 88)}…` : masked;
   return {
-    question: `Quelle année complète cette phrase ? « ${excerpt} »`,
+    question: `${pick(DATE_PHRASINGS, year)} « ${excerpt} »`,
     options: [String(year), ...pool.map(String)],
     answer: 0,
     evidence: sentence,
@@ -283,13 +313,14 @@ function entityQuestion(sentence, links, used) {
     .filter((label) => isProper(label) && label !== answer && !sentence.includes(label) && Math.abs(label.length - answer.length) <= 14)
     .slice(0, 12);
   if (decoys.length < 3) return null;
+  if (META.test(sentence)) return null;
   const key = `entity:${answer}`;
   if (used.has(key)) return null;
   used.add(key);
   const masked = sentence.replaceAll(answer, '…');
   const excerpt = masked.length > 96 ? `${masked.slice(0, 96)}…` : masked;
   return {
-    question: `Quel nom complète cette phrase ? « ${excerpt} »`,
+    question: `${pick(NAME_PHRASINGS, sentence.length)} « ${excerpt} »`,
     options: [answer, ...decoys.slice(0, 3)],
     answer: 0,
     evidence: sentence,
@@ -314,7 +345,7 @@ function placeQuestion(title, facts, placePool, used) {
   if (used.has(key)) return null;
   used.add(key);
   return {
-    question: `Où se déroule « ${title} » ?`,
+    question: `${pick(PLACE_PHRASINGS, title.length)} « ${title} » ?`,
     options: [place, ...decoys.slice(0, 3)],
     answer: 0,
     evidence: `${title} — lieu : ${place}`,
