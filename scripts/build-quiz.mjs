@@ -46,24 +46,72 @@ async function api(lang, params, attempt = 1) {
   return response.json();
 }
 
+/**
+ * Lit le wikitext par `action=raw`.
+ *
+ * L'API `action=query/parse` est sévèrement limitée en débit (429 en rafale
+ * après un gros import) ; `action=raw` a son propre quota et renvoie
+ * directement le contenu. C'est ce qui débloque la génération.
+ */
+async function fetchRaw(lang, title, hop = 0) {
+  const url = `https://${lang}.wikipedia.org/w/index.php?title=${encodeURIComponent(title)}&action=raw`;
+  const response = await fetch(url, { headers: { 'User-Agent': UA } });
+  if (!response.ok) return null;
+  const content = await response.text();
+  if (!content) return null;
+  // Redirection : on suit la cible (trois sauts maximum).
+  // MediaWiki francophone écrit « #REDIRECTION ».
+  const redirect = /^#(?:REDIRECT|REDIRECTION)\s*:?\s*\[\[([^\]|#]+)/iu.exec(content);
+  if (redirect?.[1]) {
+    if (hop >= 3) return null;
+    return fetchRaw(lang, redirect[1].trim(), hop + 1);
+  }
+  if (content.length < 800) return null;
+  return content;
+}
+
 async function resolveTitle(lang, wanted) {
-  const direct = await api(lang, { action: 'query', redirects: '1', titles: wanted });
-  const first = Object.values(direct?.query?.pages ?? {})[0];
-  if (first && !('missing' in first)) return first.title;
-  const search = await api(lang, { action: 'query', list: 'search', srsearch: wanted, srlimit: '3' });
-  return search?.query?.search?.[0]?.title ?? null;
+  // Résolution sans API : titre exact, puis variante de casse, puis recherche
+  // `opensearch` — le seul endpoint resté disponible quand l'API est bridée.
+  if (await fetchRaw(lang, wanted)) return wanted;
+  const capitalised = wanted.charAt(0).toUpperCase() + wanted.slice(1);
+  if (await fetchRaw(lang, capitalised)) return capitalised;
+  try {
+    const url = `https://${lang}.wikipedia.org/w/api.php?action=opensearch&limit=3&format=json&search=${encodeURIComponent(wanted)}`;
+    const response = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (!response.ok) return null;
+    const data = await response.json();
+    const first = data?.[1]?.[0];
+    if (typeof first === 'string' && await fetchRaw(lang, first)) return first;
+  } catch {
+    return null;
+  }
+  return null;
 }
 
 async function fetchPage(lang, title) {
-  const data = await api(lang, {
-    action: 'parse', page: title, prop: 'wikitext|text', redirects: '1', formatversion: '2',
-  });
-  const parse = data?.parse;
-  if (!parse) return null;
-  const wikitext = parse.wikitext;
-  const html = parse.text;
-  if (typeof wikitext !== 'string') return null;
-  return { title: parse.title, wikitext, html: typeof html === 'string' ? html : '' };
+  const content = await fetchRaw(lang, title);
+  if (!content) return null;
+  return { title, wikitext: content, html: wikiToPlain(content) };
+}
+
+/** Texte lisible approximatif à partir du wikitext. */
+function wikiToPlain(wikitext) {
+  let text = wikitext;
+  // Modèles imbriqués : quelques passes suffisent pour les cas courants.
+  for (let i = 0; i < 4; i += 1) text = text.replace(/\{\{[^{}]*\}\}/gu, ' ');
+  text = text
+    .replace(/<ref[^>]*>[\s\S]*?<\/ref>/gu, ' ')
+    .replace(/<ref[^>]*\/>/gu, ' ')
+    .replace(/\[\[(?:Fichier|Image):[^\]]*\]\]/gu, ' ')
+    .replace(/\[\[[^\]|]+\|([^\]]+)\]\]/gu, '$1')
+    .replace(/\[\[([^\]]+)\]\]/gu, '$1')
+    .replace(/'''|''/gu, '')
+    .replace(/^\s*={2,}.*$/gmu, ' ')
+    .replace(/<[^>]+>/gu, ' ')
+    .replace(/\s+/gu, ' ')
+    .trim();
+  return text;
 }
 
 /** Texte brut approximatif depuis le HTML. */
@@ -116,10 +164,14 @@ function infoboxFacts(wikitext) {
     const value = match[1]
       .replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/gu, '$2')
       .replace(/\[\[([^\]]+)\]\]/gu, '$1')
-      .replace(/\{\{[^}]+\}\}/gu, '')
+      .replace(/\{\{[^}]*\}\}/gu, '')
       .replace(/<[^>]+>/gu, '')
+      .replace(/\[\[|\]\]|\{\{|\}\}|<ref[^>]*>/gu, '')
+      .split(',')[0]
+      .replace(/\(.*\)/gu, '')
       .trim();
-    if (value.length >= 2 && value.length <= 60 && !/^[a-z]/.test(value)) facts[field] = value;
+    const clean = !/[\[\]{}|]/u.test(value) && !/[a-z]{3,}\s*[,;:]/u.test(value);
+    if (clean && value.length >= 2 && value.length <= 44 && !/^[a-z]/.test(value)) facts[field] = value;
   }
   return facts;
 }
@@ -167,6 +219,7 @@ function accepts(question) {
   if (!text || text.length > 150) return false;
   if (options.length !== 4) return false;
   if (new Set(options.map((o) => o.toLowerCase())).size !== 4) return false;
+  if (options.some((o) => /[\[\]{}|]/u.test(o))) return false;
   const good = options[answer];
   if (!good || !evidence.includes(good)) return false;
   return options.every((option, index) => index === answer || !evidence.includes(option));
@@ -183,8 +236,9 @@ function dateQuestion(sentence, allYears, used) {
   if (years.length !== 1) return null;
   const year = years[0];
   if (year < 100 || year > 2026) return null;
-  const clause = sentence.replace(/^[^,]{0,80},\s*/u, '').replace(/\.$/u, '');
-  if (clause.length < 40) return null;
+  const clause = sentence.replace(/\.$/u, '');
+  if (clause.length < 80) return null;
+  if (!/[A-ZÉÈÀÂÎÔÛÇ][\wÀ-ÿ-]{3,}/u.test(clause)) return null;
   const pool = [...new Set(allYears)]
     .filter((y) => y !== year && Math.abs(y - year) <= 120)
     .sort((a, b) => Math.abs(a - year) - Math.abs(b - year))
@@ -196,7 +250,7 @@ function dateQuestion(sentence, allYears, used) {
   const masked = clause.replace(new RegExp(String(year), 'gu'), '…');
   const excerpt = masked.length > 88 ? `${masked.slice(0, 88)}…` : masked;
   return {
-    question: `En quelle année : « ${excerpt} » ?`,
+    question: `Quelle année complète cette phrase ? « ${excerpt} »`,
     options: [String(year), ...pool.map(String)],
     answer: 0,
     evidence: sentence,
@@ -235,7 +289,7 @@ function entityQuestion(sentence, links, used) {
   const masked = sentence.replaceAll(answer, '…');
   const excerpt = masked.length > 96 ? `${masked.slice(0, 96)}…` : masked;
   return {
-    question: `Quel nom cette phrase décrit-elle : « ${excerpt} » ?`,
+    question: `Quel nom complète cette phrase ? « ${excerpt} »`,
     options: [answer, ...decoys.slice(0, 3)],
     answer: 0,
     evidence: sentence,
@@ -244,7 +298,14 @@ function entityQuestion(sentence, links, used) {
 }
 
 /** Question de lieu depuis l'infobox, distracteurs pris dans le même parcours. */
+const EVENT_TITLE = /(Bataille|Siège|Guerre|Traité|Campagne|Révolution|Insurrection|Combat|Massacre|Sacre|Prise)/u;
+
 function placeQuestion(title, facts, placePool, used) {
+  // « Où se déroule Clovis Ier ? » n'a aucun sens : la question de lieu n'est
+  // posée que pour un événement, et seulement s'il a un vainqueur ou des
+  // belligérants — signature d'une page de bataille.
+  if (!EVENT_TITLE.test(title)) return null;
+  if (!facts.issue && !facts.combattants1) return null;
   const place = facts.lieu;
   if (!place) return null;
   const decoys = placePool.filter((p) => p !== place).slice(0, 8);

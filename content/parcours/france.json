@@ -322,7 +322,7 @@
               "blocks": [
                 {
                   "id": "christianisme-en-gaule",
-                  "title": "Christianisme en Gaule",
+                  "title": "Christianisation de la Gaule",
                   "lang": "fr",
                   "minutes": 9,
                   "objective": "Dater l'arrivée du christianisme",
@@ -420,7 +420,7 @@
                 },
                 {
                   "id": "bataille-de-soissons",
-                  "title": "Bataille de Soissons",
+                  "title": "Bataille de Soissons (486)",
                   "lang": "fr",
                   "minutes": 6,
                   "objective": "Situer la victoire fondatrice",
@@ -504,7 +504,7 @@
                 },
                 {
                   "id": "brunehaut",
-                  "title": "Brunehaut",
+                  "title": "Brunehilde",
                   "lang": "fr",
                   "minutes": 7,
                   "objective": "Situer la rivalité des deux cours",
@@ -730,7 +730,7 @@
                 },
                 {
                   "id": "siege-de-paris-885-886",
-                  "title": "Siège de Paris (885-886)",
+                  "title": "Siège de Paris (885-887)",
                   "lang": "fr",
                   "minutes": 7,
                   "objective": "Raconter la défense de Paris",
@@ -888,7 +888,7 @@
                 },
                 {
                   "id": "etats-generaux-de-1302",
-                  "title": "États généraux de 1302",
+                  "title": "États généraux de 1302-1303",
                   "lang": "fr",
                   "minutes": 7,
                   "objective": "Situer la naissance des états généraux",
@@ -980,7 +980,7 @@
                 },
                 {
                   "id": "siege-d-orleans",
-                  "title": "Siège d'Orléans",
+                  "title": "Siège d'Orléans (1428-1429)",
                   "lang": "fr",
                   "minutes": 7,
                   "objective": "Situer le tournant militaire",
@@ -1142,7 +1142,7 @@
               "blocks": [
                 {
                   "id": "richelieu",
-                  "title": "Richelieu",
+                  "title": "Armand Jean du Plessis de Richelieu",
                   "lang": "fr",
                   "minutes": 10,
                   "objective": "Comprendre le pouvoir du cardinal",
@@ -1156,7 +1156,7 @@
                 },
                 {
                   "id": "siege-de-la-rochelle",
-                  "title": "Siège de La Rochelle",
+                  "title": "Siège de La Rochelle (1627-1628)",
                   "lang": "fr",
                   "minutes": 8,
                   "objective": "Situer l'épisode de 1627-1628",
@@ -1832,7 +1832,7 @@
                 },
                 {
                   "id": "front-populaire",
-                  "title": "Front populaire",
+                  "title": "Front populaire (France)",
                   "lang": "fr",
                   "minutes": 8,
                   "objective": "Situer les réformes de 1936",
@@ -1952,7 +1952,7 @@
               "blocks": [
                 {
                   "id": "cinquieme-republique",
-                  "title": "Cinquième République",
+                  "title": "Cinquième République (France)",
                   "lang": "fr",
                   "minutes": 10,
                   "objective": "Comprendre les institutions de 1958",
