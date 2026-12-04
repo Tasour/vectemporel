@@ -36,7 +36,6 @@ import { warmAliases, warmResearchManifest } from '../../../features/placeTimeli
 import type { ProvinceFeatureProperties } from '../ProvinceTooltip/ProvinceTooltip.utils';
 import { rememberPlaceClick } from '../../../features/placeTimeline/placeContext';
 import type { HoverTarget } from '../../../features/placeTimeline/PlaceHover';
-import { registerMapProjection } from '../../../features/placeTimeline/mapProjection';
 import { openEntityReader, openProvinceReader } from '../../../features/placeTimeline/openReaders';
 import styles from './MapView.module.css';
 import {
@@ -938,8 +937,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    */
   const attachMap = useCallback((instance: MapRef | null) => {
     mapRef.current = instance;
-    // La carte de survol a besoin de projeter un point géographique à l'écran.
-    registerMapProjection(() => mapRef.current?.getMap() ?? null);
 
     const map = instance?.getMap();
     if (!map) {

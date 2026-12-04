@@ -17,7 +17,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import styles from './PlaceHover.module.css';
-import { screenPointFor } from './mapProjection';
 import type { LegendRow, PlaceActions } from './placeTargets';
 
 const SHOW_DELAY_MS = 110;
@@ -103,6 +102,8 @@ export function PlaceHover({
   }, []);
   const cardRef = useRef<HTMLDivElement | null>(null);
   const leaderPathRef = useRef<SVGPathElement | null>(null);
+  /** Position du pointeur, lue à chaque image : le point suit le curseur au pixel. */
+  const pointerRef = useRef({ x: Number.NaN, y: Number.NaN });
   const leaderDotRef = useRef<SVGCircleElement | null>(null);
   /** Déplacement choisi par l'utilisateur, remis à zéro à chaque nouvelle cible. */
   /**
@@ -336,10 +337,19 @@ export function PlaceHover({
     return () => observer.disconnect();
   }, [visible, view?.target.key, view?.target.rows.length]);
 
+  // Le pointeur est enregistré une fois pour toutes, sans état React.
+  useEffect(() => {
+    const onMove = (event: PointerEvent): void => {
+      if (event.pointerType === 'touch') return;
+      pointerRef.current = { x: event.clientX, y: event.clientY };
+    };
+    window.addEventListener('pointermove', onMove, { passive: true });
+    return () => { window.removeEventListener('pointermove', onMove); };
+  }, []);
+
   /**
-   * Suivi à l'image : la carte et sa ligne de rappel restent collées au point
-   * géographique, même pendant un zoom ou un déplacement de la carte. Tout est
-   * écrit en impératif — aucun rendu React par image.
+   * Suivi à l'image : le point colle au curseur, la carte suit avec une courte
+   * inertie. Tout est écrit en impératif — aucun rendu React par image.
    */
   useEffect(() => {
     if (!visible) return undefined;
@@ -352,22 +362,14 @@ export function PlaceHover({
       const target = shownRef.current?.target;
       if (!target) return;
 
-      // Point d'ancrage : projection réelle, sinon position d'écran d'origine.
-      let ax = Number.NaN;
-      let ay = Number.NaN;
-      if (typeof target.lng === 'number' && typeof target.lat === 'number') {
-        const point = screenPointFor(target.lng, target.lat);
-        if (point) { ax = point.x; ay = point.y; }
-      }
+      // Le point est exactement le curseur : aucun lissage, sinon le suivi
+      // « au pixel » ne serait qu'une impression.
+      let ax = pointerRef.current.x;
+      let ay = pointerRef.current.y;
       if (!Number.isFinite(ax) || !Number.isFinite(ay)) {
         ax = shownRef.current?.anchor.x ?? 0;
         ay = shownRef.current?.anchor.y ?? 0;
       }
-      // Lissage court : la cible bouge par sauts (changement de province,
-      // zoom), la carte glisse vers sa nouvelle place en ~120 ms.
-      if (!Number.isFinite(smooth.x)) { smooth.x = ax; smooth.y = ay; }
-      smooth.x += (ax - smooth.x) * 0.28;
-      smooth.y += (ay - smooth.y) * 0.28;
 
       const vw = window.innerWidth;
       const vh = window.innerHeight;
@@ -377,26 +379,54 @@ export function PlaceHover({
       const dx = drag.key === target.key ? drag.x : 0;
       const dy = drag.key === target.key ? drag.y : 0;
 
-      // Assez loin du point pour que la ligne de rappel soit lisible, et du
-      // côté où la carte a de la place.
-      const gap = 104;
-      const left = smooth.x + gap;
-      const below = smooth.y - 34;
-      const top = below + h > vh - EDGE ? Math.max(EDGE, vh - h - EDGE) : Math.max(EDGE, below);
-      const x = clamp(left + dx, EDGE, vw - w - EDGE);
-      const y = clamp(top + dy, EDGE, vh - h - EDGE);
+      // Côté choisi selon la place disponible : à droite, à gauche, au-dessus
+      // ou en dessous du point, et centré quand les deux côtés se valent.
+      const gap = 88;
+      const roomRight = vw - ax - EDGE;
+      const roomLeft = ax - EDGE;
+      let side = 'right';
+      if (roomRight < w + gap && roomLeft > roomRight) side = 'left';
+
+      let desiredX = side === 'right' ? ax + gap : ax - gap - w;
+      desiredX = clamp(desiredX + dx, EDGE, vw - w - EDGE);
+      // Vertical : au-dessus du point quand il y a la place, sinon en dessous.
+      // Combiné au choix gauche/droite, la carte se pose en diagonale et la
+      // ligne garde une pente lisible.
+      const aboveRoom = ay - EDGE;
+      const belowRoom = vh - ay - EDGE;
+      let vertical = 'above';
+      if (aboveRoom < h + 48 && belowRoom > aboveRoom) vertical = 'below';
+      let desiredY = vertical === 'above' ? ay - h - 44 + dy : ay + 44 + dy;
+      desiredY = clamp(desiredY, EDGE, vh - h - EDGE);
+
+      // La carte suit avec une inertie courte (~90 ms) : elle accompagne la
+      // souris sans coller à la main, ce qui garde les boutons atteignables.
+      if (!Number.isFinite(smooth.x)) { smooth.x = desiredX; smooth.y = desiredY; }
+      // Pointeur dans la carte : on fige pour laisser cliquer.
+      if (!shownRef.current?.pinned) {
+        smooth.x += (desiredX - smooth.x) * 0.35;
+        smooth.y += (desiredY - smooth.y) * 0.35;
+      }
+
+      const x = smooth.x;
+      const y = smooth.y;
       card.style.transform = `translate3d(${String(Math.round(x))}px, ${String(Math.round(y))}px, 0)`;
 
       // Ligne de rappel : courbe douce du point jusqu'au bord de la carte.
       const path = leaderPathRef.current;
       const dot = leaderDotRef.current;
       if (path && dot) {
-        dot.setAttribute('cx', String(Math.round(smooth.x)));
-        dot.setAttribute('cy', String(Math.round(smooth.y)));
-        const targetX = Math.round(x);
-        const targetY = Math.round(y + Math.min(h * 0.32, 52));
-        const fromX = Math.round(smooth.x);
-        const fromY = Math.round(smooth.y);
+        // Le point est le curseur lui-même, sans lissage.
+        dot.setAttribute('cx', String(Math.round(ax)));
+        dot.setAttribute('cy', String(Math.round(ay)));
+        // Entrée de la ligne sur le bord le plus proche du point.
+        const onRight = ax >= x + w / 2;
+        // Le point est à droite de la carte : on entre par le bord droit.
+        const targetX = Math.round(onRight ? x + w : x);
+        // Entrée sur le bord horizontal le plus proche du point.
+        const targetY = Math.round(smooth.y < ay ? y + h - 14 : y + 14);
+        const fromX = Math.round(ax);
+        const fromY = Math.round(ay);
         const midX = Math.round((fromX + targetX) / 2);
         path.setAttribute(
           'd',
