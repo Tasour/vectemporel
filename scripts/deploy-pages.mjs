@@ -30,6 +30,7 @@ const message = argv.find((arg) => !arg.startsWith('--')) ?? 'deploy: mise à jo
 /** Nombre minimal d'entrées attendues par dossier critique. */
 const MINIMUMS = {
   'api/v1/raw': 4000,
+  'api/v1/entity-areas': 1,
   'api/v1/areas': 100,
   assets: 5,
   'research/provinces': 2000,
@@ -135,7 +136,14 @@ function main() {
   process.stdout.write(`  build copié, ${String(removed)} fichiers obsolètes retirés\n`);
   if (fs.existsSync(API)) {
     syncTree(API, path.join(WORKTREE, 'api'));
-    process.stdout.write('— compression du miroir\n');
+    // Les aires d'entités sont un fichier unique déjà compressé : sans lui, le
+  // profil de territoire de la frise est vide.
+  const entityAreas = path.join(WORKTREE, 'api/v1/entity-areas.json.gz');
+  if (!fs.existsSync(entityAreas) || fs.statSync(entityAreas).size < 50_000) {
+    throw new Error(`api/v1/entity-areas.json.gz manquant ou suspect (${fs.existsSync(entityAreas) ? fs.statSync(entityAreas).size : 0} octets)`);
+  }
+
+  process.stdout.write('— compression du miroir\n');
     compressMirror(path.join(WORKTREE, 'api/v1/raw'));
   }
 
