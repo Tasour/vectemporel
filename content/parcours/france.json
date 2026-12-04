@@ -1,0 +1,2022 @@
+{
+  "slug": "france",
+  "title": "Histoire de France",
+  "subtitle": "Des premières occupations humaines au XXIe siècle",
+  "version": 1,
+  "modules": [
+    {
+      "id": "prehistoire",
+      "title": "Préhistoire et protohistoire",
+      "from": -1000000,
+      "to": -50,
+      "chapters": [
+        {
+          "id": "prehistoire-paleolithique",
+          "title": "Le Paléolithique",
+          "axes": [
+            {
+              "id": "prehistoire-paleolithique-peuplement",
+              "title": "Le peuplement",
+              "blocks": [
+                {
+                  "id": "prehistoire-de-la-france",
+                  "title": "Préhistoire de la France",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Situer les premières occupations humaines du territoire",
+                  "focus": {
+                    "year": -400000,
+                    "place": [
+                      2.35,
+                      43.18
+                    ]
+                  }
+                },
+                {
+                  "id": "homme-de-neandertal",
+                  "title": "Homme de Néandertal",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Reconnaître Néandertal et son mode de vie",
+                  "focus": {
+                    "year": -250000
+                  }
+                },
+                {
+                  "id": "homme-de-cro-magnon",
+                  "title": "Homme de Cro-Magnon",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Distinguer Cro-Magnon de Néandertal",
+                  "focus": {
+                    "year": -30000,
+                    "place": [
+                      1.01,
+                      44.94
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "prehistoire-paleolithique-art",
+              "title": "L'art pariétal",
+              "blocks": [
+                {
+                  "id": "grotte-de-lascaux",
+                  "title": "Grotte de Lascaux",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Lire une grotte ornée et sa datation",
+                  "focus": {
+                    "year": -17000,
+                    "place": [
+                      1.17,
+                      45.05
+                    ]
+                  }
+                },
+                {
+                  "id": "grotte-chauvet",
+                  "title": "Grotte Chauvet",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Comparer les deux grands sanctuaires",
+                  "focus": {
+                    "year": -36000,
+                    "place": [
+                      4.43,
+                      44.39
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prehistoire-neolithique",
+          "title": "La révolution néolithique",
+          "axes": [
+            {
+              "id": "prehistoire-neolithique-agriculture",
+              "title": "Agriculture et villages",
+              "blocks": [
+                {
+                  "id": "neolithique",
+                  "title": "Néolithique",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Expliquer le passage de la chasse à l'agriculture",
+                  "focus": {
+                    "year": -5000,
+                    "place": [
+                      5,
+                      47
+                    ]
+                  }
+                },
+                {
+                  "id": "dolmen",
+                  "title": "Dolmen",
+                  "lang": "fr",
+                  "minutes": 6,
+                  "objective": "Identifier les premiers monuments funéraires",
+                  "focus": {
+                    "year": -3500,
+                    "place": [
+                      -2.9,
+                      47.6
+                    ]
+                  }
+                },
+                {
+                  "id": "culture-campaniforme",
+                  "title": "Culture campaniforme",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Comprendre les échanges européens au Néolithique",
+                  "focus": {
+                    "year": -2500
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prehistoire-metaux",
+          "title": "L'âge des métaux",
+          "axes": [
+            {
+              "id": "prehistoire-metaux-bronze-fer",
+              "title": "Du bronze au fer",
+              "blocks": [
+                {
+                  "id": "civilisation-de-hallstatt",
+                  "title": "Civilisation de Hallstatt",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Situer le premier âge du fer",
+                  "focus": {
+                    "year": -800
+                  }
+                },
+                {
+                  "id": "culture-de-la-tene",
+                  "title": "Culture de La Tène",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Comprendre la culture celtique tardive",
+                  "focus": {
+                    "year": -450
+                  }
+                }
+              ]
+            },
+            {
+              "id": "prehistoire-metaux-celtes",
+              "title": "Les Celtes et les Gaulois",
+              "blocks": [
+                {
+                  "id": "celtes",
+                  "title": "Celtes",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Décrire les sociétés celtes",
+                  "focus": {
+                    "year": -300
+                  }
+                },
+                {
+                  "id": "gaulois-peuples",
+                  "title": "Gaulois (peuples)",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Nommer les grands peuples gaulois",
+                  "focus": {
+                    "year": -100,
+                    "place": [
+                      2,
+                      47
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaule-romaine",
+      "title": "La Gaule romaine",
+      "from": -52,
+      "to": 476,
+      "chapters": [
+        {
+          "id": "gaule-romaine-conquete",
+          "title": "La conquête",
+          "axes": [
+            {
+              "id": "gaule-romaine-conquete-guerre-des-gaules",
+              "title": "La guerre des Gaules",
+              "blocks": [
+                {
+                  "id": "guerre-des-gaules",
+                  "title": "Guerre des Gaules",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Suivre les campagnes de César",
+                  "focus": {
+                    "year": -58,
+                    "place": [
+                      2,
+                      47
+                    ]
+                  }
+                },
+                {
+                  "id": "vercingetorix",
+                  "title": "Vercingétorix",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre le chef de la coalition gauloise",
+                  "focus": {
+                    "year": -52,
+                    "place": [
+                      2.9,
+                      46
+                    ]
+                  }
+                },
+                {
+                  "id": "bataille-d-alesia",
+                  "title": "Bataille d'Alésia",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Expliquer le siège décisif",
+                  "focus": {
+                    "year": -52,
+                    "place": [
+                      4.5,
+                      47.54
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gaule-romaine-romanisation",
+          "title": "La romanisation",
+          "axes": [
+            {
+              "id": "gaule-romaine-romanisation-villes",
+              "title": "Villes et voies",
+              "blocks": [
+                {
+                  "id": "lugdunum",
+                  "title": "Lugdunum",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Situer la capitale des Gaules",
+                  "focus": {
+                    "year": -43,
+                    "place": [
+                      4.83,
+                      45.76
+                    ]
+                  }
+                },
+                {
+                  "id": "gaule-romaine",
+                  "title": "Gaule romaine",
+                  "lang": "fr",
+                  "minutes": 12,
+                  "objective": "Décrire l'organisation administrative",
+                  "focus": {
+                    "year": 50,
+                    "place": [
+                      2,
+                      47
+                    ]
+                  }
+                },
+                {
+                  "id": "voie-romaine",
+                  "title": "Voie romaine",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Comprendre le réseau routier",
+                  "focus": {
+                    "year": 100
+                  }
+                }
+              ]
+            },
+            {
+              "id": "gaule-romaine-romanisation-religion",
+              "title": "La christianisation",
+              "blocks": [
+                {
+                  "id": "christianisme-en-gaule",
+                  "title": "Christianisme en Gaule",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Dater l'arrivée du christianisme",
+                  "focus": {
+                    "year": 150,
+                    "place": [
+                      4.8,
+                      45.7
+                    ]
+                  }
+                },
+                {
+                  "id": "martin-de-tours",
+                  "title": "Martin de Tours",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Raconter le rôle de Martin de Tours",
+                  "focus": {
+                    "year": 370,
+                    "place": [
+                      0.69,
+                      47.39
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gaule-romaine-crise",
+          "title": "La crise du IIIe siècle",
+          "axes": [
+            {
+              "id": "gaule-romaine-crise-empire-des-gaules",
+              "title": "Un empire séparé",
+              "blocks": [
+                {
+                  "id": "empire-des-gaules",
+                  "title": "Empire des Gaules",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Expliquer la sécession",
+                  "focus": {
+                    "year": 260,
+                    "place": [
+                      4.83,
+                      45.76
+                    ]
+                  }
+                },
+                {
+                  "id": "crise-du-troisieme-siecle",
+                  "title": "Crise du troisième siècle",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre les invasions et l'instabilité",
+                  "focus": {
+                    "year": 250
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merovingiens",
+      "title": "Les Francs mérovingiens",
+      "from": 481,
+      "to": 751,
+      "chapters": [
+        {
+          "id": "merovingiens-clovis",
+          "title": "Clovis",
+          "axes": [
+            {
+              "id": "merovingiens-clovis-conquete",
+              "title": "La conquête franque",
+              "blocks": [
+                {
+                  "id": "clovis-ier",
+                  "title": "Clovis Ier",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Raconter le règne de Clovis",
+                  "focus": {
+                    "year": 481,
+                    "place": [
+                      3,
+                      49.4
+                    ]
+                  }
+                },
+                {
+                  "id": "bataille-de-soissons",
+                  "title": "Bataille de Soissons",
+                  "lang": "fr",
+                  "minutes": 6,
+                  "objective": "Situer la victoire fondatrice",
+                  "focus": {
+                    "year": 486,
+                    "place": [
+                      3.32,
+                      49.38
+                    ]
+                  }
+                },
+                {
+                  "id": "bataille-de-vouille",
+                  "title": "Bataille de Vouillé",
+                  "lang": "fr",
+                  "minutes": 6,
+                  "objective": "Comprendre la conquête de l'Aquitaine",
+                  "focus": {
+                    "year": 507,
+                    "place": [
+                      0.32,
+                      46.57
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "merovingiens-clovis-christianisme",
+              "title": "Le choix chrétien",
+              "blocks": [
+                {
+                  "id": "bapteme-de-clovis",
+                  "title": "Baptême de Clovis",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Dater et interpréter le baptême",
+                  "focus": {
+                    "year": 496,
+                    "place": [
+                      4.03,
+                      49.2
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "merovingiens-royaume",
+          "title": "Le royaume partagé",
+          "axes": [
+            {
+              "id": "merovingiens-royaume-partages",
+              "title": "Partages et guerres civiles",
+              "blocks": [
+                {
+                  "id": "merovingiens",
+                  "title": "Mérovingiens",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Décrire la dynastie et ses partages",
+                  "focus": {
+                    "year": 600,
+                    "place": [
+                      3,
+                      49
+                    ]
+                  }
+                },
+                {
+                  "id": "fredegonde",
+                  "title": "Frédégonde",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Comprendre les conflits entre reines",
+                  "focus": {
+                    "year": 580
+                  }
+                },
+                {
+                  "id": "brunehaut",
+                  "title": "Brunehaut",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Situer la rivalité des deux cours",
+                  "focus": {
+                    "year": 580
+                  }
+                }
+              ]
+            },
+            {
+              "id": "merovingiens-royaume-declin",
+              "title": "Le déclin des rois fainéants",
+              "blocks": [
+                {
+                  "id": "dagobert-ier",
+                  "title": "Dagobert Ier",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Nuancer l'image des rois fainéants",
+                  "focus": {
+                    "year": 629,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "maire-du-palais",
+                  "title": "Maire du palais",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Comprendre la montée des Pippinides",
+                  "focus": {
+                    "year": 687
+                  }
+                },
+                {
+                  "id": "bataille-de-tertry",
+                  "title": "Bataille de Tertry",
+                  "lang": "fr",
+                  "minutes": 6,
+                  "objective": "Situer l'affirmation des Pippinides",
+                  "focus": {
+                    "year": 687,
+                    "place": [
+                      3,
+                      49.8
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carolingiens",
+      "title": "Les Carolingiens",
+      "from": 751,
+      "to": 987,
+      "chapters": [
+        {
+          "id": "carolingiens-montee",
+          "title": "L'ascension",
+          "axes": [
+            {
+              "id": "carolingiens-montee-charles-martel",
+              "title": "Charles Martel",
+              "blocks": [
+                {
+                  "id": "charles-martel",
+                  "title": "Charles Martel",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Comprendre le pouvoir militaire des Francs",
+                  "focus": {
+                    "year": 715,
+                    "place": [
+                      3,
+                      49
+                    ]
+                  }
+                },
+                {
+                  "id": "bataille-de-poitiers-732",
+                  "title": "Bataille de Poitiers (732)",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Interpréter la victoire de 732",
+                  "focus": {
+                    "year": 732,
+                    "place": [
+                      0.5,
+                      46.6
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "carolingiens-montee-pepin",
+              "title": "Pépin le Bref et le sacre",
+              "blocks": [
+                {
+                  "id": "pepin-le-bref",
+                  "title": "Pépin le Bref",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Expliquer le passage à la royauté carolingienne",
+                  "focus": {
+                    "year": 751,
+                    "place": [
+                      3,
+                      49
+                    ]
+                  }
+                },
+                {
+                  "id": "sacre-des-rois-de-france",
+                  "title": "Sacre des rois de France",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Analyser le rituel du sacre",
+                  "focus": {
+                    "year": 751,
+                    "place": [
+                      3,
+                      49
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "carolingiens-charlemagne",
+          "title": "Charlemagne et l'Empire",
+          "axes": [
+            {
+              "id": "carolingiens-charlemagne-empire",
+              "title": "Un empire chrétien d'Occident",
+              "blocks": [
+                {
+                  "id": "charlemagne",
+                  "title": "Charlemagne",
+                  "lang": "fr",
+                  "minutes": 12,
+                  "objective": "Décrire le règne et les réformes",
+                  "focus": {
+                    "year": 800,
+                    "place": [
+                      6.08,
+                      50.78
+                    ]
+                  }
+                },
+                {
+                  "id": "sacre-de-charlemagne",
+                  "title": "Sacre de Charlemagne",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Interpréter le sacre de l'an 800",
+                  "focus": {
+                    "year": 800,
+                    "place": [
+                      12.45,
+                      41.9
+                    ]
+                  }
+                },
+                {
+                  "id": "empire-carolingien",
+                  "title": "Empire carolingien",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre l'organisation impériale",
+                  "focus": {
+                    "year": 800
+                  }
+                }
+              ]
+            },
+            {
+              "id": "carolingiens-charlemagne-dislocation",
+              "title": "La dislocation",
+              "blocks": [
+                {
+                  "id": "serments-de-strasbourg",
+                  "title": "Serments de Strasbourg",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Situer le premier texte en français",
+                  "focus": {
+                    "year": 842,
+                    "place": [
+                      7.75,
+                      48.58
+                    ]
+                  }
+                },
+                {
+                  "id": "traite-de-verdun",
+                  "title": "Traité de Verdun",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Expliquer le partage de 843",
+                  "focus": {
+                    "year": 843
+                  }
+                },
+                {
+                  "id": "vikings",
+                  "title": "Vikings",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre les invasions scandinaves",
+                  "focus": {
+                    "year": 850
+                  }
+                },
+                {
+                  "id": "siege-de-paris-885-886",
+                  "title": "Siège de Paris (885-886)",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Raconter la défense de Paris",
+                  "focus": {
+                    "year": 885,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capetiens",
+      "title": "Les Capétiens directs",
+      "from": 987,
+      "to": 1328,
+      "chapters": [
+        {
+          "id": "capetiens-fondation",
+          "title": "La fondation capétienne",
+          "axes": [
+            {
+              "id": "capetiens-fondation-hugues",
+              "title": "Hugues Capet",
+              "blocks": [
+                {
+                  "id": "hugues-capet",
+                  "title": "Hugues Capet",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Expliquer l'élection et la survie du trône",
+                  "focus": {
+                    "year": 987,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "capetiens",
+                  "title": "Capétiens",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Comprendre la continuité dynastique",
+                  "focus": {
+                    "year": 1000
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "capetiens-affirmation",
+          "title": "L'affirmation royale",
+          "axes": [
+            {
+              "id": "capetiens-affirmation-philippe-auguste",
+              "title": "Philippe Auguste",
+              "blocks": [
+                {
+                  "id": "philippe-ii-auguste",
+                  "title": "Philippe II Auguste",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Décrire l'expansion du domaine royal",
+                  "focus": {
+                    "year": 1200,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "bataille-de-bouvines",
+                  "title": "Bataille de Bouvines",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Interpréter la victoire de 1214",
+                  "focus": {
+                    "year": 1214,
+                    "place": [
+                      3.27,
+                      50.49
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "capetiens-affirmation-saint-louis",
+              "title": "Louis IX",
+              "blocks": [
+                {
+                  "id": "louis-ix",
+                  "title": "Louis IX",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Comprendre la justice royale et la sainteté",
+                  "focus": {
+                    "year": 1250,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "sainte-chapelle",
+                  "title": "Sainte-Chapelle",
+                  "lang": "fr",
+                  "minutes": 6,
+                  "objective": "Lire un monument du pouvoir royal",
+                  "focus": {
+                    "year": 1248,
+                    "place": [
+                      2.34,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "capetiens-crise-medievale",
+          "title": "Les derniers Capétiens",
+          "axes": [
+            {
+              "id": "capetiens-crise-medievale-philippe-le-bel",
+              "title": "Philippe le Bel",
+              "blocks": [
+                {
+                  "id": "philippe-iv-le-bel",
+                  "title": "Philippe IV le Bel",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre l'État royal face à l'Église",
+                  "focus": {
+                    "year": 1300,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "etats-generaux-de-1302",
+                  "title": "États généraux de 1302",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Situer la naissance des états généraux",
+                  "focus": {
+                    "year": 1302,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valois",
+      "title": "Les Valois",
+      "from": 1328,
+      "to": 1589,
+      "chapters": [
+        {
+          "id": "valois-cent-ans",
+          "title": "La guerre de Cent Ans",
+          "axes": [
+            {
+              "id": "valois-cent-ans-defaites",
+              "title": "Les défaites françaises",
+              "blocks": [
+                {
+                  "id": "guerre-de-cent-ans",
+                  "title": "Guerre de Cent Ans",
+                  "lang": "fr",
+                  "minutes": 12,
+                  "objective": "Comprendre le conflit dynastique",
+                  "focus": {
+                    "year": 1350
+                  }
+                },
+                {
+                  "id": "bataille-de-crecy",
+                  "title": "Bataille de Crécy",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Analyser la défaite de 1346",
+                  "focus": {
+                    "year": 1346,
+                    "place": [
+                      1.88,
+                      50.25
+                    ]
+                  }
+                },
+                {
+                  "id": "bataille-d-azincourt",
+                  "title": "Bataille d'Azincourt",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Mesurer le désastre de 1415",
+                  "focus": {
+                    "year": 1415,
+                    "place": [
+                      2.13,
+                      50.46
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "valois-cent-ans-jeanne-d-arc",
+              "title": "Jeanne d'Arc et la reconquête",
+              "blocks": [
+                {
+                  "id": "jeanne-d-arc",
+                  "title": "Jeanne d'Arc",
+                  "lang": "fr",
+                  "minutes": 12,
+                  "objective": "Raconter le retournement de 1429",
+                  "focus": {
+                    "year": 1429,
+                    "place": [
+                      3,
+                      48
+                    ]
+                  }
+                },
+                {
+                  "id": "siege-d-orleans",
+                  "title": "Siège d'Orléans",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Situer le tournant militaire",
+                  "focus": {
+                    "year": 1429,
+                    "place": [
+                      1.9,
+                      47.9
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "valois-renaissance",
+          "title": "La Renaissance",
+          "axes": [
+            {
+              "id": "valois-renaissance-francois-ier",
+              "title": "François Ier",
+              "blocks": [
+                {
+                  "id": "francois-ier-roi-de-france",
+                  "title": "François Ier (roi de France)",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Décrire le règne et le mécénat",
+                  "focus": {
+                    "year": 1515,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "bataille-de-marignan",
+                  "title": "Bataille de Marignan",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Situer la victoire de 1515",
+                  "focus": {
+                    "year": 1515,
+                    "place": [
+                      9.28,
+                      45.37
+                    ]
+                  }
+                },
+                {
+                  "id": "renaissance-francaise",
+                  "title": "Renaissance française",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Comprendre la diffusion des arts",
+                  "focus": {
+                    "year": 1520,
+                    "place": [
+                      1,
+                      47.4
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "valois-guerres-religion",
+          "title": "Les guerres de Religion",
+          "axes": [
+            {
+              "id": "valois-guerres-religion-division",
+              "title": "La division du royaume",
+              "blocks": [
+                {
+                  "id": "guerres-de-religion-france",
+                  "title": "Guerres de Religion (France)",
+                  "lang": "fr",
+                  "minutes": 11,
+                  "objective": "Comprendre les huit guerres",
+                  "focus": {
+                    "year": 1562,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "massacre-de-la-saint-barthelemy",
+                  "title": "Massacre de la Saint-Barthélemy",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Analyser l'événement de 1572",
+                  "focus": {
+                    "year": 1572,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "valois-guerres-religion-henri-iv",
+              "title": "Henri IV et la pacification",
+              "blocks": [
+                {
+                  "id": "henri-iv-roi-de-france",
+                  "title": "Henri IV (roi de France)",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Raconter la fin des guerres civiles",
+                  "focus": {
+                    "year": 1598,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "edit-de-nantes",
+                  "title": "Édit de Nantes",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Comprendre le compromis de 1598",
+                  "focus": {
+                    "year": 1598,
+                    "place": [
+                      2,
+                      47
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bourbons",
+      "title": "Les Bourbons",
+      "from": 1589,
+      "to": 1789,
+      "chapters": [
+        {
+          "id": "bourbons-richelieu",
+          "title": "Richelieu et l'État",
+          "axes": [
+            {
+              "id": "bourbons-richelieu-raison-d-etat",
+              "title": "La raison d'État",
+              "blocks": [
+                {
+                  "id": "richelieu",
+                  "title": "Richelieu",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Comprendre le pouvoir du cardinal",
+                  "focus": {
+                    "year": 1630,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "siege-de-la-rochelle",
+                  "title": "Siège de La Rochelle",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Situer l'épisode de 1627-1628",
+                  "focus": {
+                    "year": 1628,
+                    "place": [
+                      -1.15,
+                      46.16
+                    ]
+                  }
+                },
+                {
+                  "id": "guerre-de-trente-ans",
+                  "title": "Guerre de Trente Ans",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Comprendre l'engagement français",
+                  "focus": {
+                    "year": 1635
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bourbons-richelieu-fronde",
+              "title": "La Fronde",
+              "blocks": [
+                {
+                  "id": "fronde-histoire",
+                  "title": "Fronde (histoire)",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Expliquer la révolte nobiliaire",
+                  "focus": {
+                    "year": 1648,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bourbons-louis-xiv",
+          "title": "Louis XIV et l'absolutisme",
+          "axes": [
+            {
+              "id": "bourbons-louis-xiv-roi-soleil",
+              "title": "Le Roi-Soleil",
+              "blocks": [
+                {
+                  "id": "louis-xiv",
+                  "title": "Louis XIV",
+                  "lang": "fr",
+                  "minutes": 12,
+                  "objective": "Décrire le règne personnel",
+                  "focus": {
+                    "year": 1661,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "chateau-de-versailles",
+                  "title": "Château de Versailles",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Lire le palais comme instrument politique",
+                  "focus": {
+                    "year": 1682,
+                    "place": [
+                      2.12,
+                      48.8
+                    ]
+                  }
+                },
+                {
+                  "id": "revocation-de-l-edit-de-nantes",
+                  "title": "Révocation de l'édit de Nantes",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Mesurer les conséquences de 1685",
+                  "focus": {
+                    "year": 1685,
+                    "place": [
+                      2,
+                      47
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bourbons-louis-xiv-guerres",
+              "title": "Les guerres du règne",
+              "blocks": [
+                {
+                  "id": "guerre-de-succession-d-espagne",
+                  "title": "Guerre de Succession d'Espagne",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre le conflit européen",
+                  "focus": {
+                    "year": 1701
+                  }
+                },
+                {
+                  "id": "guerre-de-sept-ans",
+                  "title": "Guerre de Sept Ans",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Situer la perte de l'empire colonial",
+                  "focus": {
+                    "year": 1756
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bourbons-lumieres",
+          "title": "Les Lumières et la crise",
+          "axes": [
+            {
+              "id": "bourbons-lumieres-lumieres",
+              "title": "Le siècle des Lumières",
+              "blocks": [
+                {
+                  "id": "siecle-des-lumieres",
+                  "title": "Siècle des Lumières",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Comprendre la diffusion des idées nouvelles",
+                  "focus": {
+                    "year": 1750,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "encyclopedie",
+                  "title": "Encyclopédie",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Situer l'entreprise éditoriale",
+                  "focus": {
+                    "year": 1751,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bourbons-lumieres-fin-du-regne",
+              "title": "La fin de l'Ancien Régime",
+              "blocks": [
+                {
+                  "id": "louis-xv",
+                  "title": "Louis XV",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Décrire le règne et ses crises",
+                  "focus": {
+                    "year": 1740,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "louis-xvi",
+                  "title": "Louis XVI",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre la crise finale",
+                  "focus": {
+                    "year": 1780,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revolution-empire",
+      "title": "Révolution et Empire",
+      "from": 1789,
+      "to": 1815,
+      "chapters": [
+        {
+          "id": "revolution-empire-revolution",
+          "title": "La Révolution",
+          "axes": [
+            {
+              "id": "revolution-empire-revolution-1789",
+              "title": "L'été 1789",
+              "blocks": [
+                {
+                  "id": "etats-generaux-de-1789",
+                  "title": "États généraux de 1789",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Comprendre la convocation et les cahiers",
+                  "focus": {
+                    "year": 1789,
+                    "place": [
+                      2.12,
+                      48.8
+                    ]
+                  }
+                },
+                {
+                  "id": "prise-de-la-bastille",
+                  "title": "Prise de la Bastille",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Raconter la journée du 14 juillet",
+                  "focus": {
+                    "year": 1789,
+                    "place": [
+                      2.37,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "declaration-des-droits-de-l-homme-et-du-citoyen-",
+                  "title": "Déclaration des droits de l'homme et du citoyen de 1789",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Analyser le texte fondateur",
+                  "focus": {
+                    "year": 1789,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "revolution-empire-revolution-terreur",
+              "title": "La Terreur",
+              "blocks": [
+                {
+                  "id": "terreur-revolution-francaise",
+                  "title": "Terreur (Révolution française)",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Comprendre la radicalisation",
+                  "focus": {
+                    "year": 1793,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "maximilien-de-robespierre",
+                  "title": "Maximilien de Robespierre",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Situer le rôle du Comité de salut public",
+                  "focus": {
+                    "year": 1794,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "revolution-empire-revolution-directoire",
+              "title": "Le Directoire",
+              "blocks": [
+                {
+                  "id": "directoire",
+                  "title": "Directoire",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Expliquer l'instabilité de 1795-1799",
+                  "focus": {
+                    "year": 1797,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "revolution-empire-empire",
+          "title": "L'Empire",
+          "axes": [
+            {
+              "id": "revolution-empire-empire-napoleon",
+              "title": "Napoléon",
+              "blocks": [
+                {
+                  "id": "napoleon-ier",
+                  "title": "Napoléon Ier",
+                  "lang": "fr",
+                  "minutes": 12,
+                  "objective": "Décrire l'ascension et les réformes",
+                  "focus": {
+                    "year": 1804,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "sacre-de-napoleon-ier",
+                  "title": "Sacre de Napoléon Ier",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Interpréter le sacre de 1804",
+                  "focus": {
+                    "year": 1804,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "code-civil-france",
+                  "title": "Code civil (France)",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Comprendre l'œuvre juridique",
+                  "focus": {
+                    "year": 1804
+                  }
+                }
+              ]
+            },
+            {
+              "id": "revolution-empire-empire-guerres",
+              "title": "Les guerres napoléoniennes",
+              "blocks": [
+                {
+                  "id": "bataille-d-austerlitz",
+                  "title": "Bataille d'Austerlitz",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Situer la victoire de 1805",
+                  "focus": {
+                    "year": 1805,
+                    "place": [
+                      16.76,
+                      49.13
+                    ]
+                  }
+                },
+                {
+                  "id": "campagne-de-russie",
+                  "title": "Campagne de Russie",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre le désastre de 1812",
+                  "focus": {
+                    "year": 1812
+                  }
+                },
+                {
+                  "id": "bataille-de-waterloo",
+                  "title": "Bataille de Waterloo",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Situer la chute finale",
+                  "focus": {
+                    "year": 1815,
+                    "place": [
+                      4.4,
+                      50.68
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xixe",
+      "title": "Le long XIXe siècle",
+      "from": 1815,
+      "to": 1914,
+      "chapters": [
+        {
+          "id": "xixe-restauration",
+          "title": "Restauration et monarchie de Juillet",
+          "axes": [
+            {
+              "id": "xixe-restauration-restauration",
+              "title": "La Restauration",
+              "blocks": [
+                {
+                  "id": "restauration-france",
+                  "title": "Restauration (France)",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre le retour des Bourbons",
+                  "focus": {
+                    "year": 1820,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "trois-glorieuses",
+                  "title": "Trois Glorieuses",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Raconter la révolution de 1830",
+                  "focus": {
+                    "year": 1830,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xixe-1848-1870",
+          "title": "1848 et le Second Empire",
+          "axes": [
+            {
+              "id": "xixe-1848-1870-1848",
+              "title": "La révolution de 1848",
+              "blocks": [
+                {
+                  "id": "revolution-francaise-de-1848",
+                  "title": "Révolution française de 1848",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre la IIe République",
+                  "focus": {
+                    "year": 1848,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "xixe-1848-1870-second-empire",
+              "title": "Le Second Empire",
+              "blocks": [
+                {
+                  "id": "second-empire",
+                  "title": "Second Empire",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Décrire le régime et la modernisation",
+                  "focus": {
+                    "year": 1860,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "napoleon-iii",
+                  "title": "Napoléon III",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Situer le règne et ses échecs",
+                  "focus": {
+                    "year": 1860,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "xixe-1848-1870-1870",
+              "title": "La guerre et la Commune",
+              "blocks": [
+                {
+                  "id": "guerre-franco-allemande-de-1870",
+                  "title": "Guerre franco-allemande de 1870",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre la défaite",
+                  "focus": {
+                    "year": 1870
+                  }
+                },
+                {
+                  "id": "commune-de-paris",
+                  "title": "Commune de Paris",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Situer l'insurrection de 1871",
+                  "focus": {
+                    "year": 1871,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xixe-troisieme-republique",
+          "title": "La IIIe République",
+          "axes": [
+            {
+              "id": "xixe-troisieme-republique-republique",
+              "title": "Une république durable",
+              "blocks": [
+                {
+                  "id": "troisieme-republique-france",
+                  "title": "Troisième République (France)",
+                  "lang": "fr",
+                  "minutes": 11,
+                  "objective": "Comprendre l'enracinement républicain",
+                  "focus": {
+                    "year": 1880,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "loi-de-separation-des-eglises-et-de-l-etat",
+                  "title": "Loi de séparation des Églises et de l'État",
+                  "lang": "fr",
+                  "minutes": 7,
+                  "objective": "Situer la laïcité de 1905",
+                  "focus": {
+                    "year": 1905,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "xixe-troisieme-republique-affaire-dreyfus",
+              "title": "L'affaire Dreyfus",
+              "blocks": [
+                {
+                  "id": "affaire-dreyfus",
+                  "title": "Affaire Dreyfus",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Analyser la crise politique et morale",
+                  "focus": {
+                    "year": 1898,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xxe-xxie",
+      "title": "XXe et XXIe siècles",
+      "from": 1914,
+      "to": 2026,
+      "chapters": [
+        {
+          "id": "xxe-xxie-guerre-14-18",
+          "title": "La Première Guerre mondiale",
+          "axes": [
+            {
+              "id": "xxe-xxie-guerre-14-18-front",
+              "title": "Le front français",
+              "blocks": [
+                {
+                  "id": "premiere-guerre-mondiale",
+                  "title": "Première Guerre mondiale",
+                  "lang": "fr",
+                  "minutes": 12,
+                  "objective": "Comprendre le conflit total",
+                  "focus": {
+                    "year": 1916
+                  }
+                },
+                {
+                  "id": "bataille-de-verdun",
+                  "title": "Bataille de Verdun",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Situer la bataille symbolique",
+                  "focus": {
+                    "year": 1916,
+                    "place": [
+                      5.38,
+                      49.16
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xxe-xxie-entre-deux-guerres",
+          "title": "L'entre-deux-guerres",
+          "axes": [
+            {
+              "id": "xxe-xxie-entre-deux-guerres-crise",
+              "title": "Crise et fronts",
+              "blocks": [
+                {
+                  "id": "entre-deux-guerres",
+                  "title": "Entre-deux-guerres",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre la crise des années 1930",
+                  "focus": {
+                    "year": 1934,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "front-populaire",
+                  "title": "Front populaire",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Situer les réformes de 1936",
+                  "focus": {
+                    "year": 1936,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xxe-xxie-guerre-39-45",
+          "title": "La Seconde Guerre mondiale",
+          "axes": [
+            {
+              "id": "xxe-xxie-guerre-39-45-occupation",
+              "title": "Occupation et Résistance",
+              "blocks": [
+                {
+                  "id": "seconde-guerre-mondiale",
+                  "title": "Seconde Guerre mondiale",
+                  "lang": "fr",
+                  "minutes": 12,
+                  "objective": "Comprendre le conflit mondial",
+                  "focus": {
+                    "year": 1942
+                  }
+                },
+                {
+                  "id": "regime-de-vichy",
+                  "title": "Régime de Vichy",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Analyser la collaboration",
+                  "focus": {
+                    "year": 1940,
+                    "place": [
+                      3,
+                      46
+                    ]
+                  }
+                },
+                {
+                  "id": "resistance-interieure-francaise",
+                  "title": "Résistance intérieure française",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Situer les formes de résistance",
+                  "focus": {
+                    "year": 1943,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "liberation-de-la-france",
+                  "title": "Libération de la France",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Comprendre la fin de l'occupation",
+                  "focus": {
+                    "year": 1944,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xxe-xxie-apres-guerre",
+          "title": "De la IVe à la Ve République",
+          "axes": [
+            {
+              "id": "xxe-xxie-apres-guerre-reconstruction",
+              "title": "Reconstruction et décolonisation",
+              "blocks": [
+                {
+                  "id": "quatrieme-republique-france",
+                  "title": "Quatrième République (France)",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Comprendre les institutions de 1946",
+                  "focus": {
+                    "year": 1947,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "guerre-d-algerie",
+                  "title": "Guerre d'Algérie",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Analyser le conflit et ses conséquences",
+                  "focus": {
+                    "year": 1958
+                  }
+                }
+              ]
+            },
+            {
+              "id": "xxe-xxie-apres-guerre-cinquieme",
+              "title": "La Ve République",
+              "blocks": [
+                {
+                  "id": "cinquieme-republique",
+                  "title": "Cinquième République",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Comprendre les institutions de 1958",
+                  "focus": {
+                    "year": 1962,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "charles-de-gaulle",
+                  "title": "Charles de Gaulle",
+                  "lang": "fr",
+                  "minutes": 10,
+                  "objective": "Situer le rôle du fondateur",
+                  "focus": {
+                    "year": 1965,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                },
+                {
+                  "id": "mai-68",
+                  "title": "Mai 68",
+                  "lang": "fr",
+                  "minutes": 8,
+                  "objective": "Comprendre la crise sociale et politique",
+                  "focus": {
+                    "year": 1968,
+                    "place": [
+                      2.35,
+                      48.85
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "xxe-xxie-apres-guerre-europe",
+              "title": "Construction européenne et aujourd'hui",
+              "blocks": [
+                {
+                  "id": "union-europeenne",
+                  "title": "Union européenne",
+                  "lang": "fr",
+                  "minutes": 9,
+                  "objective": "Situer la place de la France en Europe",
+                  "focus": {
+                    "year": 1992,
+                    "place": [
+                      4.38,
+                      50.84
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

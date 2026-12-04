@@ -114,6 +114,19 @@ export const DiscoverPage: React.FC = () => {
         </div>
       </div>
 
+      <button
+        type="button"
+        className={styles['button']}
+        style={{ width: '100%', justifyContent: 'space-between', margin: '12px 0 4px' }}
+        onClick={() => {
+          closeDrawer();
+          void navigate('/parcours/france');
+        }}
+      >
+        <span>Cours · Histoire de France</span>
+        <span aria-hidden="true">→</span>
+      </button>
+
       <div className={styles['tabs']} role="tablist" aria-label="Sections de Découvrir">
         {TABS.map((item) => (
           <button

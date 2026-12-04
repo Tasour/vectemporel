@@ -1,0 +1,110 @@
+/**
+ * Progression persistée d'un parcours : solde, scores, journal.
+ *
+ * Le stockage est volontairement simple (`localStorage`, une clé par parcours)
+ * : le volume tient en quelques dizaines de kilo-octets et la lecture est
+ * synchrone au démarrage. Les tentatives de quizz, elles, ne sont pas
+ * persistées — seul le meilleur score l'est.
+ */
+import { create } from 'zustand';
+import {
+  type EconomyState,
+  type Transaction,
+  initialEconomy,
+  submitAttempt,
+  unlockBlock,
+  unlockModule,
+} from './economy';
+import type { BlockRef, Parcours } from './types';
+
+const STORAGE_PREFIX = 'vectemporel-parcours-v1:';
+
+interface Stored {
+  version: number;
+  state: EconomyState;
+}
+
+function storageKey(slug: string): string {
+  return `${STORAGE_PREFIX}${slug}`;
+}
+
+/** Lit l'état sauvegardé, ou la dotation initiale s'il est absent/illisible. */
+export function loadEconomy(slug: string, version: number): EconomyState {
+  if (typeof globalThis.localStorage === 'undefined') return initialEconomy();
+  try {
+    const raw = localStorage.getItem(storageKey(slug));
+    if (!raw) return initialEconomy();
+    const parsed = JSON.parse(raw) as Stored;
+    // Une version de contenu différente invalide la progression : les blocs
+    // ont pu être renommés, et un solde calculé sur l'ancien arbre mentirait.
+    if (parsed.version !== version) return initialEconomy();
+    return parsed.state;
+  } catch {
+    return initialEconomy();
+  }
+}
+
+export function saveEconomy(slug: string, version: number, state: EconomyState): void {
+  if (typeof globalThis.localStorage === 'undefined') return;
+  try {
+    localStorage.setItem(storageKey(slug), JSON.stringify({ version, state } satisfies Stored));
+  } catch {
+    // Quota plein ou mode privé : la session reste jouable, sans persistance.
+  }
+}
+
+interface ParcoursStore {
+  slug: string | null;
+  version: number;
+  state: EconomyState;
+  /** Charge (ou recharge) la progression d'un parcours. */
+  open: (parcours: Parcours) => void;
+  buyModule: (moduleId: string) => string | null;
+  buyBlock: (parcours: Parcours, ref: BlockRef) => string | null;
+  attempt: (parcours: Parcours, ref: BlockRef, score: number) => Transaction[];
+  reset: () => void;
+}
+
+export const useParcoursStore = create<ParcoursStore>((set, get) => ({
+  slug: null,
+  version: 0,
+  state: initialEconomy(),
+
+  open: (parcours) => {
+    const state = loadEconomy(parcours.slug, parcours.version);
+    set({ slug: parcours.slug, version: parcours.version, state });
+  },
+
+  buyModule: (moduleId) => {
+    const { state, slug, version } = get();
+    const result = unlockModule(state, moduleId);
+    if (result.refused) return result.refused;
+    if (slug) saveEconomy(slug, version, result.state);
+    set({ state: result.state });
+    return null;
+  },
+
+  buyBlock: (parcours, ref) => {
+    const { state, slug, version } = get();
+    const result = unlockBlock(state, parcours, ref);
+    if (result.refused) return result.refused;
+    if (slug) saveEconomy(slug, version, result.state);
+    set({ state: result.state });
+    return null;
+  },
+
+  attempt: (parcours, ref, score) => {
+    const { state, slug, version } = get();
+    const result = submitAttempt(state, parcours, ref, score);
+    if (slug) saveEconomy(slug, version, result.state);
+    set({ state: result.state });
+    return result.earned;
+  },
+
+  reset: () => {
+    const { slug, version } = get();
+    const state = initialEconomy();
+    if (slug) saveEconomy(slug, version, state);
+    set({ state });
+  },
+}));

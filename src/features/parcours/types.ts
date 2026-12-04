@@ -1,0 +1,219 @@
+/**
+ * Modèle d'un parcours pédagogique.
+ *
+ * Un parcours n'invente pas de contenu : il **ordonne** des pages Wikipédia et
+ * les rattache au temps et à l'espace. Chaque bloc de lecture porte donc
+ * - une page (`page`), résolue au build dans la langue la plus riche ;
+ * - un ancrage (`focus`) : année, lieu, entité — c'est lui qui pilote le globe ;
+ * - un quizz (`quiz`) : dix questions à quatre choix, avec leur phrase-preuve.
+ */
+
+/** Dimension de couleur de la carte à laquelle se rattache un ancrage. */
+export type FocusDimension = 'ruler' | 'culture' | 'religion' | 'religionGeneral';
+
+/** Point du globe et entité à cadrer quand on ouvre le bloc. */
+export interface ParcoursFocus {
+  /** Année historique du bloc (négative avant notre ère). */
+  year?: number;
+  /** Coordonnées [longitude, latitude]. */
+  place?: [number, number];
+  /** Entité à mettre en évidence sur la carte. */
+  entity?: { dimension: FocusDimension; id: string };
+}
+
+/** Une question à quatre choix, toujours adossée à une phrase de l'article. */
+export interface QuizQuestion {
+  /** Énoncé, terminé par un point d'interrogation. */
+  question: string;
+  /** Les quatre options, dans leur ordre d'origine (mélangées à l'affichage). */
+  options: [string, string, string, string];
+  /** Index (0–3) de la bonne réponse dans `options`. */
+  answer: 0 | 1 | 2 | 3;
+  /** Phrase de l'article qui prouve la réponse. */
+  evidence: string;
+  /** Comment la question a été produite : sert à l'audit, pas à l'affichage. */
+  kind: 'date' | 'person' | 'place' | 'concept';
+}
+
+/** Quizz d'un bloc : dix questions validées, ou rien du tout. */
+export interface Quiz {
+  questions: QuizQuestion[];
+  /** Empreinte de la version du générateur, pour invalider proprement. */
+  version: number;
+}
+
+/** Un bloc = une page Wikipédia à lire + son quizz. */
+export interface ParcoursBlock {
+  /** Identifiant stable, unique dans le parcours. */
+  id: string;
+  /** Titre de la page, dans la langue de la source. */
+  title: string;
+  /** Langue de la page retenue. */
+  lang: string;
+  /** Durée de lecture estimée, en minutes. */
+  minutes: number;
+  /** Ce que l'apprenant doit savoir après lecture. */
+  objective: string;
+  focus?: ParcoursFocus;
+  /** Absent tant que la génération n'a pas produit dix questions valides. */
+  quiz?: Quiz;
+}
+
+/** Un axe regroupe les blocs d'une même question historique. */
+export interface ParcoursAxis {
+  id: string;
+  title: string;
+  blocks: ParcoursBlock[];
+}
+
+/** Un chapitre regroupe plusieurs axes. */
+export interface ParcoursChapter {
+  id: string;
+  title: string;
+  axes: ParcoursAxis[];
+}
+
+/** Un module (une période) est l'unité que l'on achète. */
+export interface ParcoursModule {
+  id: string;
+  title: string;
+  /** Bornes indicatives de la période, pour la frise. */
+  from: number;
+  to: number;
+  chapters: ParcoursChapter[];
+}
+
+export interface Parcours {
+  /** Identifiant d'URL (`/parcours/france`). */
+  slug: string;
+  title: string;
+  subtitle: string;
+  /** Version de contenu : invalide les caches et la progression incompatible. */
+  version: number;
+  modules: ParcoursModule[];
+}
+
+/** Parcours aplati : les blocs avec leur chemin, pour les compteurs et les verrous. */
+export interface BlockRef {
+  moduleId: string;
+  chapterId: string;
+  axisId: string;
+  block: ParcoursBlock;
+  /** Position du bloc dans son axe (0-based). */
+  index: number;
+}
+
+export interface ParcoursStats {
+  modules: number;
+  chapters: number;
+  axes: number;
+  blocks: number;
+  /** Blocs réellement jouables (avec un quizz complet). */
+  playable: number;
+  /** Somme des durées de lecture, en minutes. */
+  minutes: number;
+  /** Blocs sans quizz : ils ne sont pas débloquables, et c'est dit. */
+  withoutQuiz: string[];
+}
+
+/** Parcourt l'arbre et rend tous les blocs avec leur chemin. */
+export function flattenBlocks(parcours: Parcours): BlockRef[] {
+  const out: BlockRef[] = [];
+  for (const module of parcours.modules) {
+    for (const chapter of module.chapters) {
+      for (const axis of chapter.axes) {
+        axis.blocks.forEach((block, index) => {
+          out.push({
+            moduleId: module.id,
+            chapterId: chapter.id,
+            axisId: axis.id,
+            block,
+            index,
+          });
+        });
+      }
+    }
+  }
+  return out;
+}
+
+/** Compteurs du parcours, calculés — jamais saisis à la main. */
+export function parcoursStats(parcours: Parcours): ParcoursStats {
+  const refs = flattenBlocks(parcours);
+  const withoutQuiz = refs.filter((ref) => !isQuizComplete(ref.block.quiz)).map((ref) => ref.block.id);
+  return {
+    modules: parcours.modules.length,
+    chapters: parcours.modules.reduce((sum, m) => sum + m.chapters.length, 0),
+    axes: parcours.modules.reduce(
+      (sum, m) => sum + m.chapters.reduce((s, c) => s + c.axes.length, 0),
+      0,
+    ),
+    blocks: refs.length,
+    playable: refs.length - withoutQuiz.length,
+    minutes: refs.reduce((sum, ref) => sum + ref.block.minutes, 0),
+    withoutQuiz,
+  };
+}
+
+/** Un quizz est complet quand il porte exactement dix questions valides. */
+export function isQuizComplete(quiz: Quiz | undefined): quiz is Quiz {
+  if (quiz?.questions.length !== 10) return false;
+  return quiz.questions.every((q) => (
+    typeof q.question === 'string'
+    && q.question.trim().length > 8
+    && new Set(q.options.map((o) => o.trim().toLowerCase())).size === 4
+    && q.answer >= 0
+    && q.answer <= 3
+    && typeof q.evidence === 'string'
+    && q.evidence.trim().length > 0
+  ));
+}
+
+/** Erreurs bloquantes d'un parcours : identifiants dupliqués, quizz incohérents. */
+export function validateParcours(parcours: Parcours): string[] {
+  const problems: string[] = [];
+  const seen = new Set<string>();
+  const ids = new Set<string>();
+
+  const checkId = (id: string, where: string): void => {
+    if (!id || !/^[a-z0-9-]+$/.test(id)) problems.push(`${where} : identifiant invalide « ${id} »`);
+    if (ids.has(id)) problems.push(`${where} : identifiant dupliqué « ${id} »`);
+    ids.add(id);
+  };
+
+  if (!parcours.slug || !/^[a-z0-9-]+$/.test(parcours.slug)) {
+    problems.push(`slug invalide « ${parcours.slug} »`);
+  }
+  if (!Number.isInteger(parcours.version) || parcours.version < 1) {
+    problems.push('version absente ou invalide');
+  }
+
+  for (const module of parcours.modules) {
+    checkId(module.id, 'module');
+    if (module.chapters.length === 0) problems.push(`module ${module.id} : aucun chapitre`);
+    if (module.from > module.to) problems.push(`module ${module.id} : bornes inversées`);
+
+    for (const chapter of module.chapters) {
+      checkId(chapter.id, 'chapitre');
+      if (chapter.axes.length === 0) problems.push(`chapitre ${chapter.id} : aucun axe`);
+
+      for (const axis of chapter.axes) {
+        checkId(axis.id, 'axe');
+        if (axis.blocks.length === 0) problems.push(`axe ${axis.id} : aucun bloc`);
+
+        for (const block of axis.blocks) {
+          if (seen.has(block.id)) problems.push(`bloc dupliqué « ${block.id} »`);
+          seen.add(block.id);
+          if (!block.title.trim()) problems.push(`bloc ${block.id} : page sans titre`);
+          if (!block.lang.trim()) problems.push(`bloc ${block.id} : langue absente`);
+          if (!(block.minutes > 0)) problems.push(`bloc ${block.id} : durée invalide`);
+          if (block.quiz && !isQuizComplete(block.quiz)) {
+            problems.push(`bloc ${block.id} : quizz incomplet`);
+          }
+        }
+      }
+    }
+  }
+
+  return problems;
+}
