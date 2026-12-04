@@ -1,6 +1,6 @@
 /* Miroir API local — sert les réponses extraites de l'API Chronas, sans réseau externe. */
 const PREFIX = new URL('./api/v1/', self.location.href).pathname;
-const BUILD_VERSION = '59556bcb3d';
+const BUILD_VERSION = 'bbe43a6755';
 const CACHE_NAME = `vectemporel-api-${BUILD_VERSION}`;
 const CACHE_PREFIX = 'vectemporel-api-';
 const SHELL_CACHE = `vectemporel-shell-${BUILD_VERSION}`;
