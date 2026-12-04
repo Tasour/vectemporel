@@ -12,9 +12,10 @@ import {
   ECONOMY,
   canUnlockBlock,
   computeProgress,
+  dueForRevision,
 } from './economy';
 import type { BlockRef, Parcours, ParcoursBlock, Quiz } from './types';
-import { flattenBlocks, isPlayable, parcoursStats } from './types';
+import { blockPassScore, flattenBlocks, isPlayable, parcoursStats } from './types';
 import { useParcoursStore } from './progressStore';
 import { gradeSession, startSession, type QuizSession } from './quiz';
 import { loadBlockArticle, type BlockArticle } from './blockArticle';
@@ -74,8 +75,10 @@ export function ParcoursPage(): React.ReactElement {
   /** Récompense à afficher après une tentative. */
   const [reward, setReward] = useState<{
     title: string; score: number; lines: RewardLine[]; success: boolean;
+    passScore: number;
     next?: (() => void) | undefined;
   } | null>(null);
+
 
   const open = useParcoursStore((s) => s.open);
   const buyBlock = useParcoursStore((s) => s.buyBlock);
@@ -83,6 +86,19 @@ export function ParcoursPage(): React.ReactElement {
   const markOpened = useParcoursStore((s) => s.markOpened);
   const resetProgress = useParcoursStore((s) => s.reset);
   const state = useParcoursStore((s) => s.state);
+
+  const revision = useMemo(
+    () => (parcours ? dueForRevision(state, parcours) : []),
+    [parcours, state],
+  );
+  const onResumeFromAside = (ref: BlockRef): void => {
+    setNotice(null);
+    if (state.blocks[ref.block.id]?.unlocked || !isPlayable(ref.block)) {
+      setView({ kind: 'block', target: ref });
+    } else {
+      setPending({ kind: 'block', target: ref });
+    }
+  };
 
   useEffect(() => {
     const guard = { cancelled: false };
@@ -351,9 +367,24 @@ export function ParcoursPage(): React.ReactElement {
           </p>
           <p className={styles['notice']}>
             Chaque bloc se débloque pour {ECONOMY.blockCost} É et rapporte {ECONOMY.blockReward} É
-            une fois validé à {ECONOMY.passScore}/10 minimum. Un échec ne coûte rien : les
+            une fois validé à 8/10 minimum (4/5 pour un bloc court). Un échec ne coûte rien : les
             tentatives sont illimitées.
           </p>
+          {revision.length > 0 && (
+            <section className={styles['revision']} aria-label="À réviser">
+              <h2 className={styles['revisionTitle']}>À réviser ({revision.length})</h2>
+              <ul className={styles['revisionList']}>
+                {revision.slice(0, 5).map((ref) => (
+                  <li key={ref.block.id}>
+                    <button type="button" onClick={() => { onResumeFromAside(ref); }}>
+                      {ref.block.title}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           <details className={styles['journal']}>
             <summary className={styles['journalTitle']}>
               Journal des écus ({state.journal.length})
@@ -408,7 +439,7 @@ export function ParcoursPage(): React.ReactElement {
           lines={reward.lines}
           balance={state.balance}
           success={reward.success}
-          passScore={ECONOMY.passScore}
+          passScore={reward.passScore}
           onClose={() => { setReward(null); }}
           {...(reward.next ? { onNext: reward.next } : {})}
         />
@@ -517,7 +548,7 @@ function ModuleView({ parcours, moduleId, refs, progress, state, onOpenBlock }: 
                 if (!ref) return null;
                 const record = state.blocks[block.id];
                 const best = record?.best ?? 0;
-                const validated = best >= ECONOMY.passScore;
+                const validated = best >= blockPassScore(block);
                 const unlocked = record?.unlocked ?? false;
                 const verdict = canUnlockBlock(state, parcours, ref);
                 const playable = isPlayable(block);
@@ -582,6 +613,7 @@ interface BlockViewProps {
   onDone: (next: boolean) => void;
   onReward: (reward: {
     title: string; score: number; lines: RewardLine[]; success: boolean;
+    passScore: number;
     next?: (() => void) | undefined;
   }) => void;
 }
@@ -670,8 +702,9 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
         label: labels[tx.kind] ?? tx.kind,
         amount: tx.amount,
       })),
-      success: score >= ECONOMY.passScore,
-      next: score >= ECONOMY.passScore ? () => { onDone(true); } : undefined,
+      success: score >= blockPassScore(block),
+      passScore: blockPassScore(block),
+      next: score >= blockPassScore(block) ? () => { onDone(true); } : undefined,
     });
   };
 
@@ -706,10 +739,13 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
         {!session && !result && (
           <>
             <p className={styles['question']}>
-              {quiz ? 'Quizz : 10 questions sur ce bloc' : 'Chargement du quizz…'}
+              {quiz
+                ? `Quizz : ${String(quiz.questions.length)} questions sur ce bloc`
+                : 'Chargement du quizz…'}
             </p>
             <p className={styles['notice']}>
-              {ECONOMY.passScore}/10 minimum pour valider. Une seconde tentative est gratuite et
+              {blockPassScore(block)}/{String(block.quizLength ?? 10)} minimum pour valider.
+              Une seconde tentative est gratuite et
               redistribue les questions et les réponses.
             </p>
             <div className={styles['actions']}>
@@ -740,16 +776,17 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
             {/* Le détail des gains est dans la fenêtre de récompense : ici on
                 ne garde qu'un rappel compact et le rejeu. */}
             <p className={styles['score']}>
-              {result.score} / 10
-              {result.score >= ECONOMY.passScore && (
+              {result.score} / {String(block.quizLength ?? 10)}
+              {result.score >= blockPassScore(block) && (
                 <span className={styles['gain']}>
                   {' '}· validé{result.earned > 0 ? ` (+${String(result.earned)} É)` : ''}
                 </span>
               )}
             </p>
-            {result.score < ECONOMY.passScore && (
+            {result.score < blockPassScore(block) && (
               <p className={styles['notice']}>
-                Il faut {ECONOMY.passScore}/10. Aucun écu dépensé : relancez quand vous voulez.
+                Il faut {blockPassScore(block)}/{String(block.quizLength ?? 10)}. Aucun écu
+                dépensé : relancez quand vous voulez.
               </p>
             )}
             <div className={styles['actions']}>

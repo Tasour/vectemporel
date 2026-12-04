@@ -61,6 +61,8 @@ export interface ParcoursBlock {
   hasQuiz?: boolean;
   /** Nom du fichier de quizz, chargé seulement à l'ouverture du bloc. */
   quizFile?: string;
+  /** Nombre de questions du quizz (5 ou 10), pour le seuil de validation. */
+  quizLength?: number;
 }
 
 /** Un axe regroupe les blocs d'une même question historique. */
@@ -163,6 +165,19 @@ export function parcoursStats(parcours: Parcours): ParcoursStats {
 /** Le bloc est-il jouable (quizz embarqué ou disponible à la demande) ? */
 export function isPlayable(block: ParcoursBlock): boolean {
   return block.hasQuiz === true || isQuizComplete(block.quiz);
+}
+
+/**
+ * Seuil de validation : 80 % des questions, arrondi au-dessus.
+ * Un quizz de 10 questions demande 8/10, un quizz court de 5 en demande 4/5.
+ */
+export function passScoreFor(questions: number): number {
+  return Math.max(1, Math.ceil(questions * 0.8));
+}
+
+/** Seuil d'un bloc, d'après son manifeste. */
+export function blockPassScore(block: ParcoursBlock): number {
+  return passScoreFor(block.quizLength ?? 10);
 }
 
 export function isQuizComplete(quiz: Quiz | undefined): quiz is Quiz {

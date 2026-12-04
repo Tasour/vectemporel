@@ -45,7 +45,8 @@ let minutes = 0;
 const withoutQuiz = [];
 
 function validQuiz(quiz) {
-  if (!quiz || !Array.isArray(quiz.questions) || quiz.questions.length !== 10) return false;
+  // Cinq questions suffisent pour un bloc court (seuil 4/5).
+  if (!quiz || !Array.isArray(quiz.questions) || quiz.questions.length < 5) return false;
   return quiz.questions.every((q) => (
     typeof q.question === 'string'
     && Array.isArray(q.options)
@@ -83,11 +84,14 @@ for (const module of parcours.modules) {
           delete block.quiz;
           block.hasQuiz = true;
           block.quizFile = `${original}.json`;
+          block.quizLength = quiz.questions.length;
+          block.quizLength = quiz.questions.length;
           playable += 1;
         } else {
           delete block.quiz;
           delete block.hasQuiz;
           delete block.quizFile;
+          delete block.quizLength;
           withoutQuiz.push(scoped);
         }
         block.id = scoped;

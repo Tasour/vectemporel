@@ -11,7 +11,7 @@
  *    les 70 % de l'axe précédent du même chapitre.
  */
 import type { BlockRef, Parcours } from './types';
-import { flattenBlocks, isPlayable } from './types';
+import { blockPassScore, flattenBlocks, isPlayable } from './types';
 
 /** Barème. Toute modification ici doit être répercutée dans la simulation. */
 export const ECONOMY = {
@@ -69,6 +69,8 @@ export interface BlockRecord {
   attempts: number;
   /** Bloc payé. */
   unlocked: boolean;
+  /** Date de la dernière validation (ms). */
+  at?: number;
 }
 
 export interface EconomyState {
@@ -110,7 +112,7 @@ export function computeProgress(state: EconomyState, parcours: Parcours): Progre
   const refs = flattenBlocks(parcours).filter((ref) => isPlayable(ref.block));
   const validated = new Set<string>();
   for (const ref of refs) {
-    if ((state.blocks[ref.block.id]?.best ?? 0) >= ECONOMY.passScore) validated.add(ref.block.id);
+    if ((state.blocks[ref.block.id]?.best ?? 0) >= blockPassScore(ref.block)) validated.add(ref.block.id);
   }
 
   const perAxis = new Map<string, { done: number; total: number }>();
@@ -237,6 +239,23 @@ export function canUnlockBlock(
   return { ok: true };
 }
 
+/** Blocs validés depuis assez longtemps pour être révisés. */
+export function dueForRevision(
+  state: EconomyState,
+  parcours: Parcours,
+  days = 7,
+  now = Date.now(),
+): BlockRef[] {
+  const limit = now - days * 24 * 60 * 60 * 1000;
+  return flattenBlocks(parcours)
+    .filter((ref) => {
+      const record = state.blocks[ref.block.id];
+      if (!record || record.best < blockPassScore(ref.block)) return false;
+      return (record.at ?? 0) <= limit;
+    })
+    .sort((a, b) => (state.blocks[a.block.id]?.at ?? 0) - (state.blocks[b.block.id]?.at ?? 0));
+}
+
 function progressHas(state: EconomyState, blockId: string): boolean {
   return (state.blocks[blockId]?.best ?? 0) >= ECONOMY.passScore;
 }
@@ -311,11 +330,16 @@ export function submitAttempt(
     ...state,
     blocks: {
       ...state.blocks,
-      [ref.block.id]: { best, attempts: record.attempts + 1, unlocked: record.unlocked },
+      [ref.block.id]: {
+        best,
+        attempts: record.attempts + 1,
+        unlocked: record.unlocked,
+        ...(best >= blockPassScore(ref.block) ? { at: Date.now() } : {}),
+      },
     },
   };
 
-  const passed = best >= ECONOMY.passScore;
+  const passed = best >= blockPassScore(ref.block);
   const wasPassed = record.best >= ECONOMY.passScore;
   if (!passed) {
     return { state: { ...next, streak: 0 }, earned: [] };

@@ -361,8 +361,10 @@ export function buildQuiz({ title, wikitext, text, placePool, seed }) {
   const used = new Set();
   const questions = [];
 
+  // Un bloc court peut se contenter de cinq questions (seuil 4/5).
+  const target = 10;
   const push = (question) => {
-    if (questions.length >= 10) return;
+    if (questions.length >= target) return;
     if (!question || !accepts(question)) return;
     questions.push(mix(question, seed + questions.length * 7));
   };
@@ -371,12 +373,12 @@ export function buildQuiz({ title, wikitext, text, placePool, seed }) {
 
   // Dates d'abord (vérifiables par construction), puis noms propres.
   for (const sentence of list) {
-    if (questions.length >= 10) break;
+    if (questions.length >= target) break;
     if (sentence.includes('modifier')) continue;
     push(dateQuestion(sentence, allYears, used));
   }
   for (const sentence of list) {
-    if (questions.length >= 10) break;
+    if (questions.length >= target) break;
     if (sentence.includes('modifier')) continue;
     push(entityQuestion(sentence, links, used));
   }
@@ -443,7 +445,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       placePool,
       seed: hash(block.id),
     });
-    if (questions.length < 10) {
+    if (questions.length < 5) {
       failures.push({ id: block.id, reason: `${String(questions.length)}/10` });
       continue;
     }
