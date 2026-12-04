@@ -305,6 +305,60 @@
   line-height: 1.5;
 }
 
+/* Icônes d'état : un cadenas fermé = il faut travailler, un cadenas ouvert
+   avec un prix = il faut payer. Les deux ne doivent jamais se confondre. */
+.iconOk { color: #7ddc9b; }
+.iconBuy { color: #ffc46b; }
+.iconLock { color: color-mix(in srgb, currentColor 45%, transparent); }
+
+.dotOpen {
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 0 auto;
+  border-radius: 999px;
+  background: #ff7f6e;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+.dotOff {
+  display: block;
+  width: 8px;
+  height: 2px;
+  margin: 0 auto;
+  background: color-mix(in srgb, currentColor 35%, transparent);
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dotOpen { animation: none; }
+}
+
+.priceTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, #ffc46b 16%, transparent);
+  color: #ffc46b;
+  font-weight: 600;
+}
+
+.moduleState {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  /* « 60 É » était rogné derrière le cadenas sur téléphone. */
+  white-space: nowrap;
+  min-width: 62px;
+}
+
 /* Encart cartographique : il suit le bloc lu, mais seulement sur grand écran. */
 .mapPanel {
   display: none;

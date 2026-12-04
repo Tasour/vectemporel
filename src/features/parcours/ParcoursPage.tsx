@@ -18,6 +18,8 @@ import { flattenBlocks, parcoursStats } from './types';
 import { useParcoursStore } from './progressStore';
 import { gradeSession, startSession, type QuizSession } from './quiz';
 import { loadBlockArticle, type BlockArticle } from './blockArticle';
+import { PurchaseDialog, RewardDialog, type PurchaseRequest, type RewardLine } from './Dialogs';
+import { CheckIcon, CoinIcon, LockIcon, UnlockIcon } from './icons';
 
 type View =
   | { kind: 'list' }
@@ -40,6 +42,17 @@ export function ParcoursPage(): React.ReactElement {
   const [error, setError] = useState<string | null>(null);
   const [view, setView] = useState<View>({ kind: 'list' });
   const [notice, setNotice] = useState<string | null>(null);
+  /** Achat en attente de confirmation : rien n'est débité avant le « oui ». */
+  const [pending, setPending] = useState<
+    { kind: 'module'; moduleId: string; title: string; detail: string }
+    | { kind: 'block'; target: BlockRef }
+    | null
+  >(null);
+  /** Récompense à afficher après une tentative. */
+  const [reward, setReward] = useState<{
+    title: string; score: number; lines: RewardLine[]; success: boolean;
+    next?: (() => void) | undefined;
+  } | null>(null);
 
   const open = useParcoursStore((s) => s.open);
   const buyBlock = useParcoursStore((s) => s.buyBlock);
@@ -97,6 +110,51 @@ export function ParcoursPage(): React.ReactElement {
     );
   }
 
+  const purchaseRequest: PurchaseRequest | null = (() => {
+    if (!pending) return null;
+    if (pending.kind === 'module') {
+      return {
+        kind: 'module',
+        title: pending.title,
+        cost: ECONOMY.moduleCost,
+        balance: state.balance,
+        detail: pending.detail,
+      };
+    }
+    const block = pending.target.block;
+    return {
+      kind: 'block',
+      title: block.title,
+      cost: ECONOMY.blockCost,
+      balance: state.balance,
+      detail: `${String(block.minutes)} min · ${block.objective}`,
+    };
+  })();
+
+  const confirmPurchase = (): void => {
+    if (!pending) return;
+    if (pending.kind === 'module') {
+      const refused = buyModule(pending.moduleId);
+      if (refused) {
+        setNotice(refused);
+        setPending(null);
+        return;
+      }
+      setPending(null);
+      setView({ kind: 'module', moduleId: pending.moduleId });
+      return;
+    }
+    const refused = buyBlock(parcours, pending.target);
+    if (refused) {
+      setNotice(refused);
+      setPending(null);
+      return;
+    }
+    const target = pending.target;
+    setPending(null);
+    setView({ kind: 'block', target });
+  };
+
   const totalDone = progress.validated.size;
   const percent = stats.playable > 0 ? Math.round((totalDone / stats.playable) * 100) : 0;
 
@@ -108,11 +166,8 @@ export function ParcoursPage(): React.ReactElement {
     }
     const already = state.blocks[ref.block.id]?.unlocked;
     if (!already) {
-      const refused = buyBlock(parcours, ref);
-      if (refused) {
-        setNotice(refused);
-        return;
-      }
+      setPending({ kind: 'block', target: ref });
+      return;
     }
     setView({ kind: 'block', target: ref });
   };
@@ -149,6 +204,7 @@ export function ParcoursPage(): React.ReactElement {
           {view.kind === 'list' && (
             <ModuleList
               parcours={parcours}
+              openModules={state.modules}
               done={totalDone}
               total={stats.playable}
               percent={percent}
@@ -157,14 +213,22 @@ export function ParcoursPage(): React.ReactElement {
               balance={state.balance}
               onOpen={(moduleId) => {
                 setNotice(null);
-                if (!state.modules[moduleId]?.unlocked) {
-                  const refused = buyModule(moduleId);
-                  if (refused) {
-                    setNotice(refused);
-                    return;
-                  }
+                if (state.modules[moduleId]?.unlocked) {
+                  setView({ kind: 'module', moduleId });
+                  return;
                 }
-                setView({ kind: 'module', moduleId });
+                const module = parcours.modules.find((m) => m.id === moduleId);
+                const blocks = module
+                  ? flattenBlocks({ ...parcours, modules: [module] }).length
+                  : 0;
+                setPending({
+                  kind: 'module',
+                  moduleId,
+                  title: module?.title ?? moduleId,
+                  detail: module
+                    ? `${String(module.chapters.length)} chapitres · ${String(blocks)} blocs`
+                    : '',
+                });
               }}
             />
           )}
@@ -185,6 +249,7 @@ export function ParcoursPage(): React.ReactElement {
               key={view.target.block.id}
               parcours={parcours}
               target={view.target}
+              onReward={setReward}
               onDone={() => {
                 const siblings = refs.filter(
                   (r) => r.axisId === view.target.axisId && r.index > view.target.index,
@@ -224,12 +289,34 @@ export function ParcoursPage(): React.ReactElement {
           )}
         </aside>
       </div>
+
+      {purchaseRequest && (
+        <PurchaseDialog
+          request={purchaseRequest}
+          onCancel={() => { setPending(null); }}
+          onConfirm={confirmPurchase}
+        />
+      )}
+
+      {reward && (
+        <RewardDialog
+          title={reward.title}
+          score={reward.score}
+          lines={reward.lines}
+          balance={state.balance}
+          success={reward.success}
+          passScore={ECONOMY.passScore}
+          onClose={() => { setReward(null); }}
+          {...(reward.next ? { onNext: reward.next } : {})}
+        />
+      )}
     </div>
   );
 }
 
 interface ModuleListProps {
   parcours: Parcours;
+  openModules: Record<string, { unlocked: boolean }>;
   done: number;
   total: number;
   percent: number;
@@ -239,7 +326,7 @@ interface ModuleListProps {
   onOpen: (moduleId: string) => void;
 }
 
-function ModuleList({ parcours, done, total, percent, minutes, progress, balance, onOpen }: ModuleListProps): React.ReactElement {
+function ModuleList({ parcours, openModules, done, total, percent, minutes, progress, balance, onOpen }: ModuleListProps): React.ReactElement {
   return (
     <>
       <p className={styles['subtitle']}>{parcours.subtitle}</p>
@@ -255,6 +342,7 @@ function ModuleList({ parcours, done, total, percent, minutes, progress, balance
         {parcours.modules.map((module) => {
           const counter = progress.perModule.get(module.id) ?? { done: 0, total: 0 };
           const modulePercent = counter.total > 0 ? Math.round((counter.done / counter.total) * 100) : 0;
+          const progressModuleUnlocked = openModules[module.id]?.unlocked ?? false;
           return (
             <button
               key={module.id}
@@ -270,6 +358,12 @@ function ModuleList({ parcours, done, total, percent, minutes, progress, balance
                 <div className={styles['barFill']} style={{ width: `${String(modulePercent)}%` }} />
               </div>
               <span className={styles['meta']}>
+                <span className={styles['moduleState']}>
+                  {progressModuleUnlocked
+                    ? <UnlockIcon size={13} className={styles['iconBuy']} />
+                    : <LockIcon size={13} className={styles['iconLock']} />}
+                  {progressModuleUnlocked ? 'ouvert' : `${String(ECONOMY.moduleCost)} É`}
+                </span>
                 <span>{module.chapters.length} chapitres</span>
                 <span>{counter.done} / {counter.total} blocs</span>
                 <span>{modulePercent} %</span>
@@ -312,7 +406,7 @@ function ModuleView({ parcours, moduleId, refs, progress, state, onOpenBlock }: 
                 const unlocked = record?.unlocked ?? false;
                 const verdict = canUnlockBlock(state, parcours, ref);
                 const playable = Boolean(block.quiz);
-                const status = validated ? '✓' : unlocked ? '●' : playable ? '◌' : '—';
+                const lockedBySequence = !unlocked && verdict.reason === 'prerequisite';
                 return (
                   <button
                     key={block.id}
@@ -322,13 +416,31 @@ function ModuleView({ parcours, moduleId, refs, progress, state, onOpenBlock }: 
                     onClick={() => { onOpenBlock(ref); }}
                     title={playable ? block.objective : 'Aucun quizz validé pour ce bloc'}
                   >
-                    <span className={styles['status']} aria-hidden="true">{status}</span>
+                    <span className={styles['status']} aria-hidden="true">
+                      {validated
+                        ? <CheckIcon size={15} className={styles['iconOk']} />
+                        : unlocked
+                          ? <span className={styles['dotOpen']} />
+                          : lockedBySequence
+                            ? <LockIcon size={15} className={styles['iconLock']} />
+                            : playable
+                              ? <UnlockIcon size={15} className={styles['iconBuy']} />
+                              : <span className={styles['dotOff']} />}
+                    </span>
                     <span>{block.title}</span>
                     {validated && <span className={styles['blockTime']}>{best}/10</span>}
                     {!validated && unlocked && <span className={styles['blockTime']}>à valider</span>}
                     {!validated && !unlocked && (
                       <span className={styles['blockTime']}>
-                        {playable ? `${String(ECONOMY.blockCost)} É` : '—'}
+                        {lockedBySequence
+                          ? 'verrouillé'
+                          : playable
+                            ? (
+                              <span className={styles['priceTag']}>
+                                {ECONOMY.blockCost}<CoinIcon size={12} />
+                              </span>
+                            )
+                            : 'indisponible'}
                       </span>
                     )}
                   </button>
@@ -353,9 +465,13 @@ interface BlockViewProps {
   parcours: Parcours;
   target: BlockRef;
   onDone: (next: boolean) => void;
+  onReward: (reward: {
+    title: string; score: number; lines: RewardLine[]; success: boolean;
+    next?: (() => void) | undefined;
+  }) => void;
 }
 
-function BlockView({ parcours, target, onDone }: BlockViewProps): React.ReactElement {
+function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): React.ReactElement {
   const [article, setArticle] = useState<BlockArticle | null>(null);
   const [session, setSession] = useState<QuizSession | null>(null);
   const [answers, setAnswers] = useState<(number | null)[]>([]);
@@ -388,6 +504,26 @@ function BlockView({ parcours, target, onDone }: BlockViewProps): React.ReactEle
     const amount = earned.reduce((sum, t) => sum + t.amount, 0);
     setResult({ score, earned: amount });
     setAttempt(attempt + 1);
+
+    // La récompense s'annonce dans une fenêtre : ce qui est gagné doit se voir.
+    const labels: Record<string, string> = {
+      block: 'Bloc validé',
+      axis: 'Axe terminé',
+      chapter: 'Chapitre terminé',
+      'module-complete': 'Module terminé',
+      perfect: 'Sans-faute',
+      streak: 'Série de 3 blocs',
+    };
+    onReward({
+      title: block.title,
+      score,
+      lines: earned.map((tx) => ({
+        label: labels[tx.kind] ?? tx.kind,
+        amount: tx.amount,
+      })),
+      success: score >= ECONOMY.passScore,
+      next: score >= ECONOMY.passScore ? () => { onDone(true); } : undefined,
+    });
   };
 
   const focus = block.focus;
@@ -470,12 +606,17 @@ function BlockView({ parcours, target, onDone }: BlockViewProps): React.ReactEle
 
         {result && (
           <>
-            <p className={styles['score']}>{result.score} / 10</p>
-            {result.score >= ECONOMY.passScore ? (
-              <p className={styles['gain']}>
-                Bloc validé. {result.earned > 0 ? `+${String(result.earned)} É` : 'Récompense déjà versée.'}
-              </p>
-            ) : (
+            {/* Le détail des gains est dans la fenêtre de récompense : ici on
+                ne garde qu'un rappel compact et le rejeu. */}
+            <p className={styles['score']}>
+              {result.score} / 10
+              {result.score >= ECONOMY.passScore && (
+                <span className={styles['gain']}>
+                  {' '}· validé{result.earned > 0 ? ` (+${String(result.earned)} É)` : ''}
+                </span>
+              )}
+            </p>
+            {result.score < ECONOMY.passScore && (
               <p className={styles['notice']}>
                 Il faut {ECONOMY.passScore}/10. Aucun écu dépensé : relancez quand vous voulez.
               </p>
@@ -484,11 +625,6 @@ function BlockView({ parcours, target, onDone }: BlockViewProps): React.ReactEle
               <button type="button" className={styles['secondary']} onClick={begin}>
                 Rejouer
               </button>
-              {result.score >= ECONOMY.passScore && (
-                <button type="button" className={styles['primary']} onClick={() => { onDone(true); }}>
-                  Bloc suivant
-                </button>
-              )}
             </div>
           </>
         )}
