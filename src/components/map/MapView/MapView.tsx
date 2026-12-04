@@ -189,9 +189,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
    * le survol, ouverte sans survol et maintenue jusqu'à fermeture.
    */
   const [tapTarget, setTapTarget] = useState<HoverTarget | null>(null);
-  /** Cible affichée quand le curseur est sur le globe mais hors de toute zone. */
-  const [sphereTarget, setSphereTarget] = useState<HoverTarget | null>(null);
-  const sphereStampRef = useRef(0);
   /**
    * Province dont la carte a été fermée volontairement : tant que le pointeur
    * reste dessus, le survol ne la rouvre pas.
@@ -616,7 +613,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         lat: labelTarget.lat,
       };
     }
-    if (!tooltipFeatureProps || !metadata) return sphereTarget;
+    if (!tooltipFeatureProps || !metadata) return null;
     const province = tooltipFeatureProps.id;
     if (province === dismissedFor) return null;
     return {
@@ -629,7 +626,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
       actions: actionsForProvince(province),
       ...(hoverInfo ? { lng: hoverInfo.lngLat[0], lat: hoverInfo.lngLat[1] } : {}),
     };
-  }, [tooltipFeatureProps, metadata, dismissedFor, labelTarget, hoverInfo, sphereTarget]);
+  }, [tooltipFeatureProps, metadata, dismissedFor, labelTarget, hoverInfo]);
 
   /**
    * Handles retry action for failed data loading.
@@ -1275,8 +1272,6 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
         };
       });
       
-      setSphereTarget(null);
-
       // Update hoveredProvinceId in mapStore for tooltip display
       // Requirement 1.1, 1.7: Province hover triggers tooltip
       setHoveredProvince(provinceId ?? null);
@@ -1292,56 +1287,48 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
     }
   }, [setHoveredProvince, setHoveredMarker, provinceOfEntity]);
 
-  /** Province actuellement mise en surbrillance (feature-state). */
-  const hoverStateRef = useRef<string | null>(null);
+  /**
+   * Surbrillance : une province au survol d'une zone, **tout le territoire**
+   * au survol de son étiquette. Survoler « HONGRIE » doit montrer la Hongrie,
+   * pas la seule province sous le texte.
+   */
+  const hoverStateRef = useRef<Set<string>>(new Set());
   useEffect(() => {
     const map = mapRef.current?.getMap();
     if (!map || !isLoaded) return;
-    const previous = hoverStateRef.current;
-    if (previous === hoveredProvinceId) return;
-    if (previous) {
-      try { map.setFeatureState({ source: 'provinces', id: previous }, { hover: false }); } catch { /* couche absente */ }
-    }
-    if (hoveredProvinceId) {
-      try { map.setFeatureState({ source: 'provinces', id: hoveredProvinceId }, { hover: true }); } catch { /* couche absente */ }
-    }
-    hoverStateRef.current = hoveredProvinceId;
-  }, [hoveredProvinceId, isLoaded]);
 
-  /**
-   * Le curseur sur le globe, hors de toute zone : on nomme le point.
-   *
-   * Écouteur indépendant de la couche de rendu — sans lui, survoler l'océan ne
-   * produisait aucun événement, donc aucune annotation. Limité à 6 mises à
-   * jour par seconde : la carte n'est pas repeinte à chaque pixel.
-   */
-  useEffect(() => {
-    const map = mapRef.current?.getMap();
-    if (!map) return undefined;
-    const canvas = map.getCanvas();
-    const onMove = (event: PointerEvent): void => {
-      if (event.pointerType === 'touch') return;
-      const stamp = performance.now();
-      if (stamp - sphereStampRef.current < 160) return;
-      sphereStampRef.current = stamp;
-      const rect = canvas.getBoundingClientRect();
-      const point = map.unproject([event.clientX - rect.left, event.clientY - rect.top]);
-      const ns = `${Math.abs(point.lat).toFixed(2).replace('.', ',')}° ${point.lat >= 0 ? 'N' : 'S'}`;
-      const ew = `${Math.abs(point.lng).toFixed(2).replace('.', ',')}° ${point.lng >= 0 ? 'E' : 'O'}`;
-      setSphereTarget((previous) => (previous?.key === `sphere:${ns}:${ew}`
-        ? previous
-        : {
-          key: `sphere:${ns}:${ew}`,
-          province: '',
-          title: 'Point du globe',
-          kind: 'province',
-          rows: [{ dimension: 'ruler', label: 'Coordonnées', name: `${ns} · ${ew}` }],
-          actions: { article: false, timeline: false },
-        }));
-    };
-    canvas.addEventListener('pointermove', onMove, { passive: true });
-    return () => { canvas.removeEventListener('pointermove', onMove); };
-  }, [isLoaded]);
+    const next = new Set<string>();
+    if (labelTarget) {
+      // L'étiquette survolée nomme une entité : on demande son contour, ce qui
+      // met en évidence tout son territoire (pas la seule province sous le
+      // texte). C'est le même mécanisme que le clic sur une légende.
+      calculateEntityOutline(labelTarget.id, labelTarget.dimension as AreaColorDimension);
+      const property: Record<string, string> = {
+        ruler: 'r', culture: 'c', religion: 'e', religionGeneral: 'g',
+      };
+      const key = property[labelTarget.dimension];
+      if (key && provincesGeoJSON) {
+        for (const feature of provincesGeoJSON.features) {
+          if (feature.properties?.[key] !== labelTarget.id) continue;
+          const name = feature.properties['name'] as string | undefined;
+          if (name) next.add(name);
+        }
+      }
+    } else if (hoveredProvinceId) {
+      next.add(hoveredProvinceId);
+    }
+
+    const previous = hoverStateRef.current;
+    for (const id of previous) {
+      if (next.has(id)) continue;
+      try { map.setFeatureState({ source: 'provinces', id }, { hover: false }); } catch { /* couche absente */ }
+    }
+    for (const id of next) {
+      if (previous.has(id)) continue;
+      try { map.setFeatureState({ source: 'provinces', id }, { hover: true }); } catch { /* couche absente */ }
+    }
+    hoverStateRef.current = next;
+  }, [labelTarget, hoveredProvinceId, isLoaded, provincesGeoJSON, calculateEntityOutline]);
 
   /**
    * Handles mouse leave from the map.
@@ -2196,7 +2183,7 @@ export function MapView({ className, isBlurred = false }: MapViewProps) {
             paint={{
               'line-color': ['get', 'color'],
               'line-width': 3,
-              'line-opacity': 0.8,
+              'line-opacity': 0.9,
             }}
           />
         </Source>
