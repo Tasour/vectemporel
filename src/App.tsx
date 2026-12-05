@@ -11,6 +11,7 @@ import { DETAIL_LEVEL_PRESETS } from './utils/detailLevelUtils';
 import { ensureAtlasPack } from './features/atlasPack/atlasPack';
 import { ensureMarkersPack } from './features/atlasPack/markersPack';
 import { startYearDriver } from './features/timeline/yearDriver';
+import './styles/article-prose.css';
 
 function App() {
   const loadFromStorage = useAuthStore((state) => state.loadFromStorage);
@@ -161,8 +162,23 @@ function App() {
     // frames de la frise et le store, et mesure sa propre latence.
     const stopYearDriver = startYearDriver();
 
+    // Typographie de lecture : les variables vivent sur <html>, la feuille des
+    // articles les lit directement.
+    const applyProse = (): void => {
+      const prefs = useUIStore.getState();
+      const root = document.documentElement;
+      root.style.setProperty('--prose-size', `${String(prefs.proseSize)}px`);
+      root.style.setProperty('--prose-line', String(prefs.proseLineHeight));
+      root.dataset['proseFont'] = prefs.proseFont;
+      root.dataset['proseWidth'] = prefs.proseWidth;
+      root.dataset['proseJustify'] = prefs.proseJustify ? 'on' : 'off';
+    };
+    applyProse();
+    const unsubscribeProse = useUIStore.subscribe(applyProse);
+
     return () => {
       stopYearDriver();
+      unsubscribeProse();
       window.removeEventListener('hashchange', handleURLStateChange);
       window.removeEventListener('popstate', handleURLStateChange);
     };

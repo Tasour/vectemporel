@@ -290,7 +290,9 @@ function ArticleBody({
       )}
       <div
         ref={ref}
-        className={styles['body']}
+        className={[styles['body'], 'prose'].filter(Boolean).join(' ')}
+        // La langue pilote la césure : traduit, le texte est français.
+        lang={sourceLang === 'fr' ? 'fr' : sourceLang}
         data-testid="research-body"
         // Contenu assaini deux fois : au build, puis ici avec une liste blanche.
         dangerouslySetInnerHTML={{ __html: safe }}

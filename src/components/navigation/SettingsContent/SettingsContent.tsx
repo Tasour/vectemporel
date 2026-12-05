@@ -9,6 +9,7 @@ import { getShareableURL } from '@/utils/urlStateUtils';
 import { getWebGLDiagnostics } from '@/utils/webglDiagnostics';
 import styles from './SettingsContent.module.css';
 import { TranslationSettings } from './TranslationSettings';
+import { ReadingSettings } from './ReadingSettings';
 import { detectHaptics, getLastHapticsStatus, playDetentClick, resetHapticsGuard, vibrateSafely } from '../../timeline/VisTimelineWrapper/haptics';
 
 interface SettingsContentProps {
@@ -285,6 +286,7 @@ export const SettingsContent: React.FC<SettingsContentProps> = ({ onClose: _onCl
         </div>
       </div>
 
+      <ReadingSettings />
       <TranslationSettings />
 
       {/* Bibliothèque locale — sélection hiérarchique */}

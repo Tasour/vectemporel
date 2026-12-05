@@ -829,7 +829,11 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
       )}
 
       {article ? (
-        <div className={styles['article']} dangerouslySetInnerHTML={{ __html: article.html }} />
+        <div
+          className={[styles['article'], 'prose'].filter(Boolean).join(' ')}
+          lang={article.lang}
+          dangerouslySetInnerHTML={{ __html: article.html }}
+        />
       ) : (
         <p className={styles['notice']}>Chargement de l’article…</p>
       )}

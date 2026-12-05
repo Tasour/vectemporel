@@ -61,6 +61,12 @@ export interface UIState {
   locale: string;
   /** Mode de retour des crans de la timeline. */
   hapticsMode: 'auto' | 'vibrate' | 'visual' | 'sound';
+  /** Typographie de lecture des articles (profil « Modern for Wikipedia »). */
+  proseSize: number;
+  proseLineHeight: number;
+  proseFont: 'sans' | 'serif';
+  proseWidth: 'full' | 'comfort';
+  proseJustify: boolean;
   sidebarOpen: boolean;
   isFullscreen: boolean;
   /** Whether the right drawer is open - Requirement 2.1, 3.1 */
@@ -90,6 +96,9 @@ export interface UIActions {
   setTheme: (theme: Theme) => void;
   setLocale: (locale: string) => void;
   setHapticsMode: (mode: 'auto' | 'vibrate' | 'visual' | 'sound') => void;
+  /** Applique la typographie de lecture (taille, interligne, police, largeur). */
+  setProse: (patch: Partial<Pick<UIState,
+    'proseSize' | 'proseLineHeight' | 'proseFont' | 'proseWidth' | 'proseJustify'>>) => void;
   toggleSidebar: () => void;
   setSidebarOpen: (open: boolean) => void;
   setFullscreen: (isFullscreen: boolean) => void;
@@ -130,6 +139,11 @@ const defaultState: UIState = {
   theme: 'light',
   locale: DEFAULT_LOCALE,
   hapticsMode: 'auto',
+  proseSize: 17,
+  proseLineHeight: 1.75,
+  proseFont: 'sans',
+  proseWidth: 'full',
+  proseJustify: true,
   sidebarOpen: true,
   isFullscreen: false,
   rightDrawerOpen: false,
@@ -175,7 +189,7 @@ export function isValidLocale(locale: unknown): locale is string {
  */
 export const useUIStore = create<UIStore>()(
   persist(
-    (set) => ({
+    (set, get) => ({
       // Initial state
       ...defaultState,
 
@@ -191,6 +205,19 @@ export const useUIStore = create<UIStore>()(
         }
         applyThemeToDocument(theme);
         set({ theme });
+      },
+
+      setProse: (patch) => {
+        set(patch);
+        // Les valeurs vivent aussi sur <html> : la feuille des articles les lit
+        // sans avoir à traverser React à chaque paragraphe.
+        const root = document.documentElement;
+        const state = get();
+        root.style.setProperty('--prose-size', `${String(state.proseSize)}px`);
+        root.style.setProperty('--prose-line', String(state.proseLineHeight));
+        root.dataset['proseFont'] = state.proseFont;
+        root.dataset['proseWidth'] = state.proseWidth;
+        root.dataset['proseJustify'] = state.proseJustify ? 'on' : 'off';
       },
 
       setHapticsMode: (mode) => {
