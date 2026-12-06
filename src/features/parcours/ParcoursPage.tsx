@@ -18,6 +18,7 @@ import {
 import type { BlockRef, Parcours, ParcoursBlock, Quiz } from './types';
 import { blockPassScore, flattenBlocks, isPlayable, parcoursStats } from './types';
 import { ratioOf, readingRatio, saveReadingRatio } from './readingPosition';
+import { ImageLightbox, type LightboxImage } from './ImageLightbox';
 import { useParcoursStore } from './progressStore';
 import { gradeSession, startSession, type QuizSession } from './quiz';
 import { loadBlockArticle, type BlockArticle } from './blockArticle';
@@ -71,6 +72,7 @@ export function ParcoursPage(): React.ReactElement {
   /** Achat en attente de confirmation : rien n'est débité avant le « oui ». */
   const bodyRef = useRef<HTMLDivElement | null>(null);
   const [reading, setReading] = useState(0);
+  const [lightbox, setLightbox] = useState<LightboxImage | null>(null);
 
   const [pending, setPending] = useState<
     { kind: 'module'; moduleId: string; title: string; detail: string }
@@ -347,6 +349,7 @@ export function ParcoursPage(): React.ReactElement {
               parcours={parcours}
               target={view.target}
               scroller={bodyRef}
+              onImage={setLightbox}
               onReading={setReading}
               onReward={setReward}
               onDone={() => {
@@ -370,7 +373,8 @@ export function ParcoursPage(): React.ReactElement {
           )}
         </div>
 
-        <aside className={styles['side']}>
+        {view.kind === 'list' && (
+        <section className={styles['side']}>
           <p className={styles['meta']}>
             <span>{String(stats.modules)} modules</span>
             <span>{String(stats.chapters)} chapitres</span>
@@ -493,8 +497,11 @@ export function ParcoursPage(): React.ReactElement {
               comptent pas dans la progression.
             </p>
           )}
-        </aside>
+        </section>
+        )}
       </div>
+
+      <ImageLightbox image={lightbox} onClose={() => { setLightbox(null); }} />
 
       {view.kind === 'block' && (
         <div className={styles['readingBar']} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(reading * 100)} aria-label="Avancée de lecture">
@@ -693,6 +700,8 @@ interface BlockViewProps {
   scroller: React.RefObject<HTMLDivElement | null>;
   /** Ratio de lecture courant, pour la barre du bas. */
   onReading: (ratio: number) => void;
+  /** Ouvre une image de l'article dans la visionneuse. */
+  onImage: (image: LightboxImage) => void;
   onDone: (next: boolean) => void;
   onReward: (reward: {
     title: string; score: number; lines: RewardLine[]; success: boolean;
@@ -701,7 +710,7 @@ interface BlockViewProps {
   }) => void;
 }
 
-function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: BlockViewProps): React.ReactElement {
+function BlockView({ parcours, target, scroller, onReading, onImage, onDone, onReward }: BlockViewProps): React.ReactElement {
   const block: ParcoursBlock = target.block;
   const [article, setArticle] = useState<BlockArticle | null>(null);
   const [quiz, setQuiz] = useState<Quiz | null>(block.quiz ?? null);
@@ -900,6 +909,21 @@ function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: 
         <div
           className={[styles['article'], 'prose'].filter(Boolean).join(' ')}
           lang={article.lang}
+          onClick={(event) => {
+            const target2 = event.target as HTMLElement;
+            if (target2.tagName !== 'IMG') return;
+            const img = target2 as HTMLImageElement;
+            event.preventDefault();
+            const figure = img.closest('figure, .thumb');
+            const caption = figure
+              ? (figure.querySelector('figcaption, .thumbcaption')?.textContent ?? '').trim()
+              : '';
+            onImage({
+              src: img.currentSrc || img.src,
+              alt: img.alt,
+              ...(caption ? { caption } : {}),
+            });
+          }}
           dangerouslySetInnerHTML={{ __html: article.html }}
         />
       ) : (

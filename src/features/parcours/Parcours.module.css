@@ -578,13 +578,16 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* PC : le cours et son panneau de progression côte à côte. */
+/* Le cours occupe toute la largeur : le panneau d'informations vit sous la
+   liste des modules, pas à droite de l'article. */
 @media (min-width: 900px) {
   .body {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 320px;
-    gap: 28px;
-    align-items: start;
+    display: block;
+  }
+
+  .side {
+    max-width: 1180px;
+    margin: 28px auto 0;
   }
 
   .main {
@@ -629,4 +632,36 @@
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.04em;
   color: #ffd9d2;
+}
+
+/* Images d'article : centrées, sans flottement Wikipédia. */
+:global(.prose) :global(figure),
+:global(.prose) :global(.thumb),
+:global(.prose) :global(.thumbinner),
+:global(.prose) :global(.thumb.tright),
+:global(.prose) :global(.thumb.tleft) {
+  float: none !important;
+  /* Wikipédia fixe la largeur en style inline : on centre le bloc entier. */
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin: 1.4em auto !important;
+  text-align: center;
+}
+
+:global(.prose) img {
+  display: block;
+  margin: 0 auto;
+  cursor: zoom-in;
+}
+
+:global(.prose) :global(figcaption),
+:global(.prose) :global(.thumbcaption) {
+  text-align: center;
+  margin: 0.5em auto 0;
+  max-width: 72ch;
+}
+
+/* Le texte d'article respire quand la colonne est large. */
+:global(.prose) p {
+  max-width: 92ch;
 }
