@@ -21,8 +21,8 @@
     <!-- Google Analytics (only loads when VITE_GA_MEASUREMENT_ID is set) -->
 
     <script>
-  const start = () => { const s = document.createElement("script"); s.type = "module"; s.src = "./assets/index-ZQzBi8mo.js?v=fab78569a0"; document.head.appendChild(s); };
-  const ready = navigator.serviceWorker?.register("./mirror-sw.js?v=fab78569a0")
+  const start = () => { const s = document.createElement("script"); s.type = "module"; s.src = "./assets/index-CpygQC2C.js?v=566c75584a"; document.head.appendChild(s); };
+  const ready = navigator.serviceWorker?.register("./mirror-sw.js?v=566c75584a")
     .then((reg) => navigator.serviceWorker.getRegistrations().then((regs) => Promise.all(regs
       .filter((other) => other !== reg && other.active?.scriptURL.includes("mirror-sw.js"))
       .map((other) => other.unregister()))).then(() => navigator.serviceWorker.ready)) ?? Promise.resolve();
@@ -31,7 +31,7 @@
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dd_uD5pT.js">
     <link rel="modulepreload" crossorigin href="./assets/state-L2g2pCj2.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-B-LbfC3x.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BEdbOkV2.css?v=fab78569a0">
+    <link rel="stylesheet" crossorigin href="./assets/index-BEdbOkV2.css?v=566c75584a">
   </head>
   <body>
     <div id="root"></div>
