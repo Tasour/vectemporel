@@ -17,6 +17,7 @@ import {
 } from './economy';
 import type { BlockRef, Parcours, ParcoursBlock, Quiz } from './types';
 import { blockPassScore, flattenBlocks, isPlayable, parcoursStats } from './types';
+import { ratioOf, readingRatio, saveReadingRatio } from './readingPosition';
 import { useParcoursStore } from './progressStore';
 import { gradeSession, startSession, type QuizSession } from './quiz';
 import { loadBlockArticle, type BlockArticle } from './blockArticle';
@@ -68,6 +69,9 @@ export function ParcoursPage(): React.ReactElement {
   const [view, setView] = useState<View>({ kind: 'list' });
   const [notice, setNotice] = useState<string | null>(null);
   /** Achat en attente de confirmation : rien n'est débité avant le « oui ». */
+  const bodyRef = useRef<HTMLDivElement | null>(null);
+  const [reading, setReading] = useState(0);
+
   const [pending, setPending] = useState<
     { kind: 'module'; moduleId: string; title: string; detail: string }
     | { kind: 'block'; target: BlockRef }
@@ -144,21 +148,6 @@ export function ParcoursPage(): React.ReactElement {
       .filter((item): item is { key: string; label: string; ref: BlockRef } => item.ref !== null)
       .slice(0, 6);
   }, [refs, state.questionStats]);
-
-  const activeFocus = view.kind === 'block' ? view.target.block.focus : null;
-  const mapFrame = useRef<HTMLIFrameElement | null>(null);
-  const [mapReady, setMapReady] = useState(false);
-
-  // Le bloc change : on pilote la carte déjà chargée, sans recharger l'iframe.
-  useEffect(() => {
-    if (!activeFocus) return;
-    const place = activeFocus.place ?? [2.2, 46.6];
-    mapFrame.current?.contentWindow?.postMessage({
-      type: 'vectemporel:goto',
-      year: activeFocus.year,
-      pos: [place[1], place[0], activeFocus.place ? 4.5 : 4],
-    }, '*');
-  }, [activeFocus]);
 
 
   if (error) {
@@ -296,7 +285,7 @@ export function ParcoursPage(): React.ReactElement {
         </span>
       </header>
 
-      <div className={styles['body']}>
+      <div className={styles['body']} ref={bodyRef}>
         <div className={styles['main']}>
           {notice && <p className={styles['notice']} role="status">{notice}</p>}
 
@@ -357,6 +346,8 @@ export function ParcoursPage(): React.ReactElement {
               key={view.target.block.id}
               parcours={parcours}
               target={view.target}
+              scroller={bodyRef}
+              onReading={setReading}
               onReward={setReward}
               onDone={() => {
                 const siblings = refs.filter(
@@ -378,18 +369,6 @@ export function ParcoursPage(): React.ReactElement {
             />
           )}
         </div>
-
-        {view.kind === 'block' && (
-          <div className={styles['mapPanel']} data-ready={mapReady ? '1' : '0'}>
-            <iframe
-              ref={mapFrame}
-              title="Carte du bloc"
-              loading="lazy"
-              src={view.target.block.focus ? mapUrl(view.target.block.focus) : undefined}
-              onLoad={() => { setMapReady(true); }}
-            />
-          </div>
-        )}
 
         <aside className={styles['side']}>
           <p className={styles['meta']}>
@@ -516,6 +495,13 @@ export function ParcoursPage(): React.ReactElement {
           )}
         </aside>
       </div>
+
+      {view.kind === 'block' && (
+        <div className={styles['readingBar']} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(reading * 100)} aria-label="Avancée de lecture">
+          <div className={styles['readingFill']} style={{ width: `${String(Math.round(reading * 100))}%` }} />
+          <span className={styles['readingPct']}>{Math.round(reading * 100)} %</span>
+        </div>
+      )}
 
       {purchaseRequest && (
         <PurchaseDialog
@@ -703,6 +689,10 @@ function ModuleView({ parcours, moduleId, refs, progress, state, onOpenBlock }: 
 interface BlockViewProps {
   parcours: Parcours;
   target: BlockRef;
+  /** Conteneur défilant de la page, où vit la position de lecture. */
+  scroller: React.RefObject<HTMLDivElement | null>;
+  /** Ratio de lecture courant, pour la barre du bas. */
+  onReading: (ratio: number) => void;
   onDone: (next: boolean) => void;
   onReward: (reward: {
     title: string; score: number; lines: RewardLine[]; success: boolean;
@@ -711,7 +701,7 @@ interface BlockViewProps {
   }) => void;
 }
 
-function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): React.ReactElement {
+function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: BlockViewProps): React.ReactElement {
   const block: ParcoursBlock = target.block;
   const [article, setArticle] = useState<BlockArticle | null>(null);
   const [quiz, setQuiz] = useState<Quiz | null>(block.quiz ?? null);
@@ -806,6 +796,58 @@ function BlockView({ parcours, target, onDone, onReward }: BlockViewProps): Reac
       next: score >= blockPassScore(block) ? () => { onDone(true); } : undefined,
     });
   };
+
+  // Position de lecture : on reprend là où on s'était arrêté, et on enregistre
+  // en défilant. Le ratio survit à un changement de police ou de largeur.
+  useEffect(() => {
+    const node = scroller.current;
+    if (!node) return undefined;
+    let frame = 0;
+    let lastSaved = 0;
+    // Le conteneur est réutilisé par les autres vues (sommaire, module) : au
+    // démontage, sa hauteur ne décrit plus l'article, donc on enregistre la
+    // dernière position observée dans le bloc, pas un ratio recalculé.
+    let lastRatio = readingRatio(parcours.slug, block.id);
+
+    const apply = (): void => {
+      const ratio = ratioOf(node);
+      lastRatio = ratio;
+      onReading(ratio);
+    };
+
+    const restore = (): void => {
+      const saved = readingRatio(parcours.slug, block.id);
+      const span = node.scrollHeight - node.clientHeight;
+      node.scrollTop = saved * Math.max(0, span);
+      apply();
+    };
+
+    const onScroll = (): void => {
+      if (frame !== 0) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        const ratio = ratioOf(node);
+        lastRatio = ratio;
+        onReading(ratio);
+        const now = Date.now();
+        if (now - lastSaved > 400) {
+          lastSaved = now;
+          saveReadingRatio(parcours.slug, block.id, ratio);
+        }
+      });
+    };
+
+    node.addEventListener('scroll', onScroll, { passive: true });
+    // Le contenu arrive après l'article : on replace une fois la mise en page
+    // stabilisée, sinon la hauteur n'est pas encore connue.
+    const timers = [requestAnimationFrame(restore), setTimeout(restore, 350), setTimeout(restore, 1200)];
+
+    return () => {
+      node.removeEventListener('scroll', onScroll);
+      for (const handle of timers) if (typeof handle === 'number') { clearTimeout(handle); cancelAnimationFrame(handle); }
+      saveReadingRatio(parcours.slug, block.id, lastRatio);
+    };
+  }, [block.id, onReading, parcours.slug, scroller]);
 
   const focus = block.focus;
   const mapHref = focus ? mapUrl(focus) : null;

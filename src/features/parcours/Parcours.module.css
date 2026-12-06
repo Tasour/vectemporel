@@ -58,7 +58,8 @@
 .body {
   flex: 1;
   overflow-y: auto;
-  padding: 16px;
+  /* La barre du bas est fixe : on réserve sa hauteur pour ne rien masquer. */
+  padding: 16px 16px 52px;
   max-width: 1180px;
   width: 100%;
   margin: 0 auto;
@@ -577,31 +578,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Encart cartographique : il suit le bloc lu, mais seulement sur grand écran. */
-.mapPanel {
-  display: none;
-}
-
-@media (min-width: 1100px) {
-  .mapPanel {
-    display: block;
-    position: sticky;
-    top: 84px;
-    margin: 0 0 16px;
-    border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.12));
-    border-radius: 14px;
-    overflow: hidden;
-    height: 420px;
-    background: #0b0d0f;
-  }
-
-  .mapPanel iframe {
-    width: 100%;
-    height: 100%;
-    border: 0;
-  }
-}
-
 /* PC : le cours et son panneau de progression côte à côte. */
 @media (min-width: 900px) {
   .body {
@@ -619,4 +595,38 @@
     position: sticky;
     top: 84px;
   }
+}
+
+/* Barre d'avancée de lecture : pleine largeur, pourcentage au centre. */
+.readingBar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 34px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, #0b0d0f 88%, transparent);
+  border-top: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
+  backdrop-filter: blur(6px);
+}
+
+.readingFill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, #ff7f6e, #ffb3a7);
+  opacity: 0.28;
+  transition: width 120ms linear;
+}
+
+.readingPct {
+  position: relative;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  color: #ffd9d2;
 }
