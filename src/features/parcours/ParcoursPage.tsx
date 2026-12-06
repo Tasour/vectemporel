@@ -815,11 +815,31 @@ function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: 
       onReading(ratio);
     };
 
+    const saved = readingRatio(parcours.slug, block.id);
+    let userMoved = false;
+    const markUser = (): void => { userMoved = true; };
+
+    // Les images de Wikipédia arrivent après le texte : la hauteur du bloc
+    // grandit pendant plusieurs secondes. On replace donc le curseur tant que
+    // la hauteur change, et on s'arrête dès que l'utilisateur touche au scroll
+    // ou que la page s'est stabilisée.
     const restore = (): void => {
-      const saved = readingRatio(parcours.slug, block.id);
-      const span = node.scrollHeight - node.clientHeight;
-      node.scrollTop = saved * Math.max(0, span);
-      apply();
+      let attempts = 0;
+      const tick = (): void => {
+        if (userMoved) return;
+        const span = node.scrollHeight - node.clientHeight;
+        node.scrollTop = saved * Math.max(0, span);
+        apply();
+        attempts += 1;
+        // L'article arrive par requête : sa hauteur grandit pendant plusieurs
+        // secondes. On replace jusqu'à ce que la page soit stable ET que le
+        // texte soit là, avec une borne de sécurité.
+        const ready = node.querySelector('.prose') !== null;
+        const stable = span === node.scrollHeight - node.clientHeight && span > 0;
+        if (attempts > 25) return;
+        setTimeout(tick, ready && stable && attempts > 3 ? 800 : 300);
+      };
+      tick();
     };
 
     const onScroll = (): void => {
@@ -838,12 +858,18 @@ function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: 
     };
 
     node.addEventListener('scroll', onScroll, { passive: true });
+    node.addEventListener('wheel', markUser, { passive: true });
+    node.addEventListener('touchstart', markUser, { passive: true });
+    node.addEventListener('keydown', markUser);
     // Le contenu arrive après l'article : on replace une fois la mise en page
     // stabilisée, sinon la hauteur n'est pas encore connue.
-    const timers = [requestAnimationFrame(restore), setTimeout(restore, 350), setTimeout(restore, 1200)];
+    const timers = [requestAnimationFrame(restore)];
 
     return () => {
       node.removeEventListener('scroll', onScroll);
+      node.removeEventListener('wheel', markUser);
+      node.removeEventListener('touchstart', markUser);
+      node.removeEventListener('keydown', markUser);
       for (const handle of timers) if (typeof handle === 'number') { clearTimeout(handle); cancelAnimationFrame(handle); }
       saveReadingRatio(parcours.slug, block.id, lastRatio);
     };
