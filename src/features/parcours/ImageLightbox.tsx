@@ -19,13 +19,15 @@ const WIDTHS = [1280, 500];
 
 /** Variantes d'une vignette Wikimedia, de la plus grande à l'originale. */
 function candidates(src: string): string[] {
+  // On retire les paramètres de campagne, puis on ne change QUE la taille dans
+  // une URL absolue : renvoyer un chemin relatif pointait vers notre serveur.
   const [base] = src.split('?');
   if (!base) return [src];
-  const match = /\/thumb\/(.+)\/(?:\d+)px-([^/]+)$/u.exec(base);
-  const folder = match?.[1];
+  const match = /^(https?:\/\/.+\/thumb\/.+)\/(?:\d+)px-([^/]+)$/u.exec(base);
+  const prefix = match?.[1];
   const file = match?.[2];
-  if (!folder || !file) return [base];
-  const out = WIDTHS.map((width) => `/thumb/${folder}/${String(width)}px-${file}`);
+  if (!prefix || !file) return [base];
+  const out = WIDTHS.map((width) => `${prefix}/${String(width)}px-${file}`);
   return [...new Set([...out, base])];
 }
 
