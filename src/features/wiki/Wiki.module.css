@@ -1,6 +1,9 @@
 .page {
   display: flex;
   flex-direction: column;
+  /* `flex: 1 0 auto` : le fond sombre suit la hauteur réelle du texte, pas les
+     100 % du parent (#root a une hauteur fixe). */
+  flex: 1 0 auto;
   min-height: 100dvh;
   background: var(--bg-primary, #0f1113);
   color: var(--text-primary, #f2f3f5);
@@ -46,6 +49,7 @@
 }
 
 .main {
+  flex: 1 0 auto;
   width: 100%;
   max-width: 72ch;
   margin: 0 auto;
@@ -55,7 +59,10 @@
 .article {
   font-size: 16px;
   line-height: 1.65;
+  /* Seul l'axe horizontal défile (tableaux larges) : le vertical reste au
+     document, sinon le fond ne couvre pas le texte. */
   overflow-x: auto;
+  overflow-y: visible;
   overflow-wrap: anywhere;
 }
 

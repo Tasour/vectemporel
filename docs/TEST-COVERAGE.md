@@ -30,6 +30,8 @@ Commande : `npm run test:parcours`.
 | Mélange et notation des quizz | unités du moteur | `src/features/parcours/quiz.test.ts` |
 | Contrats de types du parcours | unités de types | `src/features/parcours/types.test.ts` |
 | Registre complet, sans test orphelin | ce fichier lui-même | `src/features/parcours/parcoursCoverage.test.ts` |
+| 100 % des pages Wikipédia ouvertes existent, sans homonymie ni page vide | index vérifié des 725 cibles | `src/features/wiki/wikiTargets.test.ts` |
+| Fond du lecteur Wikipédia (canevas sombre, page qui grandit) | rendu + règles CSS | `src/features/wiki/WikiPage.test.tsx` |
 
 ## Preuves visuelles
 

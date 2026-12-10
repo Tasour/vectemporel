@@ -43,7 +43,10 @@
     "research:build": "tsx scripts/build-research.ts",
     "test:parcours": "vitest run src/features/parcours",
     "test:smoke": "node scripts/smoke-parcours.mjs",
-    "test:audit": "node scripts/test-audit.mjs"
+    "test:audit": "node scripts/test-audit.mjs",
+    "test:wiki": "vitest run src/features/wiki",
+    "smoke:wiki": "node scripts/smoke-wiki.mjs",
+    "wiki:check": "node scripts/check-wiki-targets.mjs"
   },
   "overrides": {
     "fast-xml-parser": "^5.3.4"

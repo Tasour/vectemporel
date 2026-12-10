@@ -1,7 +1,7 @@
 # Cartographie des tests — application entière
 
 Généré par `node scripts/test-audit.mjs` le 2026-12-10.
-245 fichiers source, 362 fichiers de test.
+245 fichiers source, 364 fichiers de test.
 
 | Risque | Fichiers | Sans test | Lignes non couvertes |
 |---|---|---|---|

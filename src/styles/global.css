@@ -17,6 +17,15 @@ body {
   height: 100%;
 }
 
+/*
+ * Une page qui peint son propre fond sombre (lecteur Wikipédia) doit peindre le
+ * canevas entier : #root garde une hauteur de 100 %, le contenu plus long
+ * déborde, et sans cela le blanc du thème clair apparaît sous le texte.
+ */
+body.wiki-open {
+  background-color: #0f1113;
+}
+
 body {
   font-family: var(--font-family-base);
   font-size: var(--font-size-base);

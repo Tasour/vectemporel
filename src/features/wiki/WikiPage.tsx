@@ -29,6 +29,13 @@ export function WikiPage(): React.ReactElement {
     return () => { guard.cancelled = true; };
   }, [lang, title]);
 
+  // Le lecteur peint un fond sombre : le canevas doit suivre, sinon le blanc
+  // du thème clair apparaît sous le texte au-delà d'un écran.
+  useEffect(() => {
+    document.body.classList.add('wiki-open');
+    return () => { document.body.classList.remove('wiki-open'); };
+  }, []);
+
   const goBack = (): void => {
     if (back) {
       void navigate(back);
