@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Les Enfants du paradis",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Enfants du paradis"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q865580",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "J'accuse (film, 2019)",
+   "wiki": {
+    "lang": "fr",
+    "title": "J'accuse (film, 2019)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q60833546",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Germinal (film, 1993)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Germinal (film, 1993)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1479633",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "La Bête humaine (film, 1938)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Bête humaine (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q830558",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -166,6 +186,11 @@
    },
    "exactitude": null,
    "provenance": "Madame Bovary (film, 1991)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Madame Bovary (film, 1991)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1813438",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -200,6 +225,11 @@
    },
    "exactitude": null,
    "provenance": "Les Misérables (films, 1934)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Misérables (films, 1934)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1217117",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -234,6 +264,11 @@
    },
    "exactitude": null,
    "provenance": "Le Rouge et le Noir (film, 1954)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Rouge et le Noir (film, 1954)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1304008",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -268,6 +303,11 @@
    },
    "exactitude": null,
    "provenance": "Nana (film, 1926)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Nana (film, 1926)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1057558",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -302,6 +342,11 @@
    },
    "exactitude": null,
    "provenance": "Le Colonel Chabert (film, 1994)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Colonel Chabert (film, 1994)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1211134",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -336,6 +381,11 @@
    },
    "exactitude": null,
    "provenance": "Au Bonheur des Dames (film, 1930)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Au Bonheur des Dames (film, 1930)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2870239",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -359,6 +409,10 @@
    "url": "https://openlibrary.org/works/OL85241W",
    "demande": "Illusions perdues",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Illusions perdues"
+   },
    "scores": {
     "note": 5
    },
@@ -380,6 +434,10 @@
    "url": "https://openlibrary.org/works/OL1063588W",
    "demande": "Les Misérables",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Misérables"
+   },
    "scores": {
     "note": 4.3
    },
@@ -401,6 +459,10 @@
    "url": "https://openlibrary.org/works/OL118986W",
    "demande": "Germinal",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Émile Zola"
+   },
    "scores": {
     "note": 4.3
    },
@@ -422,6 +484,10 @@
    "url": "https://openlibrary.org/works/OL230966W",
    "demande": "Mémoires d'outre-tombe",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Mémoires d'outre-tombe"
+   },
    "scores": {
     "note": 4
    },
@@ -443,6 +509,10 @@
    "url": "https://openlibrary.org/works/OL733640W",
    "demande": "Le Rouge et le Noir",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Rouge et le Noir"
+   },
    "scores": {
     "note": 3.9
    },
@@ -464,6 +534,10 @@
    "url": "https://openlibrary.org/works/OL893707W",
    "demande": "Madame Bovary",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Madame Bovary"
+   },
    "scores": {
     "note": 3.7
    },
@@ -485,6 +559,10 @@
    "url": "https://openlibrary.org/works/OL93842W",
    "demande": "Bel-Ami",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Guy de Maupassant"
+   },
    "scores": {
     "note": 3.6
    },
@@ -506,6 +584,10 @@
    "url": "https://openlibrary.org/works/OL893802W",
    "demande": "L'Éducation sentimentale",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Éducation sentimentale"
+   },
    "scores": {
     "note": 3
    },
@@ -527,6 +609,10 @@
    "url": "https://openlibrary.org/works/OL118953W",
    "demande": "La Débâcle",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Débâcle"
+   },
    "scores": {
     "note": 3
    },
@@ -548,6 +634,10 @@
    "url": "https://openlibrary.org/works/OL12531291W",
    "demande": "Le Père Goriot",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Père Goriot"
+   },
    "scores": {
     "note": null
    },

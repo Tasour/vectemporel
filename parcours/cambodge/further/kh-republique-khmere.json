@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Apocalypse Now",
+   "wiki": {
+    "lang": "fr",
+    "title": "Apocalypse Now"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q182692",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "La Déchirure (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Déchirure (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q494582",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Le Sommeil d'or",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Sommeil d'or"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3227284",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "Le Temps des aveux",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Temps des aveux"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q18170029",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -155,6 +175,10 @@
    "url": "https://openlibrary.org/works/OL3784814W",
    "demande": "Cambodge année zéro",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Ponchaud"
+   },
    "scores": {
     "note": 4
    },
@@ -176,6 +200,10 @@
    "url": "https://openlibrary.org/works/OL312717W",
    "demande": "L'Indochine vue de Pékin",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Norodom Sihanouk"
+   },
    "scores": {
     "note": null
    },
@@ -197,6 +225,10 @@
    "url": "https://openlibrary.org/works/OL5885988W",
    "demande": "Sihanouk, la fin des illusions",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Guerre d'Indochine"
+   },
    "scores": {
     "note": null
    },
@@ -218,6 +250,10 @@
    "url": "https://openlibrary.org/works/OL18643380W",
    "demande": "Cambodge, an I",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Alain Ruscio"
+   },
    "scores": {
     "note": null
    },
@@ -239,6 +275,10 @@
    "url": "https://openlibrary.org/works/OL3784811W",
    "demande": "La cathédrale de la rizière",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Ponchaud"
+   },
    "scores": {
     "note": null
    },
@@ -260,6 +300,10 @@
    "url": "https://openlibrary.org/works/OL2939454W",
    "demande": "Un peuple assassiné",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "John Fitzgerald Kennedy"
+   },
    "scores": {
     "note": null
    },
@@ -281,6 +325,10 @@
    "url": "https://openlibrary.org/works/OL312701W",
    "demande": "Prisonnier des Khmers rouges",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Norodom Sihanouk"
+   },
    "scores": {
     "note": null
    },
@@ -302,6 +350,10 @@
    "url": "https://openlibrary.org/works/OL23132258W",
    "demande": "Pourquoi les Khmers rouges",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Khmers rouges"
+   },
    "scores": {
     "note": null
    },
@@ -323,6 +375,10 @@
    "url": "https://openlibrary.org/works/OL19067362W",
    "demande": "Une histoire du Cambodge",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "David P. Chandler"
+   },
    "scores": {
     "note": null
    },
@@ -344,6 +400,10 @@
    "url": "https://openlibrary.org/works/OL33078965W",
    "demande": "Le Cambodge de 1945 à nos jours",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Philippe Leclerc de Hauteclocque"
+   },
    "scores": {
     "note": null
    },

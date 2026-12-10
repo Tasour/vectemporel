@@ -33,6 +33,11 @@
     "url": "https://fr.wikipedia.org/wiki/Excalibur%20(film)"
    },
    "provenance": "Excalibur (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Excalibur (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q206461",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -71,6 +76,11 @@
    },
    "exactitude": null,
    "provenance": "Le Roi Arthur (film, 2004)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Roi Arthur"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q337090",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -105,6 +115,11 @@
    },
    "exactitude": null,
    "provenance": "La Légende de Beowulf",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Légende de Beowulf"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q644933",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -134,6 +149,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Les Nibelungen (film, 1924)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Nibelungen (film, 1924)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q460163",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -164,6 +184,11 @@
    },
    "exactitude": null,
    "provenance": "Le Glaive du conquérant",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Glaive du conquérant"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q15845551",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -198,6 +223,11 @@
    },
    "exactitude": null,
    "provenance": "Pour la conquête de Rome I",
+   "wiki": {
+    "lang": "fr",
+    "title": "Pour la conquête de Rome I"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q442459",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -232,6 +262,11 @@
    },
    "exactitude": null,
    "provenance": "Pour la conquête de Rome II",
+   "wiki": {
+    "lang": "fr",
+    "title": "Pour la conquête de Rome II"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q16467315",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -264,6 +299,11 @@
     "url": "https://fr.wikipedia.org/wiki/L'Enfant%20des%20loups"
    },
    "provenance": "L'Enfant des loups",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Enfant des loups"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3203013",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -287,6 +327,10 @@
    "url": "https://openlibrary.org/works/OL36709552W",
    "demande": "Histoire des Francs",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire des Francs"
+   },
    "scores": {
     "note": null
    },
@@ -308,6 +352,10 @@
    "url": "https://openlibrary.org/works/OL15930670W",
    "demande": "La France avant la France",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Geneviève Bührer-Thierry"
+   },
    "scores": {
     "note": null
    },
@@ -329,6 +377,10 @@
    "url": "https://openlibrary.org/works/OL24212696W",
    "demande": "Les Royaumes barbares en Occident",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bruno Dumézil"
+   },
    "scores": {
     "note": null
    },
@@ -350,6 +402,10 @@
    "url": "https://openlibrary.org/works/OL3048349W",
    "demande": "Les Origines franques",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Stéphane Lebecq"
+   },
    "scores": {
     "note": null
    },
@@ -371,6 +427,10 @@
    "url": "https://openlibrary.org/works/OL983443W",
    "demande": "Les Francs",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Patrick Périn"
+   },
    "scores": {
     "note": null
    },
@@ -392,6 +452,10 @@
    "url": "https://openlibrary.org/works/OL2525960W",
    "demande": "Dagobert",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dagobert Ier"
+   },
    "scores": {
     "note": null
    },
@@ -413,6 +477,10 @@
    "url": "https://openlibrary.org/works/OL33257795W",
    "demande": "Les Mérovingiens",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Régine Le Jan"
+   },
    "scores": {
     "note": null
    },
@@ -434,6 +502,10 @@
    "url": "https://openlibrary.org/works/OL2497894W",
    "demande": "Clovis",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Michel Rouche"
+   },
    "scores": {
     "note": null
    },
@@ -455,6 +527,10 @@
    "url": "https://openlibrary.org/works/OL46745363W",
    "demande": "La Civilisation mérovingienne",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Édouard Salin"
+   },
    "scores": {
     "note": null
    },
@@ -476,6 +552,10 @@
    "url": "https://openlibrary.org/works/OL12002188W",
    "demande": "Brunehaut",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bruno Dumézil"
+   },
    "scores": {
     "note": null
    },

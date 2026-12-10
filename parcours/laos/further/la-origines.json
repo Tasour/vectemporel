@@ -18,6 +18,10 @@
    "url": "https://openlibrary.org/works/OL17991769W",
    "demande": "Voyages dans les royaumes de Siam, de Cambodge, de Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Henri Mouhot"
+   },
    "scores": {
     "note": null
    },
@@ -39,6 +43,10 @@
    "url": "https://openlibrary.org/works/OL34203069W",
    "demande": "Le Laos et le protectorat français",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Charles Gosselin (1852-1929)"
+   },
    "scores": {
     "note": null
    },
@@ -60,6 +68,10 @@
    "url": "https://openlibrary.org/works/OL5811945W",
    "demande": "Mégalithes du Haut-Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Madeleine Colani"
+   },
    "scores": {
     "note": null
    },
@@ -81,6 +93,10 @@
    "url": "https://openlibrary.org/works/OL2301824W",
    "demande": "Histoire du Pays lao, de la préhistoire à la République",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Tai Dam"
+   },
    "scores": {
     "note": null
    },
@@ -102,6 +118,10 @@
    "url": "https://openlibrary.org/works/OL3001785W",
    "demande": "Histoire du Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Laos"
+   },
    "scores": {
     "note": null
    },
@@ -123,6 +143,10 @@
    "url": "https://openlibrary.org/works/OL37447560W",
    "demande": "Documents sur l'histoire politique et religieuse du Laos occidental",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -144,6 +168,7 @@
    "url": "https://openlibrary.org/works/OL2301823W",
    "demande": "Contribution à l'histoire du royaume de Luang Prabang",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -165,6 +190,10 @@
    "url": "https://openlibrary.org/works/OL1025830W",
    "demande": "Recherches sur l'histoire du Cambodge, du Laos et du Siam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Auguste Pavie"
+   },
    "scores": {
     "note": null
    },
@@ -186,6 +215,10 @@
    "url": "https://openlibrary.org/works/OL5204831W",
    "demande": "Les jungles moï",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Henri Maitre"
+   },
    "scores": {
     "note": null
    },
@@ -207,6 +240,10 @@
    "url": "https://openlibrary.org/works/OL18973722W",
    "demande": "Les recherches en sciences humaines sur le Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jean Luchaire"
+   },
    "scores": {
     "note": null
    },

@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "La Déchirure (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Déchirure (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q494582",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "D'abord, ils ont tué mon père (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "D'abord, ils ont tué mon père (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q22908422",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "L'Image manquante",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Image manquante"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q13370821",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "S21, la machine de mort khmère rouge",
+   "wiki": {
+    "lang": "fr",
+    "title": "S21, la machine de mort khmère rouge"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1141615",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -166,6 +186,11 @@
    },
    "exactitude": null,
    "provenance": "Noces rouges (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Noces rouges"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q886633",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -200,6 +225,11 @@
    },
    "exactitude": null,
    "provenance": "Rendez-vous avec Pol Pot",
+   "wiki": {
+    "lang": "fr",
+    "title": "Rendez-vous avec Pol Pot"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q126101118",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -234,6 +264,11 @@
    },
    "exactitude": null,
    "provenance": "Duch, le maître des forges de l'enfer",
+   "wiki": {
+    "lang": "fr",
+    "title": "Duch, le maître des forges de l'enfer"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3415680",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -268,6 +303,11 @@
    },
    "exactitude": null,
    "provenance": "Les Tombeaux sans noms",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Tombeaux sans noms"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q56604162",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -302,6 +342,11 @@
    },
    "exactitude": null,
    "provenance": "Irradiés",
+   "wiki": {
+    "lang": "fr",
+    "title": "Irradiés"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q84271770",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -331,6 +376,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "The Last Reel",
+   "wiki": {
+    "lang": "fr",
+    "title": "The Last Reel"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q20993878",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -350,6 +400,10 @@
    "url": "https://openlibrary.org/works/OL3784814W",
    "demande": "Cambodge année zéro",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Ponchaud"
+   },
    "scores": {
     "note": 4
    },
@@ -371,6 +425,10 @@
    "url": "https://openlibrary.org/works/OL9248035W",
    "demande": "Le Portail",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Bizot"
+   },
    "scores": {
     "note": null
    },
@@ -392,6 +450,10 @@
    "url": "https://openlibrary.org/works/OL13337085W",
    "demande": "Comment j'ai menti aux Khmers rouges",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Liste d'ouvrages sur les Khmers rouges"
+   },
    "scores": {
     "note": null
    },
@@ -413,6 +475,10 @@
    "url": "https://openlibrary.org/works/OL13807053W",
    "demande": "La Machine khmère rouge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Rithy Panh"
+   },
    "scores": {
     "note": null
    },
@@ -434,6 +500,10 @@
    "url": "https://openlibrary.org/works/OL23265517W",
    "demande": "L'Élimination",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Rithy Panh"
+   },
    "scores": {
     "note": null
    },
@@ -455,6 +525,10 @@
    "url": "https://openlibrary.org/works/OL16453992W",
    "demande": "Le Silence du bourreau",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Bizot"
+   },
    "scores": {
     "note": null
    },
@@ -476,6 +550,10 @@
    "url": "https://openlibrary.org/works/OL2922774W",
    "demande": "Le génocide au Cambodge",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Ben Kiernan"
+   },
    "scores": {
     "note": null
    },
@@ -497,6 +575,10 @@
    "url": "https://openlibrary.org/works/OL9962553W",
    "demande": "D'abord, ils ont tué mon père",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "D'abord, ils ont tué mon père (film)"
+   },
    "scores": {
     "note": null
    },
@@ -518,6 +600,10 @@
    "url": "https://openlibrary.org/works/OL3380403W",
    "demande": "Le génocide khmer rouge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Génocide cambodgien"
+   },
    "scores": {
     "note": null
    },
@@ -539,6 +625,10 @@
    "url": "https://openlibrary.org/works/OL2329865W",
    "demande": "Dictionnaire des Khmers rouges",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Khmers rouges"
+   },
    "scores": {
     "note": null
    },

@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Air America (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Air America (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q406785",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "La 317e Section (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La 317e Section (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1984591",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -101,6 +111,11 @@
     "url": "https://fr.wikipedia.org/wiki/Di%C3%AAn%20Bi%C3%AAn%20Phu%20(film)"
    },
    "provenance": "Diên Biên Phu (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Diên Biên Phu (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q711928",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -139,6 +154,11 @@
    },
    "exactitude": null,
    "provenance": "Rescue Dawn",
+   "wiki": {
+    "lang": "fr",
+    "title": "Rescue Dawn"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q180706",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -173,6 +193,11 @@
    },
    "exactitude": null,
    "provenance": "Petit Dieter doit voler",
+   "wiki": {
+    "lang": "fr",
+    "title": "Petit Dieter doit voler"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q983854",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -207,6 +232,11 @@
    },
    "exactitude": null,
    "provenance": "Les Yeux brûlés",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Yeux brûlés"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q48752554",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -236,6 +266,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Le Peuple et ses fusils",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Peuple et ses fusils"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q59692842",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -255,6 +290,10 @@
    "url": "https://openlibrary.org/works/OL1662187W",
    "demande": "A short history of Laos",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Libertarianisme"
+   },
    "scores": {
     "note": null
    },
@@ -276,6 +315,10 @@
    "url": "https://openlibrary.org/works/OL7319260W",
    "demande": "Histoire du Laos français",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Laos"
+   },
    "scores": {
     "note": null
    },
@@ -297,6 +340,10 @@
    "url": "https://openlibrary.org/works/OL21611431W",
    "demande": "North Vietnam and the Pathet Lao",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Guerre du Vietnam"
+   },
    "scores": {
     "note": null
    },
@@ -318,6 +365,10 @@
    "url": "https://openlibrary.org/works/OL6063834W",
    "demande": "Histoire du Laos moderne, 1930-2000",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Parti révolutionnaire populaire lao"
+   },
    "scores": {
     "note": null
    },
@@ -339,6 +390,10 @@
    "url": "https://openlibrary.org/works/OL31729098W",
    "demande": "Royaume du Laos, 1949-1965",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jean Deuve"
+   },
    "scores": {
     "note": null
    },
@@ -360,6 +415,10 @@
    "url": "https://openlibrary.org/works/OL44952421W",
    "demande": "Le service Action au Laos, 1945",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Service Action"
+   },
    "scores": {
     "note": null
    },
@@ -381,6 +440,10 @@
    "url": "https://openlibrary.org/works/OL5485761W",
    "demande": "The Pathet Lao",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Khmers rouges"
+   },
    "scores": {
     "note": null
    },
@@ -402,6 +465,7 @@
    "url": "https://openlibrary.org/works/OL3113854W",
    "demande": "La jeune captive du Pathet Lao",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -423,6 +487,10 @@
    "url": "https://openlibrary.org/works/OL3001785W",
    "demande": "Histoire du Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Laos"
+   },
    "scores": {
     "note": null
    },
@@ -444,6 +512,10 @@
    "url": "https://openlibrary.org/works/OL45507968W",
    "demande": "Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Extrême-Orient"
+   },
    "scores": {
     "note": null
    },

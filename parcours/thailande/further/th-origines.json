@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Pirates de Langkasuka",
+   "wiki": {
+    "lang": "fr",
+    "title": "Pirates de Langkasuka"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3122116",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Legend of Sudsakorn",
+   "wiki": {
+    "lang": "fr",
+    "title": "Legend of Sudsakorn"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q6640351",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -93,6 +103,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Sudsakorn",
+   "wiki": {
+    "lang": "fr",
+    "title": "Sudsakorn"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3502948",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -112,6 +127,10 @@
    "url": "https://openlibrary.org/works/OL15102534W",
    "demande": "A History of Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Thaïlande"
+   },
    "scores": {
     "note": 5
    },
@@ -133,6 +152,10 @@
    "url": "https://openlibrary.org/works/OL3438701W",
    "demande": "Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Wat Phumin"
+   },
    "scores": {
     "note": null
    },
@@ -154,6 +177,10 @@
    "url": "https://openlibrary.org/works/OL18563793W",
    "demande": "Dvāravatī",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dvâravatî"
+   },
    "scores": {
     "note": null
    },
@@ -175,6 +202,10 @@
    "url": "https://openlibrary.org/works/OL4428623W",
    "demande": "Les États hindouisés d Indochine et d Indonésie",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -196,6 +227,10 @@
    "url": "https://openlibrary.org/works/OL4428620W",
    "demande": "Les peuples de la péninsule indochinoise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -217,6 +252,10 @@
    "url": "https://openlibrary.org/works/OL13083870W",
    "demande": "Histoire de l'Asie du Sud-Est",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bagne de Poulo Condor"
+   },
    "scores": {
     "note": null
    },
@@ -238,6 +277,10 @@
    "url": "https://openlibrary.org/works/OL5244494W",
    "demande": "Contes et légendes de Thaïlande",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jit-Kasem Sibunruang"
+   },
    "scores": {
     "note": null
    },

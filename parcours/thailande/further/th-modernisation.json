@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Anna et le Roi (film, 1999)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Anna et le Roi (film, 1999)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q563743",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Le Roi et moi (film, 1956)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Roi et moi (film, 1956)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q27149",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Anna et le Roi de Siam (film, 1946)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Anna et le Roi de Siam (film, 1946)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q563731",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "Le Roi et moi (film, 1999)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Roi et moi (film, 1999)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q467516",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -166,6 +186,11 @@
    },
    "exactitude": null,
    "provenance": "Nang Nak",
+   "wiki": {
+    "lang": "fr",
+    "title": "Nang Nak"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3091253",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -195,6 +220,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Pee Mak",
+   "wiki": {
+    "lang": "fr",
+    "title": "Pee Mak"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q10858783",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -214,6 +244,10 @@
    "url": "https://openlibrary.org/works/OL15102534W",
    "demande": "A History of Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Thaïlande"
+   },
    "scores": {
     "note": 5
    },
@@ -235,6 +269,10 @@
    "url": "https://openlibrary.org/works/OL496770W",
    "demande": "Anna and the King of Siam",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Anna et le Roi de Siam (film, 1946)"
+   },
    "scores": {
     "note": null
    },
@@ -256,6 +294,10 @@
    "url": "https://openlibrary.org/works/OL3438701W",
    "demande": "Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Wat Phumin"
+   },
    "scores": {
     "note": null
    },
@@ -277,6 +319,10 @@
    "url": "https://openlibrary.org/works/OL3420110W",
    "demande": "La France et le Siam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Prix Auguste-Furtado"
+   },
    "scores": {
     "note": null
    },
@@ -298,6 +344,10 @@
    "url": "https://openlibrary.org/works/OL27693576W",
    "demande": "Anna et le Roi",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Anna et le Roi (roman)"
+   },
    "scores": {
     "note": null
    },
@@ -319,6 +369,10 @@
    "url": "https://openlibrary.org/works/OL11271239W",
    "demande": "L'Évolution de la Thaïlande contemporaine",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dieudonné"
+   },
    "scores": {
     "note": null
    },
@@ -340,6 +394,10 @@
    "url": "https://openlibrary.org/works/OL5244494W",
    "demande": "Contes et légendes de Thaïlande",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jit-Kasem Sibunruang"
+   },
    "scores": {
     "note": null
    },

@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Le Pont de la rivière Kwaï (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Pont de la rivière Kwaï (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q188718",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -67,6 +72,11 @@
     "url": "https://fr.wikipedia.org/wiki/Chungkai%2C%20le%20camp%20des%20survivants"
    },
    "provenance": "Chungkai, le camp des survivants",
+   "wiki": {
+    "lang": "fr",
+    "title": "Chungkai, le camp des survivants"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q927456",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -105,6 +115,11 @@
    },
    "exactitude": null,
    "provenance": "Les Larmes du tigre noir",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Larmes du tigre noir"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3063172",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -139,6 +154,11 @@
    },
    "exactitude": null,
    "provenance": "Jan Dara",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jan Dara"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1000825",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -173,6 +193,11 @@
    },
    "exactitude": null,
    "provenance": "The Unseeable",
+   "wiki": {
+    "lang": "fr",
+    "title": "The Unseeable"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q6664969",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -196,6 +221,10 @@
    "url": "https://openlibrary.org/works/OL1319413W",
    "demande": "Le Pont de la rivière Kwaï",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Pont sur la rivière Kwaï"
+   },
    "scores": {
     "note": 5
    },
@@ -217,6 +246,10 @@
    "url": "https://openlibrary.org/works/OL15102534W",
    "demande": "A History of Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Thaïlande"
+   },
    "scores": {
     "note": 5
    },
@@ -238,6 +271,10 @@
    "url": "https://openlibrary.org/works/OL3438701W",
    "demande": "Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Wat Phumin"
+   },
    "scores": {
     "note": null
    },
@@ -259,6 +296,10 @@
    "url": "https://openlibrary.org/works/OL11271239W",
    "demande": "L'Évolution de la Thaïlande contemporaine",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dieudonné"
+   },
    "scores": {
     "note": null
    },
@@ -280,6 +321,10 @@
    "url": "https://openlibrary.org/works/OL26754461W",
    "demande": "Siam Mapped",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Révolution siamoise de 1932"
+   },
    "scores": {
     "note": null
    },
@@ -301,6 +346,10 @@
    "url": "https://openlibrary.org/works/OL4428620W",
    "demande": "Les peuples de la péninsule indochinoise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },

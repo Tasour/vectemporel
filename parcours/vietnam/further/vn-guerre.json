@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Apocalypse Now",
+   "wiki": {
+    "lang": "fr",
+    "title": "Apocalypse Now"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q182692",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Platoon",
+   "wiki": {
+    "lang": "fr",
+    "title": "Platoon"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q190643",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Full Metal Jacket",
+   "wiki": {
+    "lang": "fr",
+    "title": "Full Metal Jacket"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q243439",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "Voyage au bout de l'enfer",
+   "wiki": {
+    "lang": "fr",
+    "title": "Voyage au bout de l'enfer"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q201674",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -169,6 +189,11 @@
     "url": "https://fr.wikipedia.org/wiki/Good%20Morning%2C%20Vietnam"
    },
    "provenance": "Good Morning, Vietnam",
+   "wiki": {
+    "lang": "fr",
+    "title": "Good Morning, Vietnam"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q741878",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -207,6 +232,11 @@
    },
    "exactitude": null,
    "provenance": "Les Bérets verts (film, 1968)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Bérets verts"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q478333",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -241,6 +271,11 @@
    },
    "exactitude": null,
    "provenance": "Hamburger Hill (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Hamburger Hill (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q585203",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -275,6 +310,11 @@
    },
    "exactitude": null,
    "provenance": "La Section Anderson",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Section Anderson"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q210233",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -304,6 +344,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Cánh đồng hoang",
+   "wiki": {
+    "lang": "fr",
+    "title": "Cánh đồng hoang"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q7712077",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -329,6 +374,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Le 17e Parallèle",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le 17e Parallèle"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q4553663",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -348,6 +398,10 @@
    "url": "https://openlibrary.org/works/OL4482600W",
    "demande": "Dispatches",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Michael Herr"
+   },
    "scores": {
     "note": 4.3
    },
@@ -369,6 +423,10 @@
    "url": "https://openlibrary.org/works/OL17898220W",
    "demande": "Huế 1968",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "1968 en photographie"
+   },
    "scores": {
     "note": 4.2
    },
@@ -390,6 +448,10 @@
    "url": "https://openlibrary.org/works/OL36526900W",
    "demande": "Les paradis aveugles",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dương Thu Hương"
+   },
    "scores": {
     "note": 3
    },
@@ -411,6 +473,10 @@
    "url": "https://openlibrary.org/works/OL94845W",
    "demande": "Hanoi",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Hô Chi Minh"
+   },
    "scores": {
     "note": null
    },
@@ -432,6 +498,10 @@
    "url": "https://openlibrary.org/works/OL77485W",
    "demande": "Street without joy",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Bernard B. Fall"
+   },
    "scores": {
     "note": null
    },
@@ -453,6 +523,10 @@
    "url": "https://openlibrary.org/works/OL19379043W",
    "demande": "Le chagrin de la guerre",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bảo Ninh"
+   },
    "scores": {
     "note": null
    },
@@ -474,6 +548,7 @@
    "url": "https://openlibrary.org/works/OL5204851W",
    "demande": "La guerre du Vietnam 1945-1975",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -495,6 +570,10 @@
    "url": "https://openlibrary.org/works/OL25689832W",
    "demande": "Le Sympathisant",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Viet Thanh Nguyen"
+   },
    "scores": {
     "note": null
    },
@@ -516,6 +595,10 @@
    "url": "https://openlibrary.org/works/OL46578644W",
    "demande": "Un Américain bien tranquille",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un Américain bien tranquille (roman)"
+   },
    "scores": {
     "note": null
    },
@@ -537,6 +620,10 @@
    "url": "https://openlibrary.org/works/OL834903W",
    "demande": "La guerre d'Indochine",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jacques Dalloz"
+   },
    "scores": {
     "note": null
    },

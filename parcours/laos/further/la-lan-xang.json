@@ -18,6 +18,10 @@
    "url": "https://openlibrary.org/works/OL1662187W",
    "demande": "A short history of Laos",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Libertarianisme"
+   },
    "scores": {
     "note": null
    },
@@ -39,6 +43,10 @@
    "url": "https://openlibrary.org/works/OL9141915W",
    "demande": "Ancient Luang Prabang",
    "traductionFr": null,
+   "wiki": {
+    "lang": "en",
+    "title": "Xiengkeo Palace"
+   },
    "scores": {
     "note": null
    },
@@ -60,6 +68,10 @@
    "url": "https://openlibrary.org/works/OL10012486W",
    "demande": "Luang Prabang",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Luang Prabang"
+   },
    "scores": {
     "note": null
    },
@@ -81,6 +93,10 @@
    "url": "https://openlibrary.org/works/OL2331165W",
    "demande": "The Lao Kingdom of Lan Xang",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Nang Keo P'imp'a"
+   },
    "scores": {
     "note": null
    },
@@ -102,6 +118,7 @@
    "url": "https://openlibrary.org/works/OL2301823W",
    "demande": "Contribution à l'histoire du royaume de Luang Prabang",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -123,6 +140,10 @@
    "url": "https://openlibrary.org/works/OL37447560W",
    "demande": "Documents sur l'histoire politique et religieuse du Laos occidental",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -144,6 +165,10 @@
    "url": "https://openlibrary.org/works/OL3001785W",
    "demande": "Histoire du Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Laos"
+   },
    "scores": {
     "note": null
    },
@@ -165,6 +190,10 @@
    "url": "https://openlibrary.org/works/OL2301824W",
    "demande": "Histoire du Pays lao, de la préhistoire à la République",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Tai Dam"
+   },
    "scores": {
     "note": null
    },
@@ -186,6 +215,7 @@
    "url": "https://openlibrary.org/works/OL35475750W",
    "demande": "Luang Prabang et son art",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -207,6 +237,10 @@
    "url": "https://openlibrary.org/works/OL1025830W",
    "demande": "Recherches sur l'histoire du Cambodge, du Laos et du Siam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Auguste Pavie"
+   },
    "scores": {
     "note": null
    },

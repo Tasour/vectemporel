@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Baraka (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Baraka (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q514170",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Lara Croft: Tomb Raider",
+   "wiki": {
+    "lang": "fr",
+    "title": "Lara Croft: Tomb Raider"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q464014",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Lord Jim (film, 1965)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Lord Jim (film, 1965)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1691958",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "Dogora : Ouvrons les yeux",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dogora : Ouvrons les yeux"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3033763",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -161,6 +181,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Les Gens d'Angkor",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Gens d'Angkor"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3232954",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -180,6 +205,10 @@
    "url": "https://openlibrary.org/works/OL4428612W",
    "demande": "Angkor",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": 5
    },
@@ -201,6 +230,10 @@
    "url": "https://openlibrary.org/works/OL11875238W",
    "demande": "Les monuments du groupe d'Angkor",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Maurice Glaize"
+   },
    "scores": {
     "note": null
    },
@@ -222,6 +255,10 @@
    "url": "https://openlibrary.org/works/OL5872416W",
    "demande": "Angkor",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Empire khmer"
+   },
    "scores": {
     "note": null
    },
@@ -243,6 +280,10 @@
    "url": "https://openlibrary.org/works/OL7258892W",
    "demande": "Angkor",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bernard-Philippe Groslier"
+   },
    "scores": {
     "note": null
    },
@@ -264,6 +305,10 @@
    "url": "https://openlibrary.org/works/OL2554635W",
    "demande": "Histoire d'Angkor",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Madeleine Giteau"
+   },
    "scores": {
     "note": null
    },
@@ -285,6 +330,10 @@
    "url": "https://openlibrary.org/works/OL7258887W",
    "demande": "Angkor et le Cambodge au XVIe siècle",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bernard-Philippe Groslier"
+   },
    "scores": {
     "note": null
    },
@@ -306,6 +355,10 @@
    "url": "https://openlibrary.org/works/OL136577W",
    "demande": "Pèlerin d'Angkor",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Pierre Loti"
+   },
    "scores": {
     "note": null
    },
@@ -327,6 +380,10 @@
    "url": "https://openlibrary.org/works/OL4428623W",
    "demande": "Les États hindouisés d'Indochine et d'Indonésie",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -348,6 +405,10 @@
    "url": "https://openlibrary.org/works/OL45227444W",
    "demande": "L'art khmer",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Musée Guimet"
+   },
    "scores": {
     "note": null
    },
@@ -369,6 +430,10 @@
    "url": "https://openlibrary.org/works/OL3543617W",
    "demande": "Angkor",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Bruno Dagens"
+   },
    "scores": {
     "note": null
    },

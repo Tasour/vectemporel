@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Mort en fraude (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Mort en fraude (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3324490",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "La Rivière des trois jonques",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Rivière des trois jonques"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q18633951",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Les Aventuriers du Mékong",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Aventuriers du Mékong"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q18642449",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -121,6 +136,10 @@
    "url": "https://openlibrary.org/works/OL1290975W",
    "demande": "Mort en fraude",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jean Hougron"
+   },
    "scores": {
     "note": null
    },
@@ -142,6 +161,10 @@
    "url": "https://openlibrary.org/works/OL10001049W",
    "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Vietnam"
+   },
    "scores": {
     "note": null
    },
@@ -163,6 +186,10 @@
    "url": "https://openlibrary.org/works/OL42967645W",
    "demande": "Ngô Đình Diệm",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Ngô Đình Diệm"
+   },
    "scores": {
     "note": null
    },
@@ -184,6 +211,10 @@
    "url": "https://openlibrary.org/works/OL46578644W",
    "demande": "Un Américain bien tranquille",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un Américain bien tranquille (roman)"
+   },
    "scores": {
     "note": null
    },
@@ -205,6 +236,10 @@
    "url": "https://openlibrary.org/works/OL6651379W",
    "demande": "Le Viêt Nam au XXe siècle",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Vietnam"
+   },
    "scores": {
     "note": null
    },
@@ -226,6 +261,7 @@
    "url": "https://openlibrary.org/works/OL5204851W",
    "demande": "La guerre du Vietnam 1945-1975",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -247,6 +283,10 @@
    "url": "https://openlibrary.org/works/OL3083530W",
    "demande": "Indochine, la colonisation ambiguë",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Indochine française"
+   },
    "scores": {
     "note": null
    },

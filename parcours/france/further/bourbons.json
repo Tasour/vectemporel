@@ -33,6 +33,11 @@
     "url": "https://fr.wikipedia.org/wiki/Les%20Trois%20Mousquetaires%20%3A%20D'Artagnan"
    },
    "provenance": "Les Trois Mousquetaires : D'Artagnan",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Trois Mousquetaires : D'Artagnan"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q105998710",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -71,6 +76,11 @@
    },
    "exactitude": null,
    "provenance": "Ridicule (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Ridicule"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q661142",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -108,6 +118,11 @@
     "url": "https://fr.wikipedia.org/wiki/Le%20Pacte%20des%20loups"
    },
    "provenance": "Le Pacte des loups",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Pacte des loups"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1123891",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -146,6 +161,11 @@
    },
    "exactitude": null,
    "provenance": "Vatel (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Vatel (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1516553",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -180,6 +200,11 @@
    },
    "exactitude": null,
    "provenance": "Le Bossu (film, 1997)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Bossu (film, 1997)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2414388",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -214,6 +239,11 @@
    },
    "exactitude": null,
    "provenance": "Beaumarchais, l'insolent",
+   "wiki": {
+    "lang": "fr",
+    "title": "Beaumarchais, l'insolent"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2293410",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -251,6 +281,11 @@
     "url": "https://fr.wikipedia.org/wiki/Le%20Capitaine%20Fracasse%20(film%2C%201961)"
    },
    "provenance": "Le Capitaine Fracasse (film, 1961)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Capitaine Fracasse (film, 1961)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1527478",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -289,6 +324,11 @@
    },
    "exactitude": null,
    "provenance": "Le roi danse",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le roi danse"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q669232",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -323,6 +363,11 @@
    },
    "exactitude": null,
    "provenance": "Saint-Cyr (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Saint-Cyr (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1407454",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -357,6 +402,11 @@
    },
    "exactitude": null,
    "provenance": "Louis, enfant roi",
+   "wiki": {
+    "lang": "fr",
+    "title": "Louis, enfant roi"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q690525",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -380,6 +430,10 @@
    "url": "https://openlibrary.org/works/OL83253W",
    "demande": "Le Bourgeois gentilhomme",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Bourgeois gentilhomme"
+   },
    "scores": {
     "note": 5
    },
@@ -401,6 +455,10 @@
    "url": "https://openlibrary.org/works/OL100672W",
    "demande": "Candide",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Candide"
+   },
    "scores": {
     "note": 4
    },
@@ -422,6 +480,10 @@
    "url": "https://openlibrary.org/works/OL1132652W",
    "demande": "Manon Lescaut",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Manon Lescaut"
+   },
    "scores": {
     "note": 4
    },
@@ -443,6 +505,10 @@
    "url": "https://openlibrary.org/works/OL1157252W",
    "demande": "Les Liaisons dangereuses",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Liaisons dangereuses"
+   },
    "scores": {
     "note": 3.9
    },
@@ -464,6 +530,10 @@
    "url": "https://openlibrary.org/works/OL487147W",
    "demande": "L'Ancien Régime et la Révolution",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Alexis de Tocqueville"
+   },
    "scores": {
     "note": null
    },
@@ -485,6 +555,10 @@
    "url": "https://openlibrary.org/works/OL2337816W",
    "demande": "Mémoires",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Louis de Rouvroy de Saint-Simon"
+   },
    "scores": {
     "note": null
    },
@@ -506,6 +580,10 @@
    "url": "https://openlibrary.org/works/OL100660W",
    "demande": "Le Siècle de Louis XIV",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Siècle de Louis XIV"
+   },
    "scores": {
     "note": null
    },
@@ -527,6 +605,10 @@
    "url": "https://openlibrary.org/works/OL702010W",
    "demande": "Louis XIV et vingt millions de Français",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Louis XIV et vingt millions de Français"
+   },
    "scores": {
     "note": null
    },
@@ -548,6 +630,10 @@
    "url": "https://openlibrary.org/works/OL18417234W",
    "demande": "La Princesse de Clèves",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Princesse de Clèves"
+   },
    "scores": {
     "note": null
    },
@@ -569,6 +655,10 @@
    "url": "https://openlibrary.org/works/OL914975W",
    "demande": "Louis XIV",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jean-Christian Petitfils"
+   },
    "scores": {
     "note": null
    },

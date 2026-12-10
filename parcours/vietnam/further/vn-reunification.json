@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Trois Saisons",
+   "wiki": {
+    "lang": "fr",
+    "title": "Trois Saisons"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q59438",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Cyclo (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Cyclo (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2253032",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "À la verticale de l'été",
+   "wiki": {
+    "lang": "fr",
+    "title": "À la verticale de l'été"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3576830",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "La Saison des goyaves",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Saison des goyaves"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3212687",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -166,6 +186,11 @@
    },
    "exactitude": null,
    "provenance": "L'Arbre aux papillons d'or",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Arbre aux papillons d'or"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q118744849",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -200,6 +225,11 @@
    },
    "exactitude": null,
    "provenance": "Song Lang",
+   "wiki": {
+    "lang": "fr",
+    "title": "Song Lang"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q61130938",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -234,6 +264,11 @@
    },
    "exactitude": null,
    "provenance": "Viêt and Nam",
+   "wiki": {
+    "lang": "fr",
+    "title": "Viêt and Nam"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q125830832",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -263,6 +298,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Lost in Paradise (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Lost in Paradise (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2352960",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -288,6 +328,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Mắt biếc",
+   "wiki": {
+    "lang": "fr",
+    "title": "Mắt biếc"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q86010138",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -313,6 +358,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Ru (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Ru (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q121354033",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -332,6 +382,10 @@
    "url": "https://openlibrary.org/works/OL19958269W",
    "demande": "Ru",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Kim Thúy"
+   },
    "scores": {
     "note": 3.7
    },
@@ -353,6 +407,10 @@
    "url": "https://openlibrary.org/works/OL2448891W",
    "demande": "Terre des oublis",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dương Thu Hương"
+   },
    "scores": {
     "note": 3.5
    },
@@ -374,6 +432,10 @@
    "url": "https://openlibrary.org/works/OL36526900W",
    "demande": "Les paradis aveugles",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dương Thu Hương"
+   },
    "scores": {
     "note": 3
    },
@@ -395,6 +457,10 @@
    "url": "https://openlibrary.org/works/OL18324102W",
    "demande": "Đổi mới",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Créole réunionnais"
+   },
    "scores": {
     "note": null
    },
@@ -416,6 +482,10 @@
    "url": "https://openlibrary.org/works/OL25689832W",
    "demande": "Le Sympathisant",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Viet Thanh Nguyen"
+   },
    "scores": {
     "note": null
    },
@@ -437,6 +507,10 @@
    "url": "https://openlibrary.org/works/OL45015359W",
    "demande": "Au-delà des illusions",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dương Thu Hương"
+   },
    "scores": {
     "note": null
    },
@@ -458,6 +532,10 @@
    "url": "https://openlibrary.org/works/OL7910374W",
    "demande": "Roman sans titre",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Dương Thu Hương"
+   },
    "scores": {
     "note": null
    },
@@ -479,6 +557,10 @@
    "url": "https://openlibrary.org/works/OL45507932W",
    "demande": "L'Économie du Vietnam, 1986-1995",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Francisco Franco"
+   },
    "scores": {
     "note": null
    },
@@ -500,6 +582,10 @@
    "url": "https://openlibrary.org/works/OL1639407W",
    "demande": "Le dernier boat-people",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "André Glucksmann"
+   },
    "scores": {
     "note": null
    },

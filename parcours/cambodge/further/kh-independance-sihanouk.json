@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "La 317e Section (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La 317e Section (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1984591",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Le Sommeil d'or",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Sommeil d'or"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3227284",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "L'Oiseau de paradis (film, 1962)",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Oiseau de paradis (film, 1962)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q17631826",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -127,6 +142,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Crépuscule (film, 1969)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Crépuscule (film, 1969)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q30602079",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -146,6 +166,10 @@
    "url": "https://openlibrary.org/works/OL3784813W",
    "demande": "Une brève histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Ponchaud"
+   },
    "scores": {
     "note": null
    },
@@ -167,6 +191,10 @@
    "url": "https://openlibrary.org/works/OL312717W",
    "demande": "L'Indochine vue de Pékin",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Norodom Sihanouk"
+   },
    "scores": {
     "note": null
    },
@@ -188,6 +216,10 @@
    "url": "https://openlibrary.org/works/OL5885988W",
    "demande": "Sihanouk, la fin des illusions",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Guerre d'Indochine"
+   },
    "scores": {
     "note": null
    },
@@ -209,6 +241,10 @@
    "url": "https://openlibrary.org/works/OL40464W",
    "demande": "L'histoire terrible mais inachevée de Norodom Sihanouk, roi du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Norodom Sihanouk"
+   },
    "scores": {
     "note": null
    },
@@ -230,6 +266,10 @@
    "url": "https://openlibrary.org/works/OL312707W",
    "demande": "Souvenirs doux et amers",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Norodom Sihanouk"
+   },
    "scores": {
     "note": null
    },
@@ -251,6 +291,10 @@
    "url": "https://openlibrary.org/works/OL2844279W",
    "demande": "Le Cambodge de Sihanouk",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Autorité provisoire des Nations unies au Cambodge"
+   },
    "scores": {
     "note": null
    },
@@ -272,6 +316,10 @@
    "url": "https://openlibrary.org/works/OL964027W",
    "demande": "Sihanouk et le drame cambodgien",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Norodom Sihanouk"
+   },
    "scores": {
     "note": null
    },
@@ -293,6 +341,10 @@
    "url": "https://openlibrary.org/works/OL33078965W",
    "demande": "Le Cambodge de 1945 à nos jours",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Philippe Leclerc de Hauteclocque"
+   },
    "scores": {
     "note": null
    },
@@ -314,6 +366,10 @@
    "url": "https://openlibrary.org/works/OL5534721W",
    "demande": "Institutions constitutionnelles et politiques du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Protectorat français du Cambodge"
+   },
    "scores": {
     "note": null
    },
@@ -335,6 +391,10 @@
    "url": "https://openlibrary.org/works/OL19067362W",
    "demande": "Une histoire du Cambodge",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "David P. Chandler"
+   },
    "scores": {
     "note": null
    },

@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Les Pépites",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Pépites"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q27038254",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Retour à Séoul",
+   "wiki": {
+    "lang": "fr",
+    "title": "Retour à Séoul"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q112762598",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Diamond Island",
+   "wiki": {
+    "lang": "fr",
+    "title": "Diamond Island"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q25218457",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "Wish You Were Here (film, 2012)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Wish You Were Here (film, 2012)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q15706385",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -166,6 +186,11 @@
    },
    "exactitude": null,
    "provenance": "Holy Lola",
+   "wiki": {
+    "lang": "fr",
+    "title": "Holy Lola"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2297246",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -200,6 +225,11 @@
    },
    "exactitude": null,
    "provenance": "Les Artistes du théâtre brûlé",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Artistes du théâtre brûlé"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3230697",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -234,6 +264,11 @@
    },
    "exactitude": null,
    "provenance": "White Building",
+   "wiki": {
+    "lang": "fr",
+    "title": "White Building"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q108649382",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -268,6 +303,11 @@
    },
    "exactitude": null,
    "provenance": "City of Ghosts",
+   "wiki": {
+    "lang": "fr",
+    "title": "City of Ghosts"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1094118",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -297,6 +337,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Same Same but Different",
+   "wiki": {
+    "lang": "fr",
+    "title": "Same Same but Different"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q327573",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -322,6 +367,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Everything Will Be OK",
+   "wiki": {
+    "lang": "fr",
+    "title": "Everything Will Be OK"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q110621295",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -341,6 +391,10 @@
    "url": "https://openlibrary.org/works/OL3784813W",
    "demande": "Une brève histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Ponchaud"
+   },
    "scores": {
     "note": null
    },
@@ -362,6 +416,10 @@
    "url": "https://openlibrary.org/works/OL13842343W",
    "demande": "Le procès des Khmers rouges",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Francis Deron"
+   },
    "scores": {
     "note": null
    },
@@ -383,6 +441,7 @@
    "url": "https://openlibrary.org/works/OL27969811W",
    "demande": "Cambodge, drames et reconstruction",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -404,6 +463,7 @@
    "url": "https://openlibrary.org/works/OL33310767W",
    "demande": "Cambodge, soigner dans les fracas de l'histoire",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -425,6 +485,10 @@
    "url": "https://openlibrary.org/works/OL22577638W",
    "demande": "Khieu Samphan & les Khmers rouges",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Khieu Samphân"
+   },
    "scores": {
     "note": null
    },
@@ -446,6 +510,10 @@
    "url": "https://openlibrary.org/works/OL2329865W",
    "demande": "Dictionnaire des Khmers rouges",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Khmers rouges"
+   },
    "scores": {
     "note": null
    },
@@ -467,6 +535,10 @@
    "url": "https://openlibrary.org/works/OL19067362W",
    "demande": "Une histoire du Cambodge",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "David P. Chandler"
+   },
    "scores": {
     "note": null
    },
@@ -488,6 +560,10 @@
    "url": "https://openlibrary.org/works/OL33078965W",
    "demande": "Le Cambodge de 1945 à nos jours",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Philippe Leclerc de Hauteclocque"
+   },
    "scores": {
     "note": null
    },
@@ -509,6 +585,10 @@
    "url": "https://openlibrary.org/works/OL11463399W",
    "demande": "Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Politique au Cambodge"
+   },
    "scores": {
     "note": null
    },
@@ -530,6 +610,10 @@
    "url": "https://openlibrary.org/works/OL16453992W",
    "demande": "Le Silence du bourreau",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Bizot"
+   },
    "scores": {
     "note": null
    },

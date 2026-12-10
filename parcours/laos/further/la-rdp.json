@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "The Rocket (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "The Rocket (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q13016302",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Pluie du diable",
+   "wiki": {
+    "lang": "fr",
+    "title": "Pluie du diable"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3392612",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -93,6 +103,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Sabaidee Luang Prabang",
+   "wiki": {
+    "lang": "fr",
+    "title": "Sabaidee Luang Prabang"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3110141",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -118,6 +133,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "La Longue Marche (film, 2019)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Longue Marche (film, 2019)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q66003950",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -143,6 +163,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Nong Hak",
+   "wiki": {
+    "lang": "fr",
+    "title": "Nong Hak"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q20926293",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -168,6 +193,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Chanthaly",
+   "wiki": {
+    "lang": "fr",
+    "title": "Chanthaly"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q16858958",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -193,6 +223,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Rider (film, 2015)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Rider (film, 2015)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q20814721",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -218,6 +253,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Phipop",
+   "wiki": {
+    "lang": "fr",
+    "title": "Phipop"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q60847732",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -243,6 +283,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Banana Pancakes and the Children of Sticky Rice",
+   "wiki": {
+    "lang": "fr",
+    "title": "Banana Pancakes and the Children of Sticky Rice"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q38218525",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -262,6 +307,10 @@
    "url": "https://openlibrary.org/works/OL1662187W",
    "demande": "A short history of Laos",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Libertarianisme"
+   },
    "scores": {
     "note": null
    },
@@ -283,6 +332,10 @@
    "url": "https://openlibrary.org/works/OL10012486W",
    "demande": "Luang Prabang",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Luang Prabang"
+   },
    "scores": {
     "note": null
    },
@@ -304,6 +357,10 @@
    "url": "https://openlibrary.org/works/OL6063834W",
    "demande": "Histoire du Laos moderne, 1930-2000",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Parti révolutionnaire populaire lao"
+   },
    "scores": {
     "note": null
    },
@@ -325,6 +382,10 @@
    "url": "https://openlibrary.org/works/OL28172618W",
    "demande": "Lao peasants under socialism and post-socialism",
    "traductionFr": null,
+   "wiki": {
+    "lang": "en",
+    "title": "Grant Evans (scholar)"
+   },
    "scores": {
     "note": null
    },
@@ -346,6 +407,10 @@
    "url": "https://openlibrary.org/works/OL2301824W",
    "demande": "Histoire du Pays lao, de la préhistoire à la République",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Tai Dam"
+   },
    "scores": {
     "note": null
    },
@@ -367,6 +432,10 @@
    "url": "https://openlibrary.org/works/OL3001785W",
    "demande": "Histoire du Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Laos"
+   },
    "scores": {
     "note": null
    },
@@ -388,6 +457,10 @@
    "url": "https://openlibrary.org/works/OL45507968W",
    "demande": "Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Extrême-Orient"
+   },
    "scores": {
     "note": null
    },
@@ -409,6 +482,10 @@
    "url": "https://openlibrary.org/works/OL5485761W",
    "demande": "The Pathet Lao",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Khmers rouges"
+   },
    "scores": {
     "note": null
    },
@@ -430,6 +507,10 @@
    "url": "https://openlibrary.org/works/OL22352627W",
    "demande": "Vientiane, architectures d'une capitale",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Charles Goldblum"
+   },
    "scores": {
     "note": null
    },
@@ -451,6 +532,10 @@
    "url": "https://openlibrary.org/works/OL7288971W",
    "demande": "Laos: buffer state or battleground",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Laos"
+   },
    "scores": {
     "note": null
    },

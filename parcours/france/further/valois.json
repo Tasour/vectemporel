@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "La Passion de Jeanne d'Arc",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Passion de Jeanne d'Arc"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q51520",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Le Dernier Duel",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Dernier Duel"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q85000980",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Henry V (film, 1989)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Henry V (film, 1989)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q114115",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "Henry V (film, 1944)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Henry V (film, 1944)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q268055",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -166,6 +186,11 @@
    },
    "exactitude": null,
    "provenance": "Procès de Jeanne d'Arc (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Procès de Jeanne d'Arc (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2657806",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -203,6 +228,11 @@
     "url": "https://fr.wikipedia.org/wiki/La%20Reine%20Margot%20(film%2C%201994)"
    },
    "provenance": "La Reine Margot (film, 1994)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Reine Margot (film, 1994)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q508766",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -241,6 +271,11 @@
    },
    "exactitude": null,
    "provenance": "Le Retour de Martin Guerre",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Retour de Martin Guerre"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1217549",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -275,6 +310,11 @@
    },
    "exactitude": null,
    "provenance": "Le Métier des armes (film, 2001)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Métier des armes (film, 2001)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q113428",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -309,6 +349,11 @@
    },
    "exactitude": null,
    "provenance": "Michael Kohlhaas (film, 2013)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Michael Kohlhaas (film, 2013)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q11648545",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -343,6 +388,11 @@
    },
    "exactitude": null,
    "provenance": "Le Miracle des loups (film, 1961)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Miracle des loups (film, 1961)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2558836",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -366,6 +416,10 @@
    "url": "https://openlibrary.org/works/OL11458282W",
    "demande": "Gargantua",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Gargantua et Pantagruel"
+   },
    "scores": {
     "note": 4
    },
@@ -387,6 +441,10 @@
    "url": "https://openlibrary.org/works/OL979088W",
    "demande": "La Cité des dames",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Christine de Pizan"
+   },
    "scores": {
     "note": 4
    },
@@ -408,6 +466,10 @@
    "url": "https://openlibrary.org/works/OL1147931W",
    "demande": "L'Heptaméron",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Cauterets"
+   },
    "scores": {
     "note": 3.5
    },
@@ -429,6 +491,10 @@
    "url": "https://openlibrary.org/works/OL36827W",
    "demande": "La Reine Margot",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Reine Margot"
+   },
    "scores": {
     "note": 3
    },
@@ -450,6 +516,10 @@
    "url": "https://openlibrary.org/works/OL1310394W",
    "demande": "Les Rois maudits",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Rois maudits"
+   },
    "scores": {
     "note": 3
    },
@@ -471,6 +541,10 @@
    "url": "https://openlibrary.org/works/OL2089326W",
    "demande": "Chroniques",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Chroniques (Froissart)"
+   },
    "scores": {
     "note": null
    },
@@ -492,6 +566,10 @@
    "url": "https://openlibrary.org/works/OL1086527W",
    "demande": "Les Essais",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Essais (Montaigne)"
+   },
    "scores": {
     "note": null
    },
@@ -513,6 +591,10 @@
    "url": "https://openlibrary.org/works/OL540715W",
    "demande": "Jeanne d'Arc",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Régine Pernoud"
+   },
    "scores": {
     "note": null
    },
@@ -534,6 +616,10 @@
    "url": "https://openlibrary.org/works/OL2083602W",
    "demande": "La Guerre de Cent Ans",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Guerre de Cent Ans"
+   },
    "scores": {
     "note": null
    },
@@ -555,6 +641,10 @@
    "url": "https://openlibrary.org/works/OL7591774W",
    "demande": "Le Testament",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Villon"
+   },
    "scores": {
     "note": null
    },

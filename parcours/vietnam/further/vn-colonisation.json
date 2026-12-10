@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Indochine (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Indochine (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1130644",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "L'Amant (film, 1992)",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Amant (film, 1992)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q602927",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "La Belle de Saïgon",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Belle de Saïgon"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1262188",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -127,6 +142,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Gardien de buffles",
+   "wiki": {
+    "lang": "fr",
+    "title": "Gardien de buffles"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q7720507",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -157,6 +177,11 @@
    },
    "exactitude": null,
    "provenance": "Un barrage contre le Pacifique (film, 2008)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un barrage contre le Pacifique (film, 2008)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1774388",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -186,6 +211,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "La Dame des tropiques",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Dame des tropiques"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q931735",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -205,6 +235,10 @@
    "url": "https://openlibrary.org/works/OL159382W",
    "demande": "L'Amant",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Marguerite Duras"
+   },
    "scores": {
     "note": 4
    },
@@ -226,6 +260,10 @@
    "url": "https://openlibrary.org/works/OL159513W",
    "demande": "Un barrage contre le Pacifique",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un barrage contre le Pacifique"
+   },
    "scores": {
     "note": null
    },
@@ -247,6 +285,10 @@
    "url": "https://openlibrary.org/works/OL159388W",
    "demande": "L'Amant de la Chine du Nord",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Marguerite Duras"
+   },
    "scores": {
     "note": null
    },
@@ -268,6 +310,10 @@
    "url": "https://openlibrary.org/works/OL10001049W",
    "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Vietnam"
+   },
    "scores": {
     "note": null
    },
@@ -289,6 +335,10 @@
    "url": "https://openlibrary.org/works/OL3083530W",
    "demande": "Indochine, la colonisation ambiguë",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Indochine française"
+   },
    "scores": {
     "note": null
    },
@@ -310,6 +360,10 @@
    "url": "https://openlibrary.org/works/OL38825535W",
    "demande": "La nuit indochinoise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jean Hougron"
+   },
    "scores": {
     "note": null
    },
@@ -331,6 +385,10 @@
    "url": "https://openlibrary.org/works/OL6651379W",
    "demande": "Le Viêt Nam au XXe siècle",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Vietnam"
+   },
    "scores": {
     "note": null
    },
@@ -352,6 +410,10 @@
    "url": "https://openlibrary.org/works/OL4428620W",
    "demande": "Les peuples de la péninsule indochinoise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
