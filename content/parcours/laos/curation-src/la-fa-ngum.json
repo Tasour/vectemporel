@@ -16,7 +16,9 @@
         "Samsenthaï est son fils et successeur.",
         "Souvanna Khamphong est son grand-père, gouverneur de Xieng Dong.",
         "Borommaracha I est le roi d'Ayutthaya qui lui paya tribut."
-      ]
+      ],
+      "f": "Fa Ngum",
+      "frole": "fondateur du Lan Xang"
     },
     {
       "q": "À quelle cour Fa Ngum est-il exilé enfant avec son père ?",
@@ -55,39 +57,43 @@
       ]
     },
     {
-      "q": "Qui oblige Fa Ngum à quitter le trône en 1373 ?",
+      "q": "De quel gouverneur de Xieng Dong Xieng Thong Fa Ngum est-il le petit-fils ?",
       "o": [
-        "Ses ministres",
-        "Son fils Samsenthaï",
-        "Le roi d'Ayutthaya",
-        "Le souverain khmer"
+        "Souvanna Khamphong",
+        "Borommaracha I",
+        "Samsenthaï",
+        "Surinyavongsa"
       ],
       "a": 0,
-      "e": "Les succès conduisirent Fa-Num à de tels excès que ses ministres furent obligés de le détrôner en 1373.",
+      "e": "Fa Ngum était un petit-fils de Souvanna Khamphong, gouverneur de Xieng Dong Xieng Thong, ancien nom de Luang Prabang",
       "kind": "person",
+      "f": "Souvanna Khamphong",
+      "frole": "grand-père de Fa Ngum, gouverneur de Luang Prabang",
       "w": [
-        "Ses ministres le détrônent après ses excès.",
-        "Samsenthaï lui succède, sans le détrôner.",
-        "Le roi d'Ayutthaya avait payé tribut et donné sa fille.",
-        "Le souverain khmer l'avait armé et soutenu."
+        "Souvanna Khamphong gouverne Xieng Dong Xieng Thong, futur Luang Prabang.",
+        "Borommaracha I est le roi d'Ayutthaya qui paie tribut.",
+        "Samsenthaï est le fils qui succède à Fa Ngum.",
+        "Surinyavongsa règne au XVIIe siècle."
       ]
     },
     {
-      "q": "Où Fa Ngum meurt-il en exil ?",
+      "q": "Quel roi d'Ayutthaya se soumet en payant un tribut à Fa Ngum ?",
       "o": [
-        "À Muong-Nan",
-        "À Muang Sua",
-        "À Luang Prabang",
-        "À Angkor"
+        "Borommaracha I",
+        "Samsenthaï",
+        "Surinyavongsa",
+        "Setthathirath"
       ],
       "a": 0,
-      "e": "Il mourut exilé à Muong-Nan en 1374.",
-      "kind": "place",
+      "e": "Le roi d'Ayutthaya Borommaracha I se soumit en payant un tribut en en donnant à Fa Ngum sa fille comme épouse.",
+      "kind": "person",
+      "f": "Borommaracha I",
+      "frole": "roi d'Ayutthaya vaincu par Fa Ngum",
       "w": [
-        "Muong-Nan, où il meurt en 1374.",
-        "Muang Sua est sa ville natale.",
-        "Luang Prabang est sa capitale.",
-        "Angkor est la cour de son enfance."
+        "Borommaracha I paie tribut et donne sa fille à Fa Ngum.",
+        "Samsenthaï succède à Fa Ngum en 1373.",
+        "Surinyavongsa règne sur le Lan Xang unifié.",
+        "Setthathirath règne au XVIe siècle."
       ]
     }
   ]

@@ -37,21 +37,23 @@
       }
     },
     {
-      "question": "Quelle superficie couvre la plaine des Jarres ?",
+      "question": "Quel archéologue prolonge les travaux de Madeleine Colani ?",
       "options": [
-        "Environ 1000 km 2",
-        "Environ 500 km 2",
-        "Environ 5000 km 2",
-        "Environ 250 km 2"
+        "Marcello Zago",
+        "Henri Parmentier",
+        "Louis Delaporte",
+        "Jean Boulbet"
       ],
       "answer": 0,
-      "evidence": "Elle s'étend sur une superficie d'environ 1000 km 2.",
-      "kind": "number",
+      "evidence": "Les travaux de Madeleine Colani restent une base pour les archéologues qui cherchent à percer le mystère de la Plaine des Jarres, parmi lesquels Marcello Zago.",
+      "kind": "person",
+      "f": "Marcello Zago",
+      "frole": "archéologue qui prolonge les travaux de Colani",
       "why": {
-        "Environ 1000 km 2": "Environ 1000 km 2 selon l'article.",
-        "Environ 500 km 2": "500 km 2 est deux fois moins que la superficie indiquée.",
-        "Environ 5000 km 2": "5000 km 2 est cinq fois plus.",
-        "Environ 250 km 2": "250 km 2 correspond au nombre de jarres d'un site, pas à la surface."
+        "Marcello Zago": "Zago reprend les travaux de Colani sur les jarres.",
+        "Henri Parmentier": "Henri Parmentier travaille sur l'art cham et khmer.",
+        "Louis Delaporte": "Louis Delaporte explore l'Indochine au XIXe siècle.",
+        "Jean Boulbet": "Jean Boulbet étudie les populations du Laos."
       }
     },
     {
@@ -137,6 +139,8 @@
       "answer": 0,
       "evidence": "La première étude archéologique des sites a été réalisée vers 1930 par Madeleine Colani de l'École française d'Extrême-Orient.",
       "kind": "person",
+      "f": "Madeleine Colani",
+      "frole": "première archéologue des sites, vers 1930",
       "why": {
         "Madeleine Colani": "Madeleine Colani, de l'École française d'Extrême-Orient.",
         "Marcello Zago": "Marcello Zago propose une hypothèse funéraire après elle.",

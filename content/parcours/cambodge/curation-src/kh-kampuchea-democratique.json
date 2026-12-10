@@ -34,7 +34,9 @@
         "Aucune épidémie n'est alléguée.",
         "L'offensive vietnamienne vient de l'est, pas de la ville.",
         "Aucun typhon n'est mentionné."
-      ]
+      ],
+      "f": "Pol Pot",
+      "frole": "dirigeant qui planifie l'évacuation de Phnom Penh"
     },
     {
       "q": "Quelle part de la population périt sous le Kampuchéa démocratique ?",
@@ -73,21 +75,23 @@
       ]
     },
     {
-      "q": "Quelle part du territoire les Khmers rouges contrôlent-ils en 1973 ?",
+      "q": "Quel dirigeant khmer rouge reçoit les Affaires étrangères comme vice-Premier ministre ?",
       "o": [
-        "les deux tiers",
-        "la moitié",
-        "un tiers",
-        "la totalité"
+        "Ieng Sary",
+        "Khieu Samphân",
+        "Nuon Chea",
+        "Ta Mok"
       ],
       "a": 0,
-      "e": "En 1973, les Khmers rouges contrôlent les deux tiers du territoire cambodgien",
-      "kind": "number",
+      "e": "Le 30 mars, les dirigeants du décident de la formation d'un véritable gouvernement, dirigé par Pol Pot, avec comme vice-premiers ministres Ieng Sary (Affaires étrangères), Vorn Vet (Économie) et Son Sen (Défense).",
+      "kind": "person",
+      "f": "Ieng Sary",
+      "frole": "vice-Premier ministre chargé des Affaires étrangères",
       "w": [
-        "Ils tiennent les deux tiers du pays dès 1973.",
-        "La moitié sous-estime leur emprise.",
-        "Un tiers correspond à la situation de 1970.",
-        "La totalité n'est atteinte qu'en avril 1975."
+        "Ieng Sary est vice-Premier ministre chargé des Affaires étrangères.",
+        "Khieu Samphân devient chef de l'État, sans ce portefeuille.",
+        "Nuon Chea a la propagande et l'éducation.",
+        "Ta Mok commande les forces armées et la zone sud-ouest."
       ]
     },
     {
@@ -178,7 +182,9 @@
         "Pol Pot agit d'abord dans l'ombre, comme chef réel.",
         "Nuon Chea est le « frère numéro deux ».",
         "Son Sen dirige l'armée, non la vitrine politique."
-      ]
+      ],
+      "f": "Khieu Samphân",
+      "frole": "vitrine politique du régime en 1975"
     }
   ]
 }

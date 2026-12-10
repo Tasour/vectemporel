@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Quelle résolution du Congrès précède l'intervention massive des États-Unis en 1965 ?",
+      "o": [
+        "La résolution du golfe du Tonkin",
+        "La résolution de Genève",
+        "Les accords de Paris",
+        "Le memorandum 115"
+      ],
+      "a": 0,
+      "e": "après la résolution du golfe du Tonkin adoptée par le Congrès en août 1964 : le corps expéditionnaire américain va culminer à plus de 500000 hommes (principalement des conscrits) en 1969.",
+      "kind": "event",
+      "w": [
+        "La résolution du golfe du Tonkin est votée en août 1964.",
+        "Les accords de Genève datent de 1954 et divisent le pays.",
+        "Les accords de Paris de 1973 organisent le retrait américain.",
+        "Le memorandum 115 autorise l'usage des défoliants."
+      ]
+    },
+    {
+      "q": "À combien d'hommes culmine le corps expéditionnaire américain en 1969 ?",
+      "o": [
+        "Plus de 500 000",
+        "Plus de 100 000",
+        "Plus de 250 000",
+        "Plus de 800 000"
+      ],
+      "a": 0,
+      "e": "le corps expéditionnaire américain va culminer à plus de 500000 hommes (principalement des conscrits) en 1969.",
+      "kind": "number",
+      "w": [
+        "Les effectifs américains culminent à plus de 500 000 hommes en 1969.",
+        "100 000 correspond à l'ordre de grandeur de 1965.",
+        "250 000 est la moitié du pic de 1969.",
+        "800 000 dépasse le maximum atteint."
+      ]
+    },
+    {
+      "q": "Quel président américain ne veut jamais paraître comme le premier à perdre une guerre ?",
+      "o": [
+        "Johnson",
+        "Kennedy",
+        "Nixon",
+        "Eisenhower"
+      ],
+      "a": 0,
+      "e": "le président Johnson n’a jamais voulu paraître comme le premier président des États-Unis à perdre une guerre.",
+      "kind": "person",
+      "f": "Johnson",
+      "frole": "président qui engage l'escalade américaine",
+      "w": [
+        "Johnson refuse toute sortie qui ressemblerait à une défaite.",
+        "Kennedy est assassiné en 1963, avant l'escalade massive.",
+        "Nixon négocie le retrait et les accords de Paris.",
+        "Eisenhower soutient le Sud sans envoyer de troupes au sol."
+      ]
+    },
+    {
+      "q": "Quel président porte à 15 000 hommes l'effectif des conseillers militaires en 1961 ?",
+      "o": [
+        "Kennedy",
+        "Johnson",
+        "Nixon",
+        "Eisenhower"
+      ],
+      "a": 0,
+      "e": "Le 20 janvier 1961, Kennedy, juste investi président des États-Unis, confirma l'interventionnisme américain en portant à 15000 hommes l'effectif des conseillers militaires.",
+      "kind": "person",
+      "f": "Kennedy",
+      "frole": "président qui accroît fortement les conseillers militaires",
+      "w": [
+        "Kennedy porte les conseillers militaires à 15 000 dès 1961.",
+        "Johnson transforme ces conseillers en forces de combat.",
+        "Nixon réduit l'engagement américain à partir de 1969.",
+        "Eisenhower reste sur un engagement limité de conseillers."
+      ]
+    },
+    {
+      "q": "Quel président engage le rapprochement avec la Chine de Mao et le retrait de 1973 ?",
+      "o": [
+        "Nixon",
+        "Johnson",
+        "Kennedy",
+        "Eisenhower"
+      ],
+      "a": 0,
+      "e": "et les États-Unis du président Nixon envisageant un rapprochement avec la Chine communiste de Mao, les accords de paix de Paris décident en 1973 du retrait militaire américain.",
+      "kind": "person",
+      "f": "Nixon",
+      "frole": "président qui négocie le retrait américain",
+      "w": [
+        "Nixon se rapproche de la Chine et signe le retrait de 1973.",
+        "Johnson quitte le pouvoir en 1969, avant les accords.",
+        "Kennedy est mort en 1963.",
+        "Eisenhower quitte la présidence en 1961."
+      ]
+    },
+    {
+      "q": "En quelle année les accords de Paris décident-ils du retrait militaire américain ?",
+      "o": [
+        "1973",
+        "1968",
+        "1975",
+        "1969"
+      ],
+      "a": 0,
+      "e": "les accords de paix de Paris décident en 1973 du retrait militaire américain.",
+      "kind": "date",
+      "w": [
+        "Les accords de Paris de 1973 prévoient le retrait américain.",
+        "1968 est l'année de l'offensive du Tết.",
+        "1975 est l'année de la chute de Saïgon.",
+        "1969 est l'année du pic des effectifs américains."
+      ]
+    },
+    {
+      "q": "Quel événement de 1968 confirme l'enlisement militaire du conflit ?",
+      "o": [
+        "L'offensive du Tết",
+        "La bataille de Diên Biên Phu",
+        "Le coup d'État contre Diệm",
+        "La résolution du golfe du Tonkin"
+      ],
+      "a": 0,
+      "e": "en 1968, l'offensive du Tết par les forces du Việt Cộng, appuyées par l’armée nord-vietnamienne, confirme l'enlisement militaire du conflit vietnamien.",
+      "kind": "event",
+      "w": [
+        "L'offensive du Tết montre que la guerre ne peut être gagnée vite.",
+        "Diên Biên Phu met fin à la guerre d'Indochine en 1954.",
+        "Le coup d'État contre Diệm a lieu en novembre 1963.",
+        "La résolution du golfe du Tonkin date d'août 1964."
+      ]
+    },
+    {
+      "q": "Par quel pays les Nord-Vietnamiens acheminent-ils leurs troupes au Sud à partir de 1959 ?",
+      "o": [
+        "Le territoire du Laos",
+        "La Thaïlande",
+        "La Chine",
+        "La Malaisie"
+      ],
+      "a": 0,
+      "e": "Les Nord-Vietnamiens utilisent le territoire du Laos, en guerre civile à partir de 1959, et celui du Cambodge pour acheminer leurs troupes au Sud Vietnam",
+      "kind": "place",
+      "w": [
+        "Le territoire du Laos sert d'axe de transit, avec sa guerre civile dès 1959.",
+        "La Thaïlande est alliée des États-Unis dans le conflit.",
+        "La Chine fournit des armes mais n'est pas l'axe de transit.",
+        "La Malaisie est très éloignée du théâtre des opérations."
+      ]
+    },
+    {
+      "q": "Quel régime Ngô Đình Diệm proclame-t-il en août 1955 ?",
+      "o": [
+        "La république du Vietnam",
+        "L'État du Vietnam",
+        "L'Union indochinoise",
+        "Le gouvernement révolutionnaire provisoire"
+      ],
+      "a": 0,
+      "e": "La république du Vietnam a été déclarée par Ngô Đình Diệm en août 1955, à la suite d'un coup d’État contre Bảo Đại déguisé en référendum.",
+      "kind": "event",
+      "w": [
+        "Diệm proclame la république du Vietnam en août 1955.",
+        "L'État du Vietnam est créé en 1949 sous Bảo Đại.",
+        "L'Union indochinoise est dissoute avec les accords de Genève.",
+        "Le gouvernement révolutionnaire provisoire est créé par le FNL en 1969."
+      ]
+    },
+    {
+      "q": "Pourquoi l'année exacte du début de la guerre est-elle discutée ?",
+      "o": [
+        "Jamais déclarée",
+        "Commencée deux fois",
+        "Archives détruites",
+        "Niée par les États-Unis"
+      ],
+      "a": 0,
+      "e": "Cette guerre ne fut jamais déclarée. Aussi, l'année exacte de son commencement est sujette à débat.",
+      "kind": "concept",
+      "w": [
+        "Faute de déclaration de guerre, la date de départ est discutée.",
+        "Le conflit est continu, sans second commencement.",
+        "Les archives ne sont pas en cause dans ce débat.",
+        "Les États-Unis reconnaissent le conflit, notamment en 1998."
+      ]
+    }
+  ]
+}

@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année la dynastie Chakri est-elle fondée ?",
-      "o": ["1782", "1767", "1932", "1351"],
+      "o": [
+        "1782",
+        "1767",
+        "1932",
+        "1351"
+      ],
       "a": 0,
       "e": "Fondée en 1782, la dynastie Chakri prit la succession des rois d'Ayutthaya défaits par les Birmans.",
       "kind": "date",
@@ -15,20 +20,32 @@
     },
     {
       "q": "Qui fonde la dynastie Chakri en 1782 ?",
-      "o": ["Chao Phraya Chakri", "Taksin", "Rama III", "Mongkut"],
+      "o": [
+        "Chao Phraya Chakri",
+        "Taksin",
+        "Rama III",
+        "Mongkut"
+      ],
       "a": 0,
       "e": "Chao Phraya Chakri, alors âgé de 45 ans, accéda au pouvoir et fonda la dynastie Chakri",
       "kind": "person",
       "w": [
-        "Chao Phraya Chakri devient roi et fonde la dynastie.",
+        "Chao Phraya Chakri devient roi et fonde la dynastie Chakri.",
         "Taksin est assassiné la même année à Thonburi.",
-        "Rama III règne à partir de 1824.",
+        "Rama III règne de 1824 à 1851 et fixe les noms dynastiques.",
         "Mongkut règne à partir de 1851."
-      ]
+      ],
+      "f": "Chao Phraya Chakri",
+      "frole": "fondateur de la dynastie, futur Rama Ier"
     },
     {
       "q": "Quelle ville devient la capitale du royaume en 1782 ?",
-      "o": ["Bangkok", "Thonburi", "Ayutthaya", "Sukhothaï"],
+      "o": [
+        "Bangkok",
+        "Thonburi",
+        "Ayutthaya",
+        "Sukhothaï"
+      ],
       "a": 0,
       "e": "Bangkok devint la nouvelle capitale",
       "kind": "place",
@@ -41,7 +58,12 @@
     },
     {
       "q": "En quelle année le royaume de Siam devient-il la Thaïlande ?",
-      "o": ["1939", "1932", "1782", "2016"],
+      "o": [
+        "1939",
+        "1932",
+        "1782",
+        "2016"
+      ],
       "a": 0,
       "e": "En 1939, le royaume de Siam devient la Thaïlande à la suite d'un coup d'État militaire.",
       "kind": "date",
@@ -54,7 +76,12 @@
     },
     {
       "q": "Combien de monarques se sont succédé depuis 1782 ?",
-      "o": ["Dix", "Neuf", "Douze", "Sept"],
+      "o": [
+        "Dix",
+        "Neuf",
+        "Douze",
+        "Sept"
+      ],
       "a": 0,
       "e": "Dix monarques se sont succédé sur le trône depuis 1782.",
       "kind": "number",
@@ -67,7 +94,12 @@
     },
     {
       "q": "Qui succède à Rama IX en 2016 ?",
-      "o": ["Maha Vajiralongkorn", "Ananda Mahidol", "Prajadhipok", "Vajiravudh"],
+      "o": [
+        "Maha Vajiralongkorn",
+        "Ananda Mahidol",
+        "Prajadhipok",
+        "Vajiravudh"
+      ],
       "a": 0,
       "e": "son fils Maha Vajiralongkorn lui succède en 2016 sous le nom de Rama X",
       "kind": "person",
@@ -76,11 +108,18 @@
         "Ananda Mahidol est Rama VIII, mort en 1946.",
         "Prajadhipok est Rama VII, abdicataire en 1935.",
         "Vajiravudh est Rama VI, mort en 1925."
-      ]
+      ],
+      "f": "Maha Vajiralongkorn",
+      "frole": "successeur de Rama IX, roi Rama X"
     },
     {
       "q": "Quelle pratique Rama VII interdit-il en 1934 ?",
-      "o": ["La polygamie", "L'esclavage", "La corvée", "Le port du sabre"],
+      "o": [
+        "La polygamie",
+        "L'esclavage",
+        "La corvée",
+        "Le port du sabre"
+      ],
       "a": 0,
       "e": "En 1934, le roi interdisait la polygamie.",
       "kind": "concept",
@@ -93,7 +132,12 @@
     },
     {
       "q": "En quelle année Rama VII abdique-t-il ?",
-      "o": ["1935", "1932", "1941", "1946"],
+      "o": [
+        "1935",
+        "1932",
+        "1941",
+        "1946"
+      ],
       "a": 0,
       "e": "Le 2 mars 1935, il abdiqua sans laisser de successeur",
       "kind": "date",
@@ -105,21 +149,33 @@
       ]
     },
     {
-      "q": "À quel âge Ananda Mahidol est-il couronné ?",
-      "o": ["10 ans", "18 ans", "25 ans", "7 ans"],
+      "q": "Quel roi de la dynastie Chakri règne de 1868 à 1910 ?",
+      "o": [
+        "Chulalongkorn",
+        "Vajiravudh",
+        "Prajadhipok",
+        "Mongkut"
+      ],
       "a": 0,
-      "e": "Il fut couronné le 2 mars 1935, à 10 ans.",
-      "kind": "number",
+      "e": "Chulalongkorn, fils aîné de Rama IV, règne du 1 octobre 1868 au 23 octobre 1910.",
+      "kind": "person",
+      "f": "Chulalongkorn",
+      "frole": "roi Rama V, réformateur",
       "w": [
-        "Il est couronné enfant, à dix ans.",
-        "Dix-huit ans ne correspondent pas à son âge.",
-        "Il n'a pas vingt-cinq ans au couronnement.",
-        "Il est plus âgé que sept ans."
+        "Chulalongkorn, Rama V, règne 42 ans et abolit l’esclavage en 1895.",
+        "Vajiravudh, Rama VI, règne de 1910 à 1925.",
+        "Prajadhipok, Rama VII, règne de 1925 à 1935.",
+        "Mongkut, Rama IV, règne de 1851 à 1868."
       ]
     },
     {
       "q": "Quelle ville le général Chao Phraya Chakri conquiert-il en 1778 ?",
-      "o": ["Vientiane", "Luang Prabang", "Phnom Penh", "Chiang Mai"],
+      "o": [
+        "Vientiane",
+        "Luang Prabang",
+        "Phnom Penh",
+        "Chiang Mai"
+      ],
       "a": 0,
       "e": "il conquit Vientiane en 1778, mettant le pays sous le joug du roi Taksin",
       "kind": "place",

@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "q": "Sous quel autre nom la piste Hô Chi Minh est-elle connue ?",
+      "o": [
+        "route Trường Sơn",
+        "route de Birmanie",
+        "route Mandarine",
+        "route coloniale 13"
+      ],
+      "a": 0,
+      "e": "La piste Hô Chi Minh (connu aussi sous le nom de route Trường Sơn) est un ensemble de routes et de sentiers employés pendant la guerre d'Indochine et la guerre du Viêt Nam.",
+      "kind": "place",
+      "w": [
+        "Trường Sơn désigne la cordillère traversée par le réseau.",
+        "La route de Birmanie relie l'Inde à la Chine pendant la Seconde Guerre mondiale.",
+        "La route Mandarine longe la côte vietnamienne.",
+        "La route coloniale 13 relie Saïgon au plateau central."
+      ]
+    },
+    {
+      "q": "Par quels pays la piste passe-t-elle pour relier le Nord et le Sud du Viêt Nam ?",
+      "o": [
+        "Le Laos et le Cambodge",
+        "La Thaïlande et la Birmanie",
+        "La Chine et le Laos",
+        "La Thaïlande et le Cambodge"
+      ],
+      "a": 0,
+      "e": "Reliant la république démocratique du Viêt Nam et la zone sud du Viêt Nam, en passant par le Laos et le Cambodge, la piste Ho Chi Minh fut utilisée par l’Armée populaire vietnamienne et les combattants du Front national de libération du Sud Viêt Nam (FNL, ou Viêt Cong) pour le ravitaillement en nourriture et en matériel des miliciens du Sud.",
+      "kind": "place",
+      "w": [
+        "Le réseau traverse le Laos et le Cambodge avant de revenir au Sud.",
+        "La Thaïlande et la Birmanie restent hors du tracé.",
+        "La Chine n'est pas traversée par la piste.",
+        "La Thaïlande n'est pas concernée, le Cambodge oui."
+      ]
+    },
+    {
+      "q": "Quelle est la longueur totale du réseau de la piste ?",
+      "o": [
+        "Environ 2000 km",
+        "Environ 500 km",
+        "Environ 10000 km",
+        "Environ 1000 km"
+      ],
+      "a": 0,
+      "e": "la piste Hô Chi Minh a été un réseau élaboré de voies de différentes tailles, à travers la montagne et la jungle, d’une longueur totale d’environ 2000 km le long de la chaîne montagneuse de « Truong Son », passant au Laos, dans les zones contrôlées par le Pathet Lao et au Cambodge",
+      "kind": "number",
+      "w": [
+        "Environ 2000 km de voies à travers la montagne.",
+        "500 km correspondent à la seule partie nord.",
+        "10000 km dépassent largement le réseau décrit.",
+        "1000 km est la longueur du Laos du nord au sud."
+      ]
+    },
+    {
+      "q": "En quelle année le prototype de la piste ravitaille-t-il la bataille de Điện Biên Phủ ?",
+      "o": [
+        "1954",
+        "1945",
+        "1968",
+        "1975"
+      ],
+      "a": 0,
+      "e": "Le prototype de la piste Hô Chi Minh a été le réseau de voies de transport pour ravitailler la bataille de Điện Biên Phủ en 1954.",
+      "kind": "date",
+      "w": [
+        "1954 : le réseau naît pour ravitailler Điện Biên Phủ.",
+        "1945 : la guerre d'Indochine commence.",
+        "1968 : l'offensive du Tết marque l'apogée des convois.",
+        "1975 : la guerre se termine."
+      ]
+    },
+    {
+      "q": "Combien de militaires permanents construisent et entretiennent la piste ?",
+      "o": [
+        "Environ 300000",
+        "Environ 3 millions",
+        "Environ un million",
+        "Environ 150000"
+      ],
+      "a": 0,
+      "e": "Cette voie a été construite et maintenue par environ 300000 militaires permanents dont une quantité de jeunes femmes volontaires et environ le même nombre de travailleurs locaux à temps partiel, des fermiers, paysans et montagnards.",
+      "kind": "number",
+      "w": [
+        "300000 militaires permanents, plus des travailleurs locaux.",
+        "Trois millions dépassent très largement les effectifs cités.",
+        "Un million dépasse le chiffre de l'article.",
+        "150000 ne compte que la moitié des effectifs."
+      ]
+    },
+    {
+      "q": "Quel moyen de transport est devenu le symbole de la piste ?",
+      "o": [
+        "Bicyclettes françaises renforcées",
+        "Camions soviétiques",
+        "Pirogues du Mékong",
+        "Éléphants de bât"
+      ],
+      "a": 0,
+      "e": "Durant les premières années, le transport s’est fait par portage ou sur des bicyclettes françaises renforcées pour une charge de 250 kg et poussées par les Cong Dan (travailleurs civils), celles qui ravitaillaient les combattants de Dien Bien Phu en 1954.",
+      "kind": "concept",
+      "w": [
+        "Les bicyclettes renforcées portent jusqu'à 250 kg.",
+        "Les camions soviétiques arrivent plus tard, sans devenir le symbole.",
+        "Le Mékong n'est pas l'axe du ravitaillement.",
+        "Les éléphants ne sont pas mentionnés dans l'article."
+      ]
+    },
+    {
+      "q": "Où se situent les tunnels de Củ Chi, point d'arrivée le plus connu ?",
+      "o": [
+        "À 40 km au nord-ouest de Hô Chi Minh-Ville",
+        "À 40 km au sud de Hanoï",
+        "Aux portes de Đà Nẵng",
+        "Dans le delta du Mékong"
+      ],
+      "a": 0,
+      "e": "Ces tunnels utilisés par les combattants du FNL en tant que caches durant les combats, de voies de communication, d'approvisionnement, d'hôpitaux, de réserves de nourriture, d'armurerie et de véritables quartiers se situaient à 40 km au nord-ouest de Hô Chi Minh-Ville (ex Saïgon).",
+      "kind": "place",
+      "w": [
+        "Les tunnels sont à 40 km au nord-ouest de Hô Chi Minh-Ville.",
+        "Hanoï est le point de départ nord du réseau.",
+        "Đà Nẵng marque le col de Hải Vân.",
+        "Le delta du Mékong est la destination finale, pas les tunnels."
+      ]
+    },
+    {
+      "q": "Quel dirigeant du Nord Viêt Nam laisse son nom au réseau de ravitaillement ?",
+      "o": [
+        "Hô Chi Minh",
+        "Ngô Đình Diệm",
+        "Võ Nguyên Giáp",
+        "Lê Duẩn"
+      ],
+      "a": 0,
+      "e": "La piste Hô Chi Minh (connu aussi sous le nom de route Trường Sơn) est un ensemble de routes et de sentiers employés pendant la guerre d'Indochine et la guerre du Viêt Nam.",
+      "kind": "person",
+      "f": "Hô Chi Minh",
+      "frole": "dirigeant nord-vietnamien dont la piste porte le nom",
+      "w": [
+        "Hô Chi Minh dirige la république démocratique du Viêt Nam.",
+        "Ngô Đình Diệm préside la république du Viêt Nam au Sud.",
+        "Võ Nguyên Giáp commande l'Armée populaire vietnamienne.",
+        "Lê Duẩn dirige le Parti des travailleurs après Hô Chi Minh."
+      ]
+    },
+    {
+      "q": "Quel est l'objectif américain face au flux de la piste ?",
+      "o": [
+        "Diminuer ou mieux d'arrêter",
+        "Détourner vers la Thaïlande",
+        "Racheter aux Soviétiques",
+        "Laisser intact pour négocier"
+      ],
+      "a": 0,
+      "e": "La priorité américano-vietnamienne a été de diminuer ou mieux d’arrêter ce flux vital qui alimentait les combats dans le Sud.",
+      "kind": "concept",
+      "w": [
+        "Washington veut couper le ravitaillement des combattants du Sud.",
+        "Aucun projet de détournement par la Thaïlande n'est mentionné.",
+        "Les Soviétiques sont les fournisseurs, pas des vendeurs du flux.",
+        "Le flux est précisément ce que les bombardements visent."
+      ]
+    },
+    {
+      "q": "Quelle charge les bicyclettes renforcées peuvent-elles porter ?",
+      "o": [
+        "250 kg",
+        "100 kg",
+        "500 kg",
+        "25 kg"
+      ],
+      "a": 0,
+      "e": "Durant les premières années, le transport s’est fait par portage ou sur des bicyclettes françaises renforcées pour une charge de 250 kg et poussées par les Cong Dan (travailleurs civils), celles qui ravitaillaient les combattants de Dien Bien Phu en 1954.",
+      "kind": "number",
+      "w": [
+        "250 kg par bicyclette, poussée à la main.",
+        "100 kg sous-estime la charge réelle.",
+        "500 kg doublerait la capacité décrite.",
+        "25 kg correspond à un simple portage."
+      ]
+    }
+  ]
+}

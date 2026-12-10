@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année le royaume d'Ayutthaya est-il fondé ?",
-      "o": ["1351", "1431", "1569", "1680"],
+      "o": [
+        "1351",
+        "1431",
+        "1569",
+        "1680"
+      ],
       "a": 0,
       "e": "Il fut fondé en 1351 et disparut en 1767.",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quel roi fait d'Ayutthaya la capitale de son royaume en 1351 ?",
-      "o": ["Ramathibodi Ier", "Naresuan", "Narai", "Taksin"],
+      "o": [
+        "Ramathibodi Ier",
+        "Naresuan",
+        "Narai",
+        "Taksin"
+      ],
       "a": 0,
       "e": "Le roi Ramathibodi Ier (Uthong) fait de la ville d’Ayutthaya (อยุธยา) la capitale de son royaume en 1351",
       "kind": "person",
@@ -24,11 +34,18 @@
         "Naresuan règne de 1590 à 1605 et étend le royaume.",
         "Narai règne de 1656 à 1688 et reçoit Louis XIV.",
         "Taksin libère le pays après 1767 et règne depuis Thonburi."
-      ]
+      ],
+      "f": "Ramathibodi Ier",
+      "frole": "fondateur d'Ayutthaya en 1351"
     },
     {
       "q": "En quelle année les Birmans détruisent-ils Ayutthaya ?",
-      "o": ["1767", "1351", "1569", "1782"],
+      "o": [
+        "1767",
+        "1351",
+        "1569",
+        "1782"
+      ],
       "a": 0,
       "e": "la détruisirent en 1767, mettant fin au royaume d'Ayutthaya.",
       "kind": "date",
@@ -41,7 +58,12 @@
     },
     {
       "q": "Quel roi birman abat le royaume d'Ayutthaya en 1767 ?",
-      "o": ["Hsinbyushin", "Bayinnaung", "Alaungpaya", "Thalun"],
+      "o": [
+        "Hsinbyushin",
+        "Bayinnaung",
+        "Alaungpaya",
+        "Thalun"
+      ],
       "a": 0,
       "e": "Il ne fut abattu que deux siècles plus tard par le roi birman Hsinbyushin (1767).",
       "kind": "person",
@@ -50,11 +72,17 @@
         "Bayinnaung prend Ayutthaya en 1569, sans la détruire.",
         "Alaungpaya fonde la dynastie Konbaung en 1752.",
         "Thalun règne en Birmanie au XVIIe siècle."
-      ]
+      ],
+      "f": "Hsinbyushin"
     },
     {
       "q": "Quel roi birman prend Ayutthaya en 1569 ?",
-      "o": ["Bayinnaung", "Hsinbyushin", "Alaungpaya", "Naresuan"],
+      "o": [
+        "Bayinnaung",
+        "Hsinbyushin",
+        "Alaungpaya",
+        "Naresuan"
+      ],
       "a": 0,
       "e": "Le roi birman Bayinnaung prit la ville en 1569",
       "kind": "person",
@@ -63,11 +91,18 @@
         "Hsinbyushin détruit la ville en 1767.",
         "Alaungpaya est le fondateur de la dynastie Konbaung.",
         "Naresuan est un roi siamois, qui libère le pays en 1584."
-      ]
+      ],
+      "f": "Bayinnaung",
+      "frole": "roi birman qui prend la ville en 1569"
     },
     {
       "q": "Quel général libère le pays après la chute d'Ayutthaya ?",
-      "o": ["Taksin", "Rama Ier", "Naresuan", "Narai"],
+      "o": [
+        "Taksin",
+        "Rama Ier",
+        "Naresuan",
+        "Narai"
+      ],
       "a": 0,
       "e": "Un des généraux d'Ayutthaya, Taksin, libéra rapidement le pays (1767-1782).",
       "kind": "person",
@@ -76,11 +111,18 @@
         "Rama Ier fonde la dynastie Chakri après lui.",
         "Naresuan règne de 1590 à 1605.",
         "Narai règne de 1656 à 1688."
-      ]
+      ],
+      "f": "Taksin",
+      "frole": "général qui libère le pays en 1767"
     },
     {
       "q": "Où Taksin installe-t-il sa capitale ?",
-      "o": ["à Thonburi", "à Bangkok", "à Ayutthaya", "à Lopburi"],
+      "o": [
+        "à Thonburi",
+        "à Bangkok",
+        "à Ayutthaya",
+        "à Lopburi"
+      ],
       "a": 0,
       "e": "celui-ci installe sa capitale plus au sud, à Thonburi",
       "kind": "place",
@@ -93,7 +135,12 @@
     },
     {
       "q": "Quelle cité Ramathibodi parvient-il à prendre à la fin de son règne ?",
-      "o": ["Angkor", "Malacca", "Sukhothaï", "Lavo"],
+      "o": [
+        "Angkor",
+        "Malacca",
+        "Sukhothaï",
+        "Lavo"
+      ],
       "a": 0,
       "e": "Dans les dernières années de son règne, Ramathibodi parvient à s'emparer d'Angkor.",
       "kind": "place",
@@ -106,7 +153,12 @@
     },
     {
       "q": "Quelle religion devient officielle à Ayutthaya en 1360 ?",
-      "o": ["le bouddhisme theravāda", "le bouddhisme mahāyāna", "l'hindouisme", "l'islam"],
+      "o": [
+        "le bouddhisme theravāda",
+        "le bouddhisme mahāyāna",
+        "l'hindouisme",
+        "l'islam"
+      ],
       "a": 0,
       "e": "En 1360, il déclare le Bouddhisme theravāda religion officielle d'Ayutthaya",
       "kind": "concept",
@@ -119,7 +171,12 @@
     },
     {
       "q": "En quelle année Louis XIV décide-t-il d'envoyer une ambassade au Siam ?",
-      "o": ["1685", "1664", "1680", "1767"],
+      "o": [
+        "1685",
+        "1664",
+        "1680",
+        "1767"
+      ],
       "a": 0,
       "e": "le roi Louis XIV décida en 1685 d’envoyer une ambassade au Siam",
       "kind": "date",

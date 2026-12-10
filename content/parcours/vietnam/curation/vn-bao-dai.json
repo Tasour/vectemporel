@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année Bảo Đại abdique-t-il malgré lui ?",
+      "options": [
+        "1945",
+        "1949",
+        "1954",
+        "1955"
+      ],
+      "answer": 0,
+      "evidence": "Partisan de l'indépendance, il abdique malgré lui le 25 août 1945, remettant les symboles de sa souveraineté, le sceau et l'épée d'or, à une délégation Việt Minh",
+      "kind": "date",
+      "why": {
+        "1945": "L'abdication a lieu le 25 août 1945, pendant la révolution d'août.",
+        "1949": "1949 est l'année où les Français le ramènent au pouvoir comme chef de l'État.",
+        "1954": "1954 est l'année des accords de Genève et de l'arrivée de Diêm au gouvernement.",
+        "1955": "1955 est l'année du référendum qui le destitue et proclame la République."
+      }
+    },
+    {
+      "question": "Dans quelle circonscription Bảo Đại est-il élu député Việt Minh en janvier 1946 ?",
+      "options": [
+        "Thanh Hóa",
+        "Hanoï",
+        "Đà Lạt",
+        "Cannes"
+      ],
+      "answer": 0,
+      "evidence": "En janvier 1946, il est élu député Việt Minh de la circonscription de Thanh Hóa.",
+      "kind": "place",
+      "why": {
+        "Thanh Hóa": "L'ancien empereur est élu député de Thanh Hóa en janvier 1946.",
+        "Hanoï": "Hanoï est la ville où il est installé comme « conseiller suprême ».",
+        "Đà Lạt": "Đà Lạt est la ville où il proclame l'État du Viêt Nam en 1949.",
+        "Cannes": "Cannes est sa ville d'exil en France, pas une circonscription électorale."
+      }
+    },
+    {
+      "question": "Quand Bảo Đại est-il destitué et la République proclamée ?",
+      "options": [
+        "Le 23 octobre 1955",
+        "Le 6 juin 1954",
+        "Le 8 mars 1949",
+        "Le 25 août 1945"
+      ],
+      "answer": 0,
+      "evidence": "Bảo Đại est destitué le 23 octobre 1955 : la République est proclamée",
+      "kind": "event",
+      "why": {
+        "Le 23 octobre 1955": "La destitution intervient le 23 octobre 1955, après le référendum truqué.",
+        "Le 6 juin 1954": "Le 6 juin 1954, Ngô Đình Diệm devient Premier ministre, Bảo Đại reste chef de l'État.",
+        "Le 8 mars 1949": "Le 8 mars 1949 sont signés les accords Auriol-Bảo Đại, qui le maintiennent au pouvoir.",
+        "Le 25 août 1945": "Le 25 août 1945 est la date de son abdication, pas de sa destitution."
+      }
+    },
+    {
+      "question": "Quel Premier ministre organise le référendum qui renverse Bảo Đại ?",
+      "options": [
+        "Ngô Đình Diệm",
+        "Trần Trọng Kim",
+        "Nguyễn Văn Xuân",
+        "Tôn Thất Hân"
+      ],
+      "answer": 0,
+      "evidence": "Bảo Đại est destitué le 23 octobre 1955 : la République est proclamée à la suite d'un référendum truqué organisé par Ngô Đình Diệm, qui triomphe avec 98 % des voix.",
+      "kind": "person",
+      "f": "Ngô Đình Diệm",
+      "frole": "Premier ministre qui renverse Bảo Đại en 1955",
+      "why": {
+        "Ngô Đình Diệm": "Ngô Đình Diệm organise le référendum truqué de 1955 et obtient 98 % des voix.",
+        "Trần Trọng Kim": "Trần Trọng Kim est nommé Premier ministre en 1945, sous l'empire du Việt Nam.",
+        "Nguyễn Văn Xuân": "Nguyễn Văn Xuân préside le gouvernement central provisoire du Viêt Nam en 1948.",
+        "Tôn Thất Hân": "Tôn Thất Hân est le régent qui gouverne pendant la minorité de Bảo Đại."
+      }
+    },
+    {
+      "question": "Quel score Ngô Đình Diệm obtient-il au référendum truqué de 1955 ?",
+      "options": [
+        "98 %",
+        "72 %",
+        "85 %",
+        "99 %"
+      ],
+      "answer": 0,
+      "evidence": "la République est proclamée à la suite d'un référendum truqué organisé par Ngô Đình Diệm, qui triomphe avec 98 % des voix",
+      "kind": "number",
+      "why": {
+        "98 %": "Le référendum truqué donne 98 % des voix à Ngô Đình Diệm.",
+        "72 %": "72 % ne correspond à aucun score cité par l'article.",
+        "85 %": "85 % ne correspond à aucun score cité par l'article.",
+        "99 %": "99 % ne correspond à aucun score cité par l'article."
+      }
+    },
+    {
+      "question": "Que proclame Bảo Đại à Đà Lạt en 1949 ?",
+      "options": [
+        "L'État du Viêt Nam",
+        "La République démocratique du Viêt Nam",
+        "L'Empire d'Annam",
+        "L'Union indochinoise"
+      ],
+      "answer": 0,
+      "evidence": "En 1949, Bảo Đại atterrit à Đà Lạt pour proclamer l'État du Viêt Nam, un gouvernement anticommuniste.",
+      "kind": "concept",
+      "why": {
+        "L'État du Viêt Nam": "En 1949, Bảo Đại proclame l'État du Viêt Nam, un gouvernement anticommuniste.",
+        "La République démocratique du Viêt Nam": "La République démocratique du Viêt Nam est proclamée par Hô Chi Minh en 1945.",
+        "L'Empire d'Annam": "L'Empire d'Annam est l'ancien nom de l'ensemble soumis aux Nguyễn.",
+        "L'Union indochinoise": "L'Union indochinoise est créée par la France en 1887."
+      }
+    },
+    {
+      "question": "Qui Bảo Đại nomme-t-il Premier ministre en mars 1945 ?",
+      "options": [
+        "Trần Trọng Kim",
+        "Ngô Đình Diệm",
+        "Nguyễn Văn Xuân",
+        "Tôn Thất Hân"
+      ],
+      "answer": 0,
+      "evidence": "Trần Trọng Kim est nommé Premier ministre mais le gouvernement vietnamien, dépourvu de réels moyens, se trouve impuissant face à l'effroyable famine qui ravage le Nord du pays",
+      "kind": "person",
+      "f": "Trần Trọng Kim",
+      "frole": "Premier ministre nommé par Bảo Đại en 1945",
+      "why": {
+        "Trần Trọng Kim": "Trần Trọng Kim forme en 1945 un gouvernement impuissant devant la famine du Nord.",
+        "Ngô Đình Diệm": "Ngô Đình Diệm est nommé ministre sous Bảo Đại en 1933, puis Premier ministre en 1954.",
+        "Nguyễn Văn Xuân": "Nguyễn Văn Xuân dirige le gouvernement central provisoire à partir de 1948.",
+        "Tôn Thất Hân": "Tôn Thất Hân est régent de 1926 à 1932, pas Premier ministre en 1945."
+      }
+    },
+    {
+      "question": "Quel dirigeant Việt Minh fait de Bảo Đại un simple « conseiller suprême » à Hanoï ?",
+      "options": [
+        "Hô Chi Minh",
+        "Ngô Đình Diệm",
+        "Trần Trọng Kim",
+        "Nguyễn Văn Xuân"
+      ],
+      "answer": 0,
+      "evidence": "Dans un premier temps, le gouvernement dirigé par Hô Chi Minh lui demande de s'installer à Hanoï comme « conseiller suprême », sous le simple nom de « citoyen Vĩnh Thụy »",
+      "kind": "person",
+      "f": "Hô Chi Minh",
+      "frole": "chef du gouvernement Việt Minh en 1945",
+      "why": {
+        "Hô Chi Minh": "Hô Chi Minh dirige le gouvernement qui le réduit au rang de conseiller suprême.",
+        "Ngô Đình Diệm": "Ngô Đình Diệm est alors ministre, écarté sous la pression française.",
+        "Trần Trọng Kim": "Trần Trọng Kim a été Premier ministre quelques mois plus tôt, en 1945.",
+        "Nguyễn Văn Xuân": "Nguyễn Văn Xuân préside le gouvernement central provisoire à partir de 1948."
+      }
+    },
+    {
+      "question": "Quel rang Bảo Đại occupe-t-il dans la lignée des monarques Nguyễn ?",
+      "options": [
+        "Treizième",
+        "Onzième",
+        "Douzième",
+        "Quatorzième"
+      ],
+      "answer": 0,
+      "evidence": "Treizième et dernier monarque de la dynastie des Nguyễn, il est aussi le dernier empereur du Viêt Nam",
+      "kind": "number",
+      "why": {
+        "Treizième": "Il est le treizième monarque Nguyễn et le dernier empereur du Viêt Nam.",
+        "Onzième": "Onzième ne correspond pas au rang de Bảo Đại dans la dynastie.",
+        "Douzième": "Douzième ne correspond pas au rang de Bảo Đại dans la dynastie.",
+        "Quatorzième": "Quatorzième ne correspond pas au rang de Bảo Đại dans la dynastie."
+      }
+    },
+    {
+      "question": "Quelle pratique traditionnelle Bảo Đại supprime-t-il en 1932 ?",
+      "options": [
+        "Les prosternations front contre sol",
+        "Le gynécée impérial",
+        "Le poste de ministre de la Guerre",
+        "Le système du mandarinat"
+      ],
+      "answer": 0,
+      "evidence": "il supprime les prosternations front contre sol (lays) traditionnelles, qui sont remplacées par une triple inclination devant la personne de Bao Dai",
+      "kind": "concept",
+      "why": {
+        "Les prosternations front contre sol": "Il remplace les prosternations par une triple inclination devant l'empereur.",
+        "Le gynécée impérial": "Le gynécée est supprimé plus tard, avec les eunuques qui le surveillaient.",
+        "Le poste de ministre de la Guerre": "Le poste de ministre de la Guerre est supprimé par une ordonnance de 1933.",
+        "Le système du mandarinat": "Le mandarinat n'est pas supprimé : il est allégé par des réformes."
+      }
+    }
+  ]
+}

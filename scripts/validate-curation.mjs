@@ -158,7 +158,7 @@ function validateQuestion(question, articleNorm, excluded, index) {
   return problems;
 }
 
-function validateBlock(id, curation, articleTxt) {
+function validateBlock(id, curation, articleTxt, figureException = '') {
   const problems = [];
   if (!curation || typeof curation !== 'object') return { ok: false, problems: ['JSON invalide'], questions: [] };
   const questions = Array.isArray(curation.questions) ? curation.questions : [];
@@ -180,7 +180,7 @@ function validateBlock(id, curation, articleTxt) {
   // envahit vite un quizz. Trois questions temporelles au maximum par bloc ; le
   // reste porte sur les acteurs, les lieux, les causes et les notions.
   const figures = questions.filter((question) => question?.f).length;
-  if (figures < MIN_FIGURES) {
+  if (figures < MIN_FIGURES && !figureException) {
     problems.push(`aucune figure emblématique (minimum ${String(MIN_FIGURES)})`);
   } else if (figures > MAX_FIGURES) {
     problems.push(`${String(figures)} figures (maximum ${String(MAX_FIGURES)})`);
@@ -245,7 +245,7 @@ for (const block of todo) {
     continue;
   }
   const articleTxt = await readFile(txtPath, 'utf8');
-  const result = validateBlock(block.id, curation, articleTxt);
+  const result = validateBlock(block.id, curation, articleTxt, String(block.figureException ?? ''));
   if (!result.ok) {
     rows.push({ id: block.id, status: 'échec', problems: result.problems });
     continue;

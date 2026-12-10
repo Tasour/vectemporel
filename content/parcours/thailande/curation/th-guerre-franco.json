@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "Quel Premier ministre thaïlandais déclenche la guerre franco-thaïlandaise en 1940 ?",
+      "options": [
+        "Plaek Phibunsongkhram",
+        "Jean Decoux",
+        "Terraux",
+        "Régis Bérenger"
+      ],
+      "answer": 0,
+      "evidence": "Après la défaite de la France en 1940, le Major-Général Plaek Phibunsongkhram, Premier ministre de Thaïlande, décide que la situation donne aux Thaïlandais une chance encore meilleure de regagner les territoires perdus",
+      "kind": "person",
+      "f": "Plaek Phibunsongkhram",
+      "frole": "chef du gouvernement thaïlandais",
+      "why": {
+        "Plaek Phibunsongkhram": "Phibun veut effacer les pertes territoriales du règne de Chulalongkorn.",
+        "Jean Decoux": "Decoux défend l'Indochine française face à cette offensive.",
+        "Terraux": "Terraux commande la marine française en Indochine.",
+        "Régis Bérenger": "Bérenger mène l'attaque navale de Koh Chang."
+      }
+    },
+    {
+      "question": "Quel amiral est gouverneur général de l'Indochine française en 1940 ?",
+      "options": [
+        "Jean Decoux",
+        "Terraux",
+        "Régis Bérenger",
+        "Plaek Phibunsongkhram"
+      ],
+      "answer": 0,
+      "evidence": "L’amiral Jean Decoux, gouverneur général d’Indochine, reconnaît d’ailleurs que les aviateurs thaïlandais pilotent comme des hommes ayant plusieurs campagnes à leur actif.",
+      "kind": "person",
+      "f": "Jean Decoux",
+      "frole": "gouverneur général de l'Indochine",
+      "why": {
+        "Jean Decoux": "Decoux gouverne l'Indochine et autorise l'opération navale.",
+        "Terraux": "Terraux est le commandant de la marine en Indochine.",
+        "Régis Bérenger": "Bérenger commande le croiseur Lamotte-Picquet.",
+        "Plaek Phibunsongkhram": "Phibun dirige la Thaïlande et attaque l'Indochine."
+      }
+    },
+    {
+      "question": "Quel capitaine de vaisseau commande le groupe occasionnel français à Koh Chang ?",
+      "options": [
+        "Régis Bérenger",
+        "Jean Decoux",
+        "Terraux",
+        "Plaek Phibunsongkhram"
+      ],
+      "answer": 0,
+      "evidence": "placé sous le commandement du capitaine de vaisseau Régis Bérenger, commandant le croiseur, attaque les navires thaïlandais à Koh Chang.",
+      "kind": "person",
+      "f": "Régis Bérenger",
+      "frole": "commandant du groupe occasionnel",
+      "why": {
+        "Régis Bérenger": "Bérenger conduit l'attaque victorieuse du 17 janvier 1941.",
+        "Jean Decoux": "Decoux est le gouverneur général qui donne l'autorisation.",
+        "Terraux": "Terraux transmet l'ordre d'attaque à la flotte.",
+        "Plaek Phibunsongkhram": "Phibun commande les forces thaïlandaises."
+      }
+    },
+    {
+      "question": "En quelle année la Thaïlande occupe-t-elle Pak Lay et la province de Champassak ?",
+      "options": [
+        "1940",
+        "1941",
+        "1939",
+        "1942"
+      ],
+      "answer": 0,
+      "evidence": "En décembre 1940, la Thaïlande occupe Pak Lay et la province de Champassak.",
+      "kind": "date",
+      "why": {
+        "1939": "1939 est l'année où le Siam devient la Thaïlande.",
+        "1940": "L'occupation de Pak Lay intervient en décembre 1940.",
+        "1941": "1941 est l'année de l'armistice et du traité de paix.",
+        "1942": "1942 est postérieure au conflit."
+      }
+    },
+    {
+      "question": "Combien de chars Renault FT l'armée française aligne-t-elle face aux 134 chars thaïlandais ?",
+      "options": [
+        "20 Renault FT",
+        "60 Renault FT",
+        "100 Renault FT",
+        "200 Renault FT"
+      ],
+      "answer": 0,
+      "evidence": "elle peut aligner seulement 20 Renault FT contre 134 pour l'armée thaïlandaise.",
+      "kind": "number",
+      "why": {
+        "20 Renault FT": "Vingt blindés seulement, contre 134 côté thaïlandais.",
+        "60 Renault FT": "Soixante est l’effectif d’une des armées thaïlandaises.",
+        "100 Renault FT": "Cent correspond au nombre d’avions français disponibles.",
+        "200 Renault FT": "Deux cents dépassent tous les effectifs engagés."
+      }
+    },
+    {
+      "question": "Quel pays cède les territoires de la rive droite du Mékong lors du traité de 1941 ?",
+      "options": [
+        "Laos",
+        "Cambodge",
+        "Birmanie",
+        "Malaisie"
+      ],
+      "answer": 0,
+      "evidence": "de Champassak et de Sayaburi (prises au Laos qui cède ainsi les territoires sur la rive droite du Mékong)",
+      "kind": "place",
+      "why": {
+        "Laos": "Le Laos perd les territoires de la rive droite du Mékong.",
+        "Cambodge": "Le Cambodge perd Battambang et Siem Reap dans le même traité.",
+        "Birmanie": "La Birmanie n'est pas partie au conflit.",
+        "Malaisie": "La Malaisie est britannique et hors du règlement."
+      }
+    },
+    {
+      "question": "Quelle superficie le territoire cédé par la France représente-t-il ?",
+      "options": [
+        "97 600",
+        "176 000",
+        "19 600",
+        "979 600"
+      ],
+      "answer": 0,
+      "evidence": "soit un territoire de plus de 97600 km 2 habité par 420000 personnes.",
+      "kind": "number",
+      "why": {
+        "97 600": "Le traité cède plus de 97600 km² à la Thaïlande.",
+        "176 000": "176000 km² dépassent le territoire effectivement cédé.",
+        "19 600": "19600 km² sous-estiment de cinq fois la superficie.",
+        "979 600": "979600 km² sont sans commune mesure avec la cession."
+      }
+    },
+    {
+      "question": "Quel produit les États-Unis décident-ils d'embargo en juillet 1941 ?",
+      "options": [
+        "Pétrole",
+        "Riz",
+        "Acier",
+        "Caoutchouc"
+      ],
+      "answer": 0,
+      "evidence": "l’imposition par les États-Unis d'un embargo sur les livraisons de pétrole vers le Japon",
+      "kind": "concept",
+      "why": {
+        "Pétrole": "L'embargo américain porte sur les livraisons de pétrole au Japon.",
+        "Riz": "Le riz n'est pas visé par cette mesure.",
+        "Acier": "L'acier n'est pas mentionné dans cet embargo de 1941.",
+        "Caoutchouc": "Le caoutchouc relève des exportations thaïlandaises."
+      }
+    },
+    {
+      "question": "Combien de tués l'armée française compte-t-elle durant le conflit ?",
+      "options": [
+        "321 tués",
+        "178 disparus",
+        "222 prisonniers",
+        "499 morts"
+      ],
+      "answer": 0,
+      "evidence": "L'armée française eut un total de 321 tués, dont 15 officiers.",
+      "kind": "number",
+      "why": {
+        "321 tués": "321 tués, dont quinze officiers, côté français.",
+        "178 disparus": "178 est le nombre de disparus.",
+        "222 prisonniers": "222 est le nombre de prisonniers faits par les Thaïlandais.",
+        "499 morts": "499 est le bilan après requalification des disparus en 1955."
+      }
+    },
+    {
+      "question": "En quelle année la France récupère-t-elle les territoires annexés par la Thaïlande ?",
+      "options": [
+        "1947",
+        "1941",
+        "1945",
+        "1954"
+      ],
+      "answer": 0,
+      "evidence": "les territoires annexés par la Thaïlande ne sont restitués qu'en novembre 1947 à la France",
+      "kind": "date",
+      "why": {
+        "1941": "1941 est l'année du traité qui cède les provinces.",
+        "1945": "1945 marque la fin de la guerre, pas la restitution.",
+        "1947": "La restitution intervient en novembre 1947.",
+        "1954": "1954 est l'année des accords de Genève sur l'Indochine."
+      }
+    }
+  ]
+}

@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "Quelle part de la population pratique le bouddhisme Theravāda ?",
-      "o": ["66 %", "50 %", "80 %", "92 %"],
+      "o": [
+        "66 %",
+        "50 %",
+        "80 %",
+        "92 %"
+      ],
       "a": 0,
       "e": "dans sa branche Theravāda, pratiquée par 66 % de la population",
       "kind": "number",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quelle branche du bouddhisme est majoritaire au Laos ?",
-      "o": ["Theravāda", "Mahayana", "Bouddhisme tantrique", "Animisme"],
+      "o": [
+        "Theravāda",
+        "Mahayana",
+        "Bouddhisme tantrique",
+        "Animisme"
+      ],
       "a": 0,
       "e": "Le bouddhisme au Laos est la principale religion de ce pays, dans sa branche Theravāda",
       "kind": "concept",
@@ -27,21 +37,33 @@
       ]
     },
     {
-      "q": "Quelle province atteint 92 % de bouddhistes en 2005 ?",
-      "o": ["Champassak", "Sekong", "Vientiane", "Luang Prabang"],
+      "q": "Quel roi tente de supprimer le culte des esprits pour imposer le bouddhisme ?",
+      "o": [
+        "Photisarath",
+        "Fa Ngum",
+        "Anouvong",
+        "Setthathirath"
+      ],
       "a": 0,
-      "e": "tandis que les provinces majoritairement peuplées par l'ethnie Lao, comme Champassak, atteignent 92 % la même année.",
-      "kind": "place",
+      "e": "Comme l'attestent les inscriptions, le roi Photisarath (1501-1547) tente de supprimer le culte des esprits afin d'imposer davantage le bouddhisme à la population.",
+      "kind": "person",
+      "f": "Photisarath",
+      "frole": "roi qui impose le bouddhisme contre le culte des esprits",
       "w": [
-        "Champassak, province à majorité lao, atteint 92 %.",
-        "Sekong, à minorité ethnique, plafonne vers 20 %.",
-        "Vientiane n'est pas citée pour ce taux.",
-        "Luang Prabang n'est pas citée pour ce taux."
+        "Photisarath combat le culte des esprits au XVIe siècle.",
+        "Fa Ngum installe le bouddhisme theravada au XIVe siècle.",
+        "Anouvong est le roi de Vientiane du début du XIXe siècle.",
+        "Setthathirath règne après Photisarath."
       ]
     },
     {
       "q": "Quelle province à minorité ethnique ne compte qu'environ 20 % de bouddhistes ?",
-      "o": ["Sekong", "Champassak", "Vientiane", "Luang Prabang"],
+      "o": [
+        "Sekong",
+        "Champassak",
+        "Vientiane",
+        "Luang Prabang"
+      ],
       "a": 0,
       "e": "Celles à minorité ethnique comme Sekong comptent environ 20 % de bouddhistes en 2005",
       "kind": "place",
@@ -54,7 +76,12 @@
     },
     {
       "q": "Par quel royaume le bouddhisme theravada se diffuse-t-il au Laos ?",
-      "o": ["Le royaume de Dvaravati", "Le royaume de Nan-chao", "Le royaume de Funan", "Le royaume d'Angkor"],
+      "o": [
+        "Le royaume de Dvaravati",
+        "Le royaume de Nan-chao",
+        "Le royaume de Funan",
+        "Le royaume d'Angkor"
+      ],
       "a": 0,
       "e": "Il est probable que le bouddhisme theravada est apparu au Laos au et qu'il s'est diffusé via le royaume de Dvaravati.",
       "kind": "concept",
@@ -67,7 +94,12 @@
     },
     {
       "q": "En quelle année le régime colonial français commence-t-il à parrainer le bouddhisme ?",
-      "o": ["1893", "1914", "1920", "1950"],
+      "o": [
+        "1893",
+        "1914",
+        "1920",
+        "1950"
+      ],
       "a": 0,
       "e": "Dès 1893, le régime colonial français parraine le bouddhisme et ses établissements d'enseignement.",
       "kind": "date",
@@ -80,7 +112,12 @@
     },
     {
       "q": "Qui réorganise l'administration du bouddhisme dans les années 1920 ?",
-      "o": ["Le prince Phetsarath", "Le prince Souphanouvong", "Kaysone Phomvihane", "Souvanna Phouma"],
+      "o": [
+        "Le prince Phetsarath",
+        "Le prince Souphanouvong",
+        "Kaysone Phomvihane",
+        "Souvanna Phouma"
+      ],
       "a": 0,
       "e": "Pendant les années 1920, l'administration du bouddhisme dans le pays est réorganisée par le prince Phetsarath et le régime colonial français.",
       "kind": "person",
@@ -89,11 +126,18 @@
         "Souphanouvong fonde le Pathet Lao en 1950.",
         "Kaysone dirige le Parti révolutionnaire populaire lao.",
         "Souvanna Phouma est le premier ministre neutraliste."
-      ]
+      ],
+      "f": "Phetsarath",
+      "frole": "prince qui réorganise le bouddhisme lao"
     },
     {
       "q": "Quel titre de la hiérarchie du Sangha est aboli après 1975 ?",
-      "o": ["Sangharaja", "Maha-nikay", "Thammanyut-nikay", "Baci"],
+      "o": [
+        "Sangharaja",
+        "Maha-nikay",
+        "Thammanyut-nikay",
+        "Baci"
+      ],
       "a": 0,
       "e": "La hiérarchie traditionnelle du Sangha est abolie, y compris le titre Sangharaja, et les éventails traditionnels richement décorés qui symbolisaient le rang des dirigeants de la communauté sont détruits.",
       "kind": "concept",
@@ -106,7 +150,12 @@
     },
     {
       "q": "En quelle année des attaques sont-elles lancées contre le bouddhisme ?",
-      "o": ["1976", "1975", "1979", "1986"],
+      "o": [
+        "1976",
+        "1975",
+        "1979",
+        "1986"
+      ],
       "a": 0,
       "e": "Au début de 1976, des attaques sont lancées contre le bouddhisme.",
       "kind": "date",
@@ -118,16 +167,23 @@
       ]
     },
     {
-      "q": "Qu'est-il interdit aux moines dans les déserts médicaux ?",
-      "o": ["Cures de nature spirite", "Remèdes à base de plantes", "Médicaments occidentaux", "Soins aux malades"],
+      "q": "Quel roi gouverne avec l'aide de son maître theravada khmer ?",
+      "o": [
+        "Fa Ngum",
+        "Photisarath",
+        "Anouvong",
+        "Setthathirath"
+      ],
       "a": 0,
-      "e": "Cependant, il leur est interdit de proposer des cures de nature spirite.",
-      "kind": "concept",
+      "e": "Selon des historiens locaux, Fa Ngum règne avec l'aide de son maître theravada khmer, un moine nommé Phrhama Pasaman, devenu conseiller et prêtre en chef.",
+      "kind": "person",
+      "f": "Fa Ngum",
+      "frole": "roi converti au bouddhisme theravada par un moine khmer",
       "w": [
-        "Les cures spirites sont explicitement interdites.",
-        "Les remèdes à base de plantes restent autorisés.",
-        "Les médicaments occidentaux sont autorisés.",
-        "Les soins aux malades font partie de leur rôle."
+        "Fa Ngum règne avec l'aide de son maître theravada khmer.",
+        "Photisarath règne au XVIe siècle, après Fa Ngum.",
+        "Anouvong règne à Vientiane au début du XIXe siècle.",
+        "Setthathirath règne au XVIe siècle."
       ]
     }
   ]

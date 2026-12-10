@@ -47,6 +47,8 @@
       "answer": 0,
       "evidence": "Le Khana Ratsadon a renversé le gouvernement du roi Prajadhipok du royaume de Rattanakosin",
       "kind": "person",
+      "f": "Prajadhipok",
+      "frole": "roi renversé en 1932",
       "why": {
         "Prajadhipok": "Prajadhipok règne au moment du coup d'État de 1932.",
         "Chulalongkorn": "Chulalongkorn meurt en 1910, bien avant.",
@@ -73,21 +75,23 @@
       }
     },
     {
-      "question": "Quelle innovation institutionnelle la révolution de 1932 introduit-elle ?",
+      "question": "Quel civil dirige le Khana Ratsadon avec le militaire Plaek Phibunsongkhram ?",
       "options": [
-        "La première constitution",
-        "Le suffrage universel",
-        "Une monarchie fédérale",
-        "L'indépendance du Siam"
+        "Pridi Banomyong",
+        "Prajadhipok",
+        "Vajiravudh",
+        "Ananda Mahidol"
       ],
       "answer": 0,
-      "evidence": "l'introduction de la démocratie et la première constitution de la Thaïlande",
-      "kind": "concept",
+      "evidence": "dirigée par un groupe relativement restreint de civils et de militaires dirigé par Pridi Banomyong et Plaek Phibunsongkhram",
+      "kind": "person",
+      "f": "Pridi Banomyong",
+      "frole": "chef civil du Khana Ratsadon",
       "why": {
-        "La première constitution": "La première constitution thaïlandaise est adoptée après le coup d'État.",
-        "Le suffrage universel": "Le suffrage universel n'est pas mentionné à cette date.",
-        "Une monarchie fédérale": "Le pays reste un État unitaire, non fédéral.",
-        "L'indépendance du Siam": "Le Siam n'a jamais été colonisé : rien à indépendantiser."
+        "Pridi Banomyong": "Pridi Banomyong, juriste, est la figure civile de la révolution.",
+        "Prajadhipok": "Prajadhipok est le roi renversé par le coup d’État.",
+        "Vajiravudh": "Vajiravudh, Rama VI, est mort en 1925.",
+        "Ananda Mahidol": "Ananda Mahidol, enfant, est choisi comme roi en 1935."
       }
     }
   ]

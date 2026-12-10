@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Quel directeur du centre S-21 est jugé dans le dossier 001 ?",
+      "o": [
+        "Kang Kek Ieu",
+        "Nuon Chea",
+        "Khieu Samphân",
+        "Ieng Sary"
+      ],
+      "a": 0,
+      "e": "Le premier dossier concerne Kang Kek Ieu, alias Douch, directeur du centre de Tuol Sleng (ou S-21).",
+      "kind": "person",
+      "f": "Kang Kek Ieu",
+      "frole": "directeur de Tuol Sleng, premier accusé jugé",
+      "w": [
+        "Kang Kek Ieu, dit Douch, dirigeait le centre de détention S-21.",
+        "Nuon Chea est le numéro deux du régime khmer rouge.",
+        "Khieu Samphân est l'ancien chef de l'État du Kampuchéa démocratique.",
+        "Ieng Sary est l'ancien ministre des Affaires étrangères khmer rouge."
+      ]
+    },
+    {
+      "q": "Qui est condamné à mort par contumace en 1979 avec Pol Pot ?",
+      "o": [
+        "Ieng Sary",
+        "Nuon Chea",
+        "Khieu Samphân",
+        "Kang Kek Ieu"
+      ],
+      "a": 0,
+      "e": "Pol Pot et Ieng Sary furent condamnés à mort par contumace par les autorités de la République populaire du Kampuchéa, le régime mis en place à la suite de l'invasion du Cambodge par le Viêt Nam.",
+      "kind": "person",
+      "f": "Ieng Sary",
+      "frole": "dirigeant khmer rouge condamné en 1979",
+      "w": [
+        "Ieng Sary est jugé par contumace dès août 1979.",
+        "Nuon Chea n'est poursuivi que devant les CETC, après 2007.",
+        "Khieu Samphân n'est inculpé qu'en 2010 par les CETC.",
+        "Kang Kek Ieu est arrêté en 1999 et jugé en 2009."
+      ]
+    },
+    {
+      "q": "Qui défend la cause des Khmers rouges à l'ONU après la chute de leur régime ?",
+      "o": [
+        "Norodom Sihanouk",
+        "Norodom Ranariddh",
+        "Ieng Sary",
+        "Nuon Chea"
+      ],
+      "a": 0,
+      "e": "Lorsque l’armée vietnamienne fait chuter le régime de Pol Pot en 1979, Norodom Sihanouk a été défendre la cause des khmers rouges à l’ONU et a obtenu qu’ils restent les seuls représentants officiels du Cambodge.",
+      "kind": "person",
+      "f": "Norodom Sihanouk",
+      "frole": "chef de l'État cambodgien",
+      "w": [
+        "Sihanouk obtient que les Khmers rouges gardent le siège du Cambodge à l'ONU.",
+        "Ranariddh dirige le FUNCINPEC et non la délégation de 1979.",
+        "Ieng Sary est alors l'un des dirigeants condamnés par contumace.",
+        "Nuon Chea est le théoricien du régime, pas son porte-parole à l'ONU."
+      ]
+    },
+    {
+      "q": "En quelle année le gouvernement cambodgien demande-t-il l'aide des Nations unies ?",
+      "o": [
+        "1997",
+        "2003",
+        "2006",
+        "1979"
+      ],
+      "a": 0,
+      "e": "Quand, en juin 1997 le gouvernement cambodgien a demandé l’aide des Nations unies pour mettre en œuvre les procès, un débat s’est ouvert entre l’ONU qui proposait un tribunal international et les autorités de Phnom Penh qui très vite voulurent une juridiction nationale conseillée par des juristes étrangers.",
+      "kind": "date",
+      "w": [
+        "Phnom Penh sollicite l'ONU en juin 1997.",
+        "2003 est l'année de l'accord final entre l'ONU et le gouvernement.",
+        "2006 est l'année où les Chambres entrent en fonctions.",
+        "1979 est l'année du premier procès expéditif contre Pol Pot."
+      ]
+    },
+    {
+      "q": "En quelle année le procès en première instance de Douch commence-t-il ?",
+      "o": [
+        "2009",
+        "2007",
+        "2010",
+        "2011"
+      ],
+      "a": 0,
+      "e": "Le procès en première instance débute en février 2009 et se termine en novembre de la même année.",
+      "kind": "date",
+      "w": [
+        "Le procès de Douch s'ouvre en février 2009.",
+        "2007 est l'année de son transfert aux Chambres.",
+        "2010 est l'année de l'inculpation des quatre autres dirigeants.",
+        "2011 est l'année de la segmentation du dossier 002."
+      ]
+    },
+    {
+      "q": "Quelle durée les procès ne devaient-ils pas dépasser au départ ?",
+      "o": [
+        "trois ans",
+        "un an",
+        "cinq ans",
+        "huit ans"
+      ],
+      "a": 0,
+      "e": "D’autres postes de dépenses tels les enquêtes, les traductions ou le programme de protection des témoins avaient été manifestement sous=évalués, de même que la durée des procès qui au départ ne devaient durer que trois ans.",
+      "kind": "number",
+      "w": [
+        "Les procès étaient prévus pour trois ans au total.",
+        "Un an était le délai de la seule instruction du dossier 001.",
+        "Cinq ans correspond au double du calendrier annoncé.",
+        "Huit ans est la durée réelle de la mission, jusqu'en 2023."
+      ]
+    },
+    {
+      "q": "À combien le budget initial du tribunal est-il estimé en 2005 ?",
+      "o": [
+        "56.3 millions de dollars",
+        "72.7 millions de dollars",
+        "190 millions de dollars",
+        "18 millions de dollars"
+      ],
+      "a": 0,
+      "e": "En 2005, le budget initial avait été estimé à 56.3 millions de dollars US sur trois ans.",
+      "kind": "number",
+      "w": [
+        "Le budget initial de 2005 est de 56,3 millions de dollars sur trois ans.",
+        "72,7 millions est la part de l'ONU à l'automne 2009.",
+        "190 millions est le total des deux budgets en 2009.",
+        "18 millions sous-estime fortement le budget initial."
+      ]
+    },
+    {
+      "q": "Combien de visiteurs les audiences publiques du procès de Douch ont-elles réunis ?",
+      "o": [
+        "28000 visiteurs",
+        "33000 visiteurs",
+        "22000 visiteurs",
+        "18000 visiteurs"
+      ],
+      "a": 0,
+      "e": "Durant les audiences publiques qui ont réuni quelque 28000 visiteurs, 33 témoins, 22 parties civiles et Douch ont été entendus.",
+      "kind": "number",
+      "w": [
+        "Environ 28 000 visiteurs assistent aux audiences publiques.",
+        "33 000 correspond au nombre de témoins multiplié par mille.",
+        "22 000 est le nombre de parties civiles multiplié par mille.",
+        "18 000 visiteurs sous-estime fortement l'affluence."
+      ]
+    },
+    {
+      "q": "Quel type de juridiction les CETC constituent-elles ?",
+      "o": [
+        "tribunal hybride",
+        "tribunal militaire international",
+        "cour d'appel nationale",
+        "commission vérité et réconciliation"
+      ],
+      "a": 0,
+      "e": "Les (CETC) sont le nom officiel du tribunal hybride mis en place par les Nations unies afin de traduire en justice les principaux dirigeants encore en vie du régime khmer rouge entre 2001 et 2023.",
+      "kind": "concept",
+      "w": [
+        "Le tribunal est hybride : juges cambodgiens et internationaux.",
+        "Un tribunal militaire international juge des conflits entre États.",
+        "Une cour d'appel nationale ne juge pas des crimes de masse.",
+        "Aucune commission vérité n'a été créée au Cambodge."
+      ]
+    },
+    {
+      "q": "Combien d'accusés sont en détention à l'automne 2009 ?",
+      "o": [
+        "cinq accusés",
+        "trois accusés",
+        "quatre accusés",
+        "six accusés"
+      ],
+      "a": 0,
+      "e": "À l’automne 2009, cinq accusés étaient en détention.",
+      "kind": "number",
+      "w": [
+        "Cinq accusés sont détenus, dont Douch et les quatre dirigeants.",
+        "Trois accusés correspond au dossier 004.",
+        "Quatre accusés correspond au seul dossier 002.",
+        "Six accusés inclut à tort un prévenu non détenu."
+      ]
+    }
+  ]
+}

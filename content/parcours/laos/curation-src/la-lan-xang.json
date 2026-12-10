@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "Que signifie littéralement le nom Lan Xang Hom Khao ?",
-      "o": ["Le Royaume du Million d'Éléphants et du Parasol Blanc", "Le Royaume du Million de Rizières", "Le Pays du Bouddha d'Or", "Le Royaume des Trois Princes"],
+      "o": [
+        "Le Royaume du Million d'Éléphants et du Parasol Blanc",
+        "Le Royaume du Million de Rizières",
+        "Le Pays du Bouddha d'Or",
+        "Le Royaume des Trois Princes"
+      ],
       "a": 0,
       "e": "Le nouveau royaume est baptisé Lan Xang Hom Khao, ou littéralement « Le Royaume du Million d'Éléphants et du Parasol Blanc ».",
       "kind": "concept",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quel prince entreprend d'unifier le Laos à l'origine du Lan Xang ?",
-      "o": ["Fa Ngum", "Sulinya Vongsa", "Kingkitsarath", "Sai Ong Hué"],
+      "o": [
+        "Fa Ngum",
+        "Sulinya Vongsa",
+        "Kingkitsarath",
+        "Sai Ong Hué"
+      ],
       "a": 0,
       "e": "C'est au que le prince Fa Ngum, originaire de Xieng Dong-Xieng Thong, entreprend d'unifier le Laos.",
       "kind": "person",
@@ -24,11 +34,18 @@
         "Sulinya Vongsa règne au XVIIe siècle, à l'apogée du royaume.",
         "Kingkitsarath devient roi de Luang Prabang en 1707.",
         "Sai Ong Hué reprend Vientiane vers 1700."
-      ]
+      ],
+      "f": "Fa Ngum",
+      "frole": "prince unificateur du Laos"
     },
     {
       "q": "Où la capitale du nouveau royaume est-elle installée ?",
-      "o": ["Mueng Sua", "Vientiane", "Champassak", "Nakhone"],
+      "o": [
+        "Mueng Sua",
+        "Vientiane",
+        "Champassak",
+        "Nakhone"
+      ],
       "a": 0,
       "e": "La capitale est presque tout naturellement installée à Mueng Sua",
       "kind": "place",
@@ -41,7 +58,12 @@
     },
     {
       "q": "Quelle religion est proclamée pour tout le royaume ?",
-      "o": ["Le bouddhisme Theravada", "Le bouddhisme Mahayana", "L'hindouisme", "Le bouddhisme tantrique"],
+      "o": [
+        "Le bouddhisme Theravada",
+        "Le bouddhisme Mahayana",
+        "L'hindouisme",
+        "Le bouddhisme tantrique"
+      ],
       "a": 0,
       "e": "une nouvelle religion est proclamée pour tout le royaume, le bouddhisme Theravada que Fa Ngum rapportait de son passage chez les Khmers.",
       "kind": "concept",
@@ -54,7 +76,12 @@
     },
     {
       "q": "Qui offre à Fa Ngum le Bouddha d'or appelé Pha Bang ?",
-      "o": ["Le roi d'Angkor", "Le roi d'Ayutthaya", "Le roi de Vientiane", "Le roi de Champassak"],
+      "o": [
+        "Le roi d'Angkor",
+        "Le roi d'Ayutthaya",
+        "Le roi de Vientiane",
+        "Le roi de Champassak"
+      ],
       "a": 0,
       "e": "Le roi d'Angkor n'a pas oublié son fils adoptif, entend parler de ses exploits et de sa ferveur envers Bouddha, et lui offre un Bouddha en or (le Pha Bang)",
       "kind": "person",
@@ -67,7 +94,12 @@
     },
     {
       "q": "Quelle ville devient la première cité spirituelle et politique du royaume ?",
-      "o": ["Luang Prabang", "Vientiane", "Champassak", "Nakhone"],
+      "o": [
+        "Luang Prabang",
+        "Vientiane",
+        "Champassak",
+        "Nakhone"
+      ],
       "a": 0,
       "e": "Dès lors, Luang Prabang devient la première cité spirituelle, politique et administrative du royaume laotien.",
       "kind": "place",
@@ -80,7 +112,12 @@
     },
     {
       "q": "En quelle année le royaume est-il démembré après la mort de Sulinya Vongsa ?",
-      "o": ["1694", "1707", "1713", "1722"],
+      "o": [
+        "1694",
+        "1707",
+        "1713",
+        "1722"
+      ],
       "a": 0,
       "e": "Après la mort de Sulinya Vongsa en 1694, le royaume est démembré.",
       "kind": "date",
@@ -92,34 +129,53 @@
       ]
     },
     {
-      "q": "En quelle année Nokasad se proclame-t-il roi de Champassak ?",
-      "o": ["1713", "1707", "1694", "1722"],
+      "q": "Quel prince se proclame roi de Champassak en 1713 ?",
+      "o": [
+        "Nokasad",
+        "Kingkitsarath",
+        "Tian Thala",
+        "Sai Ong Hué"
+      ],
       "a": 0,
-      "e": "Peu après en 1713 le prince royal Sai Sasamout Phoutong Koun, met à profit l'anarchie et se proclame à son tour roi de Champassak sous le nom de Nokasad († 1737)",
-      "kind": "date",
+      "e": "Peu après en 1713 le prince royal Sai Sasamout Phoutong Koun, met à profit l'anarchie et se proclame à son tour roi de Champassak sous le nom de Nokasad († 1737) finalisant ainsi l'éclatement du Lan Xang en trois royaumes distincts (Vientiane, Luang Prabang et Champassak) gouvernés par trois princes de la même famille.",
+      "kind": "person",
+      "f": "Nokasad",
+      "frole": "premier roi de Champassak",
       "w": [
-        "1713 : Nokasad parachève l'éclatement du Lan Xang.",
-        "1707 : année de la proclamation de Kingkitsarath.",
-        "1694 : année de la mort de Sulinya Vongsa.",
-        "1722 : fin du règne de Kingkitsarath à Luang Prabang."
+        "Nokasad fonde le royaume de Champassak en 1713.",
+        "Kingkitsarath règne à Luang Prabang.",
+        "Tian Thala usurpe le trône en 1694.",
+        "Sai Ong Hué reprend Vientiane en 1700."
       ]
     },
     {
-      "q": "Combien de monarques se succèdent entre 1415 et 1440 ?",
-      "o": ["Dix", "Quinze", "Huit", "Six"],
+      "q": "Sous quel nom l'aîné des cousins se fait-il proclamer roi de Luang Prabang en 1707 ?",
+      "o": [
+        "Kingkitsarath",
+        "Nokasad",
+        "Tian Thala",
+        "Sai Ong Hué"
+      ],
       "a": 0,
-      "e": "on ne compte pas moins de dix monarques entre 1415 et 1440",
-      "kind": "number",
+      "e": "Ses deux cousins s'enfuient à Sip-Song Phan-Na d'où, avec l'appui de leur grand-père maternel, ils reprennent Luang Prabang où l'aîné se fait proclamer roi en 1707 sous le nom de Kingkitsarath (1707-1722).",
+      "kind": "person",
+      "f": "Kingkitsarath",
+      "frole": "roi de Luang Prabang proclamé en 1707",
       "w": [
-        "Dix monarques en vingt-cinq ans, signe d'instabilité.",
-        "Quinze est au-dessus du décompte de l'article.",
-        "Huit est en dessous du décompte.",
-        "Six sous-estime fortement les règnes."
+        "Kingkitsarath est proclamé roi de Luang Prabang en 1707.",
+        "Nokasad fonde Champassak en 1713.",
+        "Tian Thala usurpe le trône de Vientiane.",
+        "Sai Ong Hué tient Vientiane."
       ]
     },
     {
       "q": "Combien de temps le nouveau royaume connaît-il la prospérité ?",
-      "o": ["Soixante ans", "Trente ans", "Quatre-vingts ans", "Deux siècles"],
+      "o": [
+        "Soixante ans",
+        "Trente ans",
+        "Quatre-vingts ans",
+        "Deux siècles"
+      ],
       "a": 0,
       "e": "Le nouveau royaume connaît soixante ans de prospérité",
       "kind": "number",

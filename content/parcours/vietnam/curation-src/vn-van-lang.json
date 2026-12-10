@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année le Văn Lang est-il fondé selon les historiens vietnamiens ?",
-      "o": ["2877 av. J.-C.", "258 av. J.-C.", "111 av. J.-C.", "939"],
+      "o": [
+        "2877 av. J.-C.",
+        "258 av. J.-C.",
+        "111 av. J.-C.",
+        "939"
+      ],
       "a": 0,
       "e": "Fondée en 2877 av. J.-C. selon les historiens vietnamiens",
       "kind": "date",
@@ -14,21 +19,33 @@
       ]
     },
     {
-      "q": "En quelle année le Văn Lang disparaît-il ?",
-      "o": ["258 av. J.-C.", "2877 av. J.-C.", "207", "43 apr. J.-C."],
+      "q": "Quel souverain défait le Văn Lang en 258 av. J.-C. ?",
+      "o": [
+        "An Duong Vuong",
+        "Hùng Vương",
+        "Triệu Đà",
+        "Ngô Quyền"
+      ],
       "a": 0,
-      "e": "elle disparaît en 258 av. J.-C., année au cours de laquelle elle est défaite par la dynastie An Duong Vuong",
-      "kind": "date",
+      "e": "année au cours de laquelle elle est défaite par la dynastie An Duong Vuong.",
+      "kind": "person",
+      "f": "An Duong Vuong",
+      "frole": "roi d'Âu Lạc qui défait le Văn Lang",
       "w": [
-        "Le royaume est défait en 258 av. J.-C. par An Duong Vuong.",
-        "2877 av. J.-C. est sa fondation légendaire, pas sa disparition.",
-        "207 est la fin du royaume suivant, Âu Lạc.",
-        "43 apr. J.-C. marque la défaite des sœurs Trưng."
+        "An Duong Vuong, nom de règne de Thục Phán, met fin au Văn Lang.",
+        "Hùng Vương est le titre des rois fondateurs du Văn Lang.",
+        "Triệu Đà fonde le Nam Việt, après la chute d'Âu Lạc.",
+        "Ngô Quyền libère le pays des Chinois en 939, bien plus tard."
       ]
     },
     {
       "q": "Sur quel ensemble géographique le Văn Lang était-il principalement situé ?",
-      "o": ["Le Delta du Fleuve Rouge", "Le delta du Mékong", "Le plateau du Tây Nguyên", "La plaine de Điện Biên Phủ"],
+      "o": [
+        "Le Delta du Fleuve Rouge",
+        "Le delta du Mékong",
+        "Le plateau du Tây Nguyên",
+        "La plaine de Điện Biên Phủ"
+      ],
       "a": 0,
       "e": "Elle était principalement située sur le Delta du Fleuve Rouge.",
       "kind": "place",
@@ -41,7 +58,12 @@
     },
     {
       "q": "Quelle dynastie gouverne le Văn Lang ?",
-      "o": ["Hồng Bàng", "Thục", "Đinh", "Trần"],
+      "o": [
+        "Hồng Bàng",
+        "Thục",
+        "Đinh",
+        "Trần"
+      ],
       "a": 0,
       "e": "À l'époque, elle était gouvernée par la dynastie Hồng Bàng.",
       "kind": "person",
@@ -54,7 +76,12 @@
     },
     {
       "q": "Sur quelle activité l'économie du Văn Lang reposait-elle principalement ?",
-      "o": ["La culture du riz", "La pêche en mer", "L'élevage du buffle", "L'extraction de l'étain"],
+      "o": [
+        "La culture du riz",
+        "La pêche en mer",
+        "L'élevage du buffle",
+        "L'extraction de l'étain"
+      ],
       "a": 0,
       "e": "Son économie était principalement basée sur la culture du riz.",
       "kind": "concept",

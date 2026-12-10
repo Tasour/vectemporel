@@ -19,24 +19,6 @@
       ]
     },
     {
-      "q": "Quelle est la capitale du royaume de Vientiane ?",
-      "o": [
-        "Vientiane",
-        "Luang Prabang",
-        "Champassak",
-        "Khong"
-      ],
-      "a": 0,
-      "e": "Il avait pour capitale Vientiane.",
-      "kind": "place",
-      "w": [
-        "Vientiane, sur la rive gauche du Mékong.",
-        "Luang Prabang est la capitale du royaume du nord.",
-        "Champassak est la capitale du royaume du sud.",
-        "Khong est le chef-lieu du Bas-Laos colonial."
-      ]
-    },
-    {
       "q": "Qui s'insurge contre l'usurpation de Tian Thala avec l'appui des Vietnamiens ?",
       "o": [
         "Sai Ong Hué",
@@ -52,6 +34,48 @@
         "Somphou est son père, exilé à la cour de Hué.",
         "Kingkitsarath s'installe à Luang Prabang.",
         "Inthason règne à Luang Prabang après 1723."
+      ],
+      "f": "Sai Ong Hué",
+      "frole": "prince qui reprend Vientiane avec l'appui vietnamien"
+    },
+    {
+      "q": "Qui usurpe le trône à la fin du XVIIe siècle, avant d'être renversé ?",
+      "o": [
+        "Tian Thala",
+        "Surinyavongsa",
+        "Kingkitsarath",
+        "Inthavong"
+      ],
+      "a": 0,
+      "e": "Son fils Sai Ong Hué avec l'appui des Vietnamiens s'insurge contre l'usurpation du gendre du roi, Tian Thala (1694-1696).",
+      "kind": "person",
+      "f": "Tian Thala",
+      "frole": "usurpateur du trône de Vientiane (1694-1696)",
+      "w": [
+        "Tian Thala, gendre du roi, prend le pouvoir de 1694 à 1696.",
+        "Surinyavongsa est le roi dont l'héritage est disputé.",
+        "Kingkitsarath fonde le royaume de Luang Prabang.",
+        "Inthavong règne à Vientiane de 1795 à 1805."
+      ]
+    },
+    {
+      "q": "Qui exile le prince Somphou à la cour de Hué ?",
+      "o": [
+        "Surinyavongsa",
+        "Sai Ong Hué",
+        "Tian Thala",
+        "Inthavong"
+      ],
+      "a": 0,
+      "e": "Son origine est liée au prince Somphou, frère du roi Surinyavongsa exilé par lui à la cour de Hué.",
+      "kind": "person",
+      "f": "Surinyavongsa",
+      "frole": "roi qui exile son frère Somphou",
+      "w": [
+        "Surinyavongsa exile son frère Somphou à Hué.",
+        "Sai Ong Hué est le fils de Somphou.",
+        "Tian Thala usurpe le trône en 1694.",
+        "Inthavong est un roi du début du XIXe siècle."
       ]
     },
     {
@@ -70,24 +94,6 @@
         "La Birmanie en avait fait un vassal de 1765 à 1778.",
         "Le Viêt Nam appuie Sai Ong Hué sans annexer le royaume.",
         "La Chine n apparaît pas dans cette rivalité."
-      ]
-    },
-    {
-      "q": "De quel pays le royaume de Vientiane est-il d'abord vassal ?",
-      "o": [
-        "La Birmanie",
-        "Le Siam",
-        "Le Viêt Nam",
-        "La Chine"
-      ],
-      "a": 0,
-      "e": "Le royaume est d'abord vassal de la Birmanie (1765-1778)",
-      "kind": "place",
-      "w": [
-        "La Birmanie impose sa tutelle de 1765 à 1778.",
-        "Le Siam devient suzerain après 1778.",
-        "Le Viêt Nam soutient des prétendants sans vassaliser le royaume.",
-        "La Chine n'est pas citée comme suzeraine."
       ]
     }
   ]

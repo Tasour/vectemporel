@@ -65,6 +65,8 @@
       "answer": 0,
       "evidence": "La dynastie est surtout connue pour son fondateur Lê Lợi dont le nom de règne est Lê Thái Tổ (1428–1433)",
       "kind": "person",
+      "f": "Lê Lợi",
+      "frole": "fondateur de la dynastie, empereur sous le nom de Lê Thái Tổ",
       "why": {
         "Lê Thái Tổ": "Lê Lợi règne sous le nom de Lê Thái Tổ, de 1428 à 1433.",
         "Lê Thánh Tông": "Lê Thánh Tông règne de 1460 à 1497.",
@@ -91,21 +93,21 @@
       }
     },
     {
-      "question": "En quelle année la dynastie Mạc usurpe-t-elle le trône ?",
+      "question": "Quelle dynastie usurpe le trône des Lê en 1527 ?",
       "options": [
-        "1527",
-        "1533",
-        "1592",
-        "1677"
+        "La dynastie Mạc",
+        "La dynastie Trịnh",
+        "La dynastie Tây Sơn",
+        "La dynastie Hồ"
       ],
       "answer": 0,
       "evidence": "En 1527, la dynastie Mạc usurpe le trône.",
-      "kind": "date",
+      "kind": "event",
       "why": {
-        "1527": "1527 : les Mạc prennent le trône aux Lê.",
-        "1533": "1533 est la restauration des Lê par Nguyễn Kim.",
-        "1592": "1592 est le confinement des Mạc dans un petit territoire.",
-        "1677": "1677 est l'élimination définitive des Mạc."
+        "La dynastie Mạc": "Les Mạc prennent le trône en 1527 et sont éliminés en 1677.",
+        "La dynastie Trịnh": "Les Trịnh ne prennent pas le trône : ils gouvernent par les empereurs Lê.",
+        "La dynastie Tây Sơn": "Les Tây Sơn renversent les Lê en 1788, pas en 1527.",
+        "La dynastie Hồ": "Les Hồ ont régné de 1400 à 1407, avant les Lê postérieurs."
       }
     },
     {
@@ -119,6 +121,8 @@
       "answer": 0,
       "evidence": "Lorsque la dynastie Lê est restaurée en 1533, grâce à un haut dignitaire loyaliste, Nguyễn Kim",
       "kind": "person",
+      "f": "Nguyễn Kim",
+      "frole": "haut dignitaire qui restaure les Lê en 1533",
       "why": {
         "Nguyễn Kim": "Nguyễn Kim rétablit les Lê sur le trône en 1533.",
         "Trịnh Kiểm": "Trịnh Kiểm, son gendre, dirige ensuite le pouvoir réel.",
@@ -127,21 +131,23 @@
       }
     },
     {
-      "question": "Qui détient réellement le pouvoir après la restauration des Lê ?",
+      "question": "Quel seigneur Trịnh détient réellement le pouvoir après la restauration des Lê ?",
       "options": [
-        "Trịnh",
-        "Nguyễn",
-        "Mạc",
-        "Tây Sơn"
+        "Trịnh Kiểm",
+        "Lê Thánh Tông",
+        "Trần Cảo",
+        "Lê Chiêu Thống"
       ],
       "answer": 0,
-      "evidence": "le pouvoir était effectivement dans les mains des seigneurs Trịnh",
+      "evidence": "dans les mains des seigneurs Trịnh (Trịnh Kiểm, gendre de Nguyễn Kim assassiné en 1545",
       "kind": "person",
+      "f": "Trịnh Kiểm",
+      "frole": "seigneur Trịnh qui gouverne à la place des Lê",
       "why": {
-        "Trịnh": "Les Trịnh gouvernent de fait, les Lê restant symboliques.",
-        "Nguyễn": "Les Nguyễn tiennent le Sud, autour de Hué.",
-        "Mạc": "Les Mạc sont écartés du pouvoir après 1592.",
-        "Tây Sơn": "Les frères Tây Sơn renversent les Trịnh en 1788."
+        "Trịnh Kiểm": "Trịnh Kiểm, gendre de Nguyễn Kim, gouverne après l'assassinat de son beau-père.",
+        "Lê Thánh Tông": "Lê Thánh Tông est un empereur Lê du XVe siècle, sans pouvoir réel perdu.",
+        "Trần Cảo": "Trần Cảo est un usurpateur du trône Lê en 1516.",
+        "Lê Chiêu Thống": "Lê Chiêu Thống est le dernier empereur Lê, déposé par les Tây Sơn."
       }
     },
     {

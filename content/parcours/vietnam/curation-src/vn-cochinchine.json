@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année la partie méridionale de la Cochinchine est-elle colonisée par les Français ?",
-      "o": ["1862", "1859", "1874", "1887"],
+      "o": [
+        "1862",
+        "1859",
+        "1874",
+        "1887"
+      ],
       "a": 0,
       "e": "En 1862, la partie méridionale de la Cochinchine est colonisée par les Français",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "En quelle année le traité Philastre confirme-t-il la souveraineté française ?",
-      "o": ["1874", "1862", "1867", "1881"],
+      "o": [
+        "1874",
+        "1862",
+        "1867",
+        "1881"
+      ],
       "a": 0,
       "e": "un second traité de Saïgon (dit traité Philastre ), signé le 15 mars 1874, confirme la pleine souveraineté de la France sur ces trois provinces nouvellement annexées",
       "kind": "date",
@@ -28,20 +38,32 @@
     },
     {
       "q": "Quel empereur cède Đồng Nai, Gia Dinh et Vinh Tuong à la France ?",
-      "o": ["Tự Đức", "Minh Mạng", "Gia Long", "Bảo Đại"],
+      "o": [
+        "Tự Đức",
+        "Minh Mạng",
+        "Gia Long",
+        "Bảo Đại"
+      ],
       "a": 0,
       "e": "l'empereur d'Annam Tự Đức doit par le premier traité de Sài Gòn céder à la France",
       "kind": "person",
       "w": [
-        "Tự Đức cède les trois provinces par le traité de 1862.",
-        "Minh Mạng règne de 1820 à 1841, avant la conquête.",
-        "Gia Long fonde la dynastie en 1802.",
-        "Bảo Đại abdique en 1945."
-      ]
+        "Tự Đức cède Đồng Nai, Gia Dinh et Vinh Tuong par le traité de 1862.",
+        "Minh Mạng règne de 1820 à 1841 et persécute les chrétiens.",
+        "Gia Long fonde la dynastie en 1802 et s'appuie sur les Français.",
+        "Bảo Đại est le dernier empereur, déposé par référendum en 1955."
+      ],
+      "f": "Tự Đức",
+      "frole": "empereur qui cède le Sud à la France en 1862"
     },
     {
       "q": "Quelle ville est la capitale de la Cochinchine coloniale ?",
-      "o": ["Saïgon", "Hué", "Hanoï", "Đà Nẵng"],
+      "o": [
+        "Saïgon",
+        "Hué",
+        "Hanoï",
+        "Đà Nẵng"
+      ],
       "a": 0,
       "e": "La capitale de la Cochinchine est la ville de Saïgon",
       "kind": "place",
@@ -54,7 +76,12 @@
     },
     {
       "q": "Quelle est l'étendue du territoire de la colonie de Cochinchine ?",
-      "o": ["67000 km 2", "74445 km 2", "330967 km 2", "35000 km 2"],
+      "o": [
+        "67000 km 2",
+        "74445 km 2",
+        "330967 km 2",
+        "35000 km 2"
+      ],
       "a": 0,
       "e": "L'étendue du territoire de la colonie est de 67000 km 2.",
       "kind": "number",
@@ -66,21 +93,33 @@
       ]
     },
     {
-      "q": "En quelle année le prince Nguyễn Hữu Cảnh établit-il une administration annamite sur la région ?",
-      "o": ["1698", "1623", "1757", "1802"],
+      "q": "Quel prince la cour de Hué envoie-t-elle établir une administration annamite sur la région en 1698 ?",
+      "o": [
+        "Nguyễn Hữu Cảnh",
+        "Gia Long",
+        "Lê Văn Duyệt",
+        "Minh Mạng"
+      ],
       "a": 0,
       "e": "En 1698, le prince Nguyễn Hữu Cảnh est envoyé par la cour de Hué pour établir une administration annamite sur la région",
-      "kind": "date",
+      "kind": "person",
+      "f": "Nguyễn Hữu Cảnh",
+      "frole": "prince envoyé détacher le Sud de la tutelle khmère",
       "w": [
-        "1698 : la région est détachée de la tutelle cambodgienne.",
-        "1623 est l'autorisation donnée aux réfugiés annamites.",
-        "1757 est la colonisation de Sa Đéc et Châu Dôc.",
-        "1802 est l'avènement de Gia Long."
+        "Nguyễn Hữu Cảnh détache la région de la tutelle du Cambodge en 1698.",
+        "Gia Long règne à partir de 1802, un siècle plus tard.",
+        "Lê Văn Duyệt est vice-roi de Cochinchine à partir de 1812.",
+        "Minh Mạng règne de 1820 à 1841, après Nguyễn Hữu Cảnh."
       ]
     },
     {
       "q": "Quel roi khmer autorise les réfugiés annamites à s'installer à Prey Nokor en 1623 ?",
-      "o": ["Chey Chettha II", "Ang Duong", "Gia Long", "Minh Mạng"],
+      "o": [
+        "Chey Chettha II",
+        "Ang Duong",
+        "Gia Long",
+        "Minh Mạng"
+      ],
       "a": 0,
       "e": "le roi Chey Chettha II du Cambodge (1618 – 1628) autorise des réfugiés annamites qui fuient la guerre civile entre les Trinh et les Nguyễn à s'installer dans la région de Prey Nokor",
       "kind": "person",
@@ -92,21 +131,33 @@
       ]
     },
     {
-      "q": "Quel royaume les émissaires chinois décrivent-ils dans la région ?",
-      "o": ["Fou-nan", "Champā", "Angkor", "Đại Việt"],
+      "q": "Quel évêque joue un rôle de rapprochement entre la France et la cour de Hué ?",
+      "o": [
+        "Pierre Pigneau de Behaine",
+        "Olivier de Puymanel",
+        "Étienne-Théodore Cuenot",
+        "Lê Văn Duyệt"
+      ],
       "a": 0,
-      "e": "des émissaires chinois qui visitèrent la région décrivirent un royaume qu'ils appelèrent Fou-nan",
-      "kind": "place",
+      "e": "Pierre Pigneau de Behaine, évêque en Cochinchine et protecteur du futur empereur Gia Long (dont la famille avait été massacrée par la dynastie rivale des Tây Sơn),",
+      "kind": "person",
+      "f": "Pierre Pigneau de Behaine",
+      "frole": "évêque en Cochinchine, artisan du traité de 1787",
       "w": [
-        "Le Fou-nan est le royaume décrit par les émissaires chinois.",
-        "Le Champā occupe la côte du Centre.",
-        "Angkor est la capitale de l'empire khmer.",
-        "Le Đại Việt est l'État vietnamien au Nord."
+        "Pigneau de Behaine négocie le traité de Versailles de 1787.",
+        "Olivier de Puymanel bâtit la citadelle de Saïgon en 1790.",
+        "Étienne-Théodore Cuenot figure parmi les missionnaires martyrisés.",
+        "Lê Văn Duyệt est le vice-roi annamite de Cochinchine."
       ]
     },
     {
       "q": "En quelle année la Cochinchine est-elle réunifiée au reste du territoire vietnamien ?",
-      "o": ["1949", "1945", "1946", "1955"],
+      "o": [
+        "1949",
+        "1945",
+        "1946",
+        "1955"
+      ],
       "a": 0,
       "e": "En juillet 1949, une fois levés les obstacles juridiques, la Cochinchine peut être réunifiée au reste du territoire vietnamien",
       "kind": "date",
@@ -119,7 +170,12 @@
     },
     {
       "q": "Quelle plante est acclimatée en Cochinchine à partir de 1897 ?",
-      "o": ["Hévéas", "Riz", "Café", "Poivre"],
+      "o": [
+        "Hévéas",
+        "Riz",
+        "Café",
+        "Poivre"
+      ],
       "a": 0,
       "e": "en 1897 ont lieu les premiers essais d'acclimatation d'hévéas, qui connaissent par la suite, dans l'entre-deux-guerres, un véritable boom économique",
       "kind": "concept",

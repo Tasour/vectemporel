@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "Quel roi succède à son frère Rama VIII le 9 juin 1946 ?",
+      "options": [
+        "Bhumibol",
+        "Ananda Mahidol",
+        "Maha Vajiralongkorn",
+        "Prajadhipok"
+      ],
+      "answer": 0,
+      "evidence": "Le prince Bhumibol succède à son frère Rama VIII le 9 juin 1946.",
+      "kind": "person",
+      "f": "Bhumibol",
+      "frole": "roi Rama IX",
+      "why": {
+        "Bhumibol": "Bhumibol devient Rama IX à la mort de son frère, en 1946.",
+        "Ananda Mahidol": "Ananda Mahidol est Rama VIII, mort en 1946.",
+        "Maha Vajiralongkorn": "Maha Vajiralongkorn est son fils et successeur en 2016.",
+        "Prajadhipok": "Prajadhipok, Rama VII, a abdiqué en 1935."
+      }
+    },
+    {
+      "question": "Qui succède à Bhumibol Adulyadej à sa mort en 2016 ?",
+      "options": [
+        "Maha Vajiralongkorn",
+        "Ananda Mahidol",
+        "Prajadhipok",
+        "Bhumibol Adulyadej"
+      ],
+      "answer": 0,
+      "evidence": "Son fils Maha Vajiralongkorn, désigné en 1972 héritier du trône, lui succède.",
+      "kind": "person",
+      "f": "Maha Vajiralongkorn",
+      "frole": "héritier désigné en 1972, roi Rama X",
+      "why": {
+        "Maha Vajiralongkorn": "Maha Vajiralongkorn, héritier depuis 1972, devient Rama X.",
+        "Ananda Mahidol": "Ananda Mahidol est le frère aîné de Bhumibol, mort en 1946.",
+        "Prajadhipok": "Prajadhipok est Rama VII, abdicataire de 1935.",
+        "Bhumibol Adulyadej": "Bhumibol Adulyadej est le roi défunt, Rama IX."
+      }
+    },
+    {
+      "question": "Quel général le roi contraint-il à démissionner après le « Mai noir » de 1992 ?",
+      "options": [
+        "Suchinda Kraprayoon",
+        "Thanom Kittikhachon",
+        "Prapat Charusathien",
+        "Sarit Thanarat"
+      ],
+      "answer": 0,
+      "evidence": "il intervient de nouveau de façon décisive pour contraindre le général Suchinda Kraprayoon à démissionner de son poste de Premier ministre.",
+      "kind": "person",
+      "f": "Suchinda Kraprayoon",
+      "frole": "général contraint à la démission en 1992",
+      "why": {
+        "Suchinda Kraprayoon": "Suchinda démissionne après la répression de mai 1992.",
+        "Thanom Kittikhachon": "Thanom Kittikhachon est poussé à l'exil en 1973.",
+        "Prapat Charusathien": "Prapat Charusathien est exilé en même temps que Thanom.",
+        "Sarit Thanarat": "Sarit Thanarat prend le pouvoir en 1957."
+      }
+    },
+    {
+      "question": "En quelle année Bhumibol est-il couronné sous le nom de Rama IX ?",
+      "options": [
+        "1950",
+        "1946",
+        "1935",
+        "2016"
+      ],
+      "answer": 0,
+      "evidence": "couronné en 1950 sous le nom dynastique de Rama IX",
+      "kind": "date",
+      "why": {
+        "1935": "1935 est l’abdication de Prajadhipok.",
+        "1946": "1946 est l’année de son accession au trône, pas du couronnement.",
+        "1950": "Le couronnement a lieu le 5 mai 1950, sous le nom de Rama IX.",
+        "2016": "2016 est l’année de sa mort."
+      }
+    },
+    {
+      "question": "Dans quelle ville Bhumibol Adulyadej est-il né en 1927 ?",
+      "options": [
+        "Cambridge",
+        "Lausanne",
+        "Bangkok",
+        "Genève"
+      ],
+      "answer": 0,
+      "evidence": "Le prince Bhumibol Adulyadej, fils de Mahidol Adulyadej, prince de Songkla, est né le 5 décembre 1927 à Cambridge (Massachusetts) (États-Unis) où son père étudiait la médecine.",
+      "kind": "place",
+      "why": {
+        "Cambridge": "Il naît à Cambridge, où son père étudie la médecine.",
+        "Lausanne": "Lausanne est la ville suisse où il fait ses études de 1933 à 1945.",
+        "Bangkok": "Bangkok est sa capitale et son lieu de mort.",
+        "Genève": "Genève figure dans le récit de son accident de 1948."
+      }
+    },
+    {
+      "question": "Combien de temps le règne de Bhumibol a-t-il duré ?",
+      "options": [
+        "70 ans",
+        "60 ans",
+        "80 ans",
+        "50 ans"
+      ],
+      "answer": 0,
+      "evidence": "Son règne, d'une durée de 70 ans, quatre mois et quatre jours, est alors le onzième règne asiatique le plus long de l'histoire.",
+      "kind": "number",
+      "why": {
+        "70 ans": "Soixante-dix ans, quatre mois et quatre jours de règne.",
+        "60 ans": "Soixante ans est l'âge du jubilé de diamant célébré en 2006.",
+        "80 ans": "Quatre-vingts ans dépassent la durée réelle.",
+        "50 ans": "Cinquante ans sous-estiment fortement le règne."
+      }
+    },
+    {
+      "question": "À combien la fortune du roi est-elle estimée en 2012 ?",
+      "options": [
+        "21 milliards d'euros",
+        "12 milliards d’euros",
+        "48 milliards d'euros",
+        "2 milliards d'euros"
+      ],
+      "answer": 0,
+      "evidence": "Sa fortune, estimée en 2012 à 21 milliards d'euros voire près de 27 milliards d'euros (soit 16 % du PIB thaïlandais), fait de lui l'un des hommes les plus riches de la planète.",
+      "kind": "number",
+      "why": {
+        "21 milliards d'euros": "L'estimation de 2012 atteint 21 milliards d'euros, voire 27.",
+        "12 milliards d’euros": "12 milliards sont très en dessous des estimations publiées.",
+        "48 milliards d'euros": "48 milliards correspondent au haut de la fourchette de 2016.",
+        "2 milliards d'euros": "2 milliards n'ont aucun rapport avec les chiffres cités."
+      }
+    },
+    {
+      "question": "Quel effet l'intervention du roi a-t-elle en octobre 1973 ?",
+      "options": [
+        "Elle pousse à l’exil les dictateurs",
+        "Elle instaure la loi martiale",
+        "Elle annule les élections",
+        "Elle dissout le parlement"
+      ],
+      "answer": 0,
+      "evidence": "l'intervention du roi Bhumibol est décisive : elle pousse à l'exil les dictateurs Thanom Kittikhachon et Prapat Charusathien",
+      "kind": "event",
+      "why": {
+        "Elle pousse à l’exil les dictateurs": "Le roi obtient le départ en exil de Thanom et Prapat.",
+        "Elle instaure la loi martiale": "La loi martiale n'est pas ce que déclenche son intervention.",
+        "Elle annule les élections": "Aucune annulation d'élections n'est mentionnée.",
+        "Elle dissout le parlement": "La dissolution du parlement n'est pas évoquée ici."
+      }
+    },
+    {
+      "question": "Quelle fête nationale coïncide avec l'anniversaire du roi ?",
+      "options": [
+        "La fête des pères",
+        "La fête des récoltes",
+        "La fête du riz",
+        "La fête du bouddhisme"
+      ],
+      "answer": 0,
+      "evidence": "Par tradition, le jour anniversaire du roi est aussi celui de la fête des pères en Thaïlande, tout comme celui de l'anniversaire de la reine est celui de la fête des mères.",
+      "kind": "concept",
+      "why": {
+        "La fête des pères": "L'anniversaire du roi est la fête des pères.",
+        "La fête des récoltes": "La fête des mères correspond à l'anniversaire de la reine.",
+        "La fête du riz": "La fête du riz est une fête agricole, sans lien royal.",
+        "La fête du bouddhisme": "Les fêtes bouddhiques suivent le calendrier lunaire."
+      }
+    },
+    {
+      "question": "En quelle année la monarchie absolue devient-elle constitutionnelle au Siam ?",
+      "options": [
+        "1932",
+        "1782",
+        "1946",
+        "1950"
+      ],
+      "answer": 0,
+      "evidence": "En 1932, la monarchie absolue est devenue constitutionnelle sur le modèle britannique, à la suite d'une révolution militaire et populaire.",
+      "kind": "date",
+      "why": {
+        "1782": "1782 est la fondation de la dynastie Chakri.",
+        "1932": "1932 met fin à la monarchie absolue.",
+        "1946": "1946 est l'accession de Bhumibol au trône.",
+        "1950": "1950 est son couronnement."
+      }
+    }
+  ]
+}

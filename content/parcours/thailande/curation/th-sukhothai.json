@@ -55,21 +55,23 @@
       }
     },
     {
-      "question": "Quel peuple contrôle Sukhothaï avant la reprise de 1239 ?",
+      "question": "Quel nom de règne prend Bangklanghao, premier souverain de la dynastie Phra Ruang ?",
       "options": [
-        "Môns",
-        "Birmans",
-        "Khmers",
-        "Chams"
+        "Sri Indrathit",
+        "Ramkhamhaeng",
+        "Loethai",
+        "Thammaracha II"
       ],
       "answer": 0,
-      "evidence": "Deux frères, Po Khun Bangklanghao et Po Khun Phameung (Po Khun était un titre de noblesse) arrachèrent Sukhothai aux Môns en 1239.",
+      "evidence": "Bangklanghao gouverna Sukhothai sous le nom de Sri Indrathit et fut le premier souverain de la dynastie Phra Ruang.",
       "kind": "person",
+      "f": "Sri Indrathit",
+      "frole": "premier souverain de la dynastie Phra Ruang",
       "why": {
-        "Môns": "Sukhothaï est reprise aux Môns par deux frères.",
-        "Birmans": "Les Birmans détruisent Ayutthaya, pas Sukhothaï.",
-        "Khmers": "Les Khmers contrôlent la région avant les Môns de Lavo.",
-        "Chams": "Les Chams occupent le centre du Viêt Nam actuel."
+        "Sri Indrathit": "Sri Indrathit est le nom de règne de Bangklanghao, qui prend Sukhothaï aux Môns.",
+        "Ramkhamhaeng": "Ramkhamhaeng, frère de Po Khun Banmeaung, règne de 1239 à 1317.",
+        "Loethai": "Loethai, fils de Ramkhamhaeng, règne de 1298 à 1323.",
+        "Thammaracha II": "Thammaracha II doit devenir vassal d’Ayutthaya en 1378."
       }
     },
     {
@@ -117,8 +119,10 @@
         "Trailokanat"
       ],
       "answer": 0,
-      "evidence": "figuré sur la fameuse découverte par le roi Mongkut (Rama IV) 600 ans plus tard",
+      "evidence": "figuré sur la fameuse découverte par le roi Mongkut (Rama IV) 600 ans plus tard, une stèle qui évoque de manière idyllique la vie des Thaïs à Sukhothai",
       "kind": "person",
+      "f": "Mongkut",
+      "frole": "roi de Siam qui retrouve la stèle",
       "why": {
         "Mongkut": "Mongkut, Rama IV, retrouve la stèle au XIXe siècle.",
         "Ramkhamhaeng": "Ramkhamhaeng est l'auteur de l'inscription, pas son découvreur.",
@@ -163,21 +167,23 @@
       }
     },
     {
-      "question": "Quel royaume succède à Sukhothaï comme puissance dominante ?",
+      "question": "Quel frère de Po Khun Banmeaung agrandit le royaume aux dépens des voisins ?",
       "options": [
-        "Ayutthaya",
-        "Phitsanulok",
-        "Lopburi",
-        "Chiang Mai"
+        "Ramkhamhaeng",
+        "Sri Indrathit",
+        "Loethai",
+        "Saluethai"
       ],
       "answer": 0,
-      "evidence": "Sukhothaï était la, suivie par Ayutthaya, puis Thonburi et enfin Rattanakosin (l'actuelle Bangkok).",
-      "kind": "place",
+      "evidence": "Po Khun Banmeaung et son frère Ramkhamhaeng (r. 1239-1317) agrandirent le royaume aux dépens des civilisations voisines.",
+      "kind": "person",
+      "f": "Ramkhamhaeng",
+      "frole": "roi bâtisseur de Sukhothaï",
       "why": {
-        "Ayutthaya": "Ayutthaya prend le relais à partir de 1350.",
-        "Phitsanulok": "Phitsanulok est une capitale de repli du royaume finissant.",
-        "Lopburi": "Lopburi appartient au royaume de Lavo.",
-        "Chiang Mai": "Chiang Mai est la capitale du Lanna, au nord."
+        "Ramkhamhaeng": "Ramkhamhaeng étend le royaume vers le sud, le nord et l’ouest.",
+        "Sri Indrathit": "Sri Indrathit est le nom de règne de Bangklanghao, premier souverain.",
+        "Loethai": "Loethai, son fils, voit au contraire les vassaux s’émanciper.",
+        "Saluethai": "Saluethai transfère la capitale à Phitsanulok en 1419."
       }
     }
   ]

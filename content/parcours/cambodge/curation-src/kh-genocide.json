@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "Combien de morts la politique du Kampuchéa démocratique cause-t-elle ?",
-      "o": ["entre 1,5 et 2 millions", "entre 100 000 et 300 000", "entre 5 et 6 millions", "entre 3 et 4 millions"],
+      "o": [
+        "entre 1,5 et 2 millions",
+        "entre 100 000 et 300 000",
+        "entre 5 et 6 millions",
+        "entre 3 et 4 millions"
+      ],
       "a": 0,
       "e": "dont la politique cause entre 1,5 et 2 millions de morts",
       "kind": "number",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quelle part de la population représente le chiffre de 1,7 million retenu par Yale ?",
-      "o": ["21 %", "10 %", "35 %", "50 %"],
+      "o": [
+        "21 %",
+        "10 %",
+        "35 %",
+        "50 %"
+      ],
       "a": 0,
       "e": "soit 21 % de la population cambodgienne de l'époque",
       "kind": "number",
@@ -28,7 +38,12 @@
     },
     {
       "q": "De quel pays provient l'essentiel de l'aide étrangère aux Khmers rouges ?",
-      "o": ["la Chine", "l'Union soviétique", "le Viêt Nam", "les États-Unis"],
+      "o": [
+        "la Chine",
+        "l'Union soviétique",
+        "le Viêt Nam",
+        "les États-Unis"
+      ],
       "a": 0,
       "e": "On estime qu'au moins 90 % de l'aide étrangère aux Khmers rouges provient de la Chine",
       "kind": "place",
@@ -41,33 +56,50 @@
     },
     {
       "q": "Quel prétexte est donné aux habitants pour évacuer Phnom Penh ?",
-      "o": ["un bombardement de la ville par les États-Unis", "une offensive vietnamienne", "une famine imminente", "un typhon"],
+      "o": [
+        "un prochain bombardement de la ville par les États-Unis",
+        "une offensive vietnamienne",
+        "une famine imminente",
+        "un typhon"
+      ],
       "a": 0,
       "e": "afin d'échapper à un prochain bombardement de la ville par les États-Unis",
       "kind": "concept",
       "w": [
-        "Les soldats annoncent un bombardement américain imminent.",
+        "Les soldats annoncent un prochain bombardement américain de la ville.",
         "Aucune offensive vietnamienne n'est invoquée.",
         "La famine n'est pas le prétexte annoncé aux habitants.",
         "Aucun typhon n'est mentionné."
       ]
     },
     {
-      "q": "Quel quota de paddy est fixé par hectare dans le plan de 1976 ?",
-      "o": ["trois tonnes", "une tonne", "six tonnes", "dix tonnes"],
+      "q": "Quel prince s'allie aux Khmers rouges après avoir été renversé ?",
+      "o": [
+        "Sihanouk",
+        "Lon Nol",
+        "Sisowath Sirik Matak",
+        "Pol Pot"
+      ],
       "a": 0,
-      "e": "la population se voit fixer un quota de trois tonnes de paddy de riz à l'hectare",
-      "kind": "number",
+      "e": "Sihanouk s'est allié aux Khmers rouges, ce qui a massivement contribué à leur recrutement et a aggravé la guerre civile cambodgienne qui avait commencé en 1967.",
+      "kind": "person",
+      "f": "Sihanouk",
+      "frole": "prince renversé en 1970",
       "w": [
-        "Le quota est de trois tonnes, un triplement par rapport à 1970.",
-        "Une tonne correspond au niveau antérieur.",
-        "Six tonnes doublent un objectif déjà irréaliste.",
-        "Dix tonnes sont hors de portée des rizières."
+        "Sihanouk rejoint les Khmers rouges et grossit leurs rangs.",
+        "Lon Nol renverse Sihanouk le 18 mars 1970.",
+        "Sirik Matak est le vice-Premier ministre du coup d'État.",
+        "Pol Pot dirige le régime qui sort vainqueur de la guerre."
       ]
     },
     {
       "q": "Quand la qualification de génocide est-elle reconnue en droit international ?",
-      "o": ["2018", "1979", "2004", "2010"],
+      "o": [
+        "2018",
+        "1979",
+        "2004",
+        "2010"
+      ],
       "a": 0,
       "e": "Ce n'est qu'en novembre 2018, lors d'une nouvelle condamnation de Khieu Samphân et Nuon Chea, que la qualification de génocide est reconnue sur le plan du droit international",
       "kind": "date",
@@ -80,7 +112,12 @@
     },
     {
       "q": "Quelles minorités sont reconnues victimes de génocide par le tribunal ?",
-      "o": ["les Vietnamiens et les Chams", "les Chinois et les Khmers Loeu", "les Thaïs et les Lao", "les Japonais et les Coréens"],
+      "o": [
+        "un génocide des Vietnamiens et un génocide des Chams",
+        "un génocide des Chinois et des Khmers Loeu",
+        "un génocide des Thaïs et des Lao",
+        "un génocide des Japonais et des Coréens"
+      ],
       "a": 0,
       "e": "sont ainsi admis un génocide des Vietnamiens et un génocide des Chams",
       "kind": "concept",
@@ -93,7 +130,12 @@
     },
     {
       "q": "Quelle peine punit la négation du génocide au Cambodge ?",
-      "o": ["de 1 à 5 ans de prison", "de 5 à 10 ans de prison", "de 10 à 20 ans de prison", "la réclusion à perpétuité"],
+      "o": [
+        "de 1 à 5 ans de prison",
+        "de 5 à 10 ans de prison",
+        "de 10 à 20 ans de prison",
+        "la réclusion à perpétuité"
+      ],
       "a": 0,
       "e": "Le déni ou la minimisation du génocide est un crime passible d'une peine de 1 à 5 ans de prison",
       "kind": "concept",
@@ -105,29 +147,43 @@
       ]
     },
     {
-      "q": "Quand Ta Mok meurt-il en prison, avant son procès ?",
-      "o": ["2006", "1999", "2010", "2018"],
+      "q": "Quel dirigeant khmer rouge meurt en prison en 2006 avant d'être jugé ?",
+      "o": [
+        "Ta Mok",
+        "Pol Pot",
+        "Nuon Chea",
+        "Khieu Samphân"
+      ],
       "a": 0,
       "e": "Capturé en 1999, Ta Mok est mort en prison en 2006 avant de pouvoir être jugé.",
-      "kind": "date",
+      "kind": "person",
+      "f": "Ta Mok",
+      "frole": "commandant militaire khmer rouge",
       "w": [
-        "Ta Mok meurt en 2006, avant tout jugement.",
-        "1999 est l'année de sa capture.",
-        "2010 est la condamnation de Douch.",
-        "2018 est le jugement pour génocide."
+        "Ta Mok, capturé en 1999, meurt en détention en 2006.",
+        "Pol Pot meurt en 1998, détenu par ses propres hommes.",
+        "Nuon Chea est jugé et condamné en 2014 puis 2018.",
+        "Khieu Samphân est condamné pour génocide en 2018."
       ]
     },
     {
-      "q": "Quelle fourchette les estimations du nombre de morts couvrent-elles ?",
-      "o": ["entre 250 000 et 3 100 000", "entre 50 000 et 200 000", "entre 4 et 5 millions", "entre 10 000 et 100 000"],
+      "q": "Qui est le chef principal des Khmers rouges sous le Kampuchéa démocratique ?",
+      "o": [
+        "Pol Pot",
+        "Nuon Chea",
+        "Khieu Samphân",
+        "Ieng Sary"
+      ],
       "a": 0,
-      "e": "Il varie entre 250000 et 3100000 morts pour la période allant d'avril 1975 à janvier 1979",
-      "kind": "number",
+      "e": "Durant ces quatre années, les Khmers rouges, dont le chef principal est Pol Pot, dirigent un régime connu sous le nom officiel de Kampuchéa démocratique, qui soumet la population à une dictature d'une rare violence et dont la politique cause entre 1,5 et 2 millions de morts.",
+      "kind": "person",
+      "f": "Pol Pot",
+      "frole": "chef principal des Khmers rouges",
       "w": [
-        "Les estimations vont de 250 000 à 3,1 millions de morts.",
-        "Cinquante à deux cent mille sont bien trop bas.",
-        "Quatre à cinq millions dépassent les plus hautes estimations.",
-        "Dix à cent mille ignorent l'ampleur du bilan."
+        "Pol Pot dirige le Kampuchéa démocratique de 1975 à 1979.",
+        "Nuon Chea est le numéro deux du régime, dit « frère numéro deux ».",
+        "Khieu Samphân est le chef de l'État du Kampuchéa démocratique.",
+        "Ieng Sary est le ministre des Affaires étrangères du régime."
       ]
     }
   ]

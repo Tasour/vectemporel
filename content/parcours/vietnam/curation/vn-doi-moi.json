@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année le Viêt Nam lance-t-il la réforme du Đổi mới ?",
+      "options": [
+        "1986",
+        "1976",
+        "1995",
+        "2007"
+      ],
+      "answer": 0,
+      "evidence": "est une réforme économique majeure entamée par le Viêt Nam à partir de 1986",
+      "kind": "date",
+      "why": {
+        "1976": "1976 est l'année de la réunification et du système centralisé.",
+        "1986": "Le Đổi mới est lancé à partir de 1986.",
+        "1995": "1995 est l'année de l'entrée dans l'ASEAN.",
+        "2007": "2007 est l'année de l'adhésion à l'OMC."
+      }
+    },
+    {
+      "question": "Quel congrès du Parti communiste décide du lancement du Đổi mới ?",
+      "options": [
+        "Sixième",
+        "Quatrième",
+        "Huitième",
+        "Dixième"
+      ],
+      "answer": 0,
+      "evidence": "au travers du sixième congrès du Parti communiste décide de lancer son initiative de renouveau économique « Đổi mới » en 1986.",
+      "kind": "event",
+      "why": {
+        "Sixième": "Le sixième congrès du Parti décide le renouveau économique en 1986.",
+        "Quatrième": "Le quatrième congrès se tient en 1976, au moment de la réunification.",
+        "Huitième": "Le huitième congrès appartient à la décennie suivante.",
+        "Dixième": "Le dixième congrès est bien postérieur au lancement du Đổi mới."
+      }
+    },
+    {
+      "question": "Quelle libéralisation la réforme n'a-t-elle pas immédiatement entraînée, contrairement à la perestroïka ?",
+      "options": [
+        "Une libéralisation politique",
+        "Une libéralisation des prix",
+        "Une libéralisation du commerce",
+        "Une libéralisation des investissements"
+      ],
+      "answer": 0,
+      "evidence": "Contrairement à la perestroïka soviétique, la réforme n'a pas été immédiatement suivie d'une libéralisation politique.",
+      "kind": "concept",
+      "why": {
+        "Une libéralisation politique": "La réforme reste économique : le pouvoir politique ne s'ouvre pas.",
+        "Une libéralisation des prix": "Les prix sont libéralisés dans le cadre du Đổi mới.",
+        "Une libéralisation du commerce": "Le commerce extérieur est ouvert aux investisseurs.",
+        "Une libéralisation des investissements": "Les investissements étrangers sont autorisés dès 1987."
+      }
+    },
+    {
+      "question": "Quelle part de la population vit au seuil de la pauvreté sous le système centralisé ?",
+      "options": [
+        "Plus de 70 pour cent",
+        "Plus de 30 pour cent",
+        "Plus de 90 pour cent",
+        "Plus de 50 pour cent"
+      ],
+      "answer": 0,
+      "evidence": "La performance économique sous un système économique centralisé était inadéquate et a entraîné plusieurs pénuries de denrées alimentaires, un développement industriel limité, des infrastructures mal adaptées et plus de 70 pour cent",
+      "kind": "number",
+      "why": {
+        "Plus de 70 pour cent": "Plus de 70 pour cent de la population vit alors au seuil de pauvreté.",
+        "Plus de 30 pour cent": "30 pour cent sous-estime la pauvreté décrite par l'article.",
+        "Plus de 90 pour cent": "90 pour cent dépasse le chiffre donné par l'article.",
+        "Plus de 50 pour cent": "50 pour cent est inférieur au chiffre de l'article."
+      }
+    },
+    {
+      "question": "Quelle résolution du Politburo rétablit une agriculture privée ?",
+      "options": [
+        "La résolution numéro 10",
+        "La résolution numéro 16",
+        "La résolution numéro 6",
+        "La résolution numéro 12"
+      ],
+      "answer": 0,
+      "evidence": "Le Politburo adopte la résolution numéro 10 en sur la rénovation du mode de gestion en agriculture.",
+      "kind": "concept",
+      "why": {
+        "La résolution numéro 10": "La résolution 10 organise le retour à une agriculture privée.",
+        "La résolution numéro 16": "La résolution 16 garantit la propriété des entrepreneurs privés.",
+        "La résolution numéro 6": "La résolution 6 ne porte pas sur l'agriculture.",
+        "La résolution numéro 12": "La résolution 12 ne figure pas parmi les textes cités."
+      }
+    },
+    {
+      "question": "Pour combien d'années l'usage de la terre est-il concédé aux paysans ?",
+      "options": [
+        "Quinze ans",
+        "Cinq ans",
+        "Vingt ans",
+        "Trente ans"
+      ],
+      "answer": 0,
+      "evidence": "L’usage de la terre est concédé pour une durée de quinze ans à condition de payer les diverses taxes.",
+      "kind": "number",
+      "why": {
+        "Quinze ans": "La concession d'usage dure quinze ans, taxes payées.",
+        "Cinq ans": "Cinq ans est inférieur à la durée prévue.",
+        "Vingt ans": "Vingt ans dépasse la durée prévue.",
+        "Trente ans": "Trente ans correspond à la durée des droits fonciers des coentreprises en 1992."
+      }
+    },
+    {
+      "question": "En quelle année le droit d'utilisation de la terre devient-il transférable ?",
+      "options": [
+        "1993",
+        "1986",
+        "1992",
+        "1995"
+      ],
+      "answer": 0,
+      "evidence": "En 1993, le droit d'utilisation de la terre devient transférable.",
+      "kind": "date",
+      "why": {
+        "1986": "1986 est le lancement du Đổi mới.",
+        "1992": "1992 est l'année de la révision de la loi sur les investissements.",
+        "1993": "Le droit d'usage de la terre devient transférable en 1993.",
+        "1995": "1995 est l'année de l'entrée dans l'ASEAN."
+      }
+    },
+    {
+      "question": "Quel montant les investissements directs étrangers atteignent-ils en 1997 ?",
+      "options": [
+        "2.6 milliards de dollars",
+        "1 milliard de dollars",
+        "5 milliards de dollars",
+        "10 milliards de dollars"
+      ],
+      "answer": 0,
+      "evidence": "à un influx des IDE qui comptabilise 180 millions de dollars américains en 1990 et suivi de 2.6 milliards de dollars américains en 1997",
+      "kind": "number",
+      "why": {
+        "2.6 milliards de dollars": "Les IDE atteignent 2,6 milliards de dollars en 1997.",
+        "1 milliard de dollars": "1 milliard est inférieur au montant atteint en 1997.",
+        "5 milliards de dollars": "5 milliards est supérieur au montant de 1997.",
+        "10 milliards de dollars": "10 milliards est très au-dessus du montant atteint."
+      }
+    },
+    {
+      "question": "En quelle année le Viêt Nam entre-t-il à l'OMC ?",
+      "options": [
+        "2007",
+        "1995",
+        "1986",
+        "2018"
+      ],
+      "answer": 0,
+      "evidence": "lui ont permis son entrée à l’OMC. en 2007.",
+      "kind": "date",
+      "why": {
+        "1986": "1986 est l'année du lancement du Đổi mới.",
+        "1995": "1995 est l'année de l'entrée dans l'ASEAN.",
+        "2007": "Le Viêt Nam adhère à l'OMC en 2007.",
+        "2018": "2018 est une année de forte croissance, pas l'adhésion à l'OMC."
+      }
+    },
+    {
+      "question": "Quel rang le Vietnam occupe-t-il parmi les exportateurs de riz ?",
+      "options": [
+        "Le 2ème exportateur",
+        "Le 1er exportateur",
+        "Le 3ème exportateur",
+        "Le 5ème exportateur"
+      ],
+      "answer": 0,
+      "evidence": "le Vietnam à devenir le 2ème exportateur de riz (derrière la Thaïlande).",
+      "kind": "number",
+      "why": {
+        "Le 2ème exportateur": "Le Vietnam devient le 2ème exportateur mondial de riz.",
+        "Le 1er exportateur": "Le 1er exportateur est la Thaïlande.",
+        "Le 3ème exportateur": "Le 3ème rang ne correspond pas au rang atteint.",
+        "Le 5ème exportateur": "Le 5ème rang est très inférieur au rang décrit."
+      }
+    }
+  ]
+}

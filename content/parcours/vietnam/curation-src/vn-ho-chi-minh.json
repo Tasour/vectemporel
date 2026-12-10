@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "Quel jour Hô Chi Minh naît-il à Hoàng Trù ?",
-      "o": ["Le 19 mai 1890", "Le 5 juin 1911", "Le 2 septembre 1945", "Le 2 septembre 1969"],
+      "o": [
+        "Le 19 mai 1890",
+        "Le 5 juin 1911",
+        "Le 2 septembre 1945",
+        "Le 2 septembre 1969"
+      ],
       "a": 0,
       "e": "Nguyên Sinh Cung naît le 19 mai 1890 à Hoàng Trù dans une famille de lettrés-fonctionnaires",
       "kind": "event",
@@ -15,7 +20,12 @@
     },
     {
       "q": "En quelle année Nguyễn Tất Thành embarque-t-il pour la France ?",
-      "o": ["1911", "1920", "1930", "1941"],
+      "o": [
+        "1911",
+        "1920",
+        "1930",
+        "1941"
+      ],
       "a": 0,
       "e": "Le 5 juin 1911 Nguyên Tât Thanh embarque à Saïgon sur le paquebot mixte Amiral Latouche-Tréville",
       "kind": "date",
@@ -28,7 +38,12 @@
     },
     {
       "q": "En quelle année Hô Chi Minh fonde-t-il le Parti communiste vietnamien ?",
-      "o": ["1930", "1920", "1941", "1945"],
+      "o": [
+        "1930",
+        "1920",
+        "1941",
+        "1945"
+      ],
       "a": 0,
       "e": "Fondateur du Parti communiste vietnamien en 1930",
       "kind": "date",
@@ -40,21 +55,33 @@
       ]
     },
     {
-      "q": "Quel pseudonyme signifie « Nguyễn le patriote » ?",
-      "o": ["Nguyễn Ái Quốc", "Nguyễn Tất Thành", "Nguyễn Sinh Cung", "Hồ Chí Minh"],
+      "q": "À qui Hô Chi Minh confie-t-il en 1944 l'embryon de l'armée de libération ?",
+      "o": [
+        "Võ Nguyên Giáp",
+        "Phạm Văn Đồng",
+        "Lê Duẩn",
+        "Ngô Đình Diệm"
+      ],
       "a": 0,
-      "e": "Nguyễn Ái Quốc (« Nguyễn le patriote ») dans les deux décennies suivantes",
+      "e": "En décembre 1944, il crée une « brigade de propagande armée pour la libération du Viêt Nam », embryon de l'armée de libération, confiée à Võ Nguyên Giáp.",
       "kind": "person",
+      "f": "Võ Nguyên Giáp",
+      "frole": "chef de l'embryon de l'armée de libération en 1944",
       "w": [
-        "Nguyễn Ái Quốc, employé dans les années 1920 et 1930.",
-        "Nguyễn Tất Thành est son nom d'adolescence, vers dix ans.",
-        "Nguyễn Sinh Cung est son nom de naissance.",
-        "Hồ Chi Minh, « Hô à la volonté éclairée », vient en 1941."
+        "Võ Nguyên Giáp reçoit la brigade de propagande armée en 1944.",
+        "Phạm Văn Đồng est rencontré par Hô Chi Minh avant 1945.",
+        "Lê Duẩn prend la direction du Parti en 1963.",
+        "Ngô Đình Diệm dirige le Sud à partir de 1954."
       ]
     },
     {
       "q": "Quel jour Hô Chi Minh lit-il la déclaration d'indépendance à Hanoï ?",
-      "o": ["Le 2 septembre", "Le 25 août", "Le 29 août", "Le 6 mars"],
+      "o": [
+        "Le 2 septembre",
+        "Le 25 août",
+        "Le 29 août",
+        "Le 6 mars"
+      ],
       "a": 0,
       "e": "Le 2 septembre, il lit la déclaration d'indépendance de la république démocratique du Viêt Nam devant le palais du gouverneur général",
       "kind": "event",
@@ -66,21 +93,33 @@
       ]
     },
     {
-      "q": "Quel nom porte le front politique créé en 1941 ?",
-      "o": ["Việt Minh", "FNL", "Pathet Lao", "Khmer Issarak"],
+      "q": "Quel dirigeant écarte Hô Chi Minh de la direction du Parti en 1963 ?",
+      "o": [
+        "Lê Duẩn",
+        "Võ Nguyên Giáp",
+        "Phạm Văn Đồng",
+        "Trường Chinh"
+      ],
       "a": 0,
-      "e": "plus connue sous le nom raccourci de Việt Minh",
+      "e": "En 1963, la direction du Parti communiste du Nord-Viêt Nam connaît cependant un changement de direction, avec l’arrivée de Lê Duẩn et Lê Duc Tho, partisans d’une lutte à outrance qui écartent Hô Chi Minh.",
       "kind": "person",
+      "f": "Lê Duẩn",
+      "frole": "dirigeant qui écarte Hô Chi Minh en 1963",
       "w": [
-        "Le Việt Minh est l'Alliance pour l'indépendance du Vietnam.",
-        "Le FNL naît en 1960, dans le Sud.",
-        "Le Pathet Lao est le mouvement communiste laotien.",
-        "Le Khmer Issarak est un mouvement cambodgien."
+        "Lê Duẩn arrive à la direction en 1963 avec les partisans de la lutte à outrance.",
+        "Võ Nguyên Giáp commande l'armée, il ne prend pas la direction du Parti.",
+        "Phạm Văn Đồng est Premier ministre du Nord.",
+        "Trường Chinh dirige le Parti avant 1956."
       ]
     },
     {
       "q": "Quelle ville est rebaptisée en son honneur en 1975 ?",
-      "o": ["Saïgon", "Hanoï", "Hué", "Đà Nẵng"],
+      "o": [
+        "Saïgon",
+        "Hanoï",
+        "Hué",
+        "Đà Nẵng"
+      ],
       "a": 0,
       "e": "La ville la plus peuplée du Viêt Nam, anciennement nommée Saïgon, est rebaptisée Hô Chi Minh-Ville (Thành Phố Hồ Chí Minh) en son honneur en 1975.",
       "kind": "place",
@@ -92,21 +131,33 @@
       ]
     },
     {
-      "q": "En quelle année Hô Chi Minh soutient-il la création du FNL ?",
-      "o": ["1960", "1954", "1965", "1968"],
+      "q": "Quel dirigeant du Sud refuse de reconnaître les accords de Genève ?",
+      "o": [
+        "Ngô Đình Diệm",
+        "Bảo Đại",
+        "Lê Duẩn",
+        "Võ Nguyên Giáp"
+      ],
       "a": 0,
-      "e": "En 1960, il soutient la création du Front national de libération du Sud Việt Nam (FNL), bientôt surnommé « Việt Cộng »",
-      "kind": "date",
+      "e": "Les accords de Genève prévoient également l’organisation d'élections libres et l'unification du pays, mais les États-Unis soutiennent dans le Sud un coup d’État portant au pouvoir Ngô Đình Diệm, qui refuse de reconnaitre ces accords.",
+      "kind": "person",
+      "f": "Ngô Đình Diệm",
+      "frole": "dirigeant du Sud qui refuse les accords de Genève",
       "w": [
-        "1960 : création du FNL dans le Sud.",
-        "1954 est la partition issue de Genève.",
-        "1965 est l'entrée massive des États-Unis dans la guerre.",
-        "1968 est l'offensive du Tết et l'ouverture des négociations."
+        "Ngô Đình Diệm arrive au pouvoir en 1954 et refuse les élections prévues.",
+        "Bảo Đại est écarté du pouvoir par le référendum de 1955.",
+        "Lê Duẩn dirige le Parti au Nord à partir de 1963.",
+        "Võ Nguyên Giáp commande l'armée populaire au Nord."
       ]
     },
     {
       "q": "Quelle proportion de Vietnamiens aurait voté pour Hô Chi Minh selon l'administration Eisenhower ?",
-      "o": ["80 %", "60 %", "50 %", "95 %"],
+      "o": [
+        "80 %",
+        "60 %",
+        "50 %",
+        "95 %"
+      ],
       "a": 0,
       "e": "L'administration Eisenhower estimait, en 1956, que la proportion de Vietnamiens qui auraient voté en faveur de Hồ Chí Minh était de près de 80 %.",
       "kind": "number",
@@ -119,7 +170,12 @@
     },
     {
       "q": "En quelle année Hô Chi Minh meurt-il ?",
-      "o": ["1969", "1945", "1954", "1975"],
+      "o": [
+        "1969",
+        "1945",
+        "1954",
+        "1975"
+      ],
       "a": 0,
       "e": "mais meurt le 2 septembre 1969",
       "kind": "date",

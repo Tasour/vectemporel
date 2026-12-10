@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année meurt le roi Chulalongkorn ?",
-      "o": ["1910", "1868", "1853", "1895"],
+      "o": [
+        "1910",
+        "1868",
+        "1853",
+        "1895"
+      ],
       "a": 0,
       "e": "Il meurt le 23 octobre 1910",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quel rang Rama V occupe-t-il dans la dynastie Chakri ?",
-      "o": ["Le cinquième", "Le premier", "Le troisième", "Le neuvième"],
+      "o": [
+        "Le cinquième",
+        "Le premier",
+        "Le troisième",
+        "Le neuvième"
+      ],
       "a": 0,
       "e": "Il est le cinquième roi de la dynastie Chakri",
       "kind": "number",
@@ -28,7 +38,12 @@
     },
     {
       "q": "Qui est le père de Chulalongkorn ?",
-      "o": ["Rama IV", "Rama III", "Rama Ier", "Rama VI"],
+      "o": [
+        "Rama IV",
+        "Rama III",
+        "Rama Ier",
+        "Rama VI"
+      ],
       "a": 0,
       "e": "Fils aîné du roi Rama IV, il est né à Bangkok le 20 septembre 1853.",
       "kind": "person",
@@ -37,11 +52,18 @@
         "Rama III précède Rama IV.",
         "Rama Ier fonde la dynastie en 1782.",
         "Rama VI lui succède en 1910."
-      ]
+      ],
+      "f": "Rama IV",
+      "frole": "père de Chulalongkorn, roi avant lui"
     },
     {
       "q": "En quelle année l'esclavage est-il aboli au Siam ?",
-      "o": ["1895", "1874", "1885", "1909"],
+      "o": [
+        "1895",
+        "1874",
+        "1885",
+        "1909"
+      ],
       "a": 0,
       "e": "est aboli le 31 mars 1895",
       "kind": "date",
@@ -54,7 +76,12 @@
     },
     {
       "q": "En quelle année les services postaux sont-ils organisés ?",
-      "o": ["1885", "1893", "1895", "1902"],
+      "o": [
+        "1885",
+        "1893",
+        "1895",
+        "1902"
+      ],
       "a": 0,
       "e": "il organise les services postaux (1885)",
       "kind": "date",
@@ -66,21 +93,33 @@
       ]
     },
     {
-      "q": "En quelle année le système décimal est-il imposé ?",
-      "o": ["1908", "1902", "1895", "1874"],
+      "q": "Quel roi de Siam, dont les réformes abolissent l’esclavage, règne de 1868 à 1910 ?",
+      "o": [
+        "Chulalongkorn",
+        "Mongkut",
+        "Vajiravudh",
+        "Prajadhipok"
+      ],
       "a": 0,
-      "e": "le système décimal imposé en 1908",
-      "kind": "date",
+      "e": "Rama V, aussi connu sous le nom de Chulalongkorn (thaï : จุฬาลงกรณ์), né le à Bangkok et mort le dans cette ville, est roi de Siam de 1868 à 1910.",
+      "kind": "person",
+      "f": "Chulalongkorn",
+      "frole": "roi Rama V, modernisateur du Siam",
       "w": [
-        "Le système décimal est imposé en 1908.",
-        "1902 est l'année des billets de banque.",
-        "1895 est l'année de l'abolition de l'esclavage.",
-        "1874 est l'année du musée national."
+        "Chulalongkorn, Rama V, règne 42 ans et abolit l’esclavage en 1895.",
+        "Mongkut, Rama IV, règne de 1851 à 1868, avant lui.",
+        "Vajiravudh, Rama VI, lui succède de 1910 à 1925.",
+        "Prajadhipok, Rama VII, règne de 1925 à 1935."
       ]
     },
     {
       "q": "À quel pays le Siam cède-t-il des territoires frontaliers de la Malaisie ?",
-      "o": ["Au Royaume-Uni", "À la France", "Aux Pays-Bas", "Au Portugal"],
+      "o": [
+        "Au Royaume-Uni",
+        "À la France",
+        "Aux Pays-Bas",
+        "Au Portugal"
+      ],
       "a": 0,
       "e": "et des territoires frontaliers de la Malaisie au Royaume-Uni (Traité anglo-siamois de 1909)",
       "kind": "place",
@@ -93,7 +132,12 @@
     },
     {
       "q": "Quel expert en droit Rama V nomme-t-il conseiller général ?",
-      "o": ["Gustave Rolin-Jaequemyns", "Anna Leonowens", "Sunandha Kumariratana", "Nibha Nobhadol"],
+      "o": [
+        "Gustave Rolin-Jaequemyns",
+        "Anna Leonowens",
+        "Sunandha Kumariratana",
+        "Nibha Nobhadol"
+      ],
       "a": 0,
       "e": "Il nomme Gustave Rolin-Jaequemyns conseiller général.",
       "kind": "person",
@@ -102,7 +146,9 @@
         "Anna Leonowens est la gouvernante britannique de Rama V.",
         "Sunandha Kumariratana est l'une de ses épouses.",
         "Nibha Nobhadol est sa fille, destinataire de ses lettres."
-      ]
+      ],
+      "f": "Gustave Rolin-Jaequemyns",
+      "frole": "conseiller général en droit international"
     },
     {
       "q": "À quel prix le Siam conserve-t-il son indépendance sous Rama V ?",
@@ -124,7 +170,12 @@
     },
     {
       "q": "Quel jour de l'année est férié en l'honneur de Rama V ?",
-      "o": ["Le 23 octobre", "Le 20 septembre", "Le 31 mars", "Le 6 mai"],
+      "o": [
+        "Le 23 octobre",
+        "Le 20 septembre",
+        "Le 31 mars",
+        "Le 6 mai"
+      ],
       "a": 0,
       "e": "Le 23 octobre, anniversaire de sa mort, est jour férié.",
       "kind": "event",

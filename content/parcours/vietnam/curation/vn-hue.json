@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année l'ensemble de monuments de Hué est-il inscrit au patrimoine mondial ?",
+      "options": [
+        "1993",
+        "1802",
+        "1945",
+        "1968"
+      ],
+      "answer": 0,
+      "evidence": "inscrit au patrimoine mondial de l'UNESCO en 1993.",
+      "kind": "date",
+      "why": {
+        "1802": "1802 est l'année où Gia Long fait de Hué la capitale impériale.",
+        "1945": "1945 marque la fin du rôle de capitale impériale.",
+        "1968": "1968 est l'année des combats qui détruisent plusieurs bâtiments.",
+        "1993": "L'UNESCO inscrit l'ensemble de Hué au patrimoine mondial en 1993."
+      }
+    },
+    {
+      "question": "Quel empereur fait de Hué la capitale impériale du Vietnam unifié en 1802 ?",
+      "options": [
+        "Gia Long",
+        "Minh Mang",
+        "Tự Đức",
+        "Bảo Đại"
+      ],
+      "answer": 0,
+      "evidence": "En 1802, le premier chef de la dynastie Nguyễn, Gia Long, en fait la nouvelle capitale impériale du Vietnam unifié, ce qu'elle resta jusqu'en 1945.",
+      "kind": "person",
+      "f": "Gia Long",
+      "frole": "fondateur des Nguyễn qui installe la capitale à Hué",
+      "why": {
+        "Gia Long": "Gia Long fixe la capitale impériale à Hué en 1802.",
+        "Minh Mang": "Minh Mang règne après lui et embellit la cité.",
+        "Tự Đức": "Tự Đức est le souverain dont le tombeau est classé avec la ville.",
+        "Bảo Đại": "Bảo Đại est le dernier empereur, qui abdique en 1945."
+      }
+    },
+    {
+      "question": "Quel empereur a son tombeau parmi les monuments classés autour de Hué ?",
+      "options": [
+        "Tự Đức",
+        "Gia Long",
+        "Khải Định",
+        "Thành Thái"
+      ],
+      "answer": 0,
+      "evidence": "le mausolée du Roi Minh Mang, le tombeau de l'empereur Tự Đức, la pagode de la Dame Céleste (Thien-Mu).",
+      "kind": "person",
+      "f": "Tự Đức",
+      "frole": "empereur dont le tombeau est classé avec Hué",
+      "why": {
+        "Tự Đức": "Le tombeau de Tự Đức figure parmi les monuments classés de Hué.",
+        "Gia Long": "Le tombeau de Gia Long se visite plus loin, en remontant la rivière.",
+        "Khải Định": "Khải Định a aussi son tombeau, cité dans l'article.",
+        "Thành Thái": "Thành Thái règne à la fin du XIXe siècle, sous tutelle française."
+      }
+    },
+    {
+      "question": "Combien d'ouvriers et de soldats travaillent à la construction de la citadelle ?",
+      "options": [
+        "Plus de 30 000",
+        "Plus de 10 000",
+        "Plus de 100 000",
+        "Plus de 5 000"
+      ],
+      "answer": 0,
+      "evidence": "Plus de 30000 ouvriers et soldats travaillèrent à la construction qui nécessita le remblaiement de la rivière aux Parfums et l'excavation de nouveaux fossés et canaux.",
+      "kind": "number",
+      "why": {
+        "Plus de 30 000": "Plus de 30 000 ouvriers et soldats sont mobilisés pour la citadelle.",
+        "Plus de 10 000": "Plus de 10 000 sous-estime la main-d'œuvre décrite par l'article.",
+        "Plus de 100 000": "Plus de 100 000 dépasse largement le chiffre de l'article.",
+        "Plus de 5 000": "Plus de 5 000 est très inférieur au chiffre de l'article."
+      }
+    },
+    {
+      "question": "Quelle rivière divise la capitale impériale en deux ?",
+      "options": [
+        "La rivière des Parfums",
+        "Le Mékong",
+        "La rivière Rouge",
+        "La rivière Noire"
+      ],
+      "answer": 0,
+      "evidence": "La rivière des Parfums qui divise la capitale en deux en est l'axe principal.",
+      "kind": "place",
+      "why": {
+        "La rivière des Parfums": "La rivière des Parfums structure l'axe de la capitale.",
+        "Le Mékong": "Le Mékong traverse le delta du Sud, très loin de Hué.",
+        "La rivière Rouge": "La rivière Rouge arrose Hanoï et le Nord.",
+        "La rivière Noire": "La rivière Noire est un affluent du Nord, au Tonkin."
+      }
+    },
+    {
+      "question": "Quelle enceinte de Hué abrite les résidences royales ?",
+      "options": [
+        "La Cité Pourpre Interdite",
+        "La citadelle Kinh thành",
+        "La cité impériale Hoàng Thành",
+        "Le fort Tran Binh Dai"
+      ],
+      "answer": 0,
+      "evidence": "La Cité Pourpre Interdite Tu Cam Thanh pour abriter les résidences royales.",
+      "kind": "concept",
+      "why": {
+        "La Cité Pourpre Interdite": "La Cité Pourpre Interdite renferme les résidences royales.",
+        "La citadelle Kinh thành": "La citadelle Kinh thành est l'enceinte extérieure administrative.",
+        "La cité impériale Hoàng Thành": "La cité impériale Hoàng Thành abrite les palais et lieux de culte.",
+        "Le fort Tran Binh Dai": "Tran Binh Dai est l'ouvrage défensif du nord-ouest."
+      }
+    },
+    {
+      "question": "En quelle année la construction de la citadelle est-elle terminée ?",
+      "options": [
+        "1832",
+        "1802",
+        "1945",
+        "1968"
+      ],
+      "answer": 0,
+      "evidence": "La réalisation des plans dura deux ans de 1803 à 1805 et la construction ne fut terminée qu'en 1832.",
+      "kind": "date",
+      "why": {
+        "1802": "1802 est l'année où Hué devient capitale impériale.",
+        "1832": "Les travaux s'achèvent en 1832, trente ans après le choix de Hué.",
+        "1945": "1945 marque la fin du statut de capitale.",
+        "1968": "1968 est l'année de la destruction d'une partie de la Cité pourpre."
+      }
+    },
+    {
+      "question": "Quelle hauteur totale atteint la tour du Drapeau avec sa hampe de béton ?",
+      "options": [
+        "54.5 m",
+        "37 m",
+        "17.5 m",
+        "20 m"
+      ],
+      "answer": 0,
+      "evidence": "La hauteur totale de la tour du Drapeau de Huế est ainsi de 54.5 m.",
+      "kind": "number",
+      "why": {
+        "54.5 m": "La tour et sa hampe de béton atteignent 54,5 m.",
+        "37 m": "37 m est la seule hauteur de la hampe en béton armé.",
+        "17.5 m": "17,5 m est la hauteur de la tour elle-même, sans la hampe.",
+        "20 m": "20 m correspond à la largeur maximale des murs de la citadelle."
+      }
+    },
+    {
+      "question": "Quelle année voit des opérations militaires endommager l'ensemble pour la première fois ?",
+      "options": [
+        "1885",
+        "1802",
+        "1945",
+        "1832"
+      ],
+      "answer": 0,
+      "evidence": "L'ensemble architecturel est endommagé lors des opérations militaires de 1885, de la guerre contre la Chine de 1947, de la guerre d'Indochine (avec la France), et de la guerre du Viêt Nam (avec les États-Unis).",
+      "kind": "date",
+      "why": {
+        "1802": "1802 est l'année où Hué devient capitale impériale.",
+        "1832": "1832 est l'année de l'achèvement de la citadelle.",
+        "1885": "Les combats de 1885 endommagent l'ensemble pour la première fois.",
+        "1945": "1945 est l'année de l'abdication de Bảo Đại."
+      }
+    },
+    {
+      "question": "Quel roi dirige en 1833 le démantèlement du palais de Can Nguyễn ?",
+      "options": [
+        "Minh Mang",
+        "Gia Long",
+        "Tự Đức",
+        "Khải Định"
+      ],
+      "answer": 0,
+      "evidence": "En 1833, le roi Minh Mang dirigea lui même le démantèlement du palais de Can Nguyễn (par des soldats ouvriers) pour en rebâtir un autre",
+      "kind": "person",
+      "f": "Minh Mang",
+      "frole": "roi qui remodèle la cité impériale après Gia Long",
+      "why": {
+        "Minh Mang": "Minh Mang dirige lui-même le démantèlement du palais en 1833.",
+        "Gia Long": "Gia Long est mort en 1820, avant ces travaux.",
+        "Tự Đức": "Tự Đức règne à partir de 1847.",
+        "Khải Định": "Khải Định règne au début du XXe siècle."
+      }
+    }
+  ]
+}

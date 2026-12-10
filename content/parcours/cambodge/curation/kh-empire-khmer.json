@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "sa fondation est datée conventionnellement en 802, lorsque le roi Jayavarman II se déclare Chakravartin",
       "kind": "person",
+      "f": "Jayavarman II",
+      "frole": "fondateur de l'empire en 802",
       "why": {
         "Jayavarman II": "Jayavarman II se proclame roi des rois en 802.",
         "Suryavarman II": "Suryavarman II règne au XIIe siècle.",
@@ -83,6 +85,8 @@
       "answer": 0,
       "evidence": "Indravarman Ier (qui règne de 877 à 889) arrive à étendre le pays sans guerre",
       "kind": "person",
+      "f": "Indravarman Ier",
+      "frole": "roi de 877 à 889",
       "why": {
         "Indravarman Ier": "Indravarman Ier lance une politique de construction massive.",
         "Yasovarman Ier": "Yasovarman Ier lui succède de 889 à 910.",
@@ -127,21 +131,23 @@
       }
     },
     {
-      "question": "De quelle année date la stèle qui donne la chronologie des anciens souverains ?",
+      "question": "Jusqu'à quel roi la stèle de 1053 énumère-t-elle les souverains khmers ?",
       "options": [
-        "1053",
-        "802",
-        "889",
-        "1431"
+        "Udayādityavarman II",
+        "Suryavarman II",
+        "Jayavarman VII",
+        "Yasovarman Ier"
       ],
       "answer": 0,
-      "evidence": "Une stèle, datée de 1053, énonce la chronologie des anciens souverains khmers",
-      "kind": "date",
+      "evidence": "Une stèle, datée de 1053, énonce la chronologie des anciens souverains khmers, depuis l'accession au trône de Jayavarman II en 802, jusqu'à Udayādityavarman II (1050-1066).",
+      "kind": "person",
+      "f": "Udayādityavarman II",
+      "frole": "roi de 1050 à 1066",
       "why": {
-        "802": "802 est la fondation de l'empire.",
-        "889": "889 est l'avènement de Yasovarman Ier.",
-        "1053": "1053 : la stèle remonte la liste jusqu'en 802.",
-        "1431": "1431 est la date conventionnelle de la fin."
+        "Udayādityavarman II": "La stèle s'arrête à Udayādityavarman II, qui règne de 1050 à 1066.",
+        "Suryavarman II": "Suryavarman II règne un demi-siècle plus tard, de 1113 à 1150.",
+        "Jayavarman VII": "Jayavarman VII règne de 1181 à 1218.",
+        "Yasovarman Ier": "Yasovarman Ier règne de 889 à 910."
       }
     },
     {

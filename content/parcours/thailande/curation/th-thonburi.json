@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "Thonburi devint brièvement capitale de la Thaïlande pendant 15 ans sous le règne de Taksin (1767-1782)",
       "kind": "person",
+      "f": "Taksin",
+      "frole": "roi de Thonburi (1767-1782)",
       "why": {
         "Taksin": "Taksin règne de 1767 à 1782 et installe sa capitale à Thonburi.",
         "Rama Ier": "Rama Ier fonde la dynastie Chakri et Bangkok en 1782.",

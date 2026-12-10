@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année la RPK prend-elle le nom officiel d'État du Cambodge ?",
+      "options": [
+        "1989",
+        "1991",
+        "1992",
+        "1993"
+      ],
+      "answer": 0,
+      "evidence": "est le nom officiel du Cambodge de 1979 à 1989",
+      "kind": "date",
+      "why": {
+        "1989": "Le changement de nom intervient en 1989, avec la fin de l'occupation.",
+        "1991": "1991 est l'année des accords de Paris.",
+        "1992": "1992 est le début de la tutelle de l'APRONUC.",
+        "1993": "1993 est le rétablissement de la monarchie."
+      }
+    },
+    {
+      "question": "Qui préside le Conseil révolutionnaire populaire formé en 1979 ?",
+      "options": [
+        "Heng Samrin",
+        "Pen Sovan",
+        "Hun Sen",
+        "Chea Sim"
+      ],
+      "answer": 0,
+      "evidence": "Un gouvernement provisoire est formé, sous la forme du Conseil révolutionnaire populaire, avec Heng Samrin comme président",
+      "kind": "person",
+      "f": "Heng Samrin",
+      "frole": "président du Conseil révolutionnaire populaire",
+      "why": {
+        "Heng Samrin": "Heng Samrin préside le Conseil révolutionnaire populaire dès 1979.",
+        "Pen Sovan": "Pen Sovan en est le vice-président, puis Premier ministre en 1981.",
+        "Hun Sen": "Hun Sen, 26 ans, y prend les affaires étrangères.",
+        "Chea Sim": "Chea Sim y reçoit l'intérieur."
+      }
+    },
+    {
+      "question": "Qui propose en juin 1990 une représentation à égalité au Conseil national suprême ?",
+      "options": [
+        "Hun Sen",
+        "Heng Samrin",
+        "Pen Sovan",
+        "Norodom Sihanouk"
+      ],
+      "answer": 0,
+      "evidence": "En juin 1990, Hun Sen propose que l'État du Cambodge et le GCKD soient représentés à égalité au sein du Conseil national suprême, le futur gouvernement provisoire.",
+      "kind": "person",
+      "f": "Hun Sen",
+      "frole": "ministre des Affaires étrangères puis Premier ministre",
+      "why": {
+        "Hun Sen": "Hun Sen propose la parité entre l'État du Cambodge et la coalition.",
+        "Heng Samrin": "Heng Samrin est chef de l'État du régime installé en 1979.",
+        "Pen Sovan": "Pen Sovan est limogé de son poste de Premier ministre en 1981.",
+        "Norodom Sihanouk": "Sihanouk propose en 1991 une présidence partagée du Conseil."
+      }
+    },
+    {
+      "question": "Combien de soldats vietnamiens sont stationnés au Cambodge en 1979 ?",
+      "options": [
+        "220000 soldats",
+        "50000 soldats",
+        "500000 soldats",
+        "1 million de soldats"
+      ],
+      "answer": 0,
+      "evidence": "l'Armée populaire vietnamienne qui, en 1979, porte ses effectifs au Cambodge à 220000 soldats",
+      "kind": "number",
+      "why": {
+        "220000 soldats": "L'armée vietnamienne aligne 220 000 soldats en 1979.",
+        "50000 soldats": "50 000 soldats sous-estiment l'occupation.",
+        "500000 soldats": "500 000 soldats dépassent les effectifs indiqués.",
+        "1 million de soldats": "Un million de soldats est hors de proportion."
+      }
+    },
+    {
+      "question": "Quel texte place le nouveau gouvernement sous protection vietnamienne ?",
+      "options": [
+        "un traité d'amitié",
+        "un armistice",
+        "un accord commercial",
+        "un traité de paix"
+      ],
+      "answer": 0,
+      "evidence": "Dès le 18 février, un traité d'amitié est signé avec le Viêt Nam, qui place sous sa protection le nouveau gouvernement cambodgien.",
+      "kind": "concept",
+      "why": {
+        "un traité d'amitié": "Le traité d'amitié de février 1979 place le régime sous tutelle.",
+        "un armistice": "Aucun armistice n'est signé avec Hanoï.",
+        "un accord commercial": "Ce n'est pas un simple accord commercial.",
+        "un traité de paix": "Le traité de paix viendra avec les accords de 1991."
+      }
+    },
+    {
+      "question": "En quelle année la monnaie abolie par les Khmers rouges est-elle réintroduite ?",
+      "options": [
+        "1980",
+        "1979",
+        "1989",
+        "1991"
+      ],
+      "answer": 0,
+      "evidence": "La monnaie, abolie par les Khmers rouges, est réintroduite en 1980",
+      "kind": "date",
+      "why": {
+        "1979": "1979 est l'année de la proclamation du régime.",
+        "1980": "Le riel revient en 1980.",
+        "1989": "1989 est l'année du changement de nom.",
+        "1991": "1991 est l'année des accords de Paris."
+      }
+    },
+    {
+      "question": "Combien de pays de l'ONU reconnaissent le nouveau régime en janvier 1980 ?",
+      "options": [
+        "29 pays",
+        "12 pays",
+        "50 pays",
+        "120 pays"
+      ],
+      "answer": 0,
+      "evidence": "Le nouveau régime est reconnu en janvier 1980 par 29 pays membres de l'ONU",
+      "kind": "number",
+      "why": {
+        "29 pays": "Vingt-neuf pays le reconnaissent, contre 80 au Kampuchéa démocratique.",
+        "12 pays": "Douze pays est en dessous du chiffre réel.",
+        "50 pays": "Cinquante pays dépassent le nombre de reconnaissances.",
+        "120 pays": "Cent vingt pays correspondent au bloc opposé, jamais atteint."
+      }
+    },
+    {
+      "question": "Quel parti gouverne la RPK en tant que parti unique ?",
+      "options": [
+        "le Parti révolutionnaire du peuple khmer",
+        "le Parti communiste du Kampuchéa",
+        "le FUNCINPEC",
+        "le FNLPK"
+      ],
+      "answer": 0,
+      "evidence": "Le Parti révolutionnaire du peuple khmer, fondé en 1981, gouverne ensuite en tant que parti unique",
+      "kind": "concept",
+      "why": {
+        "le Parti révolutionnaire du peuple khmer": "Le PRPK, fondé en 1981, détient le monopole du pouvoir.",
+        "le Parti communiste du Kampuchéa": "Le PCK est le parti khmer rouge, dissous après 1979.",
+        "le FUNCINPEC": "Le FUNCINPEC est un parti royaliste créé en 1981.",
+        "le FNLPK": "Le FNLPK est un front de guérilla nationaliste."
+      }
+    },
+    {
+      "question": "Quelles forces continuent la guérilla contre la RPK ?",
+      "options": [
+        "les Khmers rouges, le FUNCINPEC et le FNLPK",
+        "l'armée chinoise et la Thaïlande",
+        "le Parti du peuple cambodgien",
+        "les troupes de l'ONU"
+      ],
+      "answer": 0,
+      "evidence": "affronter la guerre de guérilla que continuent de mener les Khmers rouges, le FUNCINPEC et le FNLPK",
+      "kind": "concept",
+      "why": {
+        "les Khmers rouges, le FUNCINPEC et le FNLPK": "Trois fronts de guérilla s'opposent au régime soutenu par Hanoï.",
+        "l'armée chinoise et la Thaïlande": "La Chine aide les maquis mais n'envoie pas d'armée.",
+        "le Parti du peuple cambodgien": "Le Parti du peuple cambodgien est au pouvoir.",
+        "les troupes de l'ONU": "L'ONU n'arrive qu'en 1992."
+      }
+    },
+    {
+      "question": "Qui obtient à l'ONU que les Khmers rouges gardent le siège du Cambodge en 1979 ?",
+      "options": [
+        "Norodom Sihanouk",
+        "Heng Samrin",
+        "Hun Sen",
+        "Pen Sovan"
+      ],
+      "answer": 0,
+      "evidence": "Ce sera tout d’abord Norodom Sihanouk qui, à la tribune de l’Organisation des Nations unies obtient le 11 janvier 1979 la condamnation de l’intervention vietnamienne par le Conseil de sécurité et que les dirigeants du Kampuchéa démocratique restent les seuls représentants légaux du Cambodge.",
+      "kind": "person",
+      "f": "Norodom Sihanouk",
+      "frole": "ancien chef de l'État cambodgien",
+      "why": {
+        "Norodom Sihanouk": "Sihanouk fait condamner l'intervention vietnamienne et garde le siège à l'ONU.",
+        "Heng Samrin": "Heng Samrin préside le régime installé par Hanoï.",
+        "Hun Sen": "Hun Sen est alors ministre des Affaires étrangères du nouveau régime.",
+        "Pen Sovan": "Pen Sovan est le vice-président du Conseil révolutionnaire."
+      }
+    }
+  ]
+}

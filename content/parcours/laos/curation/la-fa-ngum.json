@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "Fa Ngum, dont le nom complet est « Somdetch Brhat-Anya Fa Ladhuraniya Sri Sadhana Kanayudha Maharaja Brhat Rajadharana Sri Chudhana Negara » (Muang Sua, 1316 - Muong-Nan, 1374), est considéré comme le fondateur du royaume lao du Lan Xang",
       "kind": "person",
+      "f": "Fa Ngum",
+      "frole": "fondateur du Lan Xang",
       "why": {
         "Fa Ngum": "Fa Ngum fonde le Lan Xang au XIVe siècle.",
         "Samsenthaï": "Samsenthaï est son fils et successeur.",
@@ -55,39 +57,43 @@
       }
     },
     {
-      "question": "Qui oblige Fa Ngum à quitter le trône en 1373 ?",
+      "question": "De quel gouverneur de Xieng Dong Xieng Thong Fa Ngum est-il le petit-fils ?",
       "options": [
-        "Ses ministres",
-        "Son fils Samsenthaï",
-        "Le roi d'Ayutthaya",
-        "Le souverain khmer"
+        "Souvanna Khamphong",
+        "Borommaracha I",
+        "Samsenthaï",
+        "Surinyavongsa"
       ],
       "answer": 0,
-      "evidence": "Les succès conduisirent Fa-Num à de tels excès que ses ministres furent obligés de le détrôner en 1373.",
+      "evidence": "Fa Ngum était un petit-fils de Souvanna Khamphong, gouverneur de Xieng Dong Xieng Thong, ancien nom de Luang Prabang",
       "kind": "person",
+      "f": "Souvanna Khamphong",
+      "frole": "grand-père de Fa Ngum, gouverneur de Luang Prabang",
       "why": {
-        "Ses ministres": "Ses ministres le détrônent après ses excès.",
-        "Son fils Samsenthaï": "Samsenthaï lui succède, sans le détrôner.",
-        "Le roi d'Ayutthaya": "Le roi d'Ayutthaya avait payé tribut et donné sa fille.",
-        "Le souverain khmer": "Le souverain khmer l'avait armé et soutenu."
+        "Souvanna Khamphong": "Souvanna Khamphong gouverne Xieng Dong Xieng Thong, futur Luang Prabang.",
+        "Borommaracha I": "Borommaracha I est le roi d'Ayutthaya qui paie tribut.",
+        "Samsenthaï": "Samsenthaï est le fils qui succède à Fa Ngum.",
+        "Surinyavongsa": "Surinyavongsa règne au XVIIe siècle."
       }
     },
     {
-      "question": "Où Fa Ngum meurt-il en exil ?",
+      "question": "Quel roi d'Ayutthaya se soumet en payant un tribut à Fa Ngum ?",
       "options": [
-        "À Muong-Nan",
-        "À Muang Sua",
-        "À Luang Prabang",
-        "À Angkor"
+        "Borommaracha I",
+        "Samsenthaï",
+        "Surinyavongsa",
+        "Setthathirath"
       ],
       "answer": 0,
-      "evidence": "Il mourut exilé à Muong-Nan en 1374.",
-      "kind": "place",
+      "evidence": "Le roi d'Ayutthaya Borommaracha I se soumit en payant un tribut en en donnant à Fa Ngum sa fille comme épouse.",
+      "kind": "person",
+      "f": "Borommaracha I",
+      "frole": "roi d'Ayutthaya vaincu par Fa Ngum",
       "why": {
-        "À Muong-Nan": "Muong-Nan, où il meurt en 1374.",
-        "À Muang Sua": "Muang Sua est sa ville natale.",
-        "À Luang Prabang": "Luang Prabang est sa capitale.",
-        "À Angkor": "Angkor est la cour de son enfance."
+        "Borommaracha I": "Borommaracha I paie tribut et donne sa fille à Fa Ngum.",
+        "Samsenthaï": "Samsenthaï succède à Fa Ngum en 1373.",
+        "Surinyavongsa": "Surinyavongsa règne sur le Lan Xang unifié.",
+        "Setthathirath": "Setthathirath règne au XVIe siècle."
       }
     }
   ]

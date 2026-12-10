@@ -2,132 +2,188 @@
   "questions": [
     {
       "q": "En quelle année la guerre d'Indochine commence-t-elle ?",
-      "o": ["1946", "1945", "1950", "1954"],
+      "o": [
+        "1946",
+        "1945",
+        "1947",
+        "1950"
+      ],
       "a": 0,
-      "e": "est un conflit armé qui se déroule de 1946 à 1954 en Indochine française",
+      "e": "Le 19 décembre 1946 marque le début de la guerre d'Indochine au lendemain du bombardement du port de Haïphong le 23 novembre 1946",
       "kind": "date",
       "w": [
-        "1946 : début de la guerre entre l'Union française et le Việt Minh.",
-        "1945 est la reconquête française après la capitulation japonaise.",
-        "1950 marque le passage à une guerre frontale.",
-        "1954 est la fin du conflit."
+        "L'insurrection de Hanoï du 19 décembre 1946 ouvre le conflit.",
+        "1945 est l'année de la capitulation japonaise et de la famine du Nord.",
+        "1947 est l'année de l'offensive française sur les bases Việt Minh.",
+        "1950 marque le début de la seconde phase, frontale, de la guerre."
       ]
     },
     {
-      "q": "En quelle année la guerre d'Indochine se termine-t-elle ?",
-      "o": ["1954", "1946", "1956", "1975"],
+      "q": "Quel événement met fin à la guerre d'Indochine ?",
+      "o": [
+        "Les accords de Genève",
+        "Les accords Hô-Sainteny",
+        "La conférence de Fontainebleau",
+        "Les accords d'Évian"
+      ],
       "a": 0,
-      "e": "est un conflit armé qui se déroule de 1946 à 1954 en Indochine française",
-      "kind": "date",
+      "e": "une négociation internationale rassemblant la France, les États-Unis, l'URSS, la Chine et les pays de l'ancienne Indochine française débouche sur les accords de Genève,",
+      "kind": "event",
       "w": [
-        "1954 : fin du conflit après Diên Biên Phu et Genève.",
-        "1946 est le début de la guerre.",
-        "1956 est le retrait des dernières troupes françaises.",
-        "1975 est la fin de la guerre du Viêt Nam."
+        "Les accords de Genève de 1954 partagent le Vietnam en deux États.",
+        "Les accords Hô-Sainteny de mars 1946 précèdent la guerre.",
+        "La conférence de Fontainebleau échoue à l'été 1946.",
+        "Les accords d'Évian concernent la guerre d'Algérie, pas l'Indochine."
       ]
     },
     {
       "q": "En quelle année le Việt Minh est-il créé ?",
-      "o": ["1941", "1930", "1945", "1946"],
+      "o": [
+        "1941",
+        "1930",
+        "1945",
+        "1954"
+      ],
       "a": 0,
-      "e": "Opposant l'Union française au Việt Minh, organisation politique indépendantiste et paramilitaire vietnamienne, créée en 1941 par le Parti communiste vietnamien",
+      "e": "organisation politique indépendantiste et paramilitaire vietnamienne, créée en 1941 par le Parti communiste vietnamien",
       "kind": "date",
       "w": [
-        "1941 : création du Việt Minh par le Parti communiste.",
-        "1930 est la fondation du Parti communiste indochinois.",
-        "1945 est la proclamation d'indépendance.",
-        "1946 est le début de la guerre."
+        "Le Việt Minh est créé en 1941 par le Parti communiste vietnamien.",
+        "1930 est l'année de fondation du Parti communiste indochinois à Hong Kong.",
+        "1945 est l'année de l'indépendance proclamée et de la famine du Nord.",
+        "1954 est l'année de Diên Biên Phu et des accords de Genève."
       ]
     },
     {
-      "q": "Combien de morts la famine du Nord fait-elle selon le gouverneur général Jean Decoux ?",
-      "o": ["Un million", "500000", "Deux millions", "100000"],
+      "q": "Quel gouverneur général chiffre à un million de morts la famine du Nord en 1945 ?",
+      "o": [
+        "Jean Decoux",
+        "Georges Catroux",
+        "Thierry d'Argenlieu",
+        "Henri Navarre"
+      ],
       "a": 0,
-      "e": "marquée par une terrible famine dans le nord qui fit un million de morts selon le gouverneur général Jean Decoux, le double selon Hô Chi Minh",
+      "e": "une terrible famine dans le nord qui fit un million de morts selon le gouverneur général Jean Decoux, le double selon Hô Chi Minh,",
       "kind": "number",
+      "f": "Jean Decoux",
+      "frole": "gouverneur général de l'Indochine",
       "w": [
-        "Un million de morts selon Jean Decoux.",
-        "500000 est inférieur au chiffre retenu par Decoux.",
-        "Deux millions est l'estimation de Hô Chi Minh.",
-        "100000 est très inférieur aux estimations."
+        "Jean Decoux, gouverneur général, parle d'un million de morts.",
+        "Georges Catroux administre l'Indochine à partir de 1939.",
+        "Thierry d'Argenlieu est le haut commissaire qui relance la guerre.",
+        "Henri Navarre commande les forces françaises à partir de 1953."
       ]
     },
     {
-      "q": "Quelle forme prend le conflit entre 1946 et 1950 ?",
-      "o": ["Une guérilla", "Une guerre de tranchées", "Une guerre navale", "Une guerre frontale"],
+      "q": "Sous quelle forme se déroule la première phase du conflit, entre 1946 et 1950 ?",
+      "o": [
+        "Une lutte de décolonisation",
+        "Une guerre de mouvement",
+        "Une offensive aéroportée",
+        "Une guerre navale"
+      ],
       "a": 0,
-      "e": "entre 1946 et 1950 une lutte de décolonisation sous forme de guerilla",
+      "e": "Le conflit a connu deux phases historiques : entre 1946 et 1950 une lutte de décolonisation sous forme de guerilla, puis une guerre de plus en plus directe et frontale de 1950 à 1954",
       "kind": "concept",
       "w": [
-        "La première phase est une guérilla de décolonisation.",
-        "La guerre de tranchées caractérise 1914-1918.",
-        "Le conflit est terrestre, sans guerre navale décisive.",
-        "La guerre frontale vient après 1950."
+        "La première phase est une lutte de décolonisation menée en guérilla.",
+        "La guerre de mouvement caractérise plutôt la phase suivante.",
+        "Aucune offensive aéroportée ne définit cette période.",
+        "La guerre navale ne correspond qu'à des épisodes ponctuels."
       ]
     },
     {
       "q": "Quand les troupes françaises se retirent-elles d'Indochine ?",
-      "o": ["En avril 1956", "En juillet 1954", "En mai 1954", "En décembre 1955"],
+      "o": [
+        "En avril 1956",
+        "En juillet 1954",
+        "En mai 1955",
+        "En décembre 1946"
+      ],
       "a": 0,
       "e": "Les troupes françaises se retirent d'Indochine en avril 1956.",
       "kind": "event",
       "w": [
-        "Le retrait s'achève en avril 1956.",
-        "Juillet 1954 est la signature des accords de Genève.",
-        "Mai 1954 est la chute de Diên Biên Phu.",
-        "Décembre 1955 est le retrait du Sud de l'Union française."
+        "Le retrait s'achève en avril 1956, après les accords de Genève.",
+        "Juillet 1954 est la signature des accords, pas la fin du retrait.",
+        "Mai 1955 n'est pas la date du retrait des troupes françaises.",
+        "Décembre 1946 est le début de la guerre, pas le retrait."
       ]
     },
     {
       "q": "Combien de morts la guerre d'Indochine fait-elle ?",
-      "o": ["De 500000 à un million", "De 100000 à 200000", "De deux à trois millions", "De 50000 à 100000"],
+      "o": [
+        "De 500 000 à un million",
+        "De 100 000 à 200 000",
+        "De deux à trois millions",
+        "Environ 50 000"
+      ],
       "a": 0,
-      "e": "La guerre d'Indochine fit de 500000 à un million de morts, deux fois plus que la guerre d'Algérie",
+      "e": "La guerre d’Indochine fit de 500000 à un million de morts, deux fois plus que la guerre d'Algérie",
       "kind": "number",
       "w": [
-        "Entre 500000 et un million de morts, en majorité vietnamiens.",
-        "100000 à 200000 sous-estime fortement le bilan.",
-        "Deux à trois millions dépasse les estimations.",
-        "50000 à 100000 est très inférieur au bilan réel."
+        "Le conflit fait de 500 000 à un million de morts, en majorité vietnamiens.",
+        "100 000 à 200 000 sous-estime largement le bilan du conflit.",
+        "Deux à trois millions dépassent le bilan donné par l'article.",
+        "50 000 correspond à l'ordre de grandeur des seules pertes françaises."
       ]
     },
     {
       "q": "Quels territoires la France réunit-elle en 1887 au sein de l'Indochine française ?",
-      "o": ["La Cochinchine, l'Annam et le Tonkin", "Le Siam, la Birmanie et le Laos", "Le Cambodge et le Siam", "Le Tonkin et la Chine du Sud"],
+      "o": [
+        "La Cochinchine, l'Annam et le Tonkin",
+        "Le Siam, la Birmanie et le Cambodge",
+        "Le Laos, le Cambodge et le Siam",
+        "Le Tonkin, le Laos et la Birmanie"
+      ],
       "a": 0,
       "e": "En 1887, la France réunit la Cochinchine, l'Annam et le Tonkin (qui composent maintenant le Viêt Nam), ainsi que le Laos et le Cambodge au sein de l'Indochine française.",
       "kind": "place",
       "w": [
-        "Les trois composantes vietnamiennes sont réunies en 1887.",
-        "Le Siam n'a jamais été une possession française.",
-        "Le Cambodge est réuni aussi, mais pas le Siam.",
-        "La Chine du Sud reste hors de l'ensemble indochinois."
+        "La Cochinchine, l'Annam et le Tonkin forment le futur Viêt Nam.",
+        "Le Siam et la Birmanie ne sont jamais entrés dans l'Indochine française.",
+        "Le Laos et le Cambodge sont des protectorats associés, pas l'ensemble.",
+        "La Birmanie relevait de l'Empire britannique, pas de la France."
       ]
     },
     {
-      "q": "Où le Parti communiste indochinois est-il fondé en 1930 ?",
-      "o": ["À Hong Kong", "À Hanoï", "À Canton", "À Moscou"],
+      "q": "Quel général est envoyé en Indochine pour redresser la situation après 1950 ?",
+      "o": [
+        "de Lattre de Tassigny",
+        "Philippe Leclerc",
+        "de Castries",
+        "Henri Navarre"
+      ],
       "a": 0,
-      "e": "les communistes du parti communiste indochinois (PCI) fondé en 1930 par Nguyen Ai Quoc (futur Hô Chi Minh) à Hong Kong",
-      "kind": "place",
-      "w": [
-        "La fondation a lieu à Hong Kong, sous Nguyen Ai Quoc.",
-        "Hanoï est alors la capitale du protectorat du Tonkin.",
-        "Canton accueille le Thanh Niên, créé en 1925.",
-        "Moscou est le siège du Komintern, pas du PCI."
-      ]
-    },
-    {
-      "q": "Quel parti soutient inconditionnellement la guerre en métropole ?",
-      "o": ["Le Mouvement républicain populaire", "Le Parti communiste français", "La SFIO", "Le Rassemblement du peuple français"],
-      "a": 0,
-      "e": "le Mouvement républicain populaire (MRP), seul parti qui la soutient inconditionnellement, est laminé dans les urnes dès 1951",
+      "e": "Le général de Lattre de Tassigny est envoyé en Indochine pour redresser la situation mais doit immédiatement faire face à des offensives Việt Minh.",
       "kind": "person",
+      "f": "de Lattre de Tassigny",
+      "frole": "général envoyé redresser la situation en 1950",
       "w": [
-        "Le MRP est le seul parti à soutenir la guerre sans réserve.",
-        "Le PCF combat la guerre d'Indochine.",
-        "La SFIO est divisée sur le conflit.",
-        "Le RPF gaulliste critique la conduite de la guerre."
+        "De Lattre de Tassigny construit la ligne qui porte son nom et meurt en 1952.",
+        "Leclerc conduit la reconquête de 1945-1946, avant la guerre ouverte.",
+        "De Castries commande le camp retranché de Diên Biên Phu.",
+        "Navarre arrive en 1953, après la mort de de Lattre."
+      ]
+    },
+    {
+      "q": "Avec qui Jean Sainteny signe-t-il la convention du 6 mars 1946 ?",
+      "o": [
+        "Hô Chi Minh",
+        "Võ Nguyên Giáp",
+        "Bảo Đại",
+        "Ngô Đình Diệm"
+      ],
+      "a": 0,
+      "e": "de la convention signée le 6 mars 1946, à sa demande, par Jean Sainteny avec Hô Chi Minh, en plein accord avec le général Leclerc (accords Hô-Sainteny).",
+      "kind": "person",
+      "f": "Hô Chi Minh",
+      "frole": "dirigeant du Việt Minh, signataire des accords Hô-Sainteny",
+      "w": [
+        "Hô Chi Minh signe avec Sainteny les accords du 6 mars 1946.",
+        "Võ Nguyên Giáp commande l'Armée populaire vietnamienne.",
+        "Bảo Đại est alors l'ancien empereur, revenu au pouvoir en 1949.",
+        "Ngô Đình Diệm devient Premier ministre du Sud en 1954."
       ]
     }
   ]

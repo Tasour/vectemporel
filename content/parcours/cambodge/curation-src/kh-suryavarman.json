@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année Suryavarman II devient-il roi de l'Empire khmer ?",
-      "o": ["1113", "1080", "1181", "1218"],
+      "o": [
+        "1113",
+        "1080",
+        "1181",
+        "1218"
+      ],
       "a": 0,
       "e": "est roi de l'Empire khmer de 1113 à 1150",
       "kind": "date",
@@ -14,21 +19,33 @@
       ]
     },
     {
-      "q": "Quel temple d'État Suryavarman II fait-il construire ?",
-      "o": ["Angkor Vat", "le Bayon", "Banteay Srei", "Preah Vihear"],
+      "q": "Quel roi ordonne la construction d'Angkor Vat ?",
+      "o": [
+        "Suryavarman II",
+        "Jayavarman VII",
+        "Yasovarman Ier",
+        "Jayavarman II"
+      ],
       "a": 0,
-      "e": "constructeur d'Angkor Vat, son temple d'État",
-      "kind": "place",
+      "e": "construit sur l'ordre de Suryavarman II.",
+      "kind": "person",
+      "f": "Suryavarman II",
+      "frole": "roi bâtisseur d'Angkor Vat",
       "w": [
-        "Angkor Vat est son œuvre majeure, dédiée à Vishnou.",
-        "Le Bayon est le temple d'État de Jayavarman VII.",
-        "Banteay Srei est un temple du Xe siècle, plus ancien.",
-        "Preah Vihear est un sanctuaire perché, antérieur à son règne."
+        "Angkor Vat est construit sur l'ordre de Suryavarman II, entre 1113 et 1150.",
+        "Jayavarman VII construit le Bayon et Angkor Thom.",
+        "Yasovarman Ier fonde Yasodharapura vers 889.",
+        "Jayavarman II fonde l'empire khmer en 802."
       ]
     },
     {
       "q": "À quel dieu Suryavarman II dédie-t-il Angkor Vat ?",
-      "o": ["Vishnou", "Shiva", "Brahmā", "Bouddha"],
+      "o": [
+        "Vishnou",
+        "Shiva",
+        "Brahmā",
+        "Bouddha"
+      ],
       "a": 0,
       "e": "son temple d'État, qu'il dédie au dieu hindou Vishnou",
       "kind": "person",
@@ -41,7 +58,12 @@
     },
     {
       "q": "En quelle année Suryavarman II meurt-il ?",
-      "o": ["1150", "1113", "1177", "1218"],
+      "o": [
+        "1150",
+        "1113",
+        "1177",
+        "1218"
+      ],
       "a": 0,
       "e": "Suryavarman meurt en 1150 pendant une nouvelle campagne contre le Champā.",
       "kind": "date",
@@ -54,7 +76,12 @@
     },
     {
       "q": "Qui succède à Suryavarman II ?",
-      "o": ["Dharanindra Varman", "Indravarman II", "Jayavarman VII", "Yasovarman II"],
+      "o": [
+        "Dharanindra Varman",
+        "Indravarman II",
+        "Jayavarman VII",
+        "Yasovarman II"
+      ],
       "a": 0,
       "e": "Il a comme successeur son cousin germain Dharanindra Varman.",
       "kind": "person",
@@ -63,7 +90,9 @@
         "Indravarman II succède à Jayavarman VII.",
         "Jayavarman VII règne à partir de 1181.",
         "Yasovarman II est assassiné en 1165 ou 1166."
-      ]
+      ],
+      "f": "Dharanindra Varman",
+      "frole": "successeur de Suryavarman II"
     }
   ]
 }

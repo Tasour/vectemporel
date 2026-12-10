@@ -1,133 +1,189 @@
 {
   "questions": [
     {
-      "q": "Quand commence la bataille de Diên Biên Phu ?",
-      "o": ["Le 13 mars 1954", "Le 7 mai 1954", "Le 20 juillet 1954", "Le 13 mars 1953"],
+      "q": "Quand le Viêt Minh lance-t-il l'attaque contre le point d'appui Béatrice ?",
+      "o": [
+        "Le 13 mars 1954",
+        "Le 20 novembre 1953",
+        "Le 15 décembre 1953",
+        "Le 23 mars 1954"
+      ],
       "a": 0,
-      "e": "Elle s'articule autour des différents assauts lancés entre le 13 mars et le 7 mai 1954",
+      "e": "L'attaque débute le 13 mars 1954",
       "kind": "event",
       "w": [
-        "Les premiers assauts sont lancés le 13 mars 1954.",
-        "Le 7 mai 1954 est la fin de la bataille.",
-        "Le 20 juillet 1954 est la signature des accords de Genève.",
-        "Le 13 mars 1953 précède d'un an le début des combats."
+        "L'attaque débute le 13 mars 1954 par une intense préparation d'artillerie.",
+        "Le 20 novembre 1953 est le jour du parachutage de l'opération Castor.",
+        "Le 15 décembre 1953 est la date de création du camp retranché.",
+        "Le 23 mars 1954 marque la perte de neuf hommes du BEP en embuscade."
       ]
     },
     {
-      "q": "Quand la bataille de Diên Biên Phu se termine-t-elle ?",
-      "o": ["Le 7 mai 1954", "Le 13 mars 1954", "Le 20 juillet 1954", "Le 7 juin 1954"],
+      "q": "Quel jour la bataille se termine-t-elle par un arrêt du feu ?",
+      "o": [
+        "Le 7 mai 1954",
+        "Le 13 mars 1954",
+        "Le 4 avril 1954",
+        "Le 15 mars 1954"
+      ],
       "a": 0,
-      "e": "se termina le 7 mai 1954 par arrêt du feu",
+      "e": "Cette bataille, localisée près de la ville de Diên Biên Phu (en vietnamien : Ðiện Biên Phủ), se termina le 7 mai 1954",
       "kind": "event",
       "w": [
-        "Le cessez-le-feu intervient le 7 mai 1954.",
-        "Le 13 mars 1954 est le début des assauts.",
-        "Le 20 juillet 1954 est la signature des accords de Genève.",
-        "Le 7 juin est la date de l'embuscade du groupe mobile 100."
+        "La bataille s'achève le 7 mai 1954 par un arrêt du feu.",
+        "Le 13 mars 1954 est la première nuit d'assaut sur Béatrice.",
+        "Le 4 avril 1954 est la date à laquelle Giáp renonce à Éliane 2.",
+        "Le 15 mars 1954 est le jour du suicide du colonel Piroth."
       ]
     },
     {
       "q": "Qui commande les forces du Việt Minh à Diên Biên Phu ?",
-      "o": ["Le général Giáp", "Le colonel de Castries", "Le général Navarre", "Le général Salan"],
+      "o": [
+        "Giáp",
+        "Henri Navarre",
+        "de Lattre de Tassigny",
+        "Jean Langlais"
+      ],
       "a": 0,
-      "e": "La victoire des forces du Việt Minh (commandées par le général Giáp) contre le corps expéditionnaire français",
+      "e": "La victoire des forces du Việt Minh (commandées par le général Giáp)",
       "kind": "person",
+      "f": "Giáp",
+      "frole": "général commandant les forces du Viêt Minh",
       "w": [
-        "Le général Giáp commande les troupes du Việt Minh.",
-        "De Castries commande le camp retranché français.",
-        "Navarre est le commandant en chef français en Indochine.",
-        "Salan a commandé le CEFEO avant Navarre."
+        "Le général Giáp commande les forces du Việt Minh dans la cuvette.",
+        "Navarre est le commandant en chef français en Indochine depuis 1953.",
+        "De Lattre de Tassigny est mort en janvier 1952, avant la bataille.",
+        "Langlais est lieutenant-colonel français, adjoint de de Castries."
       ]
     },
     {
       "q": "Qui commande le corps expéditionnaire français dans la cuvette ?",
-      "o": ["Le colonel de Castries", "Le général Giáp", "Le général de Lattre de Tassigny", "Le général Leclerc"],
+      "o": [
+        "de Castries",
+        "Henri Navarre",
+        "Charles Piroth",
+        "Jean Langlais"
+      ],
       "a": 0,
       "e": "sous le commandement du colonel de Castries",
       "kind": "person",
+      "f": "de Castries",
+      "frole": "colonel commandant le camp retranché français",
       "w": [
-        "Le colonel de Castries dirige le camp retranché.",
-        "Le général Giáp est son adversaire du Việt Minh.",
-        "De Lattre de Tassigny est mort en 1952.",
-        "Leclerc a quitté l'Indochine dès 1946."
+        "Le colonel de Castries commande le camp retranché et baptise les PA.",
+        "Navarre a conçu le plan d'installation, mais reste à Hanoï.",
+        "Piroth commande l'artillerie de la base et se suicide le 15 mars.",
+        "Langlais est l'adjoint de de Castries, pas le commandant."
       ]
     },
     {
       "q": "De quelle opération la bataille constitue-t-elle l'affrontement décisif ?",
-      "o": ["L'opération Castor", "L'opération Camargue", "L'opération Na San", "L'opération Chindit"],
+      "o": [
+        "L'opération Castor",
+        "L'opération Vulture",
+        "L'opération Camargue",
+        "L'opération Atlante"
+      ],
       "a": 0,
-      "e": "constitue l'affrontement décisif de l'opération Castor",
+      "e": "constitue l'affrontement décisif de l'opération Castor.",
       "kind": "event",
       "w": [
-        "Castor est l'opération qui installe le camp dans la cuvette.",
+        "Castor est le parachutage de la vallée, en novembre 1953.",
+        "Vulture est le projet américain de bombardement du Việt Minh.",
         "Camargue est une opération française de 1953 au Tonkin.",
-        "Na San est une bataille de 1952, non une opération.",
-        "Chindits désigne des unités britanniques de Birmanie."
+        "Atlante est une opération française de pacification en Annam."
       ]
     },
     {
-      "q": "En quelle année les élections d'unification prévues par les accords doivent-elles se tenir ?",
-      "o": ["1956", "1954", "1955", "1957"],
+      "q": "Quel général est nommé en mai 1953 au commandement des forces de l'Union française en Indochine ?",
+      "o": [
+        "Henri Navarre",
+        "de Castries",
+        "de Lattre de Tassigny",
+        "Jean Langlais"
+      ],
       "a": 0,
-      "e": "Des élections générales visant à unifier le pays devaient avoir lieu en juillet 1956",
-      "kind": "date",
-      "w": [
-        "Les élections sont prévues en juillet 1956.",
-        "1954 est la signature des accords de Genève.",
-        "1955 est le retrait du Sud de l'Union française.",
-        "1957 est postérieur à la date prévue."
-      ]
-    },
-    {
-      "q": "Quel gouvernement français tombe après la défaite ?",
-      "o": ["Laniel II", "Mendès France", "René Mayer", "Paul Reynaud"],
-      "a": 0,
-      "e": "En métropole, la défaite de Diên Biên Phu provoque la chute du gouvernement Laniel II.",
+      "e": "En mai 1953, le président du Conseil français, René Mayer, nomma le général Henri Navarre",
       "kind": "person",
+      "f": "Henri Navarre",
+      "frole": "général nommé en mai 1953 en Indochine",
       "w": [
-        "Le gouvernement Laniel II chute après la défaite.",
-        "Mendès France lui succède et signe les accords.",
-        "René Mayer a nommé Navarre en 1953.",
-        "Paul Reynaud a gouverné en 1940."
-      ]
-    },
-    {
-      "q": "En quelle année les accords de Genève instaurent-ils la partition du pays ?",
-      "o": ["1954", "1955", "1956", "1946"],
-      "a": 0,
-      "e": "après les accords de Genève signés en juillet 1954, qui instaurèrent une partition du pays de part et d'autre du parallèle nord",
-      "kind": "date",
-      "w": [
-        "Juillet 1954 : partition de part et d'autre du parallèle nord.",
-        "1955 est le retrait du Sud-Vietnam de l'Union française.",
-        "1956 est l'année des élections prévues, jamais tenues.",
-        "1946 est le début de la guerre d'Indochine."
-      ]
-    },
-    {
-      "q": "Qui est nommé au commandement des forces françaises en Indochine en mai 1953 ?",
-      "o": ["Henri Navarre", "Raoul Salan", "Jean de Lattre de Tassigny", "Philippe Leclerc"],
-      "a": 0,
-      "e": "En mai 1953, le président du Conseil français, René Mayer, nomma le général Henri Navarre au commandement des forces de l'Union française en Indochine.",
-      "kind": "person",
-      "w": [
-        "Navarre reçoit la mission de créer une situation négociable.",
-        "Salan est son prédécesseur immédiat.",
+        "Navarre reçoit en mai 1953 la mission de créer une situation favorable.",
+        "De Castries est nommé à Diên Biên Phu sous les ordres de Navarre.",
         "De Lattre de Tassigny est mort en janvier 1952.",
-        "Leclerc a quitté l'Indochine en 1946."
+        "Langlais sert dans la cuvette comme adjoint du commandant."
       ]
     },
     {
-      "q": "Où la tactique du camp-hérisson avait-elle réussi en 1952 ?",
-      "o": ["Na San", "Điện Biên Phủ", "Luang Prabang", "Lai Chau"],
+      "q": "À quelle date les élections générales prévues pour unifier le pays doivent-elles se tenir ?",
+      "o": [
+        "Juillet 1956",
+        "Juillet 1954",
+        "Octobre 1955",
+        "Janvier 1957"
+      ],
       "a": 0,
-      "e": "Cette tactique du « camp-hérisson » fortement protégée avait été employée avec succès lors de la bataille de Na San, en octobre et décembre 1952",
+      "e": "Des élections générales visant à unifier le pays devaient avoir lieu en juillet 1956, mais le Sud-Vietnam organisa ses propres élections parlementaires",
+      "kind": "event",
+      "w": [
+        "Les élections d'unification sont prévues pour juillet 1956.",
+        "Juillet 1954 correspond à la fin de la conférence de Genève.",
+        "Octobre 1955 est le référendum sudiste qui écarte Bảo Đại.",
+        "Janvier 1957 ne figure dans aucun calendrier des accords."
+      ]
+    },
+    {
+      "q": "Combien de bataillons de parachutistes français s'emparent de la vallée lors de l'opération Castor ?",
+      "o": [
+        "Deux bataillons",
+        "Trois bataillons",
+        "Quatre bataillons",
+        "Cinq bataillons"
+      ],
+      "a": 0,
+      "e": "deux bataillons de parachutistes français, le bataillon de parachutistes coloniaux ( BPC), du chef de bataillon Bigeard, et le deuxième bataillon du régiment de chasseurs parachutistes (II/ RCP) du chef de bataillon Bréchignac",
+      "kind": "number",
+      "w": [
+        "Deux bataillons, ceux de Bigeard et de Bréchignac, sautent sur la vallée.",
+        "Trois bataillons ne correspondent pas au récit de l'opération Castor.",
+        "Quatre bataillons ne correspondent pas au récit de l'opération Castor.",
+        "Cinq bataillons surestiment les forces du largage initial."
+      ]
+    },
+    {
+      "q": "Où la tactique du camp-hérisson avait-elle déjà réussi en 1952 ?",
+      "o": [
+        "Na San",
+        "À Lai Chau",
+        "Dans la plaine des Jarres",
+        "À Hoa Binh"
+      ],
+      "a": 0,
+      "e": "Cette tactique du « camp-hérisson » fortement protégé avait été employée avec succès lors de la bataille de Na San, en octobre et décembre 1952, où un premier camp retranché avait été",
       "kind": "place",
       "w": [
-        "Na San avait validé le principe du camp retranché.",
-        "Điện Biên Phủ est l'échec de ce même principe.",
-        "Luang Prabang est la capitale royale du Laos.",
-        "Lai Chau est un avant-poste proche de la Chine."
+        "Le camp de Na San avait résisté à Giáp en octobre et décembre 1952.",
+        "Lai Chau est un avant-poste proche de la frontière chinoise.",
+        "La plaine des Jarres est un site du Nord-Laos.",
+        "Hoa Binh est le théâtre d'une contre-offensive de de Lattre."
+      ]
+    },
+    {
+      "q": "Où le Viêt Minh dissimule-t-il son artillerie, surprenant l'état-major français ?",
+      "o": [
+        "Dans des grottes",
+        "Dans des rizières",
+        "Sous des camions",
+        "Dans la ville de Diên Biên Phu"
+      ],
+      "a": 0,
+      "e": "personne n'a pensé que les canons ennemis seraient enfouis dans des grottes, donc",
+      "kind": "concept",
+      "w": [
+        "Les canons sont enfouis dans des grottes, donc indécelables.",
+        "Les rizières sont le terrain des points d'appui, pas l'abri des canons.",
+        "Les camions soviétiques servent au transport, pas de camouflage.",
+        "La ville est évacuée et sert de décor à la bataille, pas d'abri."
       ]
     }
   ]

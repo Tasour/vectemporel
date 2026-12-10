@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année le Cambodge devient-il membre de l'Organisation internationale de la francophonie ?",
+      "options": [
+        "1993",
+        "1971",
+        "2003",
+        "2008"
+      ],
+      "answer": 0,
+      "evidence": "Le Cambodge est devenu membre de l'Organisation internationale de la francophonie (OIF) en 1993.",
+      "kind": "date",
+      "why": {
+        "1971": "1971 est l'année de création du programme Patrimoine mondial.",
+        "1993": "Le Cambodge rejoint l'OIF en 1993, après les accords de Paris.",
+        "2003": "2003 est l'année de la convention UNESCO sur le patrimoine immatériel.",
+        "2008": "2008 est l'année de l'inscription du Ballet royal."
+      }
+    },
+    {
+      "question": "Combien d'élèves apprennent le français au Cambodge ?",
+      "options": [
+        "115000 élèves",
+        "45000 élèves",
+        "50000 élèves",
+        "250000 élèves"
+      ],
+      "answer": 0,
+      "evidence": "À ce jour, environ 115000 élèves au Cambodge apprennent le français.",
+      "kind": "number",
+      "why": {
+        "115000 élèves": "Environ 115 000 élèves apprennent le français, héritage du protectorat.",
+        "45000 élèves": "45 000 élèves sous-estime fortement cet effectif.",
+        "50000 élèves": "50 000 élèves correspond à moins de la moitié.",
+        "250000 élèves": "250 000 élèves est l'effectif des musulmans du pays."
+      }
+    },
+    {
+      "question": "Quel ancien roi est cité comme père fondateur de la francophonie ?",
+      "options": [
+        "Norodom Sihanouk",
+        "Sisowath",
+        "Suryavarman II",
+        "Jayavarman VII"
+      ],
+      "answer": 0,
+      "evidence": "L'un des cinq pères fondateurs de n'est autre que l'ancien roi Norodom Sihanouk.",
+      "kind": "person",
+      "f": "Norodom Sihanouk",
+      "frole": "ancien roi du Cambodge",
+      "why": {
+        "Norodom Sihanouk": "Sihanouk figure parmi les cinq pères fondateurs de la francophonie.",
+        "Sisowath": "Sisowath règne au début du XXe siècle.",
+        "Suryavarman II": "Suryavarman II construit Angkor Vat au XIIe siècle.",
+        "Jayavarman VII": "Jayavarman VII règne à Angkor au XIIe siècle."
+      }
+    },
+    {
+      "question": "Quel réalisateur franco-khmer a tourné S21, la machine de mort khmère rouge ?",
+      "options": [
+        "Rithy Panh",
+        "Vann Nath",
+        "Vann Molyvann",
+        "Norodom Bopha Devi"
+      ],
+      "answer": 0,
+      "evidence": "Rithy Panh, réalisateur franco-khmer, auteur notamment de \"Les Artistes du Théâtre Brûlé\" et S21, la machine de mort Khmère rouge, a cependant fait plusieurs films sur son pays de naissance dans les années 1990.",
+      "kind": "person",
+      "f": "Rithy Panh",
+      "frole": "réalisateur franco-khmer",
+      "why": {
+        "Rithy Panh": "Rithy Panh filme la mémoire du régime khmer rouge dans les années 1990.",
+        "Vann Nath": "Vann Nath est peintre et sculpteur, pas réalisateur.",
+        "Vann Molyvann": "Vann Molyvann est architecte.",
+        "Norodom Bopha Devi": "Bopha Devi est danseuse du Ballet royal."
+      }
+    },
+    {
+      "question": "Sous quel dirigeant l'Angkar supprime-t-il les écrivains cambodgiens ?",
+      "options": [
+        "Pol Pot",
+        "Norodom Sihanouk",
+        "Lon Nol",
+        "Jayavarman VII"
+      ],
+      "answer": 0,
+      "evidence": "L'Angkar supprime durant les 4 années du régime de Pol Pot tous les écrivains qui pourraient remettre en cause le régime.",
+      "kind": "person",
+      "f": "Pol Pot",
+      "frole": "dirigeant du Kampuchéa démocratique",
+      "why": {
+        "Pol Pot": "Sous Pol Pot, l'Angkar élimine les écrivains et vide la littérature.",
+        "Norodom Sihanouk": "Sihanouk est renversé en 1970, avant le régime khmer rouge.",
+        "Lon Nol": "Lon Nol dirige la République khmère de 1970 à 1975.",
+        "Jayavarman VII": "Jayavarman VII règne au XIIe siècle."
+      }
+    },
+    {
+      "question": "Quelle religion rassemble plus de 95 % de la population cambodgienne ?",
+      "options": [
+        "Bouddhisme",
+        "Islam",
+        "Christianisme",
+        "Hindouisme"
+      ],
+      "answer": 0,
+      "evidence": "Bouddhisme au Cambodge (> 95%)",
+      "kind": "concept",
+      "why": {
+        "Bouddhisme": "Le bouddhisme theravāda réunit plus de 95 % des Cambodgiens.",
+        "Islam": "L'islam compte moins de 2 % de la population.",
+        "Christianisme": "Le christianisme reste sous 1 %, avec 0,5 % de catholiques.",
+        "Hindouisme": "L'hindouisme n'est plus qu'une traces de l'époque d'Angkor."
+      }
+    },
+    {
+      "question": "Combien de musulmans compte le Cambodge ?",
+      "options": [
+        "250000 musulmans",
+        "75000 musulmans",
+        "120000 musulmans",
+        "16700 musulmans"
+      ],
+      "answer": 0,
+      "evidence": "Islam au Cambodge (< 2%), soit environ 250000 musulmans et une centaine de mosquées",
+      "kind": "number",
+      "why": {
+        "250000 musulmans": "Environ 250 000 musulmans vivent au Cambodge, surtout des Chams.",
+        "75000 musulmans": "75 000 est le nombre de catholiques estimé vers 2000.",
+        "120000 musulmans": "120 000 est le nombre de catholiques en 1953.",
+        "16700 musulmans": "16 700 est le nombre de bahaïs en 2010."
+      }
+    },
+    {
+      "question": "Quel est l'hymne national du Cambodge ?",
+      "options": [
+        "Nokoreach",
+        "La Marseillaise",
+        "Phleng Chat",
+        "Indonesia Raya"
+      ],
+      "answer": 0,
+      "evidence": "Nokoreach, hymne national du Cambodge",
+      "kind": "concept",
+      "why": {
+        "Nokoreach": "Le Nokoreach est l'hymne national cambodgien.",
+        "La Marseillaise": "La Marseillaise est l'hymne français, hérité du protectorat.",
+        "Phleng Chat": "Phleng Chat est l'hymne thaïlandais.",
+        "Indonesia Raya": "Indonesia Raya est l'hymne indonésien."
+      }
+    },
+    {
+      "question": "Quel théâtre d'ombres khmer est inscrit au patrimoine immatériel de l'UNESCO en 2008 ?",
+      "options": [
+        "Sbek Thom",
+        "Lakhon Khol",
+        "Yike",
+        "Lakhon bassac"
+      ],
+      "answer": 0,
+      "evidence": "2008 : Le Sbek Thom, théâtre d’ombres khmer.",
+      "kind": "concept",
+      "why": {
+        "Sbek Thom": "Le Sbek Thom, grand théâtre d'ombres, est inscrit en 2008.",
+        "Lakhon Khol": "Le Lakhon Khol est un théâtre masqué, non inscrit cette année-là.",
+        "Yike": "Le Yike est une forme de théâtre chanté populaire.",
+        "Lakhon bassac": "Le Lakhon bassac est un théâtre né dans les années 1920."
+      }
+    },
+    {
+      "question": "Quel site est inscrit au registre Mémoire du monde de l'UNESCO en 2009 ?",
+      "options": [
+        "Musée de Tuol Sleng",
+        "Choeung Ek",
+        "Cambodian Landmine Museum",
+        "Musée national du Cambodge"
+      ],
+      "answer": 0,
+      "evidence": "2009 : Musée de Tuol Sleng",
+      "kind": "place",
+      "why": {
+        "Musée de Tuol Sleng": "Les archives de Tuol Sleng entrent au registre Mémoire du monde en 2009.",
+        "Choeung Ek": "Choeung Ek est le site des charniers, non inscrit en 2009.",
+        "Cambodian Landmine Museum": "Le Landmine Museum est un musée privé sur les mines.",
+        "Musée national du Cambodge": "Le Musée national conserve l'art khmer à Phnom Penh."
+      }
+    }
+  ]
+}

@@ -65,6 +65,8 @@
       "answer": 0,
       "evidence": "Le pays fut fondé par Thục Phán, qui le gouverna, sous le titre d'An Dương Vương",
       "kind": "person",
+      "f": "Thục Phán",
+      "frole": "fondateur d'Âu Lạc, roi sous le nom d'An Dương Vương",
       "why": {
         "Thục Phán": "Thục Phán gouverne Âu Lạc sous le titre d'An Dương Vương.",
         "Hùng Vương": "Hùng Vương est le souverain légendaire du Văn Lang.",

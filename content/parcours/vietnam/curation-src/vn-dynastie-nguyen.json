@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année la dynastie Nguyễn prend-elle le pouvoir ?",
-      "o": ["1802", "1788", "1858", "1883"],
+      "o": [
+        "1802",
+        "1788",
+        "1858",
+        "1883"
+      ],
       "a": 0,
       "e": "naît avec la prise du pouvoir par Nguyễn Phúc Ánh (Gia Long) en 1802",
       "kind": "date",
@@ -15,59 +20,90 @@
     },
     {
       "q": "Sous quel nom de règne Nguyễn Phúc Ánh fonde-t-il la dynastie ?",
-      "o": ["Gia Long", "Minh Mạng", "Tự Đức", "Hàm Nghi"],
+      "o": [
+        "Gia Long",
+        "Minh Mạng",
+        "Tự Đức",
+        "Bảo Đại"
+      ],
       "a": 0,
-      "e": "elle voit le jour avec l'intronisation de Gia Long",
+      "e": "La dynastie impériale Nguyễn naît avec la prise du pouvoir par Nguyễn Phúc Ánh (Gia Long) en 1802.",
       "kind": "person",
+      "f": "Gia Long",
+      "frole": "fondateur de la dynastie Nguyễn en 1802",
       "w": [
-        "Gia Long est le nom de règne de Nguyễn Phúc Ánh.",
-        "Minh Mạng est son successeur, deuxième empereur.",
-        "Tự Đức règne de 1847 à 1883.",
-        "Hàm Nghi règne en 1884-1885, sous la tutelle française."
+        "Nguyễn Phúc Ánh règne sous le nom de Gia Long à partir de 1802.",
+        "Minh Mạng est le deuxième empereur, fils de Gia Long.",
+        "Tự Đức cède les trois provinces du Sud à la France en 1862.",
+        "Bảo Đại est le treizième et dernier monarque de la dynastie."
       ]
     },
     {
       "q": "Quel empereur renomme le Việt Nam en Đại Nam en 1838 ?",
-      "o": ["Minh Mạng", "Gia Long", "Tự Đức", "Dục Đức"],
+      "o": [
+        "Minh Mạng",
+        "Gia Long",
+        "Tự Đức",
+        "Dục Đức"
+      ],
       "a": 0,
-      "e": "sous le règne de Minh Mạng, qui va, en 1838, renommer le Việt Nam en Đại Nam",
+      "e": "sous le règne de Minh Mạng, qui va, en 1838, renommer le Việt Nam en Đại Nam.",
       "kind": "person",
+      "f": "Minh Mạng",
+      "frole": "empereur qui renomme le pays Đại Nam",
       "w": [
-        "Minh Mạng renomme le pays Đại Nam en 1838.",
-        "Gia Long fonde la dynastie en 1802.",
-        "Tự Đức cède les provinces du Sud en 1862.",
-        "Dục Đức règne quelques jours en 1883."
+        "Minh Mạng porte le territoire à son apogée et le renomme Đại Nam.",
+        "Gia Long fonde la dynastie en 1802, avant le changement de nom.",
+        "Tự Đức règne de 1847 à 1883 et subit la conquête française.",
+        "Dục Đức règne quelques jours en 1883, sans jamais gouverner."
       ]
     },
     {
-      "q": "En quelle année l'Empire annamite subit-il l'invasion de la France ?",
-      "o": ["1858", "1862", "1883", "1887"],
+      "q": "Quelle puissance envahit l'Empire annamite dès 1858 ?",
+      "o": [
+        "La France",
+        "Le Royaume-Uni",
+        "Les Pays-Bas",
+        "Le Portugal"
+      ],
       "a": 0,
       "e": "Dès 1858, l'Empire annamite des Nguyễn subit une invasion de la France.",
-      "kind": "date",
+      "kind": "place",
       "w": [
-        "1858 ouvre la campagne de Cochinchine.",
-        "1862 est la cession des trois provinces du Sud.",
-        "1883 est l'expédition du Tonkin et les traités de Hué.",
-        "1887 est la fondation de l'Union indochinoise."
+        "La France envahit l'Empire annamite en 1858 et prend la Cochinchine.",
+        "Le Royaume-Uni conquiert la Birmanie et la Malaisie, pas l'Annam.",
+        "Les Pays-Bas colonisent les Indes orientales, plus au sud.",
+        "Le Portugal garde Macao et Goa, sans attaquer l'Annam."
       ]
     },
     {
-      "q": "En quelle année Tự Đức cède-t-il les trois provinces du Sud ?",
-      "o": ["1862", "1858", "1883", "1887"],
+      "q": "Quel empereur est contraint de céder les trois provinces du Sud en 1862 ?",
+      "o": [
+        "Tự Đức",
+        "Minh Mạng",
+        "Gia Long",
+        "Hiệp Hòa"
+      ],
       "a": 0,
-      "e": "C'est en 1862 que l'empereur Tự Đức est contraint de céder aux colons français les trois provinces du sud de son empire",
-      "kind": "date",
+      "e": "C'est en 1862 que l'empereur Tự Đức est contraint de céder aux colons français les trois provinces du sud de son empire, qui deviennent la Cochinchine française.",
+      "kind": "person",
+      "f": "Tự Đức",
+      "frole": "empereur qui cède la Cochinchine à la France",
       "w": [
-        "1862 : les trois provinces du Sud deviennent la Cochinchine française.",
-        "1858 est le débarquement français à Tourane.",
-        "1883 est l'établissement du protectorat sur l'Annam et le Tonkin.",
-        "1887 est la création de l'Union indochinoise."
+        "Tự Đức cède en 1862 les trois provinces du Sud, qui deviennent la Cochinchine.",
+        "Minh Mạng règne jusqu'en 1841, avant la conquête française.",
+        "Gia Long fonde la dynastie et meurt en 1820.",
+        "Hiệp Hòa règne quelques mois en 1883, après Tự Đức."
       ]
     },
     {
       "q": "En quelle année les traités de Hué placent-ils la dynastie sous tutelle française ?",
-      "o": ["1883", "1862", "1887", "1858"],
+      "o": [
+        "1883",
+        "1862",
+        "1887",
+        "1858"
+      ],
       "a": 0,
       "e": "les deux Traités de Hué (1883 et 1884) font de la dynastie Nguyễn un gouvernement entièrement mis sous tutelle de la France",
       "kind": "date",
@@ -80,7 +116,12 @@
     },
     {
       "q": "En quels deux protectorats l'empire est-il divisé de 1883 à 1945 ?",
-      "o": ["L'Annam et le Tonkin", "La Cochinchine et l'Annam", "Le Tonkin et le Laos", "Le Cambodge et l'Annam"],
+      "o": [
+        "L'Annam et le Tonkin",
+        "La Cochinchine et l'Annam",
+        "Le Tonkin et le Laos",
+        "Le Cambodge et l'Annam"
+      ],
       "a": 0,
       "e": "Il fut d'abord souverain avant d'être divisé en deux protectorats français de 1883 à 1945 : l'Annam et le Tonkin.",
       "kind": "place",
@@ -93,7 +134,12 @@
     },
     {
       "q": "Combien de protectorats l'Union indochinoise regroupe-t-elle à sa création ?",
-      "o": ["Trois protectorats", "Quatre protectorats", "Deux protectorats", "Cinq protectorats"],
+      "o": [
+        "Trois protectorats",
+        "Quatre protectorats",
+        "Deux protectorats",
+        "Cinq protectorats"
+      ],
       "a": 0,
       "e": "Cet entité fédérale regroupe, à sa création, une colonie (la Cochinchine, conquise en 1862) et trois protectorats",
       "kind": "number",
@@ -106,7 +152,12 @@
     },
     {
       "q": "De quelle province du Nord la dynastie Nguyễn est-elle originaire ?",
-      "o": ["Thanh Hóa", "Nghệ An", "Quảng Nam", "Hà Tĩnh"],
+      "o": [
+        "Thanh Hóa",
+        "Nghệ An",
+        "Quảng Nam",
+        "Hà Tĩnh"
+      ],
       "a": 0,
       "e": "La dynastie Nguyễn est originaire de la province du Thanh Hóa, au Nord de l'actuel Việt Nam.",
       "kind": "place",
@@ -119,7 +170,12 @@
     },
     {
       "q": "En quelle année Bảo Đại, dernier monarque, abdique-t-il ?",
-      "o": ["1945", "1955", "1949", "1802"],
+      "o": [
+        "1945",
+        "1955",
+        "1949",
+        "1802"
+      ],
       "a": 0,
       "e": "Elle perdure jusqu'à l'abdication de Bảo Đại, dernier monarque vietnamien, en 1945.",
       "kind": "date",

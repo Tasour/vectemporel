@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année la dynastie Lê postérieure commence-t-elle son règne ?",
-      "o": ["1428", "1527", "1533", "1802"],
+      "o": [
+        "1428",
+        "1527",
+        "1533",
+        "1802"
+      ],
       "a": 0,
       "e": "régna de 1428 à 1788 sur le Đại Việt",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "En quelle année la dynastie Lê postérieure se termine-t-elle officiellement ?",
-      "o": ["1788", "1428", "1677", "1802"],
+      "o": [
+        "1788",
+        "1428",
+        "1677",
+        "1802"
+      ],
       "a": 0,
       "e": "La dynastie des Lê postérieurs se termine officiellement en 1788, lorsque le soulèvement des frères Tây Sơn élimine à la fois les Trịnh et les Nguyễn",
       "kind": "date",
@@ -28,7 +38,12 @@
     },
     {
       "q": "Combien d'années la dynastie Lê postérieure dirige-t-elle le Đại Việt ?",
-      "o": ["360 ans", "225 ans", "175 ans", "400 ans"],
+      "o": [
+        "360 ans",
+        "225 ans",
+        "175 ans",
+        "400 ans"
+      ],
       "a": 0,
       "e": "dirigeant le pays pendant 360 ans, avec une courte interruption",
       "kind": "number",
@@ -41,7 +56,12 @@
     },
     {
       "q": "Sous quel nom de règne Lê Lợi fonde-t-il la dynastie ?",
-      "o": ["Lê Thái Tổ", "Lê Thánh Tông", "Lê Thái Tông", "Lê Hiển Tông"],
+      "o": [
+        "Lê Thái Tổ",
+        "Lê Thánh Tông",
+        "Lê Thái Tông",
+        "Lê Hiển Tông"
+      ],
       "a": 0,
       "e": "La dynastie est surtout connue pour son fondateur Lê Lợi dont le nom de règne est Lê Thái Tổ (1428–1433)",
       "kind": "person",
@@ -50,11 +70,18 @@
         "Lê Thánh Tông règne de 1460 à 1497.",
         "Lê Thái Tông succède à Lê Lợi de 1433 à 1442.",
         "Lê Hiển Tông règne de 1740 à 1786."
-      ]
+      ],
+      "f": "Lê Lợi",
+      "frole": "fondateur de la dynastie, empereur sous le nom de Lê Thái Tổ"
     },
     {
       "q": "Contre quelle armée Lê Lợi remporte-t-il la victoire qui fonde la dynastie ?",
-      "o": ["Ming", "Yuan", "Song", "Qing"],
+      "o": [
+        "Ming",
+        "Yuan",
+        "Song",
+        "Qing"
+      ],
       "a": 0,
       "e": "après sa victoire contre l'armée de l'envahisseur chinois de la dynastie Ming qui occupait alors le Vietnam",
       "kind": "person",
@@ -66,21 +93,31 @@
       ]
     },
     {
-      "q": "En quelle année la dynastie Mạc usurpe-t-elle le trône ?",
-      "o": ["1527", "1533", "1592", "1677"],
+      "q": "Quelle dynastie usurpe le trône des Lê en 1527 ?",
+      "o": [
+        "La dynastie Mạc",
+        "La dynastie Trịnh",
+        "La dynastie Tây Sơn",
+        "La dynastie Hồ"
+      ],
       "a": 0,
       "e": "En 1527, la dynastie Mạc usurpe le trône.",
-      "kind": "date",
+      "kind": "event",
       "w": [
-        "1527 : les Mạc prennent le trône aux Lê.",
-        "1533 est la restauration des Lê par Nguyễn Kim.",
-        "1592 est le confinement des Mạc dans un petit territoire.",
-        "1677 est l'élimination définitive des Mạc."
+        "Les Mạc prennent le trône en 1527 et sont éliminés en 1677.",
+        "Les Trịnh ne prennent pas le trône : ils gouvernent par les empereurs Lê.",
+        "Les Tây Sơn renversent les Lê en 1788, pas en 1527.",
+        "Les Hồ ont régné de 1400 à 1407, avant les Lê postérieurs."
       ]
     },
     {
       "q": "Quel haut dignitaire restaure la dynastie Lê en 1533 ?",
-      "o": ["Nguyễn Kim", "Trịnh Kiểm", "Nguyễn Huệ", "Lê Chiêu Thống"],
+      "o": [
+        "Nguyễn Kim",
+        "Trịnh Kiểm",
+        "Nguyễn Huệ",
+        "Lê Chiêu Thống"
+      ],
       "a": 0,
       "e": "Lorsque la dynastie Lê est restaurée en 1533, grâce à un haut dignitaire loyaliste, Nguyễn Kim",
       "kind": "person",
@@ -89,24 +126,38 @@
         "Trịnh Kiểm, son gendre, dirige ensuite le pouvoir réel.",
         "Nguyễn Huệ est le frère Tây Sơn devenu Quang Trung.",
         "Lê Chiêu Thống est le dernier empereur Lê, en 1786-1787."
-      ]
+      ],
+      "f": "Nguyễn Kim",
+      "frole": "haut dignitaire qui restaure les Lê en 1533"
     },
     {
-      "q": "Qui détient réellement le pouvoir après la restauration des Lê ?",
-      "o": ["Trịnh", "Nguyễn", "Mạc", "Tây Sơn"],
+      "q": "Quel seigneur Trịnh détient réellement le pouvoir après la restauration des Lê ?",
+      "o": [
+        "Trịnh Kiểm",
+        "Lê Thánh Tông",
+        "Trần Cảo",
+        "Lê Chiêu Thống"
+      ],
       "a": 0,
-      "e": "le pouvoir était effectivement dans les mains des seigneurs Trịnh",
+      "e": "dans les mains des seigneurs Trịnh (Trịnh Kiểm, gendre de Nguyễn Kim assassiné en 1545",
       "kind": "person",
+      "f": "Trịnh Kiểm",
+      "frole": "seigneur Trịnh qui gouverne à la place des Lê",
       "w": [
-        "Les Trịnh gouvernent de fait, les Lê restant symboliques.",
-        "Les Nguyễn tiennent le Sud, autour de Hué.",
-        "Les Mạc sont écartés du pouvoir après 1592.",
-        "Les frères Tây Sơn renversent les Trịnh en 1788."
+        "Trịnh Kiểm, gendre de Nguyễn Kim, gouverne après l'assassinat de son beau-père.",
+        "Lê Thánh Tông est un empereur Lê du XVe siècle, sans pouvoir réel perdu.",
+        "Trần Cảo est un usurpateur du trône Lê en 1516.",
+        "Lê Chiêu Thống est le dernier empereur Lê, déposé par les Tây Sơn."
       ]
     },
     {
       "q": "En quelle année la dynastie Mạc est-elle définitivement éliminée ?",
-      "o": ["1677", "1527", "1788", "1802"],
+      "o": [
+        "1677",
+        "1527",
+        "1788",
+        "1802"
+      ],
       "a": 0,
       "e": "la dynastie Mạc est confinée dans un petit territoire en 1592 et finalement éliminée en 1677",
       "kind": "date",
@@ -119,7 +170,12 @@
     },
     {
       "q": "Quelle légende est associée à Lê Lợi à Hanoï ?",
-      "o": ["La légende de l'épée restituée", "La légende de Thánh Gióng", "La légende de Sơn Tinh", "La légende de Lạc Long Quân"],
+      "o": [
+        "La légende de l'épée restituée",
+        "La légende de Thánh Gióng",
+        "La légende de Sơn Tinh",
+        "La légende de Lạc Long Quân"
+      ],
       "a": 0,
       "e": "grâce à la légende de l'épée restituée, très présente à Hanoi",
       "kind": "concept",

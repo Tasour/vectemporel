@@ -20,7 +20,7 @@
       "modules": 8,
       "chapters": 15,
       "blocks": 18,
-      "playable": 10,
+      "playable": 18,
       "minutes": 174
     },
     {
@@ -31,7 +31,7 @@
       "modules": 9,
       "chapters": 20,
       "blocks": 30,
-      "playable": 19,
+      "playable": 30,
       "minutes": 287
     },
     {
@@ -42,7 +42,7 @@
       "modules": 6,
       "chapters": 13,
       "blocks": 19,
-      "playable": 10,
+      "playable": 19,
       "minutes": 172
     },
     {
@@ -53,7 +53,7 @@
       "modules": 8,
       "chapters": 17,
       "blocks": 25,
-      "playable": 10,
+      "playable": 25,
       "minutes": 238
     }
   ]

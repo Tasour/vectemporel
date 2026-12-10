@@ -3,37 +3,37 @@
     {
       "question": "Quand les Khmers rouges prennent-ils Phnom Penh ?",
       "options": [
-        "17 avril 1975",
-        "12 avril 1975",
-        "18 avril 1975",
-        "30 avril 1975"
+        "1975",
+        "1974",
+        "1976",
+        "1973"
       ],
       "answer": 0,
       "evidence": "La chute de Phnom Penh est la prise de Phnom Penh, capitale de la République khmère (dans l'actuel Cambodge), par les Khmers rouges le 17 avril 1975, mettant ainsi fin à la guerre civile cambodgienne.",
       "kind": "date",
       "why": {
-        "17 avril 1975": "La capitale tombe le 17 avril 1975, ce qui clôt la guerre civile.",
-        "12 avril 1975": "Le 12 avril 1975 est l'évacuation des ressortissants américains.",
-        "18 avril 1975": "Le 18 avril 1975, les derniers dirigeants s'envolent vers U-Tapao.",
-        "30 avril 1975": "Le 30 avril 1975, les expatriés de l'ambassade de France partent."
+        "1973": "Le 30 avril 1975, les expatriés de l'ambassade de France partent.",
+        "1974": "Le 12 avril 1975 est l'évacuation des ressortissants américains.",
+        "1975": "La capitale tombe le 17 avril 1975, ce qui clôt la guerre civile.",
+        "1976": "Le 18 avril 1975, les derniers dirigeants s'envolent vers U-Tapao."
       }
     },
     {
       "question": "Quand les États-Unis évacuent-ils leurs ressortissants et les Cambodgiens alliés ?",
       "options": [
-        "12 avril 1975",
-        "17 avril 1975",
-        "21 avril 1975",
-        "30 avril 1975"
+        "1975",
+        "1974",
+        "1976",
+        "1973"
       ],
       "answer": 0,
       "evidence": "Avec une victoire imminente des Khmers rouges, le gouvernement des États-Unis a évacué les ressortissants américains et les cambodgiens alliés le 12 avril 1975.",
       "kind": "date",
       "why": {
-        "12 avril 1975": "L'évacuation américaine a lieu le 12 avril 1975.",
-        "17 avril 1975": "Le 17 avril 1975 est la chute de la ville.",
-        "21 avril 1975": "Le 21 avril 1975 est la date probable de l'exécution de Long Boret.",
-        "30 avril 1975": "Le 30 avril 1975 marque le départ des expatriés de l'ambassade de France."
+        "1973": "Le 30 avril 1975 marque le départ des expatriés de l'ambassade de France.",
+        "1974": "Le 17 avril 1975 est la chute de la ville.",
+        "1975": "L'évacuation américaine a lieu le 12 avril 1975.",
+        "1976": "Le 21 avril 1975 est la date probable de l'exécution de Long Boret."
       }
     },
     {

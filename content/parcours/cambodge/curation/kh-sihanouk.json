@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "à la mort de son grand-père le roi Sisowath Monivong, il est appelé à lui succéder sur le trône",
       "kind": "person",
+      "f": "Sisowath Monivong",
+      "frole": "roi dont la mort ouvre la succession en 1941",
       "why": {
         "Sisowath Monivong": "Sisowath Monivong, son grand-père, meurt en 1941.",
         "Norodom Suramarit": "Norodom Suramarit est son père, roi de 1955 à 1960.",
@@ -83,6 +85,8 @@
       "answer": 0,
       "evidence": "abdiquait au profit de son père, Norodom Suramarit",
       "kind": "person",
+      "f": "Norodom Suramarit",
+      "frole": "père de Sihanouk, roi de 1955 à 1960",
       "why": {
         "Norodom Suramarit": "Il cède le trône à son père pour faire de la politique.",
         "Sisowath Monivong": "Sisowath Monivong est mort en 1941.",
@@ -119,6 +123,8 @@
       "answer": 0,
       "evidence": "Kossyguine avertit le prince que l'assemblée nationale cambodgienne venait de le démettre de ses fonctions de chef de l'État",
       "kind": "person",
+      "f": "Kossyguine",
+      "frole": "dirigeant soviétique qui l'avertit de sa destitution",
       "why": {
         "Kossyguine": "Le Soviétique Kossyguine l'informe dans sa limousine, à Moscou.",
         "Lon Nol": "Lon Nol est l'auteur du coup de force à Phnom Penh.",

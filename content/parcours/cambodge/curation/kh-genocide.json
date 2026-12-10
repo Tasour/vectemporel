@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "Combien de morts la politique du Kampuchéa démocratique cause-t-elle ?",
+      "options": [
+        "entre 1,5 et 2 millions",
+        "entre 100 000 et 300 000",
+        "entre 5 et 6 millions",
+        "entre 3 et 4 millions"
+      ],
+      "answer": 0,
+      "evidence": "dont la politique cause entre 1,5 et 2 millions de morts",
+      "kind": "number",
+      "why": {
+        "entre 1,5 et 2 millions": "Le bilan est estimé entre 1,5 et 2 millions de morts.",
+        "entre 100 000 et 300 000": "Cent à trois cent mille sous-estiment massivement.",
+        "entre 5 et 6 millions": "Cinq à six millions dépassent la population de l'époque.",
+        "entre 3 et 4 millions": "Trois à quatre millions correspondent à des estimations hautes."
+      }
+    },
+    {
+      "question": "Quelle part de la population représente le chiffre de 1,7 million retenu par Yale ?",
+      "options": [
+        "21 %",
+        "10 %",
+        "35 %",
+        "50 %"
+      ],
+      "answer": 0,
+      "evidence": "soit 21 % de la population cambodgienne de l'époque",
+      "kind": "number",
+      "why": {
+        "21 %": "Yale retient 1,7 million de morts, soit 21 % de la population.",
+        "10 %": "Dix pour cent divisent le bilan par deux.",
+        "35 %": "Trente-cinq pour cent dépassent l'estimation.",
+        "50 %": "Cinquante pour cent sont hors de proportion."
+      }
+    },
+    {
+      "question": "De quel pays provient l'essentiel de l'aide étrangère aux Khmers rouges ?",
+      "options": [
+        "la Chine",
+        "l'Union soviétique",
+        "le Viêt Nam",
+        "les États-Unis"
+      ],
+      "answer": 0,
+      "evidence": "On estime qu'au moins 90 % de l'aide étrangère aux Khmers rouges provient de la Chine",
+      "kind": "place",
+      "why": {
+        "la Chine": "La Chine fournit au moins 90 % de l'aide étrangère.",
+        "l'Union soviétique": "L'URSS soutient le Viêt Nam, adversaire du régime.",
+        "le Viêt Nam": "Le Viêt Nam envahit le Cambodge en 1978.",
+        "les États-Unis": "Les États-Unis bombardent le pays mais n'aident pas le régime."
+      }
+    },
+    {
+      "question": "Quel prétexte est donné aux habitants pour évacuer Phnom Penh ?",
+      "options": [
+        "un prochain bombardement de la ville par les États-Unis",
+        "une offensive vietnamienne",
+        "une famine imminente",
+        "un typhon"
+      ],
+      "answer": 0,
+      "evidence": "afin d'échapper à un prochain bombardement de la ville par les États-Unis",
+      "kind": "concept",
+      "why": {
+        "un prochain bombardement de la ville par les États-Unis": "Les soldats annoncent un prochain bombardement américain de la ville.",
+        "une offensive vietnamienne": "Aucune offensive vietnamienne n'est invoquée.",
+        "une famine imminente": "La famine n'est pas le prétexte annoncé aux habitants.",
+        "un typhon": "Aucun typhon n'est mentionné."
+      }
+    },
+    {
+      "question": "Quel prince s'allie aux Khmers rouges après avoir été renversé ?",
+      "options": [
+        "Sihanouk",
+        "Lon Nol",
+        "Sisowath Sirik Matak",
+        "Pol Pot"
+      ],
+      "answer": 0,
+      "evidence": "Sihanouk s'est allié aux Khmers rouges, ce qui a massivement contribué à leur recrutement et a aggravé la guerre civile cambodgienne qui avait commencé en 1967.",
+      "kind": "person",
+      "f": "Sihanouk",
+      "frole": "prince renversé en 1970",
+      "why": {
+        "Sihanouk": "Sihanouk rejoint les Khmers rouges et grossit leurs rangs.",
+        "Lon Nol": "Lon Nol renverse Sihanouk le 18 mars 1970.",
+        "Sisowath Sirik Matak": "Sirik Matak est le vice-Premier ministre du coup d'État.",
+        "Pol Pot": "Pol Pot dirige le régime qui sort vainqueur de la guerre."
+      }
+    },
+    {
+      "question": "Quand la qualification de génocide est-elle reconnue en droit international ?",
+      "options": [
+        "2018",
+        "1979",
+        "2004",
+        "2010"
+      ],
+      "answer": 0,
+      "evidence": "Ce n'est qu'en novembre 2018, lors d'une nouvelle condamnation de Khieu Samphân et Nuon Chea, que la qualification de génocide est reconnue sur le plan du droit international",
+      "kind": "date",
+      "why": {
+        "1979": "1979 est le procès politique organisé par les Vietnamiens.",
+        "2004": "2004 est la création des Chambres extraordinaires.",
+        "2010": "2010 est la condamnation de Douch.",
+        "2018": "La qualification est reconnue en novembre 2018."
+      }
+    },
+    {
+      "question": "Quelles minorités sont reconnues victimes de génocide par le tribunal ?",
+      "options": [
+        "un génocide des Vietnamiens et un génocide des Chams",
+        "un génocide des Chinois et des Khmers Loeu",
+        "un génocide des Thaïs et des Lao",
+        "un génocide des Japonais et des Coréens"
+      ],
+      "answer": 0,
+      "evidence": "sont ainsi admis un génocide des Vietnamiens et un génocide des Chams",
+      "kind": "concept",
+      "why": {
+        "un génocide des Vietnamiens et un génocide des Chams": "Le jugement reconnaît un génocide des Vietnamiens et un des Chams.",
+        "un génocide des Chinois et des Khmers Loeu": "Les Chinois et les Khmers Loeu sont persécutés, sans qualification ici.",
+        "un génocide des Thaïs et des Lao": "Les Thaïs et les Lao ne sont pas visés par ce jugement.",
+        "un génocide des Japonais et des Coréens": "Les Japonais et les Coréens ne vivent pas au Cambodge."
+      }
+    },
+    {
+      "question": "Quelle peine punit la négation du génocide au Cambodge ?",
+      "options": [
+        "de 1 à 5 ans de prison",
+        "de 5 à 10 ans de prison",
+        "de 10 à 20 ans de prison",
+        "la réclusion à perpétuité"
+      ],
+      "answer": 0,
+      "evidence": "Le déni ou la minimisation du génocide est un crime passible d'une peine de 1 à 5 ans de prison",
+      "kind": "concept",
+      "why": {
+        "de 1 à 5 ans de prison": "La loi prévoit de 1 à 5 ans de prison.",
+        "de 5 à 10 ans de prison": "Cinq à dix ans dépassent la peine prévue.",
+        "de 10 à 20 ans de prison": "Dix à vingt ans ne correspondent pas au texte.",
+        "la réclusion à perpétuité": "La perpétuité n'est pas encourue pour ce délit."
+      }
+    },
+    {
+      "question": "Quel dirigeant khmer rouge meurt en prison en 2006 avant d'être jugé ?",
+      "options": [
+        "Ta Mok",
+        "Pol Pot",
+        "Nuon Chea",
+        "Khieu Samphân"
+      ],
+      "answer": 0,
+      "evidence": "Capturé en 1999, Ta Mok est mort en prison en 2006 avant de pouvoir être jugé.",
+      "kind": "person",
+      "f": "Ta Mok",
+      "frole": "commandant militaire khmer rouge",
+      "why": {
+        "Ta Mok": "Ta Mok, capturé en 1999, meurt en détention en 2006.",
+        "Pol Pot": "Pol Pot meurt en 1998, détenu par ses propres hommes.",
+        "Nuon Chea": "Nuon Chea est jugé et condamné en 2014 puis 2018.",
+        "Khieu Samphân": "Khieu Samphân est condamné pour génocide en 2018."
+      }
+    },
+    {
+      "question": "Qui est le chef principal des Khmers rouges sous le Kampuchéa démocratique ?",
+      "options": [
+        "Pol Pot",
+        "Nuon Chea",
+        "Khieu Samphân",
+        "Ieng Sary"
+      ],
+      "answer": 0,
+      "evidence": "Durant ces quatre années, les Khmers rouges, dont le chef principal est Pol Pot, dirigent un régime connu sous le nom officiel de Kampuchéa démocratique, qui soumet la population à une dictature d'une rare violence et dont la politique cause entre 1,5 et 2 millions de morts.",
+      "kind": "person",
+      "f": "Pol Pot",
+      "frole": "chef principal des Khmers rouges",
+      "why": {
+        "Pol Pot": "Pol Pot dirige le Kampuchéa démocratique de 1975 à 1979.",
+        "Nuon Chea": "Nuon Chea est le numéro deux du régime, dit « frère numéro deux ».",
+        "Khieu Samphân": "Khieu Samphân est le chef de l'État du Kampuchéa démocratique.",
+        "Ieng Sary": "Ieng Sary est le ministre des Affaires étrangères du régime."
+      }
+    }
+  ]
+}

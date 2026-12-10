@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "un putsch déclenché par Prayuth Chan-ocha, commandant en chef de l'Armée royale thaïlandaise",
       "kind": "person",
+      "f": "Prayuth Chan-ocha",
+      "frole": "commandant en chef de l’armée, auteur du putsch",
       "why": {
         "Prayuth Chan-ocha": "Prayuth est le commandant en chef de l'Armée royale.",
         "Yingluck Shinawatra": "Yingluck est la première ministre renversée cette année-là.",
@@ -47,6 +49,8 @@
       "answer": 0,
       "evidence": "la junte militaire renverse le gouvernement provisoire dirigé par le Premier ministre par intérim Niwatthamrong Boonsongpaisan",
       "kind": "person",
+      "f": "Niwatthamrong Boonsongpaisan",
+      "frole": "Premier ministre par intérim renversé",
       "why": {
         "Niwatthamrong Boonsongpaisan": "Niwatthamrong assure l'intérim après la destitution de Yingluck.",
         "Yingluck Shinawatra": "Yingluck a été destituée le 6 mai par la Cour constitutionnelle.",
@@ -127,21 +131,23 @@
       }
     },
     {
-      "question": "En quelle année la nouvelle constitution donne-t-elle plus de pouvoirs à la junte ?",
+      "question": "Quelle Première ministre est destituée par la Cour constitutionnelle le 6 mai 2014 ?",
       "options": [
-        "2016",
-        "2014",
-        "2011",
-        "2006"
+        "Yingluck Shinawatra",
+        "Thaksin Shinawatra",
+        "Niwatthamrong Boonsongpaisan",
+        "Prayuth Chan-ocha"
       ],
       "answer": 0,
-      "evidence": "Une nouvelle constitution donnant davantage de pouvoirs à la junte est adoptée en 2016.",
-      "kind": "date",
+      "evidence": "Accusée de corruption et d’abus de pouvoir, Yingluck Shinawatra témoigne le 6 mai 2014 devant la Cour constitutionnelle.",
+      "kind": "person",
+      "f": "Yingluck Shinawatra",
+      "frole": "Première ministre destituée en mai 2014",
       "why": {
-        "2006": "2006 est le coup d'État contre Thaksin.",
-        "2011": "2011 est l'année des élections gagnées par Yingluck.",
-        "2014": "2014 est l'année du putsch.",
-        "2016": "La constitution est adoptée en 2016."
+        "Yingluck Shinawatra": "Yingluck est reconnue coupable et destituée dès le lendemain.",
+        "Thaksin Shinawatra": "Thaksin, son frère, a été renversé par le coup d’État de 2006.",
+        "Niwatthamrong Boonsongpaisan": "Niwatthamrong assure l’intérim après sa destitution.",
+        "Prayuth Chan-ocha": "Prayuth dirige l’armée et prend le pouvoir le 22 mai 2014."
       }
     },
     {
@@ -173,6 +179,8 @@
       "answer": 0,
       "evidence": "le roi Bhumibol Adulyadej, qui règne sous le nom de Rama IX, approuve une constitution provisoire",
       "kind": "person",
+      "f": "Bhumibol Adulyadej",
+      "frole": "roi qui approuve la constitution provisoire",
       "why": {
         "Bhumibol Adulyadej": "Bhumibol Adulyadej, Rama IX, approuve le texte provisoire.",
         "Prayuth Chan-ocha": "Prayuth est le chef de la junte, pas le roi.",

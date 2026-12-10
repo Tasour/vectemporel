@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "C'est au que le prince Fa Ngum, originaire de Xieng Dong-Xieng Thong, entreprend d'unifier le Laos.",
       "kind": "person",
+      "f": "Fa Ngum",
+      "frole": "prince unificateur du Laos",
       "why": {
         "Fa Ngum": "Fa Ngum, originaire de Xieng Dong-Xieng Thong.",
         "Sulinya Vongsa": "Sulinya Vongsa règne au XVIIe siècle, à l'apogée du royaume.",
@@ -127,39 +129,43 @@
       }
     },
     {
-      "question": "En quelle année Nokasad se proclame-t-il roi de Champassak ?",
+      "question": "Quel prince se proclame roi de Champassak en 1713 ?",
       "options": [
-        "1713",
-        "1707",
-        "1694",
-        "1722"
+        "Nokasad",
+        "Kingkitsarath",
+        "Tian Thala",
+        "Sai Ong Hué"
       ],
       "answer": 0,
-      "evidence": "Peu après en 1713 le prince royal Sai Sasamout Phoutong Koun, met à profit l'anarchie et se proclame à son tour roi de Champassak sous le nom de Nokasad († 1737)",
-      "kind": "date",
+      "evidence": "Peu après en 1713 le prince royal Sai Sasamout Phoutong Koun, met à profit l'anarchie et se proclame à son tour roi de Champassak sous le nom de Nokasad († 1737) finalisant ainsi l'éclatement du Lan Xang en trois royaumes distincts (Vientiane, Luang Prabang et Champassak) gouvernés par trois princes de la même famille.",
+      "kind": "person",
+      "f": "Nokasad",
+      "frole": "premier roi de Champassak",
       "why": {
-        "1694": "1694 : année de la mort de Sulinya Vongsa.",
-        "1707": "1707 : année de la proclamation de Kingkitsarath.",
-        "1713": "1713 : Nokasad parachève l'éclatement du Lan Xang.",
-        "1722": "1722 : fin du règne de Kingkitsarath à Luang Prabang."
+        "Nokasad": "Nokasad fonde le royaume de Champassak en 1713.",
+        "Kingkitsarath": "Kingkitsarath règne à Luang Prabang.",
+        "Tian Thala": "Tian Thala usurpe le trône en 1694.",
+        "Sai Ong Hué": "Sai Ong Hué reprend Vientiane en 1700."
       }
     },
     {
-      "question": "Combien de monarques se succèdent entre 1415 et 1440 ?",
+      "question": "Sous quel nom l'aîné des cousins se fait-il proclamer roi de Luang Prabang en 1707 ?",
       "options": [
-        "Dix",
-        "Quinze",
-        "Huit",
-        "Six"
+        "Kingkitsarath",
+        "Nokasad",
+        "Tian Thala",
+        "Sai Ong Hué"
       ],
       "answer": 0,
-      "evidence": "on ne compte pas moins de dix monarques entre 1415 et 1440",
-      "kind": "number",
+      "evidence": "Ses deux cousins s'enfuient à Sip-Song Phan-Na d'où, avec l'appui de leur grand-père maternel, ils reprennent Luang Prabang où l'aîné se fait proclamer roi en 1707 sous le nom de Kingkitsarath (1707-1722).",
+      "kind": "person",
+      "f": "Kingkitsarath",
+      "frole": "roi de Luang Prabang proclamé en 1707",
       "why": {
-        "Dix": "Dix monarques en vingt-cinq ans, signe d'instabilité.",
-        "Quinze": "Quinze est au-dessus du décompte de l'article.",
-        "Huit": "Huit est en dessous du décompte.",
-        "Six": "Six sous-estime fortement les règnes."
+        "Kingkitsarath": "Kingkitsarath est proclamé roi de Luang Prabang en 1707.",
+        "Nokasad": "Nokasad fonde Champassak en 1713.",
+        "Tian Thala": "Tian Thala usurpe le trône de Vientiane.",
+        "Sai Ong Hué": "Sai Ong Hué tient Vientiane."
       }
     },
     {

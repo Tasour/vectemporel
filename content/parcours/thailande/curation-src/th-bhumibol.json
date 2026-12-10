@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Quel roi succède à son frère Rama VIII le 9 juin 1946 ?",
+      "o": [
+        "Bhumibol",
+        "Ananda Mahidol",
+        "Maha Vajiralongkorn",
+        "Prajadhipok"
+      ],
+      "a": 0,
+      "e": "Le prince Bhumibol succède à son frère Rama VIII le 9 juin 1946.",
+      "kind": "person",
+      "f": "Bhumibol",
+      "frole": "roi Rama IX",
+      "w": [
+        "Bhumibol devient Rama IX à la mort de son frère, en 1946.",
+        "Ananda Mahidol est Rama VIII, mort en 1946.",
+        "Maha Vajiralongkorn est son fils et successeur en 2016.",
+        "Prajadhipok, Rama VII, a abdiqué en 1935."
+      ]
+    },
+    {
+      "q": "Qui succède à Bhumibol Adulyadej à sa mort en 2016 ?",
+      "o": [
+        "Maha Vajiralongkorn",
+        "Ananda Mahidol",
+        "Prajadhipok",
+        "Bhumibol Adulyadej"
+      ],
+      "a": 0,
+      "e": "Son fils Maha Vajiralongkorn, désigné en 1972 héritier du trône, lui succède.",
+      "kind": "person",
+      "f": "Maha Vajiralongkorn",
+      "frole": "héritier désigné en 1972, roi Rama X",
+      "w": [
+        "Maha Vajiralongkorn, héritier depuis 1972, devient Rama X.",
+        "Ananda Mahidol est le frère aîné de Bhumibol, mort en 1946.",
+        "Prajadhipok est Rama VII, abdicataire de 1935.",
+        "Bhumibol Adulyadej est le roi défunt, Rama IX."
+      ]
+    },
+    {
+      "q": "Quel général le roi contraint-il à démissionner après le « Mai noir » de 1992 ?",
+      "o": [
+        "Suchinda Kraprayoon",
+        "Thanom Kittikhachon",
+        "Prapat Charusathien",
+        "Sarit Thanarat"
+      ],
+      "a": 0,
+      "e": "il intervient de nouveau de façon décisive pour contraindre le général Suchinda Kraprayoon à démissionner de son poste de Premier ministre.",
+      "kind": "person",
+      "f": "Suchinda Kraprayoon",
+      "frole": "général contraint à la démission en 1992",
+      "w": [
+        "Suchinda démissionne après la répression de mai 1992.",
+        "Thanom Kittikhachon est poussé à l'exil en 1973.",
+        "Prapat Charusathien est exilé en même temps que Thanom.",
+        "Sarit Thanarat prend le pouvoir en 1957."
+      ]
+    },
+    {
+      "q": "En quelle année Bhumibol est-il couronné sous le nom de Rama IX ?",
+      "o": [
+        "1950",
+        "1946",
+        "1935",
+        "2016"
+      ],
+      "a": 0,
+      "e": "couronné en 1950 sous le nom dynastique de Rama IX",
+      "kind": "date",
+      "w": [
+        "Le couronnement a lieu le 5 mai 1950, sous le nom de Rama IX.",
+        "1946 est l’année de son accession au trône, pas du couronnement.",
+        "1935 est l’abdication de Prajadhipok.",
+        "2016 est l’année de sa mort."
+      ]
+    },
+    {
+      "q": "Dans quelle ville Bhumibol Adulyadej est-il né en 1927 ?",
+      "o": [
+        "Cambridge",
+        "Lausanne",
+        "Bangkok",
+        "Genève"
+      ],
+      "a": 0,
+      "e": "Le prince Bhumibol Adulyadej, fils de Mahidol Adulyadej, prince de Songkla, est né le 5 décembre 1927 à Cambridge (Massachusetts) (États-Unis) où son père étudiait la médecine.",
+      "kind": "place",
+      "w": [
+        "Il naît à Cambridge, où son père étudie la médecine.",
+        "Lausanne est la ville suisse où il fait ses études de 1933 à 1945.",
+        "Bangkok est sa capitale et son lieu de mort.",
+        "Genève figure dans le récit de son accident de 1948."
+      ]
+    },
+    {
+      "q": "Combien de temps le règne de Bhumibol a-t-il duré ?",
+      "o": [
+        "70 ans",
+        "60 ans",
+        "80 ans",
+        "50 ans"
+      ],
+      "a": 0,
+      "e": "Son règne, d'une durée de 70 ans, quatre mois et quatre jours, est alors le onzième règne asiatique le plus long de l'histoire.",
+      "kind": "number",
+      "w": [
+        "Soixante-dix ans, quatre mois et quatre jours de règne.",
+        "Soixante ans est l'âge du jubilé de diamant célébré en 2006.",
+        "Quatre-vingts ans dépassent la durée réelle.",
+        "Cinquante ans sous-estiment fortement le règne."
+      ]
+    },
+    {
+      "q": "À combien la fortune du roi est-elle estimée en 2012 ?",
+      "o": [
+        "21 milliards d'euros",
+        "12 milliards d’euros",
+        "48 milliards d'euros",
+        "2 milliards d'euros"
+      ],
+      "a": 0,
+      "e": "Sa fortune, estimée en 2012 à 21 milliards d'euros voire près de 27 milliards d'euros (soit 16 % du PIB thaïlandais), fait de lui l'un des hommes les plus riches de la planète.",
+      "kind": "number",
+      "w": [
+        "L'estimation de 2012 atteint 21 milliards d'euros, voire 27.",
+        "12 milliards sont très en dessous des estimations publiées.",
+        "48 milliards correspondent au haut de la fourchette de 2016.",
+        "2 milliards n'ont aucun rapport avec les chiffres cités."
+      ]
+    },
+    {
+      "q": "Quel effet l'intervention du roi a-t-elle en octobre 1973 ?",
+      "o": [
+        "Elle pousse à l’exil les dictateurs",
+        "Elle instaure la loi martiale",
+        "Elle annule les élections",
+        "Elle dissout le parlement"
+      ],
+      "a": 0,
+      "e": "l'intervention du roi Bhumibol est décisive : elle pousse à l'exil les dictateurs Thanom Kittikhachon et Prapat Charusathien",
+      "kind": "event",
+      "w": [
+        "Le roi obtient le départ en exil de Thanom et Prapat.",
+        "La loi martiale n'est pas ce que déclenche son intervention.",
+        "Aucune annulation d'élections n'est mentionnée.",
+        "La dissolution du parlement n'est pas évoquée ici."
+      ]
+    },
+    {
+      "q": "Quelle fête nationale coïncide avec l'anniversaire du roi ?",
+      "o": [
+        "La fête des pères",
+        "La fête des récoltes",
+        "La fête du riz",
+        "La fête du bouddhisme"
+      ],
+      "a": 0,
+      "e": "Par tradition, le jour anniversaire du roi est aussi celui de la fête des pères en Thaïlande, tout comme celui de l'anniversaire de la reine est celui de la fête des mères.",
+      "kind": "concept",
+      "w": [
+        "L'anniversaire du roi est la fête des pères.",
+        "La fête des mères correspond à l'anniversaire de la reine.",
+        "La fête du riz est une fête agricole, sans lien royal.",
+        "Les fêtes bouddhiques suivent le calendrier lunaire."
+      ]
+    },
+    {
+      "q": "En quelle année la monarchie absolue devient-elle constitutionnelle au Siam ?",
+      "o": [
+        "1932",
+        "1782",
+        "1946",
+        "1950"
+      ],
+      "a": 0,
+      "e": "En 1932, la monarchie absolue est devenue constitutionnelle sur le modèle britannique, à la suite d'une révolution militaire et populaire.",
+      "kind": "date",
+      "w": [
+        "1932 met fin à la monarchie absolue.",
+        "1782 est la fondation de la dynastie Chakri.",
+        "1946 est l'accession de Bhumibol au trône.",
+        "1950 est son couronnement."
+      ]
+    }
+  ]
+}

@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année Phibun devient-il Premier ministre pour la première fois ?",
+      "question": "Qui remplace Phraya Phahol comme Premier ministre en 1938 ?",
       "options": [
-        "1938",
-        "1948",
-        "1932",
-        "1941"
+        "Phibun",
+        "Sarit Thanarat",
+        "Khuang Abhaiwongse",
+        "Phraya Songsuradet"
       ],
       "answer": 0,
       "evidence": "En 1938, Phibun remplaça Phraya Phahol en tant que Premier ministre",
-      "kind": "date",
+      "kind": "person",
+      "f": "Phibun",
+      "frole": "Premier ministre et dictateur militaire",
       "why": {
-        "1932": "1932 est le coup d'État qui renverse la monarchie absolue.",
-        "1938": "Il remplace Phraya Phahol en 1938.",
-        "1941": "1941 est l'année de l'alliance avec le Japon.",
-        "1948": "1948 est son retour au pouvoir après un coup de force."
+        "Phibun": "Phibun prend la tête du gouvernement en 1938 et verrouille l’armée.",
+        "Sarit Thanarat": "Sarit Thanarat s’empare du pouvoir par un coup d’État en 1957.",
+        "Khuang Abhaiwongse": "Khuang Abhaiwongse lui succède en 1944.",
+        "Phraya Songsuradet": "Phraya Songsuradet dirige l’aile militaire du Parti du peuple en 1932."
       }
     },
     {
@@ -37,21 +39,23 @@
       }
     },
     {
-      "question": "Dans quelle école Phibun étudie-t-il en France ?",
+      "question": "Qui remplace Phibun comme Premier ministre en 1944 ?",
       "options": [
-        "L'école d'artillerie de Fontainebleau",
-        "L'école militaire de Saint-Cyr",
-        "L'université d'Oxford",
-        "L'académie militaire de Berlin"
+        "Khuang Abhaiwongse",
+        "Sarit Thanarat",
+        "Luang Wichitwathakan",
+        "Pridi Phanomyong"
       ],
       "answer": 0,
-      "evidence": "Il fit des études supérieures en France à l'école d'artillerie de Fontainebleau.",
-      "kind": "place",
+      "evidence": "Phibun dut démissionner et fut remplacé comme Premier ministre par Khuang Abhaiwongse qui maintint en apparence l’alliance avec le Japon",
+      "kind": "person",
+      "f": "Khuang Abhaiwongse",
+      "frole": "Premier ministre succédant à Phibun en 1944",
       "why": {
-        "L'école d'artillerie de Fontainebleau": "Il étudie l'artillerie à Fontainebleau.",
-        "L'école militaire de Saint-Cyr": "Saint-Cyr n'est pas cité pour lui.",
-        "L'université d'Oxford": "Oxford est l'université de Rama VI, pas de Phibun.",
-        "L'académie militaire de Berlin": "Aucune académie berlinoise n'est mentionnée."
+        "Khuang Abhaiwongse": "Khuang Abhaiwongse maintient l’alliance en façade et contacte les résistants.",
+        "Sarit Thanarat": "Sarit Thanarat prend le pouvoir en 1957.",
+        "Luang Wichitwathakan": "Wichitwathakan est le ministre de la Propagande de Phibun.",
+        "Pridi Phanomyong": "Pridi Phanomyong est le cofondateur du Parti du peuple."
       }
     },
     {
@@ -137,6 +141,8 @@
       "answer": 0,
       "evidence": "Avec l'aide de son ministre de la Propagande Luang Wichitwathakan",
       "kind": "person",
+      "f": "Luang Wichitwathakan",
+      "frole": "ministre de la Propagande",
       "why": {
         "Luang Wichitwathakan": "Wichitwathakan orchestre la propagande du régime.",
         "Pridi Phanomyong": "Pridi devient régent et anime la résistance anti-japonaise.",
@@ -155,6 +161,8 @@
       "answer": 0,
       "evidence": "En 1957, le maréchal Sarit Thanarat organisa un nouveau coup d'État, soutenu par une partie des royalistes.",
       "kind": "person",
+      "f": "Sarit Thanarat",
+      "frole": "maréchal auteur du coup d’État de 1957",
       "why": {
         "Sarit Thanarat": "Sarit Thanarat prend le pouvoir en 1957.",
         "Khuang Abhaiwongse": "Khuang Abhaiwongse a été Premier ministre en 1944.",

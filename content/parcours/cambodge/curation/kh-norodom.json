@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "Ang Voddey, fils aîné du roi Ang Duong",
       "kind": "person",
+      "f": "Ang Duong",
+      "frole": "roi père de Norodom",
       "why": {
         "Ang Duong": "Il est le fils aîné d'Ang Duong.",
         "Sisowath": "Sisowath est son demi-frère, monté sur le trône après lui.",
@@ -137,6 +139,8 @@
       "answer": 0,
       "evidence": "il proposait donc de mettre sans tarder sur le trône Sisowath un autre des fils d’Ang Duong",
       "kind": "person",
+      "f": "Sisowath",
+      "frole": "frère de Norodom, roi en 1904",
       "why": {
         "Sisowath": "Sisowath, demi-frère du roi, est proposé pour le remplacer.",
         "Si Votha": "Si Votha est le prince révolté des années 1870-1880.",
@@ -155,6 +159,8 @@
       "answer": 0,
       "evidence": "envoie un de ses fils, le prince Yukanthor, qui lors de son séjour remet un mémorandum aux autorités françaises",
       "kind": "person",
+      "f": "Yukanthor",
+      "frole": "prince envoyé porter un mémorandum en 1900",
       "why": {
         "le prince Yukanthor": "Yukanthor dénonce le traitement infligé à son père.",
         "le prince Si Votha": "Si Votha prend les armes contre le protectorat.",

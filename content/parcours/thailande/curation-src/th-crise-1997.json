@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Qui est accusé d'avoir précipité la chute de la monnaie thaïlandaise ?",
+      "o": [
+        "George Soros",
+        "Michel Camdessus",
+        "Paul Krugman",
+        "Milton Friedman"
+      ],
+      "a": 0,
+      "e": "beaucoup reprochent à George Soros, le fondateur d’un des plus grands fonds d’investissements au monde (Quantum Group of Funds), d’être une des causes de la chute de la monnaie thaïlandaise.",
+      "kind": "person",
+      "f": "George Soros",
+      "frole": "financier accusé d'avoir attaqué le baht",
+      "w": [
+        "Soros avait parié contre les monnaies asiatiques avant la crise.",
+        "Camdessus dirige le FMI, qui négocie ensuite son aide.",
+        "Krugman est un économiste critique de la gestion de la crise.",
+        "Friedman est cité parmi les références théoriques du débat."
+      ]
+    },
+    {
+      "q": "Quel responsable du FMI juge la crise utile pour imposer un modèle sans intervention de l'État ?",
+      "o": [
+        "Michel Camdessus",
+        "George Soros",
+        "Jeffrey Sachs",
+        "Paul Krugman"
+      ],
+      "a": 0,
+      "e": "Michel Camdessus et Alan Greenspan estimaient que la crise était positive, car elle permettait d’imposer rapidement un modèle où l’État n’intervenait pas dans l’économie.",
+      "kind": "person",
+      "f": "Michel Camdessus",
+      "frole": "directeur du FMI pendant la crise",
+      "w": [
+        "Camdessus voit dans la crise un moyen d'imposer la libéralisation.",
+        "Soros est le financier accusé d'avoir attaqué le baht.",
+        "Sachs critique la thérapie imposée aux pays asiatiques.",
+        "Krugman analyse les crises financières et leur retour."
+      ]
+    },
+    {
+      "q": "Quel dirigeant indonésien est contraint à la démission par la crise ?",
+      "o": [
+        "Suharto",
+        "Michel Camdessus",
+        "George Soros",
+        "Jeffrey Sachs"
+      ],
+      "a": 0,
+      "e": "La crise devient politique et Suharto doit démissionner.",
+      "kind": "person",
+      "f": "Suharto",
+      "frole": "président indonésien renversé par la crise",
+      "w": [
+        "Suharto quitte le pouvoir en 1998 sous la pression de la crise.",
+        "Camdessus négocie l'aide du FMI avec Jakarta.",
+        "Soros est le financier mis en cause par Bangkok.",
+        "Sachs est un économiste intervenu dans le débat."
+      ]
+    },
+    {
+      "q": "En quelle année le Fonds monétaire international est-il créé ?",
+      "o": [
+        "1945",
+        "1997",
+        "1944",
+        "1971"
+      ],
+      "a": 0,
+      "e": "Le FMI (Fonds Monétaire International), créé en 1945 par les pays riches conformément aux recommandations de Bretton Woods",
+      "kind": "date",
+      "w": [
+        "Le FMI naît en 1945, après les accords de Bretton Woods.",
+        "1997 est l'année de la crise asiatique.",
+        "1944 est l'année de la conférence de Bretton Woods.",
+        "1971 marque la fin de la convertibilité du dollar en or."
+      ]
+    },
+    {
+      "q": "Combien le FMI accorde-t-il à la Thaïlande, à la Corée et à l'Indonésie ?",
+      "o": [
+        "35 milliards de dollars",
+        "50 milliards de dollars",
+        "100 milliards de dollars",
+        "15 milliards de dollars"
+      ],
+      "a": 0,
+      "e": "parmi les quelque 120 milliards de dollars américains fournis par plusieurs organismes, pour aider ces trois pays, le fonds a donné 35 milliards de dollars.",
+      "kind": "number",
+      "w": [
+        "Le FMI verse 35 milliards sur les 120 milliards mobilisés.",
+        "50 milliards ne correspondent à aucune part du fonds.",
+        "100 milliards est l'estimation du total accordé par le FMI.",
+        "15 milliards est la somme engagée par Hong Kong en Bourse."
+      ]
+    },
+    {
+      "q": "Combien l'autorité monétaire de Hong Kong engage-t-elle pour soutenir sa Bourse en octobre 1997 ?",
+      "o": [
+        "15 milliards de dollars",
+        "40 milliards de dollars",
+        "60 milliards de dollars",
+        "90 milliards de dollars"
+      ],
+      "a": 0,
+      "e": "l'autorité monétaire de Hong Kong soutient sa bourse en achetant massivement des actions (15 milliards de dollars) pour soutenir les cours",
+      "kind": "number",
+      "w": [
+        "Hong Kong achète pour 15 milliards de dollars d'actions.",
+        "40 milliards est l'aide du FMI à l'Indonésie.",
+        "60 milliards ne figurent pas dans l'épisode de Hong Kong.",
+        "90 milliards dépassent les montants engagés."
+      ]
+    },
+    {
+      "q": "Combien de pays émergents sont touchés à la fin de 1997 ?",
+      "o": [
+        "12 pays",
+        "5 pays",
+        "20 pays",
+        "30 pays"
+      ],
+      "a": 0,
+      "e": "12 pays émergents sont touchés (Tigres, Dragons, Brésil, Argentine, Inde).",
+      "kind": "number",
+      "w": [
+        "Douze pays émergents sont touchés fin 1997.",
+        "Cinq pays sous-estiment l'extension de la crise.",
+        "Vingt pays dépassent le décompte de l'article.",
+        "Trente pays correspondent à une échelle mondiale, jamais atteinte ici."
+      ]
+    },
+    {
+      "q": "Quelle perte le won coréen subit-il face au dollar en novembre 1997 ?",
+      "o": [
+        "50 %",
+        "20 %",
+        "80 %",
+        "10 %"
+      ],
+      "a": 0,
+      "e": "la crise s’étend aux Dragons (Hong Kong, Corée du Sud), le won perd 50 % face au dollar au mois de novembre.",
+      "kind": "number",
+      "w": [
+        "Le won perd la moitié de sa valeur en novembre 1997.",
+        "20 % minimise la chute de la monnaie coréenne.",
+        "80 % correspond à l'inflation indonésienne.",
+        "10 % est très inférieur à la dépréciation observée."
+      ]
+    },
+    {
+      "q": "Face à quelle monnaie la Banque de Thaïlande défend-elle la parité du baht ?",
+      "o": [
+        "Dollar américain",
+        "Le yen",
+        "L'euro",
+        "La livre sterling"
+      ],
+      "a": 0,
+      "e": "elle mène une politique de change fixe face au dollar américain, c'est-à-dire que la Banque de Thaïlande défend la parité de la monnaie sur les marchés de devises.",
+      "kind": "concept",
+      "w": [
+        "Le baht est arrimé au dollar, ce qui provoque la spéculation.",
+        "Le yen flotte et n'est pas la référence du baht.",
+        "L'euro n'existe pas encore en 1997.",
+        "La livre sterling n'arrime aucune monnaie de la région."
+      ]
+    },
+    {
+      "q": "Quels pays hors d'Asie subissent la contagion de la crise ?",
+      "o": [
+        "La Russie, l'Argentine et le Brésil",
+        "La Chine, l'Inde et le Japon",
+        "L'Allemagne, la France et l'Italie",
+        "Le Mexique, le Chili et le Pérou"
+      ],
+      "a": 0,
+      "e": "Cette crise se propage, quoique de manière diluée, à d’autres pays émergents, dont notamment la Russie, l'Argentine et le Brésil.",
+      "kind": "place",
+      "w": [
+        "Russie, Argentine et Brésil sont touchés par contagion.",
+        "Chine, Inde et Japon ne font pas partie de cette liste.",
+        "Les pays européens industrialisés ne sont pas cités.",
+        "Le Mexique a connu sa propre crise en 1994."
+      ]
+    }
+  ]
+}

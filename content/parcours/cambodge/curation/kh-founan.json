@@ -37,21 +37,23 @@
       }
     },
     {
-      "question": "À quelle distance de la mer le livre des Liang place-t-il le Fou-nan ?",
+      "question": "Quel brahmane venu de l'ouest est lié à la légende fondatrice du Fou-nan ?",
       "options": [
-        "250 kilomètres",
-        "120 kilomètres",
-        "380 kilomètres",
-        "800 kilomètres"
+        "Kaundinya",
+        "Rudravarman",
+        "Gunavarman",
+        "Jayavarman"
       ],
       "answer": 0,
-      "evidence": "cite un emplacement à 500 Li (unité) li (250 kilomètres) de la mer",
-      "kind": "number",
+      "evidence": "fait référence à un brahmane nommé Kaundinya venu au Ie siècle à Bhavapura depuis l’ouest",
+      "kind": "person",
+      "f": "Kaundinya",
+      "frole": "brahmane de la légende fondatrice du Fou-nan",
       "why": {
-        "250 kilomètres": "250 kilomètres, soit 500 li.",
-        "120 kilomètres": "120 kilomètres ne correspondent à aucun chiffre cité.",
-        "380 kilomètres": "380 kilomètres ne correspondent à aucun chiffre cité.",
-        "800 kilomètres": "800 kilomètres dépassent la mesure indiquée."
+        "Kaundinya": "Kaundinya épouse la fille du roi-serpent selon la légende.",
+        "Rudravarman": "Rudravarman est le dernier roi cité par les annales chinoises.",
+        "Gunavarman": "Gunavarman est l'héritier légitime assassiné.",
+        "Jayavarman": "Jayavarman Kaundinya envoie une ambassade en Chine."
       }
     },
     {
@@ -119,6 +121,7 @@
       "answer": 0,
       "evidence": "Une théorie, énoncée à la fin du XIXe siècle par Gustaaf Schlegel",
       "kind": "person",
+      "f": "Gustaaf Schlegel",
       "why": {
         "Gustaaf Schlegel": "Schlegel propose une lecture philologique du nom.",
         "Claude Jacques": "Claude Jacques critique les thèses anciennes à partir des années 1970.",
@@ -145,21 +148,23 @@
       }
     },
     {
-      "question": "À quelles sources faut-il se fier faute de textes locaux ?",
+      "question": "Quel roi fait assassiner l'héritier légitime pour régner ?",
       "options": [
-        "Des sources externes",
-        "Des traditions orales khmères",
-        "Des inscriptions en khmer ancien",
-        "Des chroniques royales"
+        "Rudravarman",
+        "Bhavavarman",
+        "Kaundinya",
+        "Jayavarman Kaundinya"
       ],
       "answer": 0,
-      "evidence": "contraint à se fier à des sources externes provenant de diplomates et de voyageurs",
-      "kind": "concept",
+      "evidence": "Son fils aîné, Rudravarman, né d’une concubine, fit alors assassiner l’héritier légitime, Gunavarman",
+      "kind": "person",
+      "f": "Rudravarman",
+      "frole": "dernier souverain du Fou-nan cité par les annales",
       "why": {
-        "Des sources externes": "Les diplomates et voyageurs étrangers fournissent l'essentiel.",
-        "Des traditions orales khmères": "Les traditions orales ne sont pas la source citée.",
-        "Des inscriptions en khmer ancien": "Les inscriptions en khmer ancien sont trop tardives.",
-        "Des chroniques royales": "Les chroniques royales sont postérieures."
+        "Rudravarman": "Rudravarman écarte l'héritier légitime par le meurtre.",
+        "Bhavavarman": "Bhavavarman fonde le Chenla après le Fou-nan.",
+        "Kaundinya": "Kaundinya est le brahmane fondateur légendaire.",
+        "Jayavarman Kaundinya": "Jayavarman Kaundinya est un roi antérieur."
       }
     },
     {

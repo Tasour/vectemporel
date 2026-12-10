@@ -91,21 +91,23 @@
       }
     },
     {
-      "question": "Quelle ville est à la fois la capitale et la plus peuplée du pays ?",
+      "question": "Qui fonde le Lan Xang en 1353 ?",
       "options": [
-        "Vientiane",
-        "Luang Prabang",
-        "Savannakhet",
-        "Paksé"
+        "Fa Ngum",
+        "Setthathirath",
+        "Photisarath",
+        "Souphanouvong"
       ],
       "answer": 0,
-      "evidence": "La capitale est Vientiane qui est aussi la ville la plus peuplée du pays, la langue officielle le lao, la monnaie officielle le kip.",
-      "kind": "place",
+      "evidence": "En 1353 est fondé le Lan Xang, « pays du million d'éléphants » par Fa Ngum.",
+      "kind": "person",
+      "f": "Fa Ngum",
+      "frole": "fondateur du Lan Xang",
       "why": {
-        "Vientiane": "Vientiane cumule capitale politique et plus forte population.",
-        "Luang Prabang": "Luang Prabang est l'ancienne capitale royale.",
-        "Savannakhet": "Savannakhet est la deuxième ville du pays.",
-        "Paksé": "Paksé est la capitale du sud, au bord du Mékong."
+        "Fa Ngum": "Fa Ngum fonde le Lan Xang en 1353.",
+        "Setthathirath": "Setthathirath règne au XVIe siècle.",
+        "Photisarath": "Photisarath étend le royaume au XVIe siècle.",
+        "Souphanouvong": "Souphanouvong est le premier président de la République."
       }
     },
     {
@@ -145,39 +147,43 @@
       }
     },
     {
-      "question": "Quelle part du PIB le secteur agricole représente-t-il en 2009 ?",
+      "question": "Quel roi règne de 1904 à 1959 ?",
       "options": [
-        "42 %",
-        "25 %",
-        "60 %",
-        "70 %"
+        "Sisavang Vong",
+        "Phetsarath",
+        "Souphanouvong",
+        "Setthathirath"
       ],
       "answer": 0,
-      "evidence": "Il représente 42 % du PIB et 80 % de l'emploi total en 2009.",
-      "kind": "number",
+      "evidence": "En 1904 commence le long règne de Sisavang Vong, qui dure jusqu'en 1959 et couvre les deux guerres mondiales, l'établissement du royaume du Laos en tant qu'État unifié, la guerre d'Indochine, l'indépendance définitive du pays et la première partie de la guerre civile laotienne.",
+      "kind": "person",
+      "f": "Sisavang Vong",
+      "frole": "roi de 1904 à 1959",
       "why": {
-        "42 %": "42 % du PIB, pour 80 % de l'emploi.",
-        "25 %": "25 % sous-estime le poids agricole.",
-        "60 %": "60 % dépasse la part mesurée.",
-        "70 %": "70 % n'est pas le chiffre de 2009."
+        "Sisavang Vong": "Sisavang Vong couvre les deux guerres mondiales et l'indépendance.",
+        "Phetsarath": "Phetsarath est Premier ministre en 1945.",
+        "Souphanouvong": "Souphanouvong devient président en 1975.",
+        "Setthathirath": "Setthathirath règne au XVIe siècle."
       }
     },
     {
-      "question": "Quel rang le Laos occupe-t-il parmi les pays les moins peuplés d'Asie du Sud-Est ?",
+      "question": "Quel prince refuse l'autonomie accordée par la France en 1949 et poursuit la lutte ?",
       "options": [
-        "Le quatrième",
-        "Le deuxième",
-        "Le troisième",
-        "Le cinquième"
+        "Souphanouvong",
+        "Souvanna Phouma",
+        "Phetsarath",
+        "Sisavang Vong"
       ],
       "answer": 0,
-      "evidence": "Le Laos est le quatrième pays le moins peuplé d'Asie du Sud-Est.",
-      "kind": "number",
+      "evidence": "Si une partie des indépendantistes, satisfaits de l'autonomie accrue accordée par la France en 1949, abandonnent alors la lutte, le prince Souphanouvong, étroitement lié au Việt Minh, refuse de s'en contenter.",
+      "kind": "person",
+      "f": "Souphanouvong",
+      "frole": "chef du Pathet Lao",
       "why": {
-        "Le quatrième": "Quatrième pays le moins peuplé de la région.",
-        "Le deuxième": "Deuxième est trop haut dans le classement.",
-        "Le troisième": "Troisième ne correspond pas au rang indiqué.",
-        "Le cinquième": "Cinquième est en dessous du rang indiqué."
+        "Souphanouvong": "Souphanouvong refuse l'autonomie de 1949.",
+        "Souvanna Phouma": "Souvanna Phouma accepte et devient premier ministre en 1951.",
+        "Phetsarath": "Phetsarath a renversé le roi en 1945.",
+        "Sisavang Vong": "Sisavang Vong reste fidèle à la France."
       }
     }
   ]

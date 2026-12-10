@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "Saloth Sâr appartient à une famille sino-khmère.",
       "kind": "person",
+      "f": "Saloth Sâr",
+      "frole": "nom de naissance de Pol Pot",
       "why": {
         "Saloth Sâr": "Pol Pot est le nom de guerre de Saloth Sâr.",
         "Kang Kek Ieu": "Kang Kek Ieu est le directeur de S-21, alias Douch.",
@@ -109,21 +111,23 @@
       }
     },
     {
-      "question": "Quel métier Saloth Sâr exerce-t-il à Phnom Penh avant de gagner le maquis ?",
+      "question": "Quel général voit son armée vaincue par les Khmers rouges le 17 avril 1975 ?",
       "options": [
-        "professeur",
-        "journaliste",
-        "médecin",
-        "officier"
+        "Lon Nol",
+        "Norodom Sihanouk",
+        "Nuon Chea",
+        "Khieu Samphân"
       ],
       "answer": 0,
-      "evidence": "il devient professeur de littérature française, d’histoire, de géographie et d’instruction civique dans deux établissements privés de Phnom Penh",
-      "kind": "concept",
+      "evidence": "Les forces communistes menées par Saloth Sar triomphent de l’armée de Lon Nol le 17 avril 1975",
+      "kind": "person",
+      "f": "Lon Nol",
+      "frole": "chef de la République khmère vaincue en 1975",
       "why": {
-        "professeur": "Il enseigne la littérature française dans deux écoles privées.",
-        "journaliste": "Il ne travaille pas comme journaliste.",
-        "médecin": "Il n'a aucune formation médicale.",
-        "officier": "Il n'est pas officier de carrière."
+        "Lon Nol": "Lon Nol dirige la République khmère dont l'armée s'effondre en avril 1975.",
+        "Norodom Sihanouk": "Sihanouk est alors prisonnier politique des Khmers rouges.",
+        "Nuon Chea": "Nuon Chea est le numéro deux du régime khmer rouge.",
+        "Khieu Samphân": "Khieu Samphân devient chef de l'État du Kampuchéa démocratique."
       }
     },
     {
@@ -155,6 +159,8 @@
       "answer": 0,
       "evidence": "En 1997, Pol Pot, malade, est destitué et arrêté par son propre mouvement",
       "kind": "concept",
+      "f": "Pol Pot",
+      "frole": "dirigeant arrêté par son propre mouvement en 1997",
       "why": {
         "son propre mouvement": "Ses propres partisans le destituent et l'arrêtent.",
         "l'armée vietnamienne": "L'armée vietnamienne l'a chassé du pouvoir en 1979.",

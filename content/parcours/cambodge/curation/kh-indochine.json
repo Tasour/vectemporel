@@ -47,6 +47,8 @@
       "answer": 0,
       "evidence": "Le 11 août 1863, le gouverneur de la Cochinchine, l'amiral de La Grandière, prend l'initiative de signer avec Norodom un traité",
       "kind": "person",
+      "f": "La Grandière",
+      "frole": "amiral qui signe le traité de 1863",
       "why": {
         "l'amiral de La Grandière": "La Grandière, gouverneur de la Cochinchine, signe avec Norodom.",
         "Charles Thomson": "Thomson impose une convention en 1884.",
@@ -137,6 +139,8 @@
       "answer": 0,
       "evidence": "Le soir du 9 mars 1945, l'amiral Decoux reçoit l'ambassadeur japonais, qui lui présente alors un ultimatum",
       "kind": "person",
+      "f": "Decoux",
+      "frole": "amiral, gouverneur général en 1945",
       "why": {
         "Decoux": "Decoux, gouverneur général vichyste, reçoit l'ultimatum.",
         "d'Argenlieu": "d'Argenlieu est le haut-commissaire d'après-guerre.",
@@ -145,21 +149,23 @@
       }
     },
     {
-      "question": "Combien de Français sont recensés en Indochine en 1913 ?",
+      "question": "Qui est nommé gouverneur général de l'Indochine en 1897 ?",
       "options": [
-        "23 700",
-        "24 482",
-        "42 345",
-        "2 746"
+        "Paul Doumer",
+        "Jean Decoux",
+        "Catroux",
+        "La Grandière"
       ],
       "answer": 0,
-      "evidence": "En 1913, les Français sont recensés à 23700 sur 16 millions d'habitants",
-      "kind": "number",
+      "evidence": "C'est la nomination de Paul Doumer, en 1897, qui permet au Gouvernement général de prendre réellement corps.",
+      "kind": "person",
+      "f": "Paul Doumer",
+      "frole": "gouverneur général de l'Indochine en 1897",
       "why": {
-        "23 700": "Ils sont 23 700 en 1913, sur 16 millions d'habitants.",
-        "24 482": "24 482 est le chiffre du recensement de 1921.",
-        "42 345": "42 345 est le chiffre de 1937.",
-        "2 746": "2 746 est le nombre de naturalisés recensés en 1937."
+        "Paul Doumer": "Paul Doumer donne à l'Indochine son budget général et son administration.",
+        "Jean Decoux": "Decoux gouverne l'Indochine sous Vichy, en 1940-1945.",
+        "Catroux": "Catroux est le prédécesseur de Decoux, révoqué par Pétain.",
+        "La Grandière": "La Grandière signe le protectorat cambodgien en 1863."
       }
     },
     {

@@ -19,21 +19,23 @@
       }
     },
     {
-      "question": "De quel clan les Tây Sơn sont-ils les héritiers directs ?",
+      "question": "Quel jeune prince Nguyễn survit au massacre de sa famille et se réfugie dans le delta du Mékong ?",
       "options": [
-        "Hồ",
-        "Trịnh",
-        "Nguyễn",
-        "Mạc"
+        "Nguyễn Ánh",
+        "Nguyễn Nhạc",
+        "Nguyễn Lữ",
+        "Quang Trung"
       ],
       "answer": 0,
-      "evidence": "les Tây Sơn sont les héritiers directs du clan des Hồ",
+      "evidence": "Les membres de la famille des seigneurs Nguyễn sont tous tués, à l'exception du jeune prince Nguyễn Ánh, âgé de 16 ans, neveu du dernier seigneur Nguyễn,",
       "kind": "person",
+      "f": "Nguyễn Ánh",
+      "frole": "prince Nguyễn survivant, futur Gia Long",
       "why": {
-        "Hồ": "Le clan des Hồ, illustré par l'empereur Hồ Quý Ly.",
-        "Trịnh": "Les Trịnh dominent le Nord et sont leurs rivaux.",
-        "Nguyễn": "Les Nguyễn tiennent le Sud, contre lesquels ils se révoltent.",
-        "Mạc": "Les Mạc ont perdu le pouvoir au XVIIe siècle."
+        "Nguyễn Ánh": "Nguyễn Ánh, neveu du dernier seigneur Nguyễn, reconquiert le Sud puis fonde les Nguyễn.",
+        "Nguyễn Nhạc": "Nguyễn Nhạc est l'aîné des trois frères Tây Sơn, roi en 1778.",
+        "Nguyễn Lữ": "Nguyễn Lữ est le dernier et le moins compétent des trois frères.",
+        "Quang Trung": "Quang Trung est le nom de règne de Huệ, l'adversaire de Nguyễn Ánh."
       }
     },
     {
@@ -65,6 +67,8 @@
       "answer": 0,
       "evidence": "Sous le nom de Quang Trung, Huệ se proclame empereur en 1788",
       "kind": "person",
+      "f": "Quang Trung",
+      "frole": "empereur Tây Sơn sous le nom de Quang Trung",
       "why": {
         "Quang Trung": "Huệ règne sous le nom de Quang Trung.",
         "Gia Long": "Gia Long est le nom de règne de Nguyễn Phúc Ánh.",
@@ -137,6 +141,8 @@
       "answer": 0,
       "evidence": "puis obtient l'appui des Français par l'intermédiaire du prélat Pierre Pigneau de Béhaine",
       "kind": "person",
+      "f": "Pierre Pigneau de Béhaine",
+      "frole": "prélat qui obtient l'appui français pour Nguyễn Ánh",
       "why": {
         "Pierre Pigneau de Béhaine": "Pigneau de Béhaine négocie l'appui français pour Nguyễn Ánh.",
         "Alexandre de Rhodes": "Alexandre de Rhodes est un missionnaire du XVIIe siècle.",

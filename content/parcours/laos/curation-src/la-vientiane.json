@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Quel roi installe la capitale du Lan Xang à Vientiane en 1560 ?",
+      "o": [
+        "Setthathirath",
+        "Photisarath",
+        "Fa Ngum",
+        "Sourigna Vongsa"
+      ],
+      "a": 0,
+      "e": "La ville a été officiellement fondée en 1560, lorsque le roi Setthathirath y a transféré la capitale du royaume de Lan Xang.",
+      "kind": "person",
+      "f": "Setthathirath",
+      "frole": "roi qui transfère la capitale à Vientiane",
+      "w": [
+        "Setthathirath déplace la capitale du Lan Xang à Vientiane.",
+        "Photisarath, son père, règne avant lui.",
+        "Fa Ngum fonde le Lan Xang en 1353.",
+        "Sourigna Vongsa règne au XVIIe siècle, à l'apogée du royaume."
+      ]
+    },
+    {
+      "q": "Sous quel roi les piliers de fondation de 1540 ont-ils été posés ?",
+      "o": [
+        "Photisarath",
+        "Setthathirath",
+        "Fa Ngum",
+        "Oun Kham"
+      ],
+      "a": 0,
+      "e": "Les données archéologiques indiquent cependant une date légèrement antérieure : 1540, sous le règne de son père Photisarath",
+      "kind": "person",
+      "f": "Photisarath",
+      "frole": "roi sous lequel Vientiane précède sa fondation officielle",
+      "w": [
+        "Photisarath règne quand les piliers de 1540 sont posés.",
+        "Setthathirath, son fils, fonde officiellement la ville en 1560.",
+        "Fa Ngum est le fondateur du Lan Xang en 1353.",
+        "Oun Kham est le roi de Luang Prabang au XIXe siècle."
+      ]
+    },
+    {
+      "q": "Quel conquérant birman attaque Vientiane en 1570 et 1574 sans s'y maintenir ?",
+      "o": [
+        "Bayinnaung",
+        "Anawrahta",
+        "Tabinshwehti",
+        "Alaungpaya"
+      ],
+      "a": 0,
+      "e": "En 1570 et 1574, Vientiane fut attaquée par le conquérant birman Bayinnaung, mais celui-ci ne réussit pas à y maintenir sa domination.",
+      "kind": "person",
+      "f": "Bayinnaung",
+      "frole": "conquérant birman qui attaque Vientiane",
+      "w": [
+        "Bayinnaung attaque la ville deux fois sans la tenir.",
+        "Anawrahta fonde le royaume païen au XIe siècle.",
+        "Tabinshwehti précède Bayinnaung à la tête de la Birmanie.",
+        "Alaungpaya règne au XVIIIe siècle."
+      ]
+    },
+    {
+      "q": "Quelle ville thaïlandaise fait face à Vientiane de l'autre côté du Mékong ?",
+      "o": [
+        "Nong Khai",
+        "Khon Kaen",
+        "Udon Thani",
+        "Chiang Mai"
+      ],
+      "a": 0,
+      "e": "Elle est située sur la rive gauche du Mékong, qui marque la frontière avec la Thaïlande, presque en face de la ville thaïlandaise de Nong Khai.",
+      "kind": "place",
+      "w": [
+        "Nong Khai se trouve juste en face, sur l'autre rive.",
+        "Khon Kaen est plus à l'intérieur des terres thaïlandaises.",
+        "Udon Thani est un grand centre régional de l'Isan.",
+        "Chiang Mai est la grande ville du Nord thaïlandais."
+      ]
+    },
+    {
+      "q": "En quelle année Vientiane est-elle rasée par les armées du Siam ?",
+      "o": [
+        "1827",
+        "1778",
+        "1893",
+        "1707"
+      ],
+      "a": 0,
+      "e": "Lorsque le roi Anouvong encouragea une rébellion, Vientiane fut rasée par les armées du Siam en 1827.",
+      "kind": "date",
+      "w": [
+        "1827 : la ville est détruite après la révolte d'Anouvong.",
+        "1778 : Phraya Chakri prend la ville et la rattache au Siam.",
+        "1893 : le Laos passe sous influence française.",
+        "1707 : le Lan Xang éclate en royaumes rivaux."
+      ]
+    },
+    {
+      "q": "En quelle année Vientiane devient-elle la capitale du protectorat français du Laos ?",
+      "o": [
+        "1899",
+        "1867",
+        "1904",
+        "1928"
+      ],
+      "a": 0,
+      "e": "Elle passa ensuite sous influence française à partir de 1893 et devint la capitale du protectorat français du Laos en 1899.",
+      "kind": "date",
+      "w": [
+        "1899 : la ville devient capitale du protectorat.",
+        "1867 : les premiers explorateurs français arrivent.",
+        "1904 : le protectorat est déjà en place depuis cinq ans.",
+        "1928 : la ville ne compte encore que 9000 habitants."
+      ]
+    },
+    {
+      "q": "Quelle est la population de Vientiane en 2023 ?",
+      "o": [
+        "Environ 840000 habitants",
+        "Environ 400000 habitants",
+        "Environ 1,5 million d'habitants",
+        "Environ 250000 habitants"
+      ],
+      "a": 0,
+      "e": "Sa population est d'environ 840000 habitants en 2023.",
+      "kind": "number",
+      "w": [
+        "L'article donne environ 840000 habitants en 2023.",
+        "400000 correspond à la population d'avant l'expansion des années 2000.",
+        "1,5 million dépasserait largement la préfecture.",
+        "250000 est très inférieur à la population actuelle."
+      ]
+    },
+    {
+      "q": "Quel matériau destiné à l'aéroport a servi à terminer le Patuxai ?",
+      "o": [
+        "Du ciment",
+        "Du béton armé",
+        "De l'acier",
+        "Du marbre"
+      ],
+      "a": 0,
+      "e": "Il est l’objet d’une anecdote cocasse puisqu’il a été terminé en 1962 avec du ciment donné par les Américains pour la construction de l’aéroport d'où son surnom de « piste verticale ».",
+      "kind": "concept",
+      "w": [
+        "Le ciment prévu pour l'aéroport a servi à finir le monument.",
+        "Le béton armé n'est pas cité dans l'anecdote.",
+        "Aucune charpente d'acier n'est mentionnée.",
+        "Le marbre n'entre pas dans le gros œuvre du monument."
+      ]
+    },
+    {
+      "q": "Que devient Vientiane après la révolution de 1975 ?",
+      "o": [
+        "La seule capitale du pays",
+        "Une ville fermée aux étrangers",
+        "La capitale de la seule province de Vientiane",
+        "Le siège permanent de l'ASEAN"
+      ],
+      "a": 0,
+      "e": "La ville devient la seule capitale du pays à la suite de la révolution de 1975 et des débuts de la république démocratique populaire du Laos.",
+      "kind": "concept",
+      "w": [
+        "Luang Prabang perd son statut et Vientiane reste seule capitale.",
+        "La ville reste ouverte, même si le régime la juge dangereuse.",
+        "La préfecture est séparée de la province en 1989.",
+        "Le secrétariat de l'ASEAN siège à Jakarta."
+      ]
+    },
+    {
+      "q": "Que devient Vientiane lorsque le Lan Xang s'effondre en 1707 ?",
+      "o": [
+        "Le centre d'un royaume indépendant",
+        "Une province birmane",
+        "La capitale du Siam",
+        "Une colonie française"
+      ],
+      "a": 0,
+      "e": "Quand le Lan Xang s'effondra en 1707, Vientiane devint le centre d'un royaume indépendant, le royaume de Vientiane.",
+      "kind": "concept",
+      "w": [
+        "Elle devient le centre du royaume de Vientiane.",
+        "La domination birmane vient plus tard, en 1764.",
+        "Le Siam domine la ville après 1778, sans en faire sa capitale.",
+        "La France n'arrive dans la région qu'à la fin du XIXe siècle."
+      ]
+    }
+  ]
+}

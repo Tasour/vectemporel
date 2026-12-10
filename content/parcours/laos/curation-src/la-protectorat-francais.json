@@ -52,24 +52,28 @@
         "Auguste Pavie est le vice-consul qui pousse à la conquête.",
         "Jean Decoux gouverne l'Indochine sous Vichy.",
         "Hans Imfeld est commissaire de la France libre en 1945."
-      ]
+      ],
+      "f": "Paul Doumer",
+      "frole": "gouverneur général, créateur du budget général"
     },
     {
-      "q": "Où le résident supérieur du Laos est-il installé en 1899 ?",
+      "q": "Qui est nommé vice-consul à Luang Prabang à la fin 1886 ?",
       "o": [
-        "Vientiane",
-        "Luang Prabang",
-        "Khong",
-        "Phnom Penh"
+        "Auguste Pavie",
+        "Paul Doumer",
+        "Jean Decoux",
+        "Hans Imfeld"
       ],
       "a": 0,
-      "e": "Le 19 avril 1899, le Haut-Laos et le Bas-Laos sont placés sous l'autorité d'un résident supérieur, subordonné au gouverneur général et installé à Vientiane.",
-      "kind": "place",
+      "e": "À la fin 1886, Auguste Pavie est nommé vice-consul à Luang Prabang et explore le pays, reliant Luang Prabang à Hanoï, concluant au potentiel du pays Lao",
+      "kind": "person",
+      "f": "Auguste Pavie",
+      "frole": "explorateur nommé vice-consul à Luang Prabang",
       "w": [
-        "Vientiane accueille la résidence supérieure.",
-        "Luang Prabang garde un régime spécial de protectorat.",
-        "Khong est le chef-lieu du Bas-Laos avant la réunion.",
-        "Phnom Penh est la capitale du protectorat cambodgien."
+        "Pavie explore le pays lao et prépare la tutelle française.",
+        "Paul Doumer est gouverneur général à partir de 1897.",
+        "Jean Decoux dirige le gouvernement général sous Vichy.",
+        "Hans Imfeld est commissaire du Gouvernement provisoire en 1945."
       ]
     },
     {
@@ -163,21 +167,23 @@
       ]
     },
     {
-      "q": "Combien d'habitants le protectorat du Laos compte-t-il en 1900 ?",
+      "q": "Quel amiral dirige le gouvernement général qui réorganise l'administration laotienne ?",
       "o": [
-        "470000 habitants",
-        "236800 habitants",
-        "820000 habitants",
-        "1000000 habitants"
+        "Jean Decoux",
+        "Paul Doumer",
+        "Auguste Pavie",
+        "Hans Imfeld"
       ],
       "a": 0,
-      "e": "Faiblement peuplé ( 470000 habitants en 1900) le protectorat du Laos présente une économie chroniquement déficitaire",
-      "kind": "number",
+      "e": "Pour compenser les pertes des territoires, le gouvernement général de l'amiral Jean Decoux réorganise l'administration laotienne, accordant au gouvernement royal de Luang Prabang une autonomie légèrement accrue, et étendant sa souveraineté à trois nouvelles provinces, celles du Haut-Mékong, de Xieng Khouang et de Vientiane.",
+      "kind": "person",
+      "f": "Jean Decoux",
+      "frole": "amiral à la tête du gouvernement général",
       "w": [
-        "470000 habitants en 1900, signe d'un pays sous-peuplé.",
-        "236800 est la superficie en km 2, pas la population.",
-        "820000 correspond à la préfecture de Vientiane en 2015.",
-        "Un million d'habitants n'est atteint que vers 1948."
+        "Decoux accorde une autonomie accrue au gouvernement royal.",
+        "Doumer crée le budget général en 1898.",
+        "Pavie est commissaire général jusqu'en 1895.",
+        "Imfeld entre à Luang Prabang en août 1945."
       ]
     }
   ]

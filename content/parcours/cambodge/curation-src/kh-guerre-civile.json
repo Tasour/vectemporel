@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "Quand le gouvernement républicain du Cambodge est-il renversé à Phnom Penh ?",
-      "o": ["17 avril 1975", "18 mars 1969", "3 mai 1965", "5 mai 1970"],
+      "o": [
+        "1975",
+        "1969",
+        "1965",
+        "1970"
+      ],
       "a": 0,
       "e": "Après cinq années de combats acharnés, qui causèrent des pertes massives en vies humaines, la destruction de l'économie, la famine de la population et des atrocités sans nom, le gouvernement républicain du Cambodge fut renversé le 17 avril 1975 lorsque les Khmers rouges, victorieux, proclamèrent la création du Kampuchéa démocratique.",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quand Sihanouk rompt-il ses relations diplomatiques avec les États-Unis ?",
-      "o": ["3 mai 1965", "18 mars 1969", "17 avril 1975", "5 mai 1970"],
+      "o": [
+        "1965",
+        "1969",
+        "1975",
+        "1970"
+      ],
       "a": 0,
       "e": "Le 3 mai 1965, Sihanouk avait rompu ses relations diplomatiques avec les États-Unis, mis un terme à l'acheminement de l'aide américaine et s'était tourné notamment vers la république populaire de Chine et l'Union soviétique pour négocier une aide économique et militaire.",
       "kind": "date",
@@ -28,7 +38,12 @@
     },
     {
       "q": "Quel dirigeant cambodgien veut prendre les Vietnamiens locaux en otages ?",
-      "o": ["Lon Nol", "Norodom Sihanouk", "Sisowath Sirik Matak", "Cheng Heng"],
+      "o": [
+        "Lon Nol",
+        "Norodom Sihanouk",
+        "Sisowath Sirik Matak",
+        "Cheng Heng"
+      ],
       "a": 0,
       "e": "Lon Nol espérait utiliser les Vietnamiens locaux comme otages contre les activités des Nord-Vietnamiens et les militaires commencèrent à effectuer des rafles pour les regrouper dans des camps de détention.",
       "kind": "person",
@@ -43,7 +58,12 @@
     },
     {
       "q": "Quel prince mène la politique neutraliste qui protège le Cambodge au début des années 1960 ?",
-      "o": ["Norodom Sihanouk", "Lon Nol", "Cheng Heng", "Sisowath Sirik Matak"],
+      "o": [
+        "Norodom Sihanouk",
+        "Lon Nol",
+        "Cheng Heng",
+        "Sisowath Sirik Matak"
+      ],
       "a": 0,
       "e": "Au cours de la première moitié des années 1960, la politique « neutraliste » du prince Norodom Sihanouk avait protégé sa nation de la tourmente qui avait frappé le Laos et le Sud Viêt Nam.",
       "kind": "person",
@@ -58,7 +78,12 @@
     },
     {
       "q": "Quel dirigeant khmers rouges est associé au régime instauré après la guerre civile ?",
-      "o": ["Pol Pot", "Ieng Sary", "Son Sen", "Nuon Chea"],
+      "o": [
+        "Pol Pot",
+        "Ieng Sary",
+        "Son Sen",
+        "Nuon Chea"
+      ],
       "a": 0,
       "e": "Les massacres systématiques de populations civiles par les Khmers rouges débutèrent dès l'époque de la guerre civile, bien avant l'instauration du régime de Pol Pot.",
       "kind": "person",
@@ -73,7 +98,12 @@
     },
     {
       "q": "Combien d'hommes compte le mouvement khmer rouge en 1975 ?",
-      "o": ["70000 hommes", "4000 hommes", "17000 hommes", "400000 hommes"],
+      "o": [
+        "70000 hommes",
+        "4000 hommes",
+        "17000 hommes",
+        "400000 hommes"
+      ],
       "a": 0,
       "e": "L'intervention américaine ordonnée par Richard Nixon et Henry Kissinger au Cambodge (en particulier les bombardements aériens massifs, dont on estime entre 50000 personnes tuées) a finalement contribué au renforcement du mouvement khmer rouge, dont les effectifs passèrent de 4000 en 1970 à 70000 hommes en 1975 et à leur prise du pouvoir.",
       "kind": "number",
@@ -86,7 +116,12 @@
     },
     {
       "q": "Quelle province, grenier à riz du Cambodge, est le berceau d'une des premières révoltes ?",
-      "o": ["Battambang", "Kampong Thom", "Siem Reap", "Prey Veng"],
+      "o": [
+        "Battambang",
+        "Kampong Thom",
+        "Siem Reap",
+        "Prey Veng"
+      ],
       "a": 0,
       "e": "dans la province de Battambang, un des greniers à riz du Cambodge, berceau de l'une des premières révoltes qui seront à l'origine de la guerre civile.",
       "kind": "place",
@@ -99,7 +134,12 @@
     },
     {
       "q": "Quel général républicain décrit le vide créé par le retrait américain après trente jours de campagne ?",
-      "o": ["Sak Sutsakhan", "Creighton Williams Abrams", "Hoang Van Thái", "Saukam Khoy"],
+      "o": [
+        "Sak Sutsakhan",
+        "Creighton Williams Abrams",
+        "Hoang Van Thái",
+        "Saukam Khoy"
+      ],
       "a": 0,
       "e": "Selon le général républicain Sak Sutsakhan, le retrait des forces américaines, après une campagne de 30 jours seulement, créa « un vide si grand du côté des alliés que ni le Cambodge ni les armées sud-vietnamiennes ne furent jamais en mesure de combler ».",
       "kind": "person",
@@ -112,7 +152,12 @@
     },
     {
       "q": "Quel front Sihanouk annonce-t-il créer depuis Pékin après sa destitution ?",
-      "o": ["le FUNK", "le GRUNK", "le FANK", "le Pracheachon"],
+      "o": [
+        "le FUNK",
+        "le GRUNK",
+        "le FANK",
+        "le Pracheachon"
+      ],
       "a": 0,
       "e": "De Pékin, Sihanouk proclama entre-temps la destitution du gouvernement de Phnom Penh et son intention de créer le « Front Uni National du Kampuchéa » — le FUNK.",
       "kind": "concept",
@@ -125,7 +170,12 @@
     },
     {
       "q": "Quand Lon Nol demande-t-il à l'Assemblée nationale de statuer sur le sort du prince ?",
-      "o": ["18 mars 1970", "18 mars 1969", "3 mai 1965", "17 avril 1975"],
+      "o": [
+        "1970",
+        "1969",
+        "1965",
+        "1975"
+      ],
       "a": 0,
       "e": "Le 18 mars 1970, Lon Nol demanda que l'Assemblée nationale statue sur le futur du leadership du prince sur la nation.",
       "kind": "date",

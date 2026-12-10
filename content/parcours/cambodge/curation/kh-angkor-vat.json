@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "Angkor Vat fut construit dans la première moitié du par le roi Suryavarman II (règne 1113 - 1150).",
       "kind": "person",
+      "f": "Suryavarman II",
+      "frole": "roi khmer qui fait construire Angkor Vat",
       "why": {
         "Suryavarman II": "Suryavarman II règne de 1113 à 1150.",
         "Jayavarman VII": "Jayavarman VII construit le Bayon.",
@@ -91,21 +93,23 @@
       }
     },
     {
-      "question": "Que devient Angkor Vat après sa fonction de temple d’État ?",
+      "question": "Quel roi restaure l'empire et fonde une nouvelle capitale, Angkor Thom ?",
       "options": [
-        "Éventuel mausolée",
-        "Marché",
-        "Forteresse",
-        "Monastère dès l’origine"
+        "Jayavarman VII",
+        "Suryavarman II",
+        "Yasovarman Ier",
+        "Indravarman Ier"
       ],
       "answer": 0,
-      "evidence": "en tant que « temple d'État » et éventuel mausolée",
-      "kind": "concept",
+      "evidence": "Par la suite, l’empire fut restauré par Jayavarman VII, qui mit en place une nouvelle capitale, Angkor Thom",
+      "kind": "person",
+      "f": "Jayavarman VII",
+      "frole": "roi qui restaure l'empire et fonde Angkor Thom",
       "why": {
-        "Éventuel mausolée": "Le temple d'État sert aussi de mausolée au roi.",
-        "Marché": "Aucune fonction marchande n'est attestée.",
-        "Forteresse": "Ce n'est pas une forteresse militaire.",
-        "Monastère dès l’origine": "Le bouddhisme s'y installe plus tard."
+        "Jayavarman VII": "Jayavarman VII fonde Angkor Thom après 1181.",
+        "Suryavarman II": "Suryavarman II construit Angkor Vat.",
+        "Yasovarman Ier": "Yasovarman Ier fonde Yaśodharapura vers 889.",
+        "Indravarman Ier": "Indravarman Ier règne de 877 à 889."
       }
     },
     {

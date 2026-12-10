@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année le coup d'État militaire a-t-il lieu en Thaïlande ?",
-      "o": ["2014", "2006", "2011", "2016"],
+      "o": [
+        "2014",
+        "2006",
+        "2011",
+        "2016"
+      ],
       "a": 0,
       "e": "Le 22 mai 2014, alors que le pays traverse une crise politique depuis plusieurs mois",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Qui déclenche le putsch de 2014 ?",
-      "o": ["Prayuth Chan-ocha", "Yingluck Shinawatra", "Thaksin Shinawatra", "Niwatthamrong Boonsongpaisan"],
+      "o": [
+        "Prayuth Chan-ocha",
+        "Yingluck Shinawatra",
+        "Thaksin Shinawatra",
+        "Niwatthamrong Boonsongpaisan"
+      ],
       "a": 0,
       "e": "un putsch déclenché par Prayuth Chan-ocha, commandant en chef de l'Armée royale thaïlandaise",
       "kind": "person",
@@ -24,7 +34,9 @@
         "Yingluck est la première ministre renversée cette année-là.",
         "Thaksin, son frère, a été renversé en 2006.",
         "Niwatthamrong dirige le gouvernement provisoire renversé."
-      ]
+      ],
+      "f": "Prayuth Chan-ocha",
+      "frole": "commandant en chef de l’armée, auteur du putsch"
     },
     {
       "q": "Qui dirige le gouvernement provisoire renversé le 22 mai 2014 ?",
@@ -42,11 +54,18 @@
         "Yingluck a été destituée le 6 mai par la Cour constitutionnelle.",
         "Thaksin a quitté le pays après le coup d'État de 2006.",
         "Prayuth est l'auteur du putsch, pas la cible."
-      ]
+      ],
+      "f": "Niwatthamrong Boonsongpaisan",
+      "frole": "Premier ministre par intérim renversé"
     },
     {
       "q": "Quelle mesure Prayuth prend-il le 20 mai 2014 ?",
-      "o": ["La loi martiale", "La dissolution du Sénat", "La suspension de la Constitution", "La nomination d'une assemblée"],
+      "o": [
+        "La loi martiale",
+        "La dissolution du Sénat",
+        "La suspension de la Constitution",
+        "La nomination d'une assemblée"
+      ],
       "a": 0,
       "e": "instaure la loi martiale",
       "kind": "concept",
@@ -59,7 +78,12 @@
     },
     {
       "q": "Quel est le bilan humain des troubles avant le putsch ?",
-      "o": ["28 morts", "6 morts", "120 morts", "300 morts"],
+      "o": [
+        "28 morts",
+        "6 morts",
+        "120 morts",
+        "300 morts"
+      ],
       "a": 0,
       "e": "dont le bilan s'élève à 28 morts",
       "kind": "number",
@@ -72,7 +96,12 @@
     },
     {
       "q": "Combien de personnalités la junte interdit-elle de sortie du territoire ?",
-      "o": ["155 personnalités", "28 personnalités", "200 personnalités", "300 personnalités"],
+      "o": [
+        "155 personnalités",
+        "28 personnalités",
+        "200 personnalités",
+        "300 personnalités"
+      ],
       "a": 0,
       "e": "Yingluck Shinawatra fait partie des 155 personnalités interdites de sortie de territoire par la junte militaire.",
       "kind": "number",
@@ -85,7 +114,12 @@
     },
     {
       "q": "Quel parti Yingluck Shinawatra conduisait-elle aux élections de 2011 ?",
-      "o": ["Pheu Thai", "Parti démocrate", "PAD", "UDD"],
+      "o": [
+        "Pheu Thai",
+        "Parti démocrate",
+        "PAD",
+        "UDD"
+      ],
       "a": 0,
       "e": "Yingluck Shinawatra, tête de liste du parti Pheu Thai, remporte les élections législatives de 2011",
       "kind": "person",
@@ -97,16 +131,23 @@
       ]
     },
     {
-      "q": "En quelle année la nouvelle constitution donne-t-elle plus de pouvoirs à la junte ?",
-      "o": ["2016", "2014", "2011", "2006"],
+      "q": "Quelle Première ministre est destituée par la Cour constitutionnelle le 6 mai 2014 ?",
+      "o": [
+        "Yingluck Shinawatra",
+        "Thaksin Shinawatra",
+        "Niwatthamrong Boonsongpaisan",
+        "Prayuth Chan-ocha"
+      ],
       "a": 0,
-      "e": "Une nouvelle constitution donnant davantage de pouvoirs à la junte est adoptée en 2016.",
-      "kind": "date",
+      "e": "Accusée de corruption et d’abus de pouvoir, Yingluck Shinawatra témoigne le 6 mai 2014 devant la Cour constitutionnelle.",
+      "kind": "person",
+      "f": "Yingluck Shinawatra",
+      "frole": "Première ministre destituée en mai 2014",
       "w": [
-        "La constitution est adoptée en 2016.",
-        "2014 est l'année du putsch.",
-        "2011 est l'année des élections gagnées par Yingluck.",
-        "2006 est le coup d'État contre Thaksin."
+        "Yingluck est reconnue coupable et destituée dès le lendemain.",
+        "Thaksin, son frère, a été renversé par le coup d’État de 2006.",
+        "Niwatthamrong assure l’intérim après sa destitution.",
+        "Prayuth dirige l’armée et prend le pouvoir le 22 mai 2014."
       ]
     },
     {
@@ -129,7 +170,12 @@
     },
     {
       "q": "Quel roi approuve la constitution provisoire de juillet 2014 ?",
-      "o": ["Bhumibol Adulyadej", "Prayuth Chan-ocha", "Yingluck Shinawatra", "Thaksin Shinawatra"],
+      "o": [
+        "Bhumibol Adulyadej",
+        "Prayuth Chan-ocha",
+        "Yingluck Shinawatra",
+        "Thaksin Shinawatra"
+      ],
       "a": 0,
       "e": "le roi Bhumibol Adulyadej, qui règne sous le nom de Rama IX, approuve une constitution provisoire",
       "kind": "person",
@@ -138,7 +184,9 @@
         "Prayuth est le chef de la junte, pas le roi.",
         "Yingluck est la première ministre destituée.",
         "Thaksin est l'ancien premier ministre en exil."
-      ]
+      ],
+      "f": "Bhumibol Adulyadej",
+      "frole": "roi qui approuve la constitution provisoire"
     }
   ]
 }

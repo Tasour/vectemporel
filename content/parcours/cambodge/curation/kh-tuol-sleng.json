@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "Au départ, Tuol Sleng est une école qui fut transformée par les forces de Pol Pot en prison et en centre de torture nommé « S-21 »",
       "kind": "concept",
+      "f": "Pol Pot",
+      "frole": "dirigeant dont les forces transforment l'école en prison",
       "why": {
         "une école": "C'était un lycée, transformé en prison et centre de torture.",
         "un hôpital": "Aucun hôpital n'occupe ce bâtiment.",
@@ -65,6 +67,8 @@
       "answer": 0,
       "evidence": "Elle était dirigée par Kang Kek Ieu, alias « Douch »",
       "kind": "person",
+      "f": "Kang Kek Ieu",
+      "frole": "directeur du centre S-21",
       "why": {
         "Kang Kek Ieu": "Kang Kek Ieu, alias Douch, dirigeait S-21.",
         "Pol Pot": "Pol Pot est le dirigeant du régime, pas le chef de la prison.",
@@ -119,6 +123,8 @@
       "answer": 0,
       "evidence": "les Cambodgiens furent aidés par un conseiller vietnamien, Mai Lam",
       "kind": "person",
+      "f": "Mai Lam",
+      "frole": "conseiller vietnamien du musée",
       "why": {
         "Mai Lam": "Mai Lam avait conçu un musée des crimes de guerre à Hô Chi Minh-Ville.",
         "David Chandler": "David Chandler est un historien du Cambodge.",

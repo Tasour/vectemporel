@@ -37,21 +37,23 @@
       }
     },
     {
-      "question": "Quelle province atteint 92 % de bouddhistes en 2005 ?",
+      "question": "Quel roi tente de supprimer le culte des esprits pour imposer le bouddhisme ?",
       "options": [
-        "Champassak",
-        "Sekong",
-        "Vientiane",
-        "Luang Prabang"
+        "Photisarath",
+        "Fa Ngum",
+        "Anouvong",
+        "Setthathirath"
       ],
       "answer": 0,
-      "evidence": "tandis que les provinces majoritairement peuplées par l'ethnie Lao, comme Champassak, atteignent 92 % la même année.",
-      "kind": "place",
+      "evidence": "Comme l'attestent les inscriptions, le roi Photisarath (1501-1547) tente de supprimer le culte des esprits afin d'imposer davantage le bouddhisme à la population.",
+      "kind": "person",
+      "f": "Photisarath",
+      "frole": "roi qui impose le bouddhisme contre le culte des esprits",
       "why": {
-        "Champassak": "Champassak, province à majorité lao, atteint 92 %.",
-        "Sekong": "Sekong, à minorité ethnique, plafonne vers 20 %.",
-        "Vientiane": "Vientiane n'est pas citée pour ce taux.",
-        "Luang Prabang": "Luang Prabang n'est pas citée pour ce taux."
+        "Photisarath": "Photisarath combat le culte des esprits au XVIe siècle.",
+        "Fa Ngum": "Fa Ngum installe le bouddhisme theravada au XIVe siècle.",
+        "Anouvong": "Anouvong est le roi de Vientiane du début du XIXe siècle.",
+        "Setthathirath": "Setthathirath règne après Photisarath."
       }
     },
     {
@@ -119,6 +121,8 @@
       "answer": 0,
       "evidence": "Pendant les années 1920, l'administration du bouddhisme dans le pays est réorganisée par le prince Phetsarath et le régime colonial français.",
       "kind": "person",
+      "f": "Phetsarath",
+      "frole": "prince qui réorganise le bouddhisme lao",
       "why": {
         "Le prince Phetsarath": "Phetsarath réorganise l'administration avec les Français.",
         "Le prince Souphanouvong": "Souphanouvong fonde le Pathet Lao en 1950.",
@@ -163,21 +167,23 @@
       }
     },
     {
-      "question": "Qu'est-il interdit aux moines dans les déserts médicaux ?",
+      "question": "Quel roi gouverne avec l'aide de son maître theravada khmer ?",
       "options": [
-        "Cures de nature spirite",
-        "Remèdes à base de plantes",
-        "Médicaments occidentaux",
-        "Soins aux malades"
+        "Fa Ngum",
+        "Photisarath",
+        "Anouvong",
+        "Setthathirath"
       ],
       "answer": 0,
-      "evidence": "Cependant, il leur est interdit de proposer des cures de nature spirite.",
-      "kind": "concept",
+      "evidence": "Selon des historiens locaux, Fa Ngum règne avec l'aide de son maître theravada khmer, un moine nommé Phrhama Pasaman, devenu conseiller et prêtre en chef.",
+      "kind": "person",
+      "f": "Fa Ngum",
+      "frole": "roi converti au bouddhisme theravada par un moine khmer",
       "why": {
-        "Cures de nature spirite": "Les cures spirites sont explicitement interdites.",
-        "Remèdes à base de plantes": "Les remèdes à base de plantes restent autorisés.",
-        "Médicaments occidentaux": "Les médicaments occidentaux sont autorisés.",
-        "Soins aux malades": "Les soins aux malades font partie de leur rôle."
+        "Fa Ngum": "Fa Ngum règne avec l'aide de son maître theravada khmer.",
+        "Photisarath": "Photisarath règne au XVIe siècle, après Fa Ngum.",
+        "Anouvong": "Anouvong règne à Vientiane au début du XIXe siècle.",
+        "Setthathirath": "Setthathirath règne au XVIe siècle."
       }
     }
   ]

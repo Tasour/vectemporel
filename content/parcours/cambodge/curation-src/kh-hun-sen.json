@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Quand Hun Sen devient-il Premier ministre de la république populaire du Kampuchéa ?",
+      "o": [
+        "1985",
+        "1978",
+        "1997",
+        "2023"
+      ],
+      "a": 0,
+      "e": "Le 14 janvier 1985, Hun Sen accède, à moins de 35 ans, au poste de Premier ministre de la république populaire du Kampuchéa.",
+      "kind": "date",
+      "w": [
+        "Il devient Premier ministre en janvier 1985, à moins de 35 ans.",
+        "1978 est l'année de l'invasion vietnamienne.",
+        "1997 est l'année du coup de force contre Ranariddh.",
+        "2023 est l'année où il passe le pouvoir à son fils."
+      ]
+    },
+    {
+      "q": "Quand Hun Sen annonce-t-il passer le pouvoir à son fils aîné ?",
+      "o": [
+        "2023",
+        "1985",
+        "1997",
+        "1998"
+      ],
+      "a": 0,
+      "e": "Conforté par ce scrutin, le Premier ministre, âgé de 70 ans, annonce le 26 juillet 2023 passer le pouvoir à son fils aîné Hun Manet, âgé de 45 ans, qui dirige l'armée et a mené la liste du CPP à Phnom Penh.",
+      "kind": "date",
+      "w": [
+        "L'annonce tombe le 26 juillet 2023, après la victoire électorale.",
+        "Le 22 août 2023 est la démission effective.",
+        "1985 est le début de son premier mandat de Premier ministre.",
+        "1997 est l'année du coup de force contre le FUNCINPEC."
+      ]
+    },
+    {
+      "q": "Quel fils de Hun Sen, diplômé de West Point, prend la tête de l'unité antiterroriste ?",
+      "o": [
+        "Hun Manet",
+        "Norodom Ranariddh",
+        "Sam Rainsy",
+        "Ung Huot"
+      ],
+      "a": 0,
+      "e": "Le 21 avril 2010, Hun Manet, fraîchement diplômé de l’académie militaire de West Point, est nommé par son père à la tête de l’unité nationale antiterroriste.",
+      "kind": "person",
+      "f": "Hun Manet",
+      "frole": "fils aîné et successeur de Hun Sen",
+      "w": [
+        "Hun Manet est nommé à l'unité antiterroriste en 2010 puis devient Premier ministre.",
+        "Ranariddh est le premier Premier ministre évincé en 1997.",
+        "Sam Rainsy est le dirigeant d'opposition que Ranariddh voulait rejoindre.",
+        "Ung Huot est l'ancien co-Premier ministre du FUNCINPEC."
+      ]
+    },
+    {
+      "q": "Quel Premier ministre Hun Sen évince-t-il par un coup de force en juillet 1997 ?",
+      "o": [
+        "Norodom Ranariddh",
+        "Ung Huot",
+        "Chan Sy",
+        "Hun Manet"
+      ],
+      "a": 0,
+      "e": "Mais, alors que les dissensions au sein de la coalition gouvernementale se font de jour en jour plus manifestes, le 5 juillet 1997, à l’issue d’un coup de force sanglant, Hun Sen évince le premier Premier ministre Norodom Ranariddh, qui s'apprêtait à faire une alliance politique avec Sam Rainsy et les Khmers rouges.",
+      "kind": "person",
+      "f": "Norodom Ranariddh",
+      "frole": "premier Premier ministre évincé en 1997",
+      "w": [
+        "Ranariddh est chassé du pouvoir par la force le 5 juillet 1997.",
+        "Ung Huot le remplace ensuite à la tête du gouvernement.",
+        "Chan Sy est l'ancien Premier ministre mort en 1984.",
+        "Hun Manet succède à son père en 2023."
+      ]
+    },
+    {
+      "q": "Avec quel roi Hun Sen négocie-t-il les accords de paix de Paris ?",
+      "o": [
+        "Norodom Sihanouk",
+        "Norodom Ranariddh",
+        "Chea Sim",
+        "Heng Samrin"
+      ],
+      "a": 0,
+      "e": "Dès les années 1980, il mènera les négociations avec Norodom Sihanouk qui aboutiront à la signature des accords de paix de Paris d’octobre 1991, mettant fin à plus de 20 ans de guerre civile et plaçant le Cambodge sous la tutelle de l'ONU jusqu'à la tenue d'élections libres.",
+      "kind": "person",
+      "f": "Norodom Sihanouk",
+      "frole": "roi du Cambodge",
+      "w": [
+        "Sihanouk négocie avec Hun Sen les accords de Paris de 1991.",
+        "Ranariddh est son fils et le chef du FUNCINPEC.",
+        "Chea Sim préside l'Assemblée nationale puis le Sénat.",
+        "Heng Samrin dirige l'État du Cambodge après 1979."
+      ]
+    },
+    {
+      "q": "Quelle fonction Hun Sen veut-il obtenir après les sénatoriales de février 2024 ?",
+      "o": [
+        "la présidence du Sénat",
+        "la présidence de l'Assemblée nationale",
+        "le ministère de la Défense",
+        "la direction du FUNCINPEC"
+      ],
+      "a": 0,
+      "e": "Le Premier ministre sortant fait également part de son ambition d'être élu à la présidence du Sénat après les élections sénatoriales de février 2024, faisant de lui le numéro deux du système politique.",
+      "kind": "concept",
+      "w": [
+        "Il devient président du Sénat, ce qui fait de lui le numéro deux du régime.",
+        "L'Assemblée nationale reste dominée par le CPP mais il ne la préside pas.",
+        "Le ministère de la Défense revient à d'autres fidèles du parti.",
+        "Le FUNCINPEC est le parti royaliste, son adversaire affaibli."
+      ]
+    },
+    {
+      "q": "Quel parti remporte les élections de 1998 et ramène Hun Sen seul au pouvoir ?",
+      "o": [
+        "CPP",
+        "FUNCINPEC",
+        "Parti de la bougie",
+        "Parti libéral démocratique bouddhiste"
+      ],
+      "a": 0,
+      "e": "La victoire en 1998 du CPP (Parti du peuple cambodgien ; cambodgien : Kanakpak Pracheachon Kâmpuchéa) dont il est le vice-président lui assure de redevenir le seul Premier ministre du pays.",
+      "kind": "concept",
+      "w": [
+        "Le CPP, dont Hun Sen est vice-président, gagne en 1998.",
+        "Le FUNCINPEC perd la direction du gouvernement après 1997.",
+        "Le Parti de la bougie est disqualifié avant les législatives de 2023.",
+        "Le Parti libéral démocratique bouddhiste est une petite formation alliée."
+      ]
+    },
+    {
+      "q": "Combien d'hommes compte l'armée vietnamienne qui envahit le Cambodge fin 1978 ?",
+      "o": [
+        "110000 hommes",
+        "70000 hommes",
+        "20000 hommes",
+        "150000 hommes"
+      ],
+      "a": 0,
+      "e": "Le 30 décembre 1978, une armée vietnamienne de 110000 hommes passe la frontière et occupe rapidement la presque totalité du territoire cambodgien.",
+      "kind": "number",
+      "w": [
+        "110 000 soldats vietnamiens entrent au Cambodge le 30 décembre 1978.",
+        "70 000 hommes sous-estime l'ampleur de l'invasion.",
+        "20 000 hommes correspond à l'ordre de grandeur des forces khmères.",
+        "150 000 hommes surestime le corps expéditionnaire."
+      ]
+    },
+    {
+      "q": "Quelle mesure du haut commandement de Phnom Penh pousse Hun Sen à fuir en 1977 ?",
+      "o": [
+        "une épuration massive",
+        "un cessez-le-feu",
+        "une alliance avec Hanoï",
+        "un retrait des troupes"
+      ],
+      "a": 0,
+      "e": "Le haut commandement de Phnom Penh met la faible réactivité des troupes sur le compte du manque de loyauté de l’encadrement et ordonne une épuration massive visant à éliminer tous les éléments suspectés d’être à la solde de Hanoï.",
+      "kind": "concept",
+      "w": [
+        "L'épuration vise les cadres suspectés d'être à la solde de Hanoï.",
+        "Aucun cessez-le-feu n'est conclu avec le Viêt Nam en 1977.",
+        "Le régime khmer rouge est alors hostile à Hanoï, pas allié.",
+        "Aucun retrait de troupes n'est ordonné à cette date."
+      ]
+    },
+    {
+      "q": "Quelle organisation Hun Sen contribue-t-il à fonder avec Heng Samrin et Chea Sim ?",
+      "o": [
+        "FUNSK",
+        "FUNCINPEC",
+        "CPP",
+        "Khmers issarak"
+      ],
+      "a": 0,
+      "e": "Il est d'abord emprisonné plusieurs mois, puis libéré, et participe avec notamment Heng Samrin et Chea Sim à la formation d’une organisation politique destinée à renverser les Khmers rouges, le Front uni national pour le salut du Kampuchéa (FUNSK).",
+      "kind": "concept",
+      "w": [
+        "Le FUNSK est le front créé en 1978 pour renverser les Khmers rouges.",
+        "Le FUNCINPEC est fondé plus tard par Ranariddh, en 1981.",
+        "Le CPP naît de la transformation du parti unique en 1991.",
+        "Les Khmers issarak sont les maquisards anti-français des années 1950."
+      ]
+    }
+  ]
+}

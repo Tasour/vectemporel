@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "Quand les Khmers rouges prennent-ils Phnom Penh ?",
-      "o": ["17 avril 1975", "12 avril 1975", "18 avril 1975", "30 avril 1975"],
+      "o": [
+        "1975",
+        "1974",
+        "1976",
+        "1973"
+      ],
       "a": 0,
       "e": "La chute de Phnom Penh est la prise de Phnom Penh, capitale de la République khmère (dans l'actuel Cambodge), par les Khmers rouges le 17 avril 1975, mettant ainsi fin à la guerre civile cambodgienne.",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quand les États-Unis évacuent-ils leurs ressortissants et les Cambodgiens alliés ?",
-      "o": ["12 avril 1975", "17 avril 1975", "21 avril 1975", "30 avril 1975"],
+      "o": [
+        "1975",
+        "1974",
+        "1976",
+        "1973"
+      ],
       "a": 0,
       "e": "Avec une victoire imminente des Khmers rouges, le gouvernement des États-Unis a évacué les ressortissants américains et les cambodgiens alliés le 12 avril 1975.",
       "kind": "date",
@@ -28,7 +38,12 @@
     },
     {
       "q": "Qui arrive dans un Phnom Penh désert le 23 avril 1975 ?",
-      "o": ["Pol Pot", "Lon Nol", "Sak Sutsakhan", "Long Boret"],
+      "o": [
+        "Pol Pot",
+        "Lon Nol",
+        "Sak Sutsakhan",
+        "Long Boret"
+      ],
       "a": 0,
       "e": "Pol Pot est arrivé dans un Phnom Penh désert le 23 avril.",
       "kind": "person",
@@ -43,7 +58,12 @@
     },
     {
       "q": "Qui le Comité suprême élit-il chef du gouvernement et de l'État par intérim ?",
-      "o": ["Sak Sutsakhan", "Saukam Khoy", "Lon Nol", "Sisowath Sirik Matak"],
+      "o": [
+        "Sak Sutsakhan",
+        "Saukam Khoy",
+        "Lon Nol",
+        "Sisowath Sirik Matak"
+      ],
       "a": 0,
       "e": "À, le Comité suprême a tenu sa première session et a élu à l'unanimité le président Sak Sutsakhan, devenant à la fois le chef du gouvernement et le chef de l'État par intérim.",
       "kind": "person",
@@ -58,7 +78,12 @@
     },
     {
       "q": "Quel Premier ministre est emmené en hélicoptère vers l'exil depuis Chamcar Mon ?",
-      "o": ["Lon Nol", "Long Boret", "Sak Sutsakhan", "Saukam Khoy"],
+      "o": [
+        "Lon Nol",
+        "Long Boret",
+        "Sak Sutsakhan",
+        "Saukam Khoy"
+      ],
       "a": 0,
       "e": "Depuis le terrain de Chamcar Mon, des hélicoptères ont emmené Lon Nol, sa famille et son groupe à Pochentong, où Lon Nol a rencontré l'ambassadeur américain John Gunther Dean avant d'embarquer sur un vol d'Air Cambodge pour U-Tapao en Thaïlande et en exil.",
       "kind": "person",
@@ -73,7 +98,12 @@
     },
     {
       "q": "Quel dirigeant est exécuté sur le terrain du Cercle Sportif après la chute de la ville ?",
-      "o": ["Long Boret", "Sak Sutsakhan", "Saukam Khoy", "Sisowath Sirik Matak"],
+      "o": [
+        "Long Boret",
+        "Sak Sutsakhan",
+        "Saukam Khoy",
+        "Sisowath Sirik Matak"
+      ],
       "a": 0,
       "e": "Long Boret a été exécuté sur le terrain du Cercle Sportif à Phnom Penh (aujourd'hui siège de l'ambassade des États-Unis) le 21 avril ou vers cette date.",
       "kind": "person",
@@ -88,7 +118,12 @@
     },
     {
       "q": "Quelle opération évacue tout le personnel de l'ambassade américaine ?",
-      "o": ["Eagle Pull", "Menu", "Chenla II", "Mayagüez"],
+      "o": [
+        "Eagle Pull",
+        "Menu",
+        "Chenla II",
+        "Mayagüez"
+      ],
       "a": 0,
       "e": "Avec l'aggravation de la situation à Phnom Penh, le 12 avril, l'ambassade américaine a lancé l'opération Eagle Pull, l'évacuation de tout le personnel américain.",
       "kind": "event",
@@ -101,7 +136,12 @@
     },
     {
       "q": "Quel avant-poste défensif sur le Mékong tombe après un siège de trois mois ?",
-      "o": ["Neak Luong", "Phú Mỹ", "Pochentong", "Kampong Spoe"],
+      "o": [
+        "Neak Luong",
+        "Phú Mỹ",
+        "Pochentong",
+        "Kampong Spoe"
+      ],
       "a": 0,
       "e": "L'aggravation rapide de la situation de mars a été couronnée dans la nuit du avril par la chute de Neak Luong, malgré une résistance féroce et après un siège de trois mois.",
       "kind": "place",
@@ -114,7 +154,12 @@
     },
     {
       "q": "Où les forces capturées de la République khmère sont-elles exécutées ?",
-      "o": ["au stade olympique", "au Cercle Sportif", "à l'ambassade de France", "au palais Chamcar Mon"],
+      "o": [
+        "au stade olympique",
+        "au Cercle Sportif",
+        "à l'ambassade de France",
+        "au palais Chamcar Mon"
+      ],
       "a": 0,
       "e": "Les forces capturées de la république khmère ont été emmenées au stade olympique où elles ont été exécutées.",
       "kind": "place",
@@ -127,7 +172,12 @@
     },
     {
       "q": "À combien les estimations évaluent-elles la population sous contrôle gouvernemental ?",
-      "o": ["six millions", "deux millions", "quatre millions", "huit millions"],
+      "o": [
+        "six millions",
+        "deux millions",
+        "quatre millions",
+        "huit millions"
+      ],
       "a": 0,
       "e": "Les estimations placent la population sous contrôle gouvernemental à six millions et celle sous contrôle khmer rouge à un million.",
       "kind": "number",

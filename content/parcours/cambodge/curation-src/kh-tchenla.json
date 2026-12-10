@@ -34,7 +34,9 @@
         "Içanavarman règne au VIIe siècle.",
         "Suryavarman II règne au XIIe siècle.",
         "Yasovarman Ier règne de 889 à 910."
-      ]
+      ],
+      "f": "Jayavarman II",
+      "frole": "fondateur de l'empire khmer en 802"
     },
     {
       "q": "Quelle région le Chenla occupait-il ?",
@@ -88,7 +90,9 @@
         "Schlegel écrit à la fin du XIXe siècle.",
         "Cœdès précède cette révision.",
         "Jayavarman II est un roi du IXe siècle."
-      ]
+      ],
+      "f": "Claude Jacques",
+      "frole": "historien de l'Asie du Sud-Est"
     },
     {
       "q": "Dans quel texte le nom Chenla apparaît-il pour la première fois ?",
@@ -109,21 +113,23 @@
       ]
     },
     {
-      "q": "En quelle année une ambassade d'Içanavarman est-elle attestée à la cour des Sui ?",
+      "q": "Quel roi envoie une ambassade à la cour des Sui en 616 ou 617 ?",
       "o": [
-        "616 ou 617",
-        "802",
-        "434",
-        "700"
+        "Içanavarman",
+        "Jayavarman II",
+        "Bhava Varman",
+        "Rudravarman"
       ],
       "a": 0,
-      "e": "est celle de l’envoi d’une ambassade à la cour des Sui en 616 ou 617",
-      "kind": "date",
+      "e": "La première date attestée du règne d’Içanavarman, qui ne doit pas être de beaucoup postérieure à son avènement, est celle de l’envoi d’une ambassade à la cour des Sui en 616 ou 617.",
+      "kind": "person",
+      "f": "Içanavarman",
+      "frole": "roi du Chenla",
       "w": [
-        "616-617 : première date attestée du règne.",
-        "802 est la fondation de l'empire khmer.",
-        "434 concerne une ambassade du Fou-nan.",
-        "700 est une date tardive pour ce règne."
+        "Içanavarman envoie une ambassade aux Sui en 616 ou 617.",
+        "Jayavarman II fonde l'empire khmer deux siècles plus tard.",
+        "Bhava Varman est l'un de ses prédécesseurs sur le trône.",
+        "Rudravarman appartient à la même lignée royale du Chenla."
       ]
     },
     {

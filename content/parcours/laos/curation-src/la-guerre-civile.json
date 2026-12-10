@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année les accords de Genève mettent-ils fin à la guerre d'Indochine ?",
+      "o": [
+        "1954",
+        "1953",
+        "1962",
+        "1973"
+      ],
+      "a": 0,
+      "e": "En 1954, les accords de Genève mettent fin à la guerre d'Indochine et entérinent le retrait français.",
+      "kind": "date",
+      "w": [
+        "1954 : Genève clôt la guerre d'Indochine.",
+        "1953 : le Pathet Lao installe son siège à Sam Neua.",
+        "1962 : un nouvel accord international garantit la neutralité.",
+        "1973 : le cessez-le-feu met fin à la guerre civile."
+      ]
+    },
+    {
+      "q": "Que prévoient les accords de Genève pour le Laos ?",
+      "o": [
+        "L'ouverture de pourparlers entre le royaume du Laos et le Pathet Lao",
+        "La partition du pays en deux",
+        "Le départ du roi Sisavang Vong",
+        "L'intégration du Laos au Viêt Nam"
+      ],
+      "a": 0,
+      "e": "En outre, les accords, qui refusent toute idée de partition du pays, prévoient l'ouverture de pourparlers entre le royaume du Laos et le Pathet Lao.",
+      "kind": "concept",
+      "w": [
+        "Les accords imposent des pourparlers entre royaume et Pathet Lao.",
+        "La partition est explicitement refusée pour le Laos.",
+        "Le roi reste sur le trône jusqu'en 1959.",
+        "Aucun texte ne prévoit de rattacher le Laos au Viêt Nam."
+      ]
+    },
+    {
+      "q": "Quel type de gouvernement est formé le 19 novembre 1957 ?",
+      "o": [
+        "Un gouvernement de coalition",
+        "Une junte militaire",
+        "Un gouvernement en exil",
+        "Une administration coloniale"
+      ],
+      "a": 0,
+      "e": "Le 19 novembre 1957, un gouvernement de coalition, présidé par le neutraliste Souvanna Phouma, est formé.",
+      "kind": "event",
+      "w": [
+        "La coalition réunit neutralistes, droite et Pathet Lao.",
+        "Aucune junte ne prend le pouvoir cette année-là.",
+        "Le gouvernement siège à Vientiane, pas en exil.",
+        "L'administration française a quitté le pays depuis 1953."
+      ]
+    },
+    {
+      "q": "Qui remplace Souvanna Phouma après sa démission de juin 1958 ?",
+      "o": [
+        "Phoui Sananikone",
+        "Boun Oum",
+        "Phoumi Nosavan",
+        "Kong Lê"
+      ],
+      "a": 0,
+      "e": "Les États-Unis suspendent leur aide financière au Laos, et Souvanna Phouma est obligé de démissionner dès juin 1958, laissant la place au pro-américain Phoui Sananikone.",
+      "kind": "person",
+      "w": [
+        "Phoui Sananikone, pro-américain, prend sa succession.",
+        "Boun Oum forme un gouvernement en 1960.",
+        "Phoumi Nosavan est le général de la droite.",
+        "Kong Lê organise le coup d'État de 1960."
+      ]
+    },
+    {
+      "q": "Quel officier organise le coup d'État du 8 août 1960 ?",
+      "o": [
+        "Kong Lê",
+        "Phoumi Nosavan",
+        "Vang Pao",
+        "Võ Nguyên Giáp"
+      ],
+      "a": 0,
+      "e": "Le 8 août 1960, un coup d'État organisé par l'officier Kong Lê remet au pouvoir Souvanna Phouma sans effusion de sang.",
+      "kind": "person",
+      "f": "Kong Lê",
+      "frole": "officier auteur du coup d'État de 1960",
+      "w": [
+        "Kong Lê renverse le gouvernement sans violence.",
+        "Phoumi Nosavan marche ensuite sur Vientiane.",
+        "Vang Pao commande la guérilla hmong soutenue par la CIA.",
+        "Võ Nguyên Giáp commande l'armée nord-vietnamienne."
+      ]
+    },
+    {
+      "q": "Qui dirige la guérilla hmong que les États-Unis arment ?",
+      "o": [
+        "Vang Pao",
+        "Phoumi Nosavan",
+        "Kong Lê",
+        "Souvanna Phouma"
+      ],
+      "a": 0,
+      "e": "Les États-Unis envoient de leur côté des armes à la guérilla hmong dirigée par le général Vang Pao.",
+      "kind": "person",
+      "f": "Vang Pao",
+      "frole": "général hmong soutenu par les États-Unis",
+      "w": [
+        "Vang Pao, Hmong, devient général de l'armée royale.",
+        "Phoumi Nosavan est un général lao de la plaine.",
+        "Kong Lê est l'officier du coup d'État de 1960.",
+        "Souvanna Phouma est le Premier ministre neutraliste."
+      ]
+    },
+    {
+      "q": "Qui apparaît comme l'homme fort du gouvernement formé par Boun Oum ?",
+      "o": [
+        "Phoumi Nosavan",
+        "Kong Lê",
+        "Vang Pao",
+        "Võ Nguyên Giáp"
+      ],
+      "a": 0,
+      "e": "Boun Oum forme un nouveau gouvernement, dont Phoumi Nosavan apparaît comme l'homme fort.",
+      "kind": "person",
+      "f": "Phoumi Nosavan",
+      "frole": "général de la droite, homme fort du gouvernement de 1960",
+      "w": [
+        "Phoumi Nosavan tire les ficelles du gouvernement Boun Oum.",
+        "Kong Lê est le chef du camp adverse, neutraliste.",
+        "Vang Pao dirige les irréguliers hmong.",
+        "Võ Nguyên Giáp est le général nord-vietnamien."
+      ]
+    },
+    {
+      "q": "Combien de tonnes de bombes le territoire du Pathet Lao reçoit-il en cinq ans ?",
+      "o": [
+        "Deux millions de tonnes",
+        "200000 tonnes",
+        "Dix millions de tonnes",
+        "500000 tonnes"
+      ],
+      "a": 0,
+      "e": "Le Pathet Lao continue néanmoins de tenir la moitié du pays : en cinq ans, son territoire subit 20000 raids et reçoit deux millions de tonnes de bombes.",
+      "kind": "number",
+      "w": [
+        "Deux millions de tonnes en cinq ans, selon l'article.",
+        "200000 tonnes sous-estime d'un facteur dix.",
+        "Dix millions de tonnes dépasse le chiffre donné.",
+        "500000 tonnes ne correspond qu'au quart du total."
+      ]
+    },
+    {
+      "q": "Combien de montagnards les bombardements de 1965 chassent-ils de leurs villages ?",
+      "o": [
+        "250000 montagnards",
+        "40000 montagnards",
+        "100000 montagnards",
+        "500000 montagnards"
+      ],
+      "a": 0,
+      "e": "En 1965, les bombardements forcent 250000 montagnards à quitter leurs villages et à se réfugier dans la vallée du Mékong.",
+      "kind": "number",
+      "w": [
+        "250000 montagnards gagnent la vallée du Mékong.",
+        "40000 est l'effectif de l'armée vietnamienne engagée en 1953.",
+        "100000 correspond aux départs de Vientiane après 1975.",
+        "500000 double environ le chiffre de l'article."
+      ]
+    },
+    {
+      "q": "Qui devient vice-Premier ministre dans le gouvernement de coalition d'avril 1974 ?",
+      "o": [
+        "Phoumi Vongvichit",
+        "Phoumi Nosavan",
+        "Boun Oum",
+        "Kong Lê"
+      ],
+      "a": 0,
+      "e": "Le 5 avril 1974, un nouveau gouvernement de coalition est formé : si Souvanna Phouma reste à sa tête, Phoumi Vongvichit, membre du Pathet Lao, en est le vice-premier ministre.",
+      "kind": "person",
+      "w": [
+        "Phoumi Vongvichit représente le Pathet Lao au gouvernement.",
+        "Phoumi Nosavan est le général de la droite, écarté du pouvoir.",
+        "Boun Oum a formé un gouvernement en 1960.",
+        "Kong Lê a mené le coup d'État de 1960."
+      ]
+    }
+  ]
+}

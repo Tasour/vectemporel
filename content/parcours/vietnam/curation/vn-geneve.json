@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année les accords de Genève sont-ils signés ?",
+      "options": [
+        "1954",
+        "1953",
+        "1955",
+        "1956"
+      ],
+      "answer": 0,
+      "evidence": "Il est officiellement signé le 20 juillet 1954 à minuit puis ratifié le 21 juillet 1954, à Genève",
+      "kind": "date",
+      "why": {
+        "1953": "1953 est l'année de l'indépendance du Cambodge et du début du plan Navarre.",
+        "1954": "Les accords sont signés le 20 juillet 1954 et ratifiés le lendemain.",
+        "1955": "1955 est l'année du référendum qui renverse Bảo Đại au Sud.",
+        "1956": "1956 est l'année prévue pour le référendum de réunification, jamais tenu."
+      }
+    },
+    {
+      "question": "Qui représente la république démocratique du Vietnam à la conférence de Genève ?",
+      "options": [
+        "Phạm Văn Đồng",
+        "Zhou Enlai",
+        "Viatcheslav Molotov",
+        "Anthony Eden"
+      ],
+      "answer": 0,
+      "evidence": "Alors, la France via Pierre Mendès France et la république démocratique du Vietnam via Phạm Văn Đồng se joignent aux débats en tant que principaux belligérants.",
+      "kind": "person",
+      "f": "Phạm Văn Đồng",
+      "frole": "négociateur de la république démocratique du Vietnam",
+      "why": {
+        "Phạm Văn Đồng": "Phạm Văn Đồng négocie pour la république démocratique du Vietnam.",
+        "Zhou Enlai": "Zhou Enlai représente la république populaire de Chine.",
+        "Viatcheslav Molotov": "Viatcheslav Molotov représente l'Union soviétique.",
+        "Anthony Eden": "Anthony Eden est le délégué principal du Royaume-Uni."
+      }
+    },
+    {
+      "question": "Quel président du Conseil français vient conclure la guerre à Genève ?",
+      "options": [
+        "Pierre Mendès France",
+        "Anthony Eden",
+        "John Foster Dulles",
+        "Viatcheslav Molotov"
+      ],
+      "answer": 0,
+      "evidence": "Pierre Mendès France vient à Genève, remplaçant Georges Bidault, pour terminer la guerre d’Indochine.",
+      "kind": "person",
+      "f": "Pierre Mendès France",
+      "frole": "président du Conseil qui signe la fin de la guerre",
+      "why": {
+        "Pierre Mendès France": "Mendès France remplace Bidault et signe les accords pour la France.",
+        "Anthony Eden": "Anthony Eden est le délégué principal du Royaume-Uni.",
+        "John Foster Dulles": "John Foster Dulles est le délégué principal des États-Unis.",
+        "Viatcheslav Molotov": "Viatcheslav Molotov représente l'Union soviétique."
+      }
+    },
+    {
+      "question": "Quelle année est envisagée pour la réunification du Vietnam après référendum ?",
+      "options": [
+        "1956",
+        "1954",
+        "1955",
+        "1957"
+      ],
+      "answer": 0,
+      "evidence": "La réunification entre les deux zones est envisagée pour 1956 après référendum.",
+      "kind": "date",
+      "why": {
+        "1954": "1954 est l'année de la signature des accords, pas de la réunification.",
+        "1955": "1955 est l'année où Diệm écarte Bảo Đại par référendum au Sud.",
+        "1956": "Les accords prévoient un référendum de réunification pour 1956.",
+        "1957": "1957 ne figure pas dans le calendrier prévu par les accords."
+      }
+    },
+    {
+      "question": "Quel pays représente le camp occidental au sein de la Commission internationale de contrôle ?",
+      "options": [
+        "Le Canada",
+        "Les États-Unis",
+        "La France",
+        "Le Royaume-Uni"
+      ],
+      "answer": 0,
+      "evidence": "La CIC tripartite était constituée par la Pologne pour le camp socialiste, l'Inde pour le camp neutre et le Canada pour le camp occidental.",
+      "kind": "place",
+      "why": {
+        "Le Canada": "Le Canada siège à la CIC pour le camp occidental.",
+        "Les États-Unis": "Les États-Unis ne font pas partie de la commission tripartite.",
+        "La France": "La France est partie aux accords, pas membre de la CIC.",
+        "Le Royaume-Uni": "Le Royaume-Uni copréside la conférence mais ne siège pas à la CIC."
+      }
+    },
+    {
+      "question": "Qui Bảo Đại rappelle-t-il des États-Unis pour en faire son Premier ministre ?",
+      "options": [
+        "Ngô Đình Diệm",
+        "Phạm Văn Đồng",
+        "Trần Trọng Kim",
+        "Nguyễn Văn Xuân"
+      ],
+      "answer": 0,
+      "evidence": "Bảo Đại, roi de l’État du Vietnam, a rappelé Ngô Đình Diệm réfugié aux États-Unis, dont il bénéficie de soutien politique important, pour en faire le Premier ministre de son gouvernement.",
+      "kind": "person",
+      "f": "Ngô Đình Diệm",
+      "frole": "Premier ministre du Sud qui bloque les élections",
+      "why": {
+        "Ngô Đình Diệm": "Ngô Đình Diệm rentre des États-Unis et devient Premier ministre en 1954.",
+        "Phạm Văn Đồng": "Phạm Văn Đồng négocie à Genève pour le Nord, pas pour l'État du Vietnam.",
+        "Trần Trọng Kim": "Trần Trọng Kim a dirigé un gouvernement en 1945, sous les Japonais.",
+        "Nguyễn Văn Xuân": "Nguyễn Văn Xuân a présidé le gouvernement central provisoire en 1948."
+      }
+    },
+    {
+      "question": "Depuis quand le Cambodge est-il indépendant lors de la conférence de Genève ?",
+      "options": [
+        "Le 9 novembre 1953",
+        "Le 21 juillet 1954",
+        "Le 20 juillet 1954",
+        "Le 8 mars 1949"
+      ],
+      "answer": 0,
+      "evidence": "les représentants de Norodom Sihanouk qui argumentèrent que si le Cambodge était déjà indépendant depuis le 9 novembre 1953, cela avait été le fruit d’une intense bataille diplomatique menée par le roi et",
+      "kind": "event",
+      "why": {
+        "Le 9 novembre 1953": "Le Cambodge est indépendant depuis le 9 novembre 1953, avant la conférence.",
+        "Le 21 juillet 1954": "Le 21 juillet 1954 est la date de ratification des accords à Genève.",
+        "Le 20 juillet 1954": "Le 20 juillet 1954 est la signature des accords, pas l'indépendance khmère.",
+        "Le 8 mars 1949": "Le 8 mars 1949 correspond aux accords Auriol-Bảo Đại sur le Viêt Nam."
+      }
+    },
+    {
+      "question": "Que deviennent les deux zones de regroupement militaire prévues par les accords ?",
+      "options": [
+        "Deux Vietnam",
+        "Deux protectorats français",
+        "Deux zones démilitarisées",
+        "Deux États fédérés"
+      ],
+      "answer": 0,
+      "evidence": "En effet, les accords d’armistice de Genève ont transformé les deux zones de regroupement militaire temporaire en deux Vietnam.",
+      "kind": "concept",
+      "why": {
+        "Deux Vietnam": "Les zones de regroupement temporaire deviennent deux Vietnam distincts.",
+        "Deux protectorats français": "Les protectorats français ont disparu avec les accords de 1954.",
+        "Deux zones démilitarisées": "La zone démilitarisée sépare les deux Vietnam, elle ne les remplace pas.",
+        "Deux États fédérés": "Aucune fédération d'États n'est prévue par les accords."
+      }
+    },
+    {
+      "question": "Quel jour l'indépendance des royaumes du Laos et du Cambodge est-elle proclamée ?",
+      "options": [
+        "Le 21 juillet 1954",
+        "Le 9 novembre 1953",
+        "Le 20 juillet 1954",
+        "Le 31 juillet 1954"
+      ],
+      "answer": 0,
+      "evidence": "Le conflit s'enlise jusqu'au retrait des troupes françaises et la proclamation de l'indépendance du royaume du Laos et du royaume du Cambodge le 21 juillet 1954.",
+      "kind": "event",
+      "why": {
+        "Le 21 juillet 1954": "Le 21 juillet 1954 marque la proclamation d'indépendance du Laos et du Cambodge.",
+        "Le 9 novembre 1953": "Le 9 novembre 1953 est l'indépendance du seul Cambodge.",
+        "Le 20 juillet 1954": "Le 20 juillet 1954 est la signature des accords, avant la ratification.",
+        "Le 31 juillet 1954": "Le 31 juillet 1954 est le discours de Carthage sur l'autonomie tunisienne."
+      }
+    },
+    {
+      "question": "Combien de nations la conférence de Genève réunit-elle ?",
+      "options": [
+        "19 nations",
+        "12 nations",
+        "15 nations",
+        "23 nations"
+      ],
+      "answer": 0,
+      "evidence": "Ouverte à la fin du mois d'avril, la conférence de Genève réunissant les délégués de 19 nations",
+      "kind": "number",
+      "why": {
+        "19 nations": "Les délégués de 19 nations siègent à Genève à partir d'avril 1954.",
+        "12 nations": "12 nations ne correspond pas au nombre de délégations présentes.",
+        "15 nations": "15 nations ne correspond pas au nombre de délégations présentes.",
+        "23 nations": "23 nations ne correspond pas au nombre de délégations présentes."
+      }
+    }
+  ]
+}

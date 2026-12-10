@@ -16,7 +16,9 @@
         "1960 est l'année de la mort du roi Norodom Suramarit.",
         "1973 est l'année des accords de paix de Paris.",
         "1975 est l'année de la chute de la République."
-      ]
+      ],
+      "f": "Norodom Sihanouk",
+      "frole": "chef de l'État déposé en mars 1970"
     },
     {
       "q": "Qui dirige le gouvernement de la République khmère ?",
@@ -34,7 +36,9 @@
         "Cheng Heng est chef de l'État de 1970 à 1972.",
         "Sirik Matak est Premier ministre de 1971 à 1972.",
         "Son Ngoc Thanh est Premier ministre en 1972."
-      ]
+      ],
+      "f": "Lon Nol",
+      "frole": "général qui dirige la République khmère"
     },
     {
       "q": "Quel régime succède à la République khmère ?",
@@ -124,7 +128,9 @@
         "Sirik Matak est présenté comme un prétendant mécontent.",
         "Lon Nol est le général qui prend le pouvoir.",
         "Cheng Heng devient chef de l'État en 1970."
-      ]
+      ],
+      "f": "Son Ngoc Thanh",
+      "frole": "nationaliste d'extrême droite exilé"
     },
     {
       "q": "Quels accords semblent offrir un répit à la guerre civile en 1973 ?",

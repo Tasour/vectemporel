@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "Quel roi fonde officiellement Hanoï en 1010 ?",
+      "options": [
+        "Lý Thái Tổ",
+        "Lý Thái Tông",
+        "Gia Long",
+        "Minh Mạng"
+      ],
+      "answer": 0,
+      "evidence": "Conglomérat de petits villages artisanaux, Hanoï est officiellement fondée par le roi Lý Thái Tổ en 1010, et demeure jusqu'en 1802 le cœur politique du Vietnam.",
+      "kind": "person",
+      "f": "Lý Thái Tổ",
+      "frole": "roi fondateur de Hanoï en 1010",
+      "why": {
+        "Lý Thái Tổ": "Lý Thái Tổ fonde la ville en 1010 et y transfère la capitale.",
+        "Lý Thái Tông": "Lý Thái Tông règne à partir de 1028 et fait bâtir un temple.",
+        "Gia Long": "Gia Long prend Hanoï en 1802 et fixe sa capitale à Hué.",
+        "Minh Mạng": "Minh Mạng réduit Hanoï au rang de chef-lieu en 1831."
+      }
+    },
+    {
+      "question": "En quelle année la ville devient-elle capitale de l'Indochine française ?",
+      "options": [
+        "1902",
+        "1887",
+        "1802",
+        "1976"
+      ],
+      "answer": 0,
+      "evidence": "mais devient la capitale de l'Indochine française de 1902 à 1954.",
+      "kind": "date",
+      "why": {
+        "1802": "1802 est l'année où Hué devient capitale impériale.",
+        "1887": "1887 est l'année de la création de l'Union indochinoise, à Saïgon.",
+        "1902": "Hanoï devient capitale de l'Indochine française en 1902.",
+        "1976": "1976 est l'année où Hanoï devient capitale du pays réunifié."
+      }
+    },
+    {
+      "question": "Quelle ville éclipse Hanoï comme capitale impériale de 1802 à 1945 ?",
+      "options": [
+        "Huế",
+        "Hô Chi Minh-Ville",
+        "Đà Nẵng",
+        "Haïphong"
+      ],
+      "answer": 0,
+      "evidence": "La ville est éclipsée par Huế, la capitale impériale du pays durant la dynastie Nguyễn (1802–1945)",
+      "kind": "place",
+      "why": {
+        "Huế": "Huế devient la capitale impériale des Nguyễn de 1802 à 1945.",
+        "Hô Chi Minh-Ville": "Hô Chi Minh-Ville est la métropole économique du Sud.",
+        "Đà Nẵng": "Đà Nẵng est le grand port du Centre.",
+        "Haïphong": "Haïphong est le port du Nord, sur le delta."
+      }
+    },
+    {
+      "question": "Combien de lacs compte aujourd'hui la ville ?",
+      "options": [
+        "77 lacs",
+        "404 lacs",
+        "150 lacs",
+        "1296 lacs"
+      ],
+      "answer": 0,
+      "evidence": "Les districts centraux sont essentiellement plats et ne comportent aucun relief particulier, mais comportent en revanche près de 77 lacs.",
+      "kind": "number",
+      "why": {
+        "77 lacs": "Les districts centraux comptent près de 77 lacs.",
+        "404 lacs": "404 est le nombre de lacs recensés au début du XIXe siècle.",
+        "150 lacs": "150 est la longueur en kilomètres des digues.",
+        "1296 lacs": "1296 est l'altitude du mont Ba Vì, en mètres."
+      }
+    },
+    {
+      "question": "Quelle longueur totale atteignent les digues qui protègent la ville ?",
+      "options": [
+        "150 km",
+        "75 km",
+        "300 km",
+        "100 km"
+      ],
+      "answer": 0,
+      "evidence": "Pour s'en protéger, la ville s'est entourée de digues d'une longueur totale de 150 km",
+      "kind": "number",
+      "why": {
+        "150 km": "Les digues de Hanoï totalisent 150 km.",
+        "75 km": "75 km correspond à la part des pluies tombant en mousson.",
+        "300 km": "300 km double la longueur réelle des digues.",
+        "100 km": "100 km est inférieur à la longueur décrite."
+      }
+    },
+    {
+      "question": "Quel général reprend Hanoï aux Mongols en 1288 ?",
+      "options": [
+        "Trần Hưng Đạo",
+        "Lý Thái Tổ",
+        "Quang Trung",
+        "Gia Long"
+      ],
+      "answer": 0,
+      "evidence": "En 1288 notamment, lorsque la capitale fut prise par les Mongols, puis aussitôt reconquise par le général Trần Hưng Đạo.",
+      "kind": "person",
+      "f": "Trần Hưng Đạo",
+      "frole": "général qui reprend la capitale en 1288",
+      "why": {
+        "Trần Hưng Đạo": "Trần Hưng Đạo reprend la capitale aux Mongols en 1288.",
+        "Lý Thái Tổ": "Lý Thái Tổ fonde la ville en 1010.",
+        "Quang Trung": "Quang Trung règne à la fin du XVIIIe siècle.",
+        "Gia Long": "Gia Long s'empare de la ville en 1802."
+      }
+    },
+    {
+      "question": "Quel empereur s'établit à Phú Xuân en décembre 1788 ?",
+      "options": [
+        "Quang Trung",
+        "Gia Long",
+        "Lý Thái Tổ",
+        "Trần Hưng Đạo"
+      ],
+      "answer": 0,
+      "evidence": "Devenu empereur Quang Trung en décembre 1788, ce dernier s'établit à Phú Xuân, ancien nom de Hué.",
+      "kind": "person",
+      "f": "Quang Trung",
+      "frole": "empereur Tây Sơn installé à Phú Xuân",
+      "why": {
+        "Quang Trung": "Quang Trung s'installe à Phú Xuân, l'ancienne Hué, en 1788.",
+        "Gia Long": "Gia Long s'installe à Hué en 1802, après sa victoire.",
+        "Lý Thái Tổ": "Lý Thái Tổ règne au XIe siècle, depuis Thang Long.",
+        "Trần Hưng Đạo": "Trần Hưng Đạo est un général du XIIIe siècle."
+      }
+    },
+    {
+      "question": "En quelle année le métro de Hanoï entre-t-il en service ?",
+      "options": [
+        "2021",
+        "1999",
+        "2019",
+        "2010"
+      ],
+      "answer": 0,
+      "evidence": "La ville possède un métro entré en fonction en 2021.",
+      "kind": "date",
+      "why": {
+        "1999": "1999 est l'année où l'UNESCO la désigne ville de la paix.",
+        "2010": "2010 est l'année du Millénaire de Hanoï.",
+        "2019": "2019 est l'année de son entrée dans le réseau des villes créatives.",
+        "2021": "Le métro de Hanoï entre en fonction en 2021."
+      }
+    },
+    {
+      "question": "Combien d'habitants Hanoï compte-t-elle en 2018 ?",
+      "options": [
+        "Environ 7,5 millions",
+        "Environ 12 millions",
+        "Environ 5 millions",
+        "Environ 20 millions"
+      ],
+      "answer": 0,
+      "evidence": "sa population est estimée à environ 7,5 millions d'habitants en 2018, dont 2,6 millions dans la ville-centre.",
+      "kind": "number",
+      "why": {
+        "Environ 7,5 millions": "La population de Hanoï est estimée à 7,5 millions en 2018.",
+        "Environ 12 millions": "12 millions est supérieur au chiffre donné.",
+        "Environ 5 millions": "5 millions est inférieur au chiffre donné.",
+        "Environ 20 millions": "20 millions dépasse largement la population de la ville."
+      }
+    },
+    {
+      "question": "Quelle ville est la deuxième du Vietnam par la population ?",
+      "options": [
+        "Hanoï",
+        "Haïphong",
+        "Đà Nẵng",
+        "Huế"
+      ],
+      "answer": 0,
+      "evidence": "Si Hanoï est la capitale du pays, elle n'est par sa population que la deuxième ville du Vietnam, après Hô Chi Minh-Ville",
+      "kind": "place",
+      "why": {
+        "Hanoï": "Hanoï n'est que la deuxième ville du pays, après Hô Chi Minh-Ville.",
+        "Haïphong": "Haïphong est la troisième agglomération du pays.",
+        "Đà Nẵng": "Đà Nẵng est la grande ville du Centre.",
+        "Huế": "Huế est une ville moyenne, ancienne capitale impériale."
+      }
+    }
+  ]
+}

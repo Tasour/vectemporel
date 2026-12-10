@@ -1,21 +1,33 @@
 {
   "questions": [
     {
-      "q": "En quelle année Phibun devient-il Premier ministre pour la première fois ?",
-      "o": ["1938", "1948", "1932", "1941"],
+      "q": "Qui remplace Phraya Phahol comme Premier ministre en 1938 ?",
+      "o": [
+        "Phibun",
+        "Sarit Thanarat",
+        "Khuang Abhaiwongse",
+        "Phraya Songsuradet"
+      ],
       "a": 0,
       "e": "En 1938, Phibun remplaça Phraya Phahol en tant que Premier ministre",
-      "kind": "date",
+      "kind": "person",
+      "f": "Phibun",
+      "frole": "Premier ministre et dictateur militaire",
       "w": [
-        "Il remplace Phraya Phahol en 1938.",
-        "1948 est son retour au pouvoir après un coup de force.",
-        "1932 est le coup d'État qui renverse la monarchie absolue.",
-        "1941 est l'année de l'alliance avec le Japon."
+        "Phibun prend la tête du gouvernement en 1938 et verrouille l’armée.",
+        "Sarit Thanarat s’empare du pouvoir par un coup d’État en 1957.",
+        "Khuang Abhaiwongse lui succède en 1944.",
+        "Phraya Songsuradet dirige l’aile militaire du Parti du peuple en 1932."
       ]
     },
     {
       "q": "Quel est le nom de naissance de Plaek Phibunsongkhram ?",
-      "o": ["Plaek Khittasangkha", "Pridi Phanomyong", "Luang Wichitwathakan", "Phraya Phahol"],
+      "o": [
+        "Plaek Khittasangkha",
+        "Pridi Phanomyong",
+        "Luang Wichitwathakan",
+        "Phraya Phahol"
+      ],
       "a": 0,
       "e": "de son nom de naissance Plaek Khittasangkha",
       "kind": "person",
@@ -27,26 +39,33 @@
       ]
     },
     {
-      "q": "Dans quelle école Phibun étudie-t-il en France ?",
+      "q": "Qui remplace Phibun comme Premier ministre en 1944 ?",
       "o": [
-        "L'école d'artillerie de Fontainebleau",
-        "L'école militaire de Saint-Cyr",
-        "L'université d'Oxford",
-        "L'académie militaire de Berlin"
+        "Khuang Abhaiwongse",
+        "Sarit Thanarat",
+        "Luang Wichitwathakan",
+        "Pridi Phanomyong"
       ],
       "a": 0,
-      "e": "Il fit des études supérieures en France à l'école d'artillerie de Fontainebleau.",
-      "kind": "place",
+      "e": "Phibun dut démissionner et fut remplacé comme Premier ministre par Khuang Abhaiwongse qui maintint en apparence l’alliance avec le Japon",
+      "kind": "person",
+      "f": "Khuang Abhaiwongse",
+      "frole": "Premier ministre succédant à Phibun en 1944",
       "w": [
-        "Il étudie l'artillerie à Fontainebleau.",
-        "Saint-Cyr n'est pas cité pour lui.",
-        "Oxford est l'université de Rama VI, pas de Phibun.",
-        "Aucune académie berlinoise n'est mentionnée."
+        "Khuang Abhaiwongse maintient l’alliance en façade et contacte les résistants.",
+        "Sarit Thanarat prend le pouvoir en 1957.",
+        "Wichitwathakan est le ministre de la Propagande de Phibun.",
+        "Pridi Phanomyong est le cofondateur du Parti du peuple."
       ]
     },
     {
       "q": "En quelle année Phibun change-t-il le nom du pays en Thaïlande ?",
-      "o": ["1939", "1938", "1941", "1944"],
+      "o": [
+        "1939",
+        "1938",
+        "1941",
+        "1944"
+      ],
       "a": 0,
       "e": "En 1939, Phibun changea le nom de pays qui, de Siam, devient Prathet Thai (« pays des Libres ») ou Thaïlande.",
       "kind": "date",
@@ -59,7 +78,12 @@
     },
     {
       "q": "Combien d'opposants politiques Phibun fait-il arrêter en 1939 ?",
-      "o": ["40 opposants", "18 opposants", "100 opposants", "65 opposants"],
+      "o": [
+        "40 opposants",
+        "18 opposants",
+        "100 opposants",
+        "65 opposants"
+      ],
       "a": 0,
       "e": "Il fit arrêter 40 opposants politiques, monarchistes comme démocrates, en 1939.",
       "kind": "number",
@@ -72,7 +96,12 @@
     },
     {
       "q": "Combien d'opposants sont exécutés après leur procès ?",
-      "o": ["18 d'entre eux", "40 d'entre eux", "65 d'entre eux", "100 d'entre eux"],
+      "o": [
+        "18 d'entre eux",
+        "40 d'entre eux",
+        "65 d'entre eux",
+        "100 d'entre eux"
+      ],
       "a": 0,
       "e": "Après une parodie de procès, 18 d'entre eux furent exécutés.",
       "kind": "number",
@@ -85,7 +114,12 @@
     },
     {
       "q": "Vers quelle ville Phibun veut-il déplacer la capitale ?",
-      "o": ["Phetchabun", "Phitsanulok", "Chiang Mai", "Ayutthaya"],
+      "o": [
+        "Phetchabun",
+        "Phitsanulok",
+        "Chiang Mai",
+        "Ayutthaya"
+      ],
       "a": 0,
       "e": "son projet ruineux de déplacer la capitale de Bangkok vers Phetchabun",
       "kind": "place",
@@ -98,7 +132,12 @@
     },
     {
       "q": "Qui est le ministre de la Propagande de Phibun ?",
-      "o": ["Luang Wichitwathakan", "Pridi Phanomyong", "Seni Pramoj", "Phraya Phahol"],
+      "o": [
+        "Luang Wichitwathakan",
+        "Pridi Phanomyong",
+        "Seni Pramoj",
+        "Phraya Phahol"
+      ],
       "a": 0,
       "e": "Avec l'aide de son ministre de la Propagande Luang Wichitwathakan",
       "kind": "person",
@@ -107,11 +146,18 @@
         "Pridi devient régent et anime la résistance anti-japonaise.",
         "Seni Pramoj refuse de remettre la déclaration de guerre.",
         "Phraya Phahol est le Premier ministre précédent."
-      ]
+      ],
+      "f": "Luang Wichitwathakan",
+      "frole": "ministre de la Propagande"
     },
     {
       "q": "Quel maréchal renverse Phibun par un coup d'État en 1957 ?",
-      "o": ["Sarit Thanarat", "Khuang Abhaiwongse", "Pridi Phanomyong", "Seni Pramoj"],
+      "o": [
+        "Sarit Thanarat",
+        "Khuang Abhaiwongse",
+        "Pridi Phanomyong",
+        "Seni Pramoj"
+      ],
       "a": 0,
       "e": "En 1957, le maréchal Sarit Thanarat organisa un nouveau coup d'État, soutenu par une partie des royalistes.",
       "kind": "person",
@@ -120,11 +166,18 @@
         "Khuang Abhaiwongse a été Premier ministre en 1944.",
         "Pridi est le régent anti-japonais.",
         "Seni Pramoj est l'ambassadeur aux États-Unis."
-      ]
+      ],
+      "f": "Sarit Thanarat",
+      "frole": "maréchal auteur du coup d’État de 1957"
     },
     {
       "q": "Dans quel pays Phibun meurt-il en exil ?",
-      "o": ["Le Japon", "La France", "Les États-Unis", "La Suisse"],
+      "o": [
+        "Le Japon",
+        "La France",
+        "Les États-Unis",
+        "La Suisse"
+      ],
       "a": 0,
       "e": "Phibun dut alors partir en exil pour le Japon, où il demeura jusqu'à sa mort en 1964.",
       "kind": "place",

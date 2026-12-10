@@ -16,7 +16,9 @@
         "Kang Kek Ieu est le directeur de S-21, alias Douch.",
         "Nuon Chea est le « frère numéro deux ».",
         "Khieu Samphân est le chef de l'État de 1976 à 1979."
-      ]
+      ],
+      "f": "Saloth Sâr",
+      "frole": "nom de naissance de Pol Pot"
     },
     {
       "q": "Quel surnom Saloth Sâr prend-il en arrivant au pouvoir ?",
@@ -109,21 +111,23 @@
       ]
     },
     {
-      "q": "Quel métier Saloth Sâr exerce-t-il à Phnom Penh avant de gagner le maquis ?",
+      "q": "Quel général voit son armée vaincue par les Khmers rouges le 17 avril 1975 ?",
       "o": [
-        "professeur",
-        "journaliste",
-        "médecin",
-        "officier"
+        "Lon Nol",
+        "Norodom Sihanouk",
+        "Nuon Chea",
+        "Khieu Samphân"
       ],
       "a": 0,
-      "e": "il devient professeur de littérature française, d’histoire, de géographie et d’instruction civique dans deux établissements privés de Phnom Penh",
-      "kind": "concept",
+      "e": "Les forces communistes menées par Saloth Sar triomphent de l’armée de Lon Nol le 17 avril 1975",
+      "kind": "person",
+      "f": "Lon Nol",
+      "frole": "chef de la République khmère vaincue en 1975",
       "w": [
-        "Il enseigne la littérature française dans deux écoles privées.",
-        "Il ne travaille pas comme journaliste.",
-        "Il n'a aucune formation médicale.",
-        "Il n'est pas officier de carrière."
+        "Lon Nol dirige la République khmère dont l'armée s'effondre en avril 1975.",
+        "Sihanouk est alors prisonnier politique des Khmers rouges.",
+        "Nuon Chea est le numéro deux du régime khmer rouge.",
+        "Khieu Samphân devient chef de l'État du Kampuchéa démocratique."
       ]
     },
     {
@@ -160,7 +164,9 @@
         "L'armée vietnamienne l'a chassé du pouvoir en 1979.",
         "Le gouvernement de Phnom Penh ne le tient jamais.",
         "L'ONU ne dispose d'aucun mandat pour l'arrêter."
-      ]
+      ],
+      "f": "Pol Pot",
+      "frole": "dirigeant arrêté par son propre mouvement en 1997"
     },
     {
       "q": "Quel gouvernement est formé dès le 11 janvier 1979 ?",

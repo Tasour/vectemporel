@@ -1,93 +1,97 @@
 {
   "questions": [
     {
-      "question": "Quelles économies forment les tigres asiatiques d'origine ?",
+      "question": "Quel poste Prem Tinsulanonda occupe-t-il de 1980 à 1988 ?",
       "options": [
-        "La Corée du Sud, Taïwan, Singapour et Hong Kong",
-        "La Thaïlande, la Malaisie, l'Indonésie et les Philippines",
-        "Le Japon, la Chine et l'Inde",
-        "Le Viêt Nam, le Laos et le Cambodge"
+        "Premier ministre",
+        "Ministre de la Défense",
+        "Sénateur",
+        "Gouverneur"
       ],
       "answer": 0,
-      "evidence": "désigne à l'origine quatre économies est-asiatiques devenues industrielles dans la seconde moitié du XXe siècle et formant la première génération des nouveaux pays industrialisés d'Asie (NPIA) : la Corée du Sud, Taïwan, Singapour et Hong Kong",
-      "kind": "place",
+      "evidence": "Prem Tinsulanonda (RTGS : Prem Tinsulanon, ), né le 26 août 1920 dans la province de Songkhla, et mort le à Bangkok, est un militaire et homme d'État thaïlandais, Premier ministre de 1980 à 1988",
+      "kind": "person",
+      "f": "Prem Tinsulanonda",
+      "frole": "Premier ministre de 1980 à 1988",
       "why": {
-        "La Corée du Sud, Taïwan, Singapour et Hong Kong": "Ces quatre économies forment la première génération des NPIA.",
-        "La Thaïlande, la Malaisie, l'Indonésie et les Philippines": "Ces quatre pays sont les « nouveaux tigres », deuxième génération.",
-        "Le Japon, la Chine et l'Inde": "Le Japon est déjà industrialisé avant cette vague.",
-        "Le Viêt Nam, le Laos et le Cambodge": "Ces pays relèvent d'une génération suivante, comme le Viêt Nam."
+        "Premier ministre": "Il dirige le gouvernement pendant huit ans.",
+        "Ministre de la Défense": "Il est ministre de la Défense de 1979 à 1980.",
+        "Sénateur": "Il est nommé sénateur en 1968.",
+        "Gouverneur": "Il n'est pas gouverneur."
       }
     },
     {
-      "question": "Quels pays sont les « nouveaux tigres » de la deuxième génération ?",
+      "question": "Qui mène les coups d'État de 1976 et 1977 auxquels Prem participe ?",
       "options": [
-        "La Thaïlande, la Malaisie, l'Indonésie et les Philippines",
-        "La Corée du Sud, Taïwan, Singapour et Hong Kong",
-        "Le Japon et la Chine",
-        "Le Viêt Nam et le Cambodge"
+        "Sangad Chonloyu",
+        "Kriangsak Chamanan",
+        "Chatichai Choonhavan",
+        "Suchinda Kraprayoon"
       ],
       "answer": 0,
-      "evidence": "la deuxième génération des nouveaux pays industrialisés d'Asie (NPIA) : la Thaïlande, la Malaisie, l'Indonésie et les Philippines",
-      "kind": "place",
+      "evidence": "Il prend part aux coups d'État de 1976 et de 1977, tous deux menés par Sangad Chonloyu",
+      "kind": "person",
+      "f": "Sangad Chonloyu",
+      "frole": "auteur des coups d'État de 1976 et 1977",
       "why": {
-        "La Thaïlande, la Malaisie, l'Indonésie et les Philippines": "La Thaïlande appartient à cette deuxième génération, dite des bébés tigres.",
-        "La Corée du Sud, Taïwan, Singapour et Hong Kong": "Ces quatre-là sont les tigres de la première génération.",
-        "Le Japon et la Chine": "Le Japon précède la vague, la Chine la suit autrement.",
-        "Le Viêt Nam et le Cambodge": "Seul le Viêt Nam est cité dans la génération suivante."
+        "Sangad Chonloyu": "Sangad Chonloyu dirige les deux coups d'État.",
+        "Kriangsak Chamanan": "Kriangsak Chamanan gouverne après 1977.",
+        "Chatichai Choonhavan": "Chatichai Choonhavan est élu en 1988.",
+        "Suchinda Kraprayoon": "Suchinda Kraprayoon prend le pouvoir en 1991."
       }
     },
     {
-      "question": "Quel pays est donné en exemple comme nouveau tigre de la génération suivante ?",
+      "question": "Combien d'années Prem Tinsulanonda reste-t-il au pouvoir ?",
       "options": [
-        "Le Viêt Nam",
-        "La Corée du Sud",
-        "Singapour",
-        "Hong Kong"
+        "Huit ans",
+        "Quatre ans",
+        "Douze ans",
+        "Deux ans"
       ],
       "answer": 0,
-      "evidence": "Sont également de nouveaux tigres les pays de la génération suivante comme le Viêt Nam.",
-      "kind": "place",
+      "evidence": "Après la démission de celui-ci en 1980, il accède au poste de Premier ministre, menant ainsi pendant huit ans plusieurs réformes",
+      "kind": "number",
       "why": {
-        "Le Viêt Nam": "Le Viêt Nam rejoint la catégorie après les bébés tigres.",
-        "La Corée du Sud": "La Corée du Sud appartient à la première génération.",
-        "Singapour": "Singapour fait partie des quatre tigres d'origine.",
-        "Hong Kong": "Hong Kong fait partie des quatre tigres d'origine."
+        "Huit ans": "Huit ans, de 1980 à 1988.",
+        "Quatre ans": "Quatre ans serait la moitié.",
+        "Douze ans": "Douze ans dépasse la réalité.",
+        "Deux ans": "Deux ans est trop court."
       }
     },
     {
-      "question": "Quelle crise financière a touché ces économies malgré leur croissance ?",
+      "question": "Que met fin la négociation menée par Prem ?",
       "options": [
-        "La crise financière de fin 1997-début 1998",
-        "La crise de 1929",
-        "Le premier choc pétrolier de 1973",
-        "La crise des subprimes de 2008"
+        "Aux combats entre l’État et la guérilla communiste",
+        "À la guerre avec le Laos",
+        "À l’occupation japonaise",
+        "À la crise financière"
       ],
       "answer": 0,
-      "evidence": "malgré la crise financière de fin 1997-début 1998",
+      "evidence": "où il met fin, notamment, aux combats entre l’État et la guérilla communiste",
       "kind": "event",
       "why": {
-        "La crise financière de fin 1997-début 1998": "La crise éclate fin 1997 et se prolonge début 1998.",
-        "La crise de 1929": "1929 frappe les économies occidentales, pas ces pays neufs.",
-        "Le premier choc pétrolier de 1973": "Le choc pétrolier touche les importateurs de pétrole.",
-        "La crise des subprimes de 2008": "2008 survient une décennie plus tard."
+        "Aux combats entre l’État et la guérilla communiste": "La guérilla communiste cesse le combat.",
+        "À la guerre avec le Laos": "La guerre avec le Laos date de 1988.",
+        "À l’occupation japonaise": "L’occupation japonaise s’achève en 1945.",
+        "À la crise financière": "La crise financière éclate en 1997."
       }
     },
     {
-      "question": "De quels pays viennent surtout les investissements directs étrangers ?",
+      "question": "Combien de tentatives de coup d'État Prem subit-il ?",
       "options": [
-        "Du Japon et des quatre dragons",
-        "De la Chine et de l'Inde",
-        "De l'Union soviétique",
-        "Des pays du Golfe"
+        "2 fois",
+        "1 fois",
+        "3 fois",
+        "4 fois"
       ],
       "answer": 0,
-      "evidence": "qui viennent des pays de la triade (et plus particulièrement du Japon et des quatre dragons)",
-      "kind": "place",
+      "evidence": "Il est par 2 fois visé par des tentatives de coup d’État (en 1981 et en 1985)",
+      "kind": "number",
       "why": {
-        "Du Japon et des quatre dragons": "Le Japon et les quatre dragons sont les premiers investisseurs.",
-        "De la Chine et de l'Inde": "La Chine et l'Inde ne figurent pas parmi ces sources.",
-        "De l'Union soviétique": "L'Union soviétique n'investit pas dans ces économies.",
-        "Des pays du Golfe": "Les pays du Golfe ne sont pas cités comme investisseurs."
+        "2 fois": "Deux tentatives, en 1981 et 1985.",
+        "1 fois": "Une seule serait incomplet.",
+        "3 fois": "Trois n’est pas le chiffre exact.",
+        "4 fois": "Quatre n’a aucun fondement."
       }
     }
   ]

@@ -16,7 +16,9 @@
         "Suryavarman II règne au XIIe siècle.",
         "Jayavarman VII règne à la fin du XIIe siècle.",
         "Yasovarman Ier règne de 889 à 910."
-      ]
+      ],
+      "f": "Jayavarman II",
+      "frole": "fondateur de l'empire en 802"
     },
     {
       "q": "Quel titre Jayavarman II prend-il en 802 ?",
@@ -88,7 +90,9 @@
         "Yasovarman Ier lui succède de 889 à 910.",
         "Jayavarman II fonde l'empire en 802.",
         "Udayādityavarman II règne au XIe siècle."
-      ]
+      ],
+      "f": "Indravarman Ier",
+      "frole": "roi de 877 à 889"
     },
     {
       "q": "Quelle capitale Yasovarman Ier fonde-t-il ?",
@@ -127,21 +131,23 @@
       ]
     },
     {
-      "q": "De quelle année date la stèle qui donne la chronologie des anciens souverains ?",
+      "q": "Jusqu'à quel roi la stèle de 1053 énumère-t-elle les souverains khmers ?",
       "o": [
-        "1053",
-        "802",
-        "889",
-        "1431"
+        "Udayādityavarman II",
+        "Suryavarman II",
+        "Jayavarman VII",
+        "Yasovarman Ier"
       ],
       "a": 0,
-      "e": "Une stèle, datée de 1053, énonce la chronologie des anciens souverains khmers",
-      "kind": "date",
+      "e": "Une stèle, datée de 1053, énonce la chronologie des anciens souverains khmers, depuis l'accession au trône de Jayavarman II en 802, jusqu'à Udayādityavarman II (1050-1066).",
+      "kind": "person",
+      "f": "Udayādityavarman II",
+      "frole": "roi de 1050 à 1066",
       "w": [
-        "1053 : la stèle remonte la liste jusqu'en 802.",
-        "802 est la fondation de l'empire.",
-        "889 est l'avènement de Yasovarman Ier.",
-        "1431 est la date conventionnelle de la fin."
+        "La stèle s'arrête à Udayādityavarman II, qui règne de 1050 à 1066.",
+        "Suryavarman II règne un demi-siècle plus tard, de 1113 à 1150.",
+        "Jayavarman VII règne de 1181 à 1218.",
+        "Yasovarman Ier règne de 889 à 910."
       ]
     },
     {

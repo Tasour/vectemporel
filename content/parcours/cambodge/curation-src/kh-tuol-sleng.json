@@ -34,7 +34,9 @@
         "Aucun hôpital n'occupe ce bâtiment.",
         "Ce n'était pas une prison avant 1975.",
         "Aucun monastère n'est cité à cet endroit."
-      ]
+      ],
+      "f": "Pol Pot",
+      "frole": "dirigeant dont les forces transforment l'école en prison"
     },
     {
       "q": "Combien de prisons les Khmers rouges avaient-ils disséminées à travers le pays ?",
@@ -70,7 +72,9 @@
         "Pol Pot est le dirigeant du régime, pas le chef de la prison.",
         "Ieng Sary est vice-Premier ministre chargé des affaires étrangères.",
         "Son Sen est chef de l'armée khmère rouge."
-      ]
+      ],
+      "f": "Kang Kek Ieu",
+      "frole": "directeur du centre S-21"
     },
     {
       "q": "Combien de détenus les derniers comptages de la CETC retiennent-ils pour S-21 ?",
@@ -124,7 +128,9 @@
         "David Chandler est un historien du Cambodge.",
         "Judy Ledgerwood est une historienne de l'anthropologie khmère.",
         "Rithy Panh est un cinéaste cambodgien."
-      ]
+      ],
+      "f": "Mai Lam",
+      "frole": "conseiller vietnamien du musée"
     },
     {
       "q": "Quel était le but premier du musée selon l'historien David Chandler ?",

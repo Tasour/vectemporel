@@ -29,10 +29,12 @@
       "answer": 0,
       "evidence": "Chao Phraya Chakri, alors âgé de 45 ans, accéda au pouvoir et fonda la dynastie Chakri",
       "kind": "person",
+      "f": "Chao Phraya Chakri",
+      "frole": "fondateur de la dynastie, futur Rama Ier",
       "why": {
-        "Chao Phraya Chakri": "Chao Phraya Chakri devient roi et fonde la dynastie.",
+        "Chao Phraya Chakri": "Chao Phraya Chakri devient roi et fonde la dynastie Chakri.",
         "Taksin": "Taksin est assassiné la même année à Thonburi.",
-        "Rama III": "Rama III règne à partir de 1824.",
+        "Rama III": "Rama III règne de 1824 à 1851 et fixe les noms dynastiques.",
         "Mongkut": "Mongkut règne à partir de 1851."
       }
     },
@@ -101,6 +103,8 @@
       "answer": 0,
       "evidence": "son fils Maha Vajiralongkorn lui succède en 2016 sous le nom de Rama X",
       "kind": "person",
+      "f": "Maha Vajiralongkorn",
+      "frole": "successeur de Rama IX, roi Rama X",
       "why": {
         "Maha Vajiralongkorn": "Vajiralongkorn, son fils, devient Rama X.",
         "Ananda Mahidol": "Ananda Mahidol est Rama VIII, mort en 1946.",
@@ -145,21 +149,23 @@
       }
     },
     {
-      "question": "À quel âge Ananda Mahidol est-il couronné ?",
+      "question": "Quel roi de la dynastie Chakri règne de 1868 à 1910 ?",
       "options": [
-        "10 ans",
-        "18 ans",
-        "25 ans",
-        "7 ans"
+        "Chulalongkorn",
+        "Vajiravudh",
+        "Prajadhipok",
+        "Mongkut"
       ],
       "answer": 0,
-      "evidence": "Il fut couronné le 2 mars 1935, à 10 ans.",
-      "kind": "number",
+      "evidence": "Chulalongkorn, fils aîné de Rama IV, règne du 1 octobre 1868 au 23 octobre 1910.",
+      "kind": "person",
+      "f": "Chulalongkorn",
+      "frole": "roi Rama V, réformateur",
       "why": {
-        "10 ans": "Il est couronné enfant, à dix ans.",
-        "18 ans": "Dix-huit ans ne correspondent pas à son âge.",
-        "25 ans": "Il n'a pas vingt-cinq ans au couronnement.",
-        "7 ans": "Il est plus âgé que sept ans."
+        "Chulalongkorn": "Chulalongkorn, Rama V, règne 42 ans et abolit l’esclavage en 1895.",
+        "Vajiravudh": "Vajiravudh, Rama VI, règne de 1910 à 1925.",
+        "Prajadhipok": "Prajadhipok, Rama VII, règne de 1925 à 1935.",
+        "Mongkut": "Mongkut, Rama IV, règne de 1851 à 1868."
       }
     },
     {

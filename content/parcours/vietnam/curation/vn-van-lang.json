@@ -19,21 +19,23 @@
       }
     },
     {
-      "question": "En quelle année le Văn Lang disparaît-il ?",
+      "question": "Quel souverain défait le Văn Lang en 258 av. J.-C. ?",
       "options": [
-        "258 av. J.-C.",
-        "2877 av. J.-C.",
-        "207",
-        "43 apr. J.-C."
+        "An Duong Vuong",
+        "Hùng Vương",
+        "Triệu Đà",
+        "Ngô Quyền"
       ],
       "answer": 0,
-      "evidence": "elle disparaît en 258 av. J.-C., année au cours de laquelle elle est défaite par la dynastie An Duong Vuong",
-      "kind": "date",
+      "evidence": "année au cours de laquelle elle est défaite par la dynastie An Duong Vuong.",
+      "kind": "person",
+      "f": "An Duong Vuong",
+      "frole": "roi d'Âu Lạc qui défait le Văn Lang",
       "why": {
-        "207": "207 est la fin du royaume suivant, Âu Lạc.",
-        "258 av. J.-C.": "Le royaume est défait en 258 av. J.-C. par An Duong Vuong.",
-        "2877 av. J.-C.": "2877 av. J.-C. est sa fondation légendaire, pas sa disparition.",
-        "43 apr. J.-C.": "43 apr. J.-C. marque la défaite des sœurs Trưng."
+        "An Duong Vuong": "An Duong Vuong, nom de règne de Thục Phán, met fin au Văn Lang.",
+        "Hùng Vương": "Hùng Vương est le titre des rois fondateurs du Văn Lang.",
+        "Triệu Đà": "Triệu Đà fonde le Nam Việt, après la chute d'Âu Lạc.",
+        "Ngô Quyền": "Ngô Quyền libère le pays des Chinois en 939, bien plus tard."
       }
     },
     {

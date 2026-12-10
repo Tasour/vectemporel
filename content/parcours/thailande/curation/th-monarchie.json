@@ -1,25 +1,79 @@
 {
   "questions": [
     {
-      "question": "Depuis quelle révolution la Thaïlande est-elle une monarchie constitutionnelle ?",
+      "question": "Quel type de monarchie la Thaïlande connaît-elle depuis 1932 ?",
       "options": [
-        "1932",
-        "1782",
-        "1767",
-        "1973"
+        "Une monarchie constitutionnelle",
+        "Une république",
+        "Un protectorat",
+        "Une fédération"
       ],
       "answer": 0,
-      "evidence": "puis, depuis la révolution siamoise de 1932, d'une monarchie constitutionnelle",
-      "kind": "date",
+      "evidence": "Elle s'inscrit d'abord au sein d'une monarchie absolue puis, depuis la révolution siamoise de 1932, d'une monarchie constitutionnelle.",
+      "kind": "event",
       "why": {
-        "1767": "1767 est la chute d'Ayutthaya.",
-        "1782": "1782 est la fondation de la dynastie Chakri, pas le changement de régime.",
-        "1932": "La révolution siamoise de 1932 instaure la monarchie constitutionnelle.",
-        "1973": "1973 est le soulèvement étudiant qui chasse Thanom."
+        "Une monarchie constitutionnelle": "La révolution de 1932 instaure une monarchie constitutionnelle.",
+        "Une république": "La république n'a jamais été proclamée.",
+        "Un protectorat": "La Thaïlande n'a jamais été un protectorat.",
+        "Une fédération": "Le pays est un État unitaire, non fédéral."
       }
     },
     {
-      "question": "Depuis quand le monarque est-il à la tête de la dynastie Chakri ?",
+      "question": "Quel titre porte le chef de l'État thaïlandais ?",
+      "options": [
+        "Roi de Thaïlande",
+        "Empereur",
+        "Sultan",
+        "Prince régent"
+      ],
+      "answer": 0,
+      "evidence": "Le monarque et chef de l'État thaïlandais porte le titre de roi de Thaïlande",
+      "kind": "concept",
+      "why": {
+        "Roi de Thaïlande": "Le souverain porte le titre de roi.",
+        "Empereur": "L'empereur est un titre chinois ou japonais.",
+        "Sultan": "Le sultan est un titre musulman.",
+        "Prince régent": "Le prince régent gouverne seulement en cas d'absence."
+      }
+    },
+    {
+      "question": "Quelle fonction militaire le roi exerce-t-il nominalement ?",
+      "options": [
+        "Commandant suprême des Forces armées",
+        "Ministre de la Défense",
+        "Chef d'état-major",
+        "Colonel de la garde"
+      ],
+      "answer": 0,
+      "evidence": "il est ainsi commandant suprême des Forces armées royales thaïlandaises",
+      "kind": "concept",
+      "why": {
+        "Commandant suprême des Forces armées": "Il est commandant suprême à titre nominatif.",
+        "Ministre de la Défense": "Le ministre de la Défense dirige réellement l'armée.",
+        "Chef d'état-major": "Le chef d'état-major est un militaire en poste.",
+        "Colonel de la garde": "La garde royale est une unité, pas une fonction d'État."
+      }
+    },
+    {
+      "question": "Quelle religion le roi est-il chargé de défendre ?",
+      "options": [
+        "Le bouddhisme",
+        "L'islam",
+        "Le christianisme",
+        "L'hindouisme"
+      ],
+      "answer": 0,
+      "evidence": "défenseur des religions, la principale étant le bouddhisme dont il est le croyant",
+      "kind": "concept",
+      "why": {
+        "Le bouddhisme": "Le bouddhisme est la religion principale du royaume.",
+        "L'islam": "L'islam est minoritaire, dans le sud.",
+        "Le christianisme": "Le christianisme est très minoritaire.",
+        "L'hindouisme": "L'hindouisme a disparu du royaume."
+      }
+    },
+    {
+      "question": "Depuis quand le roi est-il chef de la dynastie Chakri ?",
       "options": [
         "1782",
         "1932",
@@ -31,63 +85,9 @@
       "kind": "date",
       "why": {
         "1351": "1351 est la fondation d'Ayutthaya.",
-        "1767": "1767 marque la destruction d'Ayutthaya.",
-        "1782": "La dynastie Chakri règne depuis 1782.",
-        "1932": "1932 est la fin de la monarchie absolue."
-      }
-    },
-    {
-      "question": "Qui dirige réellement les Forces armées royales thaïlandaises ?",
-      "options": [
-        "Le ministre de la Défense",
-        "Le monarque",
-        "Le Premier ministre",
-        "Le commandant de la police"
-      ],
-      "answer": 0,
-      "evidence": "commandant suprême des Forces armées royales thaïlandaises (seulement nominatif car en réalité dirigé par le ministre de la Défense)",
-      "kind": "person",
-      "why": {
-        "Le ministre de la Défense": "Le ministre de la Défense commande en pratique les armées.",
-        "Le monarque": "Le rôle du monarque comme commandant suprême est seulement nominatif.",
-        "Le Premier ministre": "Le Premier ministre n'apparaît pas comme chef militaire ici.",
-        "Le commandant de la police": "La police ne relève pas du commandement des armées."
-      }
-    },
-    {
-      "question": "Quelle religion le monarque thaïlandais défend-il en premier ?",
-      "options": [
-        "Le bouddhisme",
-        "L'islam",
-        "Le christianisme",
-        "L'hindouisme"
-      ],
-      "answer": 0,
-      "evidence": "défenseur des religions, la principale étant le bouddhisme dont il est le croyant",
-      "kind": "concept",
-      "why": {
-        "Le bouddhisme": "Le bouddhisme est la religion principale et celle du roi.",
-        "L'islam": "L'islam est minoritaire et n'est pas la religion du roi.",
-        "Le christianisme": "Le christianisme n'est pas la religion principale.",
-        "L'hindouisme": "L'hindouisme a marqué les royaumes khmers, pas la monarchie actuelle."
-      }
-    },
-    {
-      "question": "Quel régime la Thaïlande connaît-elle avant 1932 ?",
-      "options": [
-        "Une monarchie absolue",
-        "Une république",
-        "Une dictature militaire",
-        "Un protectorat colonial"
-      ],
-      "answer": 0,
-      "evidence": "Elle s'inscrit d'abord au sein d'une monarchie absolue",
-      "kind": "concept",
-      "why": {
-        "Une monarchie absolue": "Le roi y exerce seul le pouvoir avant 1932.",
-        "Une république": "La Thaïlande n'a jamais été une république.",
-        "Une dictature militaire": "La dictature militaire vient après 1932, notamment en 1976.",
-        "Un protectorat colonial": "Le Siam n'a pas été colonisé."
+        "1767": "1767 est la chute d'Ayutthaya.",
+        "1782": "1782 marque la fondation de la dynastie.",
+        "1932": "1932 est la révolution constitutionnelle."
       }
     }
   ]

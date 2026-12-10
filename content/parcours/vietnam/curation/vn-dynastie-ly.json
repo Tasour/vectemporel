@@ -47,6 +47,8 @@
       "answer": 0,
       "evidence": "Lý Thái Tổ prit le pouvoir soutenu par des officiels",
       "kind": "person",
+      "f": "Lý Thái Tổ",
+      "frole": "fondateur de la dynastie Lý",
       "why": {
         "Lý Thái Tổ": "Lý Thái Tổ, soutenu par des officiels, fonde la dynastie en 1009.",
         "Lê Ngọa Triều": "Lê Ngọa Triều est le dernier empereur de la dynastie Lê antérieure.",
@@ -65,6 +67,8 @@
       "answer": 0,
       "evidence": "fut forcée d'abdiquer en faveur de son mari, Trần Cảnh",
       "kind": "person",
+      "f": "Trần Cảnh",
+      "frole": "mari de Lý Chiêu Hoàng, futur Trần Thái Tông",
       "why": {
         "Trần Cảnh": "Trần Cảnh, son mari, devient empereur sous le nom de Trần Thái Tông.",
         "Lý Huệ Tông": "Lý Huệ Tông est le père de Lý Chiêu Hoàng.",
@@ -101,6 +105,8 @@
       "answer": 0,
       "evidence": "à la mort de Lê Ngọa Triều le dernier Empereur, qualifié de cruel et sadique, de la dynastie Lê antérieure",
       "kind": "person",
+      "f": "Lê Ngọa Triều",
+      "frole": "dernier empereur de la dynastie Lê antérieure",
       "why": {
         "Lê Ngọa Triều": "Lê Ngọa Triều, dernier empereur Lê, meurt en 1009.",
         "Lý Huệ Tông": "Lý Huệ Tông est un empereur Lý, bien après 1009.",

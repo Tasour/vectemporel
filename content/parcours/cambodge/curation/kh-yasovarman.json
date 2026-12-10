@@ -27,8 +27,10 @@
         "1181"
       ],
       "answer": 0,
-      "evidence": "est un roi qui a régné sur l'Empire khmer de 889 à 910",
+      "evidence": "Yasovarman (Paramasivaloka) (889-910) est un roi qui a régné sur l'Empire khmer de 889 à 910 Fils d'Indravarman et de la reine Indradevi.",
       "kind": "date",
+      "f": "Yasovarman",
+      "frole": "roi de l'Empire khmer de 889 à 910",
       "why": {
         "802": "802 est la fondation de l'Empire khmer par Jayavarman II.",
         "889": "Il monte sur le trône en 889, à la mort d'Indravarman Ier.",
@@ -47,6 +49,8 @@
       "answer": 0,
       "evidence": "Fils d'Indravarman et de la reine Indradevi.",
       "kind": "person",
+      "f": "Indravarman",
+      "frole": "père de Yasovarman",
       "why": {
         "Indravarman": "Il hérite du trône de son père Indravarman Ier.",
         "Jayavarman II": "Jayavarman II fonde l'Empire khmer en 802.",

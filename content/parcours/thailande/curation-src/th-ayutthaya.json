@@ -1,0 +1,194 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le royaume d'Ayutthaya est-il fondé ?",
+      "o": [
+        "1351",
+        "1431",
+        "1569",
+        "1584"
+      ],
+      "a": 0,
+      "e": "Il fut fondé en 1351 et disparut en 1767.",
+      "kind": "date",
+      "w": [
+        "Ayutthaya est fondée en 1351 par Ramathibodi Ier.",
+        "1431 est l'année du sac d'Angkor par les Siamois.",
+        "1569 est la prise de la ville par les Birmans.",
+        "1767 est la destruction du royaume."
+      ]
+    },
+    {
+      "q": "Quel roi fait d'Ayutthaya la capitale de son royaume en 1351 ?",
+      "o": [
+        "Ramathibodi Ier",
+        "Naresuan",
+        "Narai",
+        "Taksin"
+      ],
+      "a": 0,
+      "e": "Le roi Ramathibodi Ier (Uthong) fait de la ville d’Ayutthaya (อยุธยา) la capitale de son royaume en 1351, et en 1376 annexe l'ancienne capitale, Sukhothaï (สุโขทัย).",
+      "kind": "person",
+      "f": "Ramathibodi Ier",
+      "frole": "fondateur d'Ayutthaya",
+      "w": [
+        "Ramathibodi Ier, alias U Thong, fonde la capitale en 1351 et annexe Sukhothaï en 1376.",
+        "Naresuan règne de 1590 à 1605, deux siècles plus tard.",
+        "Narai règne de 1656 à 1688 et correspond avec Louis XIV.",
+        "Taksin libère le pays en 1767 et règne depuis Thonburi."
+      ]
+    },
+    {
+      "q": "De quelle ville indienne Ayutthaya tire-t-elle son nom ?",
+      "o": [
+        "Ayodhya",
+        "Lopburi",
+        "Angkor",
+        "Malacca"
+      ],
+      "a": 0,
+      "e": "du nom de la ville d’Ayodhya, en Inde du nord, ville de Rāma, héros de l'épopée du Ramayana.",
+      "kind": "place",
+      "w": [
+        "Ayodhya est la ville de Rāma dans le Ramayana.",
+        "Lopburi est l'ancien royaume môn absorbé par Ayutthaya.",
+        "Angkor est la capitale khmère rivale, au sud-est.",
+        "Malacca est le port malais que les Thaïs ne prirent jamais."
+      ]
+    },
+    {
+      "q": "Sous quel roi le royaume d'Ayutthaya atteint-il son expansion maximale ?",
+      "o": [
+        "Naresuan",
+        "Ramathibodi Ier",
+        "Narai",
+        "Taksin"
+      ],
+      "a": 0,
+      "e": "Ayutthaya reprit son indépendance dès 1584 et Naresuan lui redonna toute sa puissance : sous son règne (1590-1605), le royaume atteignit son expansion maximale.",
+      "kind": "person",
+      "f": "Naresuan",
+      "frole": "roi de l'expansion maximale",
+      "w": [
+        "Naresuan règne de 1590 à 1605, apogée territorial du royaume.",
+        "Ramathibodi Ier fonde le royaume en 1351.",
+        "Narai règne de 1656 à 1688, à l'époque des contacts français.",
+        "Taksin règne après la chute de 1767, depuis Thonburi."
+      ]
+    },
+    {
+      "q": "Quel port de la péninsule Malaise Ayutthaya échoue-t-il à soumettre ?",
+      "o": [
+        "Malacca",
+        "Ayodhya",
+        "Lopburi",
+        "Phnom Penh"
+      ],
+      "a": 0,
+      "e": "Les Thaïs échouèrent à soumettre Malacca, qui s'était mise sous la protection de la Chine.",
+      "kind": "place",
+      "w": [
+        "Malacca, protégée par la Chine, résiste aux Siamois.",
+        "Ayodhya est la ville indienne qui donne son nom à la capitale.",
+        "Lopburi est un royaume môn absorbé par Ayutthaya.",
+        "Phnom Penh est la capitale khmère, hors de la péninsule."
+      ]
+    },
+    {
+      "q": "Quel roi de Siam entretient une correspondance avec Louis XIV ?",
+      "o": [
+        "Narai",
+        "Naresuan",
+        "Ramathibodi Ier",
+        "Taksin"
+      ],
+      "a": 0,
+      "e": "La cour du roi Narai (1656-1688) entretient des liens avec celle du roi de France Louis XIV, dont les ambassadeurs comparent la ville à Paris, par sa taille et sa richesse.",
+      "kind": "person",
+      "f": "Narai",
+      "frole": "roi ouvert aux Français",
+      "w": [
+        "Narai échange des ambassades avec Louis XIV et intrigue Versailles.",
+        "Naresuan combat les Birmans et étend le royaume jusqu'en 1605.",
+        "Ramathibodi Ier fonde Ayutthaya au XIVe siècle.",
+        "Taksin chasse les Birmans après 1767."
+      ]
+    },
+    {
+      "q": "Qui Louis XIV charge-t-il de diriger l'ambassade au Siam en 1685 ?",
+      "o": [
+        "Alexandre de Chaumont",
+        "Bénigne Vachet",
+        "Guy Tachard",
+        "Constantin Phaulkon"
+      ],
+      "a": 0,
+      "e": "le roi Louis XIV décida en 1685 d’envoyer une ambassade au Siam, dirigée par le chevalier Alexandre de Chaumont.",
+      "kind": "person",
+      "f": "Alexandre de Chaumont",
+      "frole": "chef de l'ambassade française de 1685",
+      "w": [
+        "Le chevalier de Chaumont conduit l'ambassade envoyée par Louis XIV.",
+        "Bénigne Vachet est le prêtre dont la visite décide le roi.",
+        "Guy Tachard est le supérieur des jésuites mathématiciens du voyage.",
+        "Constantin Phaulkon est le ministre grec qui conseille Narai."
+      ]
+    },
+    {
+      "q": "Quel général d'Ayutthaya libère le pays après 1767 ?",
+      "o": [
+        "Taksin",
+        "Naresuan",
+        "Narai",
+        "Ramathibodi Ier"
+      ],
+      "a": 0,
+      "e": "Un des généraux d'Ayutthaya, Taksin, libéra rapidement le pays (1767-1782).",
+      "kind": "person",
+      "f": "Taksin",
+      "frole": "général libérateur de 1767",
+      "w": [
+        "Taksin libère le Siam et règne depuis Thonburi jusqu'en 1782.",
+        "Naresuan avait repoussé les Birmans dès 1584.",
+        "Narai règne au XVIIe siècle, avant la chute.",
+        "Ramathibodi Ier fonde le royaume trois siècles plus tôt."
+      ]
+    },
+    {
+      "q": "Quel monopole commercial la France obtient-elle au Siam en 1680 ?",
+      "o": [
+        "Épices",
+        "Soie",
+        "Riz",
+        "Étain"
+      ],
+      "a": 0,
+      "e": "En 1680, la France obtint le monopole du commerce des épices au Siam.",
+      "kind": "concept",
+      "w": [
+        "La France obtient le monopole des épices en 1680.",
+        "La soie n'est pas l'objet de ce monopole.",
+        "Le riz relève du commerce asiatique courant, pas du monopole.",
+        "L'étain n'est pas mentionné dans cet accord."
+      ]
+    },
+    {
+      "q": "Sous quelle influence la monarchie d'Ayutthaya s'est-elle retirée derrière un mur de tabous ?",
+      "o": [
+        "Khmère",
+        "Chinoise",
+        "Indienne",
+        "Malaise"
+      ],
+      "a": 0,
+      "e": "Mais les aspects paternels de la royauté ont disparu à Ayutthaya, où, sous l'influence khmère, la monarchie s'est retirée derrière un mur de tabous et de rituels.",
+      "kind": "concept",
+      "w": [
+        "L'influence khmère impose un roi sacré et invisible.",
+        "L'influence chinoise est commerciale, pas rituelle.",
+        "L'influence indienne passe par le bouddhisme et le Ramayana.",
+        "L'influence malaise touche le commerce de la péninsule."
+      ]
+    }
+  ]
+}

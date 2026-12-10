@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "après la déposition du prince Norodom Sihanouk, le 18 mars 1970",
       "kind": "date",
+      "f": "Norodom Sihanouk",
+      "frole": "chef de l'État déposé en mars 1970",
       "why": {
         "1960": "1960 est l'année de la mort du roi Norodom Suramarit.",
         "1970": "Sihanouk est déposé le 18 mars 1970.",
@@ -29,6 +31,8 @@
       "answer": 0,
       "evidence": "la République khmère était administrée par un gouvernement pro-américain dirigé par le général Lon Nol",
       "kind": "person",
+      "f": "Lon Nol",
+      "frole": "général qui dirige la République khmère",
       "why": {
         "Lon Nol": "Le général Lon Nol dirige le gouvernement.",
         "Cheng Heng": "Cheng Heng est chef de l'État de 1970 à 1972.",
@@ -119,6 +123,8 @@
       "answer": 0,
       "evidence": "son ennemi de longue date, Son Ngoc Thanh, nationaliste d'extrême droite exilé",
       "kind": "person",
+      "f": "Son Ngoc Thanh",
+      "frole": "nationaliste d'extrême droite exilé",
       "why": {
         "Son Ngoc Thanh": "Son Ngoc Thanh, nationaliste exilé, est son ennemi historique.",
         "Sisowath Sirik Matak": "Sirik Matak est présenté comme un prétendant mécontent.",

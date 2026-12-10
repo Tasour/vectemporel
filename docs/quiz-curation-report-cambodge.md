@@ -1,7 +1,7 @@
 # Rapport de curation des quizz
 
-- blocs traités : 5
-- publiés : 5
+- blocs traités : 30
+- publiés : 30
 - échecs : 0
 - absents : 0
 

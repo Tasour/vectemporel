@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année la dynastie Lý débute-t-elle ?",
-      "o": ["1009", "1225", "1400", "1428"],
+      "o": [
+        "1009",
+        "1225",
+        "1400",
+        "1428"
+      ],
       "a": 0,
       "e": "fut une dynastie Vietnamienne qui débuta en 1009 à la mort de Lê Ngọa Triều",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "En quelle année la dynastie Lý s'achève-t-elle ?",
-      "o": ["1225", "1009", "1400", "1428"],
+      "o": [
+        "1225",
+        "1009",
+        "1400",
+        "1428"
+      ],
       "a": 0,
       "e": "La dynastie Lý s'acheva en 1225 lorsque l'Impératrice Lý Chiêu Hoàng",
       "kind": "date",
@@ -28,7 +38,12 @@
     },
     {
       "q": "Qui prend le pouvoir à l'origine de la dynastie Lý ?",
-      "o": ["Lý Thái Tổ", "Lê Ngọa Triều", "Lý Chiêu Hoàng", "Trần Cảnh"],
+      "o": [
+        "Lý Thái Tổ",
+        "Lê Ngọa Triều",
+        "Lý Chiêu Hoàng",
+        "Trần Cảnh"
+      ],
       "a": 0,
       "e": "Lý Thái Tổ prit le pouvoir soutenu par des officiels",
       "kind": "person",
@@ -37,11 +52,18 @@
         "Lê Ngọa Triều est le dernier empereur de la dynastie Lê antérieure.",
         "Lý Chiêu Hoàng est la dernière souveraine Lý, en 1224-1225.",
         "Trần Cảnh épouse Lý Chiêu Hoàng et fonde la dynastie Trần."
-      ]
+      ],
+      "f": "Lý Thái Tổ",
+      "frole": "fondateur de la dynastie Lý"
     },
     {
       "q": "En faveur de qui Lý Chiêu Hoàng est-elle forcée d'abdiquer ?",
-      "o": ["Trần Cảnh", "Lý Huệ Tông", "Lê Ngọa Triều", "Lý Thánh Tông"],
+      "o": [
+        "Trần Cảnh",
+        "Lý Huệ Tông",
+        "Lê Ngọa Triều",
+        "Lý Thánh Tông"
+      ],
       "a": 0,
       "e": "fut forcée d'abdiquer en faveur de son mari, Trần Cảnh",
       "kind": "person",
@@ -50,11 +72,18 @@
         "Lý Huệ Tông est le père de Lý Chiêu Hoàng.",
         "Lê Ngọa Triều règne avant la dynastie Lý.",
         "Lý Thánh Tông est un empereur Lý du XIe siècle."
-      ]
+      ],
+      "f": "Trần Cảnh",
+      "frole": "mari de Lý Chiêu Hoàng, futur Trần Thái Tông"
     },
     {
       "q": "Vers quelle cité Lý Thái Tổ transfère-t-il la capitale ?",
-      "o": ["Thang Long", "Hoa Lư", "Cổ Loa", "Hué"],
+      "o": [
+        "Thang Long",
+        "Hoa Lư",
+        "Cổ Loa",
+        "Hué"
+      ],
       "a": 0,
       "e": "ordonna le transfert de la capitale à Thang Long, à l'emplacement de l'actuelle Hanoï.",
       "kind": "place",
@@ -67,7 +96,12 @@
     },
     {
       "q": "Quel souverain précède immédiatement les Lý ?",
-      "o": ["Lê Ngọa Triều", "Lý Huệ Tông", "Lê Lợi", "Trần Thái Tông"],
+      "o": [
+        "Lê Ngọa Triều",
+        "Lý Huệ Tông",
+        "Lê Lợi",
+        "Trần Thái Tông"
+      ],
       "a": 0,
       "e": "à la mort de Lê Ngọa Triều le dernier Empereur, qualifié de cruel et sadique, de la dynastie Lê antérieure",
       "kind": "person",
@@ -76,11 +110,18 @@
         "Lý Huệ Tông est un empereur Lý, bien après 1009.",
         "Lê Lợi fonde la dynastie Lê au XVe siècle.",
         "Trần Thái Tông succède aux Lý, en 1225."
-      ]
+      ],
+      "f": "Lê Ngọa Triều",
+      "frole": "dernier empereur de la dynastie Lê antérieure"
     },
     {
       "q": "Quelle religion connaît un apogée sous les Lý ?",
-      "o": ["Le bouddhisme", "Le confucianisme", "Le taoïsme", "L'hindouisme"],
+      "o": [
+        "Le bouddhisme",
+        "Le confucianisme",
+        "Le taoïsme",
+        "L'hindouisme"
+      ],
       "a": 0,
       "e": "Le bouddhisme connut un apogée sous les Lý dont l'avènement avait été favorisé par le clergé bouddhique.",
       "kind": "concept",
@@ -93,7 +134,12 @@
     },
     {
       "q": "Combien d'empereurs la dynastie Lý compte-t-elle ?",
-      "o": ["9 Empereurs", "13 Empereurs", "11 Empereurs", "7 Empereurs"],
+      "o": [
+        "9 Empereurs",
+        "13 Empereurs",
+        "11 Empereurs",
+        "7 Empereurs"
+      ],
       "a": 0,
       "e": "La dynastie comporte 9 Empereurs et une Impératrice qui totalisent 218 ans de règne",
       "kind": "number",
@@ -106,7 +152,12 @@
     },
     {
       "q": "Quel nom le pays porte-t-il pendant le règne des Lý ?",
-      "o": ["Annam", "Đại Việt", "Đại Cồ Việt", "Champā"],
+      "o": [
+        "Annam",
+        "Đại Việt",
+        "Đại Cồ Việt",
+        "Champā"
+      ],
       "a": 0,
       "e": "La dynastie Lý gouverna le Vietnam pendant 216 ans, années durant lesquelles le Vietnam porta le nom de Annam.",
       "kind": "concept",
@@ -119,7 +170,12 @@
     },
     {
       "q": "À partir de quand l'appropriation privée des terres devient-elle courante sous les Lý ?",
-      "o": ["Dès le XIe siècle", "Dès le Xe siècle", "Dès le XIIIe siècle", "Dès le XVe siècle"],
+      "o": [
+        "Dès le XIe siècle",
+        "Dès le Xe siècle",
+        "Dès le XIIIe siècle",
+        "Dès le XVe siècle"
+      ],
       "a": 0,
       "e": "L'appropriation privée des terres commençait à devenir courante sous les Lý, et ne cessait de gagner; dès le XIe siècle.",
       "kind": "concept",

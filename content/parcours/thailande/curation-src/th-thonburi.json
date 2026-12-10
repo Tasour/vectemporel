@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année le royaume de Thonburi est-il fondé ?",
-      "o": ["1767", "1782", "1351", "1932"],
+      "o": [
+        "1767",
+        "1782",
+        "1351",
+        "1932"
+      ],
       "a": 0,
       "e": "Le royaume de Thonburi est un ancien royaume thaï, fondé en 1767",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Sous le règne de quel roi Thonburi fut-elle la capitale ?",
-      "o": ["Taksin", "Rama Ier", "Naresuan", "Ramathibodi Ier"],
+      "o": [
+        "Taksin",
+        "Rama Ier",
+        "Naresuan",
+        "Ramathibodi Ier"
+      ],
       "a": 0,
       "e": "Thonburi devint brièvement capitale de la Thaïlande pendant 15 ans sous le règne de Taksin (1767-1782)",
       "kind": "person",
@@ -24,7 +34,9 @@
         "Rama Ier fonde la dynastie Chakri et Bangkok en 1782.",
         "Naresuan règne à Ayutthaya à la fin du XVIe siècle.",
         "Ramathibodi Ier fonde Ayutthaya en 1351."
-      ]
+      ],
+      "f": "Taksin",
+      "frole": "roi de Thonburi (1767-1782)"
     },
     {
       "q": "Quel événement précède la fondation du royaume de Thonburi ?",
@@ -46,7 +58,12 @@
     },
     {
       "q": "Combien de temps Thonburi reste-t-elle la capitale du royaume ?",
-      "o": ["15 ans", "7 ans", "21 ans", "40 ans"],
+      "o": [
+        "15 ans",
+        "7 ans",
+        "21 ans",
+        "40 ans"
+      ],
       "a": 0,
       "e": "Thonburi devint brièvement capitale de la Thaïlande pendant 15 ans",
       "kind": "number",

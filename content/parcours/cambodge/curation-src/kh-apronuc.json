@@ -1,133 +1,189 @@
 {
   "questions": [
     {
-      "q": "En quelle année la mission de l'APRONUC commence-t-elle ?",
-      "o": ["1992", "1991", "1990", "1994"],
+      "q": "Quand les accords de paix de Paris mettent-ils fin à la guerre civile ?",
+      "o": [
+        "1991",
+        "1992",
+        "1993",
+        "1994"
+      ],
       "a": 0,
-      "e": "qui s’est déroulée au Cambodge du 28 février 1992 au 24 septembre 1993",
+      "e": "La guerre civile qui s’en était suivie ne trouva un répit qu’avec la signature des accords de paix de Paris du 23 octobre 1991.",
       "kind": "date",
       "w": [
-        "La mission commence le 28 février 1992.",
+        "Les accords de Paris sont signés le 23 octobre 1991.",
+        "Le 28 février 1992 est la date de création de l'APRONUC.",
+        "Le 23 mai 1993 se tiennent les élections constituantes.",
+        "Le 24 septembre 1993, la constitution est promulguée."
+      ]
+    },
+    {
+      "q": "Quand la nouvelle constitution cambodgienne est-elle promulguée ?",
+      "o": [
+        "1993",
+        "1991",
+        "1992",
+        "1994"
+      ],
+      "a": 0,
+      "e": "Les partis représentés à l’Assemblée se réunirent pour participer à un projet de constitution qui fut approuvé par les députés et promulgué le 24 septembre 1993.",
+      "kind": "date",
+      "w": [
+        "La constitution est promulguée le 24 septembre 1993, ce qui clôt la transition.",
         "1991 est l'année des accords de Paris.",
-        "1990 est antérieure au mandat de l'ONU.",
-        "1994 est postérieure au retrait de la mission."
+        "1992 est l'année du déploiement de l'APRONUC.",
+        "Mai 1993 est le mois des élections."
       ]
     },
     {
-      "q": "Qui est le représentant spécial du secrétaire général de l'ONU au Cambodge ?",
-      "o": ["Yasushi Akashi", "John Sanderson", "Norodom Sihanouk", "Hun Sen"],
+      "q": "Avec quel dirigeant cambodgien l'APRONUC établit-elle des lignes téléphoniques directes dès avril 1992 ?",
+      "o": [
+        "Norodom Sihanouk",
+        "Norodom Ranariddh",
+        "Hun Sen",
+        "Son Sann"
+      ],
       "a": 0,
-      "e": "avec l’arrivée dans la capitale du japonais Yasushi Akashi, représentant spécial du secrétaire général des Nations unies",
+      "e": "Afin de garantir de bonnes relations avec le et son président, Norodom Sihanouk, des lignes de téléphones directes furent mises en place dès le 1 avril 1992 entre le commandant des forces armées, le représentant spécial et les délégués des quatre partis cambodgiens.",
       "kind": "person",
+      "f": "Norodom Sihanouk",
+      "frole": "président du Conseil national suprême",
       "w": [
-        "Le Japonais Akashi dirige la mission civile de l'ONU.",
-        "Sanderson commande les forces armées.",
-        "Sihanouk préside le Conseil national suprême.",
-        "Hun Sen est Premier ministre du régime sortant."
-      ]
-    },
-    {
-      "q": "Qui commande les forces armées de la mission ?",
-      "o": ["John Sanderson", "Yasushi Akashi", "Norodom Ranariddh", "Son Sann"],
-      "a": 0,
-      "e": "du Lieutenant-Général australien John Sanderson, commandant en chef des forces armées",
-      "kind": "person",
-      "w": [
-        "Le général australien Sanderson commande les troupes.",
-        "Akashi est le chef civil de la mission.",
-        "Ranariddh dirige le FUNCINPEC, non l'état-major onusien.",
+        "Sihanouk préside le Conseil national suprême pendant la transition.",
+        "Ranariddh dirige le FUNCINPEC, vainqueur des élections de 1993.",
+        "Hun Sen est le premier ministre sortant du régime de Phnom Penh.",
         "Son Sann dirige le Parti libéral démocratique bouddhiste."
       ]
     },
     {
-      "q": "En quelle année les accords de paix de Paris sont-ils signés ?",
-      "o": ["1991", "1989", "1993", "1979"],
+      "q": "Quel représentant spécial de l'ONU quitte le Cambodge le 13 septembre 1993 ?",
+      "o": [
+        "Yasushi Akashi",
+        "John Sanderson",
+        "Michel Loridon",
+        "Boutros Boutros-Ghali"
+      ],
       "a": 0,
-      "e": "ne trouva un répit qu'avec la signature des accords de paix de Paris du 23 octobre 1991",
-      "kind": "date",
+      "e": "Même Yasushi Akashi, lors de son départ, le 13 septembre 1993, n’était pas aussi enthousiaste, lorsqu’il déclare.",
+      "kind": "person",
+      "f": "Yasushi Akashi",
+      "frole": "représentant spécial du secrétaire général de l'ONU",
       "w": [
-        "Les accords de Paris sont signés le 23 octobre 1991.",
-        "1989 marque le retrait vietnamien.",
-        "1993 est l'année des élections.",
-        "1979 est l'année de la chute des Khmers rouges."
+        "Akashi dirige la mission pour le secrétaire général jusqu'en septembre 1993.",
+        "Sanderson commande en chef les forces armées de l'APRONUC.",
+        "Loridon commande la mission préparatoire MIPRENUC.",
+        "Boutros-Ghali est le secrétaire général de l'ONU de l'époque."
       ]
     },
     {
-      "q": "Quelle part des électeurs potentiels participe au scrutin de mai 1993 ?",
-      "o": ["environ 90 %", "environ 50 %", "environ 70 %", "environ 99 %"],
+      "q": "Quel général français commandait la mission préparatoire MIPRENUC ?",
+      "o": [
+        "Michel Loridon",
+        "John Sanderson",
+        "Yasushi Akashi",
+        "Boutros Boutros-Ghali"
+      ],
       "a": 0,
-      "e": "plus de 4 millions de Cambodgiens (environ 90 % des personnes susceptibles de voter)",
-      "kind": "number",
+      "e": "Cela avait été patent dès le début de la mission et fut mis en exergue par le général français Michel Loridon, commandant de la MIPRENUC qui regrettait lorsqu’il a quitté ses fonctions à la fin juillet 1992, le manque de fermeté face à la mauvaise volonté criante du à appliquer les accords qu’ils avaient signés.",
+      "kind": "person",
+      "f": "Michel Loridon",
+      "frole": "commandant de la MIPRENUC",
       "w": [
-        "Près de neuf électeurs sur dix votent malgré les menaces.",
-        "La moitié sous-estime la participation réelle.",
-        "Soixante-dix pour cent sont en dessous du chiffre.",
-        "Quatre-vingt-dix-neuf pour cent dépassent la mesure."
+        "Loridon critique le manque de fermeté envers les Khmers rouges.",
+        "Sanderson commande les forces armées de l'APRONUC elle-même.",
+        "Akashi est le représentant spécial du secrétaire général.",
+        "Boutros-Ghali dirige l'ONU depuis New York."
       ]
     },
     {
-      "q": "Quel parti arrive en tête aux élections de 1993 ?",
-      "o": ["le FUNCINPEC", "le Parti du peuple cambodgien", "le Parti libéral démocratique bouddhiste", "le Parti communiste du Kampuchéa"],
+      "q": "Quelle faction refuse de désarmer ses troupes et contrarie la mission ?",
+      "o": [
+        "la faction khmère rouge",
+        "le FUNCINPEC",
+        "le Parti du peuple cambodgien",
+        "le Parti libéral démocratique bouddhiste"
+      ],
       "a": 0,
-      "e": "Le FUNCINPEC du Prince Norodom Ranariddh",
+      "e": "La mission fut fortement contrariée par la mauvaise volonté de la faction khmère rouge à désarmer ses troupes et du gouvernement de Phnom Penh à soustraire de sa tutelle les administrations centrale, provinciales et locales.",
       "kind": "concept",
       "w": [
-        "Le FUNCINPEC de Ranariddh arrive en tête.",
-        "Le Parti du peuple cambodgien de Hun Sen vient ensuite.",
-        "Le Parti libéral démocratique bouddhiste est troisième.",
-        "Le Parti communiste du Kampuchéa n'existe plus."
+        "Les Khmers rouges suspendent leur participation et gardent leurs armes.",
+        "Le FUNCINPEC participe au scrutin et arrive en tête.",
+        "Le Parti du peuple cambodgien est la formation du gouvernement sortant.",
+        "Le Parti libéral démocratique bouddhiste est conduit par Son Sann."
       ]
     },
     {
-      "q": "Quelle faction refuse de désarmer ses troupes ?",
-      "o": ["la faction khmère rouge", "le FUNCINPEC", "le Parti du peuple cambodgien", "le Parti libéral démocratique bouddhiste"],
+      "q": "Combien de Cambodgiens participent au scrutin de mai 1993 malgré les menaces ?",
+      "o": [
+        "plus de 4 millions",
+        "plus de 2 millions",
+        "plus de 6 millions",
+        "plus de 8 millions"
+      ],
       "a": 0,
-      "e": "La mission fut fortement contrariée par la mauvaise volonté de la faction khmère rouge à désarmer ses troupes",
+      "e": "Malgré cela, plus de 4 millions de Cambodgiens (environ 90 % des personnes susceptibles de voter) ont choisi parmi les vingt partis en lice aux élections en mai 1993 et ce en dépit des menaces khmères rouges.",
+      "kind": "number",
+      "w": [
+        "Plus de 4 millions de votants, soit environ 90 % des inscrits.",
+        "Deux millions correspond à la moitié des votants réels.",
+        "Six millions dépasse le corps électoral de l'époque.",
+        "Huit millions dépasse la population du pays."
+      ]
+    },
+    {
+      "q": "Quel est le coût final de la mission de l'APRONUC ?",
+      "o": [
+        "1.6 milliard de dollars",
+        "4.6 milliards de dollars",
+        "2.8 milliards de dollars",
+        "1.7 milliard de dollars"
+      ],
+      "a": 0,
+      "e": "On pourra ensuite évoquer le budget, préalablement fixé à 600 millions de dollars, qui atteindra finalement 1.6 milliard de dollars et qui à l’époque constituait l’opération la plus importante jamais organisée par l’ONU.",
+      "kind": "number",
+      "w": [
+        "Le budget initial de 600 millions double presque et atteint 1,6 milliard.",
+        "4,6 milliards est le coût des opérations en ex-Yougoslavie.",
+        "2,8 milliards correspond aux missions en Sierra Leone.",
+        "1,7 milliard est le coût de l'opération en Somalie."
+      ]
+    },
+    {
+      "q": "Combien de nouveaux élus siègent à l'assemblée constituante issue du scrutin ?",
+      "o": [
+        "120 nouveaux élus",
+        "90 nouveaux élus",
+        "150 nouveaux élus",
+        "200 nouveaux élus"
+      ],
+      "a": 0,
+      "e": "Il exprimait aussi son soutien total aux 120 nouveaux élus de l’assemblée constituante qui devait rédiger une constitution et se transformer en assemblée législative chargée de nommer un nouveau gouvernement.",
+      "kind": "number",
+      "w": [
+        "L'assemblée constituante compte 120 nouveaux élus.",
+        "90 élus sous-estime le nombre de sièges.",
+        "150 élus surestime le nombre de sièges.",
+        "200 élus double presque l'assemblée réelle."
+      ]
+    },
+    {
+      "q": "Quelle organisation aide l'APRONUC à rapatrier les réfugiés ?",
+      "o": [
+        "Haut Commissariat des Nations unies pour les réfugiés",
+        "Organisation mondiale de la santé",
+        "Fonds monétaire international",
+        "Banque mondiale"
+      ],
+      "a": 0,
+      "e": "Avec l’aide du Haut Commissariat des Nations unies pour les réfugiés (HCR), l’ devait organiser le rapatriement et la réinstallation des réfugiés et personnes déplacées par le conflit, tout en respectant les droits humains et leurs libertés fondamentales.",
       "kind": "concept",
       "w": [
-        "Les Khmers rouges refusent de déposer les armes.",
-        "Le FUNCINPEC participe au processus.",
-        "Le Parti du peuple cambodgien reste au gouvernement.",
-        "Le Parti libéral démocratique bouddhiste participe au scrutin."
-      ]
-    },
-    {
-      "q": "Combien de partis sont en lice aux élections de mai 1993 ?",
-      "o": ["vingt", "quatre", "cinquante", "cent"],
-      "a": 0,
-      "e": "ont choisi parmi les vingt partis en lice aux élections en mai 1993",
-      "kind": "number",
-      "w": [
-        "Vingt partis se présentent au scrutin.",
-        "Quatre est le nombre de factions signataires des accords.",
-        "Cinquante partis n'existent pas au Cambodge.",
-        "Cent partis dépassent toute réalité électorale."
-      ]
-    },
-    {
-      "q": "Combien de militaires l'ONU a-t-elle déployés fin juillet 1992 ?",
-      "o": ["14 300", "1 200", "40 000", "80 000"],
-      "a": 0,
-      "e": "alors que 14300 militaires avaient été déployés",
-      "kind": "number",
-      "w": [
-        "Quatorze mille trois cents militaires sont sur le terrain.",
-        "Mille deux cents correspondraient à un simple bataillon.",
-        "Quarante mille dépassent les effectifs déployés.",
-        "Quatre-vingt mille sont hors de proportion."
-      ]
-    },
-    {
-      "q": "Quand la mission de l'APRONUC prend-elle officiellement fin ?",
-      "o": ["le 24 septembre 1993", "le 23 mai 1993", "le 15 novembre 1993", "le 28 février 1992"],
-      "a": 0,
-      "e": "sa fonction prit officiellement fin le 24 septembre 1993",
-      "kind": "event",
-      "w": [
-        "La mission s'achève avec la promulgation de la constitution.",
-        "Le 23 mai 1993 est la date des élections.",
-        "Le 15 novembre 1993 est la date butoir du retrait militaire.",
-        "Le 28 février 1992 est le début de la mission."
+        "Le HCR organise le retour des réfugiés des camps de la frontière thaïlandaise.",
+        "L'OMS enquête sur la prostitution et le sida après l'arrivée des troupes.",
+        "Le FMI n'a pas de mandat de rapatriement.",
+        "La Banque mondiale finance la reconstruction, pas les retours."
       ]
     }
   ]

@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "délègue à Phnom Penh le capitaine Ernest Doudart de Lagrée",
       "kind": "person",
+      "f": "Ernest Doudart de Lagrée",
+      "frole": "capitaine français envoyé à Phnom Penh",
       "why": {
         "Ernest Doudart de Lagrée": "Doudart de Lagrée est envoyé à Phnom Penh comme représentant.",
         "Pierre-Paul de La Grandière": "La Grandière est le gouverneur de la Cochinchine qui apporte le traité.",
@@ -83,6 +85,8 @@
       "answer": 0,
       "evidence": "le 7 janvier 1885, une révolte éclate : des partisans du prince Si Votha, demi-frère du roi et lui-même prétendant à la couronne, attaquent les Français dans le district de Sambor.",
       "kind": "person",
+      "f": "Si Votha",
+      "frole": "prince révolté en 1885",
       "why": {
         "Si Votha": "Si Votha, demi-frère du roi, est le prétendant révolté.",
         "Sisowath": "Sisowath est l'autre demi-frère, qui succède en 1904.",
@@ -137,6 +141,8 @@
       "answer": 0,
       "evidence": "En 1953, pendant la guerre d'Indochine, le roi Norodom Sihanouk proclame l'indépendance du pays",
       "kind": "date",
+      "f": "Norodom Sihanouk",
+      "frole": "roi qui proclame l'indépendance en 1953",
       "why": {
         "1946": "1946 est l'année du modus vivendi.",
         "1949": "1949 est l'année du statut d'État associé.",

@@ -73,21 +73,23 @@
       }
     },
     {
-      "question": "Combien de pays d'Asie du Sud-Est l'Indochine regroupe-t-elle ?",
+      "question": "Qui abdique le 25 août 1945 en remettant les insignes du pouvoir au Comité de libération nationale ?",
       "options": [
-        "Trois pays",
-        "Quatre pays",
-        "Deux pays",
-        "Cinq pays"
+        "Bảo Đại",
+        "Hô Chi Minh",
+        "Norodom Sihanouk",
+        "Jean Decoux"
       ],
       "answer": 0,
-      "evidence": "trois pays d'Asie du Sud-Est aujourd'hui indépendants, le Vietnam, le Laos et le Cambodge",
-      "kind": "number",
+      "evidence": "Bảo Đại en appelle vainement aux Alliés pour essayer de maintenir l'indépendance de son pays, puis abdique le 25 août en remettant les insignes du pouvoir à une délégation du Comité de libération nationale.",
+      "kind": "person",
+      "f": "Bảo Đại",
+      "frole": "empereur qui abdique en août 1945",
       "why": {
-        "Trois pays": "Trois pays : le Vietnam, le Laos et le Cambodge.",
-        "Quatre pays": "Quatre pays compterait à tort le territoire chinois.",
-        "Deux pays": "Deux pays omet un des trois États.",
-        "Cinq pays": "Cinq pays dépasse la composition réelle."
+        "Bảo Đại": "Bảo Đại abdique le 25 août 1945 et remet les insignes du pouvoir.",
+        "Hô Chi Minh": "Hô Chi Minh proclame l'indépendance le 2 septembre suivant.",
+        "Norodom Sihanouk": "Norodom Sihanouk menace d'abdiquer en 1942 contre la réforme de l'écriture.",
+        "Jean Decoux": "Jean Decoux est l'amiral qui gouverne l'Indochine jusqu'en 1945."
       }
     },
     {
@@ -127,39 +129,43 @@
       }
     },
     {
-      "question": "En quelle année les Japonais détruisent-ils l'administration coloniale ?",
+      "question": "Quel amiral Pétain nomme-t-il à la tête de l'Indochine en révoquant Catroux ?",
       "options": [
-        "1945",
-        "1940",
-        "1941",
-        "1946"
+        "Jean Decoux",
+        "Paul Doumer",
+        "Thierry d'Argenlieu",
+        "Albert Sarraut"
       ],
       "answer": 0,
-      "evidence": "En mars 1945, craignant un débarquement des Alliés, les Japonais détruisirent l'administration coloniale.",
-      "kind": "date",
+      "evidence": "Le gouvernement Pétain, alors réfugié à Bordeaux, réagit en révoquant Catroux et en le remplaçant par l'amiral Jean Decoux.",
+      "kind": "person",
+      "f": "Jean Decoux",
+      "frole": "amiral gouverneur général de 1940 à 1945",
       "why": {
-        "1940": "1940 est l'entrée des troupes japonaises en Indochine.",
-        "1941": "1941 marque l'occupation de la Cochinchine par le Japon.",
-        "1945": "Mars 1945 : coup de force contre l'administration française.",
-        "1946": "1946 est le début de la guerre d'Indochine."
+        "Jean Decoux": "Jean Decoux gouverne l'Indochine de 1940 à 1945 sous Vichy.",
+        "Paul Doumer": "Paul Doumer est gouverneur général de 1897 à 1902.",
+        "Thierry d'Argenlieu": "Thierry d'Argenlieu est haut-commissaire en 1945-1947.",
+        "Albert Sarraut": "Albert Sarraut est ministre des Colonies et gouverneur général."
       }
     },
     {
-      "question": "En quelle année le Cambodge proclame-t-il son indépendance ?",
+      "question": "Quel gouverneur général nommé en 1897 donne à l'Indochine son édifice administratif ?",
       "options": [
-        "1953",
-        "1954",
-        "1949",
-        "1945"
+        "Paul Doumer",
+        "Albert Sarraut",
+        "Alexandre Varenne",
+        "Jean Decoux"
       ],
       "answer": 0,
-      "evidence": "Le Cambodge proclama son indépendance dès novembre 1953, suivi par le Laos la même année.",
-      "kind": "date",
+      "evidence": "Paul Doumer, nommé gouverneur général en 1897, apporte en effet une cohérence à son édifice administratif, ainsi que l'impulsion politique qui lui manquait jusque-là.",
+      "kind": "person",
+      "f": "Paul Doumer",
+      "frole": "gouverneur général qui structure l'Indochine à partir de 1897",
       "why": {
-        "1945": "1945 est la proclamation d'indépendance du Viêt Minh.",
-        "1949": "1949 est la création des États associés.",
-        "1953": "Novembre 1953 : indépendance du Cambodge.",
-        "1954": "1954 est la reconnaissance de l'indépendance du Vietnam."
+        "Paul Doumer": "Paul Doumer crée en 1898 le budget général de l'Indochine.",
+        "Albert Sarraut": "Albert Sarraut modernise ensuite l'administration coloniale.",
+        "Alexandre Varenne": "Alexandre Varenne est gouverneur général dans les années 1920.",
+        "Jean Decoux": "Jean Decoux gouverne sous l'Occupation, de 1940 à 1945."
       }
     },
     {

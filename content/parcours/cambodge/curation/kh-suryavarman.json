@@ -19,21 +19,23 @@
       }
     },
     {
-      "question": "Quel temple d'État Suryavarman II fait-il construire ?",
+      "question": "Quel roi ordonne la construction d'Angkor Vat ?",
       "options": [
-        "Angkor Vat",
-        "le Bayon",
-        "Banteay Srei",
-        "Preah Vihear"
+        "Suryavarman II",
+        "Jayavarman VII",
+        "Yasovarman Ier",
+        "Jayavarman II"
       ],
       "answer": 0,
-      "evidence": "constructeur d'Angkor Vat, son temple d'État",
-      "kind": "place",
+      "evidence": "construit sur l'ordre de Suryavarman II.",
+      "kind": "person",
+      "f": "Suryavarman II",
+      "frole": "roi bâtisseur d'Angkor Vat",
       "why": {
-        "Angkor Vat": "Angkor Vat est son œuvre majeure, dédiée à Vishnou.",
-        "le Bayon": "Le Bayon est le temple d'État de Jayavarman VII.",
-        "Banteay Srei": "Banteay Srei est un temple du Xe siècle, plus ancien.",
-        "Preah Vihear": "Preah Vihear est un sanctuaire perché, antérieur à son règne."
+        "Suryavarman II": "Angkor Vat est construit sur l'ordre de Suryavarman II, entre 1113 et 1150.",
+        "Jayavarman VII": "Jayavarman VII construit le Bayon et Angkor Thom.",
+        "Yasovarman Ier": "Yasovarman Ier fonde Yasodharapura vers 889.",
+        "Jayavarman II": "Jayavarman II fonde l'empire khmer en 802."
       }
     },
     {
@@ -83,6 +85,8 @@
       "answer": 0,
       "evidence": "Il a comme successeur son cousin germain Dharanindra Varman.",
       "kind": "person",
+      "f": "Dharanindra Varman",
+      "frole": "successeur de Suryavarman II",
       "why": {
         "Dharanindra Varman": "Son cousin germain Dharanindra Varman lui succède.",
         "Indravarman II": "Indravarman II succède à Jayavarman VII.",

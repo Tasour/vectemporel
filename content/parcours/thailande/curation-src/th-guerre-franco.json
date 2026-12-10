@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Quel Premier ministre thaïlandais déclenche la guerre franco-thaïlandaise en 1940 ?",
+      "o": [
+        "Plaek Phibunsongkhram",
+        "Jean Decoux",
+        "Terraux",
+        "Régis Bérenger"
+      ],
+      "a": 0,
+      "e": "Après la défaite de la France en 1940, le Major-Général Plaek Phibunsongkhram, Premier ministre de Thaïlande, décide que la situation donne aux Thaïlandais une chance encore meilleure de regagner les territoires perdus",
+      "kind": "person",
+      "f": "Plaek Phibunsongkhram",
+      "frole": "chef du gouvernement thaïlandais",
+      "w": [
+        "Phibun veut effacer les pertes territoriales du règne de Chulalongkorn.",
+        "Decoux défend l'Indochine française face à cette offensive.",
+        "Terraux commande la marine française en Indochine.",
+        "Bérenger mène l'attaque navale de Koh Chang."
+      ]
+    },
+    {
+      "q": "Quel amiral est gouverneur général de l'Indochine française en 1940 ?",
+      "o": [
+        "Jean Decoux",
+        "Terraux",
+        "Régis Bérenger",
+        "Plaek Phibunsongkhram"
+      ],
+      "a": 0,
+      "e": "L’amiral Jean Decoux, gouverneur général d’Indochine, reconnaît d’ailleurs que les aviateurs thaïlandais pilotent comme des hommes ayant plusieurs campagnes à leur actif.",
+      "kind": "person",
+      "f": "Jean Decoux",
+      "frole": "gouverneur général de l'Indochine",
+      "w": [
+        "Decoux gouverne l'Indochine et autorise l'opération navale.",
+        "Terraux est le commandant de la marine en Indochine.",
+        "Bérenger commande le croiseur Lamotte-Picquet.",
+        "Phibun dirige la Thaïlande et attaque l'Indochine."
+      ]
+    },
+    {
+      "q": "Quel capitaine de vaisseau commande le groupe occasionnel français à Koh Chang ?",
+      "o": [
+        "Régis Bérenger",
+        "Jean Decoux",
+        "Terraux",
+        "Plaek Phibunsongkhram"
+      ],
+      "a": 0,
+      "e": "placé sous le commandement du capitaine de vaisseau Régis Bérenger, commandant le croiseur, attaque les navires thaïlandais à Koh Chang.",
+      "kind": "person",
+      "f": "Régis Bérenger",
+      "frole": "commandant du groupe occasionnel",
+      "w": [
+        "Bérenger conduit l'attaque victorieuse du 17 janvier 1941.",
+        "Decoux est le gouverneur général qui donne l'autorisation.",
+        "Terraux transmet l'ordre d'attaque à la flotte.",
+        "Phibun commande les forces thaïlandaises."
+      ]
+    },
+    {
+      "q": "En quelle année la Thaïlande occupe-t-elle Pak Lay et la province de Champassak ?",
+      "o": [
+        "1940",
+        "1941",
+        "1939",
+        "1942"
+      ],
+      "a": 0,
+      "e": "En décembre 1940, la Thaïlande occupe Pak Lay et la province de Champassak.",
+      "kind": "date",
+      "w": [
+        "L'occupation de Pak Lay intervient en décembre 1940.",
+        "1941 est l'année de l'armistice et du traité de paix.",
+        "1939 est l'année où le Siam devient la Thaïlande.",
+        "1942 est postérieure au conflit."
+      ]
+    },
+    {
+      "q": "Combien de chars Renault FT l'armée française aligne-t-elle face aux 134 chars thaïlandais ?",
+      "o": [
+        "20 Renault FT",
+        "60 Renault FT",
+        "100 Renault FT",
+        "200 Renault FT"
+      ],
+      "a": 0,
+      "e": "elle peut aligner seulement 20 Renault FT contre 134 pour l'armée thaïlandaise.",
+      "kind": "number",
+      "w": [
+        "Vingt blindés seulement, contre 134 côté thaïlandais.",
+        "Soixante est l’effectif d’une des armées thaïlandaises.",
+        "Cent correspond au nombre d’avions français disponibles.",
+        "Deux cents dépassent tous les effectifs engagés."
+      ]
+    },
+    {
+      "q": "Quel pays cède les territoires de la rive droite du Mékong lors du traité de 1941 ?",
+      "o": [
+        "Laos",
+        "Cambodge",
+        "Birmanie",
+        "Malaisie"
+      ],
+      "a": 0,
+      "e": "de Champassak et de Sayaburi (prises au Laos qui cède ainsi les territoires sur la rive droite du Mékong)",
+      "kind": "place",
+      "w": [
+        "Le Laos perd les territoires de la rive droite du Mékong.",
+        "Le Cambodge perd Battambang et Siem Reap dans le même traité.",
+        "La Birmanie n'est pas partie au conflit.",
+        "La Malaisie est britannique et hors du règlement."
+      ]
+    },
+    {
+      "q": "Quelle superficie le territoire cédé par la France représente-t-il ?",
+      "o": [
+        "97 600",
+        "176 000",
+        "19 600",
+        "979 600"
+      ],
+      "a": 0,
+      "e": "soit un territoire de plus de 97600 km 2 habité par 420000 personnes.",
+      "kind": "number",
+      "w": [
+        "Le traité cède plus de 97600 km² à la Thaïlande.",
+        "176000 km² dépassent le territoire effectivement cédé.",
+        "19600 km² sous-estiment de cinq fois la superficie.",
+        "979600 km² sont sans commune mesure avec la cession."
+      ]
+    },
+    {
+      "q": "Quel produit les États-Unis décident-ils d'embargo en juillet 1941 ?",
+      "o": [
+        "Pétrole",
+        "Riz",
+        "Acier",
+        "Caoutchouc"
+      ],
+      "a": 0,
+      "e": "l’imposition par les États-Unis d'un embargo sur les livraisons de pétrole vers le Japon",
+      "kind": "concept",
+      "w": [
+        "L'embargo américain porte sur les livraisons de pétrole au Japon.",
+        "Le riz n'est pas visé par cette mesure.",
+        "L'acier n'est pas mentionné dans cet embargo de 1941.",
+        "Le caoutchouc relève des exportations thaïlandaises."
+      ]
+    },
+    {
+      "q": "Combien de tués l'armée française compte-t-elle durant le conflit ?",
+      "o": [
+        "321 tués",
+        "178 disparus",
+        "222 prisonniers",
+        "499 morts"
+      ],
+      "a": 0,
+      "e": "L'armée française eut un total de 321 tués, dont 15 officiers.",
+      "kind": "number",
+      "w": [
+        "321 tués, dont quinze officiers, côté français.",
+        "178 est le nombre de disparus.",
+        "222 est le nombre de prisonniers faits par les Thaïlandais.",
+        "499 est le bilan après requalification des disparus en 1955."
+      ]
+    },
+    {
+      "q": "En quelle année la France récupère-t-elle les territoires annexés par la Thaïlande ?",
+      "o": [
+        "1947",
+        "1941",
+        "1945",
+        "1954"
+      ],
+      "a": 0,
+      "e": "les territoires annexés par la Thaïlande ne sont restitués qu'en novembre 1947 à la France",
+      "kind": "date",
+      "w": [
+        "La restitution intervient en novembre 1947.",
+        "1941 est l'année du traité qui cède les provinces.",
+        "1945 marque la fin de la guerre, pas la restitution.",
+        "1954 est l'année des accords de Genève sur l'Indochine."
+      ]
+    }
+  ]
+}

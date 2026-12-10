@@ -1,0 +1,140 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le nom de Pathet Lao est-il employé pour la première fois ?",
+      "o": ["1945", "1947", "1949", "1950"],
+      "a": 0,
+      "e": "Le nom de Pathet Lao est utilisé pour la première fois en 1945 par le gouvernement du Lao Issara, mouvement indépendantiste animé par le prince Phetsarath Rattanavongsa, premier ministre du royaume de Luang Prabang.",
+      "kind": "date",
+      "w": [
+        "1945 : premier emploi du nom par le gouvernement Lao Issara.",
+        "1947 : Souphanouvong relance la guérilla indépendantiste.",
+        "1949 : une partie du gouvernement Pathet Lao rentre d'exil.",
+        "1950 : fondation du Front du Laos libre."
+      ]
+    },
+    {
+      "q": "Qui fonde le gouvernement révolutionnaire Lao Issara après la capitulation japonaise ?",
+      "o": ["Phetsarath", "Souphanouvong", "Souvanna Phouma", "Sisavang Vong"],
+      "a": 0,
+      "e": "Après la capitulation des Japonais, le prince Phetsarath tente d'empêcher le retour des Français et fonde un gouvernement révolutionnaire désigné du nom de Lao Issara (Laos libre) : il entre en conflit avec le roi, qui le destitue en octobre.",
+      "kind": "person",
+      "f": "Phetsarath",
+      "frole": "fondateur du Lao Issara",
+      "w": [
+        "Phetsarath fonde le Lao Issara et prend la tête de l'État.",
+        "Souphanouvong fonde l'Armée de libération et de défense lao.",
+        "Souvanna Phouma entre comme ministre dans ce gouvernement.",
+        "Sisavang Vong est le roi qui le destitue en octobre."
+      ]
+    },
+    {
+      "q": "Qui fonde le Front du Laos libre (Neo Lao Issara) en août 1950 ?",
+      "o": ["Souphanouvong", "Phetsarath", "Phoumi Vongvichit", "Souvanna Phouma"],
+      "a": 0,
+      "e": "Le 13 août 1950, Souphanouvong, surnommé le pour ses liens avec les communistes vietnamiens, fait renaître de ses cendres le Pathet Lao en fondant, avec le soutien Việt Minh, le Front du Laos libre (Neo Lao Issara), dont il prend la présidence du comité central.",
+      "kind": "person",
+      "f": "Souphanouvong",
+      "frole": "président du Front du Laos libre",
+      "w": [
+        "Souphanouvong fonde le Front et préside son comité central.",
+        "Phetsarath reste en exil thaïlandais, chef symbolique du mouvement.",
+        "Phoumi Vongvichit est alors un simple partisan de Souphanouvong.",
+        "Souvanna Phouma est rentré d'exil et accepte l'indépendance accrue."
+      ]
+    },
+    {
+      "q": "Quel parti est fondé lors du congrès secret de mars 1955 ?",
+      "o": ["Le Parti du peuple lao", "Le Parti révolutionnaire populaire lao", "Le Parti communiste indochinois", "Le Front patriotique lao"],
+      "a": 0,
+      "e": "en mars 1955, un congrès secret, réunissant 300 cadres du Pathet Lao parmi lesquels Souphanouvong, Phoumi Vongvichit et Kaysone Phomvihane, fonde le Parti du peuple lao, parti communiste qui formera désormais la véritable direction du mouvement, à l'insu de la population.",
+      "kind": "event",
+      "w": [
+        "Le Parti du peuple lao naît de ce congrès secret de 1955.",
+        "Le Parti révolutionnaire populaire lao est le nom pris ensuite par ce noyau.",
+        "Le Parti communiste indochinois est dissous en 1951.",
+        "Le Front patriotique lao est la vitrine électorale du mouvement."
+      ]
+    },
+    {
+      "q": "Qui accompagne Souphanouvong lorsqu'il choisit de poursuivre la lutte en 1949 ?",
+      "o": ["Phoumi Vongvichit", "Kaysone Phomvihane", "Souvanna Phouma", "Phoumi Nosavan"],
+      "a": 0,
+      "e": "Souphanouvong, lui, décide de continuer la lutte, accompagné d'une poignée de partisans comme Phoumi Vongvichit.",
+      "kind": "person",
+      "f": "Phoumi Vongvichit",
+      "frole": "compagnon de lutte de Souphanouvong",
+      "w": [
+        "Phoumi Vongvichit rejoint Souphanouvong en 1949.",
+        "Kaysone Phomvihane dirige alors le parti dans la clandestinité.",
+        "Souvanna Phouma rentre d'exil et accepte l'association française.",
+        "Phoumi Nosavan cofonde plus tard un mouvement d'extrême droite."
+      ]
+    },
+    {
+      "q": "Quel nom prend la vitrine électorale du Pathet Lao, autorisée comme parti en 1957 ?",
+      "o": ["Le Front patriotique lao", "Le Front du Laos libre", "Le Lao Issara", "L'Armée de libération et de défense lao"],
+      "a": 0,
+      "e": "Mais le Pathet Lao utilise, pour ses activités électorales, un autre visage : en est fondé le Front patriotique lao (Neo Lao Hak Sat ou Neo Lao Hak Xat, NLHS), qui accède en 1957 au statut de parti politique autorisé.",
+      "kind": "concept",
+      "w": [
+        "Le Front patriotique lao sert de visage légal au mouvement.",
+        "Le Front du Laos libre est l'organisation créée en 1950.",
+        "Le Lao Issara est le gouvernement indépendantiste de 1945.",
+        "L'Armée de libération et de défense lao est la force armée du mouvement."
+      ]
+    },
+    {
+      "q": "Quel avantage le Pathet Lao tire-t-il des accords de Genève de 1954 ?",
+      "o": ["Une reconnaissance officielle", "Son intégration à l'armée royale", "Sa dissolution immédiate", "Son exclusion des élections"],
+      "a": 0,
+      "e": "Le Pathet Lao obtient ainsi une reconnaissance officielle malgré les efforts du gouvernement laotien pour éviter sa mention dans les textes.",
+      "kind": "event",
+      "w": [
+        "Ses unités combattantes figurent parmi les signataires.",
+        "L'intégration à l'armée royale n'échoue qu'en 1959.",
+        "Le mouvement ne sera dissous qu'en 1975, au profit du parti.",
+        "Les accords prévoient au contraire des élections en 1955."
+      ]
+    },
+    {
+      "q": "Quel régime est proclamé deux jours après l'abolition de la monarchie lao ?",
+      "o": ["La République démocratique populaire lao", "Le royaume du Laos", "L'Union indochinoise", "La république du Viêt Nam"],
+      "a": 0,
+      "e": "Le 2 décembre 1975, la monarchie est abolie : deux jours plus tard, la République démocratique populaire lao est proclamée.",
+      "kind": "event",
+      "w": [
+        "La République démocratique populaire lao est proclamée en décembre 1975.",
+        "Le royaume du Laos avait été créé en 1947.",
+        "L'Union indochinoise a disparu avec les accords de Genève.",
+        "La république du Viêt Nam est l'État sud-vietnamien."
+      ]
+    },
+    {
+      "q": "Où Souphanouvong installe-t-il la capitale du gouvernement Pathet Lao en 1953 ?",
+      "o": ["Sam Neua", "Vientiane", "Luang Prabang", "Xieng Khouang"],
+      "a": 0,
+      "e": "Souphanouvong peut installer la capitale du gouvernement Pathet Lao à Sam Neua : le mouvement jouit désormais d'une assise territoriale véritable.",
+      "kind": "place",
+      "w": [
+        "Sam Neua, au nord-est, devient la capitale du mouvement.",
+        "Vientiane reste la capitale du royaume.",
+        "Luang Prabang est la capitale royale et religieuse.",
+        "Xieng Khouang abrite la Plaine des Jarres."
+      ]
+    },
+    {
+      "q": "Quel service organise l'opération Booster Shot lors des élections de 1958 ?",
+      "o": ["La Central Intelligence Agency", "Le Việt Minh", "Le Parti communiste indochinois", "L'Armée populaire vietnamienne"],
+      "a": 0,
+      "e": "Durant ces élections, la Central Intelligence Agency organise l'opération Opération Booster Shot, financée par le congrès des États-Unis espérant rallier les paysans à la cause des royalistes, et la création du (ou CDIN) le 17, mouvement anti-communiste d'Extrême droite cofondé par le général major Phoumi Nosavan.",
+      "kind": "person",
+      "w": [
+        "La CIA finance l'opération pour rallier les paysans aux royalistes.",
+        "Le Việt Minh soutient le Pathet Lao, pas les royalistes.",
+        "Le Parti communiste indochinois est dissous depuis 1951.",
+        "L'Armée populaire vietnamienne appuie les forces communistes."
+      ]
+    }
+  ]
+}

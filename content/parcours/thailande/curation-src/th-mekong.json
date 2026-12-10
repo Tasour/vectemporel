@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "q": "Quel rang le Mékong occupe-t-il parmi les fleuves d'Asie par son débit ?",
+      "o": [
+        "Quatrième",
+        "Premier",
+        "Troisième",
+        "Deuxième"
+      ],
+      "a": 0,
+      "e": "Le Mékong est un fleuve d'Asie du Sud-Est, le dixième fleuve du monde et le quatrième d'Asie par son débit",
+      "kind": "concept",
+      "w": [
+        "Seuls le Yangzi Jiang, le Gange-Brahmapoutre et l'Ienisseï le dépassent en Asie.",
+        "Le premier débit d'Asie revient au Yangzi Jiang.",
+        "Le troisième rang asiatique n'est pas celui du Mékong.",
+        "Le deuxième rang asiatique revient au Gange-Brahmapoutre."
+      ]
+    },
+    {
+      "q": "Que signifie le nom Mae Nam Khong donné au fleuve par les Taï ?",
+      "o": [
+        "« Mère de tous les fleuves »",
+        "« Fleuve turbulent »",
+        "« Delta des neuf dragons »",
+        "« Fleuve Fleuve Kong »"
+      ],
+      "a": 0,
+      "e": "Le fleuve est à l'origine appelé Mae Nam Khong par l'ethnie Taï, répartie dans tout le bassin ; pour raccourcir, ils disent Mae Khong, signifiant « Mère de tous les fleuves » ou « Fleuve Kong ».",
+      "kind": "concept",
+      "w": [
+        "Mae Nam Khong signifie « Mère de tous les fleuves » en taï.",
+        "« Fleuve turbulent » traduit Lancang, le nom chinois du cours supérieur.",
+        "« Delta des neuf dragons » traduit Cửu Long, nom vietnamien du delta.",
+        "« Fleuve Fleuve Kong » est la redondance du nom chinois Méigōng Hé."
+      ]
+    },
+    {
+      "q": "Dans quelle province chinoise le Mékong prend-il sa source ?",
+      "o": [
+        "Le Qinghai",
+        "Le Yunnan",
+        "Le Tibet",
+        "Le Sichuan"
+      ],
+      "a": 0,
+      "e": "Prenant sa source dans le Qinghai (dans les monts Tanggula, sur les hauteurs du Plateau tibétain), dans le xian de Zadoi, sur le mont Guozongmucha",
+      "kind": "place",
+      "w": [
+        "La source se trouve dans le Qinghai, sur le plateau tibétain.",
+        "Le Yunnan est la province que le fleuve traverse ensuite, en aval.",
+        "Le Tibet est le nom du plateau, pas la province de la source.",
+        "Le Sichuan n'est pas traversé par le Mékong."
+      ]
+    },
+    {
+      "q": "Quel affluent, le plus important du Cambodge, rejoint le Mékong juste avant Phnom Penh ?",
+      "o": [
+        "Le Tonlé Sap",
+        "Le Mun",
+        "Le Nam Ngum",
+        "Le Srepok"
+      ],
+      "a": 0,
+      "e": "Juste avant Phnom Penh, la capitale du Cambodge, se situe la confluence avec le Tonlé Sap, son affluent le plus important dans ce pays.",
+      "kind": "place",
+      "w": [
+        "Le Tonlé Sap conflue juste en amont de Phnom Penh.",
+        "Le Mun est un affluent de rive droite, en Thaïlande.",
+        "Le Nam Ngum est un affluent laotien de rive gauche.",
+        "Le Srepok vient du Cambodge oriental, plus en amont."
+      ]
+    },
+    {
+      "q": "Jusqu'où l'eau salée remonte-t-elle dans le fleuve à marée montante ?",
+      "o": [
+        "Soixante kilomètres",
+        "Dix kilomètres",
+        "Cent kilomètres",
+        "Deux cents kilomètres"
+      ],
+      "a": 0,
+      "e": "À marée montante, l'eau salée peut remonter le Mékong jusqu'à soixante kilomètres de l'embouchure.",
+      "kind": "number",
+      "w": [
+        "La remontée saline atteint soixante kilomètres depuis l'embouchure.",
+        "Dix kilomètres sous-estiment l'effet de la marée dans le delta.",
+        "Cent kilomètres dépassent la distance mesurée.",
+        "Deux cents kilomètres correspondent à la frontière birmane, pas à la marée."
+      ]
+    },
+    {
+      "q": "Quelle est la première civilisation connue du delta du Mékong ?",
+      "o": [
+        "Fou-nan",
+        "Le Chenla",
+        "L'Empire khmer",
+        "Le royaume d'Ayutthaya"
+      ],
+      "a": 0,
+      "e": "La première civilisation connue de la région est la culture indianisée khmère de Fou-nan, dans le delta du Mékong.",
+      "kind": "concept",
+      "w": [
+        "Le Fou-nan, culture indianisée khmère, occupe le delta en premier.",
+        "Le Chenla lui succède vers le Ve siècle.",
+        "L'Empire khmer d'Angkor vient plus tard, à partir du IXe siècle.",
+        "Ayutthaya est un royaume thaï fondé au XIVe siècle."
+      ]
+    },
+    {
+      "q": "Combien d'espèces animales et végétales ont été découvertes dans le Grand Mékong entre 1997 et 2007 ?",
+      "o": [
+        "1 068",
+        "900",
+        "1 700",
+        "279"
+      ],
+      "a": 0,
+      "e": "entre 1997 et 2007, les scientifiques ont découvert 1068 espèces animales et végétales en dix ans : 519 plantes, 4 oiseaux, 46 lézards et 22 serpents",
+      "kind": "number",
+      "w": [
+        "Le rapport du WWF recense 1068 espèces en dix ans.",
+        "900 ne figure pas dans le bilan du WWF.",
+        "1 700 correspond aux espèces décrites après ce premier bilan.",
+        "279 est le nombre de poissons de ce total."
+      ]
+    },
+    {
+      "q": "Quel surnom le delta du Mékong vaut-il au Viêt Nam ?",
+      "o": [
+        "Grenier à riz",
+        "Delta des neuf dragons",
+        "Mère de tous les fleuves",
+        "Triangle d’or"
+      ],
+      "a": 0,
+      "e": "Cette inversion cyclique du courant s’accompagne d’alluvionnement intense, qui participe à la fertilisation du sol et fait du delta du Mékong le « grenier à riz » du Viêt Nam.",
+      "kind": "concept",
+      "w": [
+        "L’alluvionnement du delta en fait le grenier à riz du pays.",
+        "« Delta des neuf dragons » traduit Cửu Long, autre nom du delta.",
+        "« Mère de tous les fleuves » est le sens de Mae Nam Khong.",
+        "Le Triangle d’or désigne la confluence du Ruak, en amont."
+      ]
+    },
+    {
+      "q": "Quel Hollandais remonte le Mékong jusqu'à Vientiane en 1641-1642 ?",
+      "o": [
+        "Gerrit van Wuysthoff",
+        "Ernest Doudart de Lagrée",
+        "Francis Garnier",
+        "Léon de Beylié"
+      ],
+      "a": 0,
+      "e": "tandis que le Hollandais Gerrit van Wuysthoff mène une expédition sur le fleuve jusqu'à Vientiane en 1641-1642.",
+      "kind": "person",
+      "f": "Gerrit van Wuysthoff",
+      "frole": "premier explorateur européen du fleuve",
+      "w": [
+        "Wuysthoff atteint Vientiane dès 1641-1642, avant les Français.",
+        "Doudart de Lagrée dirige la mission de 1866-1868, deux siècles plus tard.",
+        "Garnier accompagne Doudart de Lagrée jusqu'au Yunnan.",
+        "Beylié est le gouverneur de Saïgon mort noyé en 1910."
+      ]
+    },
+    {
+      "q": "Sur quelle distance le Mékong forme-t-il la frontière entre la Birmanie et le Laos ?",
+      "o": [
+        "200 km",
+        "50 km",
+        "600 km",
+        "1 000 km"
+      ],
+      "a": 0,
+      "e": "Le fleuve forme ensuite la frontière entre la Birmanie et le Laos sur 200 km, à la fin desquels il rejoint son affluent le Ruak au Triangle d'or.",
+      "kind": "number",
+      "w": [
+        "La frontière birmano-laotienne suit le fleuve sur 200 km.",
+        "50 km correspondent à la remontée saline, pas à la frontière.",
+        "600 km dépassent ce tronçon frontalier.",
+        "1 000 km correspondent à l'ordre de grandeur du cours laotien."
+      ]
+    }
+  ]
+}

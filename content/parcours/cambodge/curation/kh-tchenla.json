@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "et la fondation de l’empire khmer par Jayavarman II en 802",
       "kind": "person",
+      "f": "Jayavarman II",
+      "frole": "fondateur de l'empire khmer en 802",
       "why": {
         "Jayavarman II": "Jayavarman II fonde l'empire en 802.",
         "Içanavarman": "Içanavarman règne au VIIe siècle.",
@@ -83,6 +85,8 @@
       "answer": 0,
       "evidence": "Ces informations sont contestées à partir des années 1970, notamment par Claude Jacques.",
       "kind": "person",
+      "f": "Claude Jacques",
+      "frole": "historien de l'Asie du Sud-Est",
       "why": {
         "Claude Jacques": "Claude Jacques critique la conquête du Fou-nan.",
         "Gustaaf Schlegel": "Schlegel écrit à la fin du XIXe siècle.",
@@ -109,21 +113,23 @@
       }
     },
     {
-      "question": "En quelle année une ambassade d'Içanavarman est-elle attestée à la cour des Sui ?",
+      "question": "Quel roi envoie une ambassade à la cour des Sui en 616 ou 617 ?",
       "options": [
-        "616 ou 617",
-        "802",
-        "434",
-        "700"
+        "Içanavarman",
+        "Jayavarman II",
+        "Bhava Varman",
+        "Rudravarman"
       ],
       "answer": 0,
-      "evidence": "est celle de l’envoi d’une ambassade à la cour des Sui en 616 ou 617",
-      "kind": "date",
+      "evidence": "La première date attestée du règne d’Içanavarman, qui ne doit pas être de beaucoup postérieure à son avènement, est celle de l’envoi d’une ambassade à la cour des Sui en 616 ou 617.",
+      "kind": "person",
+      "f": "Içanavarman",
+      "frole": "roi du Chenla",
       "why": {
-        "434": "434 concerne une ambassade du Fou-nan.",
-        "700": "700 est une date tardive pour ce règne.",
-        "802": "802 est la fondation de l'empire khmer.",
-        "616 ou 617": "616-617 : première date attestée du règne."
+        "Içanavarman": "Içanavarman envoie une ambassade aux Sui en 616 ou 617.",
+        "Jayavarman II": "Jayavarman II fonde l'empire khmer deux siècles plus tard.",
+        "Bhava Varman": "Bhava Varman est l'un de ses prédécesseurs sur le trône.",
+        "Rudravarman": "Rudravarman appartient à la même lignée royale du Chenla."
       }
     },
     {

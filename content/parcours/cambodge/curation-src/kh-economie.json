@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "q": "Quel Premier ministre lève en 2008 l'interdiction d'exporter le riz cambodgien ?",
+      "o": [
+        "Hun Sen",
+        "Norodom Ranariddh",
+        "Hun Manet",
+        "Lon Nol"
+      ],
+      "a": 0,
+      "e": "Mais depuis le premier mai 2008, le Premier ministre de l’époque du pays, Hun Sen, a décidé de re-autoriser l’exportation de cette céréale permettant aux paysans de trouver de nouveaux débouchés pour leurs récoltes, et faisant ainsi que le Cambodge « remplisse ses obligations internationales en aidant d’autres pays».",
+      "kind": "person",
+      "f": "Hun Sen",
+      "frole": "Premier ministre du Cambodge",
+      "w": [
+        "Hun Sen lève l'interdiction d'exporter le riz en mai 2008.",
+        "Ranariddh a été Premier ministre avant lui, jusqu'en 1997.",
+        "Hun Manet lui succède seulement en 2023.",
+        "Lon Nol dirige le pays de 1970 à 1975."
+      ]
+    },
+    {
+      "q": "En quelle année le Cambodge adhère-t-il à l'Organisation mondiale du commerce ?",
+      "o": [
+        "2004",
+        "2006",
+        "2008",
+        "2011"
+      ],
+      "a": 0,
+      "e": "D'autre part, l’adhésion du Cambodge à l’organisation mondiale du commerce le 13 octobre 2004 l’a contraint à adopter un certain nombre de lois pour garantir la libre concurrence et encadrer les investissements, mais ces textes ne s'appliquent pas aux commerces locaux pour qui ils sont trop complexes et coûteux.",
+      "kind": "date",
+      "w": [
+        "L'adhésion à l'OMC date du 13 octobre 2004.",
+        "2006 est l'année de création des zones économiques spéciales.",
+        "2008 est l'année de la levée de l'interdiction d'exporter le riz.",
+        "2011 est l'année où l'aide représente encore 60 % du budget."
+      ]
+    },
+    {
+      "q": "Quel était le taux de change du riel face à l'euro début 2016 ?",
+      "o": [
+        "4375 riels",
+        "4000 riels",
+        "5375 riels",
+        "4575 riels"
+      ],
+      "a": 0,
+      "e": "Début 2016 le taux de change était de 4375 riels pour un euro (= 1.08 Dollar américain).",
+      "kind": "number",
+      "w": [
+        "Un euro valait 4 375 riels début 2016.",
+        "4 000 riels sous-estime légèrement le taux réel.",
+        "5 375 riels surestime le taux de mille riels.",
+        "4 575 riels ne correspond à aucun taux cité."
+      ]
+    },
+    {
+      "q": "À partir de quelle année des zones économiques spéciales sont-elles créées ?",
+      "o": [
+        "2006",
+        "2004",
+        "2008",
+        "2011"
+      ],
+      "a": 0,
+      "e": "En outre, des zones économiques spéciales ont été créées à partir de 2006 afin d’y attirer les investisseurs étrangers.",
+      "kind": "date",
+      "w": [
+        "Les zones économiques spéciales apparaissent en 2006.",
+        "2004 est l'adhésion à l'OMC.",
+        "2008 est la réautorisation des exportations de riz.",
+        "2011 est l'année du quart du PIB pour le primaire."
+      ]
+    },
+    {
+      "q": "Quelle part du budget de l'État l'aide internationale représente-t-elle en 2011 ?",
+      "o": [
+        "60 %",
+        "30 %",
+        "45 %",
+        "80 %"
+      ],
+      "a": 0,
+      "e": "En 2011, l’aide internationale représente encore 60 % du budget de l’État..",
+      "kind": "number",
+      "w": [
+        "L'aide internationale finance 60 % du budget en 2011.",
+        "30 % sous-estime la dépendance budgétaire.",
+        "45 % correspond à la part des services dans le PIB en 2010.",
+        "80 % surestime nettement la part de l'aide."
+      ]
+    },
+    {
+      "q": "Combien de jeunes arrivent chaque année sur le marché du travail ?",
+      "o": [
+        "200000 jeunes",
+        "20000 jeunes",
+        "500000 jeunes",
+        "100000 jeunes"
+      ],
+      "a": 0,
+      "e": "Enfin, la croissance, même forte, n’est pas en mesure d’absorber les quelque 200000 jeunes qui abordent chaque année le marché du travail.",
+      "kind": "number",
+      "w": [
+        "Environ 200 000 jeunes entrent chaque année sur le marché.",
+        "20 000 jeunes est dix fois moins que la réalité.",
+        "500 000 jeunes dépasse largement les entrants annuels.",
+        "100 000 jeunes correspond à la moitié des entrants."
+      ]
+    },
+    {
+      "q": "Quelle est la part du secteur secondaire dans le PIB du pays ?",
+      "o": [
+        "25.5 %",
+        "34 %",
+        "45 %",
+        "21 %"
+      ],
+      "a": 0,
+      "e": "La part de ce secteur dans le PIB du pays est de 25.5 %.",
+      "kind": "number",
+      "w": [
+        "L'industrie et la construction pèsent 25,5 % du PIB.",
+        "34 % est la part de l'agriculture en 2010.",
+        "45 % est la part des services en 2010.",
+        "21 % est la part de l'industrie en 2010 selon l'infobox."
+      ]
+    },
+    {
+      "q": "Quelle est l'unité monétaire du Cambodge ?",
+      "o": [
+        "le riel",
+        "le baht",
+        "le dong",
+        "le kip"
+      ],
+      "a": 0,
+      "e": "L’unité monétaire du Cambodge est le riel, géré par la banque nationale du Cambodge.",
+      "kind": "concept",
+      "w": [
+        "Le riel est la monnaie nationale, mais le dollar circule partout.",
+        "Le baht est la monnaie thaïlandaise.",
+        "Le dong est la monnaie vietnamienne.",
+        "Le kip est la monnaie laotienne."
+      ]
+    },
+    {
+      "q": "Quel moyen traditionnel reste le plus courant pour obtenir un crédit ?",
+      "o": [
+        "la tontine",
+        "le crédit bancaire",
+        "la microfinance",
+        "le prêt sur gage"
+      ],
+      "a": 0,
+      "e": "Ils préfèrent continuer à utiliser les pratiques traditionnelles d'inspiration chinoise ; la tontine reste ainsi le moyen le plus courant d'obtenir un crédit, les tractations avec les fonctionnaires celui de fixer l'impôt et la contrainte physique la voie de règlement des litiges.",
+      "kind": "concept",
+      "w": [
+        "La tontine, d'inspiration chinoise, sert de crédit courant.",
+        "Le crédit bancaire reste rare hors des grandes entreprises.",
+        "La microfinance se développe mais ne remplace pas la tontine.",
+        "Le prêt sur gage existe sans être la pratique dominante."
+      ]
+    },
+    {
+      "q": "Quelle part du PIB le secteur primaire représentait-il encore en 2011 ?",
+      "o": [
+        "le quart du PIB",
+        "la moitié du PIB",
+        "le tiers du PIB",
+        "un dixième du PIB"
+      ],
+      "a": 0,
+      "e": "L’influence de cette activité, bien qu’en baisse (elle ne représentait plus que le quart du PIB en 2011) demeure prépondérante.",
+      "kind": "number",
+      "w": [
+        "L'agriculture pèse encore un quart du PIB en 2011.",
+        "La moitié du PIB surestime le poids du secteur primaire.",
+        "Le tiers du PIB reste au-dessus de la réalité de 2011.",
+        "Un dixième du PIB sous-estime fortement ce secteur."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Quelle est la longueur de la côte maritime du Vietnam ?",
+      "o": [
+        "3260 km",
+        "1650 km",
+        "4500 km",
+        "2100 km"
+      ],
+      "a": 0,
+      "e": "La longueur de la côte maritime du Vietnam est de 3260 km.",
+      "kind": "number",
+      "w": [
+        "La côte vietnamienne s'étend sur 3260 km.",
+        "1650 km correspond à la moitié environ de la côte réelle.",
+        "4500 km dépasse la longueur donnée par l'article.",
+        "2100 km sous-estime la longueur de la côte."
+      ]
+    },
+    {
+      "q": "Combien d'habitants le Vietnam compte-t-il en 2026 ?",
+      "o": [
+        "Environ 102 millions",
+        "Environ 80 millions",
+        "Environ 150 millions",
+        "Environ 60 millions"
+      ],
+      "a": 0,
+      "e": "le seizième pays le plus peuplé du monde avec environ 102 millions d'habitants en 2026.",
+      "kind": "number",
+      "w": [
+        "Le pays compte environ 102 millions d'habitants en 2026.",
+        "80 millions est inférieur au chiffre donné.",
+        "150 millions dépasse nettement le chiffre de l'article.",
+        "60 millions correspond à la population d'il y a plusieurs décennies."
+      ]
+    },
+    {
+      "q": "Quelle part de la population appartient à l'ethnie Kinh ?",
+      "o": [
+        "85 %",
+        "54 %",
+        "15 %",
+        "70 %"
+      ],
+      "a": 0,
+      "e": "La population est à 85 % d'ethnie Kinh, anciennement Viêt.",
+      "kind": "number",
+      "w": [
+        "L'ethnie Kinh représente 85 % de la population.",
+        "54 est le nombre d'ethnies minoritaires reconnues.",
+        "15 % est la part cumulée des ethnies minoritaires.",
+        "70 % sous-estime la part de l'ethnie majoritaire."
+      ]
+    },
+    {
+      "q": "Quelle ville est la capitale du Vietnam ?",
+      "o": [
+        "Hanoï",
+        "Hué",
+        "Đà Nẵng",
+        "Haïphong"
+      ],
+      "a": 0,
+      "e": "Sa capitale est Hanoï,",
+      "kind": "place",
+      "w": [
+        "Hanoï est la capitale politique du pays.",
+        "Hué est l'ancienne capitale impériale des Nguyễn.",
+        "Đà Nẵng est la grande ville du Centre.",
+        "Haïphong est le grand port du Nord."
+      ]
+    },
+    {
+      "q": "Quel dirigeant est à la tête du Việt Minh qui prend le pouvoir en août 1945 ?",
+      "o": [
+        "Hô Chi Minh",
+        "Bảo Đại",
+        "Ngô Đình Diệm",
+        "Lê Duẩn"
+      ],
+      "a": 0,
+      "e": "permet au Việt Minh, front nationaliste dirigé par le Parti communiste de Hô Chi Minh, de prendre le pouvoir lors de la révolution d'Août.",
+      "kind": "person",
+      "f": "Hô Chi Minh",
+      "frole": "dirigeant du Việt Minh en 1945",
+      "w": [
+        "Hô Chi Minh dirige le Parti communiste qui contrôle le Việt Minh.",
+        "Bảo Đại abdique le 25 août 1945.",
+        "Ngô Đình Diệm refuse de participer au gouvernement de 1945.",
+        "Lê Duẩn prend la direction du Parti en 1963."
+      ]
+    },
+    {
+      "q": "Quel Premier ministre du Sud refuse le référendum prévu par les accords de Genève ?",
+      "o": [
+        "Ngô Đình Diệm",
+        "Bảo Đại",
+        "Hô Chi Minh",
+        "Lê Duẩn"
+      ],
+      "a": 0,
+      "e": "Ngô Đình Diệm, premier ministre du Sud, refuse le référendum prévu par les accords pour réunifier le pays",
+      "kind": "person",
+      "f": "Ngô Đình Diệm",
+      "frole": "Premier ministre du Sud qui écarte Bảo Đại",
+      "w": [
+        "Ngô Đình Diệm refuse le référendum et proclame la république en 1955.",
+        "Bảo Đại est le chef d'État écarté par Diệm.",
+        "Hô Chi Minh dirige le Nord après 1954.",
+        "Lê Duẩn dirige le Parti à partir de 1963."
+      ]
+    },
+    {
+      "q": "Après la mort de quel dirigeant le Vietnam entame-t-il le Đổi mới ?",
+      "o": [
+        "Lê Duẩn",
+        "Hô Chi Minh",
+        "Ngô Đình Diệm",
+        "Bảo Đại"
+      ],
+      "a": 0,
+      "e": "après la mort du dirigeant communiste conservateur Lê Duẩn, le Vietnam entame sa propre perestroïka, le Đổi mới, et libéralise son économie, s'affirmant progressivement comme un pays émergent dynamique.",
+      "kind": "person",
+      "f": "Lê Duẩn",
+      "frole": "dirigeant conservateur dont la mort précède le Đổi mới",
+      "w": [
+        "Après la mort de Lê Duẩn, le Vietnam lance le Đổi mới en 1986.",
+        "Hô Chi Minh meurt en 1969, bien avant la réforme.",
+        "Ngô Đình Diệm est assassiné en 1963, au Sud.",
+        "Bảo Đại meurt en 1997, après le lancement de la réforme."
+      ]
+    },
+    {
+      "q": "En quelle année le Vietnam adhère-t-il à l'OMC ?",
+      "o": [
+        "2007",
+        "1995",
+        "1986",
+        "2020"
+      ],
+      "a": 0,
+      "e": "de l'Organisation mondiale du commerce (OMC) depuis le 11 janvier 2007.",
+      "kind": "date",
+      "w": [
+        "Le Vietnam entre à l'OMC le 11 janvier 2007.",
+        "1995 est l'année de l'entrée dans l'ASEAN.",
+        "1986 est l'année du lancement du Đổi mới.",
+        "2020 est l'année où le pays siège au Conseil de sécurité."
+      ]
+    },
+    {
+      "q": "Quel royaume le roi An Dương Vương fonde-t-il en 257 av. J.-C. ?",
+      "o": [
+        "Âu Lac",
+        "Champa",
+        "Nam Việt",
+        "Đại Việt"
+      ],
+      "a": 0,
+      "e": "le roi An Dương Vương fonde le royaume d'Âu Lac (-257–-208)",
+      "kind": "place",
+      "w": [
+        "An Dương Vương fonde Âu Lac, dont la capitale est Cổ Loa.",
+        "Le Champa est le royaume cham du Centre, conquis en 1471.",
+        "Le Nam Việt est fondé par Triệu Đà, après Âu Lạc.",
+        "Le Đại Việt est le nom du pays à partir du XIe siècle."
+      ]
+    },
+    {
+      "q": "Combien de fois le Vietnam a-t-il siégé au Conseil de sécurité des Nations unies ?",
+      "o": [
+        "Deux fois",
+        "Une fois",
+        "Trois fois",
+        "Quatre fois"
+      ],
+      "a": 0,
+      "e": "Le pays a siégé deux fois au Conseil de sécurité des Nations unies.",
+      "kind": "number",
+      "w": [
+        "Le Vietnam a siégé deux fois au Conseil de sécurité.",
+        "Une fois sous-estime le nombre de mandats.",
+        "Trois fois dépasse le nombre de mandats effectués.",
+        "Quatre fois dépasse le nombre de mandats effectués."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "À quelle date le Japon envahit-il la Thaïlande, officiellement neutre ?",
+      "options": [
+        "Le 8 décembre 1941",
+        "Le 7 décembre 1941",
+        "Le 25 janvier 1942",
+        "Le 21 décembre 1941"
+      ],
+      "answer": 0,
+      "evidence": "Le 8 décembre 1941, le Japon envahit la Thaïlande, celle-ci ayant tardé à donner l'autorisation de traverser son territoire.",
+      "kind": "event",
+      "why": {
+        "Le 8 décembre 1941": "L'invasion japonaise du 8 décembre 1941 ouvre la guerre en Thaïlande.",
+        "Le 7 décembre 1941": "Le 7 décembre, le Japon présente seulement un ultimatum de deux heures.",
+        "Le 25 janvier 1942": "Le 25 janvier 1942, la Thaïlande déclare la guerre aux Alliés.",
+        "Le 21 décembre 1941": "Le 21 décembre 1941, le pacte d'alliance est signé."
+      }
+    },
+    {
+      "question": "Quand la Thaïlande déclare-t-elle la guerre au Royaume-Uni et aux États-Unis ?",
+      "options": [
+        "Le 25 janvier 1942",
+        "Le 8 décembre 1941",
+        "Le 21 décembre 1941",
+        "Le 9 mai 1942"
+      ],
+      "answer": 0,
+      "evidence": "La Thaïlande déclara la guerre au Royaume-Uni et aux États-Unis le 25 janvier 1942.",
+      "kind": "event",
+      "why": {
+        "Le 25 janvier 1942": "La déclaration de guerre est annoncée le 25 janvier 1942.",
+        "Le 8 décembre 1941": "Le 8 décembre 1941 est le jour de l'invasion japonaise.",
+        "Le 21 décembre 1941": "Le 21 décembre 1941 est la signature du pacte d'alliance.",
+        "Le 9 mai 1942": "Le 9 mai 1942, l'armée Phayap franchit la frontière birmane."
+      }
+    },
+    {
+      "question": "Quel dirigeant thaïlandais voit dans une victoire japonaise un moyen d'agrandir le royaume ?",
+      "options": [
+        "Phibun",
+        "Pridi Banomyong",
+        "Seni Pramot",
+        "Luang Wichitwathakan"
+      ],
+      "answer": 0,
+      "evidence": "Phibun, inspiré par l'opération militaire japonaise en Malaisie et en Chine, estime que si les Japonais gagne la guerre, la Thaïlande peut acquérir quelques territoires en plus.",
+      "kind": "person",
+      "f": "Phibun",
+      "frole": "Premier ministre allié au Japon",
+      "why": {
+        "Phibun": "Phibun mise sur le Japon pour récupérer des territoires perdus.",
+        "Pridi Banomyong": "Pridi Banomyong organise au contraire la résistance pro-alliée.",
+        "Seni Pramot": "Seni Pramot refuse de remettre la déclaration de guerre à Washington.",
+        "Luang Wichitwathakan": "Luang Wichitwathakan est le porte-parole idéologique du régime."
+      }
+    },
+    {
+      "question": "Quel régent soutient les Forces thaïlandaises libres ?",
+      "options": [
+        "Pridi Banomyong",
+        "Seni Pramot",
+        "Luang Wichitwathakan",
+        "Phraya Songsuradej"
+      ],
+      "answer": 0,
+      "evidence": "soutenu par des représentants du gouvernement alliés au régent Pridi Banomyong",
+      "kind": "person",
+      "f": "Pridi Banomyong",
+      "frole": "régent, chef de la résistance",
+      "why": {
+        "Pridi Banomyong": "Pridi, régent du roi absent, appuie les guérilleros anti-japonais.",
+        "Seni Pramot": "Seni Pramot est l'ambassadeur qui refuse la déclaration de guerre.",
+        "Luang Wichitwathakan": "Wichitwathakan fabrique la propagande du régime de Phibun.",
+        "Phraya Songsuradej": "Phraya Songsuradej est un opposant exilé en 1939."
+      }
+    },
+    {
+      "question": "Quel ambassadeur refuse de remettre la déclaration de guerre thaïlandaise à Washington ?",
+      "options": [
+        "Seni Pramot",
+        "Plaek Phibunsongkhram",
+        "Pridi Banomyong",
+        "Luang Wichitwathakan"
+      ],
+      "answer": 0,
+      "evidence": "l'ambassadeur de Thaïlande à Washington DC, Seni Pramot, refusa d'exécuter cette démarche.",
+      "kind": "person",
+      "f": "Seni Pramot",
+      "frole": "ambassadeur refusant la déclaration de guerre",
+      "why": {
+        "Seni Pramot": "Seni Pramot désavoue la déclaration de guerre depuis Washington.",
+        "Plaek Phibunsongkhram": "Phibun est l'auteur de cette déclaration de guerre.",
+        "Pridi Banomyong": "Pridi Banomyong dirige la résistance intérieure.",
+        "Luang Wichitwathakan": "Wichitwathakan annonce à tort la prise de Xishuangbanna."
+      }
+    },
+    {
+      "question": "Combien de soldats japonais sont stationnés sur le sol thaïlandais ?",
+      "options": [
+        "150 000 soldats",
+        "90 000 soldats",
+        "250 000 soldats",
+        "15 000 soldats"
+      ],
+      "answer": 0,
+      "evidence": "Le Japon a quant à lui stationné 150 000 soldats sur le sol thaïlandais et construit la tristement célèbre ligne de chemin de fer de Birmanie",
+      "kind": "number",
+      "why": {
+        "150 000 soldats": "Cent cinquante mille soldats japonais occupent le pays.",
+        "90 000 soldats": "90 000 est l'effectif des guérilleros des Forces thaïlandaises libres.",
+        "250 000 soldats": "250 000 dépassent les effectifs japonais cités.",
+        "15 000 soldats": "15 000 sous-estiment fortement la présence japonaise."
+      }
+    },
+    {
+      "question": "Combien de morts militaires la Thaïlande compte-t-elle pendant la guerre ?",
+      "options": [
+        "5 569 morts",
+        "10 000 morts",
+        "1 500 morts",
+        "500 morts"
+      ],
+      "answer": 0,
+      "evidence": "La Thaïlande compte environ 5569 morts militaires pendant la guerre, presque entièrement à cause de la maladie.",
+      "kind": "number",
+      "why": {
+        "5 569 morts": "Environ 5569 militaires thaïlandais meurent, surtout de maladie.",
+        "10 000 morts": "10 000 dépassent le bilan recensé.",
+        "1 500 morts": "1 500 est très inférieur au bilan de l'article.",
+        "500 morts": "500 est l'ordre de grandeur des seuls morts au combat."
+      }
+    },
+    {
+      "question": "Quel type de pacte la Thaïlande signe-t-elle avec le Japon le 21 décembre 1941 ?",
+      "options": [
+        "Un pacte d'alliance offensive-défensive",
+        "Un pacte de neutralité",
+        "Un traité de commerce",
+        "Un armistice"
+      ],
+      "answer": 0,
+      "evidence": "Le 21 décembre 1941, un pacte d'alliance offensive-défensive mutuelle entre les deux pays est signé.",
+      "kind": "event",
+      "why": {
+        "Un pacte d'alliance offensive-défensive": "Le pacte du 21 décembre 1941 est une alliance militaire mutuelle.",
+        "Un pacte de neutralité": "La neutralité avait été adoptée avant-guerre, puis abandonnée.",
+        "Un traité de commerce": "Le traité de commerce ne correspond pas à cet accord.",
+        "Un armistice": "L'armistice du 8 décembre 1941 est antérieur et distinct."
+      }
+    },
+    {
+      "question": "Quelle conséquence les inondations de 1942 ont-elles sur l'alimentation ?",
+      "options": [
+        "Une grave pénurie de riz",
+        "Une pénurie de poisson",
+        "Un embargo japonais",
+        "Une épidémie de choléra"
+      ],
+      "answer": 0,
+      "evidence": "Avec les inondations, de nombreuses zones agricoles ont été inondées, en particulier les rizières, causant une grave pénurie de riz.",
+      "kind": "concept",
+      "why": {
+        "Une grave pénurie de riz": "Les rizières inondées provoquent une grave pénurie de riz.",
+        "Une pénurie de poisson": "Le poisson n'est pas le produit touché.",
+        "Un embargo japonais": "L'embargo japonais n'est pas évoqué ici.",
+        "Une épidémie de choléra": "Le choléra n'est pas mentionné à propos de 1942."
+      }
+    },
+    {
+      "question": "Sous quel nom la Thaïlande annexe-t-elle les États Shan birmans ?",
+      "options": [
+        "Saharat Thai Doem",
+        "Sirat Malai",
+        "Phra Tabong",
+        "Nakhon Champassak"
+      ],
+      "answer": 0,
+      "evidence": "l'armée thaïlandaise Phayap a été autorisée à envahir la partie des États Shan et des États Karenni de Birmanie qui a été annexée sous le nom de Saharat Thai Doem.",
+      "kind": "place",
+      "why": {
+        "Saharat Thai Doem": "Saharat Thai Doem désigne les territoires birmans annexés.",
+        "Sirat Malai": "Sirat Malai désigne les quatre États malais du nord.",
+        "Phra Tabong": "Phra Tabong est l'ancien nom de Battambang, au Cambodge.",
+        "Nakhon Champassak": "Nakhon Champassak est une province prise au Laos."
+      }
+    }
+  ]
+}

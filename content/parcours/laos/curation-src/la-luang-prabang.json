@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année le royaume de Luang Prabang se constitue-t-il au démembrement du Lan Xang ?",
-      "o": ["1707", "1713", "1893", "1941"],
+      "o": [
+        "1707",
+        "1713",
+        "1893",
+        "1941"
+      ],
       "a": 0,
       "e": "Le royaume de Luang Prabang est l'un des trois petits États (avec ceux de Vientiane et de Champassak) qui se sont constitués lors du démembrement du royaume de Lan Xang en 1707.",
       "kind": "date",
@@ -14,37 +19,56 @@
       ]
     },
     {
-      "q": "Quelle est la capitale du royaume de Luang Prabang ?",
-      "o": ["Luang Prabang", "Vientiane", "Champassak", "Khong"],
+      "q": "De quel roi les fondateurs du royaume sont-ils les petits-fils ?",
+      "o": [
+        "Surinyavongsa",
+        "Sisavang Vong",
+        "Oun Kham",
+        "Kingkitsarath"
+      ],
       "a": 0,
-      "e": "Il avait pour capitale Luang Prabang.",
-      "kind": "place",
+      "e": "Le royaume s'est formé lorsque deux petits-fils du roi Surinyavongsa, qui contestaient l'autorité de leur cousin Sai Ong Hué (successeur à Vientiane de l'usurpateur Tian Thala), s'établissent à Luang Prabang.",
+      "kind": "person",
+      "f": "Surinyavongsa",
+      "frole": "roi dont les petits-fils fondent le royaume",
       "w": [
-        "Luang Prabang, ville du nord du Laos.",
-        "Vientiane est la capitale du royaume rival.",
-        "Champassak est la capitale du royaume du sud.",
-        "Khong est le chef-lieu du Bas-Laos colonial."
+        "Surinyavongsa règne sur le Lan Xang avant son démembrement.",
+        "Sisavang Vong règne de 1904 à 1959.",
+        "Oun Kham règne à Luang Prabang de 1868 à 1888.",
+        "Kingkitsarath est le premier roi du royaume démembré."
       ]
     },
     {
-      "q": "En quelle année les Birmans envahissent-ils et pillent-ils le royaume ?",
-      "o": ["1753", "1791", "1887", "1893"],
+      "q": "De quel roi le prince Unkéo est-il le fils cadet ?",
+      "o": [
+        "Manthaturath",
+        "Oun Kham",
+        "Sisavang Vong",
+        "Kingkitsarath"
+      ],
       "a": 0,
-      "e": "En 1753, le royaume est envahi et pillé par les Birmans qui s'étaient assurés la neutralité du roi de Vientiane.",
-      "kind": "date",
+      "e": "L'autorité des rois de Luang Prabang était si faible qu'ils durent se reconnaitre vassaux de la Birmanie puis du royaume de Thaïlande mais également partager au le pouvoir avec la lignée de vice-rois héréditaires, issue du prince Unkéo (mort en 1850 à Bangkok), fils cadet du roi Manthaturath.",
+      "kind": "person",
+      "f": "Manthaturath",
+      "frole": "roi de Luang Prabang, père du prince Unkéo",
       "w": [
-        "1753 : invasion et pillage birmans.",
-        "1791 : Vientiane envahit le royaume.",
-        "1887 : les Pavillons Noirs dévastent le pays.",
-        "1893 : passage sous influence française."
+        "Manthaturath règne de 1819 à 1837.",
+        "Oun Kham est le roi qui entre dans le giron français.",
+        "Sisavang Vong signe le traité de 1941.",
+        "Kingkitsarath règne au début du XVIIIe siècle."
       ]
     },
     {
       "q": "Qui dévaste le royaume en 1887 ?",
-      "o": ["Les Pavillons Noirs", "Les Birmans", "Les Siamois", "Les Français"],
+      "o": [
+        "Les Pavillons Noirs",
+        "Les Birmans",
+        "Les Siamois",
+        "Les Français"
+      ],
       "a": 0,
       "e": "Dévasté par les Pavillons Noirs en 1887, le royaume, afin de se prémunir contre une annexion définitive par la Thaïlande, entre dans le giron français en 1893 sans qu'aucun protectorat ne soit formellement établi.",
-      "kind": "person",
+      "kind": "concept",
       "w": [
         "Les Pavillons Noirs dévastent le royaume en 1887.",
         "Les Birmans l'avaient pillé en 1753.",
@@ -54,7 +78,12 @@
     },
     {
       "q": "Avec qui Sisavang Vong conclut-il le traité du 29 août 1941 ?",
-      "o": ["Le maréchal Pétain", "Le roi Chulalongkorn", "L'amiral Decoux", "Rama III"],
+      "o": [
+        "Le maréchal Pétain",
+        "Le roi Chulalongkorn",
+        "L'amiral Decoux",
+        "Rama III"
+      ],
       "a": 0,
       "e": "Il faudra attendre pour cela le traité du 29 août 1941, conclu entre Sisavang Vong et le maréchal Pétain afin de dédommager le souverain des pertes subies du fait de l'agression thaïlandaise",
       "kind": "person",
@@ -63,7 +92,9 @@
         "Chulalongkorn est le roi de Siam du début du XXe siècle.",
         "Decoux gouverne l'Indochine de 1940 à 1945.",
         "Rama III règne à Bangkok au début du XIXe siècle."
-      ]
+      ],
+      "f": "Sisavang Vong",
+      "frole": "roi qui signe le traité de 1941"
     }
   ]
 }

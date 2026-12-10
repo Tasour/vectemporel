@@ -1,21 +1,33 @@
 {
   "questions": [
     {
-      "q": "En quelle année Anouvong devient-il roi de Vientiane ?",
-      "o": ["1805", "1819", "1824", "1835"],
+      "q": "Quel titre Anouvong détient-il à Vientiane ?",
+      "o": [
+        "Dernier roi de Vieng Chang",
+        "Premier roi de Vieng Chang",
+        "Vice-roi de Luang Prabang",
+        "Roi du Siam"
+      ],
       "a": 0,
       "e": "Anouvong (เจ้าอนุวงศ์), Chao Anou ou Saya-Sethathirath III (1767-1829) fut le dernier roi de Vieng Chang (Vientiane) entre 1805 et 1828.",
-      "kind": "date",
+      "kind": "person",
+      "f": "Anouvong",
+      "frole": "dernier roi de Vientiane",
       "w": [
-        "1805 : début de son règne sur Vientiane.",
-        "1819 : début de la construction du Vat Sisakhet.",
-        "1824 : fin de la construction du Vat Sisakhet.",
-        "1835 : date de mort donnée par la liste des rois."
+        "Anouvong est le dernier roi de Vieng Chang (Vientiane).",
+        "Le premier roi de Vieng Chang est Sai Ong Hué, au début du XVIIIe siècle.",
+        "Le vice-roi de Luang Prabang est alors Bounkhong.",
+        "Le roi du Siam est Rama III."
       ]
     },
     {
       "q": "À quel frère Anouvong succède-t-il sur le trône ?",
-      "o": ["Inthavong", "Sai Ong Hué", "Rama III", "Tian Thala"],
+      "o": [
+        "Inthavong",
+        "Sai Ong Hué",
+        "Rama III",
+        "Tian Thala"
+      ],
       "a": 0,
       "e": "Il succéda à son frère Inthavong (เจ้าอินทวงศ์).",
       "kind": "person",
@@ -24,11 +36,18 @@
         "Sai Ong Hué fonde la lignée au début du XVIIIe siècle.",
         "Rama III est le souverain thaï qui le combat.",
         "Tian Thala usurpe le trône en 1694."
-      ]
+      ],
+      "f": "Inthavong",
+      "frole": "frère et prédécesseur d'Anouvong"
     },
     {
       "q": "Quel temple Anouvong fait-il construire à Vientiane entre 1819 et 1824 ?",
-      "o": ["Le Vat Sisakhet", "Le Pha That Luang", "Le Vat Simuang", "Le Patuxai"],
+      "o": [
+        "Le Vat Sisakhet",
+        "Le Pha That Luang",
+        "Le Vat Simuang",
+        "Le Patuxai"
+      ],
       "a": 0,
       "e": "Il fit construire le Vat Sisakhet de Vientiane entre 1819 et 1824.",
       "kind": "event",
@@ -41,7 +60,12 @@
     },
     {
       "q": "Qui ordonne à ses troupes de piller Vientiane ?",
-      "o": ["Rama III", "Chulalongkorn", "Sisavang Vong", "Surinyavongsa"],
+      "o": [
+        "Rama III",
+        "Chulalongkorn",
+        "Sisavang Vong",
+        "Surinyavongsa"
+      ],
       "a": 0,
       "e": "Le souverain thaï Rama III ordonna à ses troupes de piller la ville.",
       "kind": "person",
@@ -50,11 +74,18 @@
         "Chulalongkorn règne à la fin du XIXe siècle.",
         "Sisavang Vong est roi de Luang Prabang au XXe siècle.",
         "Surinyavongsa règne au XVIIe siècle."
-      ]
+      ],
+      "f": "Rama III",
+      "frole": "roi du Siam qui ordonne le pillage"
     },
     {
       "q": "Où Anouvong meurt-il prisonnier, dans une cage de fer ?",
-      "o": ["Bangkok", "Hué", "Vientiane", "Nakhon Ratchasima"],
+      "o": [
+        "Bangkok",
+        "Hué",
+        "Vientiane",
+        "Nakhon Ratchasima"
+      ],
       "a": 0,
       "e": "Anouvong mourut prisonnier à Bangkok, dans une cage de fer.",
       "kind": "place",

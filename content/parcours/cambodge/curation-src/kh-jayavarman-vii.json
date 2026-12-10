@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année Jayavarman VII commence-t-il à régner ?",
-      "o": ["1181", "1113", "1150", "1177"],
+      "o": [
+        "1181",
+        "1113",
+        "1150",
+        "1177"
+      ],
       "a": 0,
       "e": "Il régna de 1181 à 1218 ou 1219",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quel temple d'État Jayavarman VII fait-il construire après la reconstruction de Yasodharapura ?",
-      "o": ["le Bayon", "Ta Prohm", "Preah Khan", "le Neak Pean"],
+      "o": [
+        "le Bayon",
+        "Ta Prohm",
+        "Preah Khan",
+        "le Neak Pean"
+      ],
       "a": 0,
       "e": "Le Bayon, nouveau temple d'État, renouvelle le genre des temples montagnes.",
       "kind": "place",
@@ -28,7 +38,12 @@
     },
     {
       "q": "À quel courant du bouddhisme les temples de Jayavarman VII sont-ils consacrés ?",
-      "o": ["bouddhisme mahāyāna", "bouddhisme theravāda", "hindouisme shivaïte", "brahmanisme védique"],
+      "o": [
+        "bouddhisme mahāyāna",
+        "bouddhisme theravāda",
+        "hindouisme shivaïte",
+        "brahmanisme védique"
+      ],
       "a": 0,
       "e": "Si tous ces temples sont consacrés au bouddhisme mahāyāna",
       "kind": "concept",
@@ -41,7 +56,12 @@
     },
     {
       "q": "De quel roi Jayavarman VII est-il le fils ?",
-      "o": ["Dharanindra Varman II", "Yaçovarman II", "Suryavarman II", "Indravarman III"],
+      "o": [
+        "Dharanindra Varman II",
+        "Yaçovarman II",
+        "Suryavarman II",
+        "Indravarman III"
+      ],
       "a": 0,
       "e": "Il était le fils de Dharanindra Varman II.",
       "kind": "person",
@@ -50,11 +70,18 @@
         "Yaçovarman II lui succède puis est assassiné en 1165 ou 1166.",
         "Suryavarman II règne de 1113 à 1150.",
         "Indravarman III règne à la fin du XIIIe siècle."
-      ]
+      ],
+      "f": "Dharanindra Varman II",
+      "frole": "père de Jayavarman VII"
     },
     {
       "q": "Où Jayavarman VII s'exile-t-il après le meurtre de Yaçovarman II ?",
-      "o": ["au Champā", "au Siam", "au Đại Việt", "à Sri Lanka"],
+      "o": [
+        "au Champā",
+        "au Siam",
+        "au Đại Việt",
+        "à Sri Lanka"
+      ],
       "a": 0,
       "e": "il s'exile avec sa famille au Champā",
       "kind": "place",
@@ -67,7 +94,12 @@
     },
     {
       "q": "À la mémoire de qui Jayavarman VII fait-il ériger Ta Prohm ?",
-      "o": ["sa mère", "son père", "son épouse principale", "son fils aîné"],
+      "o": [
+        "sa mère",
+        "son père",
+        "son épouse principale",
+        "son fils aîné"
+      ],
       "a": 0,
       "e": "Ta Prohm en mémoire de sa mère et de son maître spirituel",
       "kind": "concept",
@@ -80,7 +112,12 @@
     },
     {
       "q": "Quel temple nilomètre est posé au centre d'un baray à l'est du Preah Khan ?",
-      "o": ["le Neak Pean", "le Mebon oriental", "le Pre Rup", "le Baphuon"],
+      "o": [
+        "le Neak Pean",
+        "le Mebon oriental",
+        "le Pre Rup",
+        "le Baphuon"
+      ],
       "a": 0,
       "e": "est bâti un Baray au centre duquel est posé un temple nilomètre, le Neak Pean",
       "kind": "place",
@@ -92,21 +129,33 @@
       ]
     },
     {
-      "q": "Quelle cité-forteresse Jayavarman VII fait-il achever pour servir de capitale ?",
-      "o": ["Angkor Thom", "Angkor Vat", "Koh Ker", "Hariharalaya"],
+      "q": "Quel roi est le dernier grand roi bâtisseur de l'empire khmer ?",
+      "o": [
+        "Jayavarman VII",
+        "Suryavarman II",
+        "Yasovarman Ier",
+        "Indravarman III"
+      ],
       "a": 0,
-      "e": "qui a aussi servi de capitale en attendant l’achèvement d’Angkor Thom",
-      "kind": "place",
+      "e": "Jayavarman VII (, né à une date inconnue (avant 1150), mort en 1218 ou 1219, est le dernier grand roi bâtisseur de l'empire khmer.",
+      "kind": "person",
+      "f": "Jayavarman VII",
+      "frole": "dernier grand roi bâtisseur d'Angkor",
       "w": [
-        "Angkor Thom est la capitale fortifiée qu'il fait achever.",
-        "Angkor Vat est un temple, non une cité.",
-        "Koh Ker fut une capitale temporaire au Xe siècle.",
-        "Hariharalaya est la capitale des premiers rois d'Angkor."
+        "Jayavarman VII meurt en 1218 ou 1219 après un règne bâtisseur.",
+        "Suryavarman II construit Angkor Vat au XIIe siècle.",
+        "Yasovarman Ier fonde Yasodharapura vers 889.",
+        "Indravarman III règne à la fin du XIIIe siècle, après lui."
       ]
     },
     {
       "q": "Sous quel nom le fils successeur de Jayavarman VII règne-t-il ?",
-      "o": ["Indravarman II", "Indravarman III", "Jayavarman VIII", "Suryakumara"],
+      "o": [
+        "Indravarman II",
+        "Indravarman III",
+        "Jayavarman VIII",
+        "Suryakumara"
+      ],
       "a": 0,
       "e": "successeur de leur père sous le nom d'Indravarman II",
       "kind": "person",
@@ -115,11 +164,18 @@
         "Indravarman III règne à la fin du XIIIe siècle.",
         "Jayavarman VIII règne après Indravarman III.",
         "Suryakumara est un prince héritier, mort avant de régner."
-      ]
+      ],
+      "f": "Indravarman II",
+      "frole": "fils et successeur de Jayavarman VII"
     },
     {
       "q": "Jusqu'où Jayavarman VII étend-il son territoire vers le nord ?",
-      "o": ["jusqu'à la région de l'actuelle Vientiane", "jusqu'au delta du Mékong", "jusqu'à la péninsule Malaise", "jusqu'au bassin de l'Irrawaddy"],
+      "o": [
+        "jusqu'à la région de l'actuelle Vientiane",
+        "jusqu'au delta du Mékong",
+        "jusqu'à la péninsule Malaise",
+        "jusqu'au bassin de l'Irrawaddy"
+      ],
       "a": 0,
       "e": "au nord, s’implante jusqu’à la région de l’actuelle Vientiane",
       "kind": "place",

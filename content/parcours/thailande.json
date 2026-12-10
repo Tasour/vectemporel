@@ -251,10 +251,11 @@
                   "title": "Monarchie thaïlandaise",
                   "lang": "fr",
                   "minutes": 9,
-                  "objective": "Situer le rôle de la monarchie",
+                  "objective": "Comprendre le rôle institutionnel de la monarchie",
                   "focus": {
                     "year": 1900
-                  }
+                  },
+                  "figureException": "L'article « Monarchie thaïlandaise » ne nomme aucun individu : il décrit l'institution et la dynastie sans citer un seul roi."
                 }
               ]
             }
@@ -354,10 +355,10 @@
               "blocks": [
                 {
                   "id": "th-tigres",
-                  "title": "Tigres asiatiques",
+                  "title": "Prem Tinsulanonda",
                   "lang": "fr",
                   "minutes": 10,
-                  "objective": "Comprendre l’industrialisation",
+                  "objective": "Comprendre le développement des années 1980",
                   "focus": {
                     "year": 1980
                   }

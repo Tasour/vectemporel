@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "Le roi Ramathibodi Ier (Uthong) fait de la ville d’Ayutthaya (อยุธยา) la capitale de son royaume en 1351",
       "kind": "person",
+      "f": "Ramathibodi Ier",
+      "frole": "fondateur d'Ayutthaya en 1351",
       "why": {
         "Ramathibodi Ier": "Ramathibodi Ier fonde la capitale sur une île du fleuve.",
         "Naresuan": "Naresuan règne de 1590 à 1605 et étend le royaume.",
@@ -83,6 +85,8 @@
       "answer": 0,
       "evidence": "Le roi birman Bayinnaung prit la ville en 1569",
       "kind": "person",
+      "f": "Bayinnaung",
+      "frole": "roi birman qui prend la ville en 1569",
       "why": {
         "Bayinnaung": "Bayinnaung prend la ville en 1569 et impose sa suzeraineté.",
         "Hsinbyushin": "Hsinbyushin détruit la ville en 1767.",
@@ -101,6 +105,8 @@
       "answer": 0,
       "evidence": "Un des généraux d'Ayutthaya, Taksin, libéra rapidement le pays (1767-1782).",
       "kind": "person",
+      "f": "Taksin",
+      "frole": "général qui libère le pays en 1767",
       "why": {
         "Taksin": "Taksin chasse les Birmans et gouverne de 1767 à 1782.",
         "Rama Ier": "Rama Ier fonde la dynastie Chakri après lui.",

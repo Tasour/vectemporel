@@ -3,37 +3,37 @@
     {
       "question": "Quand le gouvernement républicain du Cambodge est-il renversé à Phnom Penh ?",
       "options": [
-        "17 avril 1975",
-        "18 mars 1969",
-        "3 mai 1965",
-        "5 mai 1970"
+        "1975",
+        "1969",
+        "1965",
+        "1970"
       ],
       "answer": 0,
       "evidence": "Après cinq années de combats acharnés, qui causèrent des pertes massives en vies humaines, la destruction de l'économie, la famine de la population et des atrocités sans nom, le gouvernement républicain du Cambodge fut renversé le 17 avril 1975 lorsque les Khmers rouges, victorieux, proclamèrent la création du Kampuchéa démocratique.",
       "kind": "date",
       "why": {
-        "17 avril 1975": "La République khmère tombe le 17 avril 1975, cinq ans après le coup d'État.",
-        "18 mars 1969": "Le 18 mars 1969 est la première frappe des B-52 sur les sanctuaires.",
-        "3 mai 1965": "Le 3 mai 1965, Sihanouk rompt avec les États-Unis.",
-        "5 mai 1970": "Le 5 mai 1970 voit la mise en place du FUNK."
+        "1965": "Le 3 mai 1965, Sihanouk rompt avec les États-Unis.",
+        "1969": "Le 18 mars 1969 est la première frappe des B-52 sur les sanctuaires.",
+        "1970": "Le 5 mai 1970 voit la mise en place du FUNK.",
+        "1975": "La République khmère tombe le 17 avril 1975, cinq ans après le coup d'État."
       }
     },
     {
       "question": "Quand Sihanouk rompt-il ses relations diplomatiques avec les États-Unis ?",
       "options": [
-        "3 mai 1965",
-        "18 mars 1969",
-        "17 avril 1975",
-        "5 mai 1970"
+        "1965",
+        "1969",
+        "1975",
+        "1970"
       ],
       "answer": 0,
       "evidence": "Le 3 mai 1965, Sihanouk avait rompu ses relations diplomatiques avec les États-Unis, mis un terme à l'acheminement de l'aide américaine et s'était tourné notamment vers la république populaire de Chine et l'Union soviétique pour négocier une aide économique et militaire.",
       "kind": "date",
       "why": {
-        "3 mai 1965": "Il rompt avec Washington en 1965 et se tourne vers la Chine et l'URSS.",
-        "18 mars 1969": "1969 marque le début des bombardements américains secrets.",
-        "17 avril 1975": "1975 est la chute de Phnom Penh.",
-        "5 mai 1970": "1970 est l'année du coup d'État de Lon Nol et du FUNK."
+        "1965": "Il rompt avec Washington en 1965 et se tourne vers la Chine et l'URSS.",
+        "1969": "1969 marque le début des bombardements américains secrets.",
+        "1970": "1970 est l'année du coup d'État de Lon Nol et du FUNK.",
+        "1975": "1975 est la chute de Phnom Penh."
       }
     },
     {
@@ -171,19 +171,19 @@
     {
       "question": "Quand Lon Nol demande-t-il à l'Assemblée nationale de statuer sur le sort du prince ?",
       "options": [
-        "18 mars 1970",
-        "18 mars 1969",
-        "3 mai 1965",
-        "17 avril 1975"
+        "1970",
+        "1969",
+        "1965",
+        "1975"
       ],
       "answer": 0,
       "evidence": "Le 18 mars 1970, Lon Nol demanda que l'Assemblée nationale statue sur le futur du leadership du prince sur la nation.",
       "kind": "date",
       "why": {
-        "18 mars 1970": "Le 18 mars 1970 ouvre la procédure qui dépose Sihanouk.",
-        "18 mars 1969": "Le 18 mars 1969 est la première frappe secrète des B-52.",
-        "3 mai 1965": "Le 3 mai 1965 est la rupture avec les États-Unis.",
-        "17 avril 1975": "Le 17 avril 1975 est la chute de Phnom Penh."
+        "1965": "Le 3 mai 1965 est la rupture avec les États-Unis.",
+        "1969": "Le 18 mars 1969 est la première frappe secrète des B-52.",
+        "1970": "Le 18 mars 1970 ouvre la procédure qui dépose Sihanouk.",
+        "1975": "Le 17 avril 1975 est la chute de Phnom Penh."
       }
     }
   ]

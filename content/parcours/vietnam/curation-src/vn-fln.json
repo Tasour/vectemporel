@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Contre quel régime le FNL rassemble-t-il ses opposants entre 1955 et 1975 ?",
+      "o": [
+        "Ngô Đình Diệm",
+        "Bảo Đại",
+        "Hô Chi Minh",
+        "Nguyễn Thị Bình"
+      ],
+      "a": 0,
+      "e": "Il rassemble, entre 1955 et 1975, des adversaires du régime sud-vietnamien de Ngô Đình Diệm",
+      "kind": "person",
+      "f": "Ngô Đình Diệm",
+      "frole": "chef du régime sud-vietnamien combattu par le FNL",
+      "w": [
+        "Le FNL se forme contre le régime de Ngô Đình Diệm et ses successeurs.",
+        "Bảo Đại est écarté du pouvoir dès 1955.",
+        "Hô Chi Minh dirige le Nord, allié objectif du FNL.",
+        "Nguyễn Thị Bình est la représentante du FNL à Paris."
+      ]
+    },
+    {
+      "q": "Quel nom péjoratif donné par ses adversaires désigne le FNL ?",
+      "o": [
+        "Việt Cộng",
+        "Việt Minh",
+        "Victor Charlie",
+        "Khmer Issarak"
+      ],
+      "a": 0,
+      "e": "et également désigné sous le nom de « Việt Cộng » (dénomination péjorative initialement utilisée par ses adversaires, également orthographiée « Viet-Cong » ou « Vietcong »).",
+      "kind": "concept",
+      "w": [
+        "« Việt Cộng » est le nom que ses adversaires donnent au FNL.",
+        "Le Việt Minh est la ligue indépendantiste de 1945 à 1954.",
+        "Victor Charlie est le code radio américain pour désigner le Việt Cộng.",
+        "Le Khmer Issarak est un mouvement indépendantiste cambodgien."
+      ]
+    },
+    {
+      "q": "Qui signe au nom du FNL les accords de paix de Paris en 1973 ?",
+      "o": [
+        "Nguyễn Thị Bình",
+        "Hô Chi Minh",
+        "Ngô Đình Diệm",
+        "Bảo Đại"
+      ],
+      "a": 0,
+      "e": "Nguyễn Thị Bình signa au nom du FNL les accords de paix de Paris en 1973 au côté de Lê Đức Thọ et Henry Kissinger, à la suite de l’échec américain dans la recherche d'une victoire militaire décisive.",
+      "kind": "person",
+      "f": "Nguyễn Thị Bình",
+      "frole": "signataire des accords de Paris pour le FNL",
+      "w": [
+        "Nguyễn Thị Bình signe pour le FNL aux côtés de Lê Đức Thọ et Kissinger.",
+        "Hô Chi Minh meurt en 1969, avant les accords de Paris.",
+        "Ngô Đình Diệm est renversé et tué en 1963.",
+        "Bảo Đại vit en exil depuis 1955."
+      ]
+    },
+    {
+      "q": "En quelle année le FNL proclame-t-il le Gouvernement révolutionnaire provisoire ?",
+      "o": [
+        "1969",
+        "1968",
+        "1973",
+        "1975"
+      ],
+      "a": 0,
+      "e": "Le 8 juin 1969, le FNL proclame le Gouvernement révolutionnaire provisoire de la république du Sud Vietnam",
+      "kind": "date",
+      "w": [
+        "Le Gouvernement révolutionnaire provisoire est proclamé le 8 juin 1969.",
+        "1968 est l'année de l'offensive du Tết.",
+        "1973 est l'année des accords de paix de Paris.",
+        "1975 est l'année de la chute de Saïgon."
+      ]
+    },
+    {
+      "q": "Quel est le bilan stratégique de l'offensive du Tết pour le FNL ?",
+      "o": [
+        "Un échec stratégique",
+        "Une victoire militaire décisive",
+        "Une reddition négociée",
+        "Un succès sans pertes"
+      ],
+      "a": 0,
+      "e": "L'offensive du Tết de 1968 préparée par Giap sur les grandes villes du Vietnam du Sud est un échec stratégique, l'armée américaine et les troupes sud-vietnamiennes reprenant rapidement le terrain perdu dans des conditions de guerre plus conventionnelles.",
+      "kind": "concept",
+      "w": [
+        "Militairement, l'offensive du Tết est un échec stratégique pour le FNL.",
+        "Les Américains et l'armée sud-vietnamienne reprennent vite le terrain perdu.",
+        "Le FNL ne se rend pas : il obtient au contraire un gain politique.",
+        "L'offensive est très coûteuse pour les forces communistes."
+      ]
+    },
+    {
+      "q": "Par quelle voie le FNL est-il ravitaillement en armes depuis le Nord ?",
+      "o": [
+        "La piste Hô Chi Minh",
+        "La route Mandarine",
+        "Le fleuve Mékong",
+        "La route coloniale 1"
+      ],
+      "a": 0,
+      "e": "Le ravitaillement se fait le long de la frontière au Laos et au Cambodge, par la piste Hô Chi Minh, avec de l'armement fourni par l'URSS et la Chine.",
+      "kind": "place",
+      "w": [
+        "La piste Hô Chi Minh longe la frontière laotienne et cambodgienne.",
+        "La route Mandarine est l'axe côtier du Centre, trop exposé.",
+        "Le Mékong traverse le delta, contrôlé par Saïgon.",
+        "La route coloniale 1 est la grande route côtière, sous contrôle sudiste."
+      ]
+    },
+    {
+      "q": "Quelle part des pertes américaines est due aux mines et pièges artisanaux du FNL ?",
+      "o": [
+        "Près de 10 pour cent",
+        "Près de 25 pour cent",
+        "Près de 40 pour cent",
+        "Près de 5 pour cent"
+      ],
+      "a": 0,
+      "e": "Ils disséminent des mines et des pièges artisanaux dans la jungle, qui sont responsables de près de 10 pour cent des pertes américaines.",
+      "kind": "number",
+      "w": [
+        "Les mines et pièges artisanaux causent près de 10 pour cent des pertes américaines.",
+        "25 pour cent double presque le chiffre donné par l'article.",
+        "40 pour cent est très supérieur au chiffre de l'article.",
+        "5 pour cent est deux fois plus faible que le chiffre de l'article."
+      ]
+    },
+    {
+      "q": "D'où vient le terme Việt Cộng ?",
+      "o": [
+        "De Việt Nam Cộng-sản",
+        "De Việt Nam Cộng hòa",
+        "De Việt Minh Cộng sản",
+        "De Front national communiste"
+      ],
+      "a": 0,
+      "e": "C'est une contraction de Việt Nam Cộng-sản (« communiste vietnamien »).",
+      "kind": "concept",
+      "w": [
+        "Việt Cộng contracte Việt Nam Cộng-sản, « communiste vietnamien ».",
+        "Việt Nam Cộng hòa désigne la république du Viêt Nam au Sud.",
+        "Việt Minh Cộng sản n'est pas la forme d'origine du terme.",
+        "Le nom officiel du FNL n'entre pas dans cette contraction."
+      ]
+    },
+    {
+      "q": "Quel dirigeant communiste sert de bannière au FNL ?",
+      "o": [
+        "Hô Chi Minh",
+        "Ngô Đình Diệm",
+        "Bảo Đại",
+        "Nguyễn Thị Bình"
+      ],
+      "a": 0,
+      "e": "Le FNL incita tous les Vietnamiens à le rejoindre pour réaliser l'unité du Vietnam, sous la bannière du régime communiste de Hô Chi Minh.",
+      "kind": "person",
+      "f": "Hô Chi Minh",
+      "frole": "dirigeant dont le FNL revendique la bannière",
+      "w": [
+        "Le FNL se réclame du régime communiste de Hô Chi Minh.",
+        "Ngô Đình Diệm est le chef du régime que le FNL combat.",
+        "Bảo Đại est l'ancien empereur écarté en 1955.",
+        "Nguyễn Thị Bình signe pour le FNL à Paris en 1973."
+      ]
+    },
+    {
+      "q": "Quand l'unification officielle du Vietnam est-elle proclamée après la guerre ?",
+      "o": [
+        "Le 2 juillet 1976",
+        "Le 30 avril 1975",
+        "Le 2 mars 1973",
+        "Le 8 juin 1969"
+      ],
+      "a": 0,
+      "e": "puis l'unification officielle du Vietnam le 2 juillet 1976.",
+      "kind": "event",
+      "w": [
+        "L'unification officielle est proclamée le 2 juillet 1976.",
+        "Le 30 avril 1975 est la chute de Saïgon, la fin des combats.",
+        "Le 2 mars 1973 est la signature des accords de Paris selon l'article.",
+        "Le 8 juin 1969 est la proclamation du Gouvernement révolutionnaire provisoire."
+      ]
+    }
+  ]
+}

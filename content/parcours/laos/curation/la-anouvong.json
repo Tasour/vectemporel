@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année Anouvong devient-il roi de Vientiane ?",
+      "question": "Quel titre Anouvong détient-il à Vientiane ?",
       "options": [
-        "1805",
-        "1819",
-        "1824",
-        "1835"
+        "Dernier roi de Vieng Chang",
+        "Premier roi de Vieng Chang",
+        "Vice-roi de Luang Prabang",
+        "Roi du Siam"
       ],
       "answer": 0,
       "evidence": "Anouvong (เจ้าอนุวงศ์), Chao Anou ou Saya-Sethathirath III (1767-1829) fut le dernier roi de Vieng Chang (Vientiane) entre 1805 et 1828.",
-      "kind": "date",
+      "kind": "person",
+      "f": "Anouvong",
+      "frole": "dernier roi de Vientiane",
       "why": {
-        "1805": "1805 : début de son règne sur Vientiane.",
-        "1819": "1819 : début de la construction du Vat Sisakhet.",
-        "1824": "1824 : fin de la construction du Vat Sisakhet.",
-        "1835": "1835 : date de mort donnée par la liste des rois."
+        "Dernier roi de Vieng Chang": "Anouvong est le dernier roi de Vieng Chang (Vientiane).",
+        "Premier roi de Vieng Chang": "Le premier roi de Vieng Chang est Sai Ong Hué, au début du XVIIIe siècle.",
+        "Vice-roi de Luang Prabang": "Le vice-roi de Luang Prabang est alors Bounkhong.",
+        "Roi du Siam": "Le roi du Siam est Rama III."
       }
     },
     {
@@ -29,6 +31,8 @@
       "answer": 0,
       "evidence": "Il succéda à son frère Inthavong (เจ้าอินทวงศ์).",
       "kind": "person",
+      "f": "Inthavong",
+      "frole": "frère et prédécesseur d'Anouvong",
       "why": {
         "Inthavong": "Inthavong, son frère, règne de 1795 à 1805.",
         "Sai Ong Hué": "Sai Ong Hué fonde la lignée au début du XVIIIe siècle.",
@@ -65,6 +69,8 @@
       "answer": 0,
       "evidence": "Le souverain thaï Rama III ordonna à ses troupes de piller la ville.",
       "kind": "person",
+      "f": "Rama III",
+      "frole": "roi du Siam qui ordonne le pillage",
       "why": {
         "Rama III": "Rama III ordonne le pillage de la ville.",
         "Chulalongkorn": "Chulalongkorn règne à la fin du XIXe siècle.",

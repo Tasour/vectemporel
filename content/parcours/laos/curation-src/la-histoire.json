@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année le Siam reconnaît-il par traité le protectorat français au Laos ?",
-      "o": ["1893", "1946", "1953", "1975"],
+      "o": [
+        "1893",
+        "1946",
+        "1953",
+        "1975"
+      ],
       "a": 0,
       "e": "Des navires de guerre français bloquent Bangkok pour contraindre les Siamois à signer, en 1893, un traité par lequel ils reconnaissent le protectorat que les Français ont instauré au Laos.",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Qui fonde le gouvernement provisoire du Pathet Lao en août 1950 ?",
-      "o": ["Souphanouvong", "Kaysone Phomvihane", "Phetsarath Rattanavongsa", "Souvanna Phouma"],
+      "o": [
+        "Souphanouvong",
+        "Kaysone Phomvihane",
+        "Phetsarath Rattanavongsa",
+        "Souvanna Phouma"
+      ],
       "a": 0,
       "e": "En août 1950, Souphanouvong fonde, avec le soutien du Việt Minh, le gouvernement provisoire du Pathet Lao.",
       "kind": "person",
@@ -24,11 +34,18 @@
         "Kaysone Phomvihane dirige le Parti révolutionnaire du peuple lao.",
         "Phetsarath Rattanavongsa forme le gouvernement Lao Issara en 1945.",
         "Souvanna Phouma est le premier ministre neutraliste."
-      ]
+      ],
+      "f": "Souphanouvong",
+      "frole": "fondateur du gouvernement du Pathet Lao"
     },
     {
       "q": "Quels accords instaurent un cessez-le-feu au Laos en février 1973 ?",
-      "o": ["Les accords de Vientiane", "Les accords de Genève", "Les accords de Paris", "Les accords de Tokyo"],
+      "o": [
+        "Les accords de Vientiane",
+        "Les accords de Genève",
+        "Les accords de Paris",
+        "Les accords de Tokyo"
+      ],
       "a": 0,
       "e": "En février 1973, suivant d'un mois la signature des accords de Paris qui prévoient un cessez-le-feu précaire au Sud-Vietnam, les accords de Vientiane instaurent également au Laos un cessez-le-feu, et à partir de 1974, la formation d'un gouvernement d'union nationale.",
       "kind": "event",
@@ -41,7 +58,12 @@
     },
     {
       "q": "Sous la conduite de qui les communistes laotiens écartent-ils les autres tendances en 1975 ?",
-      "o": ["Kaysone Phomvihane", "Souphanouvong", "Souvanna Phouma", "Phetsarath Rattanavongsa"],
+      "o": [
+        "Kaysone Phomvihane",
+        "Souphanouvong",
+        "Souvanna Phouma",
+        "Phetsarath Rattanavongsa"
+      ],
       "a": 0,
       "e": "À leur suite, les communistes laotiens, sous la conduite de Kaysone Phomvihane, dirigeant du Parti révolutionnaire du peuple lao depuis les années 1950, écartent les autres tendances du pouvoir dans le courant de l'année 1975.",
       "kind": "person",
@@ -50,11 +72,18 @@
         "Souphanouvong devient président de la République en 1975.",
         "Souvanna Phouma est le premier ministre neutraliste malade.",
         "Phetsarath a dirigé le Lao Issara en 1945."
-      ]
+      ],
+      "f": "Kaysone Phomvihane",
+      "frole": "dirigeant du Parti révolutionnaire du peuple lao"
     },
     {
       "q": "Que signifie le nom Lan Xang ?",
-      "o": ["Million d'éléphants", "Million de buffles", "Million de rizières", "Million d'habitants"],
+      "o": [
+        "Million d'éléphants",
+        "Million de buffles",
+        "Million de rizières",
+        "Million d'habitants"
+      ],
       "a": 0,
       "e": "Le royaume, qui s'étend sur un territoire plus grand que le Laos actuel, porte le nom de Lan Xang, ce qui signifie « (royaume du) million d'éléphants » (et d'une ombrelle, dans la version complète).",
       "kind": "concept",
@@ -67,7 +96,12 @@
     },
     {
       "q": "En quelle année le congrès du Parti introduit-il le « nouveau mécanisme économique » ?",
-      "o": ["1986", "1991", "1997", "2013"],
+      "o": [
+        "1986",
+        "1991",
+        "1997",
+        "2013"
+      ],
       "a": 0,
       "e": "En 1986, le congrès du Parti introduit le « nouveau mécanisme économique », basé sur la décentralisation, l'initiative privée et la vérité des prix.",
       "kind": "date",
@@ -80,7 +114,12 @@
     },
     {
       "q": "En quelle année le Laos adopte-t-il le texte de sa constitution ?",
-      "o": ["1991", "1986", "1997", "2013"],
+      "o": [
+        "1991",
+        "1986",
+        "1997",
+        "2013"
+      ],
       "a": 0,
       "e": "Dépourvu de constitution depuis la proclamation de la République en décembre 1975, le Laos ne commence la préparation d'une constitution qu'en 1989, pour finalement adopter le texte en 1991.",
       "kind": "date",
@@ -92,34 +131,51 @@
       ]
     },
     {
-      "q": "Depuis quelle année le Laos est-il membre de l'ASEAN ?",
-      "o": ["1997", "1986", "1991", "2013"],
+      "q": "Quelle organisation régionale tient son dixième sommet au Laos en 2004 ?",
+      "o": [
+        "L'Association des nations de l'Asie du Sud-Est",
+        "L'Union européenne",
+        "L'Organisation de coopération de Shanghai",
+        "L'Association sud-asiatique de coopération régionale"
+      ],
       "a": 0,
       "e": "Le Laos accueille en 2004 le dixième sommet de l'Association des nations de l'Asie du Sud-Est (ASEAN), dont il est membre depuis 1997.",
-      "kind": "date",
+      "kind": "concept",
       "w": [
-        "1997 : année d'adhésion, sept ans avant le sommet de Vientiane.",
-        "1986 : réforme économique interne, sans lien avec l'ASEAN.",
-        "1991 : année de la constitution.",
-        "2013 : adhésion à l'OMC, pas à l'ASEAN."
+        "L'ASEAN, dont le Laos est membre depuis 1997.",
+        "L'UE ne tient pas de sommet au Laos.",
+        "L'OCS réunit la Chine, la Russie et des États d'Asie centrale.",
+        "La SAARC regroupe l'Inde et ses voisins."
       ]
     },
     {
-      "q": "Quelle part de la population laotienne vivait dans le cadre du village traditionnel ?",
-      "o": ["Presque 90 %", "Environ 66 %", "Environ 50 %", "Environ 80 %"],
+      "q": "Quel roi de Luang Prabang refuse de coopérer avec les indépendantistes ?",
+      "o": [
+        "Sisavang Vong",
+        "Setthathirath",
+        "Anouvong",
+        "Souligna Vongsa"
+      ],
       "a": 0,
-      "e": "Ainsi, presque 90 % de la population laotienne pouvait bénéficier de cette cellule politique privilégiée, démocratique et souveraine, qu'était le village traditionnel.",
-      "kind": "number",
+      "e": "Sisavang Vong, roi de Luang Prabang, refuse cependant de coopérer avec eux et de décréter comme ils le souhaitent l'indépendance du pays, se trouvant en conflit avec son premier ministre, le prince Phetsarath Rattanavongsa.",
+      "kind": "person",
+      "f": "Sisavang Vong",
+      "frole": "roi de Luang Prabang fidèle à la France",
       "w": [
-        "Presque 90 % vivaient dans ce cadre villageois.",
-        "66 % correspond à la part de bouddhistes, pas au village.",
-        "50 % sous-estime fortement la part rurale.",
-        "80 % est proche, mais l'article dit presque 90 %."
+        "Sisavang Vong refuse de proclamer l'indépendance.",
+        "Setthathirath règne au XVIe siècle.",
+        "Anouvong règne à Vientiane au début du XIXe siècle.",
+        "Souligna Vongsa règne au XVIIe siècle."
       ]
     },
     {
       "q": "Où siège la monarchie laotienne pendant le protectorat français ?",
-      "o": ["Luang Prabang", "Vientiane", "Champassak", "Xieng Khouang"],
+      "o": [
+        "Luang Prabang",
+        "Vientiane",
+        "Champassak",
+        "Xieng Khouang"
+      ],
       "a": 0,
       "e": "Une monarchie siège à Luang Prabang, mais ne détient pas la souveraineté sur l'ensemble des pays lao : protectorat français du Laos.",
       "kind": "place",

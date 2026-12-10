@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année les principautés Chenla sont-elles unifiées ?",
-      "o": ["802", "550", "1431", "1863"],
+      "o": [
+        "802",
+        "550",
+        "1431",
+        "1863"
+      ],
       "a": 0,
       "e": "Les principautés Chenla sont unifiées en 802 pour former l'Empire khmer.",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Combien de temps dure l'« Âge sombre » ouvert par la chute d'Angkor ?",
-      "o": ["quatre siècles", "deux siècles", "un siècle", "huit siècles"],
+      "o": [
+        "quatre siècles",
+        "deux siècles",
+        "un siècle",
+        "huit siècles"
+      ],
       "a": 0,
       "e": "La chute de l'empire en 1431 précède un « Âge sombre » qui dure quatre siècles.",
       "kind": "concept",
@@ -28,7 +38,12 @@
     },
     {
       "q": "Quand le pays est-il placé sous la tutelle de l'ONU ?",
-      "o": ["1992", "1991", "1990", "1998"],
+      "o": [
+        "1992",
+        "1991",
+        "1990",
+        "1998"
+      ],
       "a": 0,
       "e": "le pays se trouve placé sous la tutelle de l'Organisation des Nations unies de 1992 à 1993",
       "kind": "date",
@@ -41,20 +56,30 @@
     },
     {
       "q": "Combien de sièges le CPP obtient-il aux législatives de 2008 ?",
-      "o": ["90", "45", "60", "120"],
+      "o": [
+        "90 sièges",
+        "45 sièges",
+        "60 sièges",
+        "120 sièges"
+      ],
       "a": 0,
       "e": "Le CPP a obtenu 90 sièges (58% des suffrages) aux élections législatives de 2008",
       "kind": "number",
       "w": [
         "Le CPP remporte 90 sièges en 2008.",
-        "Quarante-cinq divisent le résultat par deux.",
-        "Soixante sont en dessous du score réel.",
-        "Cent vingt correspondent à l'Assemblée issue de 2023."
+        "Quarante-cinq sièges divisent le résultat par deux.",
+        "Soixante sièges sont en dessous du score réel.",
+        "Cent vingt sièges correspondent à l'Assemblée issue de 2023."
       ]
     },
     {
       "q": "Qui fonde le Parti des droits de l'homme en 2007 ?",
-      "o": ["Kem Sokha", "Sam Rainsy", "Norodom Ranariddh", "Chea Sim"],
+      "o": [
+        "Kem Sokha",
+        "Sam Rainsy",
+        "Norodom Ranariddh",
+        "Chea Sim"
+      ],
       "a": 0,
       "e": "Parti des droits de l'homme : Fondé en 2007 par Kem Sokha afin de promouvoir le pluralisme, la démocratie ainsi que la lutte contre la corruption.",
       "kind": "person",
@@ -63,11 +88,18 @@
         "Sam Rainsy dirige le PSR, principal parti d'opposition.",
         "Ranariddh préside le FUNCINPEC.",
         "Chea Sim codirige le CPP avec Hun Sen."
-      ]
+      ],
+      "f": "Kem Sokha",
+      "frole": "fondateur du Parti des droits de l'homme"
     },
     {
       "q": "Où vit en exil le dirigeant du Parti Sam Rainsy ?",
-      "o": ["à Paris", "à Bangkok", "à Washington", "à Pékin"],
+      "o": [
+        "à Paris",
+        "à Bangkok",
+        "à Washington",
+        "à Pékin"
+      ],
       "a": 0,
       "e": "Dirigé par l'opposant en exil à Paris Sam Rainsy",
       "kind": "place",
@@ -80,7 +112,12 @@
     },
     {
       "q": "Quel parti Norodom Ranariddh préside-t-il ?",
-      "o": ["le FUNCINPEC", "le CPP", "le PSR", "le Parti des droits de l'homme"],
+      "o": [
+        "FUNCINPEC",
+        "CPP",
+        "PSR",
+        "Parti des droits de l'homme"
+      ],
       "a": 0,
       "e": "Norodom Ranariddh : Un des fils de Norodom Sihanouk, président du Parti royaliste FUNCINPEC",
       "kind": "person",
@@ -89,24 +126,36 @@
         "Le CPP est le parti de Hun Sen.",
         "Le PSR est le parti de Sam Rainsy.",
         "Le Parti des droits de l'homme est fondé par Kem Sokha."
-      ]
+      ],
+      "f": "Norodom Ranariddh",
+      "frole": "président du FUNCINPEC"
     },
     {
       "q": "Combien d'hommes compte la Brigade 70, garde personnelle de Hun Sen ?",
-      "o": ["2 000", "5 000", "10 000", "500"],
+      "o": [
+        "2000 hommes",
+        "5000 hommes",
+        "10000 hommes",
+        "500 hommes"
+      ],
       "a": 0,
       "e": "s'est constitué une brigade d'élite spéciale (La Brigade 70 ; de 2000 hommes",
       "kind": "number",
       "w": [
         "La Brigade 70 aligne 2 000 hommes.",
-        "Cinq mille triplent l'effectif réel.",
-        "Dix mille sont hors de proportion.",
-        "Cinq cents correspondent à une simple compagnie."
+        "Cinq mille hommes triplent l'effectif réel.",
+        "Dix mille hommes sont hors de proportion.",
+        "Cinq cents hommes correspondent à une simple compagnie."
       ]
     },
     {
       "q": "Quelle fortune est prêtée au clan de Hun Sen ?",
-      "o": ["entre 500 millions et un milliard de dollars", "entre 5 et 10 millions de dollars", "entre 50 et 100 milliards de dollars", "moins d'un million de dollars"],
+      "o": [
+        "entre 500 millions et un milliard de dollars",
+        "entre 5 et 10 millions de dollars",
+        "entre 50 et 100 milliards de dollars",
+        "moins d'un million de dollars"
+      ],
       "a": 0,
       "e": "Il est à la tête d'un clan dont la fortune est estimée entre 500 millions et un milliard de dollars.",
       "kind": "number",
@@ -119,7 +168,12 @@
     },
     {
       "q": "Qui succède à Hun Sen au poste de Premier ministre en juillet 2023 ?",
-      "o": ["son fils Hun Manet", "Norodom Ranariddh", "Sam Rainsy", "Chea Sim"],
+      "o": [
+        "son fils Hun Manet",
+        "Norodom Ranariddh",
+        "Sam Rainsy",
+        "Chea Sim"
+      ],
       "a": 0,
       "e": "Son fils Hun Manet lui succède au poste de Premier ministre en juillet 2023",
       "kind": "person",
@@ -128,7 +182,9 @@
         "Ranariddh est mort en 2021.",
         "Sam Rainsy est l'opposant en exil.",
         "Chea Sim est mort en 2015."
-      ]
+      ],
+      "f": "Hun Manet",
+      "frole": "fils de Hun Sen, Premier ministre depuis 2023"
     }
   ]
 }

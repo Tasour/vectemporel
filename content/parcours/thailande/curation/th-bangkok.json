@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "Qui fonde officiellement Bangkok le 6 avril 1782 ?",
+      "options": [
+        "Rama Ier",
+        "Taksin",
+        "Narai",
+        "Phetracha"
+      ],
+      "answer": 0,
+      "evidence": "Mais la date officielle de sa fondation par Rama Ier, premier roi de la dynastie Chakri, est le 6 avril 1782, sur l'autre rive du fleuve.",
+      "kind": "person",
+      "f": "Rama Ier",
+      "frole": "fondateur de Bangkok",
+      "why": {
+        "Rama Ier": "Rama Ier déplace la capitale sur l'autre rive et fonde Bangkok en 1782.",
+        "Taksin": "Taksin avait installé sa capitale à Thonburi en 1768.",
+        "Narai": "Narai règne à Ayutthaya et cède Bangkok aux Français en 1687.",
+        "Phetracha": "Phetracha renverse Narai et chasse les Français en 1688."
+      }
+    },
+    {
+      "question": "Quel général devenu roi installe sa capitale à Thonburi après 1767 ?",
+      "options": [
+        "Taksin",
+        "Rama Ier",
+        "Narai",
+        "Phetracha"
+      ],
+      "answer": 0,
+      "evidence": "Après la destruction par les Birmans de la capitale Ayutthaya en 1767, le général Taksin, devenu roi, se replia en aval beaucoup plus au sud près de l'embouchure du Chao Phraya sur le site de Thonburi et décida d'y fonder la nouvelle capitale.",
+      "kind": "person",
+      "f": "Taksin",
+      "frole": "roi de Thonburi",
+      "why": {
+        "Taksin": "Taksin reconstruit un royaume autour de Thonburi dès 1768.",
+        "Rama Ier": "Rama Ier lui succède et fonde Bangkok en 1782.",
+        "Narai": "Narai est le roi d'Ayutthaya qui traite avec Louis XIV.",
+        "Phetracha": "Phetracha prend le pouvoir à Ayutthaya en 1688."
+      }
+    },
+    {
+      "question": "Qui expulse les Français de la forteresse de Bangkok en 1688 ?",
+      "options": [
+        "Phetracha",
+        "Narai",
+        "Taksin",
+        "Rama Ier"
+      ],
+      "answer": 0,
+      "evidence": "Cependant, durant son agonie, en juin 1688, son successeur Phetracha fit le siège de la forteresse de Bangkok, réussissant à les en expulser en novembre",
+      "kind": "person",
+      "f": "Phetracha",
+      "frole": "roi qui chasse les Français",
+      "why": {
+        "Phetracha": "Phetracha assiège la forteresse et chasse les Français en novembre 1688.",
+        "Narai": "Narai, son prédécesseur, avait cédé Bangkok par traité.",
+        "Taksin": "Taksin règne un siècle plus tard, depuis Thonburi.",
+        "Rama Ier": "Rama Ier fonde Bangkok en 1782, après cette expulsion."
+      }
+    },
+    {
+      "question": "En quelle année Bangkok devient-elle officiellement la capitale du royaume ?",
+      "options": [
+        "1782",
+        "1767",
+        "1768",
+        "1687"
+      ],
+      "answer": 0,
+      "evidence": "Le 6 avril 1782 est retenu comme date de fondation de la ville-capitale Krungthep (Bangkok).",
+      "kind": "date",
+      "why": {
+        "1687": "1687 est l'occupation de Bangkok par les troupes françaises.",
+        "1767": "1767 est la destruction d'Ayutthaya par les Birmans.",
+        "1768": "1768 est la fondation de Thonburi par Taksin.",
+        "1782": "1782 est la date de fondation retenue pour Bangkok."
+      }
+    },
+    {
+      "question": "Quel temple du palais royal abrite le Bouddha d'émeraude, emblème national ?",
+      "options": [
+        "Wat Phra Kaeo",
+        "Le Wat Arun",
+        "Le Wat Pho",
+        "Le Wat Saket"
+      ],
+      "answer": 0,
+      "evidence": "L'enceinte du palais royal renferme le Wat Phra Si Ratana Sasadaram (Wat Phra Kaeo) et son Bouddha d'émeraude, emblème national.",
+      "kind": "place",
+      "why": {
+        "Wat Phra Kaeo": "Le Wat Phra Kaeo, dans l’enceinte du palais, garde le Bouddha d’émeraude.",
+        "Le Wat Arun": "Le Wat Arun, temple de l'aube, dresse son prang khmer de 85 mètres.",
+        "Le Wat Pho": "Le Wat Pho est le plus ancien et abrite un grand Bouddha couché.",
+        "Le Wat Saket": "Le Wat Saket est bâti sur une colline artificielle de 75 mètres."
+      }
+    },
+    {
+      "question": "Quelle superficie en kilomètres carrés la ville de Bangkok occupe-t-elle ?",
+      "options": [
+        "1 569",
+        "7 762",
+        "900",
+        "3 200"
+      ],
+      "answer": 0,
+      "evidence": "La ville occupe une superficie de 1569 km 2 dans le delta du fleuve Chao Phraya en Thaïlande centrale",
+      "kind": "number",
+      "why": {
+        "900": "900 km² sous-estiment largement la ville.",
+        "1 569": "La commune couvre 1569 km² dans le delta du Chao Phraya.",
+        "7 762": "7762 km² correspondent à l’aire métropolitaine.",
+        "3 200": "3200 km² dépassent la superficie administrative."
+      }
+    },
+    {
+      "question": "Combien de personnes habitent l'aire métropolitaine de la capitale ?",
+      "options": [
+        "Plus de 15 millions",
+        "Plus de 9 millions",
+        "Plus de 18 millions",
+        "Plus de 8 millions"
+      ],
+      "answer": 0,
+      "evidence": "plus de 15 millions de personnes habitent l'aire métropolitaine de la capitale, soit plus que tous les autres centres urbains du pays.",
+      "kind": "number",
+      "why": {
+        "Plus de 15 millions": "L'aire métropolitaine dépasse quinze millions d'habitants.",
+        "Plus de 9 millions": "Neuf millions correspondent à la ville seule.",
+        "Plus de 18 millions": "Dix-huit millions est une estimation de la métropole, pas le chiffre courant.",
+        "Plus de 8 millions": "Huit millions correspondent au recensement officiel de 2010."
+      }
+    },
+    {
+      "question": "En quelle année Bangkok se dote-t-elle d'un métro aérien ?",
+      "options": [
+        "1999",
+        "1782",
+        "1960",
+        "2004"
+      ],
+      "answer": 0,
+      "evidence": "Par ailleurs, Bangkok possède depuis 1999 un métro aérien, appelé Bangkok Mass Transit System (BTS) ou SkyTrain de Bangkok",
+      "kind": "date",
+      "why": {
+        "1782": "1782 est la fondation de la ville-capitale.",
+        "1960": "1960 marque le début de la forte croissance urbaine.",
+        "1999": "Le BTS entre en service en 1999.",
+        "2004": "2004 est une date postérieure au BTS."
+      }
+    },
+    {
+      "question": "Comment Bangkok était-elle décrite avant le XIXe siècle ?",
+      "options": [
+        "Une ville flottante",
+        "Une ville fortifiée",
+        "Une cité lacustre",
+        "Une ville-jardin"
+      ],
+      "answer": 0,
+      "evidence": "Bangkok était une ville flottante : hormis les palais et les pagodes, il n’y avait quasiment pas de maisons construites sur la terre ferme",
+      "kind": "concept",
+      "why": {
+        "Une ville flottante": "La ville vivait sur le fleuve et les canaux, en maisons flottantes.",
+        "Une ville fortifiée": "Les remparts ne sont pas ce qui la caractérise.",
+        "Une cité lacustre": "Une cité lacustre évoque un lac, pas un delta fluvial.",
+        "Une ville-jardin": "Les jardins sont rares sur un site de rizières inondées."
+      }
+    },
+    {
+      "question": "À quelle hauteur au-dessus du niveau de la mer Bangkok se trouve-t-elle ?",
+      "options": [
+        "2 mètres",
+        "10 mètres",
+        "50 mètres",
+        "100 mètres"
+      ],
+      "answer": 0,
+      "evidence": "Bangkok n'est située qu'à 2 mètres au-dessus du niveau de la mer, ce qui provoque des inondations en période de mousson.",
+      "kind": "number",
+      "why": {
+        "2 mètres": "Deux mètres seulement expliquent la vulnérabilité aux moussons.",
+        "10 mètres": "Dix mètres surestiment largement l'altitude de la ville.",
+        "50 mètres": "Cinquante mètres sont hors de portée d'une ville de delta.",
+        "100 mètres": "Cent mètres correspondent à la hauteur du prang du Wat Arun."
+      }
+    }
+  ]
+}

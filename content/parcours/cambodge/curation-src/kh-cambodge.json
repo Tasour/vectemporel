@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "Avec quels pays le Cambodge partage-t-il une frontière terrestre ?",
-      "o": ["la Thaïlande, le Laos et le Vietnam", "la Thaïlande, la Birmanie et le Vietnam", "le Laos, le Vietnam et la Chine", "la Malaisie, le Laos et le Vietnam"],
+      "o": [
+        "la Thaïlande, le Laos et le Vietnam",
+        "la Thaïlande, la Birmanie et le Vietnam",
+        "le Laos, le Vietnam et la Chine",
+        "la Malaisie, le Laos et le Vietnam"
+      ],
       "a": 0,
       "e": "Pays d'Asie du Sud-Est, le Cambodge est entouré par la Thaïlande, le Laos et le Vietnam.",
       "kind": "place",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quelle est la superficie du Cambodge ?",
-      "o": ["181 035", "513 115", "236 800", "331 210"],
+      "o": [
+        "181 035",
+        "513 115",
+        "236 800",
+        "331 210"
+      ],
       "a": 0,
       "e": "Sa superficie est 181035 km 2",
       "kind": "number",
@@ -28,7 +38,12 @@
     },
     {
       "q": "Quelle est la longueur de la bordure maritime du Cambodge ?",
-      "o": ["443 km", "286 km", "1 200 km", "150 km"],
+      "o": [
+        "443 km",
+        "286 km",
+        "1 200 km",
+        "150 km"
+      ],
       "a": 0,
       "e": "sa bordure maritime, longue de 443 km, donne sur le golfe de Thaïlande",
       "kind": "number",
@@ -41,7 +56,12 @@
     },
     {
       "q": "Combien d'habitants le Cambodge compte-t-il ?",
-      "o": ["environ 17 millions", "environ 7 millions", "environ 50 millions", "environ 27 millions"],
+      "o": [
+        "environ 17 millions",
+        "environ 7 millions",
+        "environ 50 millions",
+        "environ 27 millions"
+      ],
       "a": 0,
       "e": "est un pays d'Asie du Sud-Est, peuplé d’environ 17 millions d'habitants",
       "kind": "number",
@@ -54,7 +74,12 @@
     },
     {
       "q": "Où se situe Phnom Penh ?",
-      "o": ["à la confluence du Tonlé Sap, du Bassac et du Mékong", "à l'embouchure du Mékong en mer de Chine", "sur la rive nord du Tonlé Sap", "au pied des monts Dangrek"],
+      "o": [
+        "à la confluence du Tonlé Sap, du Bassac et du Mékong",
+        "à l'embouchure du Mékong en mer de Chine",
+        "sur la rive nord du Tonlé Sap",
+        "au pied des monts Dangrek"
+      ],
       "a": 0,
       "e": "La capitale, Phnom Penh, est située à la confluence du Tonlé Sap, du Bassac et du Mékong.",
       "kind": "place",
@@ -66,21 +91,33 @@
       ]
     },
     {
-      "q": "Quelle surface le Tonlé Sap atteint-il en saison des pluies (en km²) ?",
-      "o": ["10 000", "3 000", "2 500", "30 000"],
+      "q": "Quel Premier ministre, placé au pouvoir par le Vietnam, se maintient par trois élections contestées ?",
+      "o": [
+        "Hun Sen",
+        "Norodom Sihamoni",
+        "Norodom Sihanouk",
+        "Lon Nol"
+      ],
       "a": 0,
-      "e": "jusqu'à 10000 km 2 lors de la saison des pluies",
-      "kind": "number",
+      "e": "Le Premier ministre actuel Hun Sen, placé au pouvoir par le Vietnam, dirige le pays depuis cette période, et s'est maintenu au sommet grâce à trois élections douteuses successives dans un climat patent de violence politique.",
+      "kind": "person",
+      "f": "Hun Sen",
+      "frole": "Premier ministre de 1985 à 2023",
       "w": [
-        "Le lac passe d'environ 300 km² à 10 000 km².",
-        "3 000 km² restent trois fois sous la mesure.",
-        "2 500 km² correspondent à peine à la saison sèche.",
-        "30 000 km² triplent la surface réelle."
+        "Hun Sen gouverne de 1985 à 2023, avec un passage comme second Premier ministre.",
+        "Sihamoni est le roi depuis 2004, sans rôle de gouvernement.",
+        "Sihanouk est chef de l'État à plusieurs reprises jusqu'en 2004.",
+        "Lon Nol dirige la République khmère de 1970 à 1975."
       ]
     },
     {
       "q": "Combien de provinces le Cambodge compte-t-il, en plus de sa capitale ?",
-      "o": ["24 provinces", "12 provinces", "34 provinces", "18 provinces"],
+      "o": [
+        "24 provinces",
+        "12 provinces",
+        "34 provinces",
+        "18 provinces"
+      ],
       "a": 0,
       "e": "Le Cambodge comprend 24 provinces, plus la capitale Phnom Penh",
       "kind": "number",
@@ -92,34 +129,53 @@
       ]
     },
     {
-      "q": "Quelle part des précipitations annuelles tombe pendant la saison des pluies ?",
-      "o": ["80 %", "50 %", "30 %", "95 %"],
+      "q": "Quel fils cadet de Sihanouk monte sur le trône en 2004 ?",
+      "o": [
+        "Norodom Sihamoni",
+        "Hun Sen",
+        "Lon Nol",
+        "Sisowath Sirik Matak"
+      ],
       "a": 0,
-      "e": "Près de 80 % des précipitations reçues en une année tombent durant la saison des pluies.",
-      "kind": "number",
+      "e": "Le roi Norodom Sihanouk, redevenu chef de l’État en 1993, a abdiqué une seconde fois en 2004 au profit de son fils cadet Norodom Sihamoni, ancien danseur classique et ambassadeur du Cambodge auprès de l'Unesco à Paris.",
+      "kind": "person",
+      "f": "Norodom Sihamoni",
+      "frole": "roi du Cambodge depuis 2004",
       "w": [
-        "Quatre cinquièmes des pluies tombent pendant la mousson.",
-        "La moitié sous-estime fortement la concentration des pluies.",
-        "Un tiers ne correspond pas au régime tropical du pays.",
-        "95 % dépassent la part mesurée."
+        "Sihamoni, ancien danseur classique, succède à son père en 2004.",
+        "Hun Sen est Premier ministre, non monarque.",
+        "Lon Nol renverse la monarchie en 1970.",
+        "Sirik Matak est l'artisan du coup d'État de 1970."
       ]
     },
     {
-      "q": "Où le Mékong prend-il sa source ?",
-      "o": ["au Tibet", "en Birmanie", "au Yunnan", "dans le Tonlé Sap"],
+      "q": "Quel chef de l'État confie le gouvernement au général Lon Nol en août 1969 ?",
+      "o": [
+        "Norodom Sihanouk",
+        "Hun Sen",
+        "Norodom Sihamoni",
+        "Sisowath Sirik Matak"
+      ],
       "a": 0,
-      "e": "Ce fleuve prend sa source au Tibet",
-      "kind": "place",
+      "e": "Confronté, à partir de 1967-1968, à une insurrection fomentée par les Khmers rouges, avec une économie qui va de mal en pis, Norodom Sihanouk doit se résoudre à confier le 14 août 1969 la direction du gouvernement au général Lon Nol, son pilier militaire, connu pour son anticommunisme, en échange d'une aide américaine.",
+      "kind": "person",
+      "f": "Norodom Sihanouk",
+      "frole": "chef de l'État cambodgien",
       "w": [
-        "Le fleuve descend du Tibet avant de traverser la Chine.",
-        "La Birmanie n'est qu'un pays traversé, non la source.",
-        "Le Yunnan est une région traversée en aval de la source.",
-        "Le Tonlé Sap est un lac alimenté par le Mékong."
+        "Sihanouk cède le gouvernement à Lon Nol en 1969, avant d'être renversé en 1970.",
+        "Hun Sen n'arrive au pouvoir qu'en 1985.",
+        "Sihamoni n'est roi que depuis 2004.",
+        "Sirik Matak pousse Lon Nol au coup d'État de mars 1970."
       ]
     },
     {
       "q": "Quel régime politique le Cambodge a-t-il aujourd'hui ?",
-      "o": ["une monarchie constitutionnelle", "une république parlementaire", "une dictature militaire", "une fédération de provinces"],
+      "o": [
+        "une monarchie constitutionnelle",
+        "une république parlementaire",
+        "une dictature militaire",
+        "une fédération de provinces"
+      ],
       "a": 0,
       "e": "Le Cambodge est une monarchie constitutionnelle, héritière de l’ancien Empire khmer",
       "kind": "concept",

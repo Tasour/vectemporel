@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "À quelle date le Japon envahit-il la Thaïlande, officiellement neutre ?",
+      "o": [
+        "Le 8 décembre 1941",
+        "Le 7 décembre 1941",
+        "Le 25 janvier 1942",
+        "Le 21 décembre 1941"
+      ],
+      "a": 0,
+      "e": "Le 8 décembre 1941, le Japon envahit la Thaïlande, celle-ci ayant tardé à donner l'autorisation de traverser son territoire.",
+      "kind": "event",
+      "w": [
+        "L'invasion japonaise du 8 décembre 1941 ouvre la guerre en Thaïlande.",
+        "Le 7 décembre, le Japon présente seulement un ultimatum de deux heures.",
+        "Le 25 janvier 1942, la Thaïlande déclare la guerre aux Alliés.",
+        "Le 21 décembre 1941, le pacte d'alliance est signé."
+      ]
+    },
+    {
+      "q": "Quand la Thaïlande déclare-t-elle la guerre au Royaume-Uni et aux États-Unis ?",
+      "o": [
+        "Le 25 janvier 1942",
+        "Le 8 décembre 1941",
+        "Le 21 décembre 1941",
+        "Le 9 mai 1942"
+      ],
+      "a": 0,
+      "e": "La Thaïlande déclara la guerre au Royaume-Uni et aux États-Unis le 25 janvier 1942.",
+      "kind": "event",
+      "w": [
+        "La déclaration de guerre est annoncée le 25 janvier 1942.",
+        "Le 8 décembre 1941 est le jour de l'invasion japonaise.",
+        "Le 21 décembre 1941 est la signature du pacte d'alliance.",
+        "Le 9 mai 1942, l'armée Phayap franchit la frontière birmane."
+      ]
+    },
+    {
+      "q": "Quel dirigeant thaïlandais voit dans une victoire japonaise un moyen d'agrandir le royaume ?",
+      "o": [
+        "Phibun",
+        "Pridi Banomyong",
+        "Seni Pramot",
+        "Luang Wichitwathakan"
+      ],
+      "a": 0,
+      "e": "Phibun, inspiré par l'opération militaire japonaise en Malaisie et en Chine, estime que si les Japonais gagne la guerre, la Thaïlande peut acquérir quelques territoires en plus.",
+      "kind": "person",
+      "f": "Phibun",
+      "frole": "Premier ministre allié au Japon",
+      "w": [
+        "Phibun mise sur le Japon pour récupérer des territoires perdus.",
+        "Pridi Banomyong organise au contraire la résistance pro-alliée.",
+        "Seni Pramot refuse de remettre la déclaration de guerre à Washington.",
+        "Luang Wichitwathakan est le porte-parole idéologique du régime."
+      ]
+    },
+    {
+      "q": "Quel régent soutient les Forces thaïlandaises libres ?",
+      "o": [
+        "Pridi Banomyong",
+        "Seni Pramot",
+        "Luang Wichitwathakan",
+        "Phraya Songsuradej"
+      ],
+      "a": 0,
+      "e": "soutenu par des représentants du gouvernement alliés au régent Pridi Banomyong",
+      "kind": "person",
+      "f": "Pridi Banomyong",
+      "frole": "régent, chef de la résistance",
+      "w": [
+        "Pridi, régent du roi absent, appuie les guérilleros anti-japonais.",
+        "Seni Pramot est l'ambassadeur qui refuse la déclaration de guerre.",
+        "Wichitwathakan fabrique la propagande du régime de Phibun.",
+        "Phraya Songsuradej est un opposant exilé en 1939."
+      ]
+    },
+    {
+      "q": "Quel ambassadeur refuse de remettre la déclaration de guerre thaïlandaise à Washington ?",
+      "o": [
+        "Seni Pramot",
+        "Plaek Phibunsongkhram",
+        "Pridi Banomyong",
+        "Luang Wichitwathakan"
+      ],
+      "a": 0,
+      "e": "l'ambassadeur de Thaïlande à Washington DC, Seni Pramot, refusa d'exécuter cette démarche.",
+      "kind": "person",
+      "f": "Seni Pramot",
+      "frole": "ambassadeur refusant la déclaration de guerre",
+      "w": [
+        "Seni Pramot désavoue la déclaration de guerre depuis Washington.",
+        "Phibun est l'auteur de cette déclaration de guerre.",
+        "Pridi Banomyong dirige la résistance intérieure.",
+        "Wichitwathakan annonce à tort la prise de Xishuangbanna."
+      ]
+    },
+    {
+      "q": "Combien de soldats japonais sont stationnés sur le sol thaïlandais ?",
+      "o": [
+        "150 000 soldats",
+        "90 000 soldats",
+        "250 000 soldats",
+        "15 000 soldats"
+      ],
+      "a": 0,
+      "e": "Le Japon a quant à lui stationné 150 000 soldats sur le sol thaïlandais et construit la tristement célèbre ligne de chemin de fer de Birmanie",
+      "kind": "number",
+      "w": [
+        "Cent cinquante mille soldats japonais occupent le pays.",
+        "90 000 est l'effectif des guérilleros des Forces thaïlandaises libres.",
+        "250 000 dépassent les effectifs japonais cités.",
+        "15 000 sous-estiment fortement la présence japonaise."
+      ]
+    },
+    {
+      "q": "Combien de morts militaires la Thaïlande compte-t-elle pendant la guerre ?",
+      "o": [
+        "5 569 morts",
+        "10 000 morts",
+        "1 500 morts",
+        "500 morts"
+      ],
+      "a": 0,
+      "e": "La Thaïlande compte environ 5569 morts militaires pendant la guerre, presque entièrement à cause de la maladie.",
+      "kind": "number",
+      "w": [
+        "Environ 5569 militaires thaïlandais meurent, surtout de maladie.",
+        "10 000 dépassent le bilan recensé.",
+        "1 500 est très inférieur au bilan de l'article.",
+        "500 est l'ordre de grandeur des seuls morts au combat."
+      ]
+    },
+    {
+      "q": "Quel type de pacte la Thaïlande signe-t-elle avec le Japon le 21 décembre 1941 ?",
+      "o": [
+        "Un pacte d'alliance offensive-défensive",
+        "Un pacte de neutralité",
+        "Un traité de commerce",
+        "Un armistice"
+      ],
+      "a": 0,
+      "e": "Le 21 décembre 1941, un pacte d'alliance offensive-défensive mutuelle entre les deux pays est signé.",
+      "kind": "event",
+      "w": [
+        "Le pacte du 21 décembre 1941 est une alliance militaire mutuelle.",
+        "La neutralité avait été adoptée avant-guerre, puis abandonnée.",
+        "Le traité de commerce ne correspond pas à cet accord.",
+        "L'armistice du 8 décembre 1941 est antérieur et distinct."
+      ]
+    },
+    {
+      "q": "Quelle conséquence les inondations de 1942 ont-elles sur l'alimentation ?",
+      "o": [
+        "Une grave pénurie de riz",
+        "Une pénurie de poisson",
+        "Un embargo japonais",
+        "Une épidémie de choléra"
+      ],
+      "a": 0,
+      "e": "Avec les inondations, de nombreuses zones agricoles ont été inondées, en particulier les rizières, causant une grave pénurie de riz.",
+      "kind": "concept",
+      "w": [
+        "Les rizières inondées provoquent une grave pénurie de riz.",
+        "Le poisson n'est pas le produit touché.",
+        "L'embargo japonais n'est pas évoqué ici.",
+        "Le choléra n'est pas mentionné à propos de 1942."
+      ]
+    },
+    {
+      "q": "Sous quel nom la Thaïlande annexe-t-elle les États Shan birmans ?",
+      "o": [
+        "Saharat Thai Doem",
+        "Sirat Malai",
+        "Phra Tabong",
+        "Nakhon Champassak"
+      ],
+      "a": 0,
+      "e": "l'armée thaïlandaise Phayap a été autorisée à envahir la partie des États Shan et des États Karenni de Birmanie qui a été annexée sous le nom de Saharat Thai Doem.",
+      "kind": "place",
+      "w": [
+        "Saharat Thai Doem désigne les territoires birmans annexés.",
+        "Sirat Malai désigne les quatre États malais du nord.",
+        "Phra Tabong est l'ancien nom de Battambang, au Cambodge.",
+        "Nakhon Champassak est une province prise au Laos."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Kaysone Phomvihane devient-il premier secrétaire général du Parti révolutionnaire populaire lao ?",
+      "o": [
+        "1955",
+        "1949",
+        "1975",
+        "1986"
+      ],
+      "a": 0,
+      "e": "Il fut le premier secrétaire général du Parti révolutionnaire populaire lao de 1955 jusqu'à sa mort en 1992.",
+      "kind": "date",
+      "w": [
+        "1955 : le parti est fondé et il en prend la direction.",
+        "1949 : il fonde l'Armée populaire de libération du Laos.",
+        "1975 : les communistes prennent le pouvoir à Vientiane.",
+        "1986 : le congrès du parti réunit ses fils dans ses instances."
+      ]
+    },
+    {
+      "q": "Quel nom Kaysone Phomvihane porte-t-il à sa naissance ?",
+      "o": [
+        "Nguyễn Cai Song",
+        "Nouhak Phoumsavanh",
+        "Souphanouvong",
+        "Sisavang Vatthana"
+      ],
+      "a": 0,
+      "e": "Né Nguyễn Cai Song à Savannakhet dans la province du même nom au Laos, d'un père vietnamien (Nguyễn Trí Loan) et d'une mère lao (Nang Dok), il a deux sœurs : Nang Souvanthong, qui vivait en Thaïlande, et Nang Kongmany, qui vivait aux États-Unis.",
+      "kind": "person",
+      "w": [
+        "Nguyễn Cai Song est son nom de naissance, d'un père vietnamien.",
+        "Nouhak Phoumsavanh est son camarade d'études à Hanoï.",
+        "Souphanouvong est le prince qui sert de figure de proue.",
+        "Sisavang Vatthana est le roi qui abdique en 1975."
+      ]
+    },
+    {
+      "q": "Avec quel futur dirigeant Kaysone étudie-t-il le droit à Hanoï ?",
+      "o": [
+        "Nouhak Phoumsavanh",
+        "Souphanouvong",
+        "Phoumi Vongvichit",
+        "Souvanna Phouma"
+      ],
+      "a": 0,
+      "e": "Il étudia le droit à l'université Indochinoise à Hanoï, au Viêt Nam, aux côtés de son futur camarade révolutionnaire Nouhak Phoumsavanh, mais abandonna ses études pour combattre les colonialistes français au Viêt Nam.",
+      "kind": "person",
+      "f": "Nouhak Phoumsavanh",
+      "frole": "camarade d'études de Kaysone à Hanoï",
+      "w": [
+        "Nouhak Phoumsavanh étudie le droit avec lui à Hanoï.",
+        "Souphanouvong est formé aux Ponts et chaussées en France.",
+        "Phoumi Vongvichit rejoint Souphanouvong en 1949.",
+        "Souvanna Phouma est le demi-frère de Souphanouvong."
+      ]
+    },
+    {
+      "q": "Où Kaysone joue-t-il un rôle déterminant dans la création du Parti révolutionnaire populaire lao ?",
+      "o": [
+        "À Sam Neua",
+        "À Vientiane",
+        "À Luang Prabang",
+        "À Savannakhet"
+      ],
+      "a": 0,
+      "e": "En 1955, il joua un rôle déterminant dans la création du Parti révolutionnaire populaire lao (PPRL) à Sam Neua, dans le Nord, et devint par la suite le chef du Pathet Lao.",
+      "kind": "place",
+      "w": [
+        "Sam Neua, dans le Nord, est le fief du Pathet Lao.",
+        "Vientiane reste la capitale du royaume.",
+        "Luang Prabang est la capitale royale.",
+        "Savannakhet est sa province natale, au centre du pays."
+      ]
+    },
+    {
+      "q": "Qui sert de figure de proue du Pathet Lao pendant que Kaysone reste dans l'ombre ?",
+      "o": [
+        "Souphanouvong",
+        "Nouhak Phoumsavanh",
+        "Phoumi Vongvichit",
+        "Souvanna Phouma"
+      ],
+      "a": 0,
+      "e": "Pendant plusieurs années, il resta dans l'ombre, le prince Souphanouvong servant de figure de proue du Pathet Lao.",
+      "kind": "person",
+      "f": "Souphanouvong",
+      "frole": "figure de proue du Pathet Lao",
+      "w": [
+        "Souphanouvong incarne publiquement le mouvement.",
+        "Nouhak Phoumsavanh est le camarade d'études de Kaysone.",
+        "Phoumi Vongvichit est un cadre du Pathet Lao.",
+        "Souvanna Phouma est le Premier ministre du royaume."
+      ]
+    },
+    {
+      "q": "Quel roi abdique sur la proposition de Kaysone en décembre 1975 ?",
+      "o": [
+        "Sisavang Vatthana",
+        "Sisavang Vong",
+        "Chao Anouvong",
+        "Fa Ngum"
+      ],
+      "a": 0,
+      "e": "Le lendemain, sur sa proposition, la Conférence nationale accepta l'abdication du roi Sisavang Vatthana, abolit la monarchie et proclama la République démocratique populaire lao.",
+      "kind": "person",
+      "f": "Sisavang Vatthana",
+      "frole": "dernier roi du Laos",
+      "w": [
+        "Sisavang Vatthana abdique et la monarchie est abolie.",
+        "Sisavang Vong était son père, roi jusqu'en 1959.",
+        "Chao Anouvong est le roi de Vientiane du début du XIXe siècle.",
+        "Fa Ngum fonde le Lan Xang au XIVe siècle."
+      ]
+    },
+    {
+      "q": "Quel poste Kaysone se fait attribuer en même temps qu'il nomme Souphanouvong président ?",
+      "o": [
+        "Premier ministre",
+        "Président de la République",
+        "Ministre de la Défense",
+        "Secrétaire général de l'Assemblée"
+      ],
+      "a": 0,
+      "e": "Kaysone nomma Souphanouvong premier président, tandis que lui-même fut nommé Premier ministre, poste qu'il conserva jusqu'à son accession à la présidence en 1991.",
+      "kind": "concept",
+      "w": [
+        "Il devient Premier ministre et garde ce poste jusqu'en 1991.",
+        "La présidence revient à Souphanouvong, puis à lui en 1991.",
+        "La Défense était son portefeuille dans le gouvernement de résistance.",
+        "L'Assemblée nationale n'existe pas encore sous cette forme."
+      ]
+    },
+    {
+      "q": "Quel poste Kaysone Phomvihane occupe-t-il après avoir été Premier ministre ?",
+      "o": [
+        "Le deuxième président",
+        "Le premier président",
+        "Le président de l'Assemblée nationale",
+        "Le ministre des Affaires étrangères"
+      ],
+      "a": 0,
+      "e": "Il a été le Premier ministre de la République démocratique populaire lao de 1975 à 1991, puis le deuxième président de 1991 à 1992.",
+      "kind": "concept",
+      "w": [
+        "Il est le deuxième président, de 1991 à sa mort.",
+        "Le premier président est Souphanouvong.",
+        "L'Assemblée nationale est présidée par son fils Saysomphone.",
+        "Les Affaires étrangères échoient à d'autres cadres du parti."
+      ]
+    },
+    {
+      "q": "Quelle province Kaysone crée-t-il en hommage à une minorité du Sud ?",
+      "o": [
+        "Sékong",
+        "Savannakhet",
+        "Xieng Khouang",
+        "Attapeu"
+      ],
+      "a": 0,
+      "e": "Il a créé la province de Sékong en hommage à la minorité du Sud pour son soutien à l'effort de guerre.",
+      "kind": "place",
+      "w": [
+        "Sékong est créée pour honorer une minorité du Sud.",
+        "Savannakhet est sa province natale.",
+        "Xieng Khouang abrite la Plaine des Jarres.",
+        "Attapeu est une province du sud-est."
+      ]
+    },
+    {
+      "q": "Quelle frontière le Laos commence-t-il à délimiter sous la direction de Kaysone en 1977 ?",
+      "o": [
+        "La frontière entre le Laos et le Viêt Nam",
+        "La frontière entre le Laos et la Thaïlande",
+        "La frontière entre le Laos et la Chine",
+        "La frontière entre le Laos et le Cambodge"
+      ],
+      "a": 0,
+      "e": "Sous sa direction, le processus de démarcation de la frontière entre le Laos et le Viêt Nam commença en 1977 et se termina en 2007.",
+      "kind": "place",
+      "w": [
+        "La démarcation avec le Viêt Nam dure de 1977 à 2007.",
+        "La frontière thaïlandaise suit le Mékong.",
+        "La frontière chinoise est au nord-ouest.",
+        "La frontière cambodgienne est au sud."
+      ]
+    }
+  ]
+}

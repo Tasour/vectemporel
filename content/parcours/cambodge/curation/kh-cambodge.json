@@ -91,21 +91,23 @@
       }
     },
     {
-      "question": "Quelle surface le Tonlé Sap atteint-il en saison des pluies (en km²) ?",
+      "question": "Quel Premier ministre, placé au pouvoir par le Vietnam, se maintient par trois élections contestées ?",
       "options": [
-        "10 000",
-        "3 000",
-        "2 500",
-        "30 000"
+        "Hun Sen",
+        "Norodom Sihamoni",
+        "Norodom Sihanouk",
+        "Lon Nol"
       ],
       "answer": 0,
-      "evidence": "jusqu'à 10000 km 2 lors de la saison des pluies",
-      "kind": "number",
+      "evidence": "Le Premier ministre actuel Hun Sen, placé au pouvoir par le Vietnam, dirige le pays depuis cette période, et s'est maintenu au sommet grâce à trois élections douteuses successives dans un climat patent de violence politique.",
+      "kind": "person",
+      "f": "Hun Sen",
+      "frole": "Premier ministre de 1985 à 2023",
       "why": {
-        "10 000": "Le lac passe d'environ 300 km² à 10 000 km².",
-        "3 000": "3 000 km² restent trois fois sous la mesure.",
-        "2 500": "2 500 km² correspondent à peine à la saison sèche.",
-        "30 000": "30 000 km² triplent la surface réelle."
+        "Hun Sen": "Hun Sen gouverne de 1985 à 2023, avec un passage comme second Premier ministre.",
+        "Norodom Sihamoni": "Sihamoni est le roi depuis 2004, sans rôle de gouvernement.",
+        "Norodom Sihanouk": "Sihanouk est chef de l'État à plusieurs reprises jusqu'en 2004.",
+        "Lon Nol": "Lon Nol dirige la République khmère de 1970 à 1975."
       }
     },
     {
@@ -127,39 +129,43 @@
       }
     },
     {
-      "question": "Quelle part des précipitations annuelles tombe pendant la saison des pluies ?",
+      "question": "Quel fils cadet de Sihanouk monte sur le trône en 2004 ?",
       "options": [
-        "80 %",
-        "50 %",
-        "30 %",
-        "95 %"
+        "Norodom Sihamoni",
+        "Hun Sen",
+        "Lon Nol",
+        "Sisowath Sirik Matak"
       ],
       "answer": 0,
-      "evidence": "Près de 80 % des précipitations reçues en une année tombent durant la saison des pluies.",
-      "kind": "number",
+      "evidence": "Le roi Norodom Sihanouk, redevenu chef de l’État en 1993, a abdiqué une seconde fois en 2004 au profit de son fils cadet Norodom Sihamoni, ancien danseur classique et ambassadeur du Cambodge auprès de l'Unesco à Paris.",
+      "kind": "person",
+      "f": "Norodom Sihamoni",
+      "frole": "roi du Cambodge depuis 2004",
       "why": {
-        "80 %": "Quatre cinquièmes des pluies tombent pendant la mousson.",
-        "50 %": "La moitié sous-estime fortement la concentration des pluies.",
-        "30 %": "Un tiers ne correspond pas au régime tropical du pays.",
-        "95 %": "95 % dépassent la part mesurée."
+        "Norodom Sihamoni": "Sihamoni, ancien danseur classique, succède à son père en 2004.",
+        "Hun Sen": "Hun Sen est Premier ministre, non monarque.",
+        "Lon Nol": "Lon Nol renverse la monarchie en 1970.",
+        "Sisowath Sirik Matak": "Sirik Matak est l'artisan du coup d'État de 1970."
       }
     },
     {
-      "question": "Où le Mékong prend-il sa source ?",
+      "question": "Quel chef de l'État confie le gouvernement au général Lon Nol en août 1969 ?",
       "options": [
-        "au Tibet",
-        "en Birmanie",
-        "au Yunnan",
-        "dans le Tonlé Sap"
+        "Norodom Sihanouk",
+        "Hun Sen",
+        "Norodom Sihamoni",
+        "Sisowath Sirik Matak"
       ],
       "answer": 0,
-      "evidence": "Ce fleuve prend sa source au Tibet",
-      "kind": "place",
+      "evidence": "Confronté, à partir de 1967-1968, à une insurrection fomentée par les Khmers rouges, avec une économie qui va de mal en pis, Norodom Sihanouk doit se résoudre à confier le 14 août 1969 la direction du gouvernement au général Lon Nol, son pilier militaire, connu pour son anticommunisme, en échange d'une aide américaine.",
+      "kind": "person",
+      "f": "Norodom Sihanouk",
+      "frole": "chef de l'État cambodgien",
       "why": {
-        "au Tibet": "Le fleuve descend du Tibet avant de traverser la Chine.",
-        "en Birmanie": "La Birmanie n'est qu'un pays traversé, non la source.",
-        "au Yunnan": "Le Yunnan est une région traversée en aval de la source.",
-        "dans le Tonlé Sap": "Le Tonlé Sap est un lac alimenté par le Mékong."
+        "Norodom Sihanouk": "Sihanouk cède le gouvernement à Lon Nol en 1969, avant d'être renversé en 1970.",
+        "Hun Sen": "Hun Sen n'arrive au pouvoir qu'en 1985.",
+        "Norodom Sihamoni": "Sihamoni n'est roi que depuis 2004.",
+        "Sisowath Sirik Matak": "Sirik Matak pousse Lon Nol au coup d'État de mars 1970."
       }
     },
     {

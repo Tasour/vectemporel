@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année le protectorat français du Cambodge est-il établi ?",
-      "o": ["1863", "1887", "1896", "1949"],
+      "o": [
+        "1863",
+        "1887",
+        "1896",
+        "1949"
+      ],
       "a": 0,
       "e": "Le protectorat français du Cambodge était le régime politique en vigueur au Cambodge à partir de 1863",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Quel capitaine français présente au roi les avantages du protectorat ?",
-      "o": ["Ernest Doudart de Lagrée", "Pierre-Paul de La Grandière", "Charles Thomson", "Jean-Claude Miche"],
+      "o": [
+        "Ernest Doudart de Lagrée",
+        "Pierre-Paul de La Grandière",
+        "Charles Thomson",
+        "Jean-Claude Miche"
+      ],
       "a": 0,
       "e": "délègue à Phnom Penh le capitaine Ernest Doudart de Lagrée",
       "kind": "person",
@@ -24,11 +34,18 @@
         "La Grandière est le gouverneur de la Cochinchine qui apporte le traité.",
         "Thomson impose la convention de 1884 par la force.",
         "Miche est le vicaire apostolique favorable au protectorat."
-      ]
+      ],
+      "f": "Ernest Doudart de Lagrée",
+      "frole": "capitaine français envoyé à Phnom Penh"
     },
     {
       "q": "En quelle année le Cambodge récupère-t-il la province d'Angkor ?",
-      "o": ["1896", "1863", "1887", "1941"],
+      "o": [
+        "1896",
+        "1863",
+        "1887",
+        "1941"
+      ],
       "a": 0,
       "e": "En 1896, un accord entre la France et le Royaume-Uni sur les sphères d'influence au Siam permet au Cambodge de récupérer la province d'Angkor.",
       "kind": "date",
@@ -41,7 +58,12 @@
     },
     {
       "q": "Qui se rend à Phnom Penh avec des troupes en 1884 ?",
-      "o": ["Charles Thomson", "Ernest Doudart de Lagrée", "Pierre-Paul de La Grandière", "Paul Doumer"],
+      "o": [
+        "Charles Thomson",
+        "Ernest Doudart de Lagrée",
+        "Pierre-Paul de La Grandière",
+        "Paul Doumer"
+      ],
       "a": 0,
       "e": "Le 4 juin 1884, le gouverneur de Cochinchine Charles Thomson se rend à Phnom Penh avec des troupes",
       "kind": "person",
@@ -54,7 +76,12 @@
     },
     {
       "q": "Qui mène la révolte qui éclate le 7 janvier 1885 ?",
-      "o": ["Si Votha", "Sisowath", "Norodom", "Son Ngoc Thanh"],
+      "o": [
+        "Si Votha",
+        "Sisowath",
+        "Norodom",
+        "Son Ngoc Thanh"
+      ],
       "a": 0,
       "e": "le 7 janvier 1885, une révolte éclate : des partisans du prince Si Votha, demi-frère du roi et lui-même prétendant à la couronne, attaquent les Français dans le district de Sambor.",
       "kind": "person",
@@ -63,11 +90,18 @@
         "Sisowath est l'autre demi-frère, qui succède en 1904.",
         "Norodom est le roi que la révolte vise indirectement.",
         "Son Ngoc Thanh agit dans les années 1940."
-      ]
+      ],
+      "f": "Si Votha",
+      "frole": "prince révolté en 1885"
     },
     {
       "q": "Quel texte signé le 7 janvier 1946 accorde l'autonomie interne au Cambodge ?",
-      "o": ["un modus vivendi", "un traité de protectorat", "une convention douanière", "un armistice"],
+      "o": [
+        "un modus vivendi",
+        "un traité de protectorat",
+        "une convention douanière",
+        "un armistice"
+      ],
       "a": 0,
       "e": "Le 7 janvier 1946, un modus vivendi est signé avec Sihanouk, définissant un nouveau statut du royaume, selon le principe de l'autonomie interne.",
       "kind": "concept",
@@ -80,7 +114,12 @@
     },
     {
       "q": "Quel statut le Cambodge reçoit-il en novembre 1949 ?",
-      "o": ["un statut d'État associé de l'Union française", "un statut de colonie de la Couronne", "un statut de département français", "un statut de protectorat britannique"],
+      "o": [
+        "un statut d'État associé de l'Union française",
+        "un statut de colonie de la Couronne",
+        "un statut de département français",
+        "un statut de protectorat britannique"
+      ],
       "a": 0,
       "e": "En novembre 1949, le système de protectorat laisse la place à un statut d'État associé de l'Union française",
       "kind": "concept",
@@ -93,7 +132,12 @@
     },
     {
       "q": "En quelle année Sihanouk proclame-t-il l'indépendance du pays ?",
-      "o": ["1953", "1946", "1949", "1954"],
+      "o": [
+        "1953",
+        "1946",
+        "1949",
+        "1954"
+      ],
       "a": 0,
       "e": "En 1953, pendant la guerre d'Indochine, le roi Norodom Sihanouk proclame l'indépendance du pays",
       "kind": "date",
@@ -102,11 +146,18 @@
         "1946 est l'année du modus vivendi.",
         "1949 est l'année du statut d'État associé.",
         "1954 voit les accords de Genève reconnaître ce fait."
-      ]
+      ],
+      "f": "Norodom Sihanouk",
+      "frole": "roi qui proclame l'indépendance en 1953"
     },
     {
       "q": "Qui les Français arrêtent-ils le 18 juillet 1942, déclenchant la révolte des ombrelles ?",
-      "o": ["Hem Chieu", "Pach Chhoeun", "Son Ngoc Thanh", "Son Ngoc Minh"],
+      "o": [
+        "Hem Chieu",
+        "Pach Chhoeun",
+        "Son Ngoc Thanh",
+        "Son Ngoc Minh"
+      ],
       "a": 0,
       "e": "Le 18 juillet 1942, Hem Chieu et un autre bonze sont soupçonnés d'activités subversives et arrêtés par les Français",
       "kind": "person",
@@ -115,11 +166,17 @@
         "Pach Chhoeun prend ensuite la tête de la manifestation.",
         "Son Ngoc Thanh s'enfuit en Thaïlande puis au Japon.",
         "Son Ngoc Minh préside le gouvernement révolutionnaire de 1950."
-      ]
+      ],
+      "f": "Hem Chieu"
     },
     {
       "q": "Qui dirige la manifestation de protestation deux jours après l'arrestation de 1942 ?",
-      "o": ["Pach Chhoeun", "Hem Chieu", "Son Ngoc Thanh", "Norodom Sihanouk"],
+      "o": [
+        "Pach Chhoeun",
+        "Hem Chieu",
+        "Son Ngoc Thanh",
+        "Norodom Sihanouk"
+      ],
       "a": 0,
       "e": "Deux jours plus tard, Pach Chhoeun, rédacteur en chef de Nagaravatta, prend la tête dans les rues de Phnom Penh de deux mille manifestants",
       "kind": "person",

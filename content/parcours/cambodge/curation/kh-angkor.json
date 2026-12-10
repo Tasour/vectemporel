@@ -83,6 +83,8 @@
       "answer": 0,
       "evidence": "En 1296, le diplomate chinois Zhou Daguan est envoyé par la dynastie Yuan à Angkor",
       "kind": "person",
+      "f": "Zhou Daguan",
+      "frole": "diplomate chinois à Angkor en 1296",
       "why": {
         "Zhou Daguan": "Zhou Daguan laisse le seul témoignage direct sur la vie à Angkor.",
         "Marco Polo": "Marco Polo voyage en Chine et en Asie centrale, pas à Angkor.",
@@ -109,21 +111,23 @@
       }
     },
     {
-      "question": "Où s'élève le premier temple-montagne, édifié en 881 ?",
+      "question": "Quel roi fait construire Angkor Vat au XIIe siècle ?",
       "options": [
-        "au Bakong",
-        "au Preah Kô",
-        "au Phnom Bakheng",
-        "au Baphuon"
+        "Sūryavarman II",
+        "Udayādityavarman II",
+        "Yaśovarman",
+        "Indravarman III"
       ],
       "answer": 0,
-      "evidence": "Le premier temple-montagne, configuration caractéristique de la cosmologie hindouiste, est édifié par ses soins en 881 au Bakong.",
-      "kind": "place",
+      "evidence": "Au XIIe siècle, Sūryavarman II, victorieux d’un prince rival et soucieux d’asseoir sa domination par les armes, la diplomatie et une administration centralisée, fait construire Angkor Vat (1113-1150), vaste temple-mausolée dédié à Viṣṇu, qui met en scène la cosmologie hindoue (tours-Mont Meru, enceintes-montagnes, fossé-océans) et exalte le roi-dieu par un décor de bas-reliefs mêlant mythologie et scènes de cour.",
+      "kind": "person",
+      "f": "Sūryavarman II",
+      "frole": "roi bâtisseur d'Angkor Vat",
       "why": {
-        "au Bakong": "Le Bakong est le premier temple-montagne, en 881.",
-        "au Preah Kô": "Le Preah Kô est consacré en 879 mais n'est pas un temple-montagne.",
-        "au Phnom Bakheng": "Le Phnom Bakheng est aménagé vers 900.",
-        "au Baphuon": "Le Baphuon est édifié vers 1060."
+        "Sūryavarman II": "Sūryavarman II fait construire Angkor Vat entre 1113 et 1150.",
+        "Udayādityavarman II": "Udayādityavarman II fait creuser le baray occidental vers 1060.",
+        "Yaśovarman": "Yaśovarman, « créateur d'Angkor », lance le baray oriental vers 900.",
+        "Indravarman III": "Indravarman III règne à la fin du XIIIe siècle."
       }
     },
     {
@@ -137,6 +141,8 @@
       "answer": 0,
       "evidence": "son successeur Udayādityavarman II fait creuser le baray occidental",
       "kind": "person",
+      "f": "Udayādityavarman II",
+      "frole": "roi qui fait creuser le baray occidental",
       "why": {
         "Udayādityavarman II": "Udayādityavarman II creuse le baray occidental et bâtit le Baphuon.",
         "Indravarman I": "Indravarman I lance les premiers grands travaux hydrauliques.",

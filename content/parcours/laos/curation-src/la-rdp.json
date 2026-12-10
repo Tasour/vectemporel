@@ -1,0 +1,140 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le Laos retrouve-t-il son indépendance en tant que monarchie constitutionnelle ?",
+      "o": ["1953", "1945", "1949", "1954"],
+      "a": 0,
+      "e": "Le pays retrouve son indépendance en 1953, en tant que monarchie constitutionnelle.",
+      "kind": "date",
+      "w": [
+        "1953 : indépendance reconnue dans le cadre de l'Union française.",
+        "1945 : le Japon prend le contrôle de l'Indochine.",
+        "1949 : le Laos devient un État associé de l'Union française.",
+        "1954 : les accords de Genève closent la guerre d'Indochine."
+      ]
+    },
+    {
+      "q": "Quel dirigeant refuse l'autonomie accordée par la France en 1949 ?",
+      "o": ["Souphanouvong", "Souvanna Phouma", "Phetsarath Rattanavongsa", "Kaysone Phomvihane"],
+      "a": 0,
+      "e": "Si une partie des indépendantistes, satisfaits de l'autonomie accrue accordée par la France en 1949, abandonnent alors la lutte, le prince Souphanouvong, étroitement lié au Việt Minh, refuse de s'en contenter.",
+      "kind": "person",
+      "f": "Souphanouvong",
+      "frole": "chef du Pathet Lao",
+      "w": [
+        "Souphanouvong refuse l'autonomie et poursuit la lutte.",
+        "Souvanna Phouma devient premier ministre en 1951.",
+        "Phetsarath Rattanavongsa a renversé le roi en 1945.",
+        "Kaysone Phomvihane prend la tête du parti en 1955."
+      ]
+    },
+    {
+      "q": "En quelle année la République adopte-t-elle sa première constitution ?",
+      "o": ["1991", "1975", "1986", "2003"],
+      "a": 0,
+      "e": "Sans constitution depuis sa proclamation, la République a fini par en adopter une en 1991.",
+      "kind": "date",
+      "w": [
+        "1991 : première constitution de la République.",
+        "1975 : proclamation de la République, sans constitution.",
+        "1986 : le parti lance sa réforme économique.",
+        "2003 : la constitution est révisée, pas créée."
+      ]
+    },
+    {
+      "q": "De quelle obédience est le parti unique qui dirige le Laos ?",
+      "o": ["Marxiste-léniniste", "Social-démocrate", "Nationaliste", "Monarchiste"],
+      "a": 0,
+      "e": "Depuis 1975, le Laos est un État socialiste dirigé par le Parti révolutionnaire populaire lao, parti unique d'obédience marxiste-léniniste.",
+      "kind": "concept",
+      "w": [
+        "Le parti se réclame du marxisme-léninisme.",
+        "La social-démocratie n'a jamais gouverné le pays.",
+        "Le nationalisme est l'origine du Lao Issara, pas du parti.",
+        "La monarchie a été abolie en 1975."
+      ]
+    },
+    {
+      "q": "Qui élit le président de la République démocratique populaire lao ?",
+      "o": ["Le Parlement", "Le Politburo", "Le Comité central", "Le peuple par référendum"],
+      "a": 0,
+      "e": "Le président de la République démocratique populaire lao est élu par le Parlement pour cinq ans.",
+      "kind": "concept",
+      "w": [
+        "Le Parlement élit le président pour cinq ans.",
+        "Le Politburo oriente la politique, sans élire le président.",
+        "Le Comité central dirige le parti.",
+        "Aucun référendum présidentiel n'est prévu par le texte."
+      ]
+    },
+    {
+      "q": "Quelle part de la population s'exile entre 1975 et 1987 ?",
+      "o": ["10 %", "3 %", "25 %", "40 %"],
+      "a": 0,
+      "e": "La République démocratique populaire lao (RDPL) est créée, avec un régime de parti unique, provoquant entre 1975 et 1987 l'exil d'environ 400000 personnes, soit 10 % de la population.",
+      "kind": "number",
+      "w": [
+        "Environ 400000 personnes, soit 10 % de la population.",
+        "3 % sous-estime fortement le départ des réfugiés.",
+        "25 % doublerait presque l'estimation de l'article.",
+        "40 % est très au-dessus des 400000 personnes citées."
+      ]
+    },
+    {
+      "q": "Qui succède à Boungnang Vorachit à la présidence de la République en 2021 ?",
+      "o": ["Thongloun Sisoulith", "Phankham Viphavanh", "Choummaly Sayasone", "Kaysone Phomvihane"],
+      "a": 0,
+      "e": "Le Premier ministre depuis cette date, Thongloun Sisoulith, lui succède en 2021.",
+      "kind": "person",
+      "f": "Thongloun Sisoulith",
+      "frole": "président de la République depuis 2021",
+      "w": [
+        "Thongloun Sisoulith quitte la tête du gouvernement pour la présidence.",
+        "Phankham Viphavanh le remplace comme chef du gouvernement.",
+        "Choummaly Sayasone a occupé la fonction de 2006 à 2016.",
+        "Kaysone Phomvihane est le premier dirigeant de la République."
+      ]
+    },
+    {
+      "q": "Qui remplace Thongloun Sisoulith à la tête du gouvernement ?",
+      "o": ["Phankham Viphavanh", "Boungnang Vorachit", "Choummaly Sayasone", "Souphanouvong"],
+      "a": 0,
+      "e": "Phankham Viphavanh, jusqu'alors vice-président, le remplace comme chef du gouvernement.",
+      "kind": "person",
+      "f": "Phankham Viphavanh",
+      "frole": "chef du gouvernement après 2021",
+      "w": [
+        "Phankham Viphavanh, vice-président, devient chef du gouvernement.",
+        "Boungnang Vorachit a été président de 2016 à 2021.",
+        "Choummaly Sayasone a été président de 2006 à 2016.",
+        "Souphanouvong est le premier chef de l'État de la République."
+      ]
+    },
+    {
+      "q": "Par quel organe du Parti la politique du gouvernement est-elle déterminée ?",
+      "o": ["Le Politburo", "L'Assemblée nationale", "La Cour populaire suprême", "Le Front lao pour la construction nationale"],
+      "a": 0,
+      "e": "La politique du gouvernement est déterminée par le Parti à travers le Politburo et le Comité central.",
+      "kind": "concept",
+      "w": [
+        "Le Politburo fixe la ligne que suit le gouvernement.",
+        "L'Assemblée nationale vote les lois, elle ne fixe pas la ligne.",
+        "La Cour suprême juge, elle ne décide pas de la politique.",
+        "Le Front encadre les organisations de masse."
+      ]
+    },
+    {
+      "q": "Quel parti gouverne le Laos depuis 1975 ?",
+      "o": ["Le Parti révolutionnaire populaire lao", "Le Parti du peuple lao", "Le Pathet Lao", "Le Front patriotique lao"],
+      "a": 0,
+      "e": "Depuis, le pays est une république communiste à parti unique gouvernée par le Parti révolutionnaire populaire lao, sous lequel la situation des droits de l'Homme dans le pays est souvent critiquée.",
+      "kind": "concept",
+      "w": [
+        "Le Parti révolutionnaire populaire lao détient le pouvoir seul.",
+        "Le Parti du peuple lao est son nom à la fondation, en 1955.",
+        "Le Pathet Lao est le mouvement, absorbé par le parti en 1975.",
+        "Le Front patriotique lao était sa vitrine électorale."
+      ]
+    }
+  ]
+}

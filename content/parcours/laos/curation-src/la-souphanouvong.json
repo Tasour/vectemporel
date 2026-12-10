@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Combien de demi-frères de Souphanouvong furent Premiers ministres du royaume du Laos ?",
+      "o": [
+        "Quatre",
+        "Deux",
+        "Trois",
+        "Cinq"
+      ],
+      "a": 0,
+      "e": "Ses quatre demi-frères Phetsarath Rattanavongsa, Kindavong, Souvannarath et Souvanna Phouma seront tous, à des époques différentes, Premiers ministres du royaume du Laos.",
+      "kind": "number",
+      "w": [
+        "Quatre : Phetsarath, Kindavong, Souvannarath et Souvanna Phouma.",
+        "Deux seulement auraient suffi à faire une dynastie de ministres.",
+        "Trois : le chiffre oublie l'un des quatre demi-frères.",
+        "Cinq : Souphanouvong n'a que quatre demi-frères cités."
+      ]
+    },
+    {
+      "q": "De quelle école Souphanouvong sort-il ingénieur civil en 1937 ?",
+      "o": [
+        "L'École nationale des ponts et chaussées",
+        "L'École polytechnique",
+        "L'École nationale de la France d'outre-mer",
+        "L'Institut d'études politiques de Paris"
+      ],
+      "a": 0,
+      "e": "Élevé en France et au Viêt Nam, il est ingénieur civil de l'École nationale des ponts et chaussées de la promotion 1937, comme notamment Raymond Aubrac.",
+      "kind": "place",
+      "w": [
+        "Les Ponts et chaussées forment Souphanouvong, promotion 1937.",
+        "Polytechnique est la grande école militaire et scientifique voisine.",
+        "L'École d'outre-mer formait les administrateurs coloniaux.",
+        "Sciences Po forme les diplomates, pas les ingénieurs des ponts."
+      ]
+    },
+    {
+      "q": "Qui fait entrer Souphanouvong au Parti communiste indochinois ?",
+      "o": [
+        "Hồ Chí Minh",
+        "Phoumi Vongvichit",
+        "Kaysone Phomvihane",
+        "Souvanna Phouma"
+      ],
+      "a": 0,
+      "e": "En, il est recruté à 36 ans au Parti communiste indochinois (PCI), lors d'une audience auprès d'Hồ Chí Minh.",
+      "kind": "person",
+      "w": [
+        "Hồ Chí Minh le reçoit et le fait adhérer au PCI.",
+        "Phoumi Vongvichit le rejoint seulement en 1949.",
+        "Kaysone Phomvihane dirige le parti lao à partir de 1955.",
+        "Souvanna Phouma est son demi-frère, resté royaliste."
+      ]
+    },
+    {
+      "q": "À quel parti Souphanouvong appartient-il selon l'article ?",
+      "o": [
+        "Parti révolutionnaire populaire lao",
+        "Parti du peuple lao",
+        "Parti communiste indochinois",
+        "Front patriotique lao"
+      ],
+      "a": 0,
+      "e": "Le prince Souphanouvong, dit le Prince rouge, né le 13 juillet 1909 à Luang Prabang et mort le 9 janvier 1995 à Vientiane, est un homme d'État laotien, membre du Parti révolutionnaire populaire lao.",
+      "kind": "concept",
+      "w": [
+        "Il est présenté comme membre du Parti révolutionnaire populaire lao.",
+        "Le Parti du peuple lao est le nom du parti à sa fondation en 1955.",
+        "Le PCI est le parti indochinois qu'il a d'abord rejoint.",
+        "Le Front patriotique lao est la vitrine légale du mouvement."
+      ]
+    },
+    {
+      "q": "Quelle fonction Souphanouvong occupe-t-il lorsqu'il s'installe dans les grottes ?",
+      "o": [
+        "Président du Front de libération du Laos",
+        "Premier ministre du royaume",
+        "Secrétaire général du Parti du peuple lao",
+        "Chef d'état-major de l'Armée royale"
+      ],
+      "a": 0,
+      "e": "Au milieu des années 1960, la direction du Pathet Lao se réfugie dans des grottes pour se protéger des bombardements américains. Souphanouvong, président du Front de libération du Laos, s'établit dans ce réseau souterrain.",
+      "kind": "person",
+      "f": "Souphanouvong",
+      "frole": "président du Front de libération du Laos",
+      "w": [
+        "Il préside alors le Front de libération du Laos.",
+        "Le Premier ministre du royaume est son demi-frère Souvanna Phouma.",
+        "Le secrétaire général du parti est Kaysone Phomvihane.",
+        "L'Armée royale est la force du gouvernement de Vientiane."
+      ]
+    },
+    {
+      "q": "Où se trouvent les grottes qui abritent la direction du Pathet Lao ?",
+      "o": [
+        "Viengxay",
+        "Sam Neua",
+        "Phone Kheng",
+        "Luang Prabang"
+      ],
+      "a": 0,
+      "e": "Souphanouvong, président du Front de libération du Laos, s'établit dans ce réseau souterrain. Il s'agit des grottes de Viengxay, au nord-est du Laos.",
+      "kind": "place",
+      "w": [
+        "Viengxay, au nord-est, abrite le refuge souterrain.",
+        "Sam Neua est la capitale du gouvernement Pathet Lao.",
+        "Phone Kheng est la prison de Vientiane.",
+        "Luang Prabang est la capitale royale."
+      ]
+    },
+    {
+      "q": "Où sont stationnées les brigades placées sous le commandement de Souphanouvong ?",
+      "o": [
+        "Au sud du Laos",
+        "Au nord du Laos",
+        "Au centre du Laos",
+        "Dans le nord du Viêt Nam"
+      ],
+      "a": 0,
+      "e": "Les brigades Xaychakkaphat et Samsentai, au sud du Laos, furent placées sous le commandement de Souphanouvong.",
+      "kind": "place",
+      "w": [
+        "Les deux brigades opèrent au sud du Laos.",
+        "Le nord du Laos est le fief du Pathet Lao à partir de 1953.",
+        "Le centre du Laos reste contrôlé par le gouvernement royal.",
+        "Le nord du Viêt Nam est la base arrière du Việt Minh."
+      ]
+    },
+    {
+      "q": "Dans quelle prison Souphanouvong est-il enfermé avec des cadres du Front patriotique lao ?",
+      "o": [
+        "La prison de Phone Kheng",
+        "La prison de Sam Neua",
+        "La prison de Luang Prabang",
+        "La prison de Savannakhet"
+      ],
+      "a": 0,
+      "e": "En, à la suite du refus des forces du Pathet Lao d'intégrer l'Armée royale, Souphanouvong, Phoumi Vongvichit et une quinzaine de cadres du Front patriotique lao sont emprisonnés dans la prison de Phone Kheng à Vientiane.",
+      "kind": "place",
+      "f": "Phoumi Vongvichit",
+      "frole": "cadre du Pathet Lao emprisonné avec lui",
+      "w": [
+        "Phone Kheng, à Vientiane, sert de prison politique.",
+        "Sam Neua est la capitale du Pathet Lao, pas une prison.",
+        "Luang Prabang est la capitale royale.",
+        "Savannakhet est la province natale de Kaysone Phomvihane."
+      ]
+    },
+    {
+      "q": "Qui succède officiellement à Souphanouvong à la présidence de la République en 1991 ?",
+      "o": [
+        "Kaysone Phomvihane",
+        "Souvanna Phouma",
+        "Phetsarath Rattanavongsa",
+        "Sisavang Vatthana"
+      ],
+      "a": 0,
+      "e": "Phoumi Vongvichit assure l'intérim de la présidence de la République jusqu'en 1991, date à laquelle Kaysone Phomvihane succède officiellement à Souphanouvong.",
+      "kind": "person",
+      "f": "Kaysone Phomvihane",
+      "frole": "successeur de Souphanouvong à la présidence",
+      "w": [
+        "Kaysone Phomvihane devient président en 1991.",
+        "Souvanna Phouma est Premier ministre jusqu'en 1975.",
+        "Phetsarath Rattanavongsa est mort en 1959.",
+        "Sisavang Vatthana est le dernier roi, mort en déportation."
+      ]
+    },
+    {
+      "q": "Quelle ville Souphanouvong atteint-il après son évasion de 1960 ?",
+      "o": [
+        "Sam Neua",
+        "Vientiane",
+        "Luang Prabang",
+        "Savannakhet"
+      ],
+      "a": 0,
+      "e": "Au début de l'année 1960, ils s'évadent avec la complicité de dix gardes. Souphanouvong atteint avec ses hommes Sam Neua et y fait alors un retour triomphal.",
+      "kind": "place",
+      "w": [
+        "Sam Neua l'accueille en triomphe après l'évasion.",
+        "Vientiane est la ville où il était emprisonné.",
+        "Luang Prabang est sa ville natale.",
+        "Savannakhet est une province du sud."
+      ]
+    }
+  ]
+}

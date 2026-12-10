@@ -529,14 +529,15 @@
                   "title": "Đổi mới",
                   "lang": "fr",
                   "minutes": 10,
-                  "objective": "Comprendre la réforme économique",
+                  "objective": "Comprendre la réforme économique de 1986",
                   "focus": {
                     "year": 1986,
                     "place": [
                       105.85,
                       21.03
                     ]
-                  }
+                  },
+                  "figureException": "L'article Đổi mới ne nomme aucun individu : aucun nom propre dans le texte, seulement des institutions et des chiffres."
                 },
                 {
                   "id": "vn-economie-ville",

@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "Dans quelle province du Laos se trouve la plaine des Jarres ?",
-      "o": ["Xieng Khouang", "Champassak", "Luang Prabang", "Savannakhet"],
+      "o": [
+        "Xieng Khouang",
+        "Champassak",
+        "Luang Prabang",
+        "Savannakhet"
+      ],
       "a": 0,
       "e": "ou plateau du Tran Ninh est une région montagneuse du nord du Laos située dans la province de Xieng Khouang",
       "kind": "place",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Autour de quelle ville s'étend la plaine des Jarres ?",
-      "o": ["Phonsavan", "Luang Prabang", "Vientiane", "Korat"],
+      "o": [
+        "Phonsavan",
+        "Luang Prabang",
+        "Vientiane",
+        "Korat"
+      ],
       "a": 0,
       "e": "La vallée est située dans le centre du Laos, dans la province de Xieng Khouang, autour de Phonsavan, à une altitude moyenne de 1200 mètres.",
       "kind": "place",
@@ -27,21 +37,33 @@
       ]
     },
     {
-      "q": "Quelle superficie couvre la plaine des Jarres ?",
-      "o": ["Environ 1000 km 2", "Environ 500 km 2", "Environ 5000 km 2", "Environ 250 km 2"],
+      "q": "Quel archéologue prolonge les travaux de Madeleine Colani ?",
+      "o": [
+        "Marcello Zago",
+        "Henri Parmentier",
+        "Louis Delaporte",
+        "Jean Boulbet"
+      ],
       "a": 0,
-      "e": "Elle s'étend sur une superficie d'environ 1000 km 2.",
-      "kind": "number",
+      "e": "Les travaux de Madeleine Colani restent une base pour les archéologues qui cherchent à percer le mystère de la Plaine des Jarres, parmi lesquels Marcello Zago.",
+      "kind": "person",
+      "f": "Marcello Zago",
+      "frole": "archéologue qui prolonge les travaux de Colani",
       "w": [
-        "Environ 1000 km 2 selon l'article.",
-        "500 km 2 est deux fois moins que la superficie indiquée.",
-        "5000 km 2 est cinq fois plus.",
-        "250 km 2 correspond au nombre de jarres d'un site, pas à la surface."
+        "Zago reprend les travaux de Colani sur les jarres.",
+        "Henri Parmentier travaille sur l'art cham et khmer.",
+        "Louis Delaporte explore l'Indochine au XIXe siècle.",
+        "Jean Boulbet étudie les populations du Laos."
       ]
     },
     {
       "q": "Quel statut les sites de jarres obtiennent-ils le 6 juillet 2019 ?",
-      "o": ["Inscrits sur la liste du patrimoine mondial", "Classés en parc national", "Fermés aux visiteurs", "Inscrits au patrimoine immatériel"],
+      "o": [
+        "Inscrits sur la liste du patrimoine mondial",
+        "Classés en parc national",
+        "Fermés aux visiteurs",
+        "Inscrits au patrimoine immatériel"
+      ],
       "a": 0,
       "e": "Les « sites de jarres mégalithiques de Xieng Khouang – plaine des Jarres » sont inscrits sur la liste du patrimoine mondial de l'UNESCO le 6 juillet 2019.",
       "kind": "event",
@@ -54,7 +76,12 @@
     },
     {
       "q": "Sur combien de sites les jarres sont-elles disséminées ?",
-      "o": ["Une soixantaine", "Une dizaine", "Une centaine", "Trois cents"],
+      "o": [
+        "Une soixantaine",
+        "Une dizaine",
+        "Une centaine",
+        "Trois cents"
+      ],
       "a": 0,
       "e": "sont disséminées dans la campagne sur une soixantaine de sites différents",
       "kind": "number",
@@ -67,7 +94,12 @@
     },
     {
       "q": "Quelle est l'altitude moyenne de la vallée ?",
-      "o": ["1200 mètres", "800 mètres", "1500 mètres", "2000 mètres"],
+      "o": [
+        "1200 mètres",
+        "800 mètres",
+        "1500 mètres",
+        "2000 mètres"
+      ],
       "a": 0,
       "e": "autour de Phonsavan, à une altitude moyenne de 1200 mètres.",
       "kind": "number",
@@ -80,7 +112,12 @@
     },
     {
       "q": "Dans quelle roche les jarres ont-elles été taillées ?",
-      "o": ["Calcaire de grès", "Basalte", "Marbre", "Latérite"],
+      "o": [
+        "Calcaire de grès",
+        "Basalte",
+        "Marbre",
+        "Latérite"
+      ],
       "a": 0,
       "e": "Elles ont été taillées dans des blocs de roches monolithiques provenant de la région : calcaire de grès, et parfois granits.",
       "kind": "concept",
@@ -93,7 +130,12 @@
     },
     {
       "q": "Qui réalise la première étude archéologique des sites, vers 1930 ?",
-      "o": ["Madeleine Colani", "Marcello Zago", "Henri Parmentier", "Louis Delaporte"],
+      "o": [
+        "Madeleine Colani",
+        "Marcello Zago",
+        "Henri Parmentier",
+        "Louis Delaporte"
+      ],
       "a": 0,
       "e": "La première étude archéologique des sites a été réalisée vers 1930 par Madeleine Colani de l'École française d'Extrême-Orient.",
       "kind": "person",
@@ -102,11 +144,18 @@
         "Marcello Zago propose une hypothèse funéraire après elle.",
         "Henri Parmentier enquête sur les arts laotiens.",
         "Louis Delaporte lègue des esquisses pour le Pha That Luang."
-      ]
+      ],
+      "f": "Madeleine Colani",
+      "frole": "première archéologue des sites, vers 1930"
     },
     {
       "q": "Quelle piste l'aviation américaine croyait-elle traverser la plaine des Jarres ?",
-      "o": ["La piste Hô Chi Minh", "La route de Birmanie", "La route nationale 13", "La piste de Điện Biên Phủ"],
+      "o": [
+        "La piste Hô Chi Minh",
+        "La route de Birmanie",
+        "La route nationale 13",
+        "La piste de Điện Biên Phủ"
+      ],
       "a": 0,
       "e": "Pendant la guerre du Viêt Nam, l'aviation américaine, pensant à tort que la piste Hô Chi Minh passait dans ce secteur, s'est livrée à plus de 500 attaques aériennes par mois selon le programme Rolling Thunder",
       "kind": "concept",
@@ -119,7 +168,12 @@
     },
     {
       "q": "Sur quelle période la datation des jarres s'étend-elle ?",
-      "o": ["De 500 av. J.-C. à 800 ap. J.-C.", "De 1000 av. J.-C. à 500 ap. J.-C.", "De 200 av. J.-C. à 1200 ap. J.-C.", "De 800 av. J.-C. à 200 ap. J.-C."],
+      "o": [
+        "De 500 av. J.-C. à 800 ap. J.-C.",
+        "De 1000 av. J.-C. à 500 ap. J.-C.",
+        "De 200 av. J.-C. à 1200 ap. J.-C.",
+        "De 800 av. J.-C. à 200 ap. J.-C."
+      ],
       "a": 0,
       "e": "sur une période allant de 500 av. J.-C. à 800 ap. J.-C.",
       "kind": "concept",

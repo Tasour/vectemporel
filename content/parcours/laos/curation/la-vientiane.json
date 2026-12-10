@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "question": "Quel roi installe la capitale du Lan Xang à Vientiane en 1560 ?",
+      "options": [
+        "Setthathirath",
+        "Photisarath",
+        "Fa Ngum",
+        "Sourigna Vongsa"
+      ],
+      "answer": 0,
+      "evidence": "La ville a été officiellement fondée en 1560, lorsque le roi Setthathirath y a transféré la capitale du royaume de Lan Xang.",
+      "kind": "person",
+      "f": "Setthathirath",
+      "frole": "roi qui transfère la capitale à Vientiane",
+      "why": {
+        "Setthathirath": "Setthathirath déplace la capitale du Lan Xang à Vientiane.",
+        "Photisarath": "Photisarath, son père, règne avant lui.",
+        "Fa Ngum": "Fa Ngum fonde le Lan Xang en 1353.",
+        "Sourigna Vongsa": "Sourigna Vongsa règne au XVIIe siècle, à l'apogée du royaume."
+      }
+    },
+    {
+      "question": "Sous quel roi les piliers de fondation de 1540 ont-ils été posés ?",
+      "options": [
+        "Photisarath",
+        "Setthathirath",
+        "Fa Ngum",
+        "Oun Kham"
+      ],
+      "answer": 0,
+      "evidence": "Les données archéologiques indiquent cependant une date légèrement antérieure : 1540, sous le règne de son père Photisarath",
+      "kind": "person",
+      "f": "Photisarath",
+      "frole": "roi sous lequel Vientiane précède sa fondation officielle",
+      "why": {
+        "Photisarath": "Photisarath règne quand les piliers de 1540 sont posés.",
+        "Setthathirath": "Setthathirath, son fils, fonde officiellement la ville en 1560.",
+        "Fa Ngum": "Fa Ngum est le fondateur du Lan Xang en 1353.",
+        "Oun Kham": "Oun Kham est le roi de Luang Prabang au XIXe siècle."
+      }
+    },
+    {
+      "question": "Quel conquérant birman attaque Vientiane en 1570 et 1574 sans s'y maintenir ?",
+      "options": [
+        "Bayinnaung",
+        "Anawrahta",
+        "Tabinshwehti",
+        "Alaungpaya"
+      ],
+      "answer": 0,
+      "evidence": "En 1570 et 1574, Vientiane fut attaquée par le conquérant birman Bayinnaung, mais celui-ci ne réussit pas à y maintenir sa domination.",
+      "kind": "person",
+      "f": "Bayinnaung",
+      "frole": "conquérant birman qui attaque Vientiane",
+      "why": {
+        "Bayinnaung": "Bayinnaung attaque la ville deux fois sans la tenir.",
+        "Anawrahta": "Anawrahta fonde le royaume païen au XIe siècle.",
+        "Tabinshwehti": "Tabinshwehti précède Bayinnaung à la tête de la Birmanie.",
+        "Alaungpaya": "Alaungpaya règne au XVIIIe siècle."
+      }
+    },
+    {
+      "question": "Quelle ville thaïlandaise fait face à Vientiane de l'autre côté du Mékong ?",
+      "options": [
+        "Nong Khai",
+        "Khon Kaen",
+        "Udon Thani",
+        "Chiang Mai"
+      ],
+      "answer": 0,
+      "evidence": "Elle est située sur la rive gauche du Mékong, qui marque la frontière avec la Thaïlande, presque en face de la ville thaïlandaise de Nong Khai.",
+      "kind": "place",
+      "why": {
+        "Nong Khai": "Nong Khai se trouve juste en face, sur l'autre rive.",
+        "Khon Kaen": "Khon Kaen est plus à l'intérieur des terres thaïlandaises.",
+        "Udon Thani": "Udon Thani est un grand centre régional de l'Isan.",
+        "Chiang Mai": "Chiang Mai est la grande ville du Nord thaïlandais."
+      }
+    },
+    {
+      "question": "En quelle année Vientiane est-elle rasée par les armées du Siam ?",
+      "options": [
+        "1827",
+        "1778",
+        "1893",
+        "1707"
+      ],
+      "answer": 0,
+      "evidence": "Lorsque le roi Anouvong encouragea une rébellion, Vientiane fut rasée par les armées du Siam en 1827.",
+      "kind": "date",
+      "why": {
+        "1707": "1707 : le Lan Xang éclate en royaumes rivaux.",
+        "1778": "1778 : Phraya Chakri prend la ville et la rattache au Siam.",
+        "1827": "1827 : la ville est détruite après la révolte d'Anouvong.",
+        "1893": "1893 : le Laos passe sous influence française."
+      }
+    },
+    {
+      "question": "En quelle année Vientiane devient-elle la capitale du protectorat français du Laos ?",
+      "options": [
+        "1899",
+        "1867",
+        "1904",
+        "1928"
+      ],
+      "answer": 0,
+      "evidence": "Elle passa ensuite sous influence française à partir de 1893 et devint la capitale du protectorat français du Laos en 1899.",
+      "kind": "date",
+      "why": {
+        "1867": "1867 : les premiers explorateurs français arrivent.",
+        "1899": "1899 : la ville devient capitale du protectorat.",
+        "1904": "1904 : le protectorat est déjà en place depuis cinq ans.",
+        "1928": "1928 : la ville ne compte encore que 9000 habitants."
+      }
+    },
+    {
+      "question": "Quelle est la population de Vientiane en 2023 ?",
+      "options": [
+        "Environ 840000 habitants",
+        "Environ 400000 habitants",
+        "Environ 1,5 million d'habitants",
+        "Environ 250000 habitants"
+      ],
+      "answer": 0,
+      "evidence": "Sa population est d'environ 840000 habitants en 2023.",
+      "kind": "number",
+      "why": {
+        "Environ 840000 habitants": "L'article donne environ 840000 habitants en 2023.",
+        "Environ 400000 habitants": "400000 correspond à la population d'avant l'expansion des années 2000.",
+        "Environ 1,5 million d'habitants": "1,5 million dépasserait largement la préfecture.",
+        "Environ 250000 habitants": "250000 est très inférieur à la population actuelle."
+      }
+    },
+    {
+      "question": "Quel matériau destiné à l'aéroport a servi à terminer le Patuxai ?",
+      "options": [
+        "Du ciment",
+        "Du béton armé",
+        "De l'acier",
+        "Du marbre"
+      ],
+      "answer": 0,
+      "evidence": "Il est l’objet d’une anecdote cocasse puisqu’il a été terminé en 1962 avec du ciment donné par les Américains pour la construction de l’aéroport d'où son surnom de « piste verticale ».",
+      "kind": "concept",
+      "why": {
+        "Du ciment": "Le ciment prévu pour l'aéroport a servi à finir le monument.",
+        "Du béton armé": "Le béton armé n'est pas cité dans l'anecdote.",
+        "De l'acier": "Aucune charpente d'acier n'est mentionnée.",
+        "Du marbre": "Le marbre n'entre pas dans le gros œuvre du monument."
+      }
+    },
+    {
+      "question": "Que devient Vientiane après la révolution de 1975 ?",
+      "options": [
+        "La seule capitale du pays",
+        "Une ville fermée aux étrangers",
+        "La capitale de la seule province de Vientiane",
+        "Le siège permanent de l'ASEAN"
+      ],
+      "answer": 0,
+      "evidence": "La ville devient la seule capitale du pays à la suite de la révolution de 1975 et des débuts de la république démocratique populaire du Laos.",
+      "kind": "concept",
+      "why": {
+        "La seule capitale du pays": "Luang Prabang perd son statut et Vientiane reste seule capitale.",
+        "Une ville fermée aux étrangers": "La ville reste ouverte, même si le régime la juge dangereuse.",
+        "La capitale de la seule province de Vientiane": "La préfecture est séparée de la province en 1989.",
+        "Le siège permanent de l'ASEAN": "Le secrétariat de l'ASEAN siège à Jakarta."
+      }
+    },
+    {
+      "question": "Que devient Vientiane lorsque le Lan Xang s'effondre en 1707 ?",
+      "options": [
+        "Le centre d'un royaume indépendant",
+        "Une province birmane",
+        "La capitale du Siam",
+        "Une colonie française"
+      ],
+      "answer": 0,
+      "evidence": "Quand le Lan Xang s'effondra en 1707, Vientiane devint le centre d'un royaume indépendant, le royaume de Vientiane.",
+      "kind": "concept",
+      "why": {
+        "Le centre d'un royaume indépendant": "Elle devient le centre du royaume de Vientiane.",
+        "Une province birmane": "La domination birmane vient plus tard, en 1764.",
+        "La capitale du Siam": "Le Siam domine la ville après 1778, sans en faire sa capitale.",
+        "Une colonie française": "La France n'arrive dans la région qu'à la fin du XIXe siècle."
+      }
+    }
+  ]
+}

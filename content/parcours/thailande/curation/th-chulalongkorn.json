@@ -47,6 +47,8 @@
       "answer": 0,
       "evidence": "Fils aîné du roi Rama IV, il est né à Bangkok le 20 septembre 1853.",
       "kind": "person",
+      "f": "Rama IV",
+      "frole": "père de Chulalongkorn, roi avant lui",
       "why": {
         "Rama IV": "Il est le fils aîné de Rama IV, roi avant lui.",
         "Rama III": "Rama III précède Rama IV.",
@@ -91,21 +93,23 @@
       }
     },
     {
-      "question": "En quelle année le système décimal est-il imposé ?",
+      "question": "Quel roi de Siam, dont les réformes abolissent l’esclavage, règne de 1868 à 1910 ?",
       "options": [
-        "1908",
-        "1902",
-        "1895",
-        "1874"
+        "Chulalongkorn",
+        "Mongkut",
+        "Vajiravudh",
+        "Prajadhipok"
       ],
       "answer": 0,
-      "evidence": "le système décimal imposé en 1908",
-      "kind": "date",
+      "evidence": "Rama V, aussi connu sous le nom de Chulalongkorn (thaï : จุฬาลงกรณ์), né le à Bangkok et mort le dans cette ville, est roi de Siam de 1868 à 1910.",
+      "kind": "person",
+      "f": "Chulalongkorn",
+      "frole": "roi Rama V, modernisateur du Siam",
       "why": {
-        "1874": "1874 est l'année du musée national.",
-        "1895": "1895 est l'année de l'abolition de l'esclavage.",
-        "1902": "1902 est l'année des billets de banque.",
-        "1908": "Le système décimal est imposé en 1908."
+        "Chulalongkorn": "Chulalongkorn, Rama V, règne 42 ans et abolit l’esclavage en 1895.",
+        "Mongkut": "Mongkut, Rama IV, règne de 1851 à 1868, avant lui.",
+        "Vajiravudh": "Vajiravudh, Rama VI, lui succède de 1910 à 1925.",
+        "Prajadhipok": "Prajadhipok, Rama VII, règne de 1925 à 1935."
       }
     },
     {
@@ -137,6 +141,8 @@
       "answer": 0,
       "evidence": "Il nomme Gustave Rolin-Jaequemyns conseiller général.",
       "kind": "person",
+      "f": "Gustave Rolin-Jaequemyns",
+      "frole": "conseiller général en droit international",
       "why": {
         "Gustave Rolin-Jaequemyns": "Rolin-Jaequemyns conseille le roi en droit international.",
         "Anna Leonowens": "Anna Leonowens est la gouvernante britannique de Rama V.",

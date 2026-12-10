@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année le massacre de Thammasat a-t-il lieu ?",
-      "o": ["1976", "1973", "1992", "2014"],
+      "o": [
+        "1976",
+        "1973",
+        "1992",
+        "2014"
+      ],
       "a": 0,
       "e": "Le massacre de Thammasat est un massacre perpétré le 6 octobre 1976",
       "kind": "date",
@@ -14,26 +19,33 @@
       ]
     },
     {
-      "q": "Qui perpètre le massacre à l'université Thammasat ?",
+      "q": "Quelle réalisatrice porte le massacre de Thammasat à l’écran en 2016 ?",
       "o": [
-        "Les forces de police thaïlandaises et des bandes paramilitaires d'extrême-droite",
-        "L'armée impériale japonaise",
-        "Les Khmers rouges",
-        "Les étudiants et les travailleurs pacifiques"
+        "Anocha Suwichakornpong",
+        "Pitchaya Sudbanthad",
+        "Neal Ulevich",
+        "Adrien Le Gal"
       ],
       "a": 0,
-      "e": "par les forces de police thaïlandaises et des bandes paramilitaires d'extrême-droite sur un cortège pacifique",
+      "e": "En 2016, la réalisatrice Anocha Suwichakornpong tourne le film",
       "kind": "person",
+      "f": "Anocha Suwichakornpong",
+      "frole": "réalisatrice de Dao Khanong",
       "w": [
-        "La police thaïlandaise agit avec des bandes paramilitaires.",
-        "L'armée japonaise n'est plus présente en 1976.",
-        "Les Khmers rouges sont au Cambodge voisin.",
-        "Le cortège visé est pacifique, composé d'étudiants et de travailleurs."
+        "Elle tourne Dao Khanong en 2016, diffusé avec difficulté en Thaïlande.",
+        "Pitchaya Sudbanthad relate le massacre dans Bangkok Déluge en 2019.",
+        "Neal Ulevich est l’auteur de la photographie du massacre.",
+        "Adrien Le Gal est le journaliste du Monde cité à ce propos."
       ]
     },
     {
       "q": "Quel bilan officiel le massacre laisse-t-il ?",
-      "o": ["46 morts", "12 morts", "150 morts", "5 morts"],
+      "o": [
+        "46 morts",
+        "12 morts",
+        "150 morts",
+        "5 morts"
+      ],
       "a": 0,
       "e": "Le bilan officiel est de 46 morts, 67 blessés et 3000 arrestations.",
       "kind": "number",
@@ -46,7 +58,12 @@
     },
     {
       "q": "Quel dictateur militaire avait été chassé du pays en 1973 ?",
-      "o": ["Thanom Kittikachorn", "Plaek Phibunsongkhram", "Sarit Thanarat", "Prayut Chan-o-cha"],
+      "o": [
+        "Thanom Kittikachorn",
+        "Plaek Phibunsongkhram",
+        "Sarit Thanarat",
+        "Prayut Chan-o-cha"
+      ],
       "a": 0,
       "e": "avaient permis de chasser du pays le dictateur militaire Thanom Kittikachorn",
       "kind": "person",
@@ -55,7 +72,9 @@
         "Phibun dirige le pays des années 1930 aux années 1950.",
         "Sarit Thanarat gouverne après un coup d'État en 1957.",
         "Prayut prend le pouvoir en 2014."
-      ]
+      ],
+      "f": "Thanom Kittikachorn",
+      "frole": "dictateur militaire revenu d’exil en 1976"
     },
     {
       "q": "Quelle est la conséquence politique immédiate du massacre ?",

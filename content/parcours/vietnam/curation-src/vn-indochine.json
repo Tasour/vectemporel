@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année l'Union indochinoise est-elle créée ?",
-      "o": ["1887", "1863", "1893", "1900"],
+      "o": [
+        "1887",
+        "1863",
+        "1893",
+        "1900"
+      ],
       "a": 0,
       "e": "En 1887, l'administration de ces territoires fut centralisée avec la création de l'Union indochinoise.",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "En quelle année la Fédération indochinoise est-elle dissoute ?",
-      "o": ["1954", "1949", "1953", "1945"],
+      "o": [
+        "1954",
+        "1949",
+        "1953",
+        "1945"
+      ],
       "a": 0,
       "e": "Le 30 décembre 1954, la Fédération indochinoise fut dissoute.",
       "kind": "date",
@@ -28,7 +38,12 @@
     },
     {
       "q": "En quelle année commence la colonisation française de la péninsule ?",
-      "o": ["1858", "1863", "1883", "1887"],
+      "o": [
+        "1858",
+        "1863",
+        "1883",
+        "1887"
+      ],
       "a": 0,
       "e": "La colonisation française de la péninsule commença en 1858 sous le Second Empire, avec l'invasion de la Cochinchine",
       "kind": "date",
@@ -41,7 +56,12 @@
     },
     {
       "q": "Quel territoire chinois est rattaché à l'Indochine en 1900 ?",
-      "o": ["Kouang-Tchéou-Wan", "Tourane", "Poulo-Condore", "Luang Prabang"],
+      "o": [
+        "Kouang-Tchéou-Wan",
+        "Tourane",
+        "Poulo-Condore",
+        "Luang Prabang"
+      ],
       "a": 0,
       "e": "en 1900, le Kouang-Tchéou-Wan, que la France avait commencé d'occuper deux ans plus tôt",
       "kind": "place",
@@ -53,21 +73,33 @@
       ]
     },
     {
-      "q": "Combien de pays d'Asie du Sud-Est l'Indochine regroupe-t-elle ?",
-      "o": ["Trois pays", "Quatre pays", "Deux pays", "Cinq pays"],
+      "q": "Qui abdique le 25 août 1945 en remettant les insignes du pouvoir au Comité de libération nationale ?",
+      "o": [
+        "Bảo Đại",
+        "Hô Chi Minh",
+        "Norodom Sihanouk",
+        "Jean Decoux"
+      ],
       "a": 0,
-      "e": "trois pays d'Asie du Sud-Est aujourd'hui indépendants, le Vietnam, le Laos et le Cambodge",
-      "kind": "number",
+      "e": "Bảo Đại en appelle vainement aux Alliés pour essayer de maintenir l'indépendance de son pays, puis abdique le 25 août en remettant les insignes du pouvoir à une délégation du Comité de libération nationale.",
+      "kind": "person",
+      "f": "Bảo Đại",
+      "frole": "empereur qui abdique en août 1945",
       "w": [
-        "Trois pays : le Vietnam, le Laos et le Cambodge.",
-        "Quatre pays compterait à tort le territoire chinois.",
-        "Deux pays omet un des trois États.",
-        "Cinq pays dépasse la composition réelle."
+        "Bảo Đại abdique le 25 août 1945 et remet les insignes du pouvoir.",
+        "Hô Chi Minh proclame l'indépendance le 2 septembre suivant.",
+        "Norodom Sihanouk menace d'abdiquer en 1942 contre la réforme de l'écriture.",
+        "Jean Decoux est l'amiral qui gouverne l'Indochine jusqu'en 1945."
       ]
     },
     {
       "q": "Quel statut la Cochinchine a-t-elle au sein de l'Indochine française ?",
-      "o": ["Colonie", "Protectorat", "Territoire à bail", "Mandat"],
+      "o": [
+        "Colonie",
+        "Protectorat",
+        "Territoire à bail",
+        "Mandat"
+      ],
       "a": 0,
       "e": "L'Indochine française comprenait la colonie de Cochinchine (Sud du Vietnam)",
       "kind": "concept",
@@ -80,7 +112,12 @@
     },
     {
       "q": "Quel rôle économique l'Indochine joue-t-elle dans l'Empire français ?",
-      "o": ["Une zone d'exploitation économique", "Un protectorat militaire", "Une colonie de commerce", "Un dominion autonome"],
+      "o": [
+        "Une zone d'exploitation économique",
+        "Un protectorat militaire",
+        "Une colonie de commerce",
+        "Un dominion autonome"
+      ],
       "a": 0,
       "e": "qui n'était pas une colonie de peuplement mais en premier lieu une zone d'exploitation économique",
       "kind": "concept",
@@ -92,34 +129,53 @@
       ]
     },
     {
-      "q": "En quelle année les Japonais détruisent-ils l'administration coloniale ?",
-      "o": ["1945", "1940", "1941", "1946"],
+      "q": "Quel amiral Pétain nomme-t-il à la tête de l'Indochine en révoquant Catroux ?",
+      "o": [
+        "Jean Decoux",
+        "Paul Doumer",
+        "Thierry d'Argenlieu",
+        "Albert Sarraut"
+      ],
       "a": 0,
-      "e": "En mars 1945, craignant un débarquement des Alliés, les Japonais détruisirent l'administration coloniale.",
-      "kind": "date",
+      "e": "Le gouvernement Pétain, alors réfugié à Bordeaux, réagit en révoquant Catroux et en le remplaçant par l'amiral Jean Decoux.",
+      "kind": "person",
+      "f": "Jean Decoux",
+      "frole": "amiral gouverneur général de 1940 à 1945",
       "w": [
-        "Mars 1945 : coup de force contre l'administration française.",
-        "1940 est l'entrée des troupes japonaises en Indochine.",
-        "1941 marque l'occupation de la Cochinchine par le Japon.",
-        "1946 est le début de la guerre d'Indochine."
+        "Jean Decoux gouverne l'Indochine de 1940 à 1945 sous Vichy.",
+        "Paul Doumer est gouverneur général de 1897 à 1902.",
+        "Thierry d'Argenlieu est haut-commissaire en 1945-1947.",
+        "Albert Sarraut est ministre des Colonies et gouverneur général."
       ]
     },
     {
-      "q": "En quelle année le Cambodge proclame-t-il son indépendance ?",
-      "o": ["1953", "1954", "1949", "1945"],
+      "q": "Quel gouverneur général nommé en 1897 donne à l'Indochine son édifice administratif ?",
+      "o": [
+        "Paul Doumer",
+        "Albert Sarraut",
+        "Alexandre Varenne",
+        "Jean Decoux"
+      ],
       "a": 0,
-      "e": "Le Cambodge proclama son indépendance dès novembre 1953, suivi par le Laos la même année.",
-      "kind": "date",
+      "e": "Paul Doumer, nommé gouverneur général en 1897, apporte en effet une cohérence à son édifice administratif, ainsi que l'impulsion politique qui lui manquait jusque-là.",
+      "kind": "person",
+      "f": "Paul Doumer",
+      "frole": "gouverneur général qui structure l'Indochine à partir de 1897",
       "w": [
-        "Novembre 1953 : indépendance du Cambodge.",
-        "1954 est la reconnaissance de l'indépendance du Vietnam.",
-        "1949 est la création des États associés.",
-        "1945 est la proclamation d'indépendance du Viêt Minh."
+        "Paul Doumer crée en 1898 le budget général de l'Indochine.",
+        "Albert Sarraut modernise ensuite l'administration coloniale.",
+        "Alexandre Varenne est gouverneur général dans les années 1920.",
+        "Jean Decoux gouverne sous l'Occupation, de 1940 à 1945."
       ]
     },
     {
       "q": "Quelle matière première s'ajoute à l'hévéa, aux minerais et au riz parmi les ressources exploitées ?",
-      "o": ["Opium", "Café", "Thé", "Canne à sucre"],
+      "o": [
+        "Opium",
+        "Café",
+        "Thé",
+        "Canne à sucre"
+      ],
       "a": 0,
       "e": "grâce à ses nombreuses matières premières : hévéa, minerais, riz mais aussi opium",
       "kind": "concept",

@@ -2,7 +2,12 @@
   "questions": [
     {
       "q": "En quelle année la dynastie Trần commence-t-elle à diriger le Đại Việt ?",
-      "o": ["1225", "1009", "1407", "1428"],
+      "o": [
+        "1225",
+        "1009",
+        "1407",
+        "1428"
+      ],
       "a": 0,
       "e": "fut une dynastie vietnamienne qui dirigea le pays (connu à l'époque sous le nom de Đại Việt) de 1225 à 1400",
       "kind": "date",
@@ -15,7 +20,12 @@
     },
     {
       "q": "Combien d'empereurs la dynastie Trần compte-t-elle ?",
-      "o": ["Treize", "Onze", "Douze", "Quinze"],
+      "o": [
+        "Treize",
+        "Onze",
+        "Douze",
+        "Quinze"
+      ],
       "a": 0,
       "e": "Les Empereurs Trần sont au nombre de treize et leur règne dure 175 ans.",
       "kind": "number",
@@ -28,7 +38,12 @@
     },
     {
       "q": "Combien d'années le règne des Trần couvre-t-il au total ?",
-      "o": ["175 ans", "225 ans", "400 ans", "33 ans"],
+      "o": [
+        "175 ans",
+        "225 ans",
+        "400 ans",
+        "33 ans"
+      ],
       "a": 0,
       "e": "Les Empereurs Trần sont au nombre de 13 et totalisent (175 ans de règne)",
       "kind": "number",
@@ -41,7 +56,12 @@
     },
     {
       "q": "Quel roi fonde la dynastie Trần en renversant les Lý ?",
-      "o": ["Trần Thái Tông", "Trần Thánh Tông", "Trần Nhân Tông", "Trần Anh Tông"],
+      "o": [
+        "Trần Thái Tông",
+        "Trần Thánh Tông",
+        "Trần Nhân Tông",
+        "Trần Anh Tông"
+      ],
       "a": 0,
       "e": "La dynastie débuta lorsque le roi Trần Thái Tông monta sur le trône après avoir renversé la dynastie Lý et régna pendant 33 ans.",
       "kind": "person",
@@ -50,11 +70,18 @@
         "Trần Thánh Tông est son fils, empereur de 1258 à 1278.",
         "Trần Nhân Tông règne de 1278 à 1293.",
         "Trần Anh Tông règne de 1293 à 1314."
-      ]
+      ],
+      "f": "Trần Thái Tông",
+      "frole": "roi fondateur de la dynastie Trần"
     },
     {
       "q": "Qui remporte la bataille du Bạch Đằng en 1288 ?",
-      "o": ["Trần Hưng Đạo", "Trần Thái Tông", "Trần Thánh Tông", "Hồ Quý Ly"],
+      "o": [
+        "Trần Hưng Đạo",
+        "Trần Thái Tông",
+        "Trần Thánh Tông",
+        "Hồ Quý Ly"
+      ],
       "a": 0,
       "e": "la plus importante étant celle de la bataille du Bạch Đằng, remportée par le prince Trần Hưng Đạo en 1288",
       "kind": "person",
@@ -63,11 +90,18 @@
         "Trần Thái Tông règne au XIIIe siècle, avant ces batailles.",
         "Trần Thánh Tông est empereur de 1258 à 1278.",
         "Hồ Quý Ly renverse les Trần en 1400."
-      ]
+      ],
+      "f": "Trần Hưng Đạo",
+      "frole": "prince vainqueur du Bạch Đằng en 1288"
     },
     {
       "q": "En quelle année les Trần obtiennent-ils la cession de Hué ?",
-      "o": ["1307", "1288", "1400", "1471"],
+      "o": [
+        "1307",
+        "1288",
+        "1400",
+        "1471"
+      ],
       "a": 0,
       "e": "En 1307, ils parviennent à se faire céder Hué.",
       "kind": "date",
@@ -80,7 +114,12 @@
     },
     {
       "q": "Qui force l'empereur Trần Thiếu Đế à abdiquer en 1400 ?",
-      "o": ["Hồ Quý Ly", "Trần Nghệ Tông", "Dương Nhật Lễ", "Trần Duệ Tông"],
+      "o": [
+        "Hồ Quý Ly",
+        "Trần Nghệ Tông",
+        "Dương Nhật Lễ",
+        "Trần Duệ Tông"
+      ],
       "a": 0,
       "e": "forcé d'abdiquer en faveur de son grand-père maternel, l'intrigant Hồ Quý Ly, fondateur de la petite dynastie Hồ",
       "kind": "person",
@@ -89,11 +128,18 @@
         "Trần Nghệ Tông règne de 1370 à 1372.",
         "Dương Nhật Lễ est un usurpateur de 1369-1370.",
         "Trần Duệ Tông règne de 1372 à 1377."
-      ]
+      ],
+      "f": "Hồ Quý Ly",
+      "frole": "grand-père de Trần Thiếu Đế, fondateur des Hồ"
     },
     {
       "q": "Quel courant de pensée les Trần mettent-ils en valeur au détriment du bouddhisme ?",
-      "o": ["Le confucianisme", "Le taoïsme", "Le brahmanisme", "L'animisme"],
+      "o": [
+        "Le confucianisme",
+        "Le taoïsme",
+        "Le brahmanisme",
+        "L'animisme"
+      ],
       "a": 0,
       "e": "c'est davantage le confucianisme qui est mis en valeur plutôt que le bouddhisme",
       "kind": "concept",
@@ -106,7 +152,12 @@
     },
     {
       "q": "Contre quel adversaire les Trần remportent-ils trois victoires ?",
-      "o": ["Les Mongols", "Les Chams", "Les Ming", "Les Siamois"],
+      "o": [
+        "Les Mongols",
+        "Les Chams",
+        "Les Ming",
+        "Les Siamois"
+      ],
       "a": 0,
       "e": "Les Trần connurent trois victoires contre les Mongols",
       "kind": "event",
@@ -119,7 +170,12 @@
     },
     {
       "q": "Combien d'années couvre l'ensemble des dynasties Lý et Trần ?",
-      "o": ["Quatre cents ans", "Trois cents ans", "Cinq cents ans", "Deux cents ans"],
+      "o": [
+        "Quatre cents ans",
+        "Trois cents ans",
+        "Cinq cents ans",
+        "Deux cents ans"
+      ],
       "a": 0,
       "e": "pendant quatre cents ans, c'est-à-dire les 225 années des Lý et les 175 années des Trần",
       "kind": "number",

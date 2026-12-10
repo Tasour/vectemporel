@@ -55,21 +55,23 @@
       }
     },
     {
-      "question": "Quel pseudonyme signifie « Nguyễn le patriote » ?",
+      "question": "À qui Hô Chi Minh confie-t-il en 1944 l'embryon de l'armée de libération ?",
       "options": [
-        "Nguyễn Ái Quốc",
-        "Nguyễn Tất Thành",
-        "Nguyễn Sinh Cung",
-        "Hồ Chí Minh"
+        "Võ Nguyên Giáp",
+        "Phạm Văn Đồng",
+        "Lê Duẩn",
+        "Ngô Đình Diệm"
       ],
       "answer": 0,
-      "evidence": "Nguyễn Ái Quốc (« Nguyễn le patriote ») dans les deux décennies suivantes",
+      "evidence": "En décembre 1944, il crée une « brigade de propagande armée pour la libération du Viêt Nam », embryon de l'armée de libération, confiée à Võ Nguyên Giáp.",
       "kind": "person",
+      "f": "Võ Nguyên Giáp",
+      "frole": "chef de l'embryon de l'armée de libération en 1944",
       "why": {
-        "Nguyễn Ái Quốc": "Nguyễn Ái Quốc, employé dans les années 1920 et 1930.",
-        "Nguyễn Tất Thành": "Nguyễn Tất Thành est son nom d'adolescence, vers dix ans.",
-        "Nguyễn Sinh Cung": "Nguyễn Sinh Cung est son nom de naissance.",
-        "Hồ Chí Minh": "Hồ Chi Minh, « Hô à la volonté éclairée », vient en 1941."
+        "Võ Nguyên Giáp": "Võ Nguyên Giáp reçoit la brigade de propagande armée en 1944.",
+        "Phạm Văn Đồng": "Phạm Văn Đồng est rencontré par Hô Chi Minh avant 1945.",
+        "Lê Duẩn": "Lê Duẩn prend la direction du Parti en 1963.",
+        "Ngô Đình Diệm": "Ngô Đình Diệm dirige le Sud à partir de 1954."
       }
     },
     {
@@ -91,21 +93,23 @@
       }
     },
     {
-      "question": "Quel nom porte le front politique créé en 1941 ?",
+      "question": "Quel dirigeant écarte Hô Chi Minh de la direction du Parti en 1963 ?",
       "options": [
-        "Việt Minh",
-        "FNL",
-        "Pathet Lao",
-        "Khmer Issarak"
+        "Lê Duẩn",
+        "Võ Nguyên Giáp",
+        "Phạm Văn Đồng",
+        "Trường Chinh"
       ],
       "answer": 0,
-      "evidence": "plus connue sous le nom raccourci de Việt Minh",
+      "evidence": "En 1963, la direction du Parti communiste du Nord-Viêt Nam connaît cependant un changement de direction, avec l’arrivée de Lê Duẩn et Lê Duc Tho, partisans d’une lutte à outrance qui écartent Hô Chi Minh.",
       "kind": "person",
+      "f": "Lê Duẩn",
+      "frole": "dirigeant qui écarte Hô Chi Minh en 1963",
       "why": {
-        "Việt Minh": "Le Việt Minh est l'Alliance pour l'indépendance du Vietnam.",
-        "FNL": "Le FNL naît en 1960, dans le Sud.",
-        "Pathet Lao": "Le Pathet Lao est le mouvement communiste laotien.",
-        "Khmer Issarak": "Le Khmer Issarak est un mouvement cambodgien."
+        "Lê Duẩn": "Lê Duẩn arrive à la direction en 1963 avec les partisans de la lutte à outrance.",
+        "Võ Nguyên Giáp": "Võ Nguyên Giáp commande l'armée, il ne prend pas la direction du Parti.",
+        "Phạm Văn Đồng": "Phạm Văn Đồng est Premier ministre du Nord.",
+        "Trường Chinh": "Trường Chinh dirige le Parti avant 1956."
       }
     },
     {
@@ -127,21 +131,23 @@
       }
     },
     {
-      "question": "En quelle année Hô Chi Minh soutient-il la création du FNL ?",
+      "question": "Quel dirigeant du Sud refuse de reconnaître les accords de Genève ?",
       "options": [
-        "1960",
-        "1954",
-        "1965",
-        "1968"
+        "Ngô Đình Diệm",
+        "Bảo Đại",
+        "Lê Duẩn",
+        "Võ Nguyên Giáp"
       ],
       "answer": 0,
-      "evidence": "En 1960, il soutient la création du Front national de libération du Sud Việt Nam (FNL), bientôt surnommé « Việt Cộng »",
-      "kind": "date",
+      "evidence": "Les accords de Genève prévoient également l’organisation d'élections libres et l'unification du pays, mais les États-Unis soutiennent dans le Sud un coup d’État portant au pouvoir Ngô Đình Diệm, qui refuse de reconnaitre ces accords.",
+      "kind": "person",
+      "f": "Ngô Đình Diệm",
+      "frole": "dirigeant du Sud qui refuse les accords de Genève",
       "why": {
-        "1954": "1954 est la partition issue de Genève.",
-        "1960": "1960 : création du FNL dans le Sud.",
-        "1965": "1965 est l'entrée massive des États-Unis dans la guerre.",
-        "1968": "1968 est l'offensive du Tết et l'ouverture des négociations."
+        "Ngô Đình Diệm": "Ngô Đình Diệm arrive au pouvoir en 1954 et refuse les élections prévues.",
+        "Bảo Đại": "Bảo Đại est écarté du pouvoir par le référendum de 1955.",
+        "Lê Duẩn": "Lê Duẩn dirige le Parti au Nord à partir de 1963.",
+        "Võ Nguyên Giáp": "Võ Nguyên Giáp commande l'armée populaire au Nord."
       }
     },
     {

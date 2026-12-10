@@ -1,0 +1,188 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année l'ASEAN est-elle formée ?",
+      "o": [
+        "1967",
+        "1961",
+        "1976",
+        "1992"
+      ],
+      "a": 0,
+      "e": "L'ASEAN se forme le 8 août 1967 quand les ministres des Affaires étrangères de cinq pays (Indonésie, Malaisie, les Philippines, Singapour et Thaïlande) se rencontrent à Bangkok où ils signent la déclaration ASEAN communément appelée déclaration de Bangkok.",
+      "kind": "date",
+      "w": [
+        "1967 : cinq pays signent la déclaration de Bangkok.",
+        "1961 : l'Association of Southeast Asia (ASA) est créée.",
+        "1976 : le premier sommet se tient à Bali.",
+        "1992 : le sommet de Singapour lance l'AFTA."
+      ]
+    },
+    {
+      "q": "Dans quelle ville les cinq fondateurs signent-ils la déclaration de l'ASEAN ?",
+      "o": [
+        "Bangkok",
+        "Jakarta",
+        "Kuala Lumpur",
+        "Bali"
+      ],
+      "a": 0,
+      "e": "L'ASEAN se forme le 8 août 1967 quand les ministres des Affaires étrangères de cinq pays (Indonésie, Malaisie, les Philippines, Singapour et Thaïlande) se rencontrent à Bangkok où ils signent la déclaration ASEAN communément appelée déclaration de Bangkok.",
+      "kind": "place",
+      "w": [
+        "Bangkok accueille la signature et donne son nom à la déclaration.",
+        "Jakarta abrite le secrétariat général.",
+        "Kuala Lumpur accueille le premier sommet de l'Asie de l'Est.",
+        "Bali accueille le premier sommet de l'ASEAN en 1976."
+      ]
+    },
+    {
+      "q": "Combien de pays fondent l'ASEAN en 1967 ?",
+      "o": [
+        "Cinq",
+        "Quatre",
+        "Six",
+        "Dix"
+      ],
+      "a": 0,
+      "e": "L'ASEAN se forme le 8 août 1967 quand les ministres des Affaires étrangères de cinq pays (Indonésie, Malaisie, les Philippines, Singapour et Thaïlande) se rencontrent à Bangkok où ils signent la déclaration ASEAN communément appelée déclaration de Bangkok.",
+      "kind": "number",
+      "w": [
+        "Cinq pays : Indonésie, Malaisie, Philippines, Singapour, Thaïlande.",
+        "Quatre oublierait un des signataires.",
+        "Six anticipe l'adhésion du Brunei en 1984.",
+        "Dix correspond à l'ASEAN élargie, atteinte en 1999."
+      ]
+    },
+    {
+      "q": "Quel est le but affiché des fondateurs de l'ASEAN en pleine guerre froide ?",
+      "o": [
+        "Faire barrage aux mouvements communistes",
+        "Unir les anciennes colonies françaises",
+        "Créer une monnaie commune",
+        "Former une alliance militaire avec la Chine"
+      ],
+      "a": 0,
+      "e": "Elle a été fondée en 1967 à Bangkok par cinq pays dans le contexte de la guerre froide pour faire barrage aux mouvements communistes, favoriser la croissance et le développement et assurer la stabilité dans la région.",
+      "kind": "concept",
+      "w": [
+        "L'ASEAN se pose en rempart contre les mouvements communistes.",
+        "Ses membres n'ont pas de passé colonial commun.",
+        "Aucune monnaie commune n'est prévue par la déclaration.",
+        "La Chine n'est pas membre fondateur, elle est partenaire de dialogue."
+      ]
+    },
+    {
+      "q": "Où est installé le secrétariat général de l'ASEAN ?",
+      "o": [
+        "Jakarta",
+        "Bangkok",
+        "Manille",
+        "Singapour"
+      ],
+      "a": 0,
+      "e": "Son secrétariat général est installé à Jakarta (Indonésie).",
+      "kind": "place",
+      "w": [
+        "Jakarta, en Indonésie, abrite le secrétariat général.",
+        "Bangkok est le lieu de fondation, pas le siège.",
+        "Manille accueille l'AIPO et des sommets.",
+        "Singapour accueille le sommet de 1992."
+      ]
+    },
+    {
+      "q": "En quelle année le Laos rejoint-il l'ASEAN ?",
+      "o": [
+        "1997",
+        "2001",
+        "2003",
+        "2007"
+      ],
+      "a": 0,
+      "e": "Les négociations pour aboutir à l'ASEAN 10 débutent après le sommet de Singapour et aboutissent à l'entrée du Vietnam (1995), puis du Laos et de la Birmanie (1997) et enfin du Cambodge (1999).",
+      "kind": "date",
+      "w": [
+        "1997 : le Laos et la Birmanie entrent ensemble.",
+        "2001 : les sommets de l'ASEAN deviennent annuels.",
+        "2003 : l'accord de libre-échange AFTA entre en vigueur.",
+        "2007 : la Charte de l'ASEAN est signée."
+      ]
+    },
+    {
+      "q": "Quel ministre indonésien est considéré comme un père fondateur de l'ASEAN ?",
+      "o": [
+        "Adam Malik",
+        "Ali Alatas",
+        "Mochtar Kusumaatmadja",
+        "Retno Marsudi"
+      ],
+      "a": 0,
+      "e": "Les cinq ministres des Affaires étrangères, Adam Malik pour l'Indonésie ; Narciso Ramos pour les Philippines ; Tun Abdul Razak pour la Malaisie, pour Singapour et pour la Thaïlande sont considérés comme les pères fondateurs de l'organisation.",
+      "kind": "person",
+      "f": "Adam Malik",
+      "frole": "ministre indonésien, père fondateur de l'ASEAN",
+      "w": [
+        "Adam Malik signe la déclaration de Bangkok pour l'Indonésie.",
+        "Ali Alatas est ministre des Affaires étrangères dans les années 1990.",
+        "Mochtar Kusumaatmadja dirige la diplomatie indonésienne après 1978.",
+        "Retno Marsudi est ministre des Affaires étrangères de 2014 à 2024."
+      ]
+    },
+    {
+      "q": "Quel dirigeant annonce en 2025 l'adhésion du Timor-Leste à l'ASEAN ?",
+      "o": [
+        "Anwar Ibrahim",
+        "Mahathir Mohamad",
+        "Abdullah Badawi",
+        "Najib Razak"
+      ],
+      "a": 0,
+      "e": "En mai 2025, le Premier ministre malaisien Anwar Ibrahim, président de l'ASEAN, annonce que le Timor-Leste rejoindra officiellement l'ASEAN en tant que État membre le 26 octobre 2025.",
+      "kind": "person",
+      "f": "Anwar Ibrahim",
+      "frole": "Premier ministre malaisien, président de l'ASEAN en 2025",
+      "w": [
+        "Anwar Ibrahim préside l'ASEAN et annonce l'adhésion du Timor-Leste.",
+        "Mahathir Mohamad a dirigé la Malaisie jusqu'en 2003 puis en 2018.",
+        "Abdullah Badawi a été Premier ministre de 2003 à 2009.",
+        "Najib Razak a été Premier ministre de 2009 à 2018."
+      ]
+    },
+    {
+      "q": "Qui prend les décisions au sein de l'ASEAN ?",
+      "o": [
+        "Les représentants des pays membres",
+        "Le secrétaire général",
+        "La présidence tournante",
+        "Les ministres de la Défense"
+      ],
+      "a": 0,
+      "e": "Le secrétariat général n'a qu'une fonction administrative, les décisions sont prises en réunion par les représentants des pays membres.",
+      "kind": "concept",
+      "w": [
+        "Les décisions se prennent en réunion, entre représentants.",
+        "Le secrétariat général n'a qu'un rôle administratif.",
+        "La présidence tournante organise, sans décider seule.",
+        "Les ministres de la Défense relèvent de réunions spécialisées."
+      ]
+    },
+    {
+      "q": "Combien de pays signent le partenariat économique régional global en 2020 ?",
+      "o": [
+        "15 pays",
+        "10 pays",
+        "12 pays",
+        "18 pays"
+      ],
+      "a": 0,
+      "e": "Le 37e sommet de l'ASEAN, en novembre 2020, aboutit à la signature d’un vaste accord de libre-échange entre 15 pays, le partenariat économique régional global (PERG), incluant l’Australie, la Chine, la Corée du Sud, le Japon et la Nouvelle-Zélande.",
+      "kind": "number",
+      "w": [
+        "Quinze pays, dont les dix membres et cinq partenaires.",
+        "Dix correspond aux seuls membres de l'ASEAN.",
+        "Douze omet trois signataires de l'accord.",
+        "Dix-huit ajoute des pays absents du PERG."
+      ]
+    }
+  ]
+}

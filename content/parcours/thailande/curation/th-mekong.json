@@ -1,0 +1,186 @@
+{
+  "questions": [
+    {
+      "question": "Quel rang le Mékong occupe-t-il parmi les fleuves d'Asie par son débit ?",
+      "options": [
+        "Quatrième",
+        "Premier",
+        "Troisième",
+        "Deuxième"
+      ],
+      "answer": 0,
+      "evidence": "Le Mékong est un fleuve d'Asie du Sud-Est, le dixième fleuve du monde et le quatrième d'Asie par son débit",
+      "kind": "concept",
+      "why": {
+        "Quatrième": "Seuls le Yangzi Jiang, le Gange-Brahmapoutre et l'Ienisseï le dépassent en Asie.",
+        "Premier": "Le premier débit d'Asie revient au Yangzi Jiang.",
+        "Troisième": "Le troisième rang asiatique n'est pas celui du Mékong.",
+        "Deuxième": "Le deuxième rang asiatique revient au Gange-Brahmapoutre."
+      }
+    },
+    {
+      "question": "Que signifie le nom Mae Nam Khong donné au fleuve par les Taï ?",
+      "options": [
+        "« Mère de tous les fleuves »",
+        "« Fleuve turbulent »",
+        "« Delta des neuf dragons »",
+        "« Fleuve Fleuve Kong »"
+      ],
+      "answer": 0,
+      "evidence": "Le fleuve est à l'origine appelé Mae Nam Khong par l'ethnie Taï, répartie dans tout le bassin ; pour raccourcir, ils disent Mae Khong, signifiant « Mère de tous les fleuves » ou « Fleuve Kong ».",
+      "kind": "concept",
+      "why": {
+        "« Mère de tous les fleuves »": "Mae Nam Khong signifie « Mère de tous les fleuves » en taï.",
+        "« Fleuve turbulent »": "« Fleuve turbulent » traduit Lancang, le nom chinois du cours supérieur.",
+        "« Delta des neuf dragons »": "« Delta des neuf dragons » traduit Cửu Long, nom vietnamien du delta.",
+        "« Fleuve Fleuve Kong »": "« Fleuve Fleuve Kong » est la redondance du nom chinois Méigōng Hé."
+      }
+    },
+    {
+      "question": "Dans quelle province chinoise le Mékong prend-il sa source ?",
+      "options": [
+        "Le Qinghai",
+        "Le Yunnan",
+        "Le Tibet",
+        "Le Sichuan"
+      ],
+      "answer": 0,
+      "evidence": "Prenant sa source dans le Qinghai (dans les monts Tanggula, sur les hauteurs du Plateau tibétain), dans le xian de Zadoi, sur le mont Guozongmucha",
+      "kind": "place",
+      "why": {
+        "Le Qinghai": "La source se trouve dans le Qinghai, sur le plateau tibétain.",
+        "Le Yunnan": "Le Yunnan est la province que le fleuve traverse ensuite, en aval.",
+        "Le Tibet": "Le Tibet est le nom du plateau, pas la province de la source.",
+        "Le Sichuan": "Le Sichuan n'est pas traversé par le Mékong."
+      }
+    },
+    {
+      "question": "Quel affluent, le plus important du Cambodge, rejoint le Mékong juste avant Phnom Penh ?",
+      "options": [
+        "Le Tonlé Sap",
+        "Le Mun",
+        "Le Nam Ngum",
+        "Le Srepok"
+      ],
+      "answer": 0,
+      "evidence": "Juste avant Phnom Penh, la capitale du Cambodge, se situe la confluence avec le Tonlé Sap, son affluent le plus important dans ce pays.",
+      "kind": "place",
+      "why": {
+        "Le Tonlé Sap": "Le Tonlé Sap conflue juste en amont de Phnom Penh.",
+        "Le Mun": "Le Mun est un affluent de rive droite, en Thaïlande.",
+        "Le Nam Ngum": "Le Nam Ngum est un affluent laotien de rive gauche.",
+        "Le Srepok": "Le Srepok vient du Cambodge oriental, plus en amont."
+      }
+    },
+    {
+      "question": "Jusqu'où l'eau salée remonte-t-elle dans le fleuve à marée montante ?",
+      "options": [
+        "Soixante kilomètres",
+        "Dix kilomètres",
+        "Cent kilomètres",
+        "Deux cents kilomètres"
+      ],
+      "answer": 0,
+      "evidence": "À marée montante, l'eau salée peut remonter le Mékong jusqu'à soixante kilomètres de l'embouchure.",
+      "kind": "number",
+      "why": {
+        "Soixante kilomètres": "La remontée saline atteint soixante kilomètres depuis l'embouchure.",
+        "Dix kilomètres": "Dix kilomètres sous-estiment l'effet de la marée dans le delta.",
+        "Cent kilomètres": "Cent kilomètres dépassent la distance mesurée.",
+        "Deux cents kilomètres": "Deux cents kilomètres correspondent à la frontière birmane, pas à la marée."
+      }
+    },
+    {
+      "question": "Quelle est la première civilisation connue du delta du Mékong ?",
+      "options": [
+        "Fou-nan",
+        "Le Chenla",
+        "L'Empire khmer",
+        "Le royaume d'Ayutthaya"
+      ],
+      "answer": 0,
+      "evidence": "La première civilisation connue de la région est la culture indianisée khmère de Fou-nan, dans le delta du Mékong.",
+      "kind": "concept",
+      "why": {
+        "Fou-nan": "Le Fou-nan, culture indianisée khmère, occupe le delta en premier.",
+        "Le Chenla": "Le Chenla lui succède vers le Ve siècle.",
+        "L'Empire khmer": "L'Empire khmer d'Angkor vient plus tard, à partir du IXe siècle.",
+        "Le royaume d'Ayutthaya": "Ayutthaya est un royaume thaï fondé au XIVe siècle."
+      }
+    },
+    {
+      "question": "Combien d'espèces animales et végétales ont été découvertes dans le Grand Mékong entre 1997 et 2007 ?",
+      "options": [
+        "1 068",
+        "900",
+        "1 700",
+        "279"
+      ],
+      "answer": 0,
+      "evidence": "entre 1997 et 2007, les scientifiques ont découvert 1068 espèces animales et végétales en dix ans : 519 plantes, 4 oiseaux, 46 lézards et 22 serpents",
+      "kind": "number",
+      "why": {
+        "279": "279 est le nombre de poissons de ce total.",
+        "900": "900 ne figure pas dans le bilan du WWF.",
+        "1 068": "Le rapport du WWF recense 1068 espèces en dix ans.",
+        "1 700": "1 700 correspond aux espèces décrites après ce premier bilan."
+      }
+    },
+    {
+      "question": "Quel surnom le delta du Mékong vaut-il au Viêt Nam ?",
+      "options": [
+        "Grenier à riz",
+        "Delta des neuf dragons",
+        "Mère de tous les fleuves",
+        "Triangle d’or"
+      ],
+      "answer": 0,
+      "evidence": "Cette inversion cyclique du courant s’accompagne d’alluvionnement intense, qui participe à la fertilisation du sol et fait du delta du Mékong le « grenier à riz » du Viêt Nam.",
+      "kind": "concept",
+      "why": {
+        "Grenier à riz": "L’alluvionnement du delta en fait le grenier à riz du pays.",
+        "Delta des neuf dragons": "« Delta des neuf dragons » traduit Cửu Long, autre nom du delta.",
+        "Mère de tous les fleuves": "« Mère de tous les fleuves » est le sens de Mae Nam Khong.",
+        "Triangle d’or": "Le Triangle d’or désigne la confluence du Ruak, en amont."
+      }
+    },
+    {
+      "question": "Quel Hollandais remonte le Mékong jusqu'à Vientiane en 1641-1642 ?",
+      "options": [
+        "Gerrit van Wuysthoff",
+        "Ernest Doudart de Lagrée",
+        "Francis Garnier",
+        "Léon de Beylié"
+      ],
+      "answer": 0,
+      "evidence": "tandis que le Hollandais Gerrit van Wuysthoff mène une expédition sur le fleuve jusqu'à Vientiane en 1641-1642.",
+      "kind": "person",
+      "f": "Gerrit van Wuysthoff",
+      "frole": "premier explorateur européen du fleuve",
+      "why": {
+        "Gerrit van Wuysthoff": "Wuysthoff atteint Vientiane dès 1641-1642, avant les Français.",
+        "Ernest Doudart de Lagrée": "Doudart de Lagrée dirige la mission de 1866-1868, deux siècles plus tard.",
+        "Francis Garnier": "Garnier accompagne Doudart de Lagrée jusqu'au Yunnan.",
+        "Léon de Beylié": "Beylié est le gouverneur de Saïgon mort noyé en 1910."
+      }
+    },
+    {
+      "question": "Sur quelle distance le Mékong forme-t-il la frontière entre la Birmanie et le Laos ?",
+      "options": [
+        "200 km",
+        "50 km",
+        "600 km",
+        "1 000 km"
+      ],
+      "answer": 0,
+      "evidence": "Le fleuve forme ensuite la frontière entre la Birmanie et le Laos sur 200 km, à la fin desquels il rejoint son affluent le Ruak au Triangle d'or.",
+      "kind": "number",
+      "why": {
+        "200 km": "La frontière birmano-laotienne suit le fleuve sur 200 km.",
+        "50 km": "50 km correspondent à la remontée saline, pas à la frontière.",
+        "600 km": "600 km dépassent ce tronçon frontalier.",
+        "1 000 km": "1 000 km correspondent à l'ordre de grandeur du cours laotien."
+      }
+    }
+  ]
+}

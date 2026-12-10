@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "Le surnom « Khmers rouges » (c'est-à-dire « Cambodgiens communistes ») leur a été attribué par Norodom Sihanouk vers la fin des années 1950",
       "kind": "person",
+      "f": "Norodom Sihanouk",
+      "frole": "auteur du surnom « Khmers rouges »",
       "why": {
         "Norodom Sihanouk": "Sihanouk forge l'expression à la fin des années 1950.",
         "Pol Pot": "Pol Pot est le dirigeant du mouvement, pas l'auteur du surnom.",
@@ -37,21 +39,23 @@
       }
     },
     {
-      "question": "Jusqu'à quand le nom « Parti communiste du Kampuchéa » reste-t-il secret ?",
+      "question": "Qui est le principal dirigeant des Khmers rouges de 1962 à 1997 ?",
       "options": [
-        "1977",
-        "1951",
-        "1968",
-        "1979"
+        "Pol Pot",
+        "Norodom Sihanouk",
+        "Lon Nol",
+        "Ieng Sary"
       ],
       "answer": 0,
-      "evidence": "cette dernière dénomination restant secrète jusqu'en 1977",
-      "kind": "date",
+      "evidence": "De 1962 à 1997, le principal dirigeant des Khmers rouges est Saloth Sâr, plus connu sous le nom de Pol Pot.",
+      "kind": "person",
+      "f": "Pol Pot",
+      "frole": "principal dirigeant des Khmers rouges",
       "why": {
-        "1951": "1951 est la fondation du premier parti.",
-        "1968": "1968 est le début de l'insurrection.",
-        "1977": "Le nom reste secret jusqu'en 1977.",
-        "1979": "1979 est la chute du régime."
+        "Pol Pot": "Pol Pot, de son vrai nom Saloth Sâr, dirige le mouvement jusqu'en 1997.",
+        "Norodom Sihanouk": "Sihanouk forge le surnom mais ne dirige pas le mouvement.",
+        "Lon Nol": "Lon Nol dirige le camp adverse, la République khmère.",
+        "Ieng Sary": "Ieng Sary est l'un des dirigeants historiques, mais pas le principal."
       }
     },
     {
@@ -145,21 +149,23 @@
       }
     },
     {
-      "question": "Quand le mouvement cesse-t-il d'exister ?",
+      "question": "Qui dirige le groupe d'étudiants cambodgiens formé à Sceaux ?",
       "options": [
-        "1999",
-        "1979",
-        "1991",
-        "1998"
+        "Ieng Sary",
+        "Pol Pot",
+        "Khieu Samphân",
+        "Son Sen"
       ],
       "answer": 0,
-      "evidence": "Apparu sous une première forme en 1951, le mouvement cesse d'exister en 1999.",
-      "kind": "date",
+      "evidence": "Lors d'une réunion à Sceaux, un groupe d'étudiants cambodgiens forme un, placé sous la direction de Ieng Sary, assisté de Thiounn Mumm et Rath Samoeun.",
+      "kind": "person",
+      "f": "Ieng Sary",
+      "frole": "dirigeant khmer rouge formé à Paris",
       "why": {
-        "1979": "1979 est la chute du régime à Phnom Penh.",
-        "1991": "1991 est l'année des accords de Paris.",
-        "1998": "1998 est la mort de Pol Pot.",
-        "1999": "Le mouvement disparaît en 1999."
+        "Ieng Sary": "Ieng Sary prend la tête du groupe formé à Sceaux.",
+        "Pol Pot": "Pol Pot rejoint le groupe peu après sa formation.",
+        "Khieu Samphân": "Khieu Samphân dirige le Cercle marxiste à partir de 1957.",
+        "Son Sen": "Son Sen fait partie des étudiants communistes de Paris."
       }
     },
     {

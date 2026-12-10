@@ -47,11 +47,13 @@
       "answer": 0,
       "evidence": "l'empereur d'Annam Tự Đức doit par le premier traité de Sài Gòn céder à la France",
       "kind": "person",
+      "f": "Tự Đức",
+      "frole": "empereur qui cède le Sud à la France en 1862",
       "why": {
-        "Tự Đức": "Tự Đức cède les trois provinces par le traité de 1862.",
-        "Minh Mạng": "Minh Mạng règne de 1820 à 1841, avant la conquête.",
-        "Gia Long": "Gia Long fonde la dynastie en 1802.",
-        "Bảo Đại": "Bảo Đại abdique en 1945."
+        "Tự Đức": "Tự Đức cède Đồng Nai, Gia Dinh et Vinh Tuong par le traité de 1862.",
+        "Minh Mạng": "Minh Mạng règne de 1820 à 1841 et persécute les chrétiens.",
+        "Gia Long": "Gia Long fonde la dynastie en 1802 et s'appuie sur les Français.",
+        "Bảo Đại": "Bảo Đại est le dernier empereur, déposé par référendum en 1955."
       }
     },
     {
@@ -91,21 +93,23 @@
       }
     },
     {
-      "question": "En quelle année le prince Nguyễn Hữu Cảnh établit-il une administration annamite sur la région ?",
+      "question": "Quel prince la cour de Hué envoie-t-elle établir une administration annamite sur la région en 1698 ?",
       "options": [
-        "1698",
-        "1623",
-        "1757",
-        "1802"
+        "Nguyễn Hữu Cảnh",
+        "Gia Long",
+        "Lê Văn Duyệt",
+        "Minh Mạng"
       ],
       "answer": 0,
       "evidence": "En 1698, le prince Nguyễn Hữu Cảnh est envoyé par la cour de Hué pour établir une administration annamite sur la région",
-      "kind": "date",
+      "kind": "person",
+      "f": "Nguyễn Hữu Cảnh",
+      "frole": "prince envoyé détacher le Sud de la tutelle khmère",
       "why": {
-        "1623": "1623 est l'autorisation donnée aux réfugiés annamites.",
-        "1698": "1698 : la région est détachée de la tutelle cambodgienne.",
-        "1757": "1757 est la colonisation de Sa Đéc et Châu Dôc.",
-        "1802": "1802 est l'avènement de Gia Long."
+        "Nguyễn Hữu Cảnh": "Nguyễn Hữu Cảnh détache la région de la tutelle du Cambodge en 1698.",
+        "Gia Long": "Gia Long règne à partir de 1802, un siècle plus tard.",
+        "Lê Văn Duyệt": "Lê Văn Duyệt est vice-roi de Cochinchine à partir de 1812.",
+        "Minh Mạng": "Minh Mạng règne de 1820 à 1841, après Nguyễn Hữu Cảnh."
       }
     },
     {
@@ -127,21 +131,23 @@
       }
     },
     {
-      "question": "Quel royaume les émissaires chinois décrivent-ils dans la région ?",
+      "question": "Quel évêque joue un rôle de rapprochement entre la France et la cour de Hué ?",
       "options": [
-        "Fou-nan",
-        "Champā",
-        "Angkor",
-        "Đại Việt"
+        "Pierre Pigneau de Behaine",
+        "Olivier de Puymanel",
+        "Étienne-Théodore Cuenot",
+        "Lê Văn Duyệt"
       ],
       "answer": 0,
-      "evidence": "des émissaires chinois qui visitèrent la région décrivirent un royaume qu'ils appelèrent Fou-nan",
-      "kind": "place",
+      "evidence": "Pierre Pigneau de Behaine, évêque en Cochinchine et protecteur du futur empereur Gia Long (dont la famille avait été massacrée par la dynastie rivale des Tây Sơn),",
+      "kind": "person",
+      "f": "Pierre Pigneau de Behaine",
+      "frole": "évêque en Cochinchine, artisan du traité de 1787",
       "why": {
-        "Fou-nan": "Le Fou-nan est le royaume décrit par les émissaires chinois.",
-        "Champā": "Le Champā occupe la côte du Centre.",
-        "Angkor": "Angkor est la capitale de l'empire khmer.",
-        "Đại Việt": "Le Đại Việt est l'État vietnamien au Nord."
+        "Pierre Pigneau de Behaine": "Pigneau de Behaine négocie le traité de Versailles de 1787.",
+        "Olivier de Puymanel": "Olivier de Puymanel bâtit la citadelle de Saïgon en 1790.",
+        "Étienne-Théodore Cuenot": "Étienne-Théodore Cuenot figure parmi les missionnaires martyrisés.",
+        "Lê Văn Duyệt": "Lê Văn Duyệt est le vice-roi annamite de Cochinchine."
       }
     },
     {
