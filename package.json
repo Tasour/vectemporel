@@ -42,7 +42,8 @@
     "pack:markers:verify": "tsx scripts/verify-markers-pack.ts",
     "research:build": "tsx scripts/build-research.ts",
     "test:parcours": "vitest run src/features/parcours",
-    "test:smoke": "node scripts/smoke-parcours.mjs"
+    "test:smoke": "node scripts/smoke-parcours.mjs",
+    "test:audit": "node scripts/test-audit.mjs"
   },
   "overrides": {
     "fast-xml-parser": "^5.3.4"
