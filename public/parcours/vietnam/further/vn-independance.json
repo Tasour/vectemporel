@@ -1,0 +1,498 @@
+{
+ "moduleId": "vn-independance",
+ "module": "La guerre d'indépendance",
+ "periode": [
+  1945,
+  1954
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "La 317e Section",
+   "article": "La 317e Section (film)",
+   "annee": 1964,
+   "realisateur": "Pierre Schœndœrffer",
+   "pays": "France, Espagne",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.3,
+    "public": 4.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.5,
+   "publicDetail": {
+    "note": 4.2,
+    "votes": 657,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5354.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La 317e Section (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1984591"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5354.html"
+    }
+   ]
+  },
+  {
+   "titre": "Diên Biên Phu",
+   "article": "Diên Biên Phu (film)",
+   "annee": 1992,
+   "realisateur": "Pierre Schœndœrffer",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.3,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 348,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39448.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "Tourné au Viêt Nam avec la participation de l'armée vietnamienne, qui a fourni de nombreux figurants, le film ne comporte pas d'anachronismes sérieux comme on peut souvent en voir dans certains films de guerre.",
+    "url": "https://fr.wikipedia.org/wiki/Di%C3%AAn%20Bi%C3%AAn%20Phu%20(film)"
+   },
+   "provenance": "Diên Biên Phu (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q711928"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39448.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Di%C3%AAn%20Bi%C3%AAn%20Phu%20(film)"
+    }
+   ]
+  },
+  {
+   "titre": "Un Américain bien tranquille",
+   "article": "Un Américain bien tranquille (film, 1958)",
+   "annee": 1958,
+   "realisateur": "Joseph L. Mankiewicz",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.6,
+    "public": 3.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 3.2,
+    "votes": 74,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=49745.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Un Américain bien tranquille (film, 1958)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q431531"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=49745.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Confins du monde",
+   "article": "Les Confins du monde",
+   "annee": 2018,
+   "realisateur": "Guillaume Nicloux",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3,
+    "votes": 888,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=219716.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Confins du monde",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q52002467"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=219716.html"
+    }
+   ]
+  },
+  {
+   "titre": "Porte de Chine",
+   "article": "Porte de Chine (film)",
+   "annee": 1957,
+   "realisateur": "Samuel Fuller",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": 2.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.6,
+   "publicDetail": {
+    "note": 2.6,
+    "votes": 16,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=37383.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Porte de Chine (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3399024"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=37383.html"
+    }
+   ]
+  },
+  {
+   "titre": "Ciel rouge",
+   "article": "Ciel rouge (film, 2017)",
+   "annee": 2017,
+   "realisateur": "Olivier Lorelle",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 2.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.4,
+   "publicDetail": {
+    "note": 2.5,
+    "votes": 29,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=256582.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Ciel rouge (film, 2017)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q39074397"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=256582.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Robe de soie blanche",
+   "article": "La Robe de soie blanche",
+   "annee": 2006,
+   "realisateur": "Luu Huynh",
+   "pays": "Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.7,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.7,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "La Robe de soie blanche",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q7774579"
+    }
+   ]
+  },
+  {
+   "titre": "Le Bataillon noir",
+   "article": "Le Bataillon noir",
+   "annee": 1958,
+   "realisateur": "Vladimír Čech",
+   "pays": "Tchécoslovaquie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Le Bataillon noir",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q18199080"
+    }
+   ]
+  },
+  {
+   "titre": "Đào, phở và piano",
+   "article": "Đào, phở và piano",
+   "annee": 2024,
+   "realisateur": "Phi Tiến Sơn",
+   "pays": "Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Đào, phở và piano",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q124620657"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Street without joy",
+   "auteur": "Bernard B. Fall",
+   "annee": 1961,
+   "editions": 10,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL77485W",
+   "demande": "Street without joy",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.5,
+    "note": null
+   },
+   "score": 0.5,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL77485W"
+    }
+   ]
+  },
+  {
+   "titre": "La bataille de Dien Bien Phu",
+   "auteur": "Jules Roy",
+   "annee": 1963,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2443510W",
+   "demande": "La bataille de Dien Bien Phu",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2443510W"
+    }
+   ]
+  },
+  {
+   "titre": "Introduction à l'histoire contemporaine du Viêt Nam",
+   "auteur": "Philippe Langlet",
+   "annee": 2001,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL10001049W",
+   "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL10001049W"
+    }
+   ]
+  },
+  {
+   "titre": "La guerre d'Indochine",
+   "auteur": "Jacques Dalloz",
+   "annee": 1987,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL834903W",
+   "demande": "La guerre d'Indochine",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL834903W"
+    }
+   ]
+  },
+  {
+   "titre": "Indochine, la colonisation ambiguë, 1858-1954",
+   "auteur": "Pierre Brocheux",
+   "annee": 1995,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3083530W",
+   "demande": "Indochine, la colonisation ambiguë",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3083530W"
+    }
+   ]
+  },
+  {
+   "titre": "Un américain bien tranquille",
+   "auteur": "Graham Greene, Marcelle Sibon",
+   "annee": 1956,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL46578644W",
+   "demande": "Un Américain bien tranquille",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL46578644W"
+    }
+   ]
+  },
+  {
+   "titre": "La nuit Indochinoise",
+   "auteur": "Jean Hougron",
+   "annee": 1989,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL38825535W",
+   "demande": "La nuit indochinoise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL38825535W"
+    }
+   ]
+  },
+  {
+   "titre": "Journal de prison",
+   "auteur": "Hò̂, Chí Minh",
+   "annee": 1960,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL42070158W",
+   "demande": "Journal de prison",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL42070158W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Viêt-Nam au XXe siècle",
+   "auteur": "Pierre Richard Féray",
+   "annee": 1979,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL6651379W",
+   "demande": "Le Viêt Nam au XXe siècle",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL6651379W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

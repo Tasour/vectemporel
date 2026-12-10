@@ -1,0 +1,26 @@
+{
+  "films": [
+    { "titre": "Diamond Island" },
+    { "titre": "White Building" },
+    { "titre": "Everything Will Be OK" },
+    { "titre": "Retour à Séoul" },
+    { "titre": "Les Pépites" },
+    { "titre": "Holy Lola" },
+    { "titre": "City of Ghosts" },
+    { "titre": "Same Same but Different" },
+    { "titre": "Wish You Were Here (film, 2012)" },
+    { "titre": "Les Artistes du théâtre brûlé" }
+  ],
+  "livres": [
+    { "titre": "Le procès des Khmers rouges", "auteur": "Francis Deron" },
+    { "titre": "Cambodge, drames et reconstruction", "auteur": "Christophe Réveillard" },
+    { "titre": "Une brève histoire du Cambodge", "auteur": "François Ponchaud" },
+    { "titre": "Cambodge, soigner dans les fracas de l'histoire", "auteur": "Anne Yvonne Guillou" },
+    { "titre": "Khieu Samphan & les Khmers rouges", "auteur": "Raoul Marc Jennar" },
+    { "titre": "Dictionnaire des Khmers rouges", "auteur": "Solomon Kane" },
+    { "titre": "Une histoire du Cambodge", "auteur": "David Chandler" },
+    { "titre": "Le Cambodge de 1945 à nos jours", "auteur": "Philippe Richer" },
+    { "titre": "Cambodge", "auteur": "Christian Lechervy" },
+    { "titre": "Le Silence du bourreau", "auteur": "François Bizot" }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+ "moduleId": "kh-independance-sihanouk",
+ "module": "L'indépendance et Sihanouk",
+ "periode": [
+  1953,
+  1970
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "La 317e Section",
+   "article": "La 317e Section (film)",
+   "annee": 1964,
+   "realisateur": "Pierre Schœndœrffer",
+   "pays": "France, Espagne",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.3,
+    "public": 4.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.5,
+   "publicDetail": {
+    "note": 4.2,
+    "votes": 657,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5354.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La 317e Section (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1984591"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5354.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Sommeil d'or",
+   "article": "Le Sommeil d'or",
+   "annee": 2012,
+   "realisateur": "Davy Chou",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.1,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 94,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=198666.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Sommeil d'or",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3227284"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=198666.html"
+    }
+   ]
+  },
+  {
+   "titre": "L'Oiseau de paradis",
+   "article": "L'Oiseau de paradis (film, 1962)",
+   "annee": 1962,
+   "realisateur": "Marcel Camus",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.6,
+   "publicDetail": {
+    "note": 3,
+    "votes": 1,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=238979.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "L'Oiseau de paradis (film, 1962)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q17631826"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=238979.html"
+    }
+   ]
+  },
+  {
+   "titre": "Crépuscule",
+   "article": "Crépuscule (film, 1969)",
+   "annee": 1969,
+   "realisateur": "Norodom Sihanouk",
+   "pays": "Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.3,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Crépuscule (film, 1969)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q30602079"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Une brève histoire du Cambodge",
+   "auteur": "François Ponchaud",
+   "annee": 2007,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3784813W",
+   "demande": "Une brève histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3784813W"
+    }
+   ]
+  },
+  {
+   "titre": "L' Indochine vue de Pékin",
+   "auteur": "Norodom Sihanouk Prince",
+   "annee": 1972,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL312717W",
+   "demande": "L'Indochine vue de Pékin",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL312717W"
+    }
+   ]
+  },
+  {
+   "titre": "Sihanouk, la fin des illusions",
+   "auteur": "André Tong",
+   "annee": 1972,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5885988W",
+   "demande": "Sihanouk, la fin des illusions",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5885988W"
+    }
+   ]
+  },
+  {
+   "titre": "L' histoire terrible mais inachevée de Norodom Sihanouk, roi du Cambodge",
+   "auteur": "Hélène Cixous",
+   "annee": 1985,
+   "editions": 2,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL40464W",
+   "demande": "L'histoire terrible mais inachevée de Norodom Sihanouk, roi du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL40464W"
+    }
+   ]
+  },
+  {
+   "titre": "Souvenirs doux et amers",
+   "auteur": "Norodom Sihanouk Prince",
+   "annee": 1981,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL312707W",
+   "demande": "Souvenirs doux et amers",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL312707W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge de Sihanouk",
+   "auteur": "Richard Sola",
+   "annee": 1994,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2844279W",
+   "demande": "Le Cambodge de Sihanouk",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2844279W"
+    }
+   ]
+  },
+  {
+   "titre": "Sihanouk et le drame cambodgien",
+   "auteur": "Bernard Hamel",
+   "annee": 1993,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL964027W",
+   "demande": "Sihanouk et le drame cambodgien",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL964027W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge de 1945 à nos jours",
+   "auteur": "Philippe Richer",
+   "annee": 2009,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL33078965W",
+   "demande": "Le Cambodge de 1945 à nos jours",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL33078965W"
+    }
+   ]
+  },
+  {
+   "titre": "Institutions constitutionnelles et politiques du Cambodge",
+   "auteur": "Claude-Gilles Gour",
+   "annee": 1965,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5534721W",
+   "demande": "Institutions constitutionnelles et politiques du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5534721W"
+    }
+   ]
+  },
+  {
+   "titre": "Une histoire du Cambodge",
+   "auteur": "David Chandler",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL19067362W",
+   "demande": "Une histoire du Cambodge",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL19067362W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

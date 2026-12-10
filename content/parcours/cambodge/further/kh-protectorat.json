@@ -1,0 +1,22 @@
+{
+  "films": [
+    { "titre": "Deux Frères (film, 2004)" },
+    { "titre": "La 317e Section (film)" },
+    { "titre": "Indochine (film)" },
+    { "titre": "Un barrage contre le Pacifique (film, 2008)" },
+    { "titre": "Diên Biên Phu (film)" },
+    { "titre": "Le Voyage cinématographique de Gaston Méliès dans les Mers du Sud et en Extrême-Orient" }
+  ],
+  "livres": [
+    { "titre": "Le Cambodge et la colonisation française", "auteur": "Alain Forest" },
+    { "titre": "Histoire religieuse du Cambodge", "auteur": "Alain Forest" },
+    { "titre": "Histoire du Cambodge", "auteur": "Madeleine Giteau" },
+    { "titre": "Une histoire du Cambodge", "auteur": "David Chandler" },
+    { "titre": "Voyage au Cambodge", "auteur": "Louis Delaporte" },
+    { "titre": "Pèlerin d'Angkor", "auteur": "Pierre Loti" },
+    { "titre": "Les jungles moï", "auteur": "Henri Maître" },
+    { "titre": "Le Cambodge de 1945 à nos jours", "auteur": "Philippe Richer" },
+    { "titre": "Histoire du Cambodge", "auteur": "Achille Dauphin-Meunier" },
+    { "titre": "Une brève histoire du Cambodge", "auteur": "François Ponchaud" }
+  ]
+}

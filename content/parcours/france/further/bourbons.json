@@ -1,0 +1,26 @@
+{
+  "films": [
+    { "titre": "Le roi danse" },
+    { "titre": "Vatel (film)" },
+    { "titre": "Saint-Cyr (film)" },
+    { "titre": "Louis, enfant roi" },
+    { "titre": "Ridicule (film)" },
+    { "titre": "Beaumarchais, l'insolent" },
+    { "titre": "Le Bossu (film, 1997)" },
+    { "titre": "Le Capitaine Fracasse (film, 1961)" },
+    { "titre": "Le Pacte des loups" },
+    { "titre": "Les Trois Mousquetaires : D'Artagnan" }
+  ],
+  "livres": [
+    { "titre": "Le Siècle de Louis XIV", "auteur": "Voltaire" },
+    { "titre": "Louis XIV et vingt millions de Français", "auteur": "Pierre Goubert" },
+    { "titre": "Louis XIV", "auteur": "Jean-Christian Petitfils" },
+    { "titre": "Mémoires", "auteur": "Louis de Rouvroy de Saint-Simon" },
+    { "titre": "La Princesse de Clèves", "auteur": "Madame de La Fayette" },
+    { "titre": "Manon Lescaut", "auteur": "Antoine François Prévost" },
+    { "titre": "Les Liaisons dangereuses", "auteur": "Choderlos de Laclos" },
+    { "titre": "Candide", "auteur": "Voltaire" },
+    { "titre": "Le Bourgeois gentilhomme", "auteur": "Molière" },
+    { "titre": "L'Ancien Régime et la Révolution", "auteur": "Alexis de Tocqueville" }
+  ]
+}

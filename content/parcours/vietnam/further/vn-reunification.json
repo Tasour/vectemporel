@@ -1,0 +1,72 @@
+{
+  "films": [
+    {
+      "titre": "Cyclo (film)"
+    },
+    {
+      "titre": "Trois Saisons"
+    },
+    {
+      "titre": "À la verticale de l'été"
+    },
+    {
+      "titre": "La Saison des goyaves"
+    },
+    {
+      "titre": "Lost in Paradise (film)"
+    },
+    {
+      "titre": "Song Lang"
+    },
+    {
+      "titre": "Mắt biếc"
+    },
+    {
+      "titre": "L'Arbre aux papillons d'or"
+    },
+    {
+      "titre": "Viêt and Nam"
+    },
+    {
+      "titre": "Ru (film)"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Le Sympathisant",
+      "auteur": "Viet Thanh Nguyen"
+    },
+    {
+      "titre": "Ru",
+      "auteur": "Kim Thúy"
+    },
+    {
+      "titre": "Terre des oublis",
+      "auteur": "Dương Thu Hương"
+    },
+    {
+      "titre": "Au-delà des illusions",
+      "auteur": "Dương Thu Hương"
+    },
+    {
+      "titre": "Roman sans titre",
+      "auteur": "Dương Thu Hương"
+    },
+    {
+      "titre": "L'Économie du Vietnam, 1986-1995",
+      "auteur": "Đặng Đức Đạm"
+    },
+    {
+      "titre": "Đổi mới",
+      "auteur": "Per Ronnås"
+    },
+    {
+      "titre": "Le dernier boat-people",
+      "auteur": "Pierre-André Voltaire"
+    },
+    {
+      "titre": "Les paradis aveugles",
+      "auteur": "Dương Thu Hương"
+    }
+  ]
+}

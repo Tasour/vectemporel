@@ -1,0 +1,559 @@
+{
+ "moduleId": "vn-guerre",
+ "module": "La guerre du Viêt Nam",
+ "periode": [
+  1964,
+  1975
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Apocalypse Now",
+   "article": "Apocalypse Now",
+   "annee": 1979,
+   "realisateur": "Francis Ford Coppola",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 5,
+    "public": 4.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.7,
+   "publicDetail": {
+    "note": 4.4,
+    "votes": 37759,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27061.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Apocalypse Now",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q182692"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27061.html"
+    }
+   ]
+  },
+  {
+   "titre": "Full Metal Jacket",
+   "article": "Full Metal Jacket",
+   "annee": 1987,
+   "realisateur": "Stanley Kubrick",
+   "pays": "Royaume-Uni, États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 5,
+    "public": 4.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.7,
+   "publicDetail": {
+    "note": 4.4,
+    "votes": 53988,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2749.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Full Metal Jacket",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q243439"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2749.html"
+    }
+   ]
+  },
+  {
+   "titre": "Voyage au bout de l'enfer",
+   "article": "Voyage au bout de l'enfer",
+   "annee": 1978,
+   "realisateur": "Michael Cimino",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 5,
+    "public": 4.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.7,
+   "publicDetail": {
+    "note": 4.4,
+    "votes": 19100,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29714.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Voyage au bout de l'enfer",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q201674"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29714.html"
+    }
+   ]
+  },
+  {
+   "titre": "Good Morning, Vietnam",
+   "article": "Good Morning, Vietnam",
+   "annee": 1987,
+   "realisateur": "Barry Levinson",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 4.3,
+    "public": 4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.2,
+   "publicDetail": {
+    "note": 4,
+    "votes": 15402,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41138.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "=== Anachronisme ===\nDans le film, Adrian Cronauer diffuse la chanson What a Wonderful World de Louis Armstrong.",
+    "url": "https://fr.wikipedia.org/wiki/Good%20Morning%2C%20Vietnam"
+   },
+   "provenance": "Good Morning, Vietnam",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q741878"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41138.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Good%20Morning%2C%20Vietnam"
+    }
+   ]
+  },
+  {
+   "titre": "Platoon",
+   "article": "Platoon",
+   "annee": 1986,
+   "realisateur": "Oliver Stone",
+   "pays": "États-Unis, Philippines",
+   "type": "film",
+   "scores": {
+    "pertinence": 2.8,
+    "notoriete": 5,
+    "public": 4.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4,
+   "publicDetail": {
+    "note": 4.2,
+    "votes": 23562,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29700.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Platoon",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q190643"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29700.html"
+    }
+   ]
+  },
+  {
+   "titre": "Nous étions soldats",
+   "article": "Nous étions soldats",
+   "annee": 2002,
+   "realisateur": "Randall Wallace",
+   "pays": "Allemagne, États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 2.8,
+    "notoriete": 3.8,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.2,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 2992,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=35139.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Nous étions soldats",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q623502"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=35139.html"
+    }
+   ]
+  },
+  {
+   "titre": "Air America (film)",
+   "article": "Air America (film)",
+   "annee": 1990,
+   "realisateur": "Roger Spottiswoode",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 2.8,
+    "notoriete": 2.6,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.8,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 522,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30685.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Air America (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q406785"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30685.html"
+    }
+   ]
+  },
+  {
+   "titre": "Hamburger Hill (film)",
+   "article": "Hamburger Hill (film)",
+   "annee": 1987,
+   "realisateur": "John Irvin",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.7,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 410,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41505.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Hamburger Hill (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q585203"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41505.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Section Anderson",
+   "article": "La Section Anderson",
+   "annee": 1967,
+   "realisateur": "Pierre Schœndœrffer",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.2,
+    "public": 3.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.6,
+   "publicDetail": {
+    "note": 3.9,
+    "votes": 37,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=51796.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Section Anderson",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q210233"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=51796.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Bérets verts (film, 1968)",
+   "article": "Les Bérets verts",
+   "annee": 1968,
+   "realisateur": "John Wayne, Ray Kellogg, Mervyn LeRoy",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 2.8,
+    "notoriete": 2.2,
+    "public": 2.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.4,
+   "publicDetail": {
+    "note": 2.1,
+    "votes": 193,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41556.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Bérets verts (film, 1968)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q478333"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41556.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Dispatches",
+   "auteur": "Michael Herr",
+   "annee": 1977,
+   "editions": 23,
+   "note": 4.3,
+   "votes": 16,
+   "url": "https://openlibrary.org/works/OL4482600W",
+   "demande": "Dispatches",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.2,
+    "note": 4.3
+   },
+   "score": 2.8,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4482600W"
+    }
+   ]
+  },
+  {
+   "titre": "Huế 1968",
+   "auteur": "Mark Bowden, Joe Barrett",
+   "annee": 2017,
+   "editions": 10,
+   "note": 4.2,
+   "votes": 5,
+   "url": "https://openlibrary.org/works/OL17898220W",
+   "demande": "Huế 1968",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.5,
+    "note": 4.2
+   },
+   "score": 2.4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL17898220W"
+    }
+   ]
+  },
+  {
+   "titre": "Les paradis aveugles",
+   "auteur": "Thu Huong Duong",
+   "annee": 1991,
+   "editions": 1,
+   "note": 3,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL36526900W",
+   "demande": "Les paradis aveugles",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": 3
+   },
+   "score": 1.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL36526900W"
+    }
+   ]
+  },
+  {
+   "titre": "Hanoi",
+   "auteur": "Mary McCarthy",
+   "annee": 1968,
+   "editions": 10,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL94845W",
+   "demande": "Hanoi",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.5,
+    "note": null
+   },
+   "score": 0.5,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL94845W"
+    }
+   ]
+  },
+  {
+   "titre": "Street without joy",
+   "auteur": "Bernard B. Fall",
+   "annee": 1961,
+   "editions": 10,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL77485W",
+   "demande": "Street without joy",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.5,
+    "note": null
+   },
+   "score": 0.5,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL77485W"
+    }
+   ]
+  },
+  {
+   "titre": "Le chagrin de la guerre",
+   "auteur": "Bảo Ninh",
+   "annee": 1997,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL19379043W",
+   "demande": "Le chagrin de la guerre",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL19379043W"
+    }
+   ]
+  },
+  {
+   "titre": "Le sympathisant",
+   "auteur": "Viet Thanh Nguyen, Clément Baude",
+   "annee": 2017,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL25689832W",
+   "demande": "Le Sympathisant",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL25689832W"
+    }
+   ]
+  },
+  {
+   "titre": "Un américain bien tranquille",
+   "auteur": "Graham Greene, Marcelle Sibon",
+   "annee": 1956,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL46578644W",
+   "demande": "Un Américain bien tranquille",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL46578644W"
+    }
+   ]
+  },
+  {
+   "titre": "La guerre d'Indochine",
+   "auteur": "Jacques Dalloz",
+   "annee": 1987,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL834903W",
+   "demande": "La guerre d'Indochine",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL834903W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

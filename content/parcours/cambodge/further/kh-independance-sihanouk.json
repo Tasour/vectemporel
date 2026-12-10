@@ -1,0 +1,21 @@
+{
+  "films": [
+    { "titre": "Crépuscule (film, 1969)" },
+    { "titre": "L'Oiseau de paradis (film, 1962)" },
+    { "titre": "Le Sommeil d'or" },
+    { "titre": "In the Mood for Love" },
+    { "titre": "La 317e Section (film)" }
+  ],
+  "livres": [
+    { "titre": "Souvenirs doux et amers", "auteur": "Norodom Sihanouk" },
+    { "titre": "Le Cambodge de Sihanouk", "auteur": "Richard Sola" },
+    { "titre": "Sihanouk, la fin des illusions", "auteur": "André Tong" },
+    { "titre": "Sihanouk et le drame cambodgien", "auteur": "Bernard Hamel" },
+    { "titre": "L'histoire terrible mais inachevée de Norodom Sihanouk, roi du Cambodge", "auteur": "Hélène Cixous" },
+    { "titre": "Le Cambodge de 1945 à nos jours", "auteur": "Philippe Richer" },
+    { "titre": "Institutions constitutionnelles et politiques du Cambodge", "auteur": "Claude Gilles Gour" },
+    { "titre": "L'Indochine vue de Pékin", "auteur": "Norodom Sihanouk" },
+    { "titre": "Une histoire du Cambodge", "auteur": "David Chandler" },
+    { "titre": "Une brève histoire du Cambodge", "auteur": "François Ponchaud" }
+  ]
+}

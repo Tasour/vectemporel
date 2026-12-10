@@ -1,0 +1,554 @@
+{
+ "moduleId": "capetiens",
+ "module": "Les Capétiens directs",
+ "periode": [
+  987,
+  1328
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Braveheart",
+   "article": "Braveheart",
+   "annee": 1995,
+   "realisateur": "Mel Gibson",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 5,
+    "public": 4.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.7,
+   "publicDetail": {
+    "note": 4.2,
+    "votes": 46837,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=10080.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Braveheart",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q162729"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=10080.html"
+    }
+   ]
+  },
+  {
+   "titre": "Kingdom of Heaven",
+   "article": "Kingdom of Heaven",
+   "annee": 2005,
+   "realisateur": "Ridley Scott",
+   "pays": "Royaume-Uni, Allemagne, États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 5,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.5,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 25361,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=54205.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "Le  Nancy Caciola, professeur à l'université de Californie à San Diego, estime que, même s'il comporte des inexactitudes, le film <ref name=\"Hist\"/>.",
+    "url": "https://fr.wikipedia.org/wiki/Kingdom%20of%20Heaven"
+   },
+   "provenance": "Kingdom of Heaven",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q207698"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=54205.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Kingdom%20of%20Heaven"
+    }
+   ]
+  },
+  {
+   "titre": "Le Lion en hiver",
+   "article": "Le Lion en hiver",
+   "annee": 1968,
+   "realisateur": "Anthony Harvey",
+   "pays": "Royaume-Uni",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.9,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.1,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 201,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30440.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Lion en hiver",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1195311"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30440.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Aventures de Robin des Bois",
+   "article": "Les Aventures de Robin des Bois (film, 1938)",
+   "annee": 1938,
+   "realisateur": "Michael Curtiz, William Keighley",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 3.9,
+    "public": 3.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.9,
+   "publicDetail": {
+    "note": 3.8,
+    "votes": 4157,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2219.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "À noter l'anachronisme des cibles colorées en papier.",
+    "url": "https://fr.wikipedia.org/wiki/Les%20Aventures%20de%20Robin%20des%20Bois%20(film%2C%201938)"
+   },
+   "provenance": "Les Aventures de Robin des Bois (film, 1938)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q201234"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2219.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Les%20Aventures%20de%20Robin%20des%20Bois%20(film%2C%201938)"
+    }
+   ]
+  },
+  {
+   "titre": "Ivanhoé",
+   "article": "Ivanhoé (film, 1952)",
+   "annee": 1952,
+   "realisateur": "Richard Thorpe",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.8,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.8,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 739,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=720.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Ivanhoé (film, 1952)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q735410"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=720.html"
+    }
+   ]
+  },
+  {
+   "titre": "Becket",
+   "article": "Becket (film, 1964)",
+   "annee": 1964,
+   "realisateur": "Peter Glenville",
+   "pays": "Royaume-Uni, États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.5,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.7,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 53,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=51002.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Becket (film, 1964)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q813724"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=51002.html"
+    }
+   ]
+  },
+  {
+   "titre": "Arn, chevalier du Temple",
+   "article": "Arn, chevalier du Temple",
+   "annee": 2007,
+   "realisateur": "Peter Flinth",
+   "pays": "Suède, Royaume-Uni, Danemark, Allemagne, Norvège, Finlande",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.2,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.5,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 412,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=148302.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Arn, chevalier du Temple",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1507766"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=148302.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Tour de Nesle",
+   "article": "La Tour de Nesle (film, 1955)",
+   "annee": 1955,
+   "realisateur": "Abel Gance",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": 2.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.7,
+   "publicDetail": {
+    "note": 2.5,
+    "votes": 34,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=26209.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Tour de Nesle (film, 1955)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3213199"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=26209.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Moine et la Sorcière",
+   "article": "Le Moine et la Sorcière",
+   "annee": 1987,
+   "realisateur": "Suzanne Schiffman",
+   "pays": "France, Suisse",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 2.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.6,
+   "publicDetail": {
+    "note": 2.9,
+    "votes": 7,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2689.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Moine et la Sorcière",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3224633"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2689.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "La société féodale",
+   "auteur": "Marc Bloch",
+   "annee": 1939,
+   "editions": 78,
+   "note": 4,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL284442W",
+   "demande": "La Société féodale",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 3.9,
+    "note": 4
+   },
+   "score": 4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL284442W"
+    }
+   ]
+  },
+  {
+   "titre": "Guillaume le Maréchal",
+   "auteur": "Georges Duby",
+   "annee": 1984,
+   "editions": 7,
+   "note": 4,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL1889056W",
+   "demande": "Guillaume le Maréchal",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.4,
+    "note": 4
+   },
+   "score": 2.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1889056W"
+    }
+   ]
+  },
+  {
+   "titre": "L' an mil",
+   "auteur": "Georges Duby",
+   "annee": 1967,
+   "editions": 6,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1889052W",
+   "demande": "L'An Mil",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1889052W"
+    }
+   ]
+  },
+  {
+   "titre": "La civilisation de l'Occident médiéval",
+   "auteur": "Jacques Le Goff",
+   "annee": 1964,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2086116W",
+   "demande": "La Civilisation de l'Occident médiéval",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2086116W"
+    }
+   ]
+  },
+  {
+   "titre": "Les bâtisseurs de cathédrales",
+   "auteur": "Jean Gimpel",
+   "annee": 1959,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3527404W",
+   "demande": "Les Bâtisseurs de cathédrales",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3527404W"
+    }
+   ]
+  },
+  {
+   "titre": "Saint Louis",
+   "auteur": "Jacques Le Goff",
+   "annee": 1996,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2086113W",
+   "demande": "Saint Louis",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2086113W"
+    }
+   ]
+  },
+  {
+   "titre": "LE DIMANCHE DE BOUVINES",
+   "auteur": "Georges Duby",
+   "annee": 1973,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL34712202W",
+   "demande": "Le Dimanche de Bouvines",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL34712202W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Temps des cathédrales",
+   "auteur": "Georges Duby",
+   "annee": 1976,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL8973291W",
+   "demande": "Le Temps des cathédrales",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL8973291W"
+    }
+   ]
+  },
+  {
+   "titre": "montaillou, village occitan de 1294 a 1324",
+   "auteur": "emmanuel le roy ladurie",
+   "annee": 1975,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL43072110W",
+   "demande": "Montaillou, village occitan de 1294 à 1324",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL43072110W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Trois Ordres ou l;imaginaire du Feodalisme",
+   "auteur": "Georges Duby",
+   "annee": 1978,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL43260401W",
+   "demande": "Les Trois Ordres ou l'imaginaire du féodalisme",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL43260401W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

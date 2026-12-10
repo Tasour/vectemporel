@@ -1,0 +1,32 @@
+{
+  "films": [],
+  "livres": [
+    {
+      "titre": "The art of Sukhothai",
+      "auteur": "Carol Stratton"
+    },
+    {
+      "titre": "Inscriptions of Sukhothai",
+      "auteur": "Yoneo Ishii"
+    },
+    {
+      "titre": "Les États hindouisés d Indochine et d Indonésie"
+    },
+    {
+      "titre": "Les peuples de la péninsule indochinoise",
+      "auteur": "Coedes"
+    },
+    {
+      "titre": "A History of Thailand",
+      "auteur": "Chris Baker"
+    },
+    {
+      "titre": "Thailand",
+      "auteur": "David K. Wyatt"
+    },
+    {
+      "titre": "Histoire de la Thaïlande",
+      "auteur": "Xavier Galland"
+    }
+  ]
+}

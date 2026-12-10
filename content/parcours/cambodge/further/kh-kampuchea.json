@@ -1,0 +1,26 @@
+{
+  "films": [
+    { "titre": "S21, la machine de mort khmère rouge" },
+    { "titre": "L'Image manquante" },
+    { "titre": "Duch, le maître des forges de l'enfer" },
+    { "titre": "Les Tombeaux sans noms" },
+    { "titre": "Noces rouges (film)" },
+    { "titre": "D'abord, ils ont tué mon père (film)" },
+    { "titre": "La Déchirure (film)" },
+    { "titre": "Rendez-vous avec Pol Pot" },
+    { "titre": "The Last Reel" },
+    { "titre": "Irradiés" }
+  ],
+  "livres": [
+    { "titre": "Cambodge année zéro", "auteur": "François Ponchaud" },
+    { "titre": "La Machine khmère rouge", "auteur": "Rithy Panh" },
+    { "titre": "L'Élimination", "auteur": "Rithy Panh" },
+    { "titre": "Le Portail", "auteur": "François Bizot" },
+    { "titre": "Le Silence du bourreau", "auteur": "François Bizot" },
+    { "titre": "Le génocide au Cambodge", "auteur": "Ben Kiernan" },
+    { "titre": "D'abord, ils ont tué mon père", "auteur": "Loung Ung" },
+    { "titre": "Le génocide khmer rouge", "auteur": "Marek Sliwinski" },
+    { "titre": "Dictionnaire des Khmers rouges", "auteur": "Solomon Kane" },
+    { "titre": "Comment j'ai menti aux Khmers rouges", "auteur": "Khay Chuth" }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "films": [
+    {
+      "titre": "Khát vọng Thăng Long"
+    },
+    {
+      "titre": "Thiên mệnh anh hùng"
+    },
+    {
+      "titre": "Hộ linh tráng sĩ: Bí ẩn mộ vua Đinh"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Kim Vân Kiều",
+      "auteur": "Nguyễn Du"
+    },
+    {
+      "titre": "Truyện Kiều",
+      "auteur": "Nguyễn Du"
+    },
+    {
+      "titre": "Nguyễn Trãi",
+      "auteur": "Hoài Việt"
+    },
+    {
+      "titre": "Les peuples de la péninsule indochinoise",
+      "auteur": "Coedes"
+    },
+    {
+      "titre": "Les États hindouisés d Indochine et d Indonésie"
+    },
+    {
+      "titre": "Histoire de l'Asie du Sud-Est",
+      "auteur": "Lê Thành Khôi"
+    },
+    {
+      "titre": "Contes et légendes du Vietnam",
+      "auteur": "Maurice Coyaud"
+    }
+  ]
+}

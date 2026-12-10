@@ -1,0 +1,27 @@
+{
+  "films": [
+    { "titre": "Les Enfants du paradis" },
+    { "titre": "Les Misérables (films, 1934)" },
+    { "titre": "Le Colonel Chabert (film, 1994)" },
+    { "titre": "Le Rouge et le Noir (film, 1954)" },
+    { "titre": "Madame Bovary (film, 1991)" },
+    { "titre": "Au Bonheur des Dames (film, 1930)" },
+    { "titre": "Germinal (film, 1993)" },
+    { "titre": "Nana (film, 1926)" },
+    { "titre": "La Bête humaine (film, 1938)" },
+    { "titre": "J'accuse (film, 2019)" },
+    { "titre": "Les Brigades du Tigre (film)" }
+  ],
+  "livres": [
+    { "titre": "Le Rouge et le Noir", "auteur": "Stendhal" },
+    { "titre": "Le Père Goriot", "auteur": "Honoré de Balzac" },
+    { "titre": "Illusions perdues", "auteur": "Honoré de Balzac" },
+    { "titre": "Madame Bovary", "auteur": "Gustave Flaubert" },
+    { "titre": "L'Éducation sentimentale", "auteur": "Gustave Flaubert" },
+    { "titre": "Les Misérables", "auteur": "Victor Hugo" },
+    { "titre": "Germinal", "auteur": "Émile Zola" },
+    { "titre": "La Débâcle", "auteur": "Émile Zola" },
+    { "titre": "Mémoires d'outre-tombe", "auteur": "François-René de Chateaubriand" },
+    { "titre": "Bel-Ami", "auteur": "Guy de Maupassant" }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "films": [
+    { "titre": "Vercingétorix : La Légende du druide roi" },
+    { "titre": "Rome (série télévisée)" },
+    { "titre": "Spartacus (film, 1960)" },
+    { "titre": "La Chute de l'Empire romain" },
+    { "titre": "Gladiator (film, 2000)" },
+    { "titre": "Ben-Hur (film, 1959)" },
+    { "titre": "Quo vadis (film, 1951)" },
+    { "titre": "La Dernière Légion" },
+    { "titre": "Attila le Hun (téléfilm, 2001)" },
+    { "titre": "Barbares (série télévisée, 2020)" },
+    { "titre": "Agora (film)" }
+  ],
+  "livres": [
+    { "titre": "La Guerre des Gaules", "auteur": "Jules César" },
+    { "titre": "Histoire de la Gaule", "auteur": "Camille Jullian" },
+    { "titre": "Le Dossier Vercingétorix", "auteur": "Christian Goudineau" },
+    { "titre": "Les Gaulois", "auteur": "Jean-Louis Brunaux" },
+    { "titre": "À la recherche d'Alésia", "auteur": "Jean-Louis Brunaux" },
+    { "titre": "Les Douze Césars", "auteur": "Suétone" },
+    { "titre": "Annales de Tacite", "auteur": "Tacite" },
+    { "titre": "La Civilisation romaine", "auteur": "Pierre Grimal" },
+    { "titre": "L'Empire romain", "auteur": "Pierre Grimal" },
+    { "titre": "Histoire de la décadence et de la chute de l'Empire romain", "auteur": "Edward Gibbon" }
+  ]
+}

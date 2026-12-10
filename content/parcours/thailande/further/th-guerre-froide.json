@@ -1,0 +1,65 @@
+{
+  "films": [
+    {
+      "titre": "Dang Bireley's and Young Gangsters"
+    },
+    {
+      "titre": "Siamese Outlaws"
+    },
+    {
+      "titre": "Les Larmes du tigre noir"
+    },
+    {
+      "titre": "Monrak Transistor"
+    },
+    {
+      "titre": "Fun Bar Karaoke"
+    },
+    {
+      "titre": "Le Gardien d'éléphants"
+    },
+    {
+      "titre": "Angel of Bar 21"
+    },
+    {
+      "titre": "Duel aux poings"
+    },
+    {
+      "titre": "Santi-Vina"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "A History of Thailand",
+      "auteur": "Chris Baker"
+    },
+    {
+      "titre": "Thailand",
+      "auteur": "David K. Wyatt"
+    },
+    {
+      "titre": "L'Évolution de la Thaïlande contemporaine",
+      "auteur": "Pierre Fistié"
+    },
+    {
+      "titre": "Siam Mapped",
+      "auteur": "Thongchai Winichakul"
+    },
+    {
+      "titre": "Thaksin",
+      "auteur": "Pasuk Phongpaichit"
+    },
+    {
+      "titre": "Le monde paysan thaï vu par la littérature thaïlandaise",
+      "auteur": "Prayat Nichalanont"
+    },
+    {
+      "titre": "Les Musulmans de Thaïlande",
+      "auteur": "Stéphane Dovert"
+    },
+    {
+      "titre": "Les peuples de la péninsule indochinoise",
+      "auteur": "Coedes"
+    }
+  ]
+}

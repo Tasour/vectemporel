@@ -1,0 +1,26 @@
+{
+  "films": [
+    { "titre": "La Révolution française (film)" },
+    { "titre": "Les Adieux à la reine" },
+    { "titre": "Napoléon (film, 1927)" },
+    { "titre": "Napoléon (mini-série, 2002)" },
+    { "titre": "Austerlitz (film, 1960)" },
+    { "titre": "Guerre et Paix (film, 1966)" },
+    { "titre": "Barry Lyndon" },
+    { "titre": "Danton (film, 1983)" },
+    { "titre": "La Nuit de Varennes" },
+    { "titre": "Le Souffle de la tempête" }
+  ],
+  "livres": [
+    { "titre": "Histoire de la Révolution française", "auteur": "Jules Michelet" },
+    { "titre": "La Révolution française", "auteur": "Albert Soboul" },
+    { "titre": "Citoyens", "auteur": "Simon Schama" },
+    { "titre": "Napoléon", "auteur": "Jean Tulard" },
+    { "titre": "Le 18 Brumaire de Louis Bonaparte", "auteur": "Karl Marx" },
+    { "titre": "Quatrevingt-treize", "auteur": "Victor Hugo" },
+    { "titre": "Les Dieux ont soif", "auteur": "Anatole France" },
+    { "titre": "La Révolution", "auteur": "François Furet" },
+    { "titre": "Mémoires", "auteur": "Talleyrand" },
+    { "titre": "Les Rois maudits", "auteur": "Maurice Druon" }
+  ]
+}

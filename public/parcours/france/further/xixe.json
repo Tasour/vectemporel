@@ -1,0 +1,574 @@
+{
+ "moduleId": "xixe",
+ "module": "Le long XIXe siècle",
+ "periode": [
+  1815,
+  1914
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Les Enfants du paradis",
+   "article": "Les Enfants du paradis",
+   "annee": 1945,
+   "realisateur": "Marcel Carné",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 3.5,
+    "public": 4.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.9,
+   "publicDetail": {
+    "note": 4.3,
+    "votes": 6135,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=182.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Enfants du paradis",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q865580"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=182.html"
+    }
+   ]
+  },
+  {
+   "titre": "J'accuse",
+   "article": "J'accuse (film, 2019)",
+   "annee": 2019,
+   "realisateur": "Roman Polanski",
+   "pays": "France, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.3,
+    "public": 3.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.7,
+   "publicDetail": {
+    "note": 3.8,
+    "votes": 15426,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=229982.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "J'accuse (film, 2019)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q60833546"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=229982.html"
+    }
+   ]
+  },
+  {
+   "titre": "Germinal",
+   "article": "Germinal (film, 1993)",
+   "annee": 1993,
+   "realisateur": "Claude Berri",
+   "pays": "France, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.3,
+    "notoriete": 1.8,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.2,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 5176,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30245.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Germinal (film, 1993)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1479633"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30245.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Bête humaine",
+   "article": "La Bête humaine (film)",
+   "annee": 1938,
+   "realisateur": "Jean Renoir",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.3,
+    "public": 3.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.1,
+   "publicDetail": {
+    "note": 3.8,
+    "votes": 1174,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4510.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Bête humaine (film, 1938)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q830558"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4510.html"
+    }
+   ]
+  },
+  {
+   "titre": "Madame Bovary",
+   "article": "Madame Bovary (film, 1991)",
+   "annee": 1991,
+   "realisateur": "Claude Chabrol",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.3,
+    "notoriete": 1.8,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3,
+   "publicDetail": {
+    "note": 3,
+    "votes": 671,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6623.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Madame Bovary (film, 1991)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1813438"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6623.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Misérables (films, 1934)",
+   "article": "Les Misérables (films, 1934)",
+   "annee": 1933,
+   "realisateur": "Raymond Bernard",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.3,
+    "public": 4.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.8,
+   "publicDetail": {
+    "note": 4.3,
+    "votes": 72,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33510.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Misérables (films, 1934)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1217117"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33510.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Rouge et le Noir",
+   "article": "Le Rouge et le Noir (film, 1954)",
+   "annee": 1954,
+   "realisateur": "Claude Autant-Lara",
+   "pays": "France, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.3,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.4,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 141,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6494.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Rouge et le Noir (film, 1954)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1304008"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6494.html"
+    }
+   ]
+  },
+  {
+   "titre": "Nana",
+   "article": "Nana (film, 1926)",
+   "annee": 1926,
+   "realisateur": "Jean Renoir",
+   "pays": "France, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.3,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.3,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 59,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2898.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Nana (film, 1926)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1057558"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2898.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Colonel Chabert",
+   "article": "Le Colonel Chabert (film, 1994)",
+   "annee": 1994,
+   "realisateur": "Yves Angelo",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.9,
+    "public": 3.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.1,
+   "publicDetail": {
+    "note": 3.2,
+    "votes": 631,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=10556.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Colonel Chabert (film, 1994)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1211134"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=10556.html"
+    }
+   ]
+  },
+  {
+   "titre": "Au Bonheur des Dames",
+   "article": "Au Bonheur des Dames (film, 1930)",
+   "annee": 1930,
+   "realisateur": "Julien Duvivier",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.1,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 96,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=3713.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Au Bonheur des Dames (film, 1930)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2870239"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=3713.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Illusions perdues",
+   "auteur": "Honoré de Balzac",
+   "annee": 1837,
+   "editions": 71,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL85241W",
+   "demande": "Illusions perdues",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 3.6,
+    "note": 5
+   },
+   "score": 4.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL85241W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Misérables",
+   "auteur": "Victor Hugo",
+   "annee": 1862,
+   "editions": 527,
+   "note": 4.3,
+   "votes": 60,
+   "url": "https://openlibrary.org/works/OL1063588W",
+   "demande": "Les Misérables",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 4.3
+   },
+   "score": 4.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1063588W"
+    }
+   ]
+  },
+  {
+   "titre": "Germinal",
+   "auteur": "Émile Zola",
+   "annee": 1885,
+   "editions": 152,
+   "note": 4.3,
+   "votes": 15,
+   "url": "https://openlibrary.org/works/OL118986W",
+   "demande": "Germinal",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 4.3
+   },
+   "score": 4.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL118986W"
+    }
+   ]
+  },
+  {
+   "titre": "Mémoires d'outre-tombe",
+   "auteur": "François-René de Chateaubriand, Jean-Paul Clément",
+   "annee": 1840,
+   "editions": 68,
+   "note": 4,
+   "votes": 2,
+   "url": "https://openlibrary.org/works/OL230966W",
+   "demande": "Mémoires d'outre-tombe",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 3.4,
+    "note": 4
+   },
+   "score": 3.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL230966W"
+    }
+   ]
+  },
+  {
+   "titre": "Le rouge et le noir",
+   "auteur": "Stendhal",
+   "annee": 1830,
+   "editions": 404,
+   "note": 3.9,
+   "votes": 17,
+   "url": "https://openlibrary.org/works/OL733640W",
+   "demande": "Le Rouge et le Noir",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 3.9
+   },
+   "score": 4.5,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL733640W"
+    }
+   ]
+  },
+  {
+   "titre": "Madame Bovary",
+   "auteur": "Gustave Flaubert",
+   "annee": 1856,
+   "editions": 1558,
+   "note": 3.7,
+   "votes": 58,
+   "url": "https://openlibrary.org/works/OL893707W",
+   "demande": "Madame Bovary",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 3.7
+   },
+   "score": 4.4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL893707W"
+    }
+   ]
+  },
+  {
+   "titre": "Bel-Ami",
+   "auteur": "Guy de Maupassant",
+   "annee": 1893,
+   "editions": 138,
+   "note": 3.6,
+   "votes": 10,
+   "url": "https://openlibrary.org/works/OL93842W",
+   "demande": "Bel-Ami",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 3.6
+   },
+   "score": 4.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL93842W"
+    }
+   ]
+  },
+  {
+   "titre": "L'Éducation sentimentale",
+   "auteur": "Gustave Flaubert",
+   "annee": 1898,
+   "editions": 162,
+   "note": 3,
+   "votes": 5,
+   "url": "https://openlibrary.org/works/OL893802W",
+   "demande": "L'Éducation sentimentale",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 3
+   },
+   "score": 4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL893802W"
+    }
+   ]
+  },
+  {
+   "titre": "La débâcle",
+   "auteur": "Émile Zola",
+   "annee": 1892,
+   "editions": 22,
+   "note": 3,
+   "votes": 2,
+   "url": "https://openlibrary.org/works/OL118953W",
+   "demande": "La Débâcle",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.1,
+    "note": 3
+   },
+   "score": 2.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL118953W"
+    }
+   ]
+  },
+  {
+   "titre": "Le père Goriot",
+   "auteur": "Honoré de Balzac",
+   "annee": 1885,
+   "editions": 11,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL12531291W",
+   "demande": "Le Père Goriot",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.6,
+    "note": null
+   },
+   "score": 0.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL12531291W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

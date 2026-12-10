@@ -1,0 +1,579 @@
+{
+ "moduleId": "gaule-romaine",
+ "module": "La Gaule romaine",
+ "periode": [
+  -52,
+  476
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Gladiator",
+   "article": "Gladiator (film, 2000)",
+   "annee": 2000,
+   "realisateur": "Ridley Scott",
+   "pays": "Royaume-Uni, États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 5,
+    "public": 4.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.8,
+   "publicDetail": {
+    "note": 4.5,
+    "votes": 115455,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=24944.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "=== Exactitude historique ===\n\n\nLe péplum débute par un travelling en gros plan sur la main de Maximus qui caresse en avançant les épis d'un champ de blé.",
+    "url": "https://fr.wikipedia.org/wiki/Gladiator%20(film%2C%202000)"
+   },
+   "provenance": "Gladiator (film, 2000)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q128518"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=24944.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Gladiator%20(film%2C%202000)"
+    }
+   ]
+  },
+  {
+   "titre": "Spartacus",
+   "article": "Spartacus (film, 1960)",
+   "annee": 1960,
+   "realisateur": "Stanley Kubrick",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 5,
+    "public": 4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.7,
+   "publicDetail": {
+    "note": 4,
+    "votes": 9415,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5370.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "=== Anachronismes ===\n* À leur entrée dans la cité de Métaponte, les habitations au milieu desquelles défilent les troupes de Spartacus sont d'une architecture plus récente.",
+    "url": "https://fr.wikipedia.org/wiki/Spartacus%20(film%2C%201960)"
+   },
+   "provenance": "Spartacus (film, 1960)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q108297"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5370.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Spartacus%20(film%2C%201960)"
+    }
+   ]
+  },
+  {
+   "titre": "Ben-Hur",
+   "article": "Ben-Hur (film, 1959)",
+   "annee": 1959,
+   "realisateur": "William Wyler",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 5,
+    "public": 4.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.7,
+   "publicDetail": {
+    "note": 4.1,
+    "votes": 13305,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1532.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Ben-Hur (film, 1959)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q180098"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1532.html"
+    }
+   ]
+  },
+  {
+   "titre": "Quo vadis",
+   "article": "Quo vadis (film, 1951)",
+   "annee": 1951,
+   "realisateur": "Mervyn LeRoy",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.5,
+    "public": 3.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.1,
+   "publicDetail": {
+    "note": 3.8,
+    "votes": 567,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=44210.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Quo vadis (film, 1951)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q938137"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=44210.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Chute de l'Empire romain",
+   "article": "La Chute de l'Empire romain",
+   "annee": 1964,
+   "realisateur": "Anthony Mann",
+   "pays": "États-Unis, Royaume-Uni, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.8,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 404,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29740.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Chute de l'Empire romain",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q367748"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29740.html"
+    }
+   ]
+  },
+  {
+   "titre": "Agora",
+   "article": "Agora (film)",
+   "annee": 2009,
+   "realisateur": "Alejandro Amenábar",
+   "pays": "Espagne",
+   "type": "film",
+   "scores": {
+    "pertinence": 3.8,
+    "notoriete": 3.7,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.7,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 3756,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=134194.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Agora (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q395411"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=134194.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Dernière Légion",
+   "article": "La Dernière Légion",
+   "annee": 2007,
+   "realisateur": "Doug Lefler",
+   "pays": "France, Royaume-Uni, Italie, États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3,
+    "public": 1.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 1.9,
+    "votes": 2144,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=124375.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Dernière Légion",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q654075"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=124375.html"
+    }
+   ]
+  },
+  {
+   "titre": "Attila le Hun",
+   "article": "Attila le Hun (téléfilm, 2001)",
+   "annee": 2001,
+   "realisateur": "Dick Lowry",
+   "pays": "États-Unis, Lituanie",
+   "type": "film",
+   "scores": {
+    "pertinence": 3.8,
+    "notoriete": 1.3,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.7,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 192,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=128895.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Attila le Hun (téléfilm, 2001)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q538952"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=128895.html"
+    }
+   ]
+  },
+  {
+   "titre": "Barbares (série télévisée, 2020)",
+   "article": "Barbares (série télévisée, 2020)",
+   "annee": 2020,
+   "realisateur": "Barbara Eder",
+   "pays": "Allemagne",
+   "type": "série",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Barbares (série télévisée, 2020)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q99591764"
+    }
+   ]
+  },
+  {
+   "titre": "Vercingétorix : La Légende du druide roi",
+   "article": "Vercingétorix : La Légende du druide roi",
+   "annee": 2001,
+   "realisateur": "Jacques Dorfmann",
+   "pays": "France, Belgique, Canada",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.3,
+    "public": 1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.2,
+   "publicDetail": {
+    "note": 1,
+    "votes": 1315,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27993.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Vercingétorix : La Légende du druide roi",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1174342"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27993.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "La civilisation romaine",
+   "auteur": "Pierre Grimal",
+   "annee": 1960,
+   "editions": 5,
+   "note": 3,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL1390212W",
+   "demande": "La Civilisation romaine",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": 3
+   },
+   "score": 1.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1390212W"
+    }
+   ]
+  },
+  {
+   "titre": "L'Empire romain",
+   "auteur": "Pierre Grimal",
+   "annee": 1993,
+   "editions": 1,
+   "note": 3,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL1390147W",
+   "demande": "L'Empire romain",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": 3
+   },
+   "score": 1.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1390147W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire de la Gaule",
+   "auteur": "Camille Jullian",
+   "annee": 1904,
+   "editions": 14,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL18039618W",
+   "demande": "Histoire de la Gaule",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.7,
+    "note": null
+   },
+   "score": 0.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL18039618W"
+    }
+   ]
+  },
+  {
+   "titre": "Commentaires Sur la Guerre des Gaules",
+   "auteur": "César Jules",
+   "annee": 2018,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL31138664W",
+   "demande": "La Guerre des Gaules",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL31138664W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Gaulois",
+   "auteur": "Jean-Louis Brunaux",
+   "annee": 1986,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2185937W",
+   "demande": "Les Gaulois",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2185937W"
+    }
+   ]
+  },
+  {
+   "titre": "Le dossier Vercingétorix",
+   "auteur": "Christian Goudineau",
+   "annee": 2001,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL734504W",
+   "demande": "Le Dossier Vercingétorix",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL734504W"
+    }
+   ]
+  },
+  {
+   "titre": "Les douze Césars",
+   "auteur": "Suetonius",
+   "annee": 1856,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL38746748W",
+   "demande": "Les Douze Césars",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL38746748W"
+    }
+   ]
+  },
+  {
+   "titre": "À la recherche d'Alésia",
+   "auteur": "Jean-Louis Brunaux",
+   "annee": 2019,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL32612281W",
+   "demande": "À la recherche d'Alésia",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL32612281W"
+    }
+   ]
+  },
+  {
+   "titre": "Annales de Tacite",
+   "auteur": "P. Cornelius Tacitus, Gabriel Sénac de Meilhan",
+   "annee": 1790,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL45577396W",
+   "demande": "Annales de Tacite",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL45577396W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire de la décadence et de la chute de l'Empire Romain",
+   "auteur": "Edward Gibbon",
+   "annee": 1839,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL17030794W",
+   "demande": "Histoire de la décadence et de la chute de l'Empire romain",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL17030794W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

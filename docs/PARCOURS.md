@@ -71,6 +71,32 @@ node scripts/figures-report.mjs [slug...]             # couverture : 3+, 2, 1, 0
 Le validateur refuse un bloc sans figure et plus de cinq ; l'audit et le rapport
 de couverture mesurent l'écart à la cible.
 
+## Pour aller plus loin
+
+Chaque module porte une sélection d'œuvres : films ou séries et livres qui
+traitent réellement la période.
+
+- **Sélection curée** : `content/parcours/<slug>/further/<moduleId>.json`
+  (`{ "films": [{ "titre": … }], "livres": [{ "titre": …, "auteur": … }] }`).
+- **Enrichissement** : `node scripts/further-build.mjs <slug> [--only <moduleId>]`
+  résout chaque titre sur Wikipédia, récupère sur Wikidata la date, la
+  réalisation, les pays et la période représentée (`P2408`), la note spectateurs
+  sur AlloCiné et une citation de véracité historique extraite de l'article ;
+  pour les livres, Open Library donne auteur, année, nombre d'éditions, note et
+  présence d'une édition française.
+- **Pertinence** : recouvrement entre la période représentée et celle du module,
+  rapporté au plus étroit des deux intervalles. C'est un **filtre** : un film sur
+  la Révolution russe ne sort pas dans un module sur la Révolution française.
+- **Score** : moyenne des seules composantes mesurées (pertinence, notoriété,
+  note du public, note Open Library). Une note absente n'est jamais remplacée
+  par zéro : elle sort du calcul et s'affiche « non mesuré ».
+- **Ce qui n'existe pas n'est pas inventé** : les périodes sans production
+  (Fou-nan, Lan Xang, préhistoire) affichent zéro film et leurs livres.
+
+```
+node scripts/further-build.mjs france --only valois
+```
+
 ## Curation des quizz
 
 Les quizz ne sont plus générés à l'aveugle. Un curateur (agent) lit un extrait

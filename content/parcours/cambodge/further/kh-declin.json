@@ -1,0 +1,15 @@
+{
+  "films": [],
+  "livres": [
+    { "titre": "Angkor et le Cambodge au XVIe siècle", "auteur": "Bernard Philippe Groslier" },
+    { "titre": "Histoire du Cambodge", "auteur": "Madeleine Giteau" },
+    { "titre": "Une histoire du Cambodge", "auteur": "David Chandler" },
+    { "titre": "Le Cambodge et la colonisation française", "auteur": "Alain Forest" },
+    { "titre": "Voyages dans les royaumes de Siam, de Cambodge, de Laos", "auteur": "Henri Mouhot" },
+    { "titre": "Voyage au Cambodge", "auteur": "Louis Delaporte" },
+    { "titre": "Pèlerin d'Angkor", "auteur": "Pierre Loti" },
+    { "titre": "Histoire du Cambodge", "auteur": "Mak Phoeun" },
+    { "titre": "Le Cambodge", "auteur": "Étienne Aymonier" },
+    { "titre": "Histoire sommaire du royaume de Cambodge", "auteur": "Henri Russier" }
+  ]
+}

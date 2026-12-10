@@ -1,0 +1,15 @@
+{
+  "films": [],
+  "livres": [
+    { "titre": "Histoire du Laos", "auteur": "Paul Lévy" },
+    { "titre": "Contribution à l'histoire du royaume de Luang Prabang", "auteur": "Saveng Phinith" },
+    { "titre": "Le Laos et le protectorat français", "auteur": "Charles Gosselin" },
+    { "titre": "Deux villes du Mékhong", "auteur": "Charles Robequain" },
+    { "titre": "Voyages dans les royaumes de Siam, de Cambodge, de Laos", "auteur": "Henri Mouhot" },
+    { "titre": "Les jungles moï", "auteur": "Henri Maître" },
+    { "titre": "Au Laos et au Siam", "auteur": "Marthe Bassenne" },
+    { "titre": "A short history of Laos", "auteur": "Grant Evans" },
+    { "titre": "Histoire du Pays lao, de la préhistoire à la République", "auteur": "Saveng Phinith" },
+    { "titre": "Histoire du Laos français", "auteur": "Paul Le Boulanger" }
+  ]
+}

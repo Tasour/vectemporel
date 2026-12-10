@@ -1,0 +1,75 @@
+{
+  "films": [
+    {
+      "titre": "Apocalypse Now"
+    },
+    {
+      "titre": "Platoon"
+    },
+    {
+      "titre": "Full Metal Jacket"
+    },
+    {
+      "titre": "Voyage au bout de l'enfer"
+    },
+    {
+      "titre": "Good Morning, Vietnam"
+    },
+    {
+      "titre": "Hamburger Hill (film)"
+    },
+    {
+      "titre": "Les Bérets verts (film, 1968)"
+    },
+    {
+      "titre": "La Section Anderson"
+    },
+    {
+      "titre": "Cánh đồng hoang"
+    },
+    {
+      "titre": "Le 17e Parallèle"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Le chagrin de la guerre",
+      "auteur": "Bao Ninh"
+    },
+    {
+      "titre": "Dispatches",
+      "auteur": "Michael Herr"
+    },
+    {
+      "titre": "Huế 1968",
+      "auteur": "Mark Bowden"
+    },
+    {
+      "titre": "Hanoi",
+      "auteur": "Mary McCarthy"
+    },
+    {
+      "titre": "La guerre du Vietnam 1945-1975"
+    },
+    {
+      "titre": "Le Sympathisant",
+      "auteur": "Viet Thanh Nguyen"
+    },
+    {
+      "titre": "Un Américain bien tranquille",
+      "auteur": "Graham Greene"
+    },
+    {
+      "titre": "Les paradis aveugles",
+      "auteur": "Dương Thu Hương"
+    },
+    {
+      "titre": "Street without joy",
+      "auteur": "Bernard B. Fall"
+    },
+    {
+      "titre": "La guerre d'Indochine",
+      "auteur": "Jacques Dalloz"
+    }
+  ]
+}

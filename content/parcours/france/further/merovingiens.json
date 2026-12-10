@@ -1,0 +1,25 @@
+{
+  "films": [
+    { "titre": "L'Enfant des loups" },
+    { "titre": "Les Nibelungen (film, 1924)" },
+    { "titre": "Attila le Hun (téléfilm, 2001)" },
+    { "titre": "Pour la conquête de Rome I" },
+    { "titre": "Pour la conquête de Rome II" },
+    { "titre": "Le Glaive du conquérant" },
+    { "titre": "Excalibur (film)" },
+    { "titre": "Le Roi Arthur (film, 2004)" },
+    { "titre": "La Légende de Beowulf" }
+  ],
+  "livres": [
+    { "titre": "Histoire des Francs", "auteur": "Grégoire de Tours" },
+    { "titre": "Les Mérovingiens", "auteur": "Régine Le Jan" },
+    { "titre": "Clovis", "auteur": "Michel Rouche" },
+    { "titre": "La France avant la France", "auteur": "Geneviève Bührer-Thierry" },
+    { "titre": "Les Royaumes barbares en Occident", "auteur": "Bruno Dumézil" },
+    { "titre": "Les Origines franques", "auteur": "Stéphane Lebecq" },
+    { "titre": "La Civilisation mérovingienne", "auteur": "Édouard Salin" },
+    { "titre": "Les Francs", "auteur": "Patrick Périn" },
+    { "titre": "Dagobert", "auteur": "Laurent Theis" },
+    { "titre": "Brunehaut", "auteur": "Bruno Dumézil" }
+  ]
+}

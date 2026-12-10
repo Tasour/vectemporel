@@ -1,0 +1,21 @@
+{
+  "films": [
+    { "titre": "La 317e Section (film)" },
+    { "titre": "L'Enfer de Diên Biên Phu" },
+    { "titre": "Le Bataillon noir" },
+    { "titre": "Un Américain bien tranquille (film, 1958)" },
+    { "titre": "Indochine (film)" }
+  ],
+  "livres": [
+    { "titre": "Le Laos et le protectorat français", "auteur": "Charles Gosselin" },
+    { "titre": "Histoire du Laos français", "auteur": "Paul Le Boulanger" },
+    { "titre": "Histoire du Laos", "auteur": "Paul Lévy" },
+    { "titre": "Royaume du Laos, 1949-1965", "auteur": "Jean Deuve" },
+    { "titre": "Le service Action au Laos, 1945", "auteur": "Philippe Millour" },
+    { "titre": "Deux villes du Mékhong", "auteur": "Charles Robequain" },
+    { "titre": "La jeune captive du Pathet Lao", "auteur": "V. Souvannavong" },
+    { "titre": "Vientiane, architectures d'une capitale", "auteur": "Sophie Clément" },
+    { "titre": "Luang Prabang", "auteur": "Francis Engelmann" },
+    { "titre": "Histoire du Pays lao, de la préhistoire à la République", "auteur": "Saveng Phinith" }
+  ]
+}

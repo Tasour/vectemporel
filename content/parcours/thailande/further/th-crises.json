@@ -1,0 +1,80 @@
+{
+  "films": [
+    {
+      "titre": "Bangkok Dangerous (film, 1999)"
+    },
+    {
+      "titre": "Oncle Boonmee, celui qui se souvient de ses vies antérieures"
+    },
+    {
+      "titre": "Chocolate (film, 2008)"
+    },
+    {
+      "titre": "Shutter (film, 2004)"
+    },
+    {
+      "titre": "13 Jeux de mort"
+    },
+    {
+      "titre": "Yes or No"
+    },
+    {
+      "titre": "L'Honneur du dragon"
+    },
+    {
+      "titre": "Ong-bak"
+    },
+    {
+      "titre": "Last Life in the Universe"
+    },
+    {
+      "titre": "Tropical Malady"
+    },
+    {
+      "titre": "La Nymphe (film)"
+    },
+    {
+      "titre": "Comment devenir riche (grâce à sa grand-mère)"
+    },
+    {
+      "titre": "Fantôme utile"
+    },
+    {
+      "titre": "Morte Cucina"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Bangkok 8",
+      "auteur": "John Burdett"
+    },
+    {
+      "titre": "La Plage",
+      "auteur": "Alex Garland"
+    },
+    {
+      "titre": "Sightseeing",
+      "auteur": "Rattawut Lapcharoensap"
+    },
+    {
+      "titre": "A History of Thailand",
+      "auteur": "Chris Baker"
+    },
+    {
+      "titre": "Thailand",
+      "auteur": "David K. Wyatt"
+    },
+    {
+      "titre": "L'Évolution de la Thaïlande contemporaine",
+      "auteur": "Pierre Fistié"
+    },
+    {
+      "titre": "Thaksin",
+      "auteur": "Pasuk Phongpaichit"
+    },
+    {
+      "titre": "Le monde paysan thaï vu par la littérature thaïlandaise",
+      "auteur": "Prayat Nichalanont"
+    }
+  ]
+}

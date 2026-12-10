@@ -1,0 +1,189 @@
+{
+ "moduleId": "vn-sud",
+ "module": "Les Nguyễn et le Sud",
+ "periode": [
+  1802,
+  1858
+ ],
+ "releve": "2026-12-10",
+ "films": [],
+ "livres": [
+  {
+   "titre": "Kim Vân Kiè̂u",
+   "auteur": "Nguyẽ̂n Du",
+   "annee": 1943,
+   "editions": 23,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2329640W",
+   "demande": "Kim Vân Kiều",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.2,
+    "note": null
+   },
+   "score": 1.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2329640W"
+    }
+   ]
+  },
+  {
+   "titre": "Introduction à l'histoire contemporaine du Viêt Nam",
+   "auteur": "Philippe Langlet",
+   "annee": 2001,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL10001049W",
+   "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL10001049W"
+    }
+   ]
+  },
+  {
+   "titre": "Gia Long",
+   "auteur": "Paul Munier",
+   "annee": 1932,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL6899257W",
+   "demande": "Gia Long",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL6899257W"
+    }
+   ]
+  },
+  {
+   "titre": "Minh Mang",
+   "auteur": "Marcel Gaultier",
+   "annee": 1935,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL43926732W",
+   "demande": "Minh Mạng",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL43926732W"
+    }
+   ]
+  },
+  {
+   "titre": "Les peuples de la péninsule indochinoise",
+   "auteur": "George Cœdès",
+   "annee": 1962,
+   "editions": 1,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL4428620W",
+   "demande": "Les peuples de la péninsule indochinoise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428620W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire de l'Asie du sud-est",
+   "auteur": "Le Thanh Khoi",
+   "annee": 1967,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL13083870W",
+   "demande": "Histoire de l'Asie du Sud-Est",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL13083870W"
+    }
+   ]
+  },
+  {
+   "titre": "Indochine, la colonisation ambiguë, 1858-1954",
+   "auteur": "Pierre Brocheux",
+   "annee": 1995,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3083530W",
+   "demande": "Indochine, la colonisation ambiguë",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3083530W"
+    }
+   ]
+  },
+  {
+   "titre": "Contes et légendes du Vietnam",
+   "auteur": "Maurice Coyaud",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL15959439W",
+   "demande": "Contes et légendes du Vietnam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15959439W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

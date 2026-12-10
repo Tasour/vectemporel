@@ -5,7 +5,7 @@
  * une colonne de progression reste visible ; sur téléphone, la même information
  * est en haut du module.
  */
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactElement } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import styles from './Parcours.module.css';
 import {
@@ -14,7 +14,7 @@ import {
   computeProgress,
   dueForRevision,
 } from './economy';
-import type { BlockRef, Parcours, ParcoursBlock, ParcoursFigure, Quiz } from './types';
+import type { BlockRef, FurtherModule, FurtherWork, Parcours, ParcoursBlock, ParcoursFigure, Quiz } from './types';
 import { blockPassScore, flattenBlocks, isPlayable, parcoursStats } from './types';
 import { ratioOf, readingRatio, saveReadingRatio } from './readingPosition';
 import { ImageLightbox, type LightboxImage } from './ImageLightbox';
@@ -478,6 +478,93 @@ export function ParcoursPage(): React.ReactElement {
   );
 }
 
+/** « Pour aller plus loin » : films, séries et livres, avec leurs sources. */
+function FurtherSection({ slug, modules }: { slug: string; modules: { id: string; title: string }[] }): ReactElement {
+  const [openId, setOpenId] = useState<string | null>(null);
+  const [data, setData] = useState<FurtherModule | null>(null);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    if (!openId) return;
+    const guard = { cancelled: false };
+    void (async () => {
+      try {
+        const url = new URL(`parcours/${slug}/further/${openId}.json`, document.baseURI).toString();
+        const response = await fetch(url);
+        if (!response.ok) throw new Error(String(response.status));
+        const json = (await response.json()) as FurtherModule;
+        if (!guard.cancelled) setData(json);
+        if (!guard.cancelled) setFailed(false);
+      } catch {
+        if (!guard.cancelled) { setData(null); setFailed(true); }
+      }
+    })();
+    return () => { guard.cancelled = true; };
+  }, [openId, slug]);
+
+  const renderWork = (work: FurtherWork, book: boolean): ReactElement => (
+    <li key={`${work.titre}-${String(work.annee ?? '')}`} className={styles['furtherWork']}>
+      <span className={styles['furtherTitle']}>
+        {work.titre}
+        {work.annee ? ` (${String(work.annee)})` : ''}
+      </span>
+      <span className={styles['furtherMeta']}>
+        {book ? (work.auteur ?? '') : [work.realisateur, work.pays].filter(Boolean).join(' · ')}
+        {work.score !== null ? ` — indice ${String(work.score)}/5` : ''}
+        {work.publicDetail ? ` · public ${String(work.publicDetail.note)}/5` : ''}
+        {book && work.traductionFr ? ' · traduction française' : ''}
+      </span>
+      {work.exactitude && (
+        <span className={styles['furtherQuote']}>
+          « {work.exactitude.citation} » <a href={work.exactitude.url} target="_blank" rel="noopener noreferrer">source</a>
+        </span>
+      )}
+    </li>
+  );
+
+  return (
+    <section className={styles['figuresSection']} aria-label="Pour aller plus loin">
+      <h2 className={styles['figuresTitle']}>Pour aller plus loin</h2>
+      <p className={styles['figuresHint']}>
+        Dix films et dix livres par période quand ils existent. Notes mesurées dans des sources ouvertes, jamais inventées.
+      </p>
+      <ul className={styles['furtherList']}>
+        {modules.map((module) => (
+          <li key={module.id}>
+            <button
+              type="button"
+              className={styles['furtherModule']}
+              aria-expanded={openId === module.id}
+              onClick={() => { setOpenId(openId === module.id ? null : module.id); }}
+            >
+              {module.title}
+            </button>
+            {openId === module.id && (
+              <div className={styles['furtherPanel']}>
+                {failed && <p className={styles['figureRole']}>Pas encore de sélection pour cette période.</p>}
+                {!failed && !data && <p className={styles['figureRole']}>Chargement…</p>}
+                {data && (
+                  <div className={styles['furtherCols']}>
+                    <div>
+                      <h3 className={styles['furtherHead']}>Films et séries ({data.films.length})</h3>
+                      <ul className={styles['furtherWorks']}>{data.films.map((work) => renderWork(work, false))}</ul>
+                    </div>
+                    <div>
+                      <h3 className={styles['furtherHead']}>Livres ({data.livres.length})</h3>
+                      <ul className={styles['furtherWorks']}>{data.livres.map((work) => renderWork(work, true))}</ul>
+                    </div>
+                  </div>
+                )}
+                {data && <p className={styles['furtherMethode']}>{data.methode}</p>}
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 interface ModuleListProps {
   parcours: Parcours;
   openModules: Record<string, { unlocked: boolean }>;
@@ -520,6 +607,43 @@ function ModuleList({ parcours, openModules, last, onResume, done, total, percen
           <span className={styles['resumeTitle']}>{last.block.title}</span>
         </button>
       )}
+      {figures.length > 0 && (
+        <section className={styles['figuresSection']} aria-label="Figures emblématiques du parcours">
+          <h2 className={styles['figuresTitle']}>Figures emblématiques</h2>
+          <p className={styles['figuresHint']}>
+            Les visages du parcours, module par module. Cliquez pour ouvrir le bloc où ils apparaissent.
+          </p>
+          <ul className={styles['figuresGrid']}>
+            {visible.map((figure) => (
+              <li key={`${figure.blockId}::${figure.name}`}>
+                <button
+                  type="button"
+                  className={styles['figureCard']}
+                  onClick={() => { onOpenFigure(figure.blockId); }}
+                >
+                  <span className={styles['figureName']}>{figure.name}</span>
+                  {figure.role ? <span className={styles['figureRole']}>{figure.role}</span> : null}
+                  <span className={styles['figureModule']}>{figure.moduleTitle}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          {figures.length > visible.length && (
+            <button
+              type="button"
+              className={styles['figuresMore']}
+              onClick={() => { setShowAll(true); }}
+            >
+              Voir les {figures.length} figures
+            </button>
+          )}
+        </section>
+      )}
+
+      <FurtherSection
+        slug={parcours.slug}
+        modules={parcours.modules.map((module) => ({ id: module.id, title: module.title }))}
+      />
       <div style={{ marginTop: 16 }}>
         {parcours.modules.map((module) => {
           const counter = progress.perModule.get(module.id) ?? { done: 0, total: 0 };
@@ -553,38 +677,6 @@ function ModuleList({ parcours, openModules, last, onResume, done, total, percen
         })}
       </div>
 
-      {figures.length > 0 && (
-        <section className={styles['figuresSection']} aria-label="Figures emblématiques du parcours">
-          <h2 className={styles['figuresTitle']}>Figures emblématiques</h2>
-          <p className={styles['figuresHint']}>
-            Les visages du parcours, module par module. Cliquez pour ouvrir le bloc où ils apparaissent.
-          </p>
-          <ul className={styles['figuresGrid']}>
-            {visible.map((figure) => (
-              <li key={`${figure.blockId}::${figure.name}`}>
-                <button
-                  type="button"
-                  className={styles['figureCard']}
-                  onClick={() => { onOpenFigure(figure.blockId); }}
-                >
-                  <span className={styles['figureName']}>{figure.name}</span>
-                  {figure.role ? <span className={styles['figureRole']}>{figure.role}</span> : null}
-                  <span className={styles['figureModule']}>{figure.moduleTitle}</span>
-                </button>
-              </li>
-            ))}
-          </ul>
-          {figures.length > visible.length && (
-            <button
-              type="button"
-              className={styles['figuresMore']}
-              onClick={() => { setShowAll(true); }}
-            >
-              Voir les {figures.length} figures
-            </button>
-          )}
-        </section>
-      )}
     </>
   );
 }

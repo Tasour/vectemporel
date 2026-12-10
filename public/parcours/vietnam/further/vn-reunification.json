@@ -1,0 +1,534 @@
+{
+ "moduleId": "vn-reunification",
+ "module": "La réunification et le Đổi mới",
+ "periode": [
+  1976,
+  2026
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Trois Saisons",
+   "article": "Trois Saisons",
+   "annee": 1999,
+   "realisateur": "Tony Bui",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.2,
+    "public": 3.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.6,
+   "publicDetail": {
+    "note": 3.9,
+    "votes": 35,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=22171.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Trois Saisons",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q59438"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=22171.html"
+    }
+   ]
+  },
+  {
+   "titre": "Cyclo (film)",
+   "article": "Cyclo (film)",
+   "annee": 1995,
+   "realisateur": "Trần Anh Hùng",
+   "pays": "France, Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.3,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.5,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 125,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=13065.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Cyclo (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2253032"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=13065.html"
+    }
+   ]
+  },
+  {
+   "titre": "À la verticale de l'été",
+   "article": "À la verticale de l'été",
+   "annee": 2000,
+   "realisateur": "Trần Anh Hùng",
+   "pays": "France, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.4,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 197,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=26284.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "À la verticale de l'été",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3576830"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=26284.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Saison des goyaves",
+   "article": "La Saison des goyaves",
+   "annee": 2000,
+   "realisateur": "Đặng Nhật Minh",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=43155.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Saison des goyaves",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3212687"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=43155.html"
+    }
+   ]
+  },
+  {
+   "titre": "L'Arbre aux papillons d'or",
+   "article": "L'Arbre aux papillons d'or",
+   "annee": 2023,
+   "realisateur": "Pham Thien An",
+   "pays": "Vietnam, Singapour, France, Espagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 433,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=315394.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "L'Arbre aux papillons d'or",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q118744849"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=315394.html"
+    }
+   ]
+  },
+  {
+   "titre": "Song Lang",
+   "article": "Song Lang",
+   "annee": 2018,
+   "realisateur": null,
+   "pays": "Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 2,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=275344.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Song Lang",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q61130938"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=275344.html"
+    }
+   ]
+  },
+  {
+   "titre": "Viêt and Nam",
+   "article": "Viêt and Nam",
+   "annee": 2024,
+   "realisateur": "Minh Quý Trương",
+   "pays": "Vietnam, Philippines",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": 2.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 2.7,
+    "votes": 219,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=328445.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Viêt and Nam",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q125830832"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=328445.html"
+    }
+   ]
+  },
+  {
+   "titre": "Mousson tropicale",
+   "article": "Mousson tropicale",
+   "annee": 2019,
+   "realisateur": "Hong Khaou",
+   "pays": "Royaume-Uni, Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 2.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.5,
+   "publicDetail": {
+    "note": 2.3,
+    "votes": 29,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=275387.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Mousson tropicale",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q64900128"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=275387.html"
+    }
+   ]
+  },
+  {
+   "titre": "Lost in Paradise (film)",
+   "article": "Lost in Paradise (film)",
+   "annee": 2011,
+   "realisateur": "Vũ Ngọc Đãng",
+   "pays": "Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.8,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Lost in Paradise (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2352960"
+    }
+   ]
+  },
+  {
+   "titre": "Mắt biếc",
+   "article": "Mắt biếc",
+   "annee": 2019,
+   "realisateur": "Victor Vu",
+   "pays": "Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Mắt biếc",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q86010138"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Ru",
+   "auteur": "Kim Thúy",
+   "annee": 2009,
+   "editions": 13,
+   "note": 3.7,
+   "votes": 10,
+   "url": "https://openlibrary.org/works/OL19958269W",
+   "demande": "Ru",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.7,
+    "note": 3.7
+   },
+   "score": 2.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL19958269W"
+    }
+   ]
+  },
+  {
+   "titre": "Terre des oublis",
+   "auteur": "Dương, Thu Hương.",
+   "annee": 2006,
+   "editions": 1,
+   "note": 3.5,
+   "votes": 2,
+   "url": "https://openlibrary.org/works/OL2448891W",
+   "demande": "Terre des oublis",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": 3.5
+   },
+   "score": 1.8,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2448891W"
+    }
+   ]
+  },
+  {
+   "titre": "Les paradis aveugles",
+   "auteur": "Thu Huong Duong",
+   "annee": 1991,
+   "editions": 1,
+   "note": 3,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL36526900W",
+   "demande": "Les paradis aveugles",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": 3
+   },
+   "score": 1.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL36526900W"
+    }
+   ]
+  },
+  {
+   "titre": "Đỏ̂i mới",
+   "auteur": "Per Ronnås",
+   "annee": 1990,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL18324102W",
+   "demande": "Đổi mới",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL18324102W"
+    }
+   ]
+  },
+  {
+   "titre": "Le sympathisant",
+   "auteur": "Viet Thanh Nguyen, Clément Baude",
+   "annee": 2017,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL25689832W",
+   "demande": "Le Sympathisant",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL25689832W"
+    }
+   ]
+  },
+  {
+   "titre": "Au-delà des illusions",
+   "auteur": "Thu Hương Dương, Huy Đường Phan",
+   "annee": 1996,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL45015359W",
+   "demande": "Au-delà des illusions",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL45015359W"
+    }
+   ]
+  },
+  {
+   "titre": "Roman sans titre",
+   "auteur": "Thu Huong Duong",
+   "annee": 1992,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7910374W",
+   "demande": "Roman sans titre",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7910374W"
+    }
+   ]
+  },
+  {
+   "titre": "L'Économie du Vietnam, 1986-1995",
+   "auteur": "Đức Đạm Đặng",
+   "annee": 1995,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL45507932W",
+   "demande": "L'Économie du Vietnam, 1986-1995",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL45507932W"
+    }
+   ]
+  },
+  {
+   "titre": "Le dernier boat-people",
+   "auteur": "Pierre-André Voltaire",
+   "annee": 1996,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1639407W",
+   "demande": "Le dernier boat-people",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1639407W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

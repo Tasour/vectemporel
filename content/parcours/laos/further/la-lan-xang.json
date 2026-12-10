@@ -1,0 +1,45 @@
+{
+  "films": [],
+  "livres": [
+    {
+      "titre": "The Lao Kingdom of Lan Xang",
+      "auteur": "Martin Stuart-Fox"
+    },
+    {
+      "titre": "Contribution à l'histoire du royaume de Luang Prabang",
+      "auteur": "Saveng Phinith"
+    },
+    {
+      "titre": "Documents sur l'histoire politique et religieuse du Laos occidental",
+      "auteur": "George Coedès"
+    },
+    {
+      "titre": "Histoire du Laos",
+      "auteur": "Paul Lévy"
+    },
+    {
+      "titre": "Histoire du Pays lao, de la préhistoire à la République",
+      "auteur": "Saveng Phinith"
+    },
+    {
+      "titre": "Luang Prabang",
+      "auteur": "Francis Engelmann"
+    },
+    {
+      "titre": "Luang Prabang et son art",
+      "auteur": "Bounthieng Siripaphanh"
+    },
+    {
+      "titre": "A short history of Laos",
+      "auteur": "Grant Evans"
+    },
+    {
+      "titre": "Recherches sur l'histoire du Cambodge, du Laos et du Siam",
+      "auteur": "Auguste Pavie"
+    },
+    {
+      "titre": "Ancient Luang Prabang",
+      "auteur": "Denise Heywood"
+    }
+  ]
+}

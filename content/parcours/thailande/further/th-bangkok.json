@@ -1,0 +1,33 @@
+{
+  "films": [],
+  "livres": [
+    {
+      "titre": "The Ramakien: the Thai epic",
+      "auteur": "J. M. Cadet"
+    },
+    {
+      "titre": "A History of Thailand",
+      "auteur": "Chris Baker"
+    },
+    {
+      "titre": "Thailand",
+      "auteur": "David K. Wyatt"
+    },
+    {
+      "titre": "Histoire de la Thaïlande",
+      "auteur": "Xavier Galland"
+    },
+    {
+      "titre": "La France et le Siam",
+      "auteur": "Ch. Lemire"
+    },
+    {
+      "titre": "L'Évolution de la Thaïlande contemporaine",
+      "auteur": "Pierre Fistié"
+    },
+    {
+      "titre": "Contes et légendes de Thaïlande",
+      "auteur": "Jit-Kasem Sibunruang"
+    }
+  ]
+}

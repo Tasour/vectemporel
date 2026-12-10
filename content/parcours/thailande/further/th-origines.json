@@ -1,0 +1,46 @@
+{
+  "films": [
+    {
+      "titre": "Pirates de Langkasuka"
+    },
+    {
+      "titre": "Legend of Sudsakorn"
+    },
+    {
+      "titre": "Sudsakorn"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Les peuples de la péninsule indochinoise",
+      "auteur": "Coedes"
+    },
+    {
+      "titre": "Les États hindouisés d Indochine et d Indonésie"
+    },
+    {
+      "titre": "Dvāravatī",
+      "auteur": "Pierre Baptiste"
+    },
+    {
+      "titre": "The art of Sukhothai",
+      "auteur": "Carol Stratton"
+    },
+    {
+      "titre": "A History of Thailand",
+      "auteur": "Chris Baker"
+    },
+    {
+      "titre": "Thailand",
+      "auteur": "David K. Wyatt"
+    },
+    {
+      "titre": "Histoire de l'Asie du Sud-Est",
+      "auteur": "Lê Thành Khôi"
+    },
+    {
+      "titre": "Contes et légendes de Thaïlande",
+      "auteur": "Jit-Kasem Sibunruang"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "films": [
+    {
+      "titre": "Site 2"
+    },
+    {
+      "titre": "Que la barque se brise, que la jonque s'entrouvre"
+    },
+    {
+      "titre": "Un soir après la guerre"
+    },
+    {
+      "titre": "La Terre des âmes errantes"
+    },
+    {
+      "titre": "Les Gens de la rizière"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Cambodge, laboratoire d'une crise",
+      "auteur": "Jacques Népote"
+    },
+    {
+      "titre": "Cambodge, 1991-1993",
+      "auteur": "Sandrine Barbier"
+    },
+    {
+      "titre": "Cambodge, drames et reconstruction",
+      "auteur": "Christophe Réveillard"
+    },
+    {
+      "titre": "Une brève histoire du Cambodge",
+      "auteur": "François Ponchaud"
+    },
+    {
+      "titre": "La cathédrale de la rizière",
+      "auteur": "François Ponchaud"
+    },
+    {
+      "titre": "Le Cambodge de 1945 à nos jours",
+      "auteur": "Philippe Richer"
+    },
+    {
+      "titre": "Une histoire du Cambodge",
+      "auteur": "David Chandler"
+    },
+    {
+      "titre": "Cambodge, soigner dans les fracas de l'histoire",
+      "auteur": "Anne Yvonne Guillou"
+    },
+    {
+      "titre": "L'Élimination",
+      "auteur": "Rithy Panh"
+    },
+    {
+      "titre": "Dictionnaire des Khmers rouges",
+      "auteur": "Solomon Kane"
+    }
+  ]
+}

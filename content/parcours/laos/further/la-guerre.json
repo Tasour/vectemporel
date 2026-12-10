@@ -1,0 +1,23 @@
+{
+  "films": [
+    { "titre": "La 317e Section (film)" },
+    { "titre": "Le Peuple et ses fusils" },
+    { "titre": "Air America (film)" },
+    { "titre": "Petit Dieter doit voler" },
+    { "titre": "Rescue Dawn" },
+    { "titre": "Les Yeux brûlés" },
+    { "titre": "Diên Biên Phu (film)" }
+  ],
+  "livres": [
+    { "titre": "Histoire du Laos moderne, 1930-2000", "auteur": "Phou Ngeuan Souk Aloun" },
+    { "titre": "Royaume du Laos, 1949-1965", "auteur": "Jean Deuve" },
+    { "titre": "Le service Action au Laos, 1945", "auteur": "Philippe Millour" },
+    { "titre": "The Pathet Lao", "auteur": "Joseph Jermiah Zasloff" },
+    { "titre": "North Vietnam and the Pathet Lao", "auteur": "Paul F. Langer" },
+    { "titre": "La jeune captive du Pathet Lao", "auteur": "V. Souvannavong" },
+    { "titre": "Histoire du Laos", "auteur": "Paul Lévy" },
+    { "titre": "A short history of Laos", "auteur": "Grant Evans" },
+    { "titre": "Laos", "auteur": "École française d'Extrême-Orient" },
+    { "titre": "Histoire du Laos français", "auteur": "Paul Le Boulanger" }
+  ]
+}

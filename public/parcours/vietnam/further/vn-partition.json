@@ -1,0 +1,248 @@
+{
+ "moduleId": "vn-partition",
+ "module": "La partition",
+ "periode": [
+  1954,
+  1963
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Mort en fraude (film)",
+   "article": "Mort en fraude (film)",
+   "annee": 1957,
+   "realisateur": "Marcel Camus",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 7,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=47834.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Mort en fraude (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3324490"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=47834.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Rivière des trois jonques",
+   "article": "La Rivière des trois jonques",
+   "annee": 1957,
+   "realisateur": "André Pergament",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 2.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.5,
+   "publicDetail": {
+    "note": 2.8,
+    "votes": 5,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=214536.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Rivière des trois jonques",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q18633951"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=214536.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Aventuriers du Mékong",
+   "article": "Les Aventuriers du Mékong",
+   "annee": 1958,
+   "realisateur": "Jean Bastia",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 2.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.4,
+   "publicDetail": {
+    "note": 2.5,
+    "votes": 7,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=214037.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Aventuriers du Mékong",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q18642449"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=214037.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Mort en fraude",
+   "auteur": "Jean Hougron",
+   "annee": 1953,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1290975W",
+   "demande": "Mort en fraude",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1290975W"
+    }
+   ]
+  },
+  {
+   "titre": "Introduction à l'histoire contemporaine du Viêt Nam",
+   "auteur": "Philippe Langlet",
+   "annee": 2001,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL10001049W",
+   "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL10001049W"
+    }
+   ]
+  },
+  {
+   "titre": "Ngo Dinh Diem",
+   "auteur": "Paul Rignac",
+   "annee": 2018,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL42967645W",
+   "demande": "Ngô Đình Diệm",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL42967645W"
+    }
+   ]
+  },
+  {
+   "titre": "Un américain bien tranquille",
+   "auteur": "Graham Greene, Marcelle Sibon",
+   "annee": 1956,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL46578644W",
+   "demande": "Un Américain bien tranquille",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL46578644W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Viêt-Nam au XXe siècle",
+   "auteur": "Pierre Richard Féray",
+   "annee": 1979,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL6651379W",
+   "demande": "Le Viêt Nam au XXe siècle",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL6651379W"
+    }
+   ]
+  },
+  {
+   "titre": "Indochine, la colonisation ambiguë, 1858-1954",
+   "auteur": "Pierre Brocheux",
+   "annee": 1995,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3083530W",
+   "demande": "Indochine, la colonisation ambiguë",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3083530W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

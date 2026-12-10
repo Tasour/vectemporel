@@ -1,0 +1,59 @@
+{
+  "films": [
+    {
+      "titre": "Suriyothai"
+    },
+    {
+      "titre": "Bang Rajan"
+    },
+    {
+      "titre": "King Naresuan, le souverain du Siam"
+    },
+    {
+      "titre": "The King Maker"
+    },
+    {
+      "titre": "Khan Kluay"
+    },
+    {
+      "titre": "Kunpan: Legend of the Warlord"
+    },
+    {
+      "titre": "The King of the White Elephant"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Du royaume de Siam",
+      "auteur": "Simon de La Loubère"
+    },
+    {
+      "titre": "Histoire naturelle et politique du royaume de Siam",
+      "auteur": "Nicolas Gervaise"
+    },
+    {
+      "titre": "L'Europe et le Siam du XVIe au XVIIe siècle",
+      "auteur": "Michel Jacq-Hergoualc'h"
+    },
+    {
+      "titre": "Ayutthaya",
+      "auteur": "Victor Kennedy"
+    },
+    {
+      "titre": "La France et le Siam",
+      "auteur": "Ch. Lemire"
+    },
+    {
+      "titre": "A History of Thailand",
+      "auteur": "Chris Baker"
+    },
+    {
+      "titre": "Histoire de la Thaïlande",
+      "auteur": "Xavier Galland"
+    },
+    {
+      "titre": "Les peuples de la péninsule indochinoise",
+      "auteur": "Coedes"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "films": [
+    { "titre": "Le Dernier Duel" },
+    { "titre": "La Passion de Jeanne d'Arc" },
+    { "titre": "Procès de Jeanne d'Arc (film)" },
+    { "titre": "Henry V (film, 1989)" },
+    { "titre": "Henry V (film, 1944)" },
+    { "titre": "Le Miracle des loups (film, 1961)" },
+    { "titre": "La Reine Margot (film, 1994)" },
+    { "titre": "Le Retour de Martin Guerre" },
+    { "titre": "Michael Kohlhaas (film, 2013)" },
+    { "titre": "Le Métier des armes (film, 2001)" }
+  ],
+  "livres": [
+    { "titre": "Les Rois maudits", "auteur": "Maurice Druon" },
+    { "titre": "Jeanne d'Arc", "auteur": "Régine Pernoud" },
+    { "titre": "La Guerre de Cent Ans", "auteur": "Philippe Contamine" },
+    { "titre": "Chroniques", "auteur": "Jean Froissart" },
+    { "titre": "La Reine Margot", "auteur": "Alexandre Dumas" },
+    { "titre": "Gargantua", "auteur": "François Rabelais" },
+    { "titre": "Les Essais", "auteur": "Michel de Montaigne" },
+    { "titre": "La Cité des dames", "auteur": "Christine de Pizan" },
+    { "titre": "Le Testament", "auteur": "François Villon" },
+    { "titre": "L'Heptaméron", "auteur": "Marguerite de Navarre" }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "films": [
+    {
+      "titre": "Le Pont de la rivière Kwaï (film)"
+    },
+    {
+      "titre": "Chungkai, le camp des survivants"
+    },
+    {
+      "titre": "Retour de la rivière Kwaï"
+    },
+    {
+      "titre": "Jan Dara"
+    },
+    {
+      "titre": "The Unseeable"
+    },
+    {
+      "titre": "Les Larmes du tigre noir"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Le Pont de la rivière Kwaï",
+      "auteur": "Pierre Boulle"
+    },
+    {
+      "titre": "L'Évolution de la Thaïlande contemporaine",
+      "auteur": "Pierre Fistié"
+    },
+    {
+      "titre": "Siam Mapped",
+      "auteur": "Thongchai Winichakul"
+    },
+    {
+      "titre": "A History of Thailand",
+      "auteur": "Chris Baker"
+    },
+    {
+      "titre": "Thailand",
+      "auteur": "David K. Wyatt"
+    },
+    {
+      "titre": "Les peuples de la péninsule indochinoise",
+      "auteur": "Coedes"
+    }
+  ]
+}

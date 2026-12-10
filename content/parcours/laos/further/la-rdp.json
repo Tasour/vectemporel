@@ -1,0 +1,25 @@
+{
+  "films": [
+    { "titre": "Sabaidee Luang Prabang" },
+    { "titre": "Chanthaly" },
+    { "titre": "Nong Hak" },
+    { "titre": "The Rocket (film)" },
+    { "titre": "Rider (film, 2015)" },
+    { "titre": "La Longue Marche (film, 2019)" },
+    { "titre": "Banana Pancakes and the Children of Sticky Rice" },
+    { "titre": "Phipop" },
+    { "titre": "Pluie du diable" }
+  ],
+  "livres": [
+    { "titre": "Histoire du Laos moderne, 1930-2000", "auteur": "Phou Ngeuan Souk Aloun" },
+    { "titre": "Lao peasants under socialism and post-socialism", "auteur": "Grant Evans" },
+    { "titre": "Histoire du Pays lao, de la préhistoire à la République", "auteur": "Saveng Phinith" },
+    { "titre": "A short history of Laos", "auteur": "Grant Evans" },
+    { "titre": "Histoire du Laos", "auteur": "Paul Lévy" },
+    { "titre": "Laos", "auteur": "École française d'Extrême-Orient" },
+    { "titre": "The Pathet Lao", "auteur": "Joseph Jermiah Zasloff" },
+    { "titre": "Vientiane, architectures d'une capitale", "auteur": "Sophie Clément" },
+    { "titre": "Luang Prabang", "auteur": "Francis Engelmann" },
+    { "titre": "Laos: buffer state or battleground", "auteur": "Hugh Toye" }
+  ]
+}

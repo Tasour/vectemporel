@@ -1,0 +1,470 @@
+{
+ "moduleId": "la-guerre",
+ "module": "L'indépendance et la guerre secrète",
+ "periode": [
+  1945,
+  1975
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Air America",
+   "article": "Air America (film)",
+   "annee": 1990,
+   "realisateur": "Roger Spottiswoode",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.6,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.6,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 522,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30685.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Air America (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q406785"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30685.html"
+    }
+   ]
+  },
+  {
+   "titre": "La 317e Section",
+   "article": "La 317e Section (film)",
+   "annee": 1964,
+   "realisateur": "Pierre Schœndœrffer",
+   "pays": "France, Espagne",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.3,
+    "public": 4.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.5,
+   "publicDetail": {
+    "note": 4.2,
+    "votes": 657,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5354.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La 317e Section (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1984591"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5354.html"
+    }
+   ]
+  },
+  {
+   "titre": "Diên Biên Phu",
+   "article": "Diên Biên Phu (film)",
+   "annee": 1992,
+   "realisateur": "Pierre Schœndœrffer",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.3,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 348,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39448.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "Tourné au Viêt Nam avec la participation de l'armée vietnamienne, qui a fourni de nombreux figurants, le film ne comporte pas d'anachronismes sérieux comme on peut souvent en voir dans certains films de guerre.",
+    "url": "https://fr.wikipedia.org/wiki/Di%C3%AAn%20Bi%C3%AAn%20Phu%20(film)"
+   },
+   "provenance": "Diên Biên Phu (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q711928"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39448.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Di%C3%AAn%20Bi%C3%AAn%20Phu%20(film)"
+    }
+   ]
+  },
+  {
+   "titre": "Rescue Dawn",
+   "article": "Rescue Dawn",
+   "annee": 2006,
+   "realisateur": "Werner Herzog",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.3,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.9,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 1615,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=61747.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Rescue Dawn",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q180706"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=61747.html"
+    }
+   ]
+  },
+  {
+   "titre": "Petit Dieter doit voler",
+   "article": "Petit Dieter doit voler",
+   "annee": 1997,
+   "realisateur": "Werner Herzog",
+   "pays": "Royaume-Uni, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.7,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 22,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=64737.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Petit Dieter doit voler",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q983854"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=64737.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Yeux brûlés",
+   "article": "Les Yeux brûlés",
+   "annee": 2015,
+   "realisateur": "Laurent Roth",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 21,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=237401.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Yeux brûlés",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q48752554"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=237401.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Peuple et ses fusils",
+   "article": "Le Peuple et ses fusils",
+   "annee": 1970,
+   "realisateur": "Joris Ivens, Jean-Pierre Sergent",
+   "pays": "France, Laos",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.1,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.1,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Le Peuple et ses fusils",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q59692842"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "A short history of Laos",
+   "auteur": "Grant Evans",
+   "annee": 2002,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1662187W",
+   "demande": "A short history of Laos",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1662187W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Laos francais",
+   "auteur": "Paul Le Boulanger, Paul Boulanger",
+   "annee": 1955,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7319260W",
+   "demande": "Histoire du Laos français",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7319260W"
+    }
+   ]
+  },
+  {
+   "titre": "North Vietnam and the Pathet Lao",
+   "auteur": "Paul F. Langer, Joseph J. Zasloff",
+   "annee": 1970,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL21611431W",
+   "demande": "North Vietnam and the Pathet Lao",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL21611431W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Laos moderne, 1930-2000",
+   "auteur": "Phou Ngeuan Souk Aloun.",
+   "annee": 2002,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL6063834W",
+   "demande": "Histoire du Laos moderne, 1930-2000",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL6063834W"
+    }
+   ]
+  },
+  {
+   "titre": "ROYAUME DU LAOS - 1949-1965 - Histoire événementielle de l'indépendance à la guerre américaine",
+   "auteur": "Jean Deuve",
+   "annee": 2003,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL31729098W",
+   "demande": "Royaume du Laos, 1949-1965",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL31729098W"
+    }
+   ]
+  },
+  {
+   "titre": "Le service Action au Laos, 1945",
+   "auteur": "Philippe Millour",
+   "annee": 2020,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL44952421W",
+   "demande": "Le service Action au Laos, 1945",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL44952421W"
+    }
+   ]
+  },
+  {
+   "titre": "The Pathet Lao",
+   "auteur": "Joseph Jermiah Zasloff",
+   "annee": 1973,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5485761W",
+   "demande": "The Pathet Lao",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5485761W"
+    }
+   ]
+  },
+  {
+   "titre": "La jeune captive du Pathet Lao",
+   "auteur": "V. Souvannavong",
+   "annee": 1993,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3113854W",
+   "demande": "La jeune captive du Pathet Lao",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3113854W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Laos",
+   "auteur": "Levy, Paul.",
+   "annee": 1974,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3001785W",
+   "demande": "Histoire du Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3001785W"
+    }
+   ]
+  },
+  {
+   "titre": "Laos",
+   "auteur": "École française d'Extrême-Orient, Laos. Kasūang Thalǣng Khāo læ Vatthanatham",
+   "annee": 1999,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL45507968W",
+   "demande": "Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL45507968W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

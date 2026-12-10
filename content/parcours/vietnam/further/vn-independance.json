@@ -1,0 +1,72 @@
+{
+  "films": [
+    {
+      "titre": "La 317e Section (film)"
+    },
+    {
+      "titre": "Diên Biên Phu (film)"
+    },
+    {
+      "titre": "L'Enfer de Diên Biên Phu"
+    },
+    {
+      "titre": "Porte de Chine (film)"
+    },
+    {
+      "titre": "Un Américain bien tranquille (film, 1958)"
+    },
+    {
+      "titre": "Le Bataillon noir"
+    },
+    {
+      "titre": "La Robe de soie blanche"
+    },
+    {
+      "titre": "Đào, phở và piano"
+    },
+    {
+      "titre": "Ciel rouge (film, 2017)"
+    },
+    {
+      "titre": "Les Confins du monde"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "La bataille de Dien Bien Phu",
+      "auteur": "Jules Roy"
+    },
+    {
+      "titre": "Street without joy",
+      "auteur": "Bernard B. Fall"
+    },
+    {
+      "titre": "La guerre d'Indochine",
+      "auteur": "Jacques Dalloz"
+    },
+    {
+      "titre": "Indochine, la colonisation ambiguë",
+      "auteur": "Pierre Brocheux"
+    },
+    {
+      "titre": "Un Américain bien tranquille",
+      "auteur": "Graham Greene"
+    },
+    {
+      "titre": "La nuit indochinoise",
+      "auteur": "Jean Hougron"
+    },
+    {
+      "titre": "Journal de prison",
+      "auteur": "Hô Chi Minh"
+    },
+    {
+      "titre": "Le Viêt Nam au XXe siècle",
+      "auteur": "Pierre-Richard Féray"
+    },
+    {
+      "titre": "Introduction à l'histoire contemporaine du Viêt Nam",
+      "auteur": "Philippe Langlet"
+    }
+  ]
+}

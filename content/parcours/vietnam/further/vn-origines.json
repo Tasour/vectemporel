@@ -1,0 +1,24 @@
+{
+  "films": [],
+  "livres": [
+    {
+      "titre": "The Birth of Vietnam",
+      "auteur": "Keith Weller Taylor"
+    },
+    {
+      "titre": "Les peuples de la péninsule indochinoise",
+      "auteur": "Coedes"
+    },
+    {
+      "titre": "Les États hindouisés d Indochine et d Indonésie"
+    },
+    {
+      "titre": "Histoire de l'Asie du Sud-Est",
+      "auteur": "Lê Thành Khôi"
+    },
+    {
+      "titre": "Contes et légendes du Vietnam",
+      "auteur": "Maurice Coyaud"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "films": [],
+  "livres": [
+    {
+      "titre": "Les États hindouisés d'Indochine et d'Indonésie",
+      "auteur": "George Coedès"
+    },
+    {
+      "titre": "Un aperçu de l'histoire du Cambodge",
+      "auteur": "E. Aymonier"
+    },
+    {
+      "titre": "Le Cambodge",
+      "auteur": "Étienne Aymonier"
+    },
+    {
+      "titre": "Histoire du Cambodge depuis le 1er siècle de notre ère",
+      "auteur": "Adhémard Leclère"
+    },
+    {
+      "titre": "Histoire du Cambodge",
+      "auteur": "Achille Dauphin-Meunier"
+    },
+    {
+      "titre": "Histoire du Cambodge",
+      "auteur": "Madeleine Giteau"
+    },
+    {
+      "titre": "Histoire sommaire du royaume de Cambodge",
+      "auteur": "Henri Russier"
+    },
+    {
+      "titre": "L'art khmer",
+      "auteur": "Jeannine Auboyer"
+    },
+    {
+      "titre": "Une brève histoire du Cambodge",
+      "auteur": "François Ponchaud"
+    },
+    {
+      "titre": "Hommes et histoire du Cambodge",
+      "auteur": "Samoth Sakou"
+    }
+  ]
+}

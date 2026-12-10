@@ -1,0 +1,15 @@
+{
+  "films": [],
+  "livres": [
+    { "titre": "Mégalithes du Haut-Laos", "auteur": "Madeleine Colani" },
+    { "titre": "Histoire du Pays lao, de la préhistoire à la République", "auteur": "Saveng Phinith" },
+    { "titre": "Histoire du Laos", "auteur": "Paul Lévy" },
+    { "titre": "Documents sur l'histoire politique et religieuse du Laos occidental", "auteur": "George Coedès" },
+    { "titre": "Contribution à l'histoire du royaume de Luang Prabang", "auteur": "Saveng Phinith" },
+    { "titre": "Recherches sur l'histoire du Cambodge, du Laos et du Siam", "auteur": "Auguste Pavie" },
+    { "titre": "Les jungles moï", "auteur": "Henri Maître" },
+    { "titre": "Les recherches en sciences humaines sur le Laos", "auteur": "Pierre-Bernard Lafont" },
+    { "titre": "Le Laos et le protectorat français", "auteur": "Charles Gosselin" },
+    { "titre": "Voyages dans les royaumes de Siam, de Cambodge, de Laos", "auteur": "Henri Mouhot" }
+  ]
+}

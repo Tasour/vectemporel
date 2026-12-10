@@ -1,0 +1,26 @@
+{
+  "films": [
+    { "titre": "Les Sentiers de la gloire" },
+    { "titre": "La Grande Illusion" },
+    { "titre": "Au revoir là-haut (film)" },
+    { "titre": "Un village français" },
+    { "titre": "L'Armée des ombres" },
+    { "titre": "Le Chagrin et la Pitié" },
+    { "titre": "Shoah (film)" },
+    { "titre": "Hiroshima, mon amour" },
+    { "titre": "L'Ennemi intime (film)" },
+    { "titre": "Les Misérables (film, 2019)" }
+  ],
+  "livres": [
+    { "titre": "À la recherche du temps perdu", "auteur": "Marcel Proust" },
+    { "titre": "Le Feu", "auteur": "Henri Barbusse" },
+    { "titre": "Les Croix de bois", "auteur": "Roland Dorgelès" },
+    { "titre": "Voyage au bout de la nuit", "auteur": "Louis-Ferdinand Céline" },
+    { "titre": "La Condition humaine", "auteur": "André Malraux" },
+    { "titre": "L'Étrange Défaite", "auteur": "Marc Bloch" },
+    { "titre": "Suite française", "auteur": "Irène Némirovsky" },
+    { "titre": "Le Silence de la mer", "auteur": "Vercors" },
+    { "titre": "Les Bienveillantes", "auteur": "Jonathan Littell" },
+    { "titre": "Les Années", "auteur": "Annie Ernaux" }
+  ]
+}

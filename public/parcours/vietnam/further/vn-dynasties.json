@@ -1,0 +1,252 @@
+{
+ "moduleId": "vn-dynasties",
+ "module": "Les dynasties nationales",
+ "periode": [
+  939,
+  1789
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Thiên mệnh anh hùng",
+   "article": "Thiên mệnh anh hùng",
+   "annee": 2012,
+   "realisateur": "Victor Vu",
+   "pays": "Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 3,
+    "votes": 4,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=210021.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Thiên mệnh anh hùng",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q4845637"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=210021.html"
+    }
+   ]
+  },
+  {
+   "titre": "Khát vọng Thăng Long",
+   "article": "Khát vọng Thăng Long",
+   "annee": 2010,
+   "realisateur": "Trong Ninh Luu",
+   "pays": "Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.3,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Khát vọng Thăng Long",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q7758259"
+    }
+   ]
+  },
+  {
+   "titre": "Hộ linh tráng sĩ: Bí ẩn mộ vua Đinh",
+   "article": "Hộ linh tráng sĩ: Bí ẩn mộ vua Đinh",
+   "annee": 2026,
+   "realisateur": null,
+   "pays": "Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.3,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Hộ linh tráng sĩ: Bí ẩn mộ vua Đinh",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q141383399"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Kim Vân Kiè̂u",
+   "auteur": "Nguyẽ̂n Du",
+   "annee": 1943,
+   "editions": 23,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2329640W",
+   "demande": "Kim Vân Kiều",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.2,
+    "note": null
+   },
+   "score": 1.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2329640W"
+    }
+   ]
+  },
+  {
+   "titre": "Nguyẽ̂n Trãi",
+   "auteur": "Hoài Việt",
+   "annee": 1993,
+   "editions": 3,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL1026453W",
+   "demande": "Nguyễn Trãi",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1026453W"
+    }
+   ]
+  },
+  {
+   "titre": "Les états hindouisés d'Indochine et d'Indonésie",
+   "auteur": "George Cœdès",
+   "annee": 1948,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL4428623W",
+   "demande": "Les États hindouisés d Indochine et d Indonésie",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428623W"
+    }
+   ]
+  },
+  {
+   "titre": "Truyện Kiều",
+   "auteur": "Nguyẽ̂n Du",
+   "annee": 1989,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL16159408W",
+   "demande": "Truyện Kiều",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL16159408W"
+    }
+   ]
+  },
+  {
+   "titre": "Les peuples de la péninsule indochinoise",
+   "auteur": "George Cœdès",
+   "annee": 1962,
+   "editions": 1,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL4428620W",
+   "demande": "Les peuples de la péninsule indochinoise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428620W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire de l'Asie du sud-est",
+   "auteur": "Le Thanh Khoi",
+   "annee": 1967,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL13083870W",
+   "demande": "Histoire de l'Asie du Sud-Est",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL13083870W"
+    }
+   ]
+  },
+  {
+   "titre": "Contes et légendes du Vietnam",
+   "auteur": "Maurice Coyaud",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL15959439W",
+   "demande": "Contes et légendes du Vietnam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15959439W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

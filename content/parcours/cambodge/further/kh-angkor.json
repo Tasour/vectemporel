@@ -1,0 +1,21 @@
+{
+  "films": [
+    { "titre": "Les Gens d'Angkor" },
+    { "titre": "Dogora : Ouvrons les yeux" },
+    { "titre": "Baraka (film)" },
+    { "titre": "Lara Croft: Tomb Raider" },
+    { "titre": "Lord Jim (film, 1965)" }
+  ],
+  "livres": [
+    { "titre": "Angkor", "auteur": "George Coedès" },
+    { "titre": "Angkor", "auteur": "Claude Jacques" },
+    { "titre": "Angkor", "auteur": "Bernard Philippe Groslier" },
+    { "titre": "Histoire d'Angkor", "auteur": "Madeleine Giteau" },
+    { "titre": "Les monuments du groupe d'Angkor", "auteur": "Maurice Glaize" },
+    { "titre": "Angkor et le Cambodge au XVIe siècle", "auteur": "Bernard Philippe Groslier" },
+    { "titre": "L'art khmer", "auteur": "Jeannine Auboyer" },
+    { "titre": "Pèlerin d'Angkor", "auteur": "Pierre Loti" },
+    { "titre": "Angkor", "auteur": "Bruno Dagens" },
+    { "titre": "Les États hindouisés d'Indochine et d'Indonésie", "auteur": "George Coedès" }
+  ]
+}

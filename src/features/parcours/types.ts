@@ -262,3 +262,30 @@ export interface ParcoursFigure {
   moduleId: string;
   moduleTitle: string;
 }
+
+/** Une œuvre recommandée (film, série ou livre) pour une période. */
+export interface FurtherWork {
+  titre: string;
+  annee: number | null;
+  realisateur?: string | null;
+  auteur?: string | null;
+  pays?: string | null;
+  type?: string;
+  score: number | null;
+  scores?: Record<string, number | null>;
+  publicDetail?: { note: number; votes: number | null; url: string; source: string } | null;
+  exactitude?: { citation: string; url: string } | null;
+  traductionFr?: string | null;
+  editions?: number | null;
+  sources?: { champ: string; url: string }[];
+}
+
+export interface FurtherModule {
+  moduleId: string;
+  module: string;
+  periode: [number, number];
+  releve: string;
+  films: FurtherWork[];
+  livres: FurtherWork[];
+  methode: string;
+}

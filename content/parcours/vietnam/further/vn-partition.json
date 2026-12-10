@@ -1,0 +1,42 @@
+{
+  "films": [
+    {
+      "titre": "Mort en fraude (film)"
+    },
+    {
+      "titre": "La Rivière des trois jonques"
+    },
+    {
+      "titre": "Les Aventuriers du Mékong"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Ngô Đình Diệm",
+      "auteur": "Paul Rignac"
+    },
+    {
+      "titre": "Un Américain bien tranquille",
+      "auteur": "Graham Greene"
+    },
+    {
+      "titre": "Mort en fraude",
+      "auteur": "Jean Hougron"
+    },
+    {
+      "titre": "Le Viêt Nam au XXe siècle",
+      "auteur": "Pierre-Richard Féray"
+    },
+    {
+      "titre": "Introduction à l'histoire contemporaine du Viêt Nam",
+      "auteur": "Philippe Langlet"
+    },
+    {
+      "titre": "La guerre du Vietnam 1945-1975"
+    },
+    {
+      "titre": "Indochine, la colonisation ambiguë",
+      "auteur": "Pierre Brocheux"
+    }
+  ]
+}

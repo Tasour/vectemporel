@@ -779,8 +779,8 @@
   text-align: left;
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  padding: 10px 12px;
+  gap: 3px;
+  padding: 12px 14px 14px;
   border-radius: 12px;
   border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
   background: color-mix(in srgb, currentColor 4%, transparent);
@@ -802,12 +802,12 @@
 }
 
 .figureModule {
-  margin-top: 6px;
-  padding-bottom: 2px;
+  margin-top: 8px;
   font-size: 11px;
+  line-height: 1.4;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  opacity: 0.7;
+  opacity: 0.85;
 }
 
 .figuresMore {
@@ -818,4 +818,80 @@
   background: transparent;
   cursor: pointer;
   font-size: 13px;
+}
+
+/* Pour aller plus loin : recommandations sourcées par période. */
+.furtherList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.furtherModule {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.furtherPanel {
+  padding: 10px 12px 14px;
+}
+
+.furtherCols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.furtherHead {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-secondary, #a6adb8);
+  margin: 0 0 8px;
+}
+
+.furtherWorks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.furtherWork {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+
+.furtherTitle {
+  font-weight: 600;
+}
+
+.furtherMeta {
+  font-size: 12px;
+  color: var(--text-secondary, #a6adb8);
+}
+
+.furtherQuote {
+  font-size: 12px;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+.furtherMethode {
+  margin: 12px 0 0;
+  font-size: 11px;
+  opacity: 0.65;
 }

@@ -1,0 +1,502 @@
+{
+ "moduleId": "merovingiens",
+ "module": "Les Francs mérovingiens",
+ "periode": [
+  481,
+  751
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Excalibur",
+   "article": "Excalibur (film)",
+   "annee": 1981,
+   "realisateur": "John Boorman",
+   "pays": "Royaume-Uni, États-Unis, Irlande",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.3,
+    "public": 3.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4,
+   "publicDetail": {
+    "note": 3.8,
+    "votes": 7990,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39179.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "Boorman ne déroge donc pas à la règle, et les anachronismes, notamment au niveau des armures, qu'on peut noter dans le film sont présents dans le reste de la légende arthurienne<ref name=\"Glot\"/><ref name=\"ACP\"/>.",
+    "url": "https://fr.wikipedia.org/wiki/Excalibur%20(film)"
+   },
+   "provenance": "Excalibur (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q206461"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39179.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Excalibur%20(film)"
+    }
+   ]
+  },
+  {
+   "titre": "Le Roi Arthur",
+   "article": "Le Roi Arthur",
+   "annee": 2004,
+   "realisateur": "Antoine Fuqua",
+   "pays": "États-Unis, Royaume-Uni, Irlande",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 4.2,
+    "public": 2.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4,
+   "publicDetail": {
+    "note": 2.7,
+    "votes": 8472,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=50356.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Roi Arthur (film, 2004)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q337090"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=50356.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Légende de Beowulf",
+   "article": "La Légende de Beowulf",
+   "annee": 2007,
+   "realisateur": "Robert Zemeckis",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 4.2,
+    "public": 2.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.9,
+   "publicDetail": {
+    "note": 2.5,
+    "votes": 4886,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=59408.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Légende de Beowulf",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q644933"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=59408.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Nibelungen",
+   "article": "Les Nibelungen (film, 1924)",
+   "annee": 1924,
+   "realisateur": "Fritz Lang",
+   "pays": "Allemagne",
+   "type": "série",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.3,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.3,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Les Nibelungen (film, 1924)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q460163"
+    }
+   ]
+  },
+  {
+   "titre": "Le Glaive du conquérant",
+   "article": "Le Glaive du conquérant",
+   "annee": 1961,
+   "realisateur": "Carlo Campogalliani",
+   "pays": "Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 2,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=45910.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Glaive du conquérant",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q15845551"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=45910.html"
+    }
+   ]
+  },
+  {
+   "titre": "Pour la conquête de Rome I",
+   "article": "Pour la conquête de Rome I",
+   "annee": 1968,
+   "realisateur": "Robert Siodmak, Sergiu Nicolaescu, Andrew Marton",
+   "pays": "Allemagne, Italie, Roumanie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.6,
+   "publicDetail": {
+    "note": 3,
+    "votes": 1,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=182003.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Pour la conquête de Rome I",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q442459"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=182003.html"
+    }
+   ]
+  },
+  {
+   "titre": "Pour la conquête de Rome II",
+   "article": "Pour la conquête de Rome II",
+   "annee": 1969,
+   "realisateur": "Robert Siodmak, Sergiu Nicolaescu, Andrew Marton",
+   "pays": "Italie, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.6,
+   "publicDetail": {
+    "note": 3,
+    "votes": 1,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=182001.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Pour la conquête de Rome II",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q16467315"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=182001.html"
+    }
+   ]
+  },
+  {
+   "titre": "L'Enfant des loups",
+   "article": "L'Enfant des loups",
+   "annee": 1991,
+   "realisateur": "Philippe Monnier",
+   "pays": "Espagne, France",
+   "type": "série",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.2,
+   "publicDetail": null,
+   "exactitude": {
+    "citation": "== Anachronismes ==\n\nDans le premier épisode, Fortunat révèle à Vanda qu'elle est probablement la fille d'Attila le Hun, qui vécut de 395 à 453.",
+    "url": "https://fr.wikipedia.org/wiki/L'Enfant%20des%20loups"
+   },
+   "provenance": "L'Enfant des loups",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3203013"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/L'Enfant%20des%20loups"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Histoire des Francs",
+   "auteur": "Gregoire De Tours",
+   "annee": 2015,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL36709552W",
+   "demande": "Histoire des Francs",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL36709552W"
+    }
+   ]
+  },
+  {
+   "titre": "La France avant la France",
+   "auteur": "Geneviève Bührer-Thierry",
+   "annee": 2010,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL15930670W",
+   "demande": "La France avant la France",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15930670W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Royaumes barbares en Occident",
+   "auteur": "Bruno Dumézil, Magali Coumert",
+   "annee": 2010,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL24212696W",
+   "demande": "Les Royaumes barbares en Occident",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL24212696W"
+    }
+   ]
+  },
+  {
+   "titre": "Les origines franques",
+   "auteur": "Stéphane Lebecq",
+   "annee": 1990,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3048349W",
+   "demande": "Les Origines franques",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3048349W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Francs",
+   "auteur": "Patrick Périn",
+   "annee": 1987,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL983443W",
+   "demande": "Les Francs",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL983443W"
+    }
+   ]
+  },
+  {
+   "titre": "Dagobert",
+   "auteur": "Laurent Theis",
+   "annee": 1982,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2525960W",
+   "demande": "Dagobert",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2525960W"
+    }
+   ]
+  },
+  {
+   "titre": "Les mérovingiens",
+   "auteur": "Régine Le Jan",
+   "annee": 2006,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL33257795W",
+   "demande": "Les Mérovingiens",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL33257795W"
+    }
+   ]
+  },
+  {
+   "titre": "Clovis",
+   "auteur": "Michel Rouche",
+   "annee": 1996,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2497894W",
+   "demande": "Clovis",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2497894W"
+    }
+   ]
+  },
+  {
+   "titre": "La Civilisation Merovingienne",
+   "auteur": "Edouard Salin",
+   "annee": 1959,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL46745363W",
+   "demande": "La Civilisation mérovingienne",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL46745363W"
+    }
+   ]
+  },
+  {
+   "titre": "Brunehaut",
+   "auteur": "Bruno Dumézil",
+   "annee": 2008,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL12002188W",
+   "demande": "Brunehaut",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL12002188W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

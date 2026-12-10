@@ -1,0 +1,58 @@
+{
+  "films": [
+    {
+      "titre": "Apocalypse Now"
+    },
+    {
+      "titre": "Le Temps des aveux"
+    },
+    {
+      "titre": "La Déchirure (film)"
+    },
+    {
+      "titre": "Le Sommeil d'or"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Cambodge année zéro",
+      "auteur": "François Ponchaud"
+    },
+    {
+      "titre": "L'Indochine vue de Pékin",
+      "auteur": "Norodom Sihanouk"
+    },
+    {
+      "titre": "Sihanouk, la fin des illusions",
+      "auteur": "André Tong"
+    },
+    {
+      "titre": "Prisonnier des Khmers rouges",
+      "auteur": "Norodom Sihanouk"
+    },
+    {
+      "titre": "Pourquoi les Khmers rouges",
+      "auteur": "Henri Locard"
+    },
+    {
+      "titre": "Cambodge, an I",
+      "auteur": "Alain Ruscio"
+    },
+    {
+      "titre": "Une histoire du Cambodge",
+      "auteur": "David Chandler"
+    },
+    {
+      "titre": "Le Cambodge de 1945 à nos jours",
+      "auteur": "Philippe Richer"
+    },
+    {
+      "titre": "La cathédrale de la rizière",
+      "auteur": "François Ponchaud"
+    },
+    {
+      "titre": "Un peuple assassiné",
+      "auteur": "John Barron"
+    }
+  ]
+}

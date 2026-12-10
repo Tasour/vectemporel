@@ -1,0 +1,56 @@
+{
+  "films": [
+    {
+      "titre": "Indochine (film)"
+    },
+    {
+      "titre": "L'Amant (film, 1992)"
+    },
+    {
+      "titre": "Un barrage contre le Pacifique (film, 2008)"
+    },
+    {
+      "titre": "La Belle de Saïgon"
+    },
+    {
+      "titre": "La Dame des tropiques"
+    },
+    {
+      "titre": "Gardien de buffles"
+    }
+  ],
+  "livres": [
+    {
+      "titre": "Indochine, la colonisation ambiguë",
+      "auteur": "Pierre Brocheux"
+    },
+    {
+      "titre": "L'Amant",
+      "auteur": "Marguerite Duras"
+    },
+    {
+      "titre": "Un barrage contre le Pacifique",
+      "auteur": "Marguerite Duras"
+    },
+    {
+      "titre": "L'Amant de la Chine du Nord",
+      "auteur": "Marguerite Duras"
+    },
+    {
+      "titre": "La nuit indochinoise",
+      "auteur": "Jean Hougron"
+    },
+    {
+      "titre": "Le Viêt Nam au XXe siècle",
+      "auteur": "Pierre-Richard Féray"
+    },
+    {
+      "titre": "Introduction à l'histoire contemporaine du Viêt Nam",
+      "auteur": "Philippe Langlet"
+    },
+    {
+      "titre": "Les peuples de la péninsule indochinoise",
+      "auteur": "Coedes"
+    }
+  ]
+}

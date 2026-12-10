@@ -1,0 +1,25 @@
+{
+  "films": [
+    { "titre": "Charlemagne, le prince à cheval" },
+    { "titre": "Charlemagne (film, 1933)" },
+    { "titre": "La Chanson de Roland (film)" },
+    { "titre": "Les Vikings (film, 1958)" },
+    { "titre": "Vikings (série télévisée)" },
+    { "titre": "The Last Kingdom (série télévisée)" },
+    { "titre": "Le 13e Guerrier" },
+    { "titre": "Les Drakkars" },
+    { "titre": "Erik, le Viking (film, 1965)" }
+  ],
+  "livres": [
+    { "titre": "Les Carolingiens", "auteur": "Pierre Riché" },
+    { "titre": "Vie de Charlemagne", "auteur": "Éginhard" },
+    { "titre": "Charlemagne", "auteur": "Georges Minois" },
+    { "titre": "Charlemagne et l'empire carolingien", "auteur": "Louis Halphen" },
+    { "titre": "Mahomet et Charlemagne", "auteur": "Henri Pirenne" },
+    { "titre": "Le Couronnement impérial de Charlemagne", "auteur": "Robert Folz" },
+    { "titre": "L'Europe carolingienne", "auteur": "Geneviève Bührer-Thierry" },
+    { "titre": "Vie quotidienne dans l'Empire carolingien", "auteur": "Pierre Riché" },
+    { "titre": "Histoire des fils de Louis le Pieux", "auteur": "Nithard" },
+    { "titre": "Des Gaulois aux Carolingiens", "auteur": "Bruno Dumézil" }
+  ]
+}

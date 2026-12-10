@@ -1,0 +1,579 @@
+{
+ "moduleId": "xxe-xxie",
+ "module": "XXe et XXIe siècles",
+ "periode": [
+  1914,
+  2026
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Les Sentiers de la gloire",
+   "article": "Les Sentiers de la gloire",
+   "annee": 1957,
+   "realisateur": "Stanley Kubrick",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 4.2,
+    "public": 4.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.5,
+   "publicDetail": {
+    "note": 4.4,
+    "votes": 12807,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4499.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Sentiers de la gloire",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q747936"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4499.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Grande Illusion",
+   "article": "La Grande Illusion",
+   "annee": 1937,
+   "realisateur": "Jean Renoir",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.7,
+    "public": 4.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.3,
+   "publicDetail": {
+    "note": 4.2,
+    "votes": 6102,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=338.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Grande Illusion",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q470336"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=338.html"
+    }
+   ]
+  },
+  {
+   "titre": "L'Armée des ombres",
+   "article": "L'Armée des ombres",
+   "annee": 1969,
+   "realisateur": "Jean-Pierre Melville",
+   "pays": "France, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.8,
+    "public": 4.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4,
+   "publicDetail": {
+    "note": 4.3,
+    "votes": 9315,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4248.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "Un Stinson SR-10C Reliant a été utilisé à la place de l'un des deux, et le numéro de série d'un véritable Lysander lui a été apposé.}} \n\n=== Lieux de tournage ===\n* Scènes tournées dans le Rhône, à Lyon : Place de la Trinité ( arrondissement) ; École de santé militaire (siège lyonnais de la Gestapo en 1942,  arrondissement) ; jardins de l'ECAM ( arrondissement ; scène du pique-nique avec vue en balcon sur Lyon).",
+    "url": "https://fr.wikipedia.org/wiki/L'Arm%C3%A9e%20des%20ombres"
+   },
+   "provenance": "L'Armée des ombres",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q681225"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4248.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/L'Arm%C3%A9e%20des%20ombres"
+    }
+   ]
+  },
+  {
+   "titre": "Hiroshima, mon amour",
+   "article": "Hiroshima, mon amour",
+   "annee": 1959,
+   "realisateur": "Alain Resnais",
+   "pays": "France, Japon",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.5,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 4303,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=3651.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Hiroshima, mon amour",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q283036"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=3651.html"
+    }
+   ]
+  },
+  {
+   "titre": "Shoah",
+   "article": "Shoah (film)",
+   "annee": 1985,
+   "realisateur": "Claude Lanzmann",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.1,
+    "public": 4.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.8,
+   "publicDetail": {
+    "note": 4.2,
+    "votes": 491,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=298.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Shoah (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1720765"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=298.html"
+    }
+   ]
+  },
+  {
+   "titre": "Au revoir là-haut",
+   "article": "Au revoir là-haut (film)",
+   "annee": 2017,
+   "realisateur": "Albert Dupontel",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.6,
+    "public": 4.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.6,
+   "publicDetail": {
+    "note": 4.3,
+    "votes": 26051,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=230699.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Au revoir là-haut (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q23685899"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=230699.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Misérables",
+   "article": "Les Misérables (film, 2019)",
+   "annee": 2019,
+   "realisateur": "Ladj Ly",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.1,
+    "public": 4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.1,
+   "publicDetail": {
+    "note": 4,
+    "votes": 20803,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=273579.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Misérables (film, 2019)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q63246549"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=273579.html"
+    }
+   ]
+  },
+  {
+   "titre": "Un village français",
+   "article": "Un village français",
+   "annee": 2009,
+   "realisateur": null,
+   "pays": "France",
+   "type": "série",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3,
+   "publicDetail": null,
+   "exactitude": {
+    "citation": "== Erreurs ==\n\n\n\n=== Anachronismes ===\n* Dans plusieurs épisodes, lorsqu’un protagoniste allume une radio, le son est immédiat.",
+    "url": "https://fr.wikipedia.org/wiki/Un%20village%20fran%C3%A7ais"
+   },
+   "provenance": "Un village français",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3549122"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Un%20village%20fran%C3%A7ais"
+    }
+   ]
+  },
+  {
+   "titre": "Le Chagrin et la Pitié",
+   "article": "Le Chagrin et la Pitié",
+   "annee": 1969,
+   "realisateur": "Marcel Ophüls",
+   "pays": "France, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.3,
+    "public": 4.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.8,
+   "publicDetail": {
+    "note": 4.3,
+    "votes": 197,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5162.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Chagrin et la Pitié",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q638892"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5162.html"
+    }
+   ]
+  },
+  {
+   "titre": "L'Ennemi intime",
+   "article": "L'Ennemi intime (film)",
+   "annee": 2007,
+   "realisateur": "Florent Emilio Siri",
+   "pays": "France, Maroc",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.2,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.4,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 2849,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=111536.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "L'Ennemi intime (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q93564"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=111536.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Les années",
+   "auteur": "Annie Ernaux",
+   "annee": 2001,
+   "editions": 23,
+   "note": 4.5,
+   "votes": 2,
+   "url": "https://openlibrary.org/works/OL102389W",
+   "demande": "Les Années",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.2,
+    "note": 4.5
+   },
+   "score": 2.9,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL102389W"
+    }
+   ]
+  },
+  {
+   "titre": "La condition humaine",
+   "auteur": "André Malraux",
+   "annee": 1933,
+   "editions": 115,
+   "note": 4.3,
+   "votes": 3,
+   "url": "https://openlibrary.org/works/OL652911W",
+   "demande": "La Condition humaine",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 4.3
+   },
+   "score": 4.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL652911W"
+    }
+   ]
+  },
+  {
+   "titre": "Suite française",
+   "auteur": "Irène Némirovsky",
+   "annee": 2004,
+   "editions": 68,
+   "note": 4.2,
+   "votes": 14,
+   "url": "https://openlibrary.org/works/OL1308096W",
+   "demande": "Suite française",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 3.4,
+    "note": 4.2
+   },
+   "score": 3.8,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1308096W"
+    }
+   ]
+  },
+  {
+   "titre": "Voyage au bout de la nuit",
+   "auteur": "Louis-Ferdinand Céline",
+   "annee": 1932,
+   "editions": 115,
+   "note": 4.1,
+   "votes": 22,
+   "url": "https://openlibrary.org/works/OL1287903W",
+   "demande": "Voyage au bout de la nuit",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 4.1
+   },
+   "score": 4.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1287903W"
+    }
+   ]
+  },
+  {
+   "titre": "À la recherche du temps perdu",
+   "auteur": "Marcel Proust",
+   "annee": 1919,
+   "editions": 81,
+   "note": 4.1,
+   "votes": 19,
+   "url": "https://openlibrary.org/works/OL1190289W",
+   "demande": "À la recherche du temps perdu",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 4.1,
+    "note": 4.1
+   },
+   "score": 4.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1190289W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Bienveillantes",
+   "auteur": "Jonathan Littell",
+   "annee": 2006,
+   "editions": 2,
+   "note": 4,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL8165095W",
+   "demande": "Les Bienveillantes",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": 4
+   },
+   "score": 2.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL8165095W"
+    }
+   ]
+  },
+  {
+   "titre": "L' étrange défaite",
+   "auteur": "Marc Bloch",
+   "annee": 1946,
+   "editions": 58,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1184047W",
+   "demande": "L'Étrange Défaite",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 2.9,
+    "note": null
+   },
+   "score": 2.9,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1184047W"
+    }
+   ]
+  },
+  {
+   "titre": "Les croix de bois",
+   "auteur": "Roland Dorgelès",
+   "annee": 1900,
+   "editions": 39,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL6893163W",
+   "demande": "Les Croix de bois",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 2,
+    "note": null
+   },
+   "score": 2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL6893163W"
+    }
+   ]
+  },
+  {
+   "titre": "Le silence de la mer",
+   "auteur": "Vercors",
+   "annee": 1941,
+   "editions": 26,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1198313W",
+   "demande": "Le Silence de la mer",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.3,
+    "note": null
+   },
+   "score": 1.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1198313W"
+    }
+   ]
+  },
+  {
+   "titre": "Le feu",
+   "auteur": "Henri Barbusse",
+   "annee": 1916,
+   "editions": 25,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7986955W",
+   "demande": "Le Feu",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.3,
+    "note": null
+   },
+   "score": 1.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7986955W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

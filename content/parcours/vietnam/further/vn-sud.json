@@ -1,0 +1,37 @@
+{
+  "films": [],
+  "livres": [
+    {
+      "titre": "Gia Long",
+      "auteur": "Paul Munier"
+    },
+    {
+      "titre": "Minh Mạng",
+      "auteur": "Marcel Gaultier"
+    },
+    {
+      "titre": "Les peuples de la péninsule indochinoise",
+      "auteur": "Coedes"
+    },
+    {
+      "titre": "Histoire de l'Asie du Sud-Est",
+      "auteur": "Lê Thành Khôi"
+    },
+    {
+      "titre": "Indochine, la colonisation ambiguë",
+      "auteur": "Pierre Brocheux"
+    },
+    {
+      "titre": "Introduction à l'histoire contemporaine du Viêt Nam",
+      "auteur": "Philippe Langlet"
+    },
+    {
+      "titre": "Contes et légendes du Vietnam",
+      "auteur": "Maurice Coyaud"
+    },
+    {
+      "titre": "Kim Vân Kiều",
+      "auteur": "Nguyễn Du"
+    }
+  ]
+}

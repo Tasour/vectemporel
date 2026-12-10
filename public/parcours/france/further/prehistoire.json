@@ -1,0 +1,350 @@
+{
+ "moduleId": "prehistoire",
+ "module": "Préhistoire et protohistoire",
+ "periode": [
+  -1000000,
+  -50
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Les Croods",
+   "article": "Les Croods",
+   "annee": 2013,
+   "realisateur": "Kirk DeMicco, Chris Sanders",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 5,
+    "public": 3.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.5,
+   "publicDetail": {
+    "note": 3.9,
+    "votes": 12155,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=146916.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Croods",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q495850"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=146916.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Guerre du feu",
+   "article": "La Guerre du feu (film, 1981)",
+   "annee": 1981,
+   "realisateur": "Jean-Jacques Annaud",
+   "pays": "France, Canada",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.4,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.1,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 9529,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=738.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Guerre du feu",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q451196"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=738.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Grotte des rêves perdus",
+   "article": "La Grotte des rêves perdus",
+   "annee": 2010,
+   "realisateur": "Werner Herzog",
+   "pays": "France, Canada, États-Unis, Royaume-Uni, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.9,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.3,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 335,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=185189.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Grotte des rêves perdus",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q582979"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=185189.html"
+    }
+   ]
+  },
+  {
+   "titre": "L'Odyssée de l'espèce",
+   "article": "L'Odyssée de l'espèce (téléfilm)",
+   "annee": 2003,
+   "realisateur": "Jacques Malaterre",
+   "pays": "France, Canada, Belgique",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 4.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.2,
+   "publicDetail": {
+    "note": 4.1,
+    "votes": 149,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=53505.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "L'Odyssée de l'espèce",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3204430"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=53505.html"
+    }
+   ]
+  },
+  {
+   "titre": "Ao, le dernier Néandertal",
+   "article": "Ao, le dernier Néandertal",
+   "annee": 2010,
+   "realisateur": "Jacques Malaterre",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.2,
+    "public": 2.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 2.3,
+    "votes": 552,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=138093.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Ao, le dernier Néandertal",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q773070"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=138093.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Premier Cri",
+   "article": "Le Premier Cri (film, 2007)",
+   "annee": 2007,
+   "realisateur": "Gilles de Maistre",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 2.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 2.9,
+    "votes": 527,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=110843.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Premier Cri",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3225866"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=110843.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Sapiens",
+   "auteur": "Yuval Noah Harari",
+   "annee": 2011,
+   "editions": 86,
+   "note": 4.2,
+   "votes": 216,
+   "url": "https://openlibrary.org/works/OL17075811W",
+   "demande": "Sapiens",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 4.3,
+    "note": 4.2
+   },
+   "score": 4.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL17075811W"
+    }
+   ]
+  },
+  {
+   "titre": "La guerre du feu",
+   "auteur": "J.-H. Rosny, aîné",
+   "annee": 1911,
+   "editions": 6,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3030050W",
+   "demande": "La Guerre du feu",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3030050W"
+    }
+   ]
+  },
+  {
+   "titre": "Le geste et la parole",
+   "auteur": "André Leroi-Gourhan",
+   "annee": 1964,
+   "editions": 6,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1441328W",
+   "demande": "Le Geste et la Parole",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1441328W"
+    }
+   ]
+  },
+  {
+   "titre": "Lascaux",
+   "auteur": "Norbert Aujoulat",
+   "annee": 2004,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL4817879W",
+   "demande": "Lascaux",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4817879W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Enfants de la Terre",
+   "auteur": "Jean M. Auel",
+   "annee": 2002,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2746410W",
+   "demande": "Les Enfants de la Terre",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2746410W"
+    }
+   ]
+  },
+  {
+   "titre": "La Femme Des Origines",
+   "auteur": "Claudine Cohen",
+   "annee": 2003,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL6960145W",
+   "demande": "La Femme des origines",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL6960145W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}
