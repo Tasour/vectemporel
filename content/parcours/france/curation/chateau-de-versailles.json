@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Quand la cour s'installe-t-elle définitivement à Versailles ?",
+      "question": "Quel roi fait de Versailles sa résidence principale ?",
       "options": [
-        "6 mai 1682",
-        "Le 6 octobre 1789",
-        "En 1715",
-        "En 1685"
+        "Louis XIV",
+        "François Ier",
+        "Henri IV",
+        "Louis XIII"
       ],
       "answer": 0,
-      "evidence": "Le roi, la cour et le gouvernement y résidèrent de façon permanente du 6 mai 1682 au 6 octobre 1789",
-      "kind": "event",
+      "evidence": "Il fut la résidence principale des rois de France Louis XIV, Louis XV et Louis XVI",
+      "kind": "person",
+      "f": "Louis XIV",
+      "frole": "roi qui installe la cour à Versailles",
       "why": {
-        "6 mai 1682": "6 mai 1682 : installation permanente de la cour.",
-        "Le 6 octobre 1789": "6 octobre 1789 : départ de la cour pour Paris.",
-        "En 1715": "1715 : interruption pendant la Régence.",
-        "En 1685": "1685 : c'est la révocation de l'édit de Nantes."
+        "Louis XIV": "Louis XIV y installe la cour en 1682.",
+        "François Ier": "François Ier règne au XVIe siècle.",
+        "Henri IV": "Henri IV précède Louis XIII.",
+        "Louis XIII": "Louis XIII n'y fait que chasser au départ."
       }
     },
     {

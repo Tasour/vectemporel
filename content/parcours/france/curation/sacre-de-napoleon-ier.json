@@ -47,6 +47,7 @@
       "answer": 0,
       "evidence": "La cérémonie religieuse du sacre, officiée par le pape Pie VII",
       "kind": "person",
+      "f": "Pie VII",
       "why": {
         "Pie VII": "Pie VII vient à Paris pour la cérémonie.",
         "Léon XII": "Pie VI meurt en 1799.",

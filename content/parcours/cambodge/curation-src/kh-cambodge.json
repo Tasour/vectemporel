@@ -4,7 +4,7 @@
       "q": "Avec quels pays le Cambodge partage-t-il une frontière terrestre ?",
       "o": ["la Thaïlande, le Laos et le Vietnam", "la Thaïlande, la Birmanie et le Vietnam", "le Laos, le Vietnam et la Chine", "la Malaisie, le Laos et le Vietnam"],
       "a": 0,
-      "e": "Le Cambodge a des frontières communes avec la Thaïlande au nord-ouest, le Laos au nord-est, et le Vietnam à l'est et au sud-est.",
+      "e": "Pays d'Asie du Sud-Est, le Cambodge est entouré par la Thaïlande, le Laos et le Vietnam.",
       "kind": "place",
       "w": [
         "Trois voisins : Thaïlande au nord-ouest, Laos au nord-est, Vietnam à l'est.",
@@ -66,21 +66,21 @@
       ]
     },
     {
-      "q": "Quelle surface le Tonlé Sap atteint-il en saison des pluies ?",
-      "o": ["jusqu'à 10 000 km²", "jusqu'à 3 000 km²", "jusqu'à 1 000 km²", "jusqu'à 30 000 km²"],
+      "q": "Quelle surface le Tonlé Sap atteint-il en saison des pluies (en km²) ?",
+      "o": ["10 000", "3 000", "2 500", "30 000"],
       "a": 0,
       "e": "jusqu'à 10000 km 2 lors de la saison des pluies",
       "kind": "number",
       "w": [
         "Le lac passe d'environ 300 km² à 10 000 km².",
         "3 000 km² restent trois fois sous la mesure.",
-        "1 000 km² correspondent à peine à la saison sèche.",
+        "2 500 km² correspondent à peine à la saison sèche.",
         "30 000 km² triplent la surface réelle."
       ]
     },
     {
       "q": "Combien de provinces le Cambodge compte-t-il, en plus de sa capitale ?",
-      "o": ["24", "12", "34", "18"],
+      "o": ["24 provinces", "12 provinces", "34 provinces", "18 provinces"],
       "a": 0,
       "e": "Le Cambodge comprend 24 provinces, plus la capitale Phnom Penh",
       "kind": "number",
@@ -92,16 +92,16 @@
       ]
     },
     {
-      "q": "Quelle chaîne de montagnes borde le Cambodge à l'ouest ?",
-      "o": ["les Cardamomes", "les monts Dangrek", "la chaîne Annamitique", "le Phnom Kulen"],
+      "q": "Quelle part des précipitations annuelles tombe pendant la saison des pluies ?",
+      "o": ["80 %", "50 %", "30 %", "95 %"],
       "a": 0,
-      "e": "celle des Cardamomes à l'ouest",
-      "kind": "place",
+      "e": "Près de 80 % des précipitations reçues en une année tombent durant la saison des pluies.",
+      "kind": "number",
       "w": [
-        "Les Cardamomes ferment l'ouest du pays.",
-        "Les monts Dangrek marquent la frontière nord avec la Thaïlande.",
-        "La chaîne Annamitique court à l'est, vers le Vietnam.",
-        "Le Phnom Kulen est un massif isolé au nord d'Angkor."
+        "Quatre cinquièmes des pluies tombent pendant la mousson.",
+        "La moitié sous-estime fortement la concentration des pluies.",
+        "Un tiers ne correspond pas au régime tropical du pays.",
+        "95 % dépassent la part mesurée."
       ]
     },
     {

@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année Napoléon est-il sacré empereur à Notre-Dame de Paris ?",
+      "question": "Dans quelle ville Napoléon Bonaparte naît-il ?",
       "options": [
-        "1804",
-        "1799",
-        "1812",
-        "1815"
+        "Ajaccio",
+        "Bastia",
+        "Paris",
+        "Marseille"
       ],
       "answer": 0,
-      "evidence": "Il est sacré empereur, en la cathédrale Notre-Dame de Paris, le 2 décembre 1804, par le pape Pie VII, en même temps que son épouse Joséphine de Beauharnais.",
-      "kind": "date",
+      "evidence": "Napoléon Bonaparte, né le à Ajaccio en Corse et mort le à Longwood sur l’île de Sainte-Hélène",
+      "kind": "person",
+      "f": "Napoléon Bonaparte",
+      "frole": "empereur des Français, né à Ajaccio",
       "why": {
-        "1799": "1799 est l'année du coup d'État du 18 Brumaire, qui amène Bonaparte au pouvoir.",
-        "1804": "Le sacre a lieu le 2 décembre 1804, quelques mois après la proclamation de l'Empire.",
-        "1812": "1812 est l'année de la campagne de Russie, pas celle du sacre.",
-        "1815": "1815 est l'année des Cent-Jours et de la défaite de Waterloo."
+        "Ajaccio": "Il naît à Ajaccio en 1769.",
+        "Bastia": "Bastia est l'autre grande ville corse.",
+        "Paris": "Paris est sa capitale impériale.",
+        "Marseille": "Marseille est une ville portuaire du continent."
       }
     },
     {

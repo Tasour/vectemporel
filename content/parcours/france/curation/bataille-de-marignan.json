@@ -2,20 +2,30 @@
   "questions": [
     {
       "question": "En quelle année se déroule la bataille de Marignan ?",
-      "options": ["1515", "1516", "1525", "1494"],
+      "options": [
+        "1515",
+        "1516",
+        "1525",
+        "1494"
+      ],
       "answer": 0,
       "evidence": "Au petit matin du 14 septembre- 1515-, le combat reprit.",
       "kind": "date",
       "why": {
+        "1494": "1494 est l'année où Charles VIII lance les guerres d'Italie.",
         "1515": "La bataille se déroule les 13 et 14 septembre 1515, dès la première année du règne de François Ier.",
         "1516": "1516 est l'année de la paix perpétuelle de Fribourg, signée avec les cantons suisses.",
-        "1525": "1525 est l'année du désastre de Pavie, qui suit la perte du Milanais.",
-        "1494": "1494 est l'année où Charles VIII lance les guerres d'Italie."
+        "1525": "1525 est l'année du désastre de Pavie, qui suit la perte du Milanais."
       }
     },
     {
       "question": "Combien de morts la bataille a-t-elle fait ?",
-      "options": ["Environ 16 000", "Environ 5 000", "Environ 10 000", "Environ 32 000"],
+      "options": [
+        "Environ 16 000",
+        "Environ 5 000",
+        "Environ 10 000",
+        "Environ 32 000"
+      ],
       "answer": 0,
       "evidence": "Première victoire du jeune roi François Ier, acquise dès la première année de son règne, elle fit environ 16000 morts en seize heures de combat.",
       "kind": "number",
@@ -28,7 +38,12 @@
     },
     {
       "question": "Quel roi ordonne la concentration des troupes à Grenoble au printemps 1515 ?",
-      "options": ["François Ier", "Louis XII", "Charles VIII", "Henri II"],
+      "options": [
+        "François Ier",
+        "Louis XII",
+        "Charles VIII",
+        "Henri II"
+      ],
       "answer": 0,
       "evidence": "Au printemps 1515, François Ier ordonna la concentration des troupes à Grenoble, sous la supervision de Bayard, lieutenant général du Dauphiné.",
       "kind": "person",
@@ -41,7 +56,12 @@
     },
     {
       "question": "Quel territoire les mercenaires suisses défendaient-ils à Marignan ?",
-      "options": ["Le duché de Milan", "Le royaume de Naples", "La république de Venise", "Les États pontificaux"],
+      "options": [
+        "Le duché de Milan",
+        "Le royaume de Naples",
+        "La république de Venise",
+        "Les États pontificaux"
+      ],
       "answer": 0,
       "evidence": "La bataille de Marignan (it en Italie, aujourd'hui it, ville à 16 km au sud-est de Milan) eut lieu les 13 septembre- 1515- et 14 septembre 1515 et opposa le roi de France et ses alliés vénitiens aux mercenaires suisses qui défendaient le duché de Milan.",
       "kind": "place",
@@ -54,7 +74,12 @@
     },
     {
       "question": "Quelle arme a été utilisée de manière décisive à Marignan ?",
-      "options": ["L'artillerie", "La cavalerie", "L'infanterie", "Le génie militaire"],
+      "options": [
+        "L'artillerie",
+        "La cavalerie",
+        "L'infanterie",
+        "Le génie militaire"
+      ],
       "answer": 0,
       "evidence": "L'artillerie y a été utilisée de manière décisive.",
       "kind": "concept",
@@ -67,7 +92,12 @@
     },
     {
       "question": "Quel cardinal pousse les Suisses à livrer bataille devant Milan ?",
-      "options": ["Le cardinal Schiner", "Bartolomeo d'Alviano", "Jacques de Trivulce", "Charles III de Bourbon"],
+      "options": [
+        "Le cardinal Schiner",
+        "Bartolomeo d'Alviano",
+        "Jacques de Trivulce",
+        "Charles III de Bourbon"
+      ],
       "answer": 0,
       "evidence": "Craignant le départ des dernières troupes des Confédérés sans livrer bataille contre les Français, le cardinal Schiner choisit de provoquer la bataille par la ruse devant Milan.",
       "kind": "person",
@@ -80,7 +110,12 @@
     },
     {
       "question": "Quel chef vénitien arrive avec 3000 cavaliers pour écraser les Suisses ?",
-      "options": ["Bartolomeo d'Alviano", "Matthieu Schiner", "Jacques de Trivulce", "Maximilien Sforza"],
+      "options": [
+        "Bartolomeo d'Alviano",
+        "Matthieu Schiner",
+        "Jacques de Trivulce",
+        "Maximilien Sforza"
+      ],
       "answer": 0,
       "evidence": "Ce furent les Vénitiens, menés par Bartolomeo d'Alviano, qui arrivèrent sur l'aile avec 3000 cavaliers à la tête des fantassins et estradiots (cavaliers légers des Balkans, dits « Albanais ») originaires de Grèce ou d'Albanie, voire de Croatie et de Bosnie actuelles.",
       "kind": "person",
@@ -89,11 +124,18 @@
         "Matthieu Schiner": "C'est le cardinal qui a déclenché la bataille côté suisse.",
         "Jacques de Trivulce": "Il commande les troupes françaises, pas le contingent vénitien.",
         "Maximilien Sforza": "Maximilien Sforza est le duc de Milan que les Suisses défendent."
-      }
+      },
+      "f": "Bartolomeo d'Alviano",
+      "frole": ""
     },
     {
       "question": "Quel traité François Ier signe-t-il avec le pape Léon X le 13 octobre 1515 ?",
-      "options": ["Le traité de Viterbe", "La paix de Fribourg", "Le traité de Gallarate", "Le traité de Noyon"],
+      "options": [
+        "Le traité de Viterbe",
+        "La paix de Fribourg",
+        "Le traité de Gallarate",
+        "Le traité de Noyon"
+      ],
       "answer": 0,
       "evidence": "Le 13 octobre 1515-, il signa avec le pape Léon X, le traité de Viterbe.",
       "kind": "event",
@@ -106,20 +148,30 @@
     },
     {
       "question": "Jusqu'à quand la paix perpétuelle de Fribourg reste-t-elle en vigueur ?",
-      "options": ["1792", "1525", "1494", "1518"],
+      "options": [
+        "1792",
+        "1525",
+        "1494",
+        "1518"
+      ],
       "answer": 0,
       "evidence": "Le pape s'engagea à reconnaître l'autorité du roi de France sur le duché de Milan, et lui offrit Parme et Plaisance, en échange de son soutien à Florence, contre Venise ; * il signa la paix perpétuelle de Fribourg le 29 novembre 1516 avec les cantons suisses qui resta en vigueur jusqu'à la fin de la monarchie en France en 1792 et l'invasion française de la Confédération.",
       "kind": "date",
       "why": {
-        "1792": "La paix tient jusqu'à la fin de la monarchie en France, en 1792.",
-        "1525": "1525 est l'année du désastre de Pavie, bien avant la fin de la paix.",
         "1494": "1494 ouvre les guerres d'Italie, avant même Marignan.",
-        "1518": "1518 est l'année du simulacre de la bataille organisé par Léonard de Vinci."
+        "1518": "1518 est l'année du simulacre de la bataille organisé par Léonard de Vinci.",
+        "1525": "1525 est l'année du désastre de Pavie, bien avant la fin de la paix.",
+        "1792": "La paix tient jusqu'à la fin de la monarchie en France, en 1792."
       }
     },
     {
       "question": "Qui organise en 1518 un simulacre de la bataille de Marignan ?",
-      "options": ["Léonard de Vinci", "Clément Janequin", "Ferdinand Hodler", "Bartolomeo d'Alviano"],
+      "options": [
+        "Léonard de Vinci",
+        "Clément Janequin",
+        "Ferdinand Hodler",
+        "Bartolomeo d'Alviano"
+      ],
       "answer": 0,
       "evidence": "Léonard de Vinci organise d'ailleurs en mai 1518 un simulacre de la bataille de Marignan.",
       "kind": "person",

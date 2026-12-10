@@ -65,6 +65,7 @@
       "answer": 0,
       "evidence": "Des maladresses politiques de l'empereur Napoléon III vis-à-vis d'autres pays européens isolent la France",
       "kind": "person",
+      "f": "Napoléon III",
       "why": {
         "Napoléon III": "Napoléon III espère consolider son régime par la guerre.",
         "Napoléon Ier": "Napoléon Ier est mort en 1821.",

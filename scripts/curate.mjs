@@ -81,7 +81,11 @@ for (const id of ids) {
     ko += 1;
     continue;
   }
-  const articleRaw = await readFile(path.join(cacheDir, `${id}.txt`), 'utf8');
+  // Le texte français fait foi (article retenu puis traduit) ; à défaut, la
+  // source d'origine, pour les parcours encore en français.
+  const frPath = path.join(cacheDir, `${id}.fr.txt`);
+  const originPath = path.join(cacheDir, `${id}.txt`);
+  const articleRaw = await readFile(await exists(frPath) ? frPath : originPath, 'utf8');
   const article = norm(articleRaw);
   const expected = articleRaw.length < 3000 ? 5 : 10;
   const raw = JSON.parse(await readFile(srcPath, 'utf8'));
@@ -145,6 +149,8 @@ for (const id of ids) {
       answer: a,
       evidence: e,
       kind: String(item.kind ?? 'concept'),
+      ...(item.f ? { f: String(item.f).trim() } : {}),
+      ...(item.frole ? { frole: String(item.frole).trim() } : {}),
       why: Object.fromEntries(o.map((option, i) => [option, w[i] ?? ''])),
     };
   });

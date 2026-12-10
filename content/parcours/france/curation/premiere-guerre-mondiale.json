@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "un jeune nationaliste serbe de Bosnie, Gavrilo Princip, assassine le couple héritier du trône austro-hongrois",
       "kind": "person",
+      "f": "Gavrilo Princip",
       "why": {
         "Gavrilo Princip": "Princip tire sur le couple impérial le 28 juin 1914.",
         "Nicolas II": "Nicolas II est tsar de Russie.",

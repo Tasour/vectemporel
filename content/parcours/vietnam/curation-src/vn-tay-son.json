@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année les Tây Sơn se révoltent-ils contre les Nguyễn ?",
+      "o": ["1771", "1788", "1789", "1802"],
+      "a": 0,
+      "e": "ils se révoltent en 1771 contre les seigneurs Nguyễn, régnants sur le Sud",
+      "kind": "date",
+      "w": [
+        "1771 est le début du soulèvement des trois frères.",
+        "1788 est la proclamation impériale de Quang Trung.",
+        "1789 est la bataille contre les Chinois.",
+        "1802 est la fin de la dynastie."
+      ]
+    },
+    {
+      "q": "De quel clan les Tây Sơn sont-ils les héritiers directs ?",
+      "o": ["Hồ", "Trịnh", "Nguyễn", "Mạc"],
+      "a": 0,
+      "e": "les Tây Sơn sont les héritiers directs du clan des Hồ",
+      "kind": "person",
+      "w": [
+        "Le clan des Hồ, illustré par l'empereur Hồ Quý Ly.",
+        "Les Trịnh dominent le Nord et sont leurs rivaux.",
+        "Les Nguyễn tiennent le Sud, contre lesquels ils se révoltent.",
+        "Les Mạc ont perdu le pouvoir au XVIIe siècle."
+      ]
+    },
+    {
+      "q": "Quelle ville devient la première capitale des Tây Sơn ?",
+      "o": ["Qui Nhơn", "Gia Định", "Huế", "Thăng Long"],
+      "a": 0,
+      "e": "ils prennent d'abord la ville de Qui Nhơn, qui devient leur capitale",
+      "kind": "place",
+      "w": [
+        "Qui Nhơn, près du village de Tây Sơn, devient leur capitale.",
+        "Gia Định, l'actuelle Saïgon, est prise ensuite.",
+        "Huế, capitale impériale, tombe après Gia Định.",
+        "Thăng Long reste la capitale des Trịnh au Nord."
+      ]
+    },
+    {
+      "q": "Sous quel nom Huệ se proclame-t-il empereur en 1788 ?",
+      "o": ["Quang Trung", "Gia Long", "Quang Toan", "Minh Mạng"],
+      "a": 0,
+      "e": "Sous le nom de Quang Trung, Huệ se proclame empereur en 1788",
+      "kind": "person",
+      "w": [
+        "Huệ règne sous le nom de Quang Trung.",
+        "Gia Long est le nom de règne de Nguyễn Phúc Ánh.",
+        "Quang Toan est le fils et successeur de Quang Trung.",
+        "Minh Mạng est un empereur Nguyễn du XIXe siècle."
+      ]
+    },
+    {
+      "q": "Où les Tây Sơn repoussent-ils les Chinois en 1789 ?",
+      "o": ["Ngọc Hồi-Đống Đa", "Bạch Đằng", "Điện Biên Phủ", "Cổ Loa"],
+      "a": 0,
+      "e": "En 1789, ils repoussent les Chinois, appelés à l'aide par les Lê, à la bataille de Ngọc Hồi-Đống Đa.",
+      "kind": "place",
+      "w": [
+        "La bataille de Ngọc Hồi-Đống Đa chasse les Chinois du Nord.",
+        "Bạch Đằng est la victoire navale de 1288 sur les Mongols.",
+        "Điện Biên Phủ est la défaite française de 1954.",
+        "Cổ Loa fut la capitale d'Âu Lạc."
+      ]
+    },
+    {
+      "q": "En quelle année Quang Trung meurt-il sans héritier ?",
+      "o": ["1792", "1788", "1789", "1802"],
+      "a": 0,
+      "e": "En 1792, Quang Trung meurt sans héritier, déclenchant ainsi une guerre de factions au sein des partisans des Tây Sơn.",
+      "kind": "date",
+      "w": [
+        "1792 : sa mort ouvre une guerre de factions.",
+        "1788 est sa proclamation comme empereur.",
+        "1789 est la victoire contre les Chinois.",
+        "1802 est la chute de la dynastie."
+      ]
+    },
+    {
+      "q": "En quelle année la dynastie Tây Sơn prend-elle fin ?",
+      "o": ["1802", "1792", "1789", "1771"],
+      "a": 0,
+      "e": "Leur dynastie prend fin en 1802, quand Nguyễn Phúc Ánh se proclame empereur sous le nom de Gia Long.",
+      "kind": "date",
+      "w": [
+        "1802 : Nguyễn Phúc Ánh fonde la dynastie Nguyễn.",
+        "1792 est la mort de Quang Trung.",
+        "1789 est la victoire de Ngọc Hồi-Đống Đa.",
+        "1771 est le début de la révolte."
+      ]
+    },
+    {
+      "q": "Quel prélat obtient l'appui des Français pour Nguyễn Ánh ?",
+      "o": ["Pierre Pigneau de Béhaine", "Alexandre de Rhodes", "Olivier de Puymanel", "Étienne-Théodore Cuenot"],
+      "a": 0,
+      "e": "puis obtient l'appui des Français par l'intermédiaire du prélat Pierre Pigneau de Béhaine",
+      "kind": "person",
+      "w": [
+        "Pigneau de Béhaine négocie l'appui français pour Nguyễn Ánh.",
+        "Alexandre de Rhodes est un missionnaire du XVIIe siècle.",
+        "Puymanel est un officier français au service de Gia Long.",
+        "Cuenot est un évêque martyr du XIXe siècle."
+      ]
+    },
+    {
+      "q": "Quelle mesure linguistique Quang Trung impose-t-il au pays ?",
+      "o": ["Le vietnamien comme langue nationale", "Le français comme langue officielle", "Le chinois classique comme langue de cour", "Le khmer comme langue du Sud"],
+      "a": 0,
+      "e": "imposé le vietnamien comme langue nationale",
+      "kind": "concept",
+      "w": [
+        "Quang Trung impose le vietnamien comme langue nationale.",
+        "Le français ne s'impose qu'à l'époque coloniale.",
+        "Le chinois classique est la langue des examens avant lui.",
+        "Le khmer n'a jamais été langue d'État du Viêt Nam."
+      ]
+    },
+    {
+      "q": "Quels seigneurs du Nord aident les Tây Sơn contre les Nguyễn ?",
+      "o": ["Les Trịnh", "Les Ming", "Les Siamois", "Les Français"],
+      "a": 0,
+      "e": "Aidés par seigneurs du Nord, les Trịnh, rivaux de ces derniers",
+      "kind": "person",
+      "w": [
+        "Les Trịnh, rivaux des Nguyễn, soutiennent la révolte.",
+        "Les Ming ont été chassés du pays en 1428.",
+        "Les Siamois interviennent au Cambodge, pas ici.",
+        "Les Français soutiennent au contraire Nguyễn Ánh."
+      ]
+    }
+  ]
+}

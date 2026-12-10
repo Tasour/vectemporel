@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "Quelles années couvre la Fronde ?",
+      "q": "Quelle reine-mère résiste avec opiniâtreté pendant la Fronde ?",
       "o": [
-        "1648-1653",
-        "1635-1659",
-        "1643-1651",
-        "1642-1648"
+        "Anne d'Autriche",
+        "Catherine de Médicis",
+        "Marie de Médicis",
+        "Louise de Savoie"
       ],
       "a": 0,
-      "e": "La Fronde (1648-1653) est une période de troubles graves",
-      "kind": "event",
+      "e": "la résistance opiniâtre de la reine-mère Anne d'Autriche",
+      "kind": "person",
+      "f": "Anne d'Autriche",
+      "frole": "régente, mère de Louis XIV",
       "w": [
-        "1648-1653 : cinq ans de troubles.",
-        "1635-1659 est la guerre contre l'Espagne.",
-        "1643-1651 est la régence d'Anne d'Autriche.",
-        "1642-1648 précède la Fronde."
+        "Anne d'Autriche défend la régence pendant la Fronde.",
+        "Catherine de Médicis meurt en 1589.",
+        "Marie de Médicis est exilée en 1617.",
+        "Louise de Savoie meurt en 1531."
       ]
     },
     {

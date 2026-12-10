@@ -36,6 +36,12 @@ const quizDir = path.join(root, 'public', 'parcours', slug, 'quiz');
 const reportPath = path.join(root, 'docs', slug === 'france' ? 'quiz-curation-report.md' : `quiz-curation-report-${slug}.md`);
 
 const KINDS = new Set(['date', 'person', 'place', 'concept', 'process', 'number', 'event']);
+/** Plafond de questions portant sur une date ou une période. */
+const MAX_TEMPORAL = 3;
+/** Chaque bloc met en avant au moins une figure, au plus trois. */
+const MIN_FIGURES = 1;
+const MAX_FIGURES = 3;
+const TEMPORAL = /\b(En quelle ann[ée]e|Quelle ann[ée]e|À quelle date|À quand|Depuis quand|Jusqu'à quand|Quand|À partir de quand|Quelle p[ée]riode|Quel si[èe]cle)\b/iu;
 const RESIDUE = /\[\[|\]\]|\{\{|\}\}|<ref|modifier|={2,}/iu;
 // Bornes de mot explicites : « \b » ne suffit pas avec les accents, et
 // laissait passer « expédition » (édition) ou « synthèse » (thèse).
@@ -114,6 +120,7 @@ function validateQuestion(question, articleNorm, excluded, index) {
   if (kind === 'date' && PUBLICATION.test(evidence)) problems.push(`${label} : date de publication, pas un fait historique`);
 
   const evidenceNorm = norm(evidence);
+  const figure = question.f ? String(question.f).trim() : null;
   if (!articleNorm.includes(evidenceNorm)) problems.push(`${label} : preuve absente de l'article`);
   if (answer >= 0 && answer <= 3) {
     const good = options[answer];
@@ -130,6 +137,12 @@ function validateQuestion(question, articleNorm, excluded, index) {
     if (yearCount < 3) problems.push(`${label} : options de date non homogènes`);
   } else if (options.filter(isYear).length >= 3) {
     problems.push(`${label} : options de date pour un fait non daté`);
+  }
+  if (figure) {
+    if (String(figure).trim().length < 3) problems.push(`${label} : figure vide`);
+    else if (!evidenceNorm.includes(norm(figure))) {
+      problems.push(`${label} : la figure « ${String(figure)} » n'est pas dans la preuve`);
+    }
   }
   if (!why) {
     problems.push(`${label} : explications « why » manquantes`);
@@ -163,6 +176,19 @@ function validateBlock(id, curation, articleTxt) {
     if (key && seen.has(key)) problems.push(`Q${String(index + 1)} : énoncé dupliqué`);
     if (key) seen.add(key);
   });
+  // Une question doit varier : la chronologie est facile à prouver, donc elle
+  // envahit vite un quizz. Trois questions temporelles au maximum par bloc ; le
+  // reste porte sur les acteurs, les lieux, les causes et les notions.
+  const figures = questions.filter((question) => question?.f).length;
+  if (figures < MIN_FIGURES) {
+    problems.push(`aucune figure emblématique (minimum ${String(MIN_FIGURES)})`);
+  } else if (figures > MAX_FIGURES) {
+    problems.push(`${String(figures)} figures (maximum ${String(MAX_FIGURES)})`);
+  }
+  const temporal = questions.filter((question) => TEMPORAL.test(String(question?.question ?? ''))).length;
+  if (temporal > MAX_TEMPORAL) {
+    problems.push(`${String(temporal)} questions temporelles (maximum ${String(MAX_TEMPORAL)})`);
+  }
   const valid = problems.length === 0;
   return {
     ok: valid,
@@ -174,6 +200,7 @@ function validateBlock(id, curation, articleTxt) {
         answer: Number(question.answer),
         evidence: question.evidence.trim(),
         kind: String(question.kind ?? 'concept'),
+        ...(question.f ? { figure: { name: String(question.f).trim(), role: String(question.frole ?? '').trim() } } : {}),
         why: Object.fromEntries(
           question.options.map((option) => {
             const text = String(option).trim();
@@ -203,7 +230,9 @@ for (const block of todo) {
     rows.push({ id: block.id, status: 'absente', problems: ['curation absente'] });
     continue;
   }
-  const txtPath = path.join(cacheDir, `${block.id}.txt`);
+  const txtPath = await exists(path.join(cacheDir, `${block.id}.fr.txt`))
+    ? path.join(cacheDir, `${block.id}.fr.txt`)
+    : path.join(cacheDir, `${block.id}.txt`);
   if (!await exists(txtPath)) {
     rows.push({ id: block.id, status: 'échec', problems: ['source .txt absente (relancer fetch-quiz-sources)'] });
     continue;

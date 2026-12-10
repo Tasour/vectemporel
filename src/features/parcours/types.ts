@@ -39,6 +39,11 @@ export interface QuizQuestion {
    * Les mauvaises réponses deviennent ainsi du savoir, pas des pièges.
    */
   why?: Record<string, string>;
+  /**
+   * Figure emblématique du bloc : au moins une question en porte une. C'est
+   * elle qu'on retient pour rattacher la période à un visage.
+   */
+  figure?: { name: string; role: string };
 }
 
 /** Quizz d'un bloc : dix questions validées, ou rien du tout. */

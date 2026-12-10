@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Dans quelle ville Martin de Tours est-il né ?",
+      "question": "Dans quelle ville Martin naît-il vers 316 ?",
       "options": [
         "Savaria",
-        "Pavie",
-        "Amiens",
-        "Poitiers"
+        "Poitiers",
+        "Trèves",
+        "Amiens"
       ],
       "answer": 0,
-      "evidence": "Martin de Tours, aussi nommé Martin le Miséricordieux, né vers 316 dans l'Empire romain, plus précisément à Savaria, dans la province romaine de Pannonie (actuelle Hongrie), et mort à Candes, en Gaule celtique, le 8 novembre 397, est l'un des principaux saints de la chrétienté et le plus célèbre des évêques de Tours avec Grégoire de Tours.",
-      "kind": "place",
+      "evidence": "Martin de Tours, aussi nommé Martin le Miséricordieux, né vers 316 dans l'Empire romain, plus précisément à Savaria, dan",
+      "kind": "person",
+      "f": "Martin de Tours",
+      "frole": "évêque de Tours, né à Savaria",
       "why": {
-        "Savaria": "Savaria, en Pannonie, correspond à l'actuelle Szombathely, en Hongrie.",
-        "Pavie": "Pavie est la ville où son père est muté, en Italie du Nord.",
-        "Amiens": "Amiens est la ville du partage du manteau.",
-        "Poitiers": "Poitiers est la ville où il rejoint l'évêque Hilaire."
+        "Savaria": "Il naît à Savaria, en Pannonie.",
+        "Poitiers": "Tours est son siège épiscopal.",
+        "Trèves": "Poitiers accueille saint Hilaire.",
+        "Amiens": "Trèves est une capitale impériale."
       }
     },
     {

@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "Combien de morts la politique du Kampuchéa démocratique cause-t-elle ?",
+      "o": ["entre 1,5 et 2 millions", "entre 100 000 et 300 000", "entre 5 et 6 millions", "entre 3 et 4 millions"],
+      "a": 0,
+      "e": "dont la politique cause entre 1,5 et 2 millions de morts",
+      "kind": "number",
+      "w": [
+        "Le bilan est estimé entre 1,5 et 2 millions de morts.",
+        "Cent à trois cent mille sous-estiment massivement.",
+        "Cinq à six millions dépassent la population de l'époque.",
+        "Trois à quatre millions correspondent à des estimations hautes."
+      ]
+    },
+    {
+      "q": "Quelle part de la population représente le chiffre de 1,7 million retenu par Yale ?",
+      "o": ["21 %", "10 %", "35 %", "50 %"],
+      "a": 0,
+      "e": "soit 21 % de la population cambodgienne de l'époque",
+      "kind": "number",
+      "w": [
+        "Yale retient 1,7 million de morts, soit 21 % de la population.",
+        "Dix pour cent divisent le bilan par deux.",
+        "Trente-cinq pour cent dépassent l'estimation.",
+        "Cinquante pour cent sont hors de proportion."
+      ]
+    },
+    {
+      "q": "De quel pays provient l'essentiel de l'aide étrangère aux Khmers rouges ?",
+      "o": ["la Chine", "l'Union soviétique", "le Viêt Nam", "les États-Unis"],
+      "a": 0,
+      "e": "On estime qu'au moins 90 % de l'aide étrangère aux Khmers rouges provient de la Chine",
+      "kind": "place",
+      "w": [
+        "La Chine fournit au moins 90 % de l'aide étrangère.",
+        "L'URSS soutient le Viêt Nam, adversaire du régime.",
+        "Le Viêt Nam envahit le Cambodge en 1978.",
+        "Les États-Unis bombardent le pays mais n'aident pas le régime."
+      ]
+    },
+    {
+      "q": "Quel prétexte est donné aux habitants pour évacuer Phnom Penh ?",
+      "o": ["un bombardement de la ville par les États-Unis", "une offensive vietnamienne", "une famine imminente", "un typhon"],
+      "a": 0,
+      "e": "afin d'échapper à un prochain bombardement de la ville par les États-Unis",
+      "kind": "concept",
+      "w": [
+        "Les soldats annoncent un bombardement américain imminent.",
+        "Aucune offensive vietnamienne n'est invoquée.",
+        "La famine n'est pas le prétexte annoncé aux habitants.",
+        "Aucun typhon n'est mentionné."
+      ]
+    },
+    {
+      "q": "Quel quota de paddy est fixé par hectare dans le plan de 1976 ?",
+      "o": ["trois tonnes", "une tonne", "six tonnes", "dix tonnes"],
+      "a": 0,
+      "e": "la population se voit fixer un quota de trois tonnes de paddy de riz à l'hectare",
+      "kind": "number",
+      "w": [
+        "Le quota est de trois tonnes, un triplement par rapport à 1970.",
+        "Une tonne correspond au niveau antérieur.",
+        "Six tonnes doublent un objectif déjà irréaliste.",
+        "Dix tonnes sont hors de portée des rizières."
+      ]
+    },
+    {
+      "q": "Quand la qualification de génocide est-elle reconnue en droit international ?",
+      "o": ["2018", "1979", "2004", "2010"],
+      "a": 0,
+      "e": "Ce n'est qu'en novembre 2018, lors d'une nouvelle condamnation de Khieu Samphân et Nuon Chea, que la qualification de génocide est reconnue sur le plan du droit international",
+      "kind": "date",
+      "w": [
+        "La qualification est reconnue en novembre 2018.",
+        "1979 est le procès politique organisé par les Vietnamiens.",
+        "2004 est la création des Chambres extraordinaires.",
+        "2010 est la condamnation de Douch."
+      ]
+    },
+    {
+      "q": "Quelles minorités sont reconnues victimes de génocide par le tribunal ?",
+      "o": ["les Vietnamiens et les Chams", "les Chinois et les Khmers Loeu", "les Thaïs et les Lao", "les Japonais et les Coréens"],
+      "a": 0,
+      "e": "sont ainsi admis un génocide des Vietnamiens et un génocide des Chams",
+      "kind": "concept",
+      "w": [
+        "Le jugement reconnaît un génocide des Vietnamiens et un des Chams.",
+        "Les Chinois et les Khmers Loeu sont persécutés, sans qualification ici.",
+        "Les Thaïs et les Lao ne sont pas visés par ce jugement.",
+        "Les Japonais et les Coréens ne vivent pas au Cambodge."
+      ]
+    },
+    {
+      "q": "Quelle peine punit la négation du génocide au Cambodge ?",
+      "o": ["de 1 à 5 ans de prison", "de 5 à 10 ans de prison", "de 10 à 20 ans de prison", "la réclusion à perpétuité"],
+      "a": 0,
+      "e": "Le déni ou la minimisation du génocide est un crime passible d'une peine de 1 à 5 ans de prison",
+      "kind": "concept",
+      "w": [
+        "La loi prévoit de 1 à 5 ans de prison.",
+        "Cinq à dix ans dépassent la peine prévue.",
+        "Dix à vingt ans ne correspondent pas au texte.",
+        "La perpétuité n'est pas encourue pour ce délit."
+      ]
+    },
+    {
+      "q": "Quand Ta Mok meurt-il en prison, avant son procès ?",
+      "o": ["2006", "1999", "2010", "2018"],
+      "a": 0,
+      "e": "Capturé en 1999, Ta Mok est mort en prison en 2006 avant de pouvoir être jugé.",
+      "kind": "date",
+      "w": [
+        "Ta Mok meurt en 2006, avant tout jugement.",
+        "1999 est l'année de sa capture.",
+        "2010 est la condamnation de Douch.",
+        "2018 est le jugement pour génocide."
+      ]
+    },
+    {
+      "q": "Quelle fourchette les estimations du nombre de morts couvrent-elles ?",
+      "o": ["entre 250 000 et 3 100 000", "entre 50 000 et 200 000", "entre 4 et 5 millions", "entre 10 000 et 100 000"],
+      "a": 0,
+      "e": "Il varie entre 250000 et 3100000 morts pour la période allant d'avril 1975 à janvier 1979",
+      "kind": "number",
+      "w": [
+        "Les estimations vont de 250 000 à 3,1 millions de morts.",
+        "Cinquante à deux cent mille sont bien trop bas.",
+        "Quatre à cinq millions dépassent les plus hautes estimations.",
+        "Dix à cent mille ignorent l'ampleur du bilan."
+      ]
+    }
+  ]
+}

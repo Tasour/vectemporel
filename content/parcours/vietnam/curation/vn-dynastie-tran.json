@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année la dynastie Trần commence-t-elle à diriger le Đại Việt ?",
+      "options": [
+        "1225",
+        "1009",
+        "1407",
+        "1428"
+      ],
+      "answer": 0,
+      "evidence": "fut une dynastie vietnamienne qui dirigea le pays (connu à l'époque sous le nom de Đại Việt) de 1225 à 1400",
+      "kind": "date",
+      "why": {
+        "1009": "1009 est l'avènement de la dynastie Lý.",
+        "1225": "1225 est l'avènement de Trần Thái Tông.",
+        "1407": "1407 marque l'occupation du pays par les Ming.",
+        "1428": "1428 est la fondation de la dynastie Lê."
+      }
+    },
+    {
+      "question": "Combien d'empereurs la dynastie Trần compte-t-elle ?",
+      "options": [
+        "Treize",
+        "Onze",
+        "Douze",
+        "Quinze"
+      ],
+      "answer": 0,
+      "evidence": "Les Empereurs Trần sont au nombre de treize et leur règne dure 175 ans.",
+      "kind": "number",
+      "why": {
+        "Treize": "Treize empereurs se succèdent de 1225 à 1400.",
+        "Onze": "Onze est le nombre d'empereurs Lý avec l'impératrice.",
+        "Douze": "Douze ne correspond pas au décompte des Trần.",
+        "Quinze": "Quinze est supérieur au nombre réel d'empereurs Trần."
+      }
+    },
+    {
+      "question": "Combien d'années le règne des Trần couvre-t-il au total ?",
+      "options": [
+        "175 ans",
+        "225 ans",
+        "400 ans",
+        "33 ans"
+      ],
+      "answer": 0,
+      "evidence": "Les Empereurs Trần sont au nombre de 13 et totalisent (175 ans de règne)",
+      "kind": "number",
+      "why": {
+        "175 ans": "Les treize empereurs Trần totalisent 175 ans de règne.",
+        "225 ans": "225 ans est la durée attribuée à la dynastie Lý.",
+        "400 ans": "400 ans est la durée cumulée des Lý et des Trần.",
+        "33 ans": "33 ans est la durée du seul règne de Trần Thái Tông."
+      }
+    },
+    {
+      "question": "Quel roi fonde la dynastie Trần en renversant les Lý ?",
+      "options": [
+        "Trần Thái Tông",
+        "Trần Thánh Tông",
+        "Trần Nhân Tông",
+        "Trần Anh Tông"
+      ],
+      "answer": 0,
+      "evidence": "La dynastie débuta lorsque le roi Trần Thái Tông monta sur le trône après avoir renversé la dynastie Lý et régna pendant 33 ans.",
+      "kind": "person",
+      "why": {
+        "Trần Thái Tông": "Trần Thái Tông fonde la dynastie et règne 33 ans.",
+        "Trần Thánh Tông": "Trần Thánh Tông est son fils, empereur de 1258 à 1278.",
+        "Trần Nhân Tông": "Trần Nhân Tông règne de 1278 à 1293.",
+        "Trần Anh Tông": "Trần Anh Tông règne de 1293 à 1314."
+      }
+    },
+    {
+      "question": "Qui remporte la bataille du Bạch Đằng en 1288 ?",
+      "options": [
+        "Trần Hưng Đạo",
+        "Trần Thái Tông",
+        "Trần Thánh Tông",
+        "Hồ Quý Ly"
+      ],
+      "answer": 0,
+      "evidence": "la plus importante étant celle de la bataille du Bạch Đằng, remportée par le prince Trần Hưng Đạo en 1288",
+      "kind": "person",
+      "why": {
+        "Trần Hưng Đạo": "Le prince Trần Hưng Đạo écrase la flotte mongole en 1288.",
+        "Trần Thái Tông": "Trần Thái Tông règne au XIIIe siècle, avant ces batailles.",
+        "Trần Thánh Tông": "Trần Thánh Tông est empereur de 1258 à 1278.",
+        "Hồ Quý Ly": "Hồ Quý Ly renverse les Trần en 1400."
+      }
+    },
+    {
+      "question": "En quelle année les Trần obtiennent-ils la cession de Hué ?",
+      "options": [
+        "1307",
+        "1288",
+        "1400",
+        "1471"
+      ],
+      "answer": 0,
+      "evidence": "En 1307, ils parviennent à se faire céder Hué.",
+      "kind": "date",
+      "why": {
+        "1288": "1288 est la victoire du Bạch Đằng contre les Mongols.",
+        "1307": "En 1307, les Trần se font céder Hué par les Chams.",
+        "1400": "1400 est la chute de la dynastie Trần.",
+        "1471": "1471 est la prise de Vijaya par les Viêt, bien plus tard."
+      }
+    },
+    {
+      "question": "Qui force l'empereur Trần Thiếu Đế à abdiquer en 1400 ?",
+      "options": [
+        "Hồ Quý Ly",
+        "Trần Nghệ Tông",
+        "Dương Nhật Lễ",
+        "Trần Duệ Tông"
+      ],
+      "answer": 0,
+      "evidence": "forcé d'abdiquer en faveur de son grand-père maternel, l'intrigant Hồ Quý Ly, fondateur de la petite dynastie Hồ",
+      "kind": "person",
+      "why": {
+        "Hồ Quý Ly": "Hồ Quý Ly, grand-père maternel de Thiếu Đế, fonde la dynastie Hồ.",
+        "Trần Nghệ Tông": "Trần Nghệ Tông règne de 1370 à 1372.",
+        "Dương Nhật Lễ": "Dương Nhật Lễ est un usurpateur de 1369-1370.",
+        "Trần Duệ Tông": "Trần Duệ Tông règne de 1372 à 1377."
+      }
+    },
+    {
+      "question": "Quel courant de pensée les Trần mettent-ils en valeur au détriment du bouddhisme ?",
+      "options": [
+        "Le confucianisme",
+        "Le taoïsme",
+        "Le brahmanisme",
+        "L'animisme"
+      ],
+      "answer": 0,
+      "evidence": "c'est davantage le confucianisme qui est mis en valeur plutôt que le bouddhisme",
+      "kind": "concept",
+      "why": {
+        "Le confucianisme": "La pression confucéenne se renforce sous les Trần.",
+        "Le taoïsme": "Le taoïsme reste marginal dans l'État confucéen.",
+        "Le brahmanisme": "Le brahmanisme est la religion du Champā.",
+        "L'animisme": "L'animisme relève des cultes populaires, non de l'État."
+      }
+    },
+    {
+      "question": "Contre quel adversaire les Trần remportent-ils trois victoires ?",
+      "options": [
+        "Les Mongols",
+        "Les Chams",
+        "Les Ming",
+        "Les Siamois"
+      ],
+      "answer": 0,
+      "evidence": "Les Trần connurent trois victoires contre les Mongols",
+      "kind": "event",
+      "why": {
+        "Les Mongols": "Trois victoires repoussent les invasions mongoles.",
+        "Les Chams": "Les Chams sont des adversaires du Sud, pas les Mongols.",
+        "Les Ming": "Les Ming occupent le pays après 1407.",
+        "Les Siamois": "Les Siamois menacent le pays plus tardivement."
+      }
+    },
+    {
+      "question": "Combien d'années couvre l'ensemble des dynasties Lý et Trần ?",
+      "options": [
+        "Quatre cents ans",
+        "Trois cents ans",
+        "Cinq cents ans",
+        "Deux cents ans"
+      ],
+      "answer": 0,
+      "evidence": "pendant quatre cents ans, c'est-à-dire les 225 années des Lý et les 175 années des Trần",
+      "kind": "number",
+      "why": {
+        "Quatre cents ans": "Les 225 années des Lý et les 175 des Trần font quatre cents ans.",
+        "Trois cents ans": "Trois cents ans sous-estime la durée des deux dynasties.",
+        "Cinq cents ans": "Cinq cents ans la surestime nettement.",
+        "Deux cents ans": "Deux cents ans correspond à la seule dynastie des Trần."
+      }
+    }
+  ]
+}

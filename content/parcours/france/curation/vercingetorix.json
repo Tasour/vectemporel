@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "De quel peuple celte Vercingétorix est-il le roi ?",
+      "question": "Sur quel territoire Vercingétorix naît-il vers -82 ?",
       "options": [
-        "Arvernes",
-        "Éduens",
-        "Helvètes",
-        "Séquanes"
+        "Le territoire arverne",
+        "Le territoire éduen",
+        "Le territoire sénon",
+        "Le territoire helvète"
       ],
       "answer": 0,
-      "evidence": "Vercingétorix, né aux environs de -82 sur le territoire arverne, l'actuelle Auvergne, et mort à l'automne -46 dans une prison de Rome, est le chef et le roi du peuple celte des Arvernes.",
+      "evidence": "Vercingétorix, né aux environs de -82 sur le territoire arverne, l'actuelle Auvergne, et mort à l'",
       "kind": "person",
+      "f": "Vercingétorix",
+      "frole": "chef arverne, né vers -82",
       "why": {
-        "Arvernes": "Il règne sur les Arvernes, le peuple de l'actuelle Auvergne.",
-        "Éduens": "Les Éduens sont les grands rivaux des Arvernes, alliés de Rome.",
-        "Helvètes": "Les Helvètes migrent en 58 av. J.-C., repoussés par César.",
-        "Séquanes": "Les Séquanes sont des voisins, alliés un temps aux Germains."
+        "Le territoire arverne": "Il naît sur le territoire arverne, l'actuelle Auvergne.",
+        "Le territoire éduen": "Les Éduens sont ses alliés puis rivaux.",
+        "Le territoire sénon": "Les Sénons fournissent Brennus.",
+        "Le territoire helvète": "Les Helvètes migrent en -58."
       }
     },
     {

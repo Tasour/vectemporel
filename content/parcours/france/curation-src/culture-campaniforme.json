@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "D'où vient le nom de la culture campaniforme ?",
+      "q": "Qui propose l'hypothèse liant le Campaniforme aux cultures des steppes ?",
       "o": [
-        "En forme typique de cloche",
-        "Village éponyme",
-        "Peuple antique",
-        "Type de hache"
+        "Marija Gimbutas",
+        "Gordon Childe",
+        "Colin Renfrew",
+        "Claude Lévi-Strauss"
       ],
       "a": 0,
-      "e": "Elle doit son nom aux gobelets céramiques en forme typique de cloche retrouvés dans les sépultures.",
-      "kind": "concept",
+      "e": "Une troisième hypothèse, due à Marija Gimbutas, établit un lien entre la culture campaniforme et certaines cultures",
+      "kind": "person",
+      "f": "Marija Gimbutas",
+      "frole": "archéologue, théoricienne de la diffusion steppique",
       "w": [
-        "Les vases en cloche renversée donnent le nom à la culture.",
-        "Aucun village ne porte ce nom.",
-        "Aucun peuple antique n'est appelé campaniforme.",
-        "La hache n'est pas en cause."
+        "Gimbutas relie le Campaniforme aux cultures des steppes.",
+        "Childe théorise la révolution néolithique.",
+        "Renfrew défend une diffusion proche-orientale.",
+        "Lévi-Strauss est anthropologue, non archéologue."
       ]
     },
     {

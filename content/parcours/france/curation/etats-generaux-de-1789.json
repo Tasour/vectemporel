@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Pour quelle raison Louis XVI convoque-t-il les états généraux en 1789 ?",
+      "question": "Quel roi convoque les états généraux le 8 août 1788 ?",
       "options": [
-        "Pour régler la crise financière",
-        "Pour déclarer la guerre à l'Autriche",
-        "Pour abolir la monarchie",
-        "Pour rédiger une constitution"
+        "Louis XVI",
+        "Charles X",
+        "Louis XIV",
+        "Louis XVIII"
       ],
       "answer": 0,
-      "evidence": "Cette assemblée des trois ordres (clergé, noblesse et tiers état) est convoquée par le roi pour régler la crise financière.",
-      "kind": "concept",
+      "evidence": "sont les et derniers états généraux du royaume de France, convoqués par le roi Louis XVI le 8 août 1788",
+      "kind": "person",
+      "f": "Louis XVI",
+      "frole": "roi qui convoque les états généraux",
       "why": {
-        "Pour régler la crise financière": "C'est le motif officiel de la convocation : le royaume est au bord de la banqueroute.",
-        "Pour déclarer la guerre à l'Autriche": "La guerre contre les monarchies européennes ne commence qu'en avril 1792.",
-        "Pour abolir la monarchie": "La royauté ne tombe qu'après la journée du 10 août 1792.",
-        "Pour rédiger une constitution": "Ce projet naît après coup, avec le serment du Jeu de paume du 20 juin 1789."
+        "Louis XVI": "Louis XVI convoque l'assemblée en 1788.",
+        "Charles X": "Charles X règne de 1824 à 1830.",
+        "Louis XIV": "Louis XIV règne jusqu'en 1715.",
+        "Louis XVIII": "Louis XVIII règne après 1814."
       }
     },
     {

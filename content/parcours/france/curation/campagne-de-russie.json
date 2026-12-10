@@ -83,6 +83,7 @@
       "answer": 0,
       "evidence": "évoquée par Piotr Ilitch Tchaïkovski dans son Ouverture 1812",
       "kind": "person",
+      "f": "Tchaïkovski",
       "why": {
         "Tchaïkovski": "Tchaïkovski compose l'Ouverture 1812.",
         "Moussorgski": "Moussorgski écrit Boris Godounov.",

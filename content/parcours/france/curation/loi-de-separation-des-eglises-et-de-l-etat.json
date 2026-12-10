@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "à l'initiative du député républicain-socialiste Aristide Briand",
       "kind": "person",
+      "f": "Aristide Briand",
       "why": {
         "Aristide Briand": "Briand rapporte la loi et négocie son application.",
         "Jean Jaurès": "Jaurès est un socialiste, non rapporteur du texte.",

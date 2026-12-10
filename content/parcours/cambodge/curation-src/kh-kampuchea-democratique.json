@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quel est le nom officiel du Cambodge entre 1975 et 1979 ?",
+      "o": [
+        "le Kampuchéa démocratique",
+        "la République khmère",
+        "la République populaire du Kampuchéa",
+        "le royaume du Cambodge"
+      ],
+      "a": 0,
+      "e": "Le Kampuchéa démocratique (soit le Cambodge démocratique) est le nom officiel du Cambodge entre 1975 et 1979, dirigé par les Khmers rouges.",
+      "kind": "concept",
+      "w": [
+        "Le régime khmer rouge prend ce nom officiel de 1975 à 1979.",
+        "La République khmère existe de 1970 à 1975.",
+        "La République populaire du Kampuchéa naît en 1979.",
+        "Le royaume est restauré en 1993."
+      ]
+    },
+    {
+      "q": "Quel prétexte les Khmers rouges donnent-ils pour évacuer Phnom Penh ?",
+      "o": [
+        "un prochain bombardement américain",
+        "une épidémie de peste",
+        "une offensive vietnamienne",
+        "un typhon"
+      ],
+      "a": 0,
+      "e": "les Khmers rouges, suivant en cela le plan défini par Pol Pot, évacuent la totalité de la population de Phnom Penh, en prétextant un prochain bombardement américain",
+      "kind": "concept",
+      "w": [
+        "Ils invoquent un bombardement américain imminent.",
+        "Aucune épidémie n'est alléguée.",
+        "L'offensive vietnamienne vient de l'est, pas de la ville.",
+        "Aucun typhon n'est mentionné."
+      ]
+    },
+    {
+      "q": "Quelle part de la population périt sous le Kampuchéa démocratique ?",
+      "o": [
+        "environ un quart",
+        "un dixième",
+        "la moitié",
+        "un tiers"
+      ],
+      "a": 0,
+      "e": "environ un quart de la population cambodgienne périt entre 1975 et 1979, ce qui représente entre un et deux millions de personnes",
+      "kind": "number",
+      "w": [
+        "Environ un quart de la population meurt, soit un à deux millions de personnes.",
+        "Un dixième sous-estime fortement le bilan.",
+        "La moitié dépasse les évaluations.",
+        "Un tiers est au-dessus de l'estimation retenue."
+      ]
+    },
+    {
+      "q": "Quel est le véritable organe de direction de l'État khmer rouge ?",
+      "o": [
+        "le Parti communiste du Kampuchéa",
+        "le Sangkum Reastr Niyum",
+        "le GRUNK",
+        "le Front uni national du Kampuchéa"
+      ],
+      "a": 0,
+      "e": "toute forme d'activité était soumise au contrôle du véritable organe de direction de l'État, le Parti communiste du Kampuchéa",
+      "kind": "concept",
+      "w": [
+        "Le Parti communiste du Kampuchéa dirige l'État en secret.",
+        "Le Sangkum est le mouvement de Sihanouk, dissous en 1970.",
+        "Le GRUNK est un gouvernement d'union en exil, non l'organe réel.",
+        "Le Front uni national est la coalition de 1970."
+      ]
+    },
+    {
+      "q": "Quelle part du territoire les Khmers rouges contrôlent-ils en 1973 ?",
+      "o": [
+        "les deux tiers",
+        "la moitié",
+        "un tiers",
+        "la totalité"
+      ],
+      "a": 0,
+      "e": "En 1973, les Khmers rouges contrôlent les deux tiers du territoire cambodgien",
+      "kind": "number",
+      "w": [
+        "Ils tiennent les deux tiers du pays dès 1973.",
+        "La moitié sous-estime leur emprise.",
+        "Un tiers correspond à la situation de 1970.",
+        "La totalité n'est atteinte qu'en avril 1975."
+      ]
+    },
+    {
+      "q": "Quelle décision monétaire le régime annonce-t-il le 19 septembre ?",
+      "o": [
+        "la suppression de la monnaie",
+        "la création du riel",
+        "la dévaluation du riel",
+        "l'adoption du dollar"
+      ],
+      "a": 0,
+      "e": "la suppression de la monnaie au Cambodge est annoncée le 19 septembre",
+      "kind": "concept",
+      "w": [
+        "Le régime supprime la monnaie et revient au troc.",
+        "Le riel existait déjà avant 1975.",
+        "Aucune dévaluation n'est décidée.",
+        "Le dollar n'a jamais cours au Kampuchéa démocratique."
+      ]
+    },
+    {
+      "q": "Que deviennent les écoles sous le Kampuchéa démocratique ?",
+      "o": [
+        "les écoles sont fermées",
+        "les écoles restent ouvertes aux citadins",
+        "les écoles deviennent des temples",
+        "les écoles sont réservées aux cadres du parti"
+      ],
+      "a": 0,
+      "e": "Les écoles sont fermées, voire transformées en entrepôts, centres d'interrogatoire",
+      "kind": "concept",
+      "w": [
+        "Les écoles ferment et servent d entrepôts ou de centres d interrogatoire.",
+        "Aucun enseignement n est maintenu pour les citadins.",
+        "Les bâtiments ne sont pas convertis en temples.",
+        "Les enfants des cadres ne sont pas scolarisés non plus."
+      ]
+    },
+    {
+      "q": "Quand le régime rompt-il officiellement ses relations avec le Viêt Nam ?",
+      "o": [
+        "1977",
+        "1975",
+        "1978",
+        "1979"
+      ],
+      "a": 0,
+      "e": "Le 31 décembre 1977, le Kampuchéa démocratique rompt officiellement ses relations avec le Viêt Nam.",
+      "kind": "date",
+      "w": [
+        "La rupture est officielle le 31 décembre 1977.",
+        "1975 est l'année de la prise de Phnom Penh.",
+        "1978 voit l'intensification du conflit, après la rupture.",
+        "1979 est l'invasion vietnamienne."
+      ]
+    },
+    {
+      "q": "Quel régime le Viêt Nam met-il en place en 1979 ?",
+      "o": [
+        "la République populaire du Kampuchéa",
+        "la République khmère",
+        "le royaume du Cambodge",
+        "le Front uni national du Kampuchéa"
+      ],
+      "a": 0,
+      "e": "quand le Viêt Nam envahit le Cambodge et mit en place le régime de la république populaire du Kampuchéa",
+      "kind": "concept",
+      "w": [
+        "Hanoï installe la République populaire du Kampuchéa.",
+        "La République khmère est le régime antérieur, de 1970 à 1975.",
+        "Le royaume ne revient qu'en 1993.",
+        "Le Front uni national est une coalition, non un régime."
+      ]
+    },
+    {
+      "q": "Qui constitue la vitrine politique des Khmers rouges en 1975 ?",
+      "o": [
+        "Khieu Samphân",
+        "Pol Pot",
+        "Nuon Chea",
+        "Son Sen"
+      ],
+      "a": 0,
+      "e": "Khieu Samphân, Hu Nim et Hou Yuon (ce dernier ayant sûrement été éliminé dès avril 1975) constituent la vitrine politique des Khmers rouges",
+      "kind": "person",
+      "w": [
+        "Khieu Samphân incarne la façade officielle du régime.",
+        "Pol Pot agit d'abord dans l'ombre, comme chef réel.",
+        "Nuon Chea est le « frère numéro deux ».",
+        "Son Sen dirige l'armée, non la vitrine politique."
+      ]
+    }
+  ]
+}

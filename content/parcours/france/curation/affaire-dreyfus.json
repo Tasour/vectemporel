@@ -47,6 +47,7 @@
       "answer": 0,
       "evidence": "la publication d'un pamphlet dreyfusard par Émile Zola, « J'accuse…! »",
       "kind": "person",
+      "f": "Émile Zola",
       "why": {
         "Émile Zola": "Zola publie sa lettre ouverte dans L'Aurore.",
         "Victor Hugo": "Hugo meurt en 1885.",

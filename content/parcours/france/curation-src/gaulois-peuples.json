@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "Près de quelle ville vivait le peuple mentionné par Hécatée de Milet ?",
+      "q": "Quel chef arverne mène la coalition gauloise défaite à Alésia ?",
       "o": [
-        "Massilia",
-        "Lutetia",
-        "Narbo",
-        "Burdigala"
+        "Vercingétorix",
+        "Lucterios",
+        "Brennus",
+        "Divico"
       ],
       "a": 0,
-      "e": "qui parlait d'un peuple vivant près de Massilia (actuelle Marseille)",
-      "kind": "place",
+      "e": "culmina avec la défaite d'une coalition gauloise menée par l'Arverne Vercingétorix, à Alésia, en -52",
+      "kind": "person",
+      "f": "Vercingétorix",
+      "frole": "chef arverne de la coalition de -52",
       "w": [
-        "Massilia, l'actuelle Marseille, est la cité grecque de référence.",
-        "Lutetia est l'actuelle Paris.",
-        "Narbo est Narbonne.",
-        "Burdigala est Bordeaux."
+        "Vercingétorix unifie une partie des peuples gaulois contre César.",
+        "Lucterios défend Cahors contre les Romains.",
+        "Brennus prend Rome vers -390.",
+        "Divico commande les Helvètes en -58."
       ]
     },
     {

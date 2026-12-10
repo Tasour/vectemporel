@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Combien d'États membres l'Union européenne compte-t-elle depuis 2020 ?",
+      "question": "Quelle personnalité est citée parmi les pères de la construction européenne ?",
       "options": [
-        "Vingt-sept",
-        "Vingt-huit",
-        "Vingt-cinq",
-        "Trente"
+        "Jean Monnet",
+        "François Mitterrand",
+        "Margaret Thatcher",
+        "Charles de Gaulle"
       ],
       "answer": 0,
-      "evidence": "États européens (au nombre de vingt-sept depuis 2020)",
-      "kind": "number",
+      "evidence": "comme Konrad Adenauer, Jean Monnet et Alcide De Gasperi, six États créent en 1951 la Communauté européenne du char",
+      "kind": "person",
+      "f": "Jean Monnet",
+      "frole": "père de la construction européenne",
       "why": {
-        "Vingt-sept": "Vingt-sept après le départ du Royaume-Uni.",
-        "Vingt-huit": "Vingt-huit jusqu'en 2020.",
-        "Vingt-cinq": "Vingt-cinq en 2004-2006.",
-        "Trente": "Trente n'a jamais été atteint."
+        "Jean Monnet": "Jean Monnet inspire la CECA.",
+        "François Mitterrand": "Mitterrand arrive en 1981.",
+        "Margaret Thatcher": "Thatcher refuse l'intégration.",
+        "Charles de Gaulle": "De Gaulle critique les institutions supranationales."
       }
     },
     {

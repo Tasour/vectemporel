@@ -65,6 +65,7 @@
       "answer": 0,
       "evidence": "Il est élu pape le 26 décembre 795, le jour même de l'enterrement de son prédécesseur, Adrien Ier.",
       "kind": "person",
+      "f": "Adrien Ier",
       "why": {
         "Adrien Ier": "Adrien Ier meurt en 795 et Léon III est élu le jour de ses funérailles.",
         "Étienne III": "Étienne III est pape au VIIIe siècle, avant Adrien Ier.",

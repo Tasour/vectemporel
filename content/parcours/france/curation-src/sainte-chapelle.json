@@ -1,39 +1,41 @@
 {
   "questions": [
     {
-      "q": "Quelle relique la Sainte-Chapelle est-elle construite pour abriter ?",
+      "q": "Quel roi veut disposer d'un lieu de prière tranquille à l'origine de la Sainte-Chapelle ?",
       "o": [
-        "La Sainte Couronne d'épines",
-        "Le suaire de Turin",
-        "La chape de saint Martin",
-        "Le manteau de la Vierge"
+        "Louis IX",
+        "Philippe Auguste",
+        "Charles V",
+        "Louis XI"
       ],
       "a": 0,
-      "e": "à la demande de saint Louis afin d’abriter la Sainte Couronne d’épines",
-      "kind": "concept",
+      "e": "L'on pense que c'est la volonté de Louis IX de disposer d'un lieu de prière tranquille qui motive ce parti",
+      "kind": "person",
+      "f": "Louis IX",
+      "frole": "roi à l'origine de la Sainte-Chapelle",
       "w": [
-        "La Couronne d'épines, achetée à Byzance, est la relique principale.",
-        "Le suaire de Turin n'a jamais été en France.",
-        "La chape de saint Martin est à Tours, puis à Aix-la-Chapelle.",
-        "Aucun manteau de la Vierge n'est conservé là."
+        "Louis IX, futur saint Louis, commande l'édifice.",
+        "Philippe Auguste règne avant lui.",
+        "Charles V transforme le Louvre.",
+        "Louis XI règne au XVe siècle."
       ]
     },
     {
-      "q": "À partir de quelle année Louis IX acquiert-il les reliques de la Passion ?",
+      "q": "Qu'est-ce qui justifie l'aménagement de la chapelle haute ?",
       "o": [
-        "1239",
-        "1242",
-        "1270",
-        "1297"
+        "Ces reliques",
+        "La vue sur la Seine",
+        "Le logement des chanoines",
+        "Le trésor royal"
       ],
       "a": 0,
-      "e": "diverses autres reliques de la Passion qu’il avait acquises à partir de 1239",
-      "kind": "date",
+      "e": "C'est pour ces reliques qui constituent, selon l'expression de l'historien Jean Richard, le palladium (« bouclier sacré ») du royaume de France, qu'est aménagée la chapelle haute.",
+      "kind": "concept",
       "w": [
-        "1239 : l'achat des reliques précède la construction.",
-        "1242 : c'est le début de la construction.",
-        "1270 : c'est sa mort.",
-        "1297 : c'est sa canonisation."
+        "La chapelle haute est construite autour des reliques de la Passion.",
+        "La vue n'est pas la raison de son élévation.",
+        "Les chanoines occupent le collège, pas la chapelle haute.",
+        "Le trésor royal n'explique pas cet aménagement."
       ]
     },
     {
@@ -163,21 +165,21 @@
       ]
     },
     {
-      "q": "En quelle année la Sainte-Chapelle devient-elle dépôt d'archives ?",
+      "q": "En quoi la Sainte-Chapelle est-elle transformée vers 1790 ?",
       "o": [
-        "1797",
-        "1790",
-        "1836",
-        "1862"
+        "En siège du Club de la Sainte-Chapelle",
+        "En musée",
+        "En entrepôt de sel",
+        "En caserne"
       ],
       "a": 0,
-      "e": "En 1797, elle est transformée en dépôt d'archives du Palais de Justice",
-      "kind": "date",
+      "e": "a été fermée au culte vers 1790, puis vidée de tout son contenu et détournée en siège du Club de la Sainte-Chapelle",
+      "kind": "event",
       "w": [
-        "1797 : elle sert de dépôt d'archives.",
-        "1790 : le culte y est fermé.",
-        "1836 : son sauvetage est décidé.",
-        "1862 : elle est classée."
+        "Elle sert de siège au Club de la Sainte-Chapelle.",
+        "Le musée n'existe pas encore à cet emplacement.",
+        "Aucun entrepôt de sel n'est mentionné.",
+        "Aucune caserne n'y est installée."
       ]
     }
   ]

@@ -11,6 +11,7 @@
       "answer": 0,
       "evidence": "Le siège d'Alésia est une bataille décisive de la fin de la guerre des Gaules qui voit la défaite d'une coalition de peuples gaulois menée par Vercingétorix face à l'armée romaine de Jules César.",
       "kind": "person",
+      "f": "Vercingétorix",
       "why": {
         "Vercingétorix": "Vercingétorix fédère les peuples gaulois révoltés contre César.",
         "Bituitos": "Bituitos est un roi arverne vaincu en -121, bien avant Alésia.",

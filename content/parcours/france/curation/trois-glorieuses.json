@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "le roi Charles X tente par un coup de force constitutionnel",
       "kind": "person",
+      "f": "Charles X",
       "why": {
         "Charles X": "Charles X publie les ordonnances de juillet.",
         "Louis XVIII": "Louis XVIII meurt en 1824.",

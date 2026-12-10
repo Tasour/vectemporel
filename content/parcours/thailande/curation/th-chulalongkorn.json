@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année meurt le roi Chulalongkorn ?",
+      "options": [
+        "1910",
+        "1868",
+        "1853",
+        "1895"
+      ],
+      "answer": 0,
+      "evidence": "Il meurt le 23 octobre 1910",
+      "kind": "date",
+      "why": {
+        "1853": "1853 est son année de naissance.",
+        "1868": "1868 est le début de son règne.",
+        "1895": "1895 est l'année de l'abolition de l'esclavage.",
+        "1910": "Il meurt le 23 octobre 1910, après un long règne."
+      }
+    },
+    {
+      "question": "Quel rang Rama V occupe-t-il dans la dynastie Chakri ?",
+      "options": [
+        "Le cinquième",
+        "Le premier",
+        "Le troisième",
+        "Le neuvième"
+      ],
+      "answer": 0,
+      "evidence": "Il est le cinquième roi de la dynastie Chakri",
+      "kind": "number",
+      "why": {
+        "Le cinquième": "Il est le cinquième souverain de la dynastie.",
+        "Le premier": "Le premier roi Chakri est Rama Ier, en 1782.",
+        "Le troisième": "Le troisième règne au début du XIXe siècle.",
+        "Le neuvième": "Rama IX, le neuvième, est Bhumibol Adulyadej."
+      }
+    },
+    {
+      "question": "Qui est le père de Chulalongkorn ?",
+      "options": [
+        "Rama IV",
+        "Rama III",
+        "Rama Ier",
+        "Rama VI"
+      ],
+      "answer": 0,
+      "evidence": "Fils aîné du roi Rama IV, il est né à Bangkok le 20 septembre 1853.",
+      "kind": "person",
+      "why": {
+        "Rama IV": "Il est le fils aîné de Rama IV, roi avant lui.",
+        "Rama III": "Rama III précède Rama IV.",
+        "Rama Ier": "Rama Ier fonde la dynastie en 1782.",
+        "Rama VI": "Rama VI lui succède en 1910."
+      }
+    },
+    {
+      "question": "En quelle année l'esclavage est-il aboli au Siam ?",
+      "options": [
+        "1895",
+        "1874",
+        "1885",
+        "1909"
+      ],
+      "answer": 0,
+      "evidence": "est aboli le 31 mars 1895",
+      "kind": "date",
+      "why": {
+        "1874": "1874 est l'année de fondation du musée national.",
+        "1885": "1885 voit l'organisation des services postaux.",
+        "1895": "L'esclavage est aboli le 31 mars 1895.",
+        "1909": "1909 est le traité anglo-siamois sur les frontières malaises."
+      }
+    },
+    {
+      "question": "En quelle année les services postaux sont-ils organisés ?",
+      "options": [
+        "1885",
+        "1893",
+        "1895",
+        "1902"
+      ],
+      "answer": 0,
+      "evidence": "il organise les services postaux (1885)",
+      "kind": "date",
+      "why": {
+        "1885": "Les postes sont organisées en 1885.",
+        "1893": "1893 est l'année des chemins de fer.",
+        "1895": "1895 voit l'abolition de l'esclavage.",
+        "1902": "1902 est l'introduction des billets de banque."
+      }
+    },
+    {
+      "question": "En quelle année le système décimal est-il imposé ?",
+      "options": [
+        "1908",
+        "1902",
+        "1895",
+        "1874"
+      ],
+      "answer": 0,
+      "evidence": "le système décimal imposé en 1908",
+      "kind": "date",
+      "why": {
+        "1874": "1874 est l'année du musée national.",
+        "1895": "1895 est l'année de l'abolition de l'esclavage.",
+        "1902": "1902 est l'année des billets de banque.",
+        "1908": "Le système décimal est imposé en 1908."
+      }
+    },
+    {
+      "question": "À quel pays le Siam cède-t-il des territoires frontaliers de la Malaisie ?",
+      "options": [
+        "Au Royaume-Uni",
+        "À la France",
+        "Aux Pays-Bas",
+        "Au Portugal"
+      ],
+      "answer": 0,
+      "evidence": "et des territoires frontaliers de la Malaisie au Royaume-Uni (Traité anglo-siamois de 1909)",
+      "kind": "place",
+      "why": {
+        "Au Royaume-Uni": "Le traité anglo-siamois de 1909 cède ces territoires au Royaume-Uni.",
+        "À la France": "La France reçoit des territoires cambodgiens et laotiens.",
+        "Aux Pays-Bas": "Les Pays-Bas n'ont pas de frontière avec le Siam.",
+        "Au Portugal": "Le Portugal n'est pas concerné par ces cessions."
+      }
+    },
+    {
+      "question": "Quel expert en droit Rama V nomme-t-il conseiller général ?",
+      "options": [
+        "Gustave Rolin-Jaequemyns",
+        "Anna Leonowens",
+        "Sunandha Kumariratana",
+        "Nibha Nobhadol"
+      ],
+      "answer": 0,
+      "evidence": "Il nomme Gustave Rolin-Jaequemyns conseiller général.",
+      "kind": "person",
+      "why": {
+        "Gustave Rolin-Jaequemyns": "Rolin-Jaequemyns conseille le roi en droit international.",
+        "Anna Leonowens": "Anna Leonowens est la gouvernante britannique de Rama V.",
+        "Sunandha Kumariratana": "Sunandha Kumariratana est l'une de ses épouses.",
+        "Nibha Nobhadol": "Nibha Nobhadol est sa fille, destinataire de ses lettres."
+      }
+    },
+    {
+      "question": "À quel prix le Siam conserve-t-il son indépendance sous Rama V ?",
+      "options": [
+        "Au prix de concessions territoriales",
+        "Au prix d'une alliance avec le Japon",
+        "Au prix d'un protectorat français",
+        "Au prix de sa capitale"
+      ],
+      "answer": 0,
+      "evidence": "préserve l'indépendance de son pays, au prix de concessions territoriales",
+      "kind": "concept",
+      "why": {
+        "Au prix de concessions territoriales": "Il sauve l'indépendance en abandonnant des territoires.",
+        "Au prix d'une alliance avec le Japon": "Aucune alliance japonaise n'est mentionnée sous son règne.",
+        "Au prix d'un protectorat français": "Le Siam ne devient jamais protectorat.",
+        "Au prix de sa capitale": "Bangkok reste la capitale du royaume."
+      }
+    },
+    {
+      "question": "Quel jour de l'année est férié en l'honneur de Rama V ?",
+      "options": [
+        "Le 23 octobre",
+        "Le 20 septembre",
+        "Le 31 mars",
+        "Le 6 mai"
+      ],
+      "answer": 0,
+      "evidence": "Le 23 octobre, anniversaire de sa mort, est jour férié.",
+      "kind": "event",
+      "why": {
+        "Le 23 octobre": "Le 23 octobre commémore la mort du roi.",
+        "Le 20 septembre": "Le 20 septembre est sa date de naissance.",
+        "Le 31 mars": "Le 31 mars est la date de l'abolition de l'esclavage.",
+        "Le 6 mai": "Le 6 mai ne correspond à aucune fête liée à Rama V."
+      }
+    }
+  ]
+}

@@ -702,3 +702,20 @@
 :global(.prose) p {
   max-width: 92ch;
 }
+
+/* Figure emblématique : le visage qui rattache la période au bloc. */
+.figure {
+  margin: 6px 0 10px;
+  font-size: 13px;
+  color: var(--text-secondary, #a6adb8);
+}
+
+.figureBadge {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}

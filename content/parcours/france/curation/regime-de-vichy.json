@@ -11,6 +11,7 @@
       "answer": 0,
       "evidence": "Ce régime a à sa tête le maréchal Philippe Pétain",
       "kind": "person",
+      "f": "Philippe Pétain",
       "why": {
         "Philippe Pétain": "Pétain prend le titre de chef de l'État français.",
         "Charles de Gaulle": "De Gaulle dirige la France libre.",

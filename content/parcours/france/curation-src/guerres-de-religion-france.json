@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "En quelle année commencent les guerres de Religion en France ?",
+      "q": "Sous quelle régence l'antagonisme religieux s'aggrave-t-il après la mort d'Henri II ?",
       "o": [
-        "1562",
-        "1618",
-        "1585",
-        "1540"
+        "Catherine de Médicis",
+        "Anne d'Autriche",
+        "Marie de Médicis",
+        "Louise de Savoie"
       ],
       "a": 0,
-      "e": "les huit guerres civiles d'origine qui se sont succédé dans le royaume de France de 1562 à 1598",
-      "kind": "date",
+      "e": "L'affaiblissement du pouvoir royal après la mort d'Henri II, sous la régence de Catherine de Médicis, accentue l'antagonisme entre protestants et catholiques",
+      "kind": "person",
+      "f": "Catherine de Médicis",
+      "frole": "régente, mère de Charles IX",
       "w": [
-        "1562 : le massacre de Wassy déclenche la première guerre.",
-        "1598 : c'est l'édit de Nantes, qui les clôt.",
-        "1585 : c'est le début de la huitième guerre.",
-        "1540 : c'est l'essor du calvinisme."
+        "Catherine de Médicis assure la régence à partir de 1560.",
+        "Anne d'Autriche régente sous Louis XIII.",
+        "Marie de Médicis régente sous Louis XIII aussi.",
+        "Louise de Savoie régente en 1515."
       ]
     },
     {

@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "octroyée par le nouveau roi de France Louis XVIII au peuple français",
       "kind": "person",
+      "f": "Louis XVIII",
       "why": {
         "Louis XVIII": "Louis XVIII règne de 1814 à 1824.",
         "Charles X": "Charles X lui succède en 1824.",

@@ -83,6 +83,7 @@
       "answer": 0,
       "evidence": "Il possède un puissant rival en la personne de l'empereur Charles Quint",
       "kind": "person",
+      "f": "Charles Quint",
       "why": {
         "Charles Quint": "Charles Quint cumule l'Empire et l'Espagne.",
         "Henri VIII": "Henri VIII est un allié versatile.",

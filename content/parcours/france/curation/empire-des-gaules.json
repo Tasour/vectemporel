@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Qui proclame les empereurs de l'empire des Gaules ?",
+      "question": "Quel commandant est proclamé Auguste par ses troupes en 260 ?",
       "options": [
-        "L'armée du Rhin",
-        "Le Sénat de Rome",
-        "La garde prétorienne",
-        "Les cités gauloises"
+        "Postumus",
+        "Tetricus",
+        "Gallien",
+        "Aurélien"
       ],
       "answer": 0,
-      "evidence": "L'empire des Gaules est une partie de l'Empire romain dirigée par une série d'usurpateurs, proclamés par l'armée du Rhin entre 260 et 274, pendant la crise du troisième siècle.",
+      "evidence": "Cette usurpation commence lorsque Postumus en 260, commandant des légions du Rhin, est proclamé Auguste par ses troupes",
       "kind": "person",
+      "f": "Postumus",
+      "frole": "fondateur de l'empire des Gaules",
       "why": {
-        "L'armée du Rhin": "Les légions du Rhin proclament leurs chefs, loin du contrôle de Rome.",
-        "Le Sénat de Rome": "Le Sénat ne reconnaît pas ces usurpateurs : il soutient l'empereur légitime.",
-        "La garde prétorienne": "La garde prétorienne fait et défait les empereurs à Rome, pas à Trèves.",
-        "Les cités gauloises": "Les cités gauloises ne disposent d'aucun pouvoir militaire."
+        "Postumus": "Postumus fonde l'empire des Gaules en 260.",
+        "Tetricus": "Tetricus est l'un de ses successeurs.",
+        "Gallien": "Gallien est l'empereur légitime de Rome.",
+        "Aurélien": "Aurélien reconquiert l'empire en 274."
       }
     },
     {

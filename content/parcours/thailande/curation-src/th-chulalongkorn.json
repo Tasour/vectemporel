@@ -1,0 +1,139 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année meurt le roi Chulalongkorn ?",
+      "o": ["1910", "1868", "1853", "1895"],
+      "a": 0,
+      "e": "Il meurt le 23 octobre 1910",
+      "kind": "date",
+      "w": [
+        "Il meurt le 23 octobre 1910, après un long règne.",
+        "1868 est le début de son règne.",
+        "1853 est son année de naissance.",
+        "1895 est l'année de l'abolition de l'esclavage."
+      ]
+    },
+    {
+      "q": "Quel rang Rama V occupe-t-il dans la dynastie Chakri ?",
+      "o": ["Le cinquième", "Le premier", "Le troisième", "Le neuvième"],
+      "a": 0,
+      "e": "Il est le cinquième roi de la dynastie Chakri",
+      "kind": "number",
+      "w": [
+        "Il est le cinquième souverain de la dynastie.",
+        "Le premier roi Chakri est Rama Ier, en 1782.",
+        "Le troisième règne au début du XIXe siècle.",
+        "Rama IX, le neuvième, est Bhumibol Adulyadej."
+      ]
+    },
+    {
+      "q": "Qui est le père de Chulalongkorn ?",
+      "o": ["Rama IV", "Rama III", "Rama Ier", "Rama VI"],
+      "a": 0,
+      "e": "Fils aîné du roi Rama IV, il est né à Bangkok le 20 septembre 1853.",
+      "kind": "person",
+      "w": [
+        "Il est le fils aîné de Rama IV, roi avant lui.",
+        "Rama III précède Rama IV.",
+        "Rama Ier fonde la dynastie en 1782.",
+        "Rama VI lui succède en 1910."
+      ]
+    },
+    {
+      "q": "En quelle année l'esclavage est-il aboli au Siam ?",
+      "o": ["1895", "1874", "1885", "1909"],
+      "a": 0,
+      "e": "est aboli le 31 mars 1895",
+      "kind": "date",
+      "w": [
+        "L'esclavage est aboli le 31 mars 1895.",
+        "1874 est l'année de fondation du musée national.",
+        "1885 voit l'organisation des services postaux.",
+        "1909 est le traité anglo-siamois sur les frontières malaises."
+      ]
+    },
+    {
+      "q": "En quelle année les services postaux sont-ils organisés ?",
+      "o": ["1885", "1893", "1895", "1902"],
+      "a": 0,
+      "e": "il organise les services postaux (1885)",
+      "kind": "date",
+      "w": [
+        "Les postes sont organisées en 1885.",
+        "1893 est l'année des chemins de fer.",
+        "1895 voit l'abolition de l'esclavage.",
+        "1902 est l'introduction des billets de banque."
+      ]
+    },
+    {
+      "q": "En quelle année le système décimal est-il imposé ?",
+      "o": ["1908", "1902", "1895", "1874"],
+      "a": 0,
+      "e": "le système décimal imposé en 1908",
+      "kind": "date",
+      "w": [
+        "Le système décimal est imposé en 1908.",
+        "1902 est l'année des billets de banque.",
+        "1895 est l'année de l'abolition de l'esclavage.",
+        "1874 est l'année du musée national."
+      ]
+    },
+    {
+      "q": "À quel pays le Siam cède-t-il des territoires frontaliers de la Malaisie ?",
+      "o": ["Au Royaume-Uni", "À la France", "Aux Pays-Bas", "Au Portugal"],
+      "a": 0,
+      "e": "et des territoires frontaliers de la Malaisie au Royaume-Uni (Traité anglo-siamois de 1909)",
+      "kind": "place",
+      "w": [
+        "Le traité anglo-siamois de 1909 cède ces territoires au Royaume-Uni.",
+        "La France reçoit des territoires cambodgiens et laotiens.",
+        "Les Pays-Bas n'ont pas de frontière avec le Siam.",
+        "Le Portugal n'est pas concerné par ces cessions."
+      ]
+    },
+    {
+      "q": "Quel expert en droit Rama V nomme-t-il conseiller général ?",
+      "o": ["Gustave Rolin-Jaequemyns", "Anna Leonowens", "Sunandha Kumariratana", "Nibha Nobhadol"],
+      "a": 0,
+      "e": "Il nomme Gustave Rolin-Jaequemyns conseiller général.",
+      "kind": "person",
+      "w": [
+        "Rolin-Jaequemyns conseille le roi en droit international.",
+        "Anna Leonowens est la gouvernante britannique de Rama V.",
+        "Sunandha Kumariratana est l'une de ses épouses.",
+        "Nibha Nobhadol est sa fille, destinataire de ses lettres."
+      ]
+    },
+    {
+      "q": "À quel prix le Siam conserve-t-il son indépendance sous Rama V ?",
+      "o": [
+        "Au prix de concessions territoriales",
+        "Au prix d'une alliance avec le Japon",
+        "Au prix d'un protectorat français",
+        "Au prix de sa capitale"
+      ],
+      "a": 0,
+      "e": "préserve l'indépendance de son pays, au prix de concessions territoriales",
+      "kind": "concept",
+      "w": [
+        "Il sauve l'indépendance en abandonnant des territoires.",
+        "Aucune alliance japonaise n'est mentionnée sous son règne.",
+        "Le Siam ne devient jamais protectorat.",
+        "Bangkok reste la capitale du royaume."
+      ]
+    },
+    {
+      "q": "Quel jour de l'année est férié en l'honneur de Rama V ?",
+      "o": ["Le 23 octobre", "Le 20 septembre", "Le 31 mars", "Le 6 mai"],
+      "a": 0,
+      "e": "Le 23 octobre, anniversaire de sa mort, est jour férié.",
+      "kind": "event",
+      "w": [
+        "Le 23 octobre commémore la mort du roi.",
+        "Le 20 septembre est sa date de naissance.",
+        "Le 31 mars est la date de l'abolition de l'esclavage.",
+        "Le 6 mai ne correspond à aucune fête liée à Rama V."
+      ]
+    }
+  ]
+}

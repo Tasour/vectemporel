@@ -83,6 +83,7 @@
       "answer": 0,
       "evidence": "titre qui sera reconnu par le pape Innocent III en juillet 1205",
       "kind": "person",
+      "f": "Innocent III",
       "why": {
         "Innocent III": "Innocent III, pape puissant, reconnaît le nouveau titre.",
         "Honorius III": "Honorius III lui succède en 1216.",

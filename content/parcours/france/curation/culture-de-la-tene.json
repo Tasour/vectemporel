@@ -101,6 +101,8 @@
       "answer": 0,
       "evidence": "En 1863, l'archéologue suisse Ferdinand Keller interprète les vestiges comme ceux d'un village celtique sur pilotis",
       "kind": "person",
+      "f": "Ferdinand Keller",
+      "frole": "archéologue interprète du site",
       "why": {
         "Ferdinand Keller": "Keller publie ses conclusions en 1868.",
         "Hans Hildebrand": "Hildebrand nomme Hallstatt en 1874.",

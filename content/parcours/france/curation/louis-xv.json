@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "À quel âge Louis XV succède-t-il à Louis XIV ?",
+      "question": "Quel ancien précepteur du roi gouverne de 1726 à 1743 ?",
       "options": [
-        "Cinq ans",
-        "Dix ans",
-        "Deux ans",
-        "Quinze ans"
+        "Le cardinal de Fleury",
+        "Le duc de Bourbon",
+        "Le duc d'Orléans",
+        "Mazarin"
       ],
       "answer": 0,
-      "evidence": "il succède à son arrière-grand-père Louis XIV à l'âge de cinq ans",
-      "kind": "number",
+      "evidence": "puis c'est son ancien précepteur, le cardinal de Fleury de juin 1726 à janvier 1743",
+      "kind": "person",
+      "f": "Le cardinal de Fleury",
+      "frole": "précepteur du roi devenu principal ministre",
       "why": {
-        "Cinq ans": "Cinq ans : la Régence est nécessaire.",
-        "Dix ans": "Dix ans est trop tardif.",
-        "Deux ans": "Deux ans est l'âge auquel il devient orphelin.",
-        "Quinze ans": "Quinze ans correspond à sa majorité."
+        "Le cardinal de Fleury": "Fleury gouverne dix-sept ans.",
+        "Le duc de Bourbon": "Le duc de Bourbon précède, de 1723 à 1726.",
+        "Le duc d'Orléans": "Le duc d'Orléans assure la Régence.",
+        "Mazarin": "Mazarin meurt en 1661."
       }
     },
     {

@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année la RPK prend-elle le nom officiel d'État du Cambodge ?",
+      "o": ["1989", "1991", "1992", "1993"],
+      "a": 0,
+      "e": "est le nom officiel du Cambodge de 1979 à 1989",
+      "kind": "date",
+      "w": [
+        "Le changement de nom intervient en 1989, avec la fin de l'occupation.",
+        "1991 est l'année des accords de Paris.",
+        "1992 est le début de la tutelle de l'APRONUC.",
+        "1993 est le rétablissement de la monarchie."
+      ]
+    },
+    {
+      "q": "Qui préside le Conseil révolutionnaire populaire formé en 1979 ?",
+      "o": ["Heng Samrin", "Pen Sovan", "Hun Sen", "Chea Sim"],
+      "a": 0,
+      "e": "avec Heng Samrin comme président",
+      "kind": "person",
+      "w": [
+        "Heng Samrin préside le Conseil révolutionnaire populaire.",
+        "Pen Sovan en est le vice-président.",
+        "Hun Sen, 26 ans, prend les affaires étrangères.",
+        "Chea Sim prend l'intérieur."
+      ]
+    },
+    {
+      "q": "Quel portefeuille Hun Sen reçoit-il dans le gouvernement de 1979 ?",
+      "o": ["les affaires étrangères", "l'intérieur", "la défense", "l'économie"],
+      "a": 0,
+      "e": "Hun Sen, alors âgé de 26 ans, chargé des affaires étrangères",
+      "kind": "concept",
+      "w": [
+        "Il est chargé des affaires étrangères à 26 ans.",
+        "L'intérieur revient à Chea Sim.",
+        "La défense est tenue par des cadres militaires.",
+        "L'économie n'est pas son portefeuille."
+      ]
+    },
+    {
+      "q": "Combien de soldats vietnamiens sont stationnés au Cambodge en 1979 ?",
+      "o": ["220 000", "50 000", "500 000", "1 million"],
+      "a": 0,
+      "e": "l'Armée populaire vietnamienne qui, en 1979, porte ses effectifs au Cambodge à 220000 soldats",
+      "kind": "number",
+      "w": [
+        "L'armée vietnamienne aligne 220 000 soldats en 1979.",
+        "Cinquante mille sous-estiment l'occupation.",
+        "Cinq cent mille dépassent les effectifs indiqués.",
+        "Un million est hors de proportion."
+      ]
+    },
+    {
+      "q": "Quel texte place le nouveau gouvernement sous protection vietnamienne ?",
+      "o": ["un traité d'amitié", "un armistice", "un accord commercial", "un traité de paix"],
+      "a": 0,
+      "e": "Dès le 18 février, un traité d'amitié est signé avec le Viêt Nam, qui place sous sa protection le nouveau gouvernement cambodgien.",
+      "kind": "concept",
+      "w": [
+        "Le traité d'amitié de février 1979 place le régime sous tutelle.",
+        "Aucun armistice n'est signé avec Hanoï.",
+        "Ce n'est pas un simple accord commercial.",
+        "Le traité de paix viendra avec les accords de 1991."
+      ]
+    },
+    {
+      "q": "En quelle année la monnaie abolie par les Khmers rouges est-elle réintroduite ?",
+      "o": ["1980", "1979", "1989", "1991"],
+      "a": 0,
+      "e": "La monnaie, abolie par les Khmers rouges, est réintroduite en 1980",
+      "kind": "date",
+      "w": [
+        "Le riel revient en 1980.",
+        "1979 est l'année de la proclamation du régime.",
+        "1989 est l'année du changement de nom.",
+        "1991 est l'année des accords de Paris."
+      ]
+    },
+    {
+      "q": "Combien de pays de l'ONU reconnaissent le nouveau régime en janvier 1980 ?",
+      "o": ["29", "12", "50", "120"],
+      "a": 0,
+      "e": "Le nouveau régime est reconnu en janvier 1980 par 29 pays membres de l'ONU",
+      "kind": "number",
+      "w": [
+        "Vingt-neuf pays le reconnaissent, pour 80 au Kampuchéa démocratique.",
+        "Douze est en dessous du chiffre réel.",
+        "Cinquante dépassent le nombre de reconnaissances.",
+        "Cent vingt correspondent au bloc opposé, jamais atteint."
+      ]
+    },
+    {
+      "q": "Quel parti gouverne la RPK en tant que parti unique ?",
+      "o": ["le Parti révolutionnaire du peuple khmer", "le Parti communiste du Kampuchéa", "le FUNCINPEC", "le FNLPK"],
+      "a": 0,
+      "e": "Le Parti révolutionnaire du peuple khmer, fondé en 1981, gouverne ensuite en tant que parti unique",
+      "kind": "concept",
+      "w": [
+        "Le PRPK, fondé en 1981, détient le monopole du pouvoir.",
+        "Le PCK est le parti khmer rouge, dissous après 1979.",
+        "Le FUNCINPEC est un parti royaliste créé en 1981.",
+        "Le FNLPK est un front de guérilla nationaliste."
+      ]
+    },
+    {
+      "q": "Quelles forces continuent la guérilla contre la RPK ?",
+      "o": ["les Khmers rouges, le FUNCINPEC et le FNLPK", "l'armée chinoise et la Thaïlande", "le Parti du peuple cambodgien", "les troupes de l'ONU"],
+      "a": 0,
+      "e": "affronter la guerre de guérilla que continuent de mener les Khmers rouges, le FUNCINPEC et le FNLPK",
+      "kind": "concept",
+      "w": [
+        "Trois fronts de guérilla s'opposent au régime soutenu par Hanoï.",
+        "La Chine aide les maquis mais n'envoie pas d'armée.",
+        "Le Parti du peuple cambodgien est au pouvoir.",
+        "L'ONU n'arrive qu'en 1992."
+      ]
+    },
+    {
+      "q": "Quand la tutelle de l'APRONUC commence-t-elle ?",
+      "o": ["1992", "1989", "1991", "1993"],
+      "a": 0,
+      "e": "Le pays est ensuite mis sous la tutelle de l'Autorité provisoire des Nations unies au Cambodge à partir de 1992",
+      "kind": "date",
+      "w": [
+        "La tutelle onusienne commence en 1992.",
+        "1989 voit la fin de l'occupation vietnamienne.",
+        "1991 est l'année des accords de Paris.",
+        "1993 est l'année des élections et de la monarchie."
+      ]
+    }
+  ]
+}

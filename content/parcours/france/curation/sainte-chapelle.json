@@ -1,39 +1,41 @@
 {
   "questions": [
     {
-      "question": "Quelle relique la Sainte-Chapelle est-elle construite pour abriter ?",
+      "question": "Quel roi veut disposer d'un lieu de prière tranquille à l'origine de la Sainte-Chapelle ?",
       "options": [
-        "La Sainte Couronne d'épines",
-        "Le suaire de Turin",
-        "La chape de saint Martin",
-        "Le manteau de la Vierge"
+        "Louis IX",
+        "Philippe Auguste",
+        "Charles V",
+        "Louis XI"
       ],
       "answer": 0,
-      "evidence": "à la demande de saint Louis afin d’abriter la Sainte Couronne d’épines",
-      "kind": "concept",
+      "evidence": "L'on pense que c'est la volonté de Louis IX de disposer d'un lieu de prière tranquille qui motive ce parti",
+      "kind": "person",
+      "f": "Louis IX",
+      "frole": "roi à l'origine de la Sainte-Chapelle",
       "why": {
-        "La Sainte Couronne d'épines": "La Couronne d'épines, achetée à Byzance, est la relique principale.",
-        "Le suaire de Turin": "Le suaire de Turin n'a jamais été en France.",
-        "La chape de saint Martin": "La chape de saint Martin est à Tours, puis à Aix-la-Chapelle.",
-        "Le manteau de la Vierge": "Aucun manteau de la Vierge n'est conservé là."
+        "Louis IX": "Louis IX, futur saint Louis, commande l'édifice.",
+        "Philippe Auguste": "Philippe Auguste règne avant lui.",
+        "Charles V": "Charles V transforme le Louvre.",
+        "Louis XI": "Louis XI règne au XVe siècle."
       }
     },
     {
-      "question": "À partir de quelle année Louis IX acquiert-il les reliques de la Passion ?",
+      "question": "Qu'est-ce qui justifie l'aménagement de la chapelle haute ?",
       "options": [
-        "1239",
-        "1242",
-        "1270",
-        "1297"
+        "Ces reliques",
+        "La vue sur la Seine",
+        "Le logement des chanoines",
+        "Le trésor royal"
       ],
       "answer": 0,
-      "evidence": "diverses autres reliques de la Passion qu’il avait acquises à partir de 1239",
-      "kind": "date",
+      "evidence": "C'est pour ces reliques qui constituent, selon l'expression de l'historien Jean Richard, le palladium (« bouclier sacré ») du royaume de France, qu'est aménagée la chapelle haute.",
+      "kind": "concept",
       "why": {
-        "1239": "1239 : l'achat des reliques précède la construction.",
-        "1242": "1242 : c'est le début de la construction.",
-        "1270": "1270 : c'est sa mort.",
-        "1297": "1297 : c'est sa canonisation."
+        "Ces reliques": "La chapelle haute est construite autour des reliques de la Passion.",
+        "La vue sur la Seine": "La vue n'est pas la raison de son élévation.",
+        "Le logement des chanoines": "Les chanoines occupent le collège, pas la chapelle haute.",
+        "Le trésor royal": "Le trésor royal n'explique pas cet aménagement."
       }
     },
     {
@@ -163,21 +165,21 @@
       }
     },
     {
-      "question": "En quelle année la Sainte-Chapelle devient-elle dépôt d'archives ?",
+      "question": "En quoi la Sainte-Chapelle est-elle transformée vers 1790 ?",
       "options": [
-        "1797",
-        "1790",
-        "1836",
-        "1862"
+        "En siège du Club de la Sainte-Chapelle",
+        "En musée",
+        "En entrepôt de sel",
+        "En caserne"
       ],
       "answer": 0,
-      "evidence": "En 1797, elle est transformée en dépôt d'archives du Palais de Justice",
-      "kind": "date",
+      "evidence": "a été fermée au culte vers 1790, puis vidée de tout son contenu et détournée en siège du Club de la Sainte-Chapelle",
+      "kind": "event",
       "why": {
-        "1790": "1790 : le culte y est fermé.",
-        "1797": "1797 : elle sert de dépôt d'archives.",
-        "1836": "1836 : son sauvetage est décidé.",
-        "1862": "1862 : elle est classée."
+        "En siège du Club de la Sainte-Chapelle": "Elle sert de siège au Club de la Sainte-Chapelle.",
+        "En musée": "Le musée n'existe pas encore à cet emplacement.",
+        "En entrepôt de sel": "Aucun entrepôt de sel n'est mentionné.",
+        "En caserne": "Aucune caserne n'y est installée."
       }
     }
   ]

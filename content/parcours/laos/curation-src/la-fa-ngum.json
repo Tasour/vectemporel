@@ -1,0 +1,94 @@
+{
+  "questions": [
+    {
+      "q": "Qui est considéré comme le fondateur du royaume lao du Lan Xang ?",
+      "o": [
+        "Fa Ngum",
+        "Samsenthaï",
+        "Souvanna Khamphong",
+        "Borommaracha I"
+      ],
+      "a": 0,
+      "e": "Fa Ngum, dont le nom complet est « Somdetch Brhat-Anya Fa Ladhuraniya Sri Sadhana Kanayudha Maharaja Brhat Rajadharana Sri Chudhana Negara » (Muang Sua, 1316 - Muong-Nan, 1374), est considéré comme le fondateur du royaume lao du Lan Xang",
+      "kind": "person",
+      "w": [
+        "Fa Ngum fonde le Lan Xang au XIVe siècle.",
+        "Samsenthaï est son fils et successeur.",
+        "Souvanna Khamphong est son grand-père, gouverneur de Xieng Dong.",
+        "Borommaracha I est le roi d'Ayutthaya qui lui paya tribut."
+      ]
+    },
+    {
+      "q": "À quelle cour Fa Ngum est-il exilé enfant avec son père ?",
+      "o": [
+        "Angkor",
+        "Ayutthaya",
+        "Vientiane",
+        "Luang Prabang"
+      ],
+      "a": 0,
+      "e": "Enfant, il fut exilé avec son père à la cour Angkor.",
+      "kind": "place",
+      "w": [
+        "Angkor, où il fut élevé par les Khmers.",
+        "Ayutthaya est la rivale siamoise, pas sa cour d'exil.",
+        "Vientiane est la ville qu'il soumettra ensuite.",
+        "Luang Prabang est sa capitale, pas son lieu d'exil."
+      ]
+    },
+    {
+      "q": "Combien d'hommes le souverain khmer donne-t-il à Fa Ngum et son père ?",
+      "o": [
+        "10000 hommes",
+        "3000 hommes",
+        "50000 hommes",
+        "100000 hommes"
+      ],
+      "a": 0,
+      "e": "Le souverain khmer leur donna une armée de 10000 hommes pour limiter les empiètements des souverains siamois d'Ayutthaya.",
+      "kind": "number",
+      "w": [
+        "10000 hommes pour reconquérir le pays.",
+        "3000 hommes est très en dessous du chiffre donné.",
+        "50000 hommes dépasse largement l armée confiée.",
+        "100000 hommes n est pas le chiffre de l article."
+      ]
+    },
+    {
+      "q": "Qui oblige Fa Ngum à quitter le trône en 1373 ?",
+      "o": [
+        "Ses ministres",
+        "Son fils Samsenthaï",
+        "Le roi d'Ayutthaya",
+        "Le souverain khmer"
+      ],
+      "a": 0,
+      "e": "Les succès conduisirent Fa-Num à de tels excès que ses ministres furent obligés de le détrôner en 1373.",
+      "kind": "person",
+      "w": [
+        "Ses ministres le détrônent après ses excès.",
+        "Samsenthaï lui succède, sans le détrôner.",
+        "Le roi d'Ayutthaya avait payé tribut et donné sa fille.",
+        "Le souverain khmer l'avait armé et soutenu."
+      ]
+    },
+    {
+      "q": "Où Fa Ngum meurt-il en exil ?",
+      "o": [
+        "À Muong-Nan",
+        "À Muang Sua",
+        "À Luang Prabang",
+        "À Angkor"
+      ],
+      "a": 0,
+      "e": "Il mourut exilé à Muong-Nan en 1374.",
+      "kind": "place",
+      "w": [
+        "Muong-Nan, où il meurt en 1374.",
+        "Muang Sua est sa ville natale.",
+        "Luang Prabang est sa capitale.",
+        "Angkor est la cour de son enfance."
+      ]
+    }
+  ]
+}

@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "En quelle année débute la guerre de Trente Ans ?",
+      "q": "Quel ministre français déclare la guerre à l'Espagne le 19 mai 1635 ?",
       "o": [
-        "1618",
-        "1648",
-        "1620",
-        "1606"
+        "Richelieu",
+        "Mazarin",
+        "Colbert",
+        "Louvois"
       ],
       "a": 0,
-      "e": "La guerre de Trente Ans est une série de conflits armés qui ont déchiré l’Europe du 23 05 1618",
-      "kind": "date",
+      "e": "Richelieu prend ce prétexte pour déclarer, le 19 mai 1635, la guerre à l'Espagne, adversaire le plu",
+      "kind": "person",
+      "f": "Richelieu",
+      "frole": "principal ministre de Louis XIII",
       "w": [
-        "1618 : la défenestration de Prague déclenche le conflit.",
-        "1648 : ce sont les traités de Westphalie.",
-        "1620 : c'est la bataille de la Montagne Blanche.",
-        "1606 : c'est l'épisode de Donauwörth."
+        "Richelieu engage la France dans la guerre en 1635.",
+        "Mazarin lui succède en 1642.",
+        "Colbert sert Louis XIV.",
+        "Louvois réforme l'armée sous Louis XIV."
       ]
     },
     {

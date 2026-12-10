@@ -173,6 +173,7 @@
       "answer": 0,
       "evidence": "cette bataille reste l'une des victoires les plus célébrées, notamment par William Shakespeare dans Henri V",
       "kind": "person",
+      "f": "Shakespeare",
       "why": {
         "Shakespeare": "Shakespeare écrit Henri V vers 1599.",
         "Racine": "Racine écrit des tragédies au XVIIe siècle.",

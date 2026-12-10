@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "En quelle année se déroule la bataille d'Austerlitz ?",
+      "q": "Qui commande la Grande Armée à Austerlitz ?",
       "o": [
-        "1805",
-        "1804",
-        "1806",
-        "1812"
+        "Napoléon Bonaparte",
+        "François Ier",
+        "Alexandre Ier",
+        "Koutouzov"
       ],
       "a": 0,
-      "e": "s'est déroulé le lundi 2 décembre 1805 entre Brünn et Austerlitz",
-      "kind": "date",
+      "e": "Cette bataille oppose la Grande Armée commandée par Napoléon Bonaparte, sacré empereur des Français un an jour pour jour auparavant",
+      "kind": "person",
+      "f": "Napoléon Bonaparte",
+      "frole": "empereur des Français, vainqueur d'Austerlitz",
       "w": [
-        "1805 : Austerlitz, un an après le sacre.",
-        "1804 : c'est le sacre de Napoléon.",
-        "1806 : c'est Iéna.",
-        "1812 : c'est la campagne de Russie."
+        "Napoléon commande la Grande Armée.",
+        "François Ier commande les Autrichiens.",
+        "Alexandre Ier commande les Russes.",
+        "Koutouzov sert le tsar."
       ]
     },
     {

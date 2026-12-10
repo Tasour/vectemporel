@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année la dynastie Chakri est-elle fondée ?",
+      "o": ["1782", "1767", "1932", "1351"],
+      "a": 0,
+      "e": "Fondée en 1782, la dynastie Chakri prit la succession des rois d'Ayutthaya défaits par les Birmans.",
+      "kind": "date",
+      "w": [
+        "La dynastie est fondée en 1782, après la chute d'Ayutthaya.",
+        "1767 est l'année de la destruction d'Ayutthaya.",
+        "1932 est l'année de la monarchie constitutionnelle.",
+        "1351 est la fondation d'Ayutthaya."
+      ]
+    },
+    {
+      "q": "Qui fonde la dynastie Chakri en 1782 ?",
+      "o": ["Chao Phraya Chakri", "Taksin", "Rama III", "Mongkut"],
+      "a": 0,
+      "e": "Chao Phraya Chakri, alors âgé de 45 ans, accéda au pouvoir et fonda la dynastie Chakri",
+      "kind": "person",
+      "w": [
+        "Chao Phraya Chakri devient roi et fonde la dynastie.",
+        "Taksin est assassiné la même année à Thonburi.",
+        "Rama III règne à partir de 1824.",
+        "Mongkut règne à partir de 1851."
+      ]
+    },
+    {
+      "q": "Quelle ville devient la capitale du royaume en 1782 ?",
+      "o": ["Bangkok", "Thonburi", "Ayutthaya", "Sukhothaï"],
+      "a": 0,
+      "e": "Bangkok devint la nouvelle capitale",
+      "kind": "place",
+      "w": [
+        "Le roi déplace la capitale sur l'autre rive, à Bangkok.",
+        "Thonburi était la capitale avant 1782.",
+        "Ayutthaya a été détruite en 1767.",
+        "Sukhothaï est l'ancienne capitale du premier royaume thaï."
+      ]
+    },
+    {
+      "q": "En quelle année le royaume de Siam devient-il la Thaïlande ?",
+      "o": ["1939", "1932", "1782", "2016"],
+      "a": 0,
+      "e": "En 1939, le royaume de Siam devient la Thaïlande à la suite d'un coup d'État militaire.",
+      "kind": "date",
+      "w": [
+        "Le changement de nom intervient en 1939.",
+        "1932 est le passage à la monarchie constitutionnelle.",
+        "1782 est la fondation de la dynastie.",
+        "2016 est l'avènement de Rama X."
+      ]
+    },
+    {
+      "q": "Combien de monarques se sont succédé depuis 1782 ?",
+      "o": ["Dix", "Neuf", "Douze", "Sept"],
+      "a": 0,
+      "e": "Dix monarques se sont succédé sur le trône depuis 1782.",
+      "kind": "number",
+      "w": [
+        "Dix rois se succèdent de Rama Ier à Rama X.",
+        "Le décompte officiel de l'article est supérieur à neuf.",
+        "Douze dépassent le nombre de règnes.",
+        "Sept est inférieur au nombre de règnes."
+      ]
+    },
+    {
+      "q": "Qui succède à Rama IX en 2016 ?",
+      "o": ["Maha Vajiralongkorn", "Ananda Mahidol", "Prajadhipok", "Vajiravudh"],
+      "a": 0,
+      "e": "son fils Maha Vajiralongkorn lui succède en 2016 sous le nom de Rama X",
+      "kind": "person",
+      "w": [
+        "Vajiralongkorn, son fils, devient Rama X.",
+        "Ananda Mahidol est Rama VIII, mort en 1946.",
+        "Prajadhipok est Rama VII, abdicataire en 1935.",
+        "Vajiravudh est Rama VI, mort en 1925."
+      ]
+    },
+    {
+      "q": "Quelle pratique Rama VII interdit-il en 1934 ?",
+      "o": ["La polygamie", "L'esclavage", "La corvée", "Le port du sabre"],
+      "a": 0,
+      "e": "En 1934, le roi interdisait la polygamie.",
+      "kind": "concept",
+      "w": [
+        "La polygamie est interdite en 1934.",
+        "L'esclavage a été aboli en 1895, sous Rama V.",
+        "La corvée est abolie en même temps que l'esclavage.",
+        "Le port du sabre n'est pas mentionné."
+      ]
+    },
+    {
+      "q": "En quelle année Rama VII abdique-t-il ?",
+      "o": ["1935", "1932", "1941", "1946"],
+      "a": 0,
+      "e": "Le 2 mars 1935, il abdiqua sans laisser de successeur",
+      "kind": "date",
+      "w": [
+        "Il abdique le 2 mars 1935 et part en Angleterre.",
+        "1932 est l'année du coup d'État constitutionnel.",
+        "1941 est l'année de sa mort en exil.",
+        "1946 est la mort d'Ananda Mahidol."
+      ]
+    },
+    {
+      "q": "À quel âge Ananda Mahidol est-il couronné ?",
+      "o": ["10 ans", "18 ans", "25 ans", "7 ans"],
+      "a": 0,
+      "e": "Il fut couronné le 2 mars 1935, à 10 ans.",
+      "kind": "number",
+      "w": [
+        "Il est couronné enfant, à dix ans.",
+        "Dix-huit ans ne correspondent pas à son âge.",
+        "Il n'a pas vingt-cinq ans au couronnement.",
+        "Il est plus âgé que sept ans."
+      ]
+    },
+    {
+      "q": "Quelle ville le général Chao Phraya Chakri conquiert-il en 1778 ?",
+      "o": ["Vientiane", "Luang Prabang", "Phnom Penh", "Chiang Mai"],
+      "a": 0,
+      "e": "il conquit Vientiane en 1778, mettant le pays sous le joug du roi Taksin",
+      "kind": "place",
+      "w": [
+        "Vientiane tombe sous ses coups en 1778.",
+        "Luang Prabang n'est pas la ville prise en 1778.",
+        "Phnom Penh relève du Cambodge.",
+        "Chiang Mai appartient au nord thaï."
+      ]
+    }
+  ]
+}

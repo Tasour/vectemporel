@@ -65,6 +65,7 @@
       "answer": 0,
       "evidence": "et de la reine Blanche de Castille, de laquelle il reçoit une éducation très stricte et très pieuse",
       "kind": "person",
+      "f": "Blanche de Castille",
       "why": {
         "Blanche de Castille": "Blanche de Castille assure la régence et l'éducation du roi.",
         "Adèle de Champagne": "Adèle de Champagne est la mère de Philippe Auguste.",

@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année se déroule la bataille de Waterloo ?",
+      "question": "Quel général commande l'armée des Alliés à Waterloo ?",
       "options": [
-        "1815",
-        "1814",
-        "1812",
-        "1805"
+        "Le duc de Wellington",
+        "Napoléon",
+        "Blücher",
+        "Ney"
       ],
       "answer": 0,
-      "evidence": "La bataille de Waterloo s'est déroulée le 18 juin 1815",
-      "kind": "date",
+      "evidence": "à l'armée des Alliés, dirigée par le duc de Wellington et composée de Britanniques, d'Allemands",
+      "kind": "person",
+      "f": "Le duc de Wellington",
+      "frole": "général britannique, vainqueur de Waterloo",
       "why": {
-        "1805": "1805 : c'est Austerlitz.",
-        "1812": "1812 : c'est la campagne de Russie.",
-        "1814": "1814 : c'est la première abdication.",
-        "1815": "1815 : fin des Cent-Jours."
+        "Le duc de Wellington": "Wellington dirige l'armée alliée.",
+        "Napoléon": "Napoléon commande l'armée française.",
+        "Blücher": "Blücher arrive avec les Prussiens.",
+        "Ney": "Ney est un maréchal d'Empire."
       }
     },
     {

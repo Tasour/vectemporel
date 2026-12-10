@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Quelle longueur atteint le réseau routier romain principal à son apogée ?",
+      "question": "Quel nom porte la via construite sous l'impulsion d'Agrippa ?",
       "options": [
-        "400000 kilomètres",
-        "80000 kilomètres",
-        "40000 kilomètres",
-        "100000 kilomètres"
+        "La via Agrippa",
+        "La via Domitia",
+        "La via Aurelia",
+        "La via Appia"
       ],
       "answer": 0,
-      "evidence": "À son apogée, le réseau routier romain principal atteint ainsi environ 400000 kilomètres.",
-      "kind": "number",
+      "evidence": "es portent souvent le nom de la personne qui a apporté le projet de sa construction (Agrippa pour la via Agrippa, Domitius Ahenobarbus pour la )",
+      "kind": "person",
+      "f": "Agrippa",
+      "frole": "général romain, concepteur de la via Agrippa",
       "why": {
-        "400000 kilomètres": "Environ 400000 kilomètres de voies principales quadrillent l'Empire.",
-        "80000 kilomètres": "80000 kilomètres correspondent à la seule part pavée.",
-        "40000 kilomètres": "40000 kilomètres sont l'ordre de grandeur des routes de Gaule.",
-        "100000 kilomètres": "100000 kilomètres sous-estiment largement le réseau."
+        "La via Agrippa": "Agrippa donne son nom à la via Agrippa.",
+        "La via Domitia": "La via Domitia relie l'Italie à l'Espagne.",
+        "La via Aurelia": "La via Aurelia longe la côte italienne.",
+        "La via Appia": "La via Appia relie Rome à Brindes."
       }
     },
     {

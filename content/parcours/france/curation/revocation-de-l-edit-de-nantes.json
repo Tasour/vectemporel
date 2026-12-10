@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année Louis XIV révoque-t-il l'édit de Nantes ?",
+      "question": "Qui signe l'édit de Fontainebleau en 1685 ?",
       "options": [
-        "1685",
-        "1598",
-        "1629",
-        "1642"
+        "Louis XIV",
+        "Louis XIII",
+        "Richelieu",
+        "Colbert"
       ],
       "answer": 0,
-      "evidence": "actée par Louis XIV en signant l'édit de Fontainebleau le 18 octobre 1685",
-      "kind": "date",
+      "evidence": "La révocation de l'édit de Nantes a été actée par Louis XIV en signant l'édit de Fontainebleau le 18 octobre 1685",
+      "kind": "person",
+      "f": "Louis XIV",
+      "frole": "roi qui révoque l'édit de Nantes",
       "why": {
-        "1598": "1598 : c'est la signature de l'édit de Nantes.",
-        "1629": "1629 : c'est la paix d'Alès.",
-        "1642": "1642 : c'est la mort de Richelieu.",
-        "1685": "1685 : l'édit de Fontainebleau interdit le culte protestant."
+        "Louis XIV": "Louis XIV signe l'édit de Fontainebleau.",
+        "Louis XIII": "Louis XIII règne de 1610 à 1643.",
+        "Richelieu": "Richelieu est son principal ministre.",
+        "Colbert": "Colbert meurt en 1683."
       }
     },
     {

@@ -12,9 +12,9 @@
       "evidence": "La prise de la Bastille, survenue le mardi 14 juillet 1789 à Paris, est l'un des événements inauguraux et emblématiques de la Révolution française.",
       "kind": "date",
       "why": {
-        "1789": "L'assaut a lieu le mardi 14 juillet 1789, au cœur du premier été de la Révolution.",
         "1787": "Cette année-là, seules les assemblées de notables et l'agitation parlementaire agitent le royaume.",
         "1788": "C'est l'année de la convocation des états généraux, avant la chute de la forteresse.",
+        "1789": "L'assaut a lieu le mardi 14 juillet 1789, au cœur du premier été de la Révolution.",
         "1790": "On y célèbre déjà le premier anniversaire, à la Fête de la Fédération."
       }
     },
@@ -34,7 +34,9 @@
         "Pierre-Victor de Besenval": "Il commande les troupes installées à Paris et fait stocker la poudre dans la forteresse.",
         "Jacques de Flesselles": "Il est le prévôt des marchands de Paris, à la tête de la municipalité.",
         "Le maréchal de Broglie": "Il demande seulement le renfort de trente soldats suisses pour la garnison."
-      }
+      },
+      "f": "Bernard-René Jourdan de Launay",
+      "frole": ""
     },
     {
       "question": "Quel journaliste harangue la foule au Palais-Royal le 12 juillet 1789 ?",

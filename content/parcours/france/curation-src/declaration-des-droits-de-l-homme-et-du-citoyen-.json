@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "Quand les derniers articles de la Déclaration sont-ils adoptés ?",
+      "q": "Qui rédige le premier projet de déclaration ?",
       "o": [
-        "Le 26 août 1789",
-        "Le 4 octobre 1958",
-        "Le 14 juillet 1789",
-        "En 1971"
+        "La Fayette",
+        "Sieyès",
+        "Mirabeau",
+        "Mounier"
       ],
       "a": 0,
-      "e": "Ses derniers articles sont adoptés le 26 août 1789.",
-      "kind": "event",
+      "e": "De nombreux députés rédigent des projets de déclaration : le premier est de La Fayette",
+      "kind": "person",
+      "f": "La Fayette",
+      "frole": "auteur du premier projet de déclaration",
       "w": [
-        "26 août 1789 : adoption par l'Assemblée constituante.",
-        "4 octobre 1958 : constitution de la Ve République.",
-        "14 juillet 1789 : prise de la Bastille.",
-        "1971 : reconnaissance de sa valeur constitutionnelle."
+        "La Fayette présente son projet en juillet 1789.",
+        "Sieyès en propose un autre.",
+        "Mirabeau rédige le préambule.",
+        "Mounier travaille au préambule aussi."
       ]
     },
     {
@@ -55,21 +57,23 @@
       ]
     },
     {
-      "q": "Qui rédige le premier projet de déclaration ?",
+      "q": "Qui fournit le projet auquel le préambule de la Déclaration est ajouté ?",
       "o": [
+        "Champion de Cicé",
         "La Fayette",
-        "Mirabeau",
         "Sieyès",
-        "Mounier"
+        "Target"
       ],
       "a": 0,
-      "e": "le premier est de La Fayette",
+      "e": "Le Préambule, ajouté au projet de Champion de Cicé, a été rédigé par Mirabeau et Jean-Joseph Mounier.",
       "kind": "person",
+      "f": "Champion de Cicé",
+      "frole": "député auteur du projet de déclaration retenu",
       "w": [
-        "La Fayette présente le premier projet, dès juillet 1789.",
-        "Mirabeau participe au préambule.",
+        "Son projet reçoit le préambule de Mirabeau et Mounier.",
+        "La Fayette présente le premier projet, en juillet 1789.",
         "Sieyès rédige un autre projet.",
-        "Mounier travaille aussi au préambule."
+        "Target en propose un également."
       ]
     },
     {

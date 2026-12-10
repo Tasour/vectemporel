@@ -1,0 +1,94 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année le Văn Lang est-il fondé selon les historiens vietnamiens ?",
+      "options": [
+        "2877 av. J.-C.",
+        "258 av. J.-C.",
+        "111 av. J.-C.",
+        "939"
+      ],
+      "answer": 0,
+      "evidence": "Fondée en 2877 av. J.-C. selon les historiens vietnamiens",
+      "kind": "date",
+      "why": {
+        "939": "939 est l'année de l'indépendance du pays.",
+        "2877 av. J.-C.": "2877 av. J.-C. est la date de fondation retenue par les historiens vietnamiens.",
+        "258 av. J.-C.": "258 av. J.-C. marque la chute du Văn Lang, non sa fondation.",
+        "111 av. J.-C.": "111 av. J.-C. ouvre la domination chinoise sur le Nam Việt."
+      }
+    },
+    {
+      "question": "En quelle année le Văn Lang disparaît-il ?",
+      "options": [
+        "258 av. J.-C.",
+        "2877 av. J.-C.",
+        "207",
+        "43 apr. J.-C."
+      ],
+      "answer": 0,
+      "evidence": "elle disparaît en 258 av. J.-C., année au cours de laquelle elle est défaite par la dynastie An Duong Vuong",
+      "kind": "date",
+      "why": {
+        "207": "207 est la fin du royaume suivant, Âu Lạc.",
+        "258 av. J.-C.": "Le royaume est défait en 258 av. J.-C. par An Duong Vuong.",
+        "2877 av. J.-C.": "2877 av. J.-C. est sa fondation légendaire, pas sa disparition.",
+        "43 apr. J.-C.": "43 apr. J.-C. marque la défaite des sœurs Trưng."
+      }
+    },
+    {
+      "question": "Sur quel ensemble géographique le Văn Lang était-il principalement situé ?",
+      "options": [
+        "Le Delta du Fleuve Rouge",
+        "Le delta du Mékong",
+        "Le plateau du Tây Nguyên",
+        "La plaine de Điện Biên Phủ"
+      ],
+      "answer": 0,
+      "evidence": "Elle était principalement située sur le Delta du Fleuve Rouge.",
+      "kind": "place",
+      "why": {
+        "Le Delta du Fleuve Rouge": "Le Delta du Fleuve Rouge est le berceau du peuple viêt.",
+        "Le delta du Mékong": "Le delta du Mékong, au sud, relève d'autres ensembles historiques.",
+        "Le plateau du Tây Nguyên": "Le plateau du Tây Nguyên est une région de hauts plateaux du Centre.",
+        "La plaine de Điện Biên Phủ": "La plaine de Điện Biên Phủ se trouve dans le Nord-Ouest montagneux."
+      }
+    },
+    {
+      "question": "Quelle dynastie gouverne le Văn Lang ?",
+      "options": [
+        "Hồng Bàng",
+        "Thục",
+        "Đinh",
+        "Trần"
+      ],
+      "answer": 0,
+      "evidence": "À l'époque, elle était gouvernée par la dynastie Hồng Bàng.",
+      "kind": "person",
+      "why": {
+        "Hồng Bàng": "La dynastie Hồng Bàng est la dynastie fondatrice du Văn Lang.",
+        "Thục": "La dynastie Thục est fondée plus tard par An Dương Vương.",
+        "Đinh": "La dynastie Đinh date du Xe siècle, après l'indépendance.",
+        "Trần": "La dynastie Trần règne de 1225 à 1400."
+      }
+    },
+    {
+      "question": "Sur quelle activité l'économie du Văn Lang reposait-elle principalement ?",
+      "options": [
+        "La culture du riz",
+        "La pêche en mer",
+        "L'élevage du buffle",
+        "L'extraction de l'étain"
+      ],
+      "answer": 0,
+      "evidence": "Son économie était principalement basée sur la culture du riz.",
+      "kind": "concept",
+      "why": {
+        "La culture du riz": "La riziculture est la base économique du royaume.",
+        "La pêche en mer": "La pêche en mer n'est pas mentionnée comme activité principale.",
+        "L'élevage du buffle": "L'élevage n'est pas cité comme fondement économique.",
+        "L'extraction de l'étain": "L'étain est un minerai exploité plus tard, sous les Lý."
+      }
+    }
+  ]
+}

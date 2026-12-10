@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année commence conventionnellement le siècle des Lumières ?",
+      "question": "Quel philosophe connaît l'exil et la prison pour ses écrits ?",
       "options": [
-        "1715",
-        "1688",
-        "1789",
-        "1670"
+        "Voltaire",
+        "Rousseau",
+        "Montesquieu",
+        "Diderot"
       ],
       "answer": 0,
-      "evidence": "le siècle des Lumières commence conventionnellement, en 1715, à la mort de ce roi",
-      "kind": "date",
+      "evidence": "C'est un âpre combat : Voltaire connaît l'exil et la prison",
+      "kind": "person",
+      "f": "Voltaire",
+      "frole": "philosophe des Lumières, exilé et emprisonné",
       "why": {
-        "1670": "1670 correspond à une chronologie élargie.",
-        "1688": "1688 est la Glorieuse Révolution anglaise.",
-        "1715": "1715 : mort de Louis XIV et début de la Régence.",
-        "1789": "1789 clôt la période plutôt qu'elle ne l'ouvre."
+        "Voltaire": "Voltaire est embastillé puis exilé en Angleterre.",
+        "Rousseau": "Rousseau écrit le Contrat social.",
+        "Montesquieu": "Montesquieu publie L'Esprit des lois.",
+        "Diderot": "Diderot dirige l'Encyclopédie."
       }
     },
     {

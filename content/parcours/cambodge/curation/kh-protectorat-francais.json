@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année le protectorat français du Cambodge est-il établi ?",
+      "options": [
+        "1863",
+        "1887",
+        "1896",
+        "1949"
+      ],
+      "answer": 0,
+      "evidence": "Le protectorat français du Cambodge était le régime politique en vigueur au Cambodge à partir de 1863",
+      "kind": "date",
+      "why": {
+        "1863": "La France établit sa protection sur le royaume en 1863.",
+        "1887": "1887 est l'intégration à l'Indochine française.",
+        "1896": "1896 est la récupération de la province d'Angkor.",
+        "1949": "1949 est le passage au statut d'État associé."
+      }
+    },
+    {
+      "question": "Quel capitaine français présente au roi les avantages du protectorat ?",
+      "options": [
+        "Ernest Doudart de Lagrée",
+        "Pierre-Paul de La Grandière",
+        "Charles Thomson",
+        "Jean-Claude Miche"
+      ],
+      "answer": 0,
+      "evidence": "délègue à Phnom Penh le capitaine Ernest Doudart de Lagrée",
+      "kind": "person",
+      "why": {
+        "Ernest Doudart de Lagrée": "Doudart de Lagrée est envoyé à Phnom Penh comme représentant.",
+        "Pierre-Paul de La Grandière": "La Grandière est le gouverneur de la Cochinchine qui apporte le traité.",
+        "Charles Thomson": "Thomson impose la convention de 1884 par la force.",
+        "Jean-Claude Miche": "Miche est le vicaire apostolique favorable au protectorat."
+      }
+    },
+    {
+      "question": "En quelle année le Cambodge récupère-t-il la province d'Angkor ?",
+      "options": [
+        "1896",
+        "1863",
+        "1887",
+        "1941"
+      ],
+      "answer": 0,
+      "evidence": "En 1896, un accord entre la France et le Royaume-Uni sur les sphères d'influence au Siam permet au Cambodge de récupérer la province d'Angkor.",
+      "kind": "date",
+      "why": {
+        "1863": "1863 est l'année du traité de protectorat.",
+        "1887": "1887 est l'année de l'Union indochinoise.",
+        "1896": "Un accord franco-britannique rend Angkor au Cambodge en 1896.",
+        "1941": "1941 est l'année des annexions thaïlandaises."
+      }
+    },
+    {
+      "question": "Qui se rend à Phnom Penh avec des troupes en 1884 ?",
+      "options": [
+        "Charles Thomson",
+        "Ernest Doudart de Lagrée",
+        "Pierre-Paul de La Grandière",
+        "Paul Doumer"
+      ],
+      "answer": 0,
+      "evidence": "Le 4 juin 1884, le gouverneur de Cochinchine Charles Thomson se rend à Phnom Penh avec des troupes",
+      "kind": "person",
+      "why": {
+        "Charles Thomson": "Thomson vient imposer une convention sur les douanes.",
+        "Ernest Doudart de Lagrée": "Doudart de Lagrée négocie le protectorat en 1863.",
+        "Pierre-Paul de La Grandière": "La Grandière apporte le traité de 1863 en personne.",
+        "Paul Doumer": "Doumer est gouverneur général en 1896-1897."
+      }
+    },
+    {
+      "question": "Qui mène la révolte qui éclate le 7 janvier 1885 ?",
+      "options": [
+        "Si Votha",
+        "Sisowath",
+        "Norodom",
+        "Son Ngoc Thanh"
+      ],
+      "answer": 0,
+      "evidence": "le 7 janvier 1885, une révolte éclate : des partisans du prince Si Votha, demi-frère du roi et lui-même prétendant à la couronne, attaquent les Français dans le district de Sambor.",
+      "kind": "person",
+      "why": {
+        "Si Votha": "Si Votha, demi-frère du roi, est le prétendant révolté.",
+        "Sisowath": "Sisowath est l'autre demi-frère, qui succède en 1904.",
+        "Norodom": "Norodom est le roi que la révolte vise indirectement.",
+        "Son Ngoc Thanh": "Son Ngoc Thanh agit dans les années 1940."
+      }
+    },
+    {
+      "question": "Quel texte signé le 7 janvier 1946 accorde l'autonomie interne au Cambodge ?",
+      "options": [
+        "un modus vivendi",
+        "un traité de protectorat",
+        "une convention douanière",
+        "un armistice"
+      ],
+      "answer": 0,
+      "evidence": "Le 7 janvier 1946, un modus vivendi est signé avec Sihanouk, définissant un nouveau statut du royaume, selon le principe de l'autonomie interne.",
+      "kind": "concept",
+      "why": {
+        "un modus vivendi": "Le modus vivendi de 1946 ouvre l'autonomie interne.",
+        "un traité de protectorat": "Le traité de protectorat date de 1863.",
+        "une convention douanière": "La convention douanière est imposée en 1884.",
+        "un armistice": "Aucun armistice n'est signé avec la France en 1946."
+      }
+    },
+    {
+      "question": "Quel statut le Cambodge reçoit-il en novembre 1949 ?",
+      "options": [
+        "un statut d'État associé de l'Union française",
+        "un statut de colonie de la Couronne",
+        "un statut de département français",
+        "un statut de protectorat britannique"
+      ],
+      "answer": 0,
+      "evidence": "En novembre 1949, le système de protectorat laisse la place à un statut d'État associé de l'Union française",
+      "kind": "concept",
+      "why": {
+        "un statut d'État associé de l'Union française": "Le pays devient État associé, toujours dans la Fédération indochinoise.",
+        "un statut de colonie de la Couronne": "Le Cambodge n'est jamais devenu colonie de la Couronne.",
+        "un statut de département français": "Aucun département français n'a été créé en Indochine.",
+        "un statut de protectorat britannique": "Le Royaume-Uni n'a jamais eu de protectorat au Cambodge."
+      }
+    },
+    {
+      "question": "En quelle année Sihanouk proclame-t-il l'indépendance du pays ?",
+      "options": [
+        "1953",
+        "1946",
+        "1949",
+        "1954"
+      ],
+      "answer": 0,
+      "evidence": "En 1953, pendant la guerre d'Indochine, le roi Norodom Sihanouk proclame l'indépendance du pays",
+      "kind": "date",
+      "why": {
+        "1946": "1946 est l'année du modus vivendi.",
+        "1949": "1949 est l'année du statut d'État associé.",
+        "1953": "L'indépendance est proclamée en 1953.",
+        "1954": "1954 voit les accords de Genève reconnaître ce fait."
+      }
+    },
+    {
+      "question": "Qui les Français arrêtent-ils le 18 juillet 1942, déclenchant la révolte des ombrelles ?",
+      "options": [
+        "Hem Chieu",
+        "Pach Chhoeun",
+        "Son Ngoc Thanh",
+        "Son Ngoc Minh"
+      ],
+      "answer": 0,
+      "evidence": "Le 18 juillet 1942, Hem Chieu et un autre bonze sont soupçonnés d'activités subversives et arrêtés par les Français",
+      "kind": "person",
+      "why": {
+        "Hem Chieu": "Hem Chieu, professeur à l'Institut bouddhique, est arrêté le 18 juillet.",
+        "Pach Chhoeun": "Pach Chhoeun prend ensuite la tête de la manifestation.",
+        "Son Ngoc Thanh": "Son Ngoc Thanh s'enfuit en Thaïlande puis au Japon.",
+        "Son Ngoc Minh": "Son Ngoc Minh préside le gouvernement révolutionnaire de 1950."
+      }
+    },
+    {
+      "question": "Qui dirige la manifestation de protestation deux jours après l'arrestation de 1942 ?",
+      "options": [
+        "Pach Chhoeun",
+        "Hem Chieu",
+        "Son Ngoc Thanh",
+        "Norodom Sihanouk"
+      ],
+      "answer": 0,
+      "evidence": "Deux jours plus tard, Pach Chhoeun, rédacteur en chef de Nagaravatta, prend la tête dans les rues de Phnom Penh de deux mille manifestants",
+      "kind": "person",
+      "why": {
+        "Pach Chhoeun": "Pach Chhoeun, journaliste, mène les deux mille manifestants.",
+        "Hem Chieu": "Hem Chieu est le bonze arrêté, à l'origine de la protestation.",
+        "Son Ngoc Thanh": "Son Ngoc Thanh fuit le pays à ce moment.",
+        "Norodom Sihanouk": "Sihanouk est alors roi sous protectorat, non manifestant."
+      }
+    }
+  ]
+}

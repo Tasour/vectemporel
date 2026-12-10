@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "q": "Depuis quelle révolution la Thaïlande est-elle une monarchie constitutionnelle ?",
+      "o": ["1932", "1782", "1767", "1973"],
+      "a": 0,
+      "e": "puis, depuis la révolution siamoise de 1932, d'une monarchie constitutionnelle",
+      "kind": "date",
+      "w": [
+        "La révolution siamoise de 1932 instaure la monarchie constitutionnelle.",
+        "1782 est la fondation de la dynastie Chakri, pas le changement de régime.",
+        "1767 est la chute d'Ayutthaya.",
+        "1973 est le soulèvement étudiant qui chasse Thanom."
+      ]
+    },
+    {
+      "q": "Depuis quand le monarque est-il à la tête de la dynastie Chakri ?",
+      "o": ["1782", "1932", "1351", "1767"],
+      "a": 0,
+      "e": "Il est également, depuis 1782, le chef de la dynastie Chakri.",
+      "kind": "date",
+      "w": [
+        "La dynastie Chakri règne depuis 1782.",
+        "1932 est la fin de la monarchie absolue.",
+        "1351 est la fondation d'Ayutthaya.",
+        "1767 marque la destruction d'Ayutthaya."
+      ]
+    },
+    {
+      "q": "Qui dirige réellement les Forces armées royales thaïlandaises ?",
+      "o": ["Le ministre de la Défense", "Le monarque", "Le Premier ministre", "Le commandant de la police"],
+      "a": 0,
+      "e": "commandant suprême des Forces armées royales thaïlandaises (seulement nominatif car en réalité dirigé par le ministre de la Défense)",
+      "kind": "person",
+      "w": [
+        "Le ministre de la Défense commande en pratique les armées.",
+        "Le rôle du monarque comme commandant suprême est seulement nominatif.",
+        "Le Premier ministre n'apparaît pas comme chef militaire ici.",
+        "La police ne relève pas du commandement des armées."
+      ]
+    },
+    {
+      "q": "Quelle religion le monarque thaïlandais défend-il en premier ?",
+      "o": ["Le bouddhisme", "L'islam", "Le christianisme", "L'hindouisme"],
+      "a": 0,
+      "e": "défenseur des religions, la principale étant le bouddhisme dont il est le croyant",
+      "kind": "concept",
+      "w": [
+        "Le bouddhisme est la religion principale et celle du roi.",
+        "L'islam est minoritaire et n'est pas la religion du roi.",
+        "Le christianisme n'est pas la religion principale.",
+        "L'hindouisme a marqué les royaumes khmers, pas la monarchie actuelle."
+      ]
+    },
+    {
+      "q": "Quel régime la Thaïlande connaît-elle avant 1932 ?",
+      "o": ["Une monarchie absolue", "Une république", "Une dictature militaire", "Un protectorat colonial"],
+      "a": 0,
+      "e": "Elle s'inscrit d'abord au sein d'une monarchie absolue",
+      "kind": "concept",
+      "w": [
+        "Le roi y exerce seul le pouvoir avant 1932.",
+        "La Thaïlande n'a jamais été une république.",
+        "La dictature militaire vient après 1932, notamment en 1976.",
+        "Le Siam n'a pas été colonisé."
+      ]
+    }
+  ]
+}

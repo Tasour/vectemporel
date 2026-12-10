@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "Dans quelle province du Laos se trouve la plaine des Jarres ?",
+      "o": ["Xieng Khouang", "Champassak", "Luang Prabang", "Savannakhet"],
+      "a": 0,
+      "e": "ou plateau du Tran Ninh est une région montagneuse du nord du Laos située dans la province de Xieng Khouang",
+      "kind": "place",
+      "w": [
+        "Xieng Khouang abrite les champs de jarres.",
+        "Champassak est une province du sud du pays.",
+        "Luang Prabang est plus au nord-ouest.",
+        "Savannakhet borde le Mékong au centre-sud."
+      ]
+    },
+    {
+      "q": "Autour de quelle ville s'étend la plaine des Jarres ?",
+      "o": ["Phonsavan", "Luang Prabang", "Vientiane", "Korat"],
+      "a": 0,
+      "e": "La vallée est située dans le centre du Laos, dans la province de Xieng Khouang, autour de Phonsavan, à une altitude moyenne de 1200 mètres.",
+      "kind": "place",
+      "w": [
+        "Phonsavan est la ville centrale de la vallée.",
+        "Luang Prabang est une ancienne capitale, plus à l'ouest.",
+        "Vientiane est la capitale du pays, au bord du Mékong.",
+        "Korat est un plateau de Thaïlande aux sites similaires."
+      ]
+    },
+    {
+      "q": "Quelle superficie couvre la plaine des Jarres ?",
+      "o": ["Environ 1000 km 2", "Environ 500 km 2", "Environ 5000 km 2", "Environ 250 km 2"],
+      "a": 0,
+      "e": "Elle s'étend sur une superficie d'environ 1000 km 2.",
+      "kind": "number",
+      "w": [
+        "Environ 1000 km 2 selon l'article.",
+        "500 km 2 est deux fois moins que la superficie indiquée.",
+        "5000 km 2 est cinq fois plus.",
+        "250 km 2 correspond au nombre de jarres d'un site, pas à la surface."
+      ]
+    },
+    {
+      "q": "Quel statut les sites de jarres obtiennent-ils le 6 juillet 2019 ?",
+      "o": ["Inscrits sur la liste du patrimoine mondial", "Classés en parc national", "Fermés aux visiteurs", "Inscrits au patrimoine immatériel"],
+      "a": 0,
+      "e": "Les « sites de jarres mégalithiques de Xieng Khouang – plaine des Jarres » sont inscrits sur la liste du patrimoine mondial de l'UNESCO le 6 juillet 2019.",
+      "kind": "event",
+      "w": [
+        "Les sites sont inscrits au patrimoine mondial en 2019.",
+        "Aucun parc national n'est créé par cette décision.",
+        "Trois zones restent ouvertes aux visiteurs.",
+        "L'inscription est matérielle, pas immatérielle."
+      ]
+    },
+    {
+      "q": "Sur combien de sites les jarres sont-elles disséminées ?",
+      "o": ["Une soixantaine", "Une dizaine", "Une centaine", "Trois cents"],
+      "a": 0,
+      "e": "sont disséminées dans la campagne sur une soixantaine de sites différents",
+      "kind": "number",
+      "w": [
+        "Une soixantaine de sites recensés.",
+        "Une dizaine sous-estime le corpus.",
+        "Une centaine le surestime.",
+        "Trois cents dépasse le nombre de sites connus."
+      ]
+    },
+    {
+      "q": "Quelle est l'altitude moyenne de la vallée ?",
+      "o": ["1200 mètres", "800 mètres", "1500 mètres", "2000 mètres"],
+      "a": 0,
+      "e": "autour de Phonsavan, à une altitude moyenne de 1200 mètres.",
+      "kind": "number",
+      "w": [
+        "1200 mètres d'altitude moyenne.",
+        "800 mètres est trop bas pour ce plateau.",
+        "1500 mètres dépasse la moyenne indiquée.",
+        "2000 mètres correspond aux sommets, pas à la vallée."
+      ]
+    },
+    {
+      "q": "Dans quelle roche les jarres ont-elles été taillées ?",
+      "o": ["Calcaire de grès", "Basalte", "Marbre", "Latérite"],
+      "a": 0,
+      "e": "Elles ont été taillées dans des blocs de roches monolithiques provenant de la région : calcaire de grès, et parfois granits.",
+      "kind": "concept",
+      "w": [
+        "Calcaire de grès, parfois granit, venu de la région.",
+        "Le basalte n'est pas cité pour les jarres.",
+        "Le marbre n'apparaît pas dans l'article.",
+        "La latérite n'est pas la roche des jarres."
+      ]
+    },
+    {
+      "q": "Qui réalise la première étude archéologique des sites, vers 1930 ?",
+      "o": ["Madeleine Colani", "Marcello Zago", "Henri Parmentier", "Louis Delaporte"],
+      "a": 0,
+      "e": "La première étude archéologique des sites a été réalisée vers 1930 par Madeleine Colani de l'École française d'Extrême-Orient.",
+      "kind": "person",
+      "w": [
+        "Madeleine Colani, de l'École française d'Extrême-Orient.",
+        "Marcello Zago propose une hypothèse funéraire après elle.",
+        "Henri Parmentier enquête sur les arts laotiens.",
+        "Louis Delaporte lègue des esquisses pour le Pha That Luang."
+      ]
+    },
+    {
+      "q": "Quelle piste l'aviation américaine croyait-elle traverser la plaine des Jarres ?",
+      "o": ["La piste Hô Chi Minh", "La route de Birmanie", "La route nationale 13", "La piste de Điện Biên Phủ"],
+      "a": 0,
+      "e": "Pendant la guerre du Viêt Nam, l'aviation américaine, pensant à tort que la piste Hô Chi Minh passait dans ce secteur, s'est livrée à plus de 500 attaques aériennes par mois selon le programme Rolling Thunder",
+      "kind": "concept",
+      "w": [
+        "Les Américains pensaient à tort que la piste passait par ce secteur.",
+        "La route de Birmanie reliait l'Inde à la Chine en 1942.",
+        "La route nationale 13 traverse le Laos du nord au sud.",
+        "La piste de Điện Biên Phủ servit au ravitaillement de 1954."
+      ]
+    },
+    {
+      "q": "Sur quelle période la datation des jarres s'étend-elle ?",
+      "o": ["De 500 av. J.-C. à 800 ap. J.-C.", "De 1000 av. J.-C. à 500 ap. J.-C.", "De 200 av. J.-C. à 1200 ap. J.-C.", "De 800 av. J.-C. à 200 ap. J.-C."],
+      "a": 0,
+      "e": "sur une période allant de 500 av. J.-C. à 800 ap. J.-C.",
+      "kind": "concept",
+      "w": [
+        "La fourchette retenue va de 500 av. J.-C. à 800 ap. J.-C.",
+        "1000 av. J.-C. est plus ancien que la fourchette admise.",
+        "1200 ap. J.-C. dépasse la borne haute.",
+        "800 av. J.-C. n'est pas la borne basse retenue."
+      ]
+    }
+  ]
+}

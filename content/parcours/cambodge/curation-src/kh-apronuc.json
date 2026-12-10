@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année la mission de l'APRONUC commence-t-elle ?",
+      "o": ["1992", "1991", "1990", "1994"],
+      "a": 0,
+      "e": "qui s’est déroulée au Cambodge du 28 février 1992 au 24 septembre 1993",
+      "kind": "date",
+      "w": [
+        "La mission commence le 28 février 1992.",
+        "1991 est l'année des accords de Paris.",
+        "1990 est antérieure au mandat de l'ONU.",
+        "1994 est postérieure au retrait de la mission."
+      ]
+    },
+    {
+      "q": "Qui est le représentant spécial du secrétaire général de l'ONU au Cambodge ?",
+      "o": ["Yasushi Akashi", "John Sanderson", "Norodom Sihanouk", "Hun Sen"],
+      "a": 0,
+      "e": "avec l’arrivée dans la capitale du japonais Yasushi Akashi, représentant spécial du secrétaire général des Nations unies",
+      "kind": "person",
+      "w": [
+        "Le Japonais Akashi dirige la mission civile de l'ONU.",
+        "Sanderson commande les forces armées.",
+        "Sihanouk préside le Conseil national suprême.",
+        "Hun Sen est Premier ministre du régime sortant."
+      ]
+    },
+    {
+      "q": "Qui commande les forces armées de la mission ?",
+      "o": ["John Sanderson", "Yasushi Akashi", "Norodom Ranariddh", "Son Sann"],
+      "a": 0,
+      "e": "du Lieutenant-Général australien John Sanderson, commandant en chef des forces armées",
+      "kind": "person",
+      "w": [
+        "Le général australien Sanderson commande les troupes.",
+        "Akashi est le chef civil de la mission.",
+        "Ranariddh dirige le FUNCINPEC, non l'état-major onusien.",
+        "Son Sann dirige le Parti libéral démocratique bouddhiste."
+      ]
+    },
+    {
+      "q": "En quelle année les accords de paix de Paris sont-ils signés ?",
+      "o": ["1991", "1989", "1993", "1979"],
+      "a": 0,
+      "e": "ne trouva un répit qu'avec la signature des accords de paix de Paris du 23 octobre 1991",
+      "kind": "date",
+      "w": [
+        "Les accords de Paris sont signés le 23 octobre 1991.",
+        "1989 marque le retrait vietnamien.",
+        "1993 est l'année des élections.",
+        "1979 est l'année de la chute des Khmers rouges."
+      ]
+    },
+    {
+      "q": "Quelle part des électeurs potentiels participe au scrutin de mai 1993 ?",
+      "o": ["environ 90 %", "environ 50 %", "environ 70 %", "environ 99 %"],
+      "a": 0,
+      "e": "plus de 4 millions de Cambodgiens (environ 90 % des personnes susceptibles de voter)",
+      "kind": "number",
+      "w": [
+        "Près de neuf électeurs sur dix votent malgré les menaces.",
+        "La moitié sous-estime la participation réelle.",
+        "Soixante-dix pour cent sont en dessous du chiffre.",
+        "Quatre-vingt-dix-neuf pour cent dépassent la mesure."
+      ]
+    },
+    {
+      "q": "Quel parti arrive en tête aux élections de 1993 ?",
+      "o": ["le FUNCINPEC", "le Parti du peuple cambodgien", "le Parti libéral démocratique bouddhiste", "le Parti communiste du Kampuchéa"],
+      "a": 0,
+      "e": "Le FUNCINPEC du Prince Norodom Ranariddh",
+      "kind": "concept",
+      "w": [
+        "Le FUNCINPEC de Ranariddh arrive en tête.",
+        "Le Parti du peuple cambodgien de Hun Sen vient ensuite.",
+        "Le Parti libéral démocratique bouddhiste est troisième.",
+        "Le Parti communiste du Kampuchéa n'existe plus."
+      ]
+    },
+    {
+      "q": "Quelle faction refuse de désarmer ses troupes ?",
+      "o": ["la faction khmère rouge", "le FUNCINPEC", "le Parti du peuple cambodgien", "le Parti libéral démocratique bouddhiste"],
+      "a": 0,
+      "e": "La mission fut fortement contrariée par la mauvaise volonté de la faction khmère rouge à désarmer ses troupes",
+      "kind": "concept",
+      "w": [
+        "Les Khmers rouges refusent de déposer les armes.",
+        "Le FUNCINPEC participe au processus.",
+        "Le Parti du peuple cambodgien reste au gouvernement.",
+        "Le Parti libéral démocratique bouddhiste participe au scrutin."
+      ]
+    },
+    {
+      "q": "Combien de partis sont en lice aux élections de mai 1993 ?",
+      "o": ["vingt", "quatre", "cinquante", "cent"],
+      "a": 0,
+      "e": "ont choisi parmi les vingt partis en lice aux élections en mai 1993",
+      "kind": "number",
+      "w": [
+        "Vingt partis se présentent au scrutin.",
+        "Quatre est le nombre de factions signataires des accords.",
+        "Cinquante partis n'existent pas au Cambodge.",
+        "Cent partis dépassent toute réalité électorale."
+      ]
+    },
+    {
+      "q": "Combien de militaires l'ONU a-t-elle déployés fin juillet 1992 ?",
+      "o": ["14 300", "1 200", "40 000", "80 000"],
+      "a": 0,
+      "e": "alors que 14300 militaires avaient été déployés",
+      "kind": "number",
+      "w": [
+        "Quatorze mille trois cents militaires sont sur le terrain.",
+        "Mille deux cents correspondraient à un simple bataillon.",
+        "Quarante mille dépassent les effectifs déployés.",
+        "Quatre-vingt mille sont hors de proportion."
+      ]
+    },
+    {
+      "q": "Quand la mission de l'APRONUC prend-elle officiellement fin ?",
+      "o": ["le 24 septembre 1993", "le 23 mai 1993", "le 15 novembre 1993", "le 28 février 1992"],
+      "a": 0,
+      "e": "sa fonction prit officiellement fin le 24 septembre 1993",
+      "kind": "event",
+      "w": [
+        "La mission s'achève avec la promulgation de la constitution.",
+        "Le 23 mai 1993 est la date des élections.",
+        "Le 15 novembre 1993 est la date butoir du retrait militaire.",
+        "Le 28 février 1992 est le début de la mission."
+      ]
+    }
+  ]
+}

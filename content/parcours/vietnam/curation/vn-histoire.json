@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année commence la domination chinoise sur le pays ?",
+      "options": [
+        "-111",
+        "939",
+        "1862",
+        "1975"
+      ],
+      "answer": 0,
+      "evidence": "la domination chinoise commence en -111, quand la dynastie Han s'empare du royaume du Nam Việt",
+      "kind": "date",
+      "why": {
+        "939": "939 marque la fin de cette domination, non son début.",
+        "1862": "1862 est la prise de la Cochinchine par la France.",
+        "1975": "1975 est la fin de la guerre du Viêt Nam.",
+        "-111": "En -111, les Han s'emparent du Nam Việt et annexent le pays."
+      }
+    },
+    {
+      "question": "En quelle année le pays devient-il indépendant de la Chine ?",
+      "options": [
+        "939",
+        "-111",
+        "1862",
+        "1975"
+      ],
+      "answer": 0,
+      "evidence": "En 939, le pays devient indépendant",
+      "kind": "date",
+      "why": {
+        "939": "939 ouvre l'indépendance, après un millénaire de domination.",
+        "1862": "1862 est une date de la conquête coloniale française.",
+        "1975": "1975 est la fin de la guerre du Viêt Nam.",
+        "-111": "-111 marque le début de la domination chinoise."
+      }
+    },
+    {
+      "question": "En quelle année la France s'empare-t-elle de la Cochinchine ?",
+      "options": [
+        "1862",
+        "1887",
+        "1945",
+        "1954"
+      ],
+      "answer": 0,
+      "evidence": "en 1862, le Second Empire français s'empare de la Cochinchine, partie sud du pays",
+      "kind": "date",
+      "why": {
+        "1862": "1862 : la Cochinchine devient la première colonie française.",
+        "1887": "1887 est l'intégration des territoires à l'Indochine française.",
+        "1945": "1945 voit les Japonais démanteler l'administration française.",
+        "1954": "1954 est le retrait français d'Indochine."
+      }
+    },
+    {
+      "question": "En quelle année les accords de Genève partagent-ils le pays en deux ?",
+      "options": [
+        "1954",
+        "1973",
+        "1975",
+        "1945"
+      ],
+      "answer": 0,
+      "evidence": "En 1954, les Français se retirent de l'ancienne Indochine française, tandis que les accords de Genève séparent provisoirement en deux le territoire du Viêt Nam",
+      "kind": "date",
+      "why": {
+        "1945": "1945 est la proclamation d'indépendance par le Việt Minh.",
+        "1954": "1954 : le Nord communiste et le Sud anticommuniste sont séparés.",
+        "1973": "1973 est le retrait américain après les accords de Paris.",
+        "1975": "1975 est la réunification de fait par le Nord."
+      }
+    },
+    {
+      "question": "En quelle année le Nord annexe-t-il de facto le Sud ?",
+      "options": [
+        "1975",
+        "1954",
+        "1973",
+        "1976"
+      ],
+      "answer": 0,
+      "evidence": "En 1975, le Nord Viêt Nam réalise l'offensive finale contre le Sud Viêt Nam et annexe de facto son voisin.",
+      "kind": "date",
+      "why": {
+        "1954": "1954 est la partition issue des accords de Genève.",
+        "1973": "1973 est le retrait américain, avant la chute du Sud.",
+        "1975": "1975 : offensive finale et annexion de fait du Sud.",
+        "1976": "1976 est la réunification officielle, l'année suivante."
+      }
+    },
+    {
+      "question": "Combien d'habitants le pays compte-t-il en 2024 ?",
+      "options": [
+        "Environ 100 millions",
+        "Environ 50 millions",
+        "Environ 150 millions",
+        "Environ 75 millions"
+      ],
+      "answer": 0,
+      "evidence": "Le pays de 330967 km 2 est habité en 2024 par environ 100 millions de Vietnamiens.",
+      "kind": "number",
+      "why": {
+        "Environ 100 millions": "Environ 100 millions d'habitants en 2024.",
+        "Environ 50 millions": "50 millions est très inférieur à la population réelle.",
+        "Environ 150 millions": "150 millions dépasse la population réelle.",
+        "Environ 75 millions": "75 millions sous-estime la population du pays."
+      }
+    },
+    {
+      "question": "Quelle dynastie chinoise s'empare du royaume du Nam Việt ?",
+      "options": [
+        "Han",
+        "Ming",
+        "Tang",
+        "Song"
+      ],
+      "answer": 0,
+      "evidence": "quand la dynastie Han s'empare du royaume du Nam Việt",
+      "kind": "person",
+      "why": {
+        "Han": "Les Han annexent le Nam Việt en -111.",
+        "Ming": "Les Ming occupent le pays au XVe siècle.",
+        "Tang": "Les Tang gouvernent la Chine pendant la domination chinoise.",
+        "Song": "Les Song sont contemporains de l'indépendance de 939."
+      }
+    },
+    {
+      "question": "Quel mouvement proclame l'indépendance du Viêt Nam en 1945 ?",
+      "options": [
+        "Le Việt Minh",
+        "Le FNL",
+        "Les Tây Sơn",
+        "Le Khmer Issarak"
+      ],
+      "answer": 0,
+      "evidence": "le Việt Minh, mouvement indépendantiste contrôlé par le Parti communiste vietnamien de Hô Chi Minh",
+      "kind": "person",
+      "why": {
+        "Le Việt Minh": "Le Việt Minh, dirigé par Hô Chi Minh, proclame l'indépendance.",
+        "Le FNL": "Le FNL naît en 1960, dans le Sud.",
+        "Les Tây Sơn": "Les Tây Sơn forment une révolte du XVIIIe siècle.",
+        "Le Khmer Issarak": "Le Khmer Issarak est un mouvement cambodgien."
+      }
+    },
+    {
+      "question": "Sous quel nom l'Occident connaît-il le pays après la dynastie Nguyễn ?",
+      "options": [
+        "Annam",
+        "Tonkin",
+        "Cochinchine",
+        "Đại Việt"
+      ],
+      "answer": 0,
+      "evidence": "rebaptisé Việt Nam puis Đại Nam, mais connu en Occident sous le nom dAnnam",
+      "kind": "place",
+      "why": {
+        "Annam": "Annam est le nom employé en Occident pour le pays.",
+        "Tonkin": "Le Tonkin désigne seulement le Nord du pays.",
+        "Cochinchine": "La Cochinchine désigne seulement le Sud.",
+        "Đại Việt": "Đại Việt est le nom médiéval du pays."
+      }
+    },
+    {
+      "question": "Quel nom porte l'expansion des Viêt vers le Sud ?",
+      "options": [
+        "Nam Tiên",
+        "Nam Việt",
+        "Đại Cồ Việt",
+        "Annam"
+      ],
+      "answer": 0,
+      "evidence": "via un processus de conquête territoriale appelé le Nam Tiên",
+      "kind": "concept",
+      "why": {
+        "Nam Tiên": "Le Nam Tiên désigne la marche des Viêt vers le sud.",
+        "Nam Việt": "Le Nam Việt est un royaume antique, annexé en -111.",
+        "Đại Cồ Việt": "Đại Cồ Việt est le nom du pays sous les Đinh et les Lê.",
+        "Annam": "Annam est le nom du pays sous domination chinoise puis française."
+      }
+    }
+  ]
+}

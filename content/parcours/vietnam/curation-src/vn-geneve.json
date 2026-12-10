@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année les accords de Genève sont-ils signés ?",
+      "o": ["1954", "1946", "1953", "1956"],
+      "a": 0,
+      "e": "Il est officiellement signé le 20 juillet 1954 à minuit puis ratifié le 21 juillet 1954, à Genève",
+      "kind": "date",
+      "w": [
+        "1954 : signature puis ratification en juillet.",
+        "1946 est le début de la guerre d'Indochine.",
+        "1953 est l'indépendance du Cambodge.",
+        "1956 est l'année du référendum prévu, jamais tenu."
+      ]
+    },
+    {
+      "q": "Qui représente la république démocratique du Vietnam à Genève ?",
+      "o": ["Phạm Văn Đồng", "Hô Chi Minh", "Ngô Đình Diệm", "Bảo Đại"],
+      "a": 0,
+      "e": "la république démocratique du Vietnam via Phạm Văn Đồng se joignent aux débats en tant que principaux belligérants",
+      "kind": "person",
+      "w": [
+        "Phạm Văn Đồng négocie pour la RDV.",
+        "Hô Chi Minh dirige le gouvernement mais n'est pas à Genève.",
+        "Ngô Đình Diệm devient Premier ministre en juin 1954.",
+        "Bảo Đại est chef de l'État du Vietnam, non signataire."
+      ]
+    },
+    {
+      "q": "Quel président du Conseil français vient conclure la guerre à Genève ?",
+      "o": ["Pierre Mendès France", "Georges Bidault", "Henri Delteil", "Anthony Eden"],
+      "a": 0,
+      "e": "Pierre Mendès France vient à Genève",
+      "kind": "person",
+      "w": [
+        "Mendès France se donne trente jours pour aboutir.",
+        "Bidault est son prédécesseur aux négociations.",
+        "Le général Delteil représente la France à la signature.",
+        "Eden représente le Royaume-Uni."
+      ]
+    },
+    {
+      "q": "Pour quelle année la réunification du Vietnam est-elle envisagée ?",
+      "o": ["1956", "1954", "1955", "1964"],
+      "a": 0,
+      "e": "La réunification entre les deux zones est envisagée pour 1956 après référendum.",
+      "kind": "date",
+      "w": [
+        "Le référendum de réunification est prévu pour 1956.",
+        "1954 est l'année de la signature des accords.",
+        "1955 est la proclamation de la république du Vietnam.",
+        "1964 marque l'extension de la guerre du Vietnam."
+      ]
+    },
+    {
+      "q": "Quels pays composent la Commission internationale de contrôle ?",
+      "o": ["La Pologne, l'Inde et le Canada", "La France, les États-Unis et le Royaume-Uni", "L'URSS, la Chine et la Corée", "La Pologne, la Chine et l'Inde"],
+      "a": 0,
+      "e": "La CIC tripartite était constituée par la Pologne pour le camp socialiste, l'Inde pour le camp neutre et le Canada pour le camp occidental.",
+      "kind": "person",
+      "w": [
+        "Pologne, Inde et Canada représentent les trois camps.",
+        "Les trois puissances occidentales ne composent pas la CIC.",
+        "L'URSS et la Chine n'y siègent pas.",
+        "La Chine n'y siège pas, malgré son rôle à la conférence."
+      ]
+    },
+    {
+      "q": "Quel chef du gouvernement sud-vietnamien empêche la tenue des élections prévues ?",
+      "o": ["Diem", "Bảo Đại", "Hô Chi Minh", "Norodom Sihanouk"],
+      "a": 0,
+      "e": "Mais les élections prévues n'eurent jamais lieu car Diem, le nouveau chef du gouvernement de l'État vietnamien, n'en avait jamais eu l'intention",
+      "kind": "person",
+      "w": [
+        "Diem refuse les élections prévues par les accords.",
+        "Bảo Đại est chef de l'État, non chef du gouvernement.",
+        "Hô Chi Minh dirige le Nord et accepte le référendum.",
+        "Sihanouk représente le Cambodge à la conférence."
+      ]
+    },
+    {
+      "q": "Depuis quand le Cambodge est-il indépendant lors de la conférence ?",
+      "o": ["Le 9 novembre 1953", "Le 20 juillet 1954", "Le 2 septembre 1945", "Le 21 juillet 1954"],
+      "a": 0,
+      "e": "si le Cambodge était déjà indépendant depuis le 9 novembre 1953, cela avait été le fruit d'une intense bataille diplomatique menée par le roi",
+      "kind": "event",
+      "w": [
+        "L'indépendance cambodgienne date du 9 novembre 1953.",
+        "Le 20 juillet 1954 est la signature des accords.",
+        "Le 2 septembre 1945 est l'indépendance proclamée par le Việt Minh.",
+        "Le 21 juillet 1954 est la ratification des accords."
+      ]
+    },
+    {
+      "q": "Que deviennent les deux zones de regroupement militaire prévues par les accords ?",
+      "o": ["Deux Vietnam", "Deux protectorats", "Deux zones démilitarisées", "Deux provinces autonomes"],
+      "a": 0,
+      "e": "les accords d’armistice de Genève ont transformé les deux zones de regroupement militaire temporaire en deux Vietnam",
+      "kind": "concept",
+      "w": [
+        "Les zones de regroupement deviennent deux États vietnamiens.",
+        "Les protectorats ont disparu avec la colonisation.",
+        "Une zone démilitarisée sépare seulement les deux armées.",
+        "Les provinces restent des circonscriptions administratives."
+      ]
+    },
+    {
+      "q": "Quel jour l'indépendance des royaumes du Laos et du Cambodge est-elle proclamée ?",
+      "o": ["Le 21 juillet 1954", "Le 20 juillet 1954", "Le 9 novembre 1953", "Le 2 septembre 1945"],
+      "a": 0,
+      "e": "Le conflit s'enlise jusqu'au retrait des troupes françaises et la proclamation de l'indépendance du royaume du Laos et du royaume du Cambodge le 21 juillet 1954.",
+      "kind": "event",
+      "w": [
+        "Le 21 juillet 1954 clôt la guerre d'Indochine.",
+        "Le 20 juillet 1954 est la signature officielle.",
+        "Le 9 novembre 1953 est l'indépendance antérieure du Cambodge.",
+        "Le 2 septembre 1945 est l'indépendance du Vietnam."
+      ]
+    },
+    {
+      "q": "Combien de nations la conférence de Genève réunit-elle ?",
+      "o": ["19 nations", "9 nations", "12 nations", "25 nations"],
+      "a": 0,
+      "e": "la conférence de Genève réunissant les délégués de 19 nations",
+      "kind": "number",
+      "w": [
+        "Dix-neuf nations sont représentées à Genève.",
+        "Neuf nations est très inférieur au chiffre réel.",
+        "Douze nations ne correspond pas au décompte.",
+        "Vingt-cinq nations dépasse le nombre de délégués."
+      ]
+    }
+  ]
+}

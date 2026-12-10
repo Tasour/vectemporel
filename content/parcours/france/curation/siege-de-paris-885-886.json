@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "il est interrompu au début de novembre 886 par l'arrivée de l'empereur Charles le Gros",
       "kind": "person",
+      "f": "Charles le Gros",
       "why": {
         "Charles le Gros": "Charles le Gros vient lever le siège, puis traite avec les Vikings.",
         "Charles le Chauve": "Charles le Chauve est mort en 877.",

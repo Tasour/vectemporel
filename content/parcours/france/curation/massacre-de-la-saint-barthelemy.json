@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année a lieu le massacre de la Saint-Barthélemy ?",
+      "question": "Qui la tradition historiographique désigne-t-elle comme principal responsable du massacre ?",
       "options": [
-        "1572",
-        "1570",
-        "1598",
-        "1589"
+        "Charles IX",
+        "Henri III",
+        "François Ier",
+        "Louis XIII"
       ],
       "answer": 0,
-      "evidence": "ayant débuté le 24 août 1572, jour de la Saint-Barthélemy",
-      "kind": "date",
+      "evidence": "la tradition historiographique a fait du roi Charles IX et de sa mère, Catherine de Médicis, les principaux responsables du massacre",
+      "kind": "person",
+      "f": "Charles IX",
+      "frole": "roi de France au moment du massacre",
       "why": {
-        "1570": "1570 : c'est la paix de Saint-Germain-en-Laye.",
-        "1572": "1572 : le massacre suit le mariage royal d'août.",
-        "1589": "1589 : c'est l'assassinat d'Henri III.",
-        "1598": "1598 : c'est l'édit de Nantes."
+        "Charles IX": "Charles IX et sa mère sont désignés comme responsables.",
+        "Henri III": "Henri III règne plus tard.",
+        "François Ier": "François Ier meurt en 1547.",
+        "Louis XIII": "Louis XIII naît en 1601."
       }
     },
     {

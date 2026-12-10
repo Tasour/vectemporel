@@ -47,6 +47,7 @@
       "answer": 0,
       "evidence": "Depuis L'Histoire de la France contemporaine d'Ernest Lavisse, le Second Empire est analysé en deux périodes",
       "kind": "person",
+      "f": "Ernest Lavisse",
       "why": {
         "Ernest Lavisse": "Lavisse distingue Empire autoritaire et Empire libéral.",
         "Jules Michelet": "Michelet écrit sur la Révolution.",

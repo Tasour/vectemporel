@@ -101,6 +101,7 @@
       "answer": 0,
       "evidence": "En 1946, Roberto Busa en perçoit l’intérêt pour l’établissement d’un index des œuvres de Thomas d’Aquin",
       "kind": "person",
+      "f": "Roberto Busa",
       "why": {
         "Roberto Busa": "Busa lance l'index de Thomas d'Aquin par ordinateur.",
         "Domenico Mirabelli": "Mirabelli publie en 1503.",

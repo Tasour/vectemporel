@@ -65,6 +65,8 @@
       "answer": 0,
       "evidence": "Les premières investigations archéologiques sont conduites entre 1846 et 1863 par Johann Georg Ramsauer",
       "kind": "person",
+      "f": "Johann Georg Ramsauer",
+      "frole": "fouilleur du site de Hallstatt",
       "why": {
         "Johann Georg Ramsauer": "Ramsauer dirige la mine de Hallstatt et fouille le site.",
         "Hans Hildebrand": "Hildebrand nomme la culture, en 1874.",

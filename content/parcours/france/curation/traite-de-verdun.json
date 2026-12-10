@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "par les trois fils survivants de Louis le Pieux, donc petits-fils de Charlemagne",
       "kind": "person",
+      "f": "Louis le Pieux",
       "why": {
         "Louis le Pieux": "Louis le Pieux, mort en 840, laisse trois fils survivants.",
         "Charles Martel": "Charlemagne est leur grand-père.",

@@ -109,21 +109,21 @@
       ]
     },
     {
-      "q": "En quelle année le bateau d'Oseberg est-il mis au jour ?",
+      "q": "Quel type de sépulture les bateaux de Gokstad et Oseberg constituent-ils ?",
       "o": [
-        "1904",
-        "1880",
-        "1935",
-        "1066"
+        "Bateaux-tombes",
+        "Navires marchands",
+        "Phares",
+        "Greniers flottants"
       ],
       "a": 0,
-      "e": "Le bateau d'Oseberg mis au jour en 1904",
-      "kind": "date",
+      "e": "les bateaux-tombes de Gokstad et Oseberg, riches en objets et en structures funéraires",
+      "kind": "concept",
       "w": [
-        "1904 : le navire d'Oseberg est dégagé en Norvège.",
-        "1880 : c'est la découverte de Gokstad.",
-        "1935 : aucune découverte majeure cette année-là.",
-        "1066 : c'est la fin de l'ère viking."
+        "Ce sont des sépultures aménagées dans un navire.",
+        "Leur fonction funéraire exclut l'usage marchand.",
+        "Aucun phare n'est taillé dans un navire.",
+        "Un grenier flottant n'existe pas dans ce contexte."
       ]
     },
     {
@@ -160,7 +160,8 @@
         "Strabon est un géographe, qui critique Pythéas.",
         "Ptolémée compile des cartes au IIe siècle.",
         "Hérodote écrit sur les Scythes, pas sur la Scandinavie."
-      ]
+      ],
+      "f": "Pythéas"
     },
     {
       "q": "Combien de guerriers compte une hird royale ?",

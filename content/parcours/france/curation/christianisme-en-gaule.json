@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Quand l'histoire du christianisme en France débute-t-elle probablement ?",
+      "question": "Qui introduit le monachisme en Gaule moyenne à la fin du IVe siècle ?",
       "options": [
-        "Au cours du IIe siècle",
-        "Au Ier siècle",
-        "Au IVe siècle",
-        "Au VIIe siècle"
+        "Martin de Tours",
+        "Irénée de Lyon",
+        "Hilaire de Poitiers",
+        "Sévère"
       ],
       "answer": 0,
-      "evidence": "L'histoire du christianisme en France débute probablement au cours du IIe siècle.",
-      "kind": "event",
+      "evidence": "Martin de Tours introduit le monachisme en Gaule moyenne à la fin du IVe siècle",
+      "kind": "person",
+      "f": "Martin de Tours",
+      "frole": "évêque qui diffuse le monachisme en Gaule",
       "why": {
-        "Au cours du IIe siècle": "Les premières communautés attestées apparaissent au IIe siècle.",
-        "Au Ier siècle": "Le Ier siècle est celui des apôtres, en Orient et à Rome.",
-        "Au IVe siècle": "Le IVe siècle est celui de la conversion de l'Empire, pas des débuts.",
-        "Au VIIe siècle": "Le VIIe siècle correspond à l'expansion en Gaule franque."
+        "Martin de Tours": "Martin fonde Marmoutier près de Tours.",
+        "Irénée de Lyon": "Irénée est évêque de Lyon au IIe siècle.",
+        "Hilaire de Poitiers": "Hilaire défend la foi de Nicée.",
+        "Sévère": "Sévère est un évêque d'Espagne."
       }
     },
     {

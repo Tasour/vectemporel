@@ -101,6 +101,7 @@
       "answer": 0,
       "evidence": "après un procès en hérésie conduit par Pierre Cauchon",
       "kind": "person",
+      "f": "Pierre Cauchon",
       "why": {
         "Pierre Cauchon": "Pierre Cauchon, évêque de Beauvais, instruit le procès.",
         "Jean de Luxembourg": "Jean de Luxembourg la vend aux Anglais.",

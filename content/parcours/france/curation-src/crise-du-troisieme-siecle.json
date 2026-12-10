@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "Quelle période couvre la crise du IIIe siècle ?",
+      "q": "Quel empereur romain règne de 253 à 260 pendant la crise ?",
       "o": [
-        "De 235 à 284",
-        "De 193 à 235",
-        "De 260 à 274",
-        "De 284 à 337"
+        "Gallien",
+        "Aurélien",
+        "Dioclétien",
+        "Trajan"
       ],
       "a": 0,
-      "e": "La crise du IIIe siècle de l’Empire romain couvre la période de 235 à 284 et se caractérise par une série de crises qui ébranle les fondements mêmes de l'empire.",
-      "kind": "event",
+      "e": "253-260) et de son fils Gallien (r",
+      "kind": "person",
+      "f": "Gallien",
+      "frole": "empereur de 253 à 268",
       "w": [
-        "De 235 (mort de Sévère Alexandre) à 284 (avènement de Dioclétien).",
-        "193 est l'année des cinq empereurs, avant la crise.",
-        "260 à 274 est la durée de l'empire des Gaules.",
-        "284 à 337 correspond au règne de Dioclétien puis Constantin."
+        "Gallien partage le pouvoir avec son père Valérien.",
+        "Aurélien réunifie l'empire en 274.",
+        "Dioclétien réforme à partir de 284.",
+        "Trajan règne au IIe siècle."
       ]
     },
     {

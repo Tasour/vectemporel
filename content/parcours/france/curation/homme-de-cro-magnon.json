@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "découverts en 1868 par Louis Lartet",
       "kind": "person",
+      "f": "Louis Lartet",
+      "frole": "préhistorien, découvreur des fossiles de Cro-Magnon",
       "why": {
         "Louis Lartet": "Louis Lartet, fils d'Édouard, fouille le site.",
         "Édouard Lartet": "Édouard Lartet est son père, pionnier de la préhistoire.",

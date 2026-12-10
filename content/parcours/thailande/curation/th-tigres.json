@@ -1,0 +1,94 @@
+{
+  "questions": [
+    {
+      "question": "Quelles économies forment les tigres asiatiques d'origine ?",
+      "options": [
+        "La Corée du Sud, Taïwan, Singapour et Hong Kong",
+        "La Thaïlande, la Malaisie, l'Indonésie et les Philippines",
+        "Le Japon, la Chine et l'Inde",
+        "Le Viêt Nam, le Laos et le Cambodge"
+      ],
+      "answer": 0,
+      "evidence": "désigne à l'origine quatre économies est-asiatiques devenues industrielles dans la seconde moitié du XXe siècle et formant la première génération des nouveaux pays industrialisés d'Asie (NPIA) : la Corée du Sud, Taïwan, Singapour et Hong Kong",
+      "kind": "place",
+      "why": {
+        "La Corée du Sud, Taïwan, Singapour et Hong Kong": "Ces quatre économies forment la première génération des NPIA.",
+        "La Thaïlande, la Malaisie, l'Indonésie et les Philippines": "Ces quatre pays sont les « nouveaux tigres », deuxième génération.",
+        "Le Japon, la Chine et l'Inde": "Le Japon est déjà industrialisé avant cette vague.",
+        "Le Viêt Nam, le Laos et le Cambodge": "Ces pays relèvent d'une génération suivante, comme le Viêt Nam."
+      }
+    },
+    {
+      "question": "Quels pays sont les « nouveaux tigres » de la deuxième génération ?",
+      "options": [
+        "La Thaïlande, la Malaisie, l'Indonésie et les Philippines",
+        "La Corée du Sud, Taïwan, Singapour et Hong Kong",
+        "Le Japon et la Chine",
+        "Le Viêt Nam et le Cambodge"
+      ],
+      "answer": 0,
+      "evidence": "la deuxième génération des nouveaux pays industrialisés d'Asie (NPIA) : la Thaïlande, la Malaisie, l'Indonésie et les Philippines",
+      "kind": "place",
+      "why": {
+        "La Thaïlande, la Malaisie, l'Indonésie et les Philippines": "La Thaïlande appartient à cette deuxième génération, dite des bébés tigres.",
+        "La Corée du Sud, Taïwan, Singapour et Hong Kong": "Ces quatre-là sont les tigres de la première génération.",
+        "Le Japon et la Chine": "Le Japon précède la vague, la Chine la suit autrement.",
+        "Le Viêt Nam et le Cambodge": "Seul le Viêt Nam est cité dans la génération suivante."
+      }
+    },
+    {
+      "question": "Quel pays est donné en exemple comme nouveau tigre de la génération suivante ?",
+      "options": [
+        "Le Viêt Nam",
+        "La Corée du Sud",
+        "Singapour",
+        "Hong Kong"
+      ],
+      "answer": 0,
+      "evidence": "Sont également de nouveaux tigres les pays de la génération suivante comme le Viêt Nam.",
+      "kind": "place",
+      "why": {
+        "Le Viêt Nam": "Le Viêt Nam rejoint la catégorie après les bébés tigres.",
+        "La Corée du Sud": "La Corée du Sud appartient à la première génération.",
+        "Singapour": "Singapour fait partie des quatre tigres d'origine.",
+        "Hong Kong": "Hong Kong fait partie des quatre tigres d'origine."
+      }
+    },
+    {
+      "question": "Quelle crise financière a touché ces économies malgré leur croissance ?",
+      "options": [
+        "La crise financière de fin 1997-début 1998",
+        "La crise de 1929",
+        "Le premier choc pétrolier de 1973",
+        "La crise des subprimes de 2008"
+      ],
+      "answer": 0,
+      "evidence": "malgré la crise financière de fin 1997-début 1998",
+      "kind": "event",
+      "why": {
+        "La crise financière de fin 1997-début 1998": "La crise éclate fin 1997 et se prolonge début 1998.",
+        "La crise de 1929": "1929 frappe les économies occidentales, pas ces pays neufs.",
+        "Le premier choc pétrolier de 1973": "Le choc pétrolier touche les importateurs de pétrole.",
+        "La crise des subprimes de 2008": "2008 survient une décennie plus tard."
+      }
+    },
+    {
+      "question": "De quels pays viennent surtout les investissements directs étrangers ?",
+      "options": [
+        "Du Japon et des quatre dragons",
+        "De la Chine et de l'Inde",
+        "De l'Union soviétique",
+        "Des pays du Golfe"
+      ],
+      "answer": 0,
+      "evidence": "qui viennent des pays de la triade (et plus particulièrement du Japon et des quatre dragons)",
+      "kind": "place",
+      "why": {
+        "Du Japon et des quatre dragons": "Le Japon et les quatre dragons sont les premiers investisseurs.",
+        "De la Chine et de l'Inde": "La Chine et l'Inde ne figurent pas parmi ces sources.",
+        "De l'Union soviétique": "L'Union soviétique n'investit pas dans ces économies.",
+        "Des pays du Golfe": "Les pays du Golfe ne sont pas cités comme investisseurs."
+      }
+    }
+  ]
+}

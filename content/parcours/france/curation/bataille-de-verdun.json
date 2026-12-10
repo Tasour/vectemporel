@@ -65,6 +65,7 @@
       "answer": 0,
       "evidence": "ce qui contribue à l'importance symbolique de cette bataille et à la renommée du général Pétain",
       "kind": "person",
+      "f": "Pétain",
       "why": {
         "Pétain": "Pétain organise la défense et la rotation.",
         "Nivelle": "Nivelle lui succède en mai 1916.",

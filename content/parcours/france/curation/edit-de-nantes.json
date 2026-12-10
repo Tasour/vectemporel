@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année l'édit de Nantes est-il promulgué ?",
+      "question": "Quel roi multiplie les gestes symboliques à Angers pour rallier les catholiques ?",
       "options": [
-        "1598",
-        "1562",
-        "1585",
-        "1685"
+        "Henri",
+        "Henri III",
+        "François Ier",
+        "Louis XIII"
       ],
       "answer": 0,
-      "evidence": "L'édit de Nantes est un édit de tolérance promulgué en avril 1598",
-      "kind": "date",
+      "evidence": "Arrivé à Angers, Henri IV multiplie les gestes symboliques pour rallier les catholiques favorables à la L",
+      "kind": "person",
+      "f": "Henri IV",
+      "frole": "roi qui signe l'édit de tolérance",
       "why": {
-        "1562": "1562 : début des guerres de Religion.",
-        "1585": "1585 : début de la huitième guerre.",
-        "1598": "1598 : la paix religieuse est signée par Henri IV.",
-        "1685": "1685 : révocation par Louis XIV."
+        "Henri": "Henri IV signe l'édit en avril 1598.",
+        "Henri III": "Henri III est assassiné en 1589.",
+        "François Ier": "François Ier règne jusqu'en 1547.",
+        "Louis XIII": "Louis XIII règne à partir de 1610."
       }
     },
     {

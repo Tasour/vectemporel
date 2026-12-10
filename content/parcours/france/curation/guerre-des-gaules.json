@@ -16,7 +16,9 @@
         "Vercingétorix": "Il est le chef de la coalition gauloise qui s'oppose à César, pas le chef romain.",
         "Pompée": "C'est le rival politique de César à Rome, absent du théâtre gaulois.",
         "Arioviste": "Chef suève germanique, il est un adversaire de César en Gaule."
-      }
+      },
+      "f": "Jules César",
+      "frole": ""
     },
     {
       "question": "Selon la plupart des historiens, quel est le vrai moteur de la guerre des Gaules ?",

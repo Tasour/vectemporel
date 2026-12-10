@@ -65,6 +65,7 @@
       "answer": 0,
       "evidence": "à la mort de son grand-père le roi Louis XV",
       "kind": "person",
+      "f": "Louis XV",
       "why": {
         "Louis XV": "Louis XV est son grand-père et prédécesseur.",
         "Louis XIV": "Louis XIV est son arrière-arrière-grand-père.",

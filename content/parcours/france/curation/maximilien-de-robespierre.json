@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Où Robespierre est-il né ?",
+      "question": "Quel métier Robespierre exerce-t-il avant la politique ?",
       "options": [
-        "Arras",
-        "Paris",
-        "Lille",
-        "Amiens"
+        "Avocat",
+        "Médecin",
+        "Prêtre",
+        "Officier"
       ],
       "answer": 0,
-      "evidence": "né le à Arras (Artois, aujourd'hui Pas-de-Calais)",
-      "kind": "place",
+      "evidence": "Maximilien de Robespierre, ou Maximilien Robespierre, est un avocat et homme politique français né le à Arras",
+      "kind": "person",
+      "f": "Maximilien de Robespierre",
+      "frole": "avocat et homme politique, figure de la Révolution",
       "why": {
-        "Arras": "Arras, en Artois, est sa ville natale.",
-        "Paris": "Paris est la ville de sa mort.",
-        "Lille": "Lille est une ville voisine.",
-        "Amiens": "Amiens est en Picardie."
+        "Avocat": "Il est avocat au Conseil d'Artois.",
+        "Médecin": "Il n'est pas médecin.",
+        "Prêtre": "Il n'appartient pas au clergé.",
+        "Officier": "Il n'est pas officier."
       }
     },
     {

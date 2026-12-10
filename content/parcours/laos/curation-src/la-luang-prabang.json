@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le royaume de Luang Prabang se constitue-t-il au démembrement du Lan Xang ?",
+      "o": ["1707", "1713", "1893", "1941"],
+      "a": 0,
+      "e": "Le royaume de Luang Prabang est l'un des trois petits États (avec ceux de Vientiane et de Champassak) qui se sont constitués lors du démembrement du royaume de Lan Xang en 1707.",
+      "kind": "date",
+      "w": [
+        "1707 : le Lan Xang se partage en trois États.",
+        "1713 : Champassak devient un royaume à son tour.",
+        "1893 : le royaume entre dans le giron français.",
+        "1941 : un traité dédommage le roi Sisavang Vong."
+      ]
+    },
+    {
+      "q": "Quelle est la capitale du royaume de Luang Prabang ?",
+      "o": ["Luang Prabang", "Vientiane", "Champassak", "Khong"],
+      "a": 0,
+      "e": "Il avait pour capitale Luang Prabang.",
+      "kind": "place",
+      "w": [
+        "Luang Prabang, ville du nord du Laos.",
+        "Vientiane est la capitale du royaume rival.",
+        "Champassak est la capitale du royaume du sud.",
+        "Khong est le chef-lieu du Bas-Laos colonial."
+      ]
+    },
+    {
+      "q": "En quelle année les Birmans envahissent-ils et pillent-ils le royaume ?",
+      "o": ["1753", "1791", "1887", "1893"],
+      "a": 0,
+      "e": "En 1753, le royaume est envahi et pillé par les Birmans qui s'étaient assurés la neutralité du roi de Vientiane.",
+      "kind": "date",
+      "w": [
+        "1753 : invasion et pillage birmans.",
+        "1791 : Vientiane envahit le royaume.",
+        "1887 : les Pavillons Noirs dévastent le pays.",
+        "1893 : passage sous influence française."
+      ]
+    },
+    {
+      "q": "Qui dévaste le royaume en 1887 ?",
+      "o": ["Les Pavillons Noirs", "Les Birmans", "Les Siamois", "Les Français"],
+      "a": 0,
+      "e": "Dévasté par les Pavillons Noirs en 1887, le royaume, afin de se prémunir contre une annexion définitive par la Thaïlande, entre dans le giron français en 1893 sans qu'aucun protectorat ne soit formellement établi.",
+      "kind": "person",
+      "w": [
+        "Les Pavillons Noirs dévastent le royaume en 1887.",
+        "Les Birmans l'avaient pillé en 1753.",
+        "Les Siamois sont la menace que la France doit contenir.",
+        "Les Français entrent au Laos en 1893."
+      ]
+    },
+    {
+      "q": "Avec qui Sisavang Vong conclut-il le traité du 29 août 1941 ?",
+      "o": ["Le maréchal Pétain", "Le roi Chulalongkorn", "L'amiral Decoux", "Rama III"],
+      "a": 0,
+      "e": "Il faudra attendre pour cela le traité du 29 août 1941, conclu entre Sisavang Vong et le maréchal Pétain afin de dédommager le souverain des pertes subies du fait de l'agression thaïlandaise",
+      "kind": "person",
+      "w": [
+        "Le traité est conclu avec le maréchal Pétain.",
+        "Chulalongkorn est le roi de Siam du début du XXe siècle.",
+        "Decoux gouverne l'Indochine de 1940 à 1945.",
+        "Rama III règne à Bangkok au début du XIXe siècle."
+      ]
+    }
+  ]
+}

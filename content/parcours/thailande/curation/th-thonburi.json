@@ -1,0 +1,94 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année le royaume de Thonburi est-il fondé ?",
+      "options": [
+        "1767",
+        "1782",
+        "1351",
+        "1932"
+      ],
+      "answer": 0,
+      "evidence": "Le royaume de Thonburi est un ancien royaume thaï, fondé en 1767",
+      "kind": "date",
+      "why": {
+        "1351": "1351 est la fondation d'Ayutthaya par Ramathibodi Ier.",
+        "1767": "Le royaume naît en 1767, après la chute d'Ayutthaya.",
+        "1782": "1782 est l'année de sa disparition, pas de sa fondation.",
+        "1932": "1932 est l'année de la révolution siamoise."
+      }
+    },
+    {
+      "question": "Sous le règne de quel roi Thonburi fut-elle la capitale ?",
+      "options": [
+        "Taksin",
+        "Rama Ier",
+        "Naresuan",
+        "Ramathibodi Ier"
+      ],
+      "answer": 0,
+      "evidence": "Thonburi devint brièvement capitale de la Thaïlande pendant 15 ans sous le règne de Taksin (1767-1782)",
+      "kind": "person",
+      "why": {
+        "Taksin": "Taksin règne de 1767 à 1782 et installe sa capitale à Thonburi.",
+        "Rama Ier": "Rama Ier fonde la dynastie Chakri et Bangkok en 1782.",
+        "Naresuan": "Naresuan règne à Ayutthaya à la fin du XVIe siècle.",
+        "Ramathibodi Ier": "Ramathibodi Ier fonde Ayutthaya en 1351."
+      }
+    },
+    {
+      "question": "Quel événement précède la fondation du royaume de Thonburi ?",
+      "options": [
+        "La destruction d'Ayutthaya par les armées birmanes",
+        "La fondation de Sukhothaï",
+        "La révolution siamoise",
+        "La fondation de Bangkok"
+      ],
+      "answer": 0,
+      "evidence": "Après la chute et la destruction d'Ayutthaya par les armées birmanes en 1767",
+      "kind": "event",
+      "why": {
+        "La destruction d'Ayutthaya par les armées birmanes": "Les armées birmanes détruisent Ayutthaya en 1767.",
+        "La fondation de Sukhothaï": "Sukhothaï est fondée en 1238, bien avant.",
+        "La révolution siamoise": "La révolution siamoise met fin à la monarchie absolue en 1932.",
+        "La fondation de Bangkok": "Bangkok ne devient capitale qu'en 1782."
+      }
+    },
+    {
+      "question": "Combien de temps Thonburi reste-t-elle la capitale du royaume ?",
+      "options": [
+        "15 ans",
+        "7 ans",
+        "21 ans",
+        "40 ans"
+      ],
+      "answer": 0,
+      "evidence": "Thonburi devint brièvement capitale de la Thaïlande pendant 15 ans",
+      "kind": "number",
+      "why": {
+        "15 ans": "De 1767 à 1782, la capitale le reste quinze ans.",
+        "7 ans": "Sept ans ne couvrent pas le règne de Taksin.",
+        "21 ans": "21 est le nombre de portes de la muraille du palais.",
+        "40 ans": "Quarante ans correspondent à la durée d'Ayutthaya après 1351."
+      }
+    },
+    {
+      "question": "Quel territoire le royaume de Thonburi occupait-il approximativement ?",
+      "options": [
+        "L'actuelle Thaïlande, Laos et Cambodge",
+        "La Thaïlande et la Birmanie",
+        "Le Viêt Nam et le Laos",
+        "La Malaisie et Singapour"
+      ],
+      "answer": 0,
+      "evidence": "Il occupait approximativement le territoire de l'actuelle Thaïlande, Laos et Cambodge.",
+      "kind": "place",
+      "why": {
+        "L'actuelle Thaïlande, Laos et Cambodge": "Le royaume couvre les trois pays actuels.",
+        "La Thaïlande et la Birmanie": "La Birmanie est l'adversaire qui a détruit Ayutthaya.",
+        "Le Viêt Nam et le Laos": "Le Viêt Nam n'en fait pas partie selon l'article.",
+        "La Malaisie et Singapour": "La Malaisie et Singapour sont hors de son emprise."
+      }
+    }
+  ]
+}

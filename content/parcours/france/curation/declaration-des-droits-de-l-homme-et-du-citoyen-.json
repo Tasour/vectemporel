@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Quand les derniers articles de la Déclaration sont-ils adoptés ?",
+      "question": "Qui rédige le premier projet de déclaration ?",
       "options": [
-        "Le 26 août 1789",
-        "Le 4 octobre 1958",
-        "Le 14 juillet 1789",
-        "En 1971"
+        "La Fayette",
+        "Sieyès",
+        "Mirabeau",
+        "Mounier"
       ],
       "answer": 0,
-      "evidence": "Ses derniers articles sont adoptés le 26 août 1789.",
-      "kind": "event",
+      "evidence": "De nombreux députés rédigent des projets de déclaration : le premier est de La Fayette",
+      "kind": "person",
+      "f": "La Fayette",
+      "frole": "auteur du premier projet de déclaration",
       "why": {
-        "Le 26 août 1789": "26 août 1789 : adoption par l'Assemblée constituante.",
-        "Le 4 octobre 1958": "4 octobre 1958 : constitution de la Ve République.",
-        "Le 14 juillet 1789": "14 juillet 1789 : prise de la Bastille.",
-        "En 1971": "1971 : reconnaissance de sa valeur constitutionnelle."
+        "La Fayette": "La Fayette présente son projet en juillet 1789.",
+        "Sieyès": "Sieyès en propose un autre.",
+        "Mirabeau": "Mirabeau rédige le préambule.",
+        "Mounier": "Mounier travaille au préambule aussi."
       }
     },
     {
@@ -55,21 +57,23 @@
       }
     },
     {
-      "question": "Qui rédige le premier projet de déclaration ?",
+      "question": "Qui fournit le projet auquel le préambule de la Déclaration est ajouté ?",
       "options": [
+        "Champion de Cicé",
         "La Fayette",
-        "Mirabeau",
         "Sieyès",
-        "Mounier"
+        "Target"
       ],
       "answer": 0,
-      "evidence": "le premier est de La Fayette",
+      "evidence": "Le Préambule, ajouté au projet de Champion de Cicé, a été rédigé par Mirabeau et Jean-Joseph Mounier.",
       "kind": "person",
+      "f": "Champion de Cicé",
+      "frole": "député auteur du projet de déclaration retenu",
       "why": {
-        "La Fayette": "La Fayette présente le premier projet, dès juillet 1789.",
-        "Mirabeau": "Mirabeau participe au préambule.",
+        "Champion de Cicé": "Son projet reçoit le préambule de Mirabeau et Mounier.",
+        "La Fayette": "La Fayette présente le premier projet, en juillet 1789.",
         "Sieyès": "Sieyès rédige un autre projet.",
-        "Mounier": "Mounier travaille aussi au préambule."
+        "Target": "Target en propose un également."
       }
     },
     {

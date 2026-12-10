@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Quelles années couvre la guerre de Succession d'Espagne ?",
+      "question": "Quel monarque français la guerre installe-t-elle à Madrid ?",
       "options": [
-        "1701 à 1714",
-        "1665 à 1700",
-        "1740 à 1748",
-        "1756 à 1763"
+        "Philippe V",
+        "Charles II",
+        "Philippe II",
+        "Charles Quint"
       ],
       "answer": 0,
-      "evidence": "un conflit ayant opposé plusieurs puissances européennes de 1701 à 1714",
-      "kind": "event",
+      "evidence": "Dernière grande guerre de Louis XIV, elle permit à la France d'installer un monarque français à Madrid : Philippe V",
+      "kind": "person",
+      "f": "Philippe V",
+      "frole": "petit-fils de Louis XIV, roi d'Espagne",
       "why": {
-        "1701 à 1714": "1701-1714 : treize ans de guerre européenne.",
-        "1665 à 1700": "1665-1700 est la période où la question se pose.",
-        "1740 à 1748": "1740-1748 est la guerre de Succession d'Autriche.",
-        "1756 à 1763": "1756-1763 est la guerre de Sept Ans."
+        "Philippe V": "Philippe V, petit-fils de Louis XIV, monte sur le trône.",
+        "Charles II": "Charles II meurt en 1700 sans héritier.",
+        "Philippe II": "Louis XIV est roi de France.",
+        "Charles Quint": "Philippe II règne au XVIe siècle."
       }
     },
     {

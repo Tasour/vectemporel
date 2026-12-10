@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Quelle période couvre exactement la Troisième République ?",
+      "question": "Qui proclame la République à l'hôtel de ville de Paris en 1870 ?",
       "options": [
-        "De septembre 1870 à juillet 1940",
-        "De 1871 à 1914",
-        "De 1848 à 1870",
-        "De 1940 à 1958"
+        "Léon Gambetta et Jules Favre",
+        "Jules Ferry et Thiers",
+        "Mac-Mahon et Bazaine",
+        "Clemenceau et Blum"
       ],
       "answer": 0,
-      "evidence": "est le régime républicain en vigueur en France de septembre 1870 à juillet 1940",
-      "kind": "event",
+      "evidence": "conduits par Léon Gambetta et Jules Favre, se rendent à l'hôtel de ville de Paris pour y proclamer la",
+      "kind": "person",
+      "f": "Léon Gambetta",
+      "frole": "tribun républicain, proclamateur de la République",
       "why": {
-        "De septembre 1870 à juillet 1940": "Soixante-dix ans, de 1870 à 1940.",
-        "De 1871 à 1914": "1914 n'est pas la fin du régime.",
-        "De 1848 à 1870": "1848-1870 est la IIe République et le Second Empire.",
-        "De 1940 à 1958": "1940-1958 couvre Vichy et la IVe République."
+        "Léon Gambetta et Jules Favre": "Gambetta proclame la République en septembre 1870.",
+        "Jules Ferry et Thiers": "Ferry organise l'école laïque.",
+        "Mac-Mahon et Bazaine": "Mac-Mahon est le maréchal vaincu de Sedan.",
+        "Clemenceau et Blum": "Clemenceau agit sous la IIIe République tardive."
       }
     },
     {

@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le royaume de Sukhothaï est-il créé ?",
+      "o": ["1238", "1351", "1767", "1932"],
+      "a": 0,
+      "e": "Créé en 1238, il disparut en 1438.",
+      "kind": "date",
+      "w": [
+        "Le royaume est créé en 1238.",
+        "1351 est la fondation d'Ayutthaya.",
+        "1767 est la chute d'Ayutthaya.",
+        "1932 est la révolution siamoise."
+      ]
+    },
+    {
+      "q": "En quelle année les ruines de Sukhothaï sont-elles inscrites au patrimoine mondial ?",
+      "o": ["1991", "1932", "1238", "1438"],
+      "a": 0,
+      "e": "ont été inscrites au patrimoine mondial de l'humanité en 1991",
+      "kind": "date",
+      "w": [
+        "L'inscription au patrimoine mondial date de 1991.",
+        "1932 est une date politique, pas patrimoniale.",
+        "1238 est la fondation du royaume.",
+        "1438 est la disparition du royaume."
+      ]
+    },
+    {
+      "q": "De quel empire Sukhothaï était-elle d'abord vassale ?",
+      "o": ["L'Empire khmer", "L'Empire mongol", "Le royaume de Pagan", "La Chine des Yuan"],
+      "a": 0,
+      "e": "Sukhothaï était un centre commercial du royaume de Lavo, vassal de l'Empire khmer dont la capitale était l'actuelle Lopburi.",
+      "kind": "place",
+      "w": [
+        "Sukhothaï dépend d'abord de l'Empire khmer, via Lavo.",
+        "Les Mongols sont lointains et sans suzeraineté ici.",
+        "Pagan est un royaume birman, à l'ouest.",
+        "Les Yuan commercent avec Sukhothaï sans la gouverner."
+      ]
+    },
+    {
+      "q": "Quel peuple contrôle Sukhothaï avant la reprise de 1239 ?",
+      "o": ["Môns", "Birmans", "Khmers", "Chams"],
+      "a": 0,
+      "e": "Deux frères, Po Khun Bangklanghao et Po Khun Phameung (Po Khun était un titre de noblesse) arrachèrent Sukhothai aux Môns en 1239.",
+      "kind": "person",
+      "w": [
+        "Sukhothaï est reprise aux Môns par deux frères.",
+        "Les Birmans détruisent Ayutthaya, pas Sukhothaï.",
+        "Les Khmers contrôlent la région avant les Môns de Lavo.",
+        "Les Chams occupent le centre du Viêt Nam actuel."
+      ]
+    },
+    {
+      "q": "En quelle année l'alphabet thaï est-il inventé ?",
+      "o": ["1283", "1238", "1319", "1378"],
+      "a": 0,
+      "e": "En 1283, il inventa l'alphabet thaï",
+      "kind": "date",
+      "w": [
+        "L'alphabet thaï est inventé en 1283.",
+        "1238 est la fondation du royaume.",
+        "1319 voit la rupture des Môns à l'ouest.",
+        "1378 est l'invasion d'Ayutthaya."
+      ]
+    },
+    {
+      "q": "Quel bouddhisme devient religion d'État sous Ramkhamhaeng ?",
+      "o": ["Le bouddhisme theravada", "Le bouddhisme mahayana", "L'hindouisme", "L'islam"],
+      "a": 0,
+      "e": "adopta le bouddhisme theravada comme religion d'état",
+      "kind": "concept",
+      "w": [
+        "Le theravada devient religion d'État via Sri Thamnakorn.",
+        "Le mahayana n'est pas la religion adoptée.",
+        "L'hindouisme domine l'Empire khmer voisin.",
+        "L'islam n'est pas présent dans le royaume."
+      ]
+    },
+    {
+      "q": "Quel roi découvre la stèle de Ramkhamhaeng, six cents ans plus tard ?",
+      "o": ["Mongkut", "Ramkhamhaeng", "Loethai", "Trailokanat"],
+      "a": 0,
+      "e": "figuré sur la fameuse découverte par le roi Mongkut (Rama IV) 600 ans plus tard",
+      "kind": "person",
+      "w": [
+        "Mongkut, Rama IV, retrouve la stèle au XIXe siècle.",
+        "Ramkhamhaeng est l'auteur de l'inscription, pas son découvreur.",
+        "Loethai règne au XIVe siècle, après la stèle.",
+        "Trailokanat met fin au royaume au XVe siècle."
+      ]
+    },
+    {
+      "q": "Vers quelle ville la capitale est-elle transférée en 1419 ?",
+      "o": ["Phitsanulok", "Lopburi", "Chiang Mai", "Phrae"],
+      "a": 0,
+      "e": "En 1419, devant le déclin de la ville, le roi Saluethai transféra sa capitale à Phitsanulok.",
+      "kind": "place",
+      "w": [
+        "Saluethai déplace la capitale à Phitsanulok.",
+        "Lopburi est la capitale du royaume de Lavo.",
+        "Chiang Mai est la capitale du Lanna.",
+        "Phrae paie tribut à Sukhothaï, sans devenir capitale."
+      ]
+    },
+    {
+      "q": "Quel roi de Sukhothaï devient vassal d'Ayutthaya en 1378 ?",
+      "o": ["Thammaracha II", "Ramkhamhaeng", "Loethai", "Trailokanat"],
+      "a": 0,
+      "e": "En 1378 ses armées envahirent Sukhothai et le roi Thammaracha II fut obligé de devenir son vassal.",
+      "kind": "person",
+      "w": [
+        "Thammaracha II doit se soumettre après l'invasion.",
+        "Ramkhamhaeng règne au XIIIe siècle.",
+        "Loethai voit au contraire ses vassaux s'émanciper.",
+        "Trailokanat est un roi d'Ayutthaya du XVe siècle."
+      ]
+    },
+    {
+      "q": "Quel royaume succède à Sukhothaï comme puissance dominante ?",
+      "o": ["Ayutthaya", "Phitsanulok", "Lopburi", "Chiang Mai"],
+      "a": 0,
+      "e": "Sukhothaï était la, suivie par Ayutthaya, puis Thonburi et enfin Rattanakosin (l'actuelle Bangkok).",
+      "kind": "place",
+      "w": [
+        "Ayutthaya prend le relais à partir de 1350.",
+        "Phitsanulok est une capitale de repli du royaume finissant.",
+        "Lopburi appartient au royaume de Lavo.",
+        "Chiang Mai est la capitale du Lanna, au nord."
+      ]
+    }
+  ]
+}

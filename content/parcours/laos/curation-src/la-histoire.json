@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le Siam reconnaît-il par traité le protectorat français au Laos ?",
+      "o": ["1893", "1946", "1953", "1975"],
+      "a": 0,
+      "e": "Des navires de guerre français bloquent Bangkok pour contraindre les Siamois à signer, en 1893, un traité par lequel ils reconnaissent le protectorat que les Français ont instauré au Laos.",
+      "kind": "date",
+      "w": [
+        "1893 : le Siam signe sous la pression navale française.",
+        "1946 : la France unifie le royaume et lui accorde l'autonomie interne.",
+        "1953 : la France accorde l'indépendance au Laos.",
+        "1975 : le Pathet Lao prend le pouvoir et abolit la monarchie."
+      ]
+    },
+    {
+      "q": "Qui fonde le gouvernement provisoire du Pathet Lao en août 1950 ?",
+      "o": ["Souphanouvong", "Kaysone Phomvihane", "Phetsarath Rattanavongsa", "Souvanna Phouma"],
+      "a": 0,
+      "e": "En août 1950, Souphanouvong fonde, avec le soutien du Việt Minh, le gouvernement provisoire du Pathet Lao.",
+      "kind": "person",
+      "w": [
+        "Souphanouvong le fonde avec l'appui du Việt Minh.",
+        "Kaysone Phomvihane dirige le Parti révolutionnaire du peuple lao.",
+        "Phetsarath Rattanavongsa forme le gouvernement Lao Issara en 1945.",
+        "Souvanna Phouma est le premier ministre neutraliste."
+      ]
+    },
+    {
+      "q": "Quels accords instaurent un cessez-le-feu au Laos en février 1973 ?",
+      "o": ["Les accords de Vientiane", "Les accords de Genève", "Les accords de Paris", "Les accords de Tokyo"],
+      "a": 0,
+      "e": "En février 1973, suivant d'un mois la signature des accords de Paris qui prévoient un cessez-le-feu précaire au Sud-Vietnam, les accords de Vientiane instaurent également au Laos un cessez-le-feu, et à partir de 1974, la formation d'un gouvernement d'union nationale.",
+      "kind": "event",
+      "w": [
+        "Les accords de Vientiane suivent d'un mois ceux de Paris.",
+        "Les accords de Genève de 1954 mettent fin à la guerre d'Indochine.",
+        "Les accords de Paris concernent le Sud-Vietnam, un mois plus tôt.",
+        "Le traité de Tokyo de 1941 cède des provinces à la Thaïlande."
+      ]
+    },
+    {
+      "q": "Sous la conduite de qui les communistes laotiens écartent-ils les autres tendances en 1975 ?",
+      "o": ["Kaysone Phomvihane", "Souphanouvong", "Souvanna Phouma", "Phetsarath Rattanavongsa"],
+      "a": 0,
+      "e": "À leur suite, les communistes laotiens, sous la conduite de Kaysone Phomvihane, dirigeant du Parti révolutionnaire du peuple lao depuis les années 1950, écartent les autres tendances du pouvoir dans le courant de l'année 1975.",
+      "kind": "person",
+      "w": [
+        "Kaysone Phomvihane dirige le Parti depuis les années 1950.",
+        "Souphanouvong devient président de la République en 1975.",
+        "Souvanna Phouma est le premier ministre neutraliste malade.",
+        "Phetsarath a dirigé le Lao Issara en 1945."
+      ]
+    },
+    {
+      "q": "Que signifie le nom Lan Xang ?",
+      "o": ["Million d'éléphants", "Million de buffles", "Million de rizières", "Million d'habitants"],
+      "a": 0,
+      "e": "Le royaume, qui s'étend sur un territoire plus grand que le Laos actuel, porte le nom de Lan Xang, ce qui signifie « (royaume du) million d'éléphants » (et d'une ombrelle, dans la version complète).",
+      "kind": "concept",
+      "w": [
+        "Le nom évoque le million d'éléphants, avec l'ombrelle en version complète.",
+        "Les buffles ne figurent pas dans le nom du royaume.",
+        "Les rizières ne figurent pas dans le nom du royaume.",
+        "Le nom ne compte pas les habitants mais les éléphants."
+      ]
+    },
+    {
+      "q": "En quelle année le congrès du Parti introduit-il le « nouveau mécanisme économique » ?",
+      "o": ["1986", "1991", "1997", "2013"],
+      "a": 0,
+      "e": "En 1986, le congrès du Parti introduit le « nouveau mécanisme économique », basé sur la décentralisation, l'initiative privée et la vérité des prix.",
+      "kind": "date",
+      "w": [
+        "1986 : décentralisation, initiative privée et vérité des prix.",
+        "1991 : le Laos adopte sa constitution.",
+        "1997 : le Laos entre dans l'ASEAN et subit la crise asiatique.",
+        "2013 : le Laos adhère à l'Organisation mondiale du commerce."
+      ]
+    },
+    {
+      "q": "En quelle année le Laos adopte-t-il le texte de sa constitution ?",
+      "o": ["1991", "1986", "1997", "2013"],
+      "a": 0,
+      "e": "Dépourvu de constitution depuis la proclamation de la République en décembre 1975, le Laos ne commence la préparation d'une constitution qu'en 1989, pour finalement adopter le texte en 1991.",
+      "kind": "date",
+      "w": [
+        "1991 : adoption du texte préparé depuis 1989.",
+        "1986 : lancement du nouveau mécanisme économique.",
+        "1997 : entrée dans l'ASEAN.",
+        "2013 : adhésion à l'OMC."
+      ]
+    },
+    {
+      "q": "Depuis quelle année le Laos est-il membre de l'ASEAN ?",
+      "o": ["1997", "1986", "1991", "2013"],
+      "a": 0,
+      "e": "Le Laos accueille en 2004 le dixième sommet de l'Association des nations de l'Asie du Sud-Est (ASEAN), dont il est membre depuis 1997.",
+      "kind": "date",
+      "w": [
+        "1997 : année d'adhésion, sept ans avant le sommet de Vientiane.",
+        "1986 : réforme économique interne, sans lien avec l'ASEAN.",
+        "1991 : année de la constitution.",
+        "2013 : adhésion à l'OMC, pas à l'ASEAN."
+      ]
+    },
+    {
+      "q": "Quelle part de la population laotienne vivait dans le cadre du village traditionnel ?",
+      "o": ["Presque 90 %", "Environ 66 %", "Environ 50 %", "Environ 80 %"],
+      "a": 0,
+      "e": "Ainsi, presque 90 % de la population laotienne pouvait bénéficier de cette cellule politique privilégiée, démocratique et souveraine, qu'était le village traditionnel.",
+      "kind": "number",
+      "w": [
+        "Presque 90 % vivaient dans ce cadre villageois.",
+        "66 % correspond à la part de bouddhistes, pas au village.",
+        "50 % sous-estime fortement la part rurale.",
+        "80 % est proche, mais l'article dit presque 90 %."
+      ]
+    },
+    {
+      "q": "Où siège la monarchie laotienne pendant le protectorat français ?",
+      "o": ["Luang Prabang", "Vientiane", "Champassak", "Xieng Khouang"],
+      "a": 0,
+      "e": "Une monarchie siège à Luang Prabang, mais ne détient pas la souveraineté sur l'ensemble des pays lao : protectorat français du Laos.",
+      "kind": "place",
+      "w": [
+        "Luang Prabang abrite le roi, sans souveraineté sur tout le pays.",
+        "Vientiane est la capitale administrative du protectorat.",
+        "Champassak est l'un des royaumes issus du Lan Xang.",
+        "Xieng Khouang est une province rattachée au royaume en 1940."
+      ]
+    }
+  ]
+}

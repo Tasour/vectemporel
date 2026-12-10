@@ -20,6 +20,7 @@ import { ratioOf, readingRatio, saveReadingRatio } from './readingPosition';
 import { ImageLightbox, type LightboxImage } from './ImageLightbox';
 import { useParcoursStore } from './progressStore';
 import { gradeSession, startSession, type QuizSession } from './quiz';
+import { loadPackArticle, type PackArticle } from './packArticle';
 import { loadBlockArticle, type BlockArticle } from './blockArticle';
 import { PurchaseDialog, RewardDialog, type PurchaseRequest, type RewardLine } from './Dialogs';
 import { CheckIcon, UnlockIcon } from './icons';
@@ -277,7 +278,6 @@ export function ParcoursPage(): React.ReactElement {
               parcours={parcours}
               target={view.target}
               scroller={bodyRef}
-              onImage={setLightbox}
               onReading={setReading}
               onReward={setReward}
               onDone={() => {
@@ -608,6 +608,7 @@ interface Correction {
   picked: number | null;
   evidence: string;
   why: Record<string, string>;
+  figure?: { name: string; role: string };
 }
 
 interface BlockViewProps {
@@ -618,7 +619,6 @@ interface BlockViewProps {
   /** Ratio de lecture courant, pour la barre du bas. */
   onReading: (ratio: number) => void;
   /** Ouvre une image de l'article dans la visionneuse. */
-  onImage: (image: LightboxImage) => void;
   onDone: (next: boolean) => void;
   onReward: (reward: {
     title: string; score: number; lines: RewardLine[]; success: boolean;
@@ -627,9 +627,11 @@ interface BlockViewProps {
   }) => void;
 }
 
-function BlockView({ parcours, target, scroller, onReading, onImage, onDone, onReward }: BlockViewProps): React.ReactElement {
+function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: BlockViewProps): React.ReactElement {
   const block: ParcoursBlock = target.block;
-  const [article, setArticle] = useState<BlockArticle | null>(null);
+  const [article, setArticle] = useState<PackArticle | null>(null);
+  /** Repli : page Wikipédia en ligne quand le paquet local n'existe pas encore. */
+  const [legacy, setLegacy] = useState<BlockArticle | null>(null);
   const [quiz, setQuiz] = useState<Quiz | null>(block.quiz ?? null);
   const [session, setSession] = useState<QuizSession | null>(null);
   const [answers, setAnswers] = useState<(number | null)[]>([]);
@@ -644,11 +646,15 @@ function BlockView({ parcours, target, scroller, onReading, onImage, onDone, onR
   useEffect(() => {
     const guard = { cancelled: false };
     void (async () => {
-      const loaded = await loadBlockArticle(block.lang, block.title);
+      const loaded = await loadPackArticle(parcours.slug, block.id);
       if (!guard.cancelled) setArticle(loaded);
+      if (!loaded) {
+        const online = await loadBlockArticle(block.lang, block.title);
+        if (!guard.cancelled) setLegacy(online);
+      }
     })();
     return () => { guard.cancelled = true; };
-  }, [block.lang, block.title]);
+  }, [parcours.slug, block.id, block.lang, block.title]);
 
   // Le quizz est servi à part : on ne le télécharge qu'à l'ouverture du bloc.
   useEffect(() => {
@@ -698,6 +704,7 @@ function BlockView({ parcours, target, scroller, onReading, onImage, onDone, onR
         picked: answers[index] ?? null,
         evidence: question.evidence,
         why: question.why ?? {},
+        ...(question.figure ? { figure: question.figure } : {}),
       }];
     }));
     const earned = submit(parcours, target, score);
@@ -827,25 +834,37 @@ function BlockView({ parcours, target, scroller, onReading, onImage, onDone, onR
       )}
 
       {article ? (
+        <div className={[styles['article'], 'prose'].filter(Boolean).join(' ')} lang="fr">
+          {article.translated && (
+            <p className={styles['notice']}>
+              Traduit du {article.lang} —{' '}
+              <a href={article.url} target="_blank" rel="noopener noreferrer">
+                article d’origine
+              </a>
+            </p>
+          )}
+          {article.blocks.map((section, index) => {
+            const key = String(index);
+            if (section.h) return <h2 key={key}>{section.h}</h2>;
+            if (section.p) return <p key={key}>{section.p}</p>;
+            if (section.list) {
+              return (
+                <ul key={key}>
+                  {section.list.map((entry) => <li key={entry}>{entry}</li>)}
+                </ul>
+              );
+            }
+            if (section.html) {
+              return <div key={key} dangerouslySetInnerHTML={{ __html: section.html }} />;
+            }
+            return null;
+          })}
+        </div>
+      ) : legacy ? (
         <div
           className={[styles['article'], 'prose'].filter(Boolean).join(' ')}
-          lang={article.lang}
-          onClick={(event) => {
-            const target2 = event.target as HTMLElement;
-            if (target2.tagName !== 'IMG') return;
-            const img = target2 as HTMLImageElement;
-            event.preventDefault();
-            const figure = img.closest('figure, .thumb');
-            const caption = figure
-              ? (figure.querySelector('figcaption, .thumbcaption')?.textContent ?? '').trim()
-              : '';
-            onImage({
-              src: img.currentSrc || img.src,
-              alt: img.alt,
-              ...(caption ? { caption } : {}),
-            });
-          }}
-          dangerouslySetInnerHTML={{ __html: article.html }}
+          lang={legacy.lang}
+          dangerouslySetInnerHTML={{ __html: legacy.html }}
         />
       ) : (
         <p className={styles['notice']}>Chargement de l’article…</p>
@@ -920,6 +939,13 @@ function BlockView({ parcours, target, scroller, onReading, onImage, onDone, onR
               {corrections.map((item) => (
                 <li key={item.question}>
                   <p className={styles['correctionQuestion']}>{item.question}</p>
+                  {item.figure && (
+                    <p className={styles['figure']}>
+                      <span className={styles['figureBadge']}>Figure</span>{' '}
+                      <strong>{item.figure.name}</strong>
+                      {item.figure.role ? ` — ${item.figure.role}` : ''}
+                    </p>
+                  )}
                   <ul className={styles['correctionOptions']}>
                     {item.options.map((option, index) => {
                       const good = index === item.correct;

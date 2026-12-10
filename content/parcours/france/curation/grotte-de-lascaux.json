@@ -109,21 +109,23 @@
       }
     },
     {
-      "question": "À quelle période la plupart des préhistoriens attribuent-ils Lascaux ?",
+      "question": "Qui découvre l'entrée de la grotte en 1940 ?",
       "options": [
-        "Magdalénien ancien",
-        "Le Gravettien",
-        "Le Moustérien",
-        "L'Aurignacien"
+        "Marcel Ravidat",
+        "Henri Breuil",
+        "Édouard Lartet",
+        "Norbert Casteret"
       ],
       "answer": 0,
-      "evidence": "La plupart des préhistoriens les attribuent néanmoins à la période du Magdalénien ancien, autour de 21000 ans cal AP.",
-      "kind": "event",
+      "evidence": "Selon la version la plus fréquemment racontée, le 8 septembre 1940, Marcel Ravidat découvre l'entrée de la cavité lors d'une promenade sur la commune de Montignac",
+      "kind": "person",
+      "f": "Marcel Ravidat",
+      "frole": "découvreur de Lascaux",
       "why": {
-        "Magdalénien ancien": "Le Magdalénien ancien, vers 21000 ans avant le présent.",
-        "Le Gravettien": "Le Gravettien est plus ancien, vers 27000 ans.",
-        "Le Moustérien": "Le Moustérien est néandertalien.",
-        "L'Aurignacien": "L'Aurignacien est encore plus ancien."
+        "Marcel Ravidat": "Ravidat, de Montignac, découvre la cavité en septembre 1940.",
+        "Henri Breuil": "Breuil est le préhistorien qui l'étudie ensuite.",
+        "Édouard Lartet": "Lartet fouille Cro-Magnon au XIXe siècle.",
+        "Norbert Casteret": "Casteret est un spéléologue des Pyrénées."
       }
     },
     {

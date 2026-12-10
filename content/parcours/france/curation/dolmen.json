@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "En 1805, Jacques Cambry utilise pour la première fois le mot « dolmen »",
       "kind": "person",
+      "f": "Jacques Cambry",
+      "frole": "premier à employer le mot « dolmen »",
       "why": {
         "Jacques Cambry": "Cambry introduit le mot dans la langue savante.",
         "John Lubbock": "Lubbock forge « Néolithique » en 1865.",

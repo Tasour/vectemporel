@@ -24,6 +24,7 @@ const files = (await readdir(dir).catch(() => [])).filter((f) => f.endsWith('.js
 
 const BIBLIO = /(?<![\p{L}])(ISBN|ISSN|éditions?|Presses universitaires|collection|réédition|trad\.)(?![\p{L}])|\bpp?\.\s*\d/iu;
 const CREUX = /^(Quelle est la date|Que s['’]est-il passé|À quelle date)/iu;
+const TEMPORAL = /\b(En quelle ann[ée]e|Quelle ann[ée]e|À quelle date|À quand|Depuis quand|Jusqu'à quand|Quand|À partir de quand|Quelle p[ée]riode|Quel si[èe]cle)\b/iu;
 
 const issues = [];
 const seen = new Map();
@@ -34,6 +35,10 @@ for (const file of files.sort()) {
   const block = file.replace(/\.json$/u, '');
   const quiz = JSON.parse(await readFile(path.join(dir, file), 'utf8'));
   if (quiz.questions.length === 5) five += 1;
+  const temporal = quiz.questions.filter((q) => TEMPORAL.test(q.question)).length;
+  if (temporal > 3) {
+    issues.push({ where: block, type: 'trop de dates', detail: `${String(temporal)} questions temporelles` });
+  }
   quiz.questions.forEach((q, index) => {
     questions += 1;
     const where = `${block} Q${String(index + 1)}`;

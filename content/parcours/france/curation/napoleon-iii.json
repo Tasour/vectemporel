@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "sous le nom de Napoléon III",
       "kind": "person",
+      "f": "Napoléon III",
       "why": {
         "Napoléon III": "Il prend le nom de Napoléon III.",
         "Louis-Napoléon Ier": "Napoléon II est le duc de Reichstadt, mort en 1832.",

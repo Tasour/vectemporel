@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Qui a donné aux communistes cambodgiens le surnom de « Khmers rouges » ?",
+      "o": [
+        "Norodom Sihanouk",
+        "Pol Pot",
+        "Lon Nol",
+        "Ieng Sary"
+      ],
+      "a": 0,
+      "e": "Le surnom « Khmers rouges » (c'est-à-dire « Cambodgiens communistes ») leur a été attribué par Norodom Sihanouk vers la fin des années 1950",
+      "kind": "person",
+      "w": [
+        "Sihanouk forge l'expression à la fin des années 1950.",
+        "Pol Pot est le dirigeant du mouvement, pas l'auteur du surnom.",
+        "Lon Nol est le chef de la République khmère.",
+        "Ieng Sary est l'un des dirigeants khmers rouges."
+      ]
+    },
+    {
+      "q": "En quelle année le parti cambodgien d'obédience communiste est-il formé ?",
+      "o": [
+        "1951",
+        "1930",
+        "1963",
+        "1968"
+      ],
+      "a": 0,
+      "e": "Le parti cambodgien est formé en 1951, sous le nom de Parti révolutionnaire du peuple khmer (PRPK).",
+      "kind": "date",
+      "w": [
+        "Le PRPK naît en 1951, dans le sillage du Việt Minh.",
+        "1930 est la fondation du Parti communiste indochinois.",
+        "1963 est le départ des chefs pour le maquis.",
+        "1968 est le début du soulèvement armé."
+      ]
+    },
+    {
+      "q": "Jusqu'à quand le nom « Parti communiste du Kampuchéa » reste-t-il secret ?",
+      "o": [
+        "1977",
+        "1951",
+        "1968",
+        "1979"
+      ],
+      "a": 0,
+      "e": "cette dernière dénomination restant secrète jusqu'en 1977",
+      "kind": "date",
+      "w": [
+        "Le nom reste secret jusqu'en 1977.",
+        "1951 est la fondation du premier parti.",
+        "1968 est le début de l'insurrection.",
+        "1979 est la chute du régime."
+      ]
+    },
+    {
+      "q": "Quand les Khmers rouges lancent-ils leur soulèvement armé ?",
+      "o": [
+        "1968",
+        "1951",
+        "1963",
+        "1970"
+      ],
+      "a": 0,
+      "e": "lancent leur soulèvement proprement dit le 18 janvier 1968",
+      "kind": "date",
+      "w": [
+        "Le soulèvement commence le 18 janvier 1968.",
+        "1951 est la fondation du parti.",
+        "1963 est le départ des dirigeants au maquis.",
+        "1970 est le coup d'État de Lon Nol."
+      ]
+    },
+    {
+      "q": "Où Sihanouk se trouve-t-il lorsqu'il est déposé en mars 1970 ?",
+      "o": [
+        "à Moscou",
+        "à Pékin",
+        "à Paris",
+        "à Hanoï"
+      ],
+      "a": 0,
+      "e": "Lon Nol dépose Norodom Sihanouk alors que ce dernier se trouve à Moscou",
+      "kind": "place",
+      "w": [
+        "Il est en visite à Moscou au moment du coup.",
+        "Pékin est sa destination après la déposition.",
+        "Paris est une étape de ses voyages, pas ce jour-là.",
+        "Hanoï est la capitale d'un adversaire."
+      ]
+    },
+    {
+      "q": "Quel mouvement de guérilla Sihanouk annonce-t-il le 23 mars 1970 ?",
+      "o": [
+        "le Front uni national du Kampuchéa",
+        "le Gouvernement royal d'union nationale du Kampuchéa",
+        "le Pracheachon",
+        "le Parti révolutionnaire du peuple khmer"
+      ],
+      "a": 0,
+      "e": "d'un mouvement de guérilla, le Front uni national du Kampuchéa (FUNK)",
+      "kind": "concept",
+      "w": [
+        "Le FUNK réunit les partisans de Sihanouk et les Khmers rouges.",
+        "Le GRUNK est le gouvernement en exil, non la guérilla.",
+        "Le Pracheachon est la vitrine légale des communistes.",
+        "Le PRPK est le parti clandestin, antérieur."
+      ]
+    },
+    {
+      "q": "Que le régime décrète-t-il à l'égard des villes ?",
+      "o": [
+        "l'évacuation de toutes les villes du pays",
+        "le regroupement des citadins dans les chefs-lieux",
+        "la reconstruction des quartiers détruits",
+        "la fermeture des seules écoles urbaines"
+      ],
+      "a": 0,
+      "e": "Le régime décrète notamment l'évacuation de toutes les villes du pays, contraignant les populations citadines à travailler dans les campagnes, dans des conditions relevant de l'esclavage.",
+      "kind": "concept",
+      "w": [
+        "Toutes les villes sont évacuées dès avril 1975.",
+        "Les citadins sont envoyés aux champs, non regroupés en ville.",
+        "Aucune reconstruction urbaine n'est lancée.",
+        "La fermeture des écoles dépasse les seules villes."
+      ]
+    },
+    {
+      "q": "Combien de victimes le programme de Yale évalue-t-il ?",
+      "o": [
+        "1.7 million",
+        "700 000",
+        "3 millions",
+        "5 millions"
+      ],
+      "a": 0,
+      "e": "évalue le nombre de victimes à environ 1.7 million",
+      "kind": "number",
+      "w": [
+        "Yale retient environ 1,7 million de victimes.",
+        "Sept cent mille est l'estimation minimale des crimes de masse.",
+        "Trois millions dépassent l'évaluation de Yale.",
+        "Cinq millions sont hors de proportion avec la population."
+      ]
+    },
+    {
+      "q": "Quand le mouvement cesse-t-il d'exister ?",
+      "o": [
+        "1999",
+        "1979",
+        "1991",
+        "1998"
+      ],
+      "a": 0,
+      "e": "Apparu sous une première forme en 1951, le mouvement cesse d'exister en 1999.",
+      "kind": "date",
+      "w": [
+        "Le mouvement disparaît en 1999.",
+        "1979 est la chute du régime à Phnom Penh.",
+        "1991 est l'année des accords de Paris.",
+        "1998 est la mort de Pol Pot."
+      ]
+    },
+    {
+      "q": "De quelle idéologie le mouvement s'inspire-t-il ?",
+      "o": [
+        "maoïste",
+        "trotskiste",
+        "social-démocrate",
+        "libéral"
+      ],
+      "a": 0,
+      "e": "nationaliste et communiste radical d'inspiration maoïste",
+      "kind": "concept",
+      "w": [
+        "Le mouvement se réclame d'un communisme radical maoïste.",
+        "Le trotskisme n'est pas sa référence.",
+        "La social-démocratie est honnie par le régime.",
+        "Le libéralisme est combattu comme bourgeois."
+      ]
+    }
+  ]
+}

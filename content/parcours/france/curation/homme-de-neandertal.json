@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année le premier fossile de Néandertal est-il découvert ?",
+      "question": "À qui les ouvriers remettent-ils les ossements découverts en 1856 ?",
       "options": [
-        "1856",
-        "1868",
-        "1930",
-        "2016"
+        "Johann Carl Fuhlrott",
+        "Louis Lartet",
+        "Henri Breuil",
+        "Marcel Ravidat"
       ],
       "answer": 0,
-      "evidence": "Depuis sa découverte en 1856, son statut a varié",
-      "kind": "date",
+      "evidence": "ils remirent à Johann Carl Fuhlrott, un enseignant d'Elberfeld passionné d'histoire naturelle",
+      "kind": "person",
+      "f": "Johann Carl Fuhlrott",
+      "frole": "naturaliste qui identifie l'homme de Néandertal",
       "why": {
-        "1856": "1856 : le fossile de la vallée de Neander est identifié.",
-        "1868": "1868 : c'est la découverte de Cro-Magnon.",
-        "1930": "1930 : aucune découverte fondatrice cette année-là.",
-        "2016": "2016 : c'est la publication d'une étude génétique."
+        "Johann Carl Fuhlrott": "Fuhlrott comprend le premier l'intérêt de ces ossements.",
+        "Louis Lartet": "Lartet fouille Cro-Magnon en 1868.",
+        "Henri Breuil": "Breuil étudie l'art pariétal au XXe siècle.",
+        "Marcel Ravidat": "Ravidat découvre Lascaux en 1940."
       }
     },
     {

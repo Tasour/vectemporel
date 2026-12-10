@@ -14,8 +14,8 @@
       "why": {
         "1495": "C'est l'arrivée des premiers artistes italiens, qui ouvre le style Louis XII.",
         "1515": "1515 marque la mort de Louis XII et le début du règne de François Ier.",
-        "1530": "1530 est le tournant stylistique qui clôt le style Louis XII.",
-        "1526": "1526 est l'année de la création de l'École de Fontainebleau."
+        "1526": "1526 est l'année de la création de l'École de Fontainebleau.",
+        "1530": "1530 est le tournant stylistique qui clôt le style Louis XII."
       }
     },
     {
@@ -88,7 +88,9 @@
         "Jean Goujon": "Jean Goujon est un sculpteur français, auteur de la fontaine des Innocents.",
         "Germain Pilon": "Germain Pilon est français, connu pour les gisants d'Henri II et Catherine de Médicis.",
         "Pierre Bontemps": "Pierre Bontemps est français, chargé du tombeau de François Ier à Saint-Denis."
-      }
+      },
+      "f": "Benvenuto Cellini",
+      "frole": ""
     },
     {
       "question": "Quels deux maîtres italiens imposent leur décor à Fontainebleau à partir de 1530 ?",

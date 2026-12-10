@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Où se trouve le musée de Tuol Sleng ?",
+      "options": [
+        "à Phnom Penh",
+        "à Siem Reap",
+        "à Battambang",
+        "à Kampong Cham"
+      ],
+      "answer": 0,
+      "evidence": "Tuol Sleng est un musée situé à Phnom Penh, la capitale du Cambodge.",
+      "kind": "place",
+      "why": {
+        "à Phnom Penh": "Le musée occupe un ancien lycée de la capitale.",
+        "à Siem Reap": "Siem Reap est la ville d'accès à Angkor.",
+        "à Battambang": "Battambang est la deuxième ville du pays.",
+        "à Kampong Cham": "Kampong Cham est une province de l'est."
+      }
+    },
+    {
+      "question": "Quelle était la fonction du bâtiment avant de devenir la prison S-21 ?",
+      "options": [
+        "une école",
+        "un hôpital",
+        "une prison militaire",
+        "un monastère"
+      ],
+      "answer": 0,
+      "evidence": "Au départ, Tuol Sleng est une école qui fut transformée par les forces de Pol Pot en prison et en centre de torture nommé « S-21 »",
+      "kind": "concept",
+      "why": {
+        "une école": "C'était un lycée, transformé en prison et centre de torture.",
+        "un hôpital": "Aucun hôpital n'occupe ce bâtiment.",
+        "une prison militaire": "Ce n'était pas une prison avant 1975.",
+        "un monastère": "Aucun monastère n'est cité à cet endroit."
+      }
+    },
+    {
+      "question": "Combien de prisons les Khmers rouges avaient-ils disséminées à travers le pays ?",
+      "options": [
+        "196",
+        "1 000",
+        "1 960",
+        "2 400"
+      ],
+      "answer": 0,
+      "evidence": "la plus connue des quelque 196 prisons que la dictature des Khmers rouges avait disséminées à travers le Cambodge",
+      "kind": "number",
+      "why": {
+        "196": "S-21 est la plus connue de quelque 196 prisons.",
+        "1 000": "Mille prisons seraient cinq fois trop nombreuses.",
+        "1 960": "Mille neuf cent soixante dépasse largement le nombre.",
+        "2 400": "Deux mille quatre cents est hors de proportion."
+      }
+    },
+    {
+      "question": "Qui dirigeait le centre S-21 ?",
+      "options": [
+        "Kang Kek Ieu",
+        "Pol Pot",
+        "Ieng Sary",
+        "Son Sen"
+      ],
+      "answer": 0,
+      "evidence": "Elle était dirigée par Kang Kek Ieu, alias « Douch »",
+      "kind": "person",
+      "why": {
+        "Kang Kek Ieu": "Kang Kek Ieu, alias Douch, dirigeait S-21.",
+        "Pol Pot": "Pol Pot est le dirigeant du régime, pas le chef de la prison.",
+        "Ieng Sary": "Ieng Sary est vice-Premier ministre chargé des affaires étrangères.",
+        "Son Sen": "Son Sen est chef de l'armée khmère rouge."
+      }
+    },
+    {
+      "question": "Combien de détenus les derniers comptages de la CETC retiennent-ils pour S-21 ?",
+      "options": [
+        "18 000",
+        "12 273",
+        "20 000",
+        "25 000"
+      ],
+      "answer": 0,
+      "evidence": "Les derniers comptages de la CETC, utilisés désormais dans la recherche, avancent le nombre de 18 000 détenus.",
+      "kind": "number",
+      "why": {
+        "18 000": "Les derniers comptages retiennent 18 000 détenus.",
+        "12 273": "12 273 est l'estimation la plus basse, fondée sur les archives.",
+        "20 000": "20 000 est le chiffre utilisé par le DC-Cam.",
+        "25 000": "25 000 dépasse toutes les estimations retenues."
+      }
+    },
+    {
+      "question": "Quand la prison cesse-t-elle de fonctionner ?",
+      "options": [
+        "1979",
+        "1975",
+        "1976",
+        "1980"
+      ],
+      "answer": 0,
+      "evidence": "La prison resta en activité jusqu'au 7 janvier 1979, quand l'armée vietnamienne entre dans Phnom Penh.",
+      "kind": "date",
+      "why": {
+        "1975": "1975 est l'année de la prise de pouvoir des Khmers rouges.",
+        "1976": "1976 est l'année du transfert du centre à Tuol Sleng.",
+        "1979": "L'armée vietnamienne entre dans Phnom Penh le 7 janvier 1979.",
+        "1980": "1980 est postérieure à la libération de la prison."
+      }
+    },
+    {
+      "question": "Quel conseiller vietnamien aide à monter les premières expositions du musée ?",
+      "options": [
+        "Mai Lam",
+        "David Chandler",
+        "Judy Ledgerwood",
+        "Rithy Panh"
+      ],
+      "answer": 0,
+      "evidence": "les Cambodgiens furent aidés par un conseiller vietnamien, Mai Lam",
+      "kind": "person",
+      "why": {
+        "Mai Lam": "Mai Lam avait conçu un musée des crimes de guerre à Hô Chi Minh-Ville.",
+        "David Chandler": "David Chandler est un historien du Cambodge.",
+        "Judy Ledgerwood": "Judy Ledgerwood est une historienne de l'anthropologie khmère.",
+        "Rithy Panh": "Rithy Panh est un cinéaste cambodgien."
+      }
+    },
+    {
+      "question": "Quel était le but premier du musée selon l'historien David Chandler ?",
+      "options": [
+        "justifier l'invasion du Cambodge par le Viêt Nam",
+        "honorer les victimes khmères",
+        "former les jeunes Cambodgiens",
+        "documenter la religion khmère"
+      ],
+      "answer": 0,
+      "evidence": "le but premier du musée était de fournir des preuves irréfutables des crimes du régime khmer rouge afin de justifier l'invasion du Cambodge par le Viêt Nam",
+      "kind": "concept",
+      "why": {
+        "justifier l'invasion du Cambodge par le Viêt Nam": "Le musée devait d'abord légitimer l'intervention vietnamienne.",
+        "honorer les victimes khmères": "Le recueillement des victimes n'est pas le but premier retenu.",
+        "former les jeunes Cambodgiens": "La formation des jeunes n'est pas évoquée.",
+        "documenter la religion khmère": "La religion khmère est étrangère au propos du musée."
+      }
+    },
+    {
+      "question": "À quelle peine Douch est-il condamné en 2010 ?",
+      "options": [
+        "35 ans de détention",
+        "la réclusion à perpétuité",
+        "20 ans de détention",
+        "10 ans de détention"
+      ],
+      "answer": 0,
+      "evidence": "le tribunal du génocide cambodgien le condamne à 35 ans de détention le 26 juillet 2010",
+      "kind": "concept",
+      "why": {
+        "35 ans de détention": "Il est condamné à 35 ans en première instance.",
+        "la réclusion à perpétuité": "La perpétuité n'arrive qu'en appel, en 2012.",
+        "20 ans de détention": "Vingt ans ne correspondent pas à la peine prononcée.",
+        "10 ans de détention": "Dix ans sont très en dessous de la peine."
+      }
+    },
+    {
+      "question": "En quelle année l'UNESCO inscrit-elle Tuol Sleng au patrimoine mondial ?",
+      "options": [
+        "2025",
+        "1992",
+        "2007",
+        "1979"
+      ],
+      "answer": 0,
+      "evidence": "Le musée est inscrit sur la liste du patrimoine mondial en 2025 par l'UNESCO",
+      "kind": "date",
+      "why": {
+        "1979": "1979 est l'année de la libération de la prison.",
+        "1992": "1992 est l'inscription d'Angkor.",
+        "2007": "2007 est l'année des travaux sur la ville hydraulique d'Angkor.",
+        "2025": "L'inscription date de 2025, avec d'autres sites mémoriels."
+      }
+    }
+  ]
+}

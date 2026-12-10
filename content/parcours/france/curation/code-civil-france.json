@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "par Napoléon Bonaparte",
       "kind": "person",
+      "f": "Napoléon Bonaparte",
       "why": {
         "Napoléon Bonaparte": "Napoléon en fait son œuvre législative majeure.",
         "Louis XVI": "Louis XVI est mort en 1793.",

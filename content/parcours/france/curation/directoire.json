@@ -101,6 +101,7 @@
       "answer": 0,
       "evidence": "un révisionniste, Sieyès, devient directeur, puis il fomente le coup d'État du 18 Brumaire",
       "kind": "person",
+      "f": "Sieyès",
       "why": {
         "Sieyès": "Sieyès prépare le coup avec Bonaparte.",
         "Barras": "Barras est écarté à cette occasion.",

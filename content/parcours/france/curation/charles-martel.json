@@ -11,6 +11,7 @@
       "answer": 0,
       "evidence": "Fils de l'homme d'État franc Pépin de Herstal et d'une noble nommée Alpaïde, Charles Martel affirme avec succès ses prétentions au pouvoir en successeur de son père, et en tant que maire du palais, dans la politique franque.",
       "kind": "person",
+      "f": "Pépin de Herstal",
       "why": {
         "Pépin de Herstal": "Pépin de Herstal, maire du palais, meurt en 714.",
         "Pépin de Landen": "Pépin de Landen est l'ancêtre fondateur, deux générations avant.",

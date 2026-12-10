@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "En quelle année Jeanne d'Arc sauve-t-elle Orléans ?",
+      "q": "Qui délivre Orléans en mai 1429 ?",
       "o": [
-        "1429",
-        "1428",
-        "1430",
-        "1431"
+        "Jeanne d'Arc",
+        "Charles VII",
+        "La Hire",
+        "Dunois"
       ],
       "a": 0,
-      "e": "est sauvée dans les premiers jours de mai 1429 par l'intervention de Jeanne d'Arc",
-      "kind": "date",
+      "e": "Jean d'Orléans, est sauvée dans les premiers jours de mai 1429 par l'intervention de Jeanne d'Arc, qui renverse le cours de la guerre",
+      "kind": "person",
+      "f": "Jeanne d'Arc",
+      "frole": "pucelle d'Orléans, libératrice de la ville",
       "w": [
-        "1429 : Orléans est délivrée en mai.",
-        "1428 : c'est le début du siège.",
-        "1430 : Jeanne est capturée à Compiègne.",
-        "1431 : elle est brûlée à Rouen."
+        "Jeanne d'Arc renverse le cours de la guerre en mai 1429.",
+        "Jean d'Orléans défend la ville assiégée.",
+        "Charles VII est sacré à Reims ensuite.",
+        "La Hire est un capitaine de Charles VII."
       ]
     },
     {

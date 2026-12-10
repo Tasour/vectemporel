@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "Ce terme est proposé en 1865 par le préhistorien John Lubbock",
       "kind": "person",
+      "f": "John Lubbock",
+      "frole": "préhistorien, inventeur du mot « Néolithique »",
       "why": {
         "John Lubbock": "Lubbock subdivise l'âge de la pierre en Paléolithique et Néolithique.",
         "Jacques Cambry": "Cambry invente le mot « dolmen » en 1805.",

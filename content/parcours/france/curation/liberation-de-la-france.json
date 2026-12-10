@@ -119,6 +119,7 @@
       "answer": 0,
       "evidence": "cette dernière étant dirigée en majeure partie par le général de Gaulle depuis Londres",
       "kind": "person",
+      "f": "De Gaulle",
       "why": {
         "De Gaulle": "De Gaulle organise la France libre.",
         "Pétain": "Pétain dirige Vichy.",

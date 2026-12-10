@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "En quelle année la bataille de Vouillé a-t-elle lieu ?",
+      "q": "Quel roi wisigoth meurt à Vouillé en 507 ?",
       "o": [
-        "507",
-        "486",
-        "496",
-        "511"
+        "Alaric II",
+        "Euric",
+        "Théodoric",
+        "Roderic"
       ],
       "a": 0,
-      "e": "La bataille de Vouillé opposant l'armée des Wisigoths et des Auvergnats au sud, face à celle des Francs au nord, s'est déroulée au printemps 507.",
-      "kind": "date",
+      "e": "Cette bataille vit la victoire des Francs, les Wisigoths perdant leur roi Alaric II au combat",
+      "kind": "person",
+      "f": "Alaric II",
+      "frole": "roi wisigoth tué à Vouillé",
       "w": [
-        "507 : Clovis conquiert l'Aquitaine wisigothe.",
-        "486 : c'est Soissons, contre Syagrius.",
-        "496 : c'est la date traditionnelle du baptême.",
-        "511 : c'est la mort de Clovis, quatre ans plus tard."
+        "Alaric II est tué au combat en 507.",
+        "Euric est son père, mort en 484.",
+        "Théodoric est roi ostrogoth.",
+        "Roderic est vaincu en 711."
       ]
     },
     {

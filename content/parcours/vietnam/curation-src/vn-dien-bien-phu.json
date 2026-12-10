@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "Quand commence la bataille de Diên Biên Phu ?",
+      "o": ["Le 13 mars 1954", "Le 7 mai 1954", "Le 20 juillet 1954", "Le 13 mars 1953"],
+      "a": 0,
+      "e": "Elle s'articule autour des différents assauts lancés entre le 13 mars et le 7 mai 1954",
+      "kind": "event",
+      "w": [
+        "Les premiers assauts sont lancés le 13 mars 1954.",
+        "Le 7 mai 1954 est la fin de la bataille.",
+        "Le 20 juillet 1954 est la signature des accords de Genève.",
+        "Le 13 mars 1953 précède d'un an le début des combats."
+      ]
+    },
+    {
+      "q": "Quand la bataille de Diên Biên Phu se termine-t-elle ?",
+      "o": ["Le 7 mai 1954", "Le 13 mars 1954", "Le 20 juillet 1954", "Le 7 juin 1954"],
+      "a": 0,
+      "e": "se termina le 7 mai 1954 par arrêt du feu",
+      "kind": "event",
+      "w": [
+        "Le cessez-le-feu intervient le 7 mai 1954.",
+        "Le 13 mars 1954 est le début des assauts.",
+        "Le 20 juillet 1954 est la signature des accords de Genève.",
+        "Le 7 juin est la date de l'embuscade du groupe mobile 100."
+      ]
+    },
+    {
+      "q": "Qui commande les forces du Việt Minh à Diên Biên Phu ?",
+      "o": ["Le général Giáp", "Le colonel de Castries", "Le général Navarre", "Le général Salan"],
+      "a": 0,
+      "e": "La victoire des forces du Việt Minh (commandées par le général Giáp) contre le corps expéditionnaire français",
+      "kind": "person",
+      "w": [
+        "Le général Giáp commande les troupes du Việt Minh.",
+        "De Castries commande le camp retranché français.",
+        "Navarre est le commandant en chef français en Indochine.",
+        "Salan a commandé le CEFEO avant Navarre."
+      ]
+    },
+    {
+      "q": "Qui commande le corps expéditionnaire français dans la cuvette ?",
+      "o": ["Le colonel de Castries", "Le général Giáp", "Le général de Lattre de Tassigny", "Le général Leclerc"],
+      "a": 0,
+      "e": "sous le commandement du colonel de Castries",
+      "kind": "person",
+      "w": [
+        "Le colonel de Castries dirige le camp retranché.",
+        "Le général Giáp est son adversaire du Việt Minh.",
+        "De Lattre de Tassigny est mort en 1952.",
+        "Leclerc a quitté l'Indochine dès 1946."
+      ]
+    },
+    {
+      "q": "De quelle opération la bataille constitue-t-elle l'affrontement décisif ?",
+      "o": ["L'opération Castor", "L'opération Camargue", "L'opération Na San", "L'opération Chindit"],
+      "a": 0,
+      "e": "constitue l'affrontement décisif de l'opération Castor",
+      "kind": "event",
+      "w": [
+        "Castor est l'opération qui installe le camp dans la cuvette.",
+        "Camargue est une opération française de 1953 au Tonkin.",
+        "Na San est une bataille de 1952, non une opération.",
+        "Chindits désigne des unités britanniques de Birmanie."
+      ]
+    },
+    {
+      "q": "En quelle année les élections d'unification prévues par les accords doivent-elles se tenir ?",
+      "o": ["1956", "1954", "1955", "1957"],
+      "a": 0,
+      "e": "Des élections générales visant à unifier le pays devaient avoir lieu en juillet 1956",
+      "kind": "date",
+      "w": [
+        "Les élections sont prévues en juillet 1956.",
+        "1954 est la signature des accords de Genève.",
+        "1955 est le retrait du Sud de l'Union française.",
+        "1957 est postérieur à la date prévue."
+      ]
+    },
+    {
+      "q": "Quel gouvernement français tombe après la défaite ?",
+      "o": ["Laniel II", "Mendès France", "René Mayer", "Paul Reynaud"],
+      "a": 0,
+      "e": "En métropole, la défaite de Diên Biên Phu provoque la chute du gouvernement Laniel II.",
+      "kind": "person",
+      "w": [
+        "Le gouvernement Laniel II chute après la défaite.",
+        "Mendès France lui succède et signe les accords.",
+        "René Mayer a nommé Navarre en 1953.",
+        "Paul Reynaud a gouverné en 1940."
+      ]
+    },
+    {
+      "q": "En quelle année les accords de Genève instaurent-ils la partition du pays ?",
+      "o": ["1954", "1955", "1956", "1946"],
+      "a": 0,
+      "e": "après les accords de Genève signés en juillet 1954, qui instaurèrent une partition du pays de part et d'autre du parallèle nord",
+      "kind": "date",
+      "w": [
+        "Juillet 1954 : partition de part et d'autre du parallèle nord.",
+        "1955 est le retrait du Sud-Vietnam de l'Union française.",
+        "1956 est l'année des élections prévues, jamais tenues.",
+        "1946 est le début de la guerre d'Indochine."
+      ]
+    },
+    {
+      "q": "Qui est nommé au commandement des forces françaises en Indochine en mai 1953 ?",
+      "o": ["Henri Navarre", "Raoul Salan", "Jean de Lattre de Tassigny", "Philippe Leclerc"],
+      "a": 0,
+      "e": "En mai 1953, le président du Conseil français, René Mayer, nomma le général Henri Navarre au commandement des forces de l'Union française en Indochine.",
+      "kind": "person",
+      "w": [
+        "Navarre reçoit la mission de créer une situation négociable.",
+        "Salan est son prédécesseur immédiat.",
+        "De Lattre de Tassigny est mort en janvier 1952.",
+        "Leclerc a quitté l'Indochine en 1946."
+      ]
+    },
+    {
+      "q": "Où la tactique du camp-hérisson avait-elle réussi en 1952 ?",
+      "o": ["Na San", "Điện Biên Phủ", "Luang Prabang", "Lai Chau"],
+      "a": 0,
+      "e": "Cette tactique du « camp-hérisson » fortement protégée avait été employée avec succès lors de la bataille de Na San, en octobre et décembre 1952",
+      "kind": "place",
+      "w": [
+        "Na San avait validé le principe du camp retranché.",
+        "Điện Biên Phủ est l'échec de ce même principe.",
+        "Luang Prabang est la capitale royale du Laos.",
+        "Lai Chau est un avant-poste proche de la Chine."
+      ]
+    }
+  ]
+}

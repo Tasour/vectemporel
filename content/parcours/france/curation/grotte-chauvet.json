@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "mais porte aujourd'hui le nom d'un de ses inventeurs, Jean-Marie Chauvet",
       "kind": "person",
+      "f": "Jean-Marie Chauvet",
+      "frole": "inventeur de la grotte",
       "why": {
         "Jean-Marie Chauvet": "Jean-Marie Chauvet, agent du ministère de la Culture, est l'inventeur éponyme.",
         "Éliette Brunel": "Éliette Brunel est co-découvreuse.",

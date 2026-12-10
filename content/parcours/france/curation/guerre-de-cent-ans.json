@@ -137,6 +137,7 @@
       "answer": 0,
       "evidence": "au détriment de Charles II le Mauvais, qui renonce à ses prétentions",
       "kind": "person",
+      "f": "Charles II le Mauvais",
       "why": {
         "Charles II le Mauvais": "Charles II le Mauvais, roi de Navarre, intrigue contre les Valois.",
         "Charles le Sage": "Charles le Sage est le vainqueur de Cocherel.",

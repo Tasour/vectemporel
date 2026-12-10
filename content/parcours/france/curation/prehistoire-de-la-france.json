@@ -1,39 +1,41 @@
 {
   "questions": [
     {
-      "question": "À quand remonte la première trace d'occupation humaine en France ?",
+      "question": "Quel type d'industrie caractérise les premiers occupants du territoire ?",
       "options": [
-        "Plus de 1,1 million d'années",
-        "Environ 570 000 ans",
-        "Environ 335 000 ans",
-        "Environ 42 000 ans"
+        "Oldowayen",
+        "Acheuléen",
+        "Moustérien",
+        "Magdalénien"
       ],
       "answer": 0,
-      "evidence": "La première trace d'occupation humaine en France est datée de plus de 1,1 million d'années.",
-      "kind": "number",
+      "evidence": "Les industries de cette époque sont de type Oldowayen, également appelées de mode 1, constituées de galets aménagés et d'éclats de débitage",
+      "kind": "concept",
       "why": {
-        "Plus de 1,1 million d'années": "C'est la datation des plus anciennes traces d'occupation connues sur le territoire.",
-        "Environ 570 000 ans": "C'est l'âge du premier homme fossile connu, l'Homme de Tautavel.",
-        "Environ 335 000 ans": "C'est l'arrivée attestée de l'Homme de Néandertal en France.",
-        "Environ 42 000 ans": "C'est l'apparition d'Homo sapiens en France."
+        "Oldowayen": "Mode 1 : galets aménagés et éclats, les plus anciens outils connus.",
+        "Acheuléen": "Mode 2, plus tardif, avec bifaces et hachereaux.",
+        "Moustérien": "Industrie des Néandertaliens, au Paléolithique moyen.",
+        "Magdalénien": "Paléolithique supérieur, il y a environ 17 000 ans."
       }
     },
     {
-      "question": "Quel est le premier homme fossile connu en France ?",
+      "question": "Qui découvre l'abri de Cro-Magnon en 1868 ?",
       "options": [
-        "L'Homme de Tautavel",
-        "L'Homme de Néandertal",
-        "Homo sapiens",
-        "Homo heidelbergensis"
+        "Louis Lartet",
+        "Édouard Lartet",
+        "Marcel Ravidat",
+        "Henri Breuil"
       ],
       "answer": 0,
-      "evidence": "Le premier homme fossile connu est l'Homme de Tautavel, à partir de 570000 ans.",
+      "evidence": "découvert en 1868 par Louis Lartet",
       "kind": "person",
+      "f": "Louis Lartet",
+      "frole": "préhistorien, découvreur de Cro-Magnon",
       "why": {
-        "L'Homme de Tautavel": "C'est le plus ancien fossile humain connu sur le territoire français.",
-        "L'Homme de Néandertal": "Il est attesté plus tard, à partir d'environ 335 000 ans.",
-        "Homo sapiens": "Il arrive au Paléolithique supérieur, vers 42 000 ans.",
-        "Homo heidelbergensis": "C'est l'espèce dont les Néandertaliens auraient évolué, pas le premier fossile français."
+        "Louis Lartet": "Il fouille l'abri de Cro-Magnon aux Eyzies en 1868.",
+        "Édouard Lartet": "Son père, pionnier de la préhistoire française.",
+        "Marcel Ravidat": "Il découvre Lascaux en 1940.",
+        "Henri Breuil": "Il étudie Lascaux et l'art pariétal."
       }
     },
     {
@@ -127,21 +129,21 @@
       }
     },
     {
-      "question": "Quand débute le Paléolithique archaïque en France ?",
+      "question": "Où se trouve le plus ancien site acheuléen de France ?",
       "options": [
-        "Il y a plus d'un million d'années",
-        "Il y a environ 760 000 ans",
-        "Il y a environ 335 000 ans",
-        "Il y a environ 42 000 ans"
+        "Le Bois-de-Riquet",
+        "La Noira",
+        "Terra Amata",
+        "La caune de l'Arago"
       ],
       "answer": 0,
-      "evidence": "Le Paléolithique archaïque débute en France il y a plus d'un million d'années avec les premières occupations humaines trouvées sur le territoire.",
-      "kind": "number",
+      "evidence": "Les sites acheuléens les plus anciens de France sont : * le Bois-de-Riquet, à Lézignan-la-Cèbe, dans l'Hérault (760 ka), découvert en 2008",
+      "kind": "place",
       "why": {
-        "Il y a plus d'un million d'années": "C'est le début du Paléolithique archaïque, avec les premières occupations humaines.",
-        "Il y a environ 760 000 ans": "C'est le début de l'Acheuléen en France, au Paléolithique inférieur.",
-        "Il y a environ 335 000 ans": "C'est l'arrivée attestée de l'Homme de Néandertal en France.",
-        "Il y a environ 42 000 ans": "C'est l'apparition d'Homo sapiens en France."
+        "Le Bois-de-Riquet": "À Lézignan-la-Cèbe, dans l'Hérault, daté de 760 000 ans.",
+        "La Noira": "À Brinay, dans le Cher, datée de 665 000 ans.",
+        "Terra Amata": "À Nice, vers 380 000 ans.",
+        "La caune de l'Arago": "À Tautavel, entre 450 000 et 400 000 ans."
       }
     },
     {

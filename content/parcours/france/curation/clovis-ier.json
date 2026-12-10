@@ -101,6 +101,7 @@
       "answer": 0,
       "evidence": "Le règne de Clovis est surtout connu par la description qu'en fit Grégoire de Tours, évêque gallo-romain dont lHistoire des Francs est riche d'enseignements.",
       "kind": "person",
+      "f": "Grégoire de Tours",
       "why": {
         "Grégoire de Tours": "Grégoire de Tours écrit l'Histoire des Francs vers 590.",
         "Remi de Reims": "Remi de Reims baptise Clovis mais n'écrit pas son histoire.",

@@ -83,6 +83,7 @@
       "answer": 0,
       "evidence": "Elle est mise en place par Charles de Gaulle, qui en est élu premier président.",
       "kind": "person",
+      "f": "Charles de Gaulle",
       "why": {
         "Charles de Gaulle": "De Gaulle fonde le régime et le préside.",
         "René Coty": "Coty transmet les pouvoirs.",

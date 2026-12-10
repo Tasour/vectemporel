@@ -11,6 +11,7 @@
       "answer": 0,
       "evidence": "Le siège de La Rochelle, ordonné par Louis XIII et commandé par le cardinal de Richelieu",
       "kind": "person",
+      "f": "Louis XIII",
       "why": {
         "Louis XIII": "Louis XIII ordonne le siège, Richelieu le commande.",
         "Louis XIV": "Louis XIV est enfant en 1627.",

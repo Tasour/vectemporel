@@ -54,7 +54,7 @@
     },
     {
       "q": "Qui mène la révolte qui éclate le 7 janvier 1885 ?",
-      "o": ["le prince Si Votha", "le prince Sisowath", "Norodom", "Son Ngoc Thanh"],
+      "o": ["Si Votha", "Sisowath", "Norodom", "Son Ngoc Thanh"],
       "a": 0,
       "e": "le 7 janvier 1885, une révolte éclate : des partisans du prince Si Votha, demi-frère du roi et lui-même prétendant à la couronne, attaquent les Français dans le district de Sambor.",
       "kind": "person",

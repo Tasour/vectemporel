@@ -65,6 +65,7 @@
       "answer": 0,
       "evidence": "Le premier monarque français à être couronné et sacré dans la cathédrale de Reims est Louis le Pieux en octobre 816.",
       "kind": "person",
+      "f": "Louis le Pieux",
       "why": {
         "Louis le Pieux": "Louis le Pieux, fils de Charlemagne, inaugure le sacre à Reims.",
         "Charlemagne": "Charlemagne est couronné à Rome en 800.",

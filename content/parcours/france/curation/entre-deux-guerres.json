@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Quand la Seconde Guerre mondiale commence-t-elle ?",
+      "question": "Quel Français négocie les traités de paix en 1919 ?",
       "options": [
-        "En septembre 1939",
-        "En 1940",
-        "En 1929",
-        "En 1945"
+        "Georges Clemenceau",
+        "Raymond Poincaré",
+        "Aristide Briand",
+        "Léon Blum"
       ],
       "answer": 0,
-      "evidence": "est la période comprise entre la fin de la Première Guerre mondiale, en novembre 1918, et le début de la Seconde Guerre mondiale, en septembre 1939",
-      "kind": "event",
+      "evidence": "le Français Georges Clemenceau et l'Américain Woodrow Wilson",
+      "kind": "person",
+      "f": "Georges Clemenceau",
+      "frole": "président du Conseil, négociateur du traité de Versailles",
       "why": {
-        "En septembre 1939": "Vingt et une années, de 1918 à 1939.",
-        "En 1940": "1914-1918 est la Grande Guerre.",
-        "En 1929": "1919-1929 ne couvre que les années folles.",
-        "En 1945": "1939-1945 est la Seconde Guerre mondiale."
+        "Georges Clemenceau": "Clemenceau représente la France à Versailles.",
+        "Raymond Poincaré": "Poincaré préside de 1913 à 1920.",
+        "Aristide Briand": "Briand prône la conciliation.",
+        "Léon Blum": "Blum gouverne en 1936."
       }
     },
     {

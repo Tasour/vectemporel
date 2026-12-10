@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Où se trouve le musée de Tuol Sleng ?",
+      "o": [
+        "à Phnom Penh",
+        "à Siem Reap",
+        "à Battambang",
+        "à Kampong Cham"
+      ],
+      "a": 0,
+      "e": "Tuol Sleng est un musée situé à Phnom Penh, la capitale du Cambodge.",
+      "kind": "place",
+      "w": [
+        "Le musée occupe un ancien lycée de la capitale.",
+        "Siem Reap est la ville d'accès à Angkor.",
+        "Battambang est la deuxième ville du pays.",
+        "Kampong Cham est une province de l'est."
+      ]
+    },
+    {
+      "q": "Quelle était la fonction du bâtiment avant de devenir la prison S-21 ?",
+      "o": [
+        "une école",
+        "un hôpital",
+        "une prison militaire",
+        "un monastère"
+      ],
+      "a": 0,
+      "e": "Au départ, Tuol Sleng est une école qui fut transformée par les forces de Pol Pot en prison et en centre de torture nommé « S-21 »",
+      "kind": "concept",
+      "w": [
+        "C'était un lycée, transformé en prison et centre de torture.",
+        "Aucun hôpital n'occupe ce bâtiment.",
+        "Ce n'était pas une prison avant 1975.",
+        "Aucun monastère n'est cité à cet endroit."
+      ]
+    },
+    {
+      "q": "Combien de prisons les Khmers rouges avaient-ils disséminées à travers le pays ?",
+      "o": [
+        "196",
+        "1 000",
+        "1 960",
+        "2 400"
+      ],
+      "a": 0,
+      "e": "la plus connue des quelque 196 prisons que la dictature des Khmers rouges avait disséminées à travers le Cambodge",
+      "kind": "number",
+      "w": [
+        "S-21 est la plus connue de quelque 196 prisons.",
+        "Mille prisons seraient cinq fois trop nombreuses.",
+        "Mille neuf cent soixante dépasse largement le nombre.",
+        "Deux mille quatre cents est hors de proportion."
+      ]
+    },
+    {
+      "q": "Qui dirigeait le centre S-21 ?",
+      "o": [
+        "Kang Kek Ieu",
+        "Pol Pot",
+        "Ieng Sary",
+        "Son Sen"
+      ],
+      "a": 0,
+      "e": "Elle était dirigée par Kang Kek Ieu, alias « Douch »",
+      "kind": "person",
+      "w": [
+        "Kang Kek Ieu, alias Douch, dirigeait S-21.",
+        "Pol Pot est le dirigeant du régime, pas le chef de la prison.",
+        "Ieng Sary est vice-Premier ministre chargé des affaires étrangères.",
+        "Son Sen est chef de l'armée khmère rouge."
+      ]
+    },
+    {
+      "q": "Combien de détenus les derniers comptages de la CETC retiennent-ils pour S-21 ?",
+      "o": [
+        "18 000",
+        "12 273",
+        "20 000",
+        "25 000"
+      ],
+      "a": 0,
+      "e": "Les derniers comptages de la CETC, utilisés désormais dans la recherche, avancent le nombre de 18 000 détenus.",
+      "kind": "number",
+      "w": [
+        "Les derniers comptages retiennent 18 000 détenus.",
+        "12 273 est l'estimation la plus basse, fondée sur les archives.",
+        "20 000 est le chiffre utilisé par le DC-Cam.",
+        "25 000 dépasse toutes les estimations retenues."
+      ]
+    },
+    {
+      "q": "Quand la prison cesse-t-elle de fonctionner ?",
+      "o": [
+        "1979",
+        "1975",
+        "1976",
+        "1980"
+      ],
+      "a": 0,
+      "e": "La prison resta en activité jusqu'au 7 janvier 1979, quand l'armée vietnamienne entre dans Phnom Penh.",
+      "kind": "date",
+      "w": [
+        "L'armée vietnamienne entre dans Phnom Penh le 7 janvier 1979.",
+        "1975 est l'année de la prise de pouvoir des Khmers rouges.",
+        "1976 est l'année du transfert du centre à Tuol Sleng.",
+        "1980 est postérieure à la libération de la prison."
+      ]
+    },
+    {
+      "q": "Quel conseiller vietnamien aide à monter les premières expositions du musée ?",
+      "o": [
+        "Mai Lam",
+        "David Chandler",
+        "Judy Ledgerwood",
+        "Rithy Panh"
+      ],
+      "a": 0,
+      "e": "les Cambodgiens furent aidés par un conseiller vietnamien, Mai Lam",
+      "kind": "person",
+      "w": [
+        "Mai Lam avait conçu un musée des crimes de guerre à Hô Chi Minh-Ville.",
+        "David Chandler est un historien du Cambodge.",
+        "Judy Ledgerwood est une historienne de l'anthropologie khmère.",
+        "Rithy Panh est un cinéaste cambodgien."
+      ]
+    },
+    {
+      "q": "Quel était le but premier du musée selon l'historien David Chandler ?",
+      "o": [
+        "justifier l'invasion du Cambodge par le Viêt Nam",
+        "honorer les victimes khmères",
+        "former les jeunes Cambodgiens",
+        "documenter la religion khmère"
+      ],
+      "a": 0,
+      "e": "le but premier du musée était de fournir des preuves irréfutables des crimes du régime khmer rouge afin de justifier l'invasion du Cambodge par le Viêt Nam",
+      "kind": "concept",
+      "w": [
+        "Le musée devait d'abord légitimer l'intervention vietnamienne.",
+        "Le recueillement des victimes n'est pas le but premier retenu.",
+        "La formation des jeunes n'est pas évoquée.",
+        "La religion khmère est étrangère au propos du musée."
+      ]
+    },
+    {
+      "q": "À quelle peine Douch est-il condamné en 2010 ?",
+      "o": [
+        "35 ans de détention",
+        "la réclusion à perpétuité",
+        "20 ans de détention",
+        "10 ans de détention"
+      ],
+      "a": 0,
+      "e": "le tribunal du génocide cambodgien le condamne à 35 ans de détention le 26 juillet 2010",
+      "kind": "concept",
+      "w": [
+        "Il est condamné à 35 ans en première instance.",
+        "La perpétuité n'arrive qu'en appel, en 2012.",
+        "Vingt ans ne correspondent pas à la peine prononcée.",
+        "Dix ans sont très en dessous de la peine."
+      ]
+    },
+    {
+      "q": "En quelle année l'UNESCO inscrit-elle Tuol Sleng au patrimoine mondial ?",
+      "o": [
+        "2025",
+        "1992",
+        "2007",
+        "1979"
+      ],
+      "a": 0,
+      "e": "Le musée est inscrit sur la liste du patrimoine mondial en 2025 par l'UNESCO",
+      "kind": "date",
+      "w": [
+        "L'inscription date de 2025, avec d'autres sites mémoriels.",
+        "1992 est l'inscription d'Angkor.",
+        "2007 est l'année des travaux sur la ville hydraulique d'Angkor.",
+        "1979 est l'année de la libération de la prison."
+      ]
+    }
+  ]
+}

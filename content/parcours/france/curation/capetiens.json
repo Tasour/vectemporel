@@ -137,6 +137,7 @@
       "answer": 0,
       "evidence": "Louis-Philippe (quatrième maison capétienne d’Orléans) est le dernier souverain de la dynastie en France.",
       "kind": "person",
+      "f": "Louis-Philippe",
       "why": {
         "Louis-Philippe": "Louis-Philippe, de la branche d'Orléans, règne jusqu'en 1848.",
         "Charles X": "Charles X est le dernier Bourbon sacré, en 1825.",

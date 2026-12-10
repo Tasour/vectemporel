@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "Quand de Gaulle devient-il président de la République ?",
+      "q": "Dans quelle ville Charles de Gaulle naît-il ?",
       "o": [
-        "8 janvier 1959",
-        "Le 4 octobre 1958",
-        "Le 18 juin 1940",
-        "Le 28 avril 1969"
+        "Lille",
+        "Paris",
+        "Colombey-les-Deux-Églises",
+        "Bruxelles"
       ],
       "a": 0,
-      "e": "il en est le premier président du 8 janvier 1959 au 28 avril 1969",
-      "kind": "event",
+      "e": "Charles de Gaulle ( ), couramment appelé le général de Gaulle ou simplement le Général, né le à Lille (Nord) et mort le à Colombey-les-Deux-É",
+      "kind": "person",
+      "f": "Charles de Gaulle",
+      "frole": "général, fondateur de la Ve République",
       "w": [
-        "8 janvier 1959 : investiture du premier président de la Ve République.",
-        "4 octobre 1958 : promulgation de la Constitution.",
-        "18 juin 1940 : appel à la résistance.",
-        "28 avril 1969 : sa démission."
+        "Il naît à Lille en 1890.",
+        "Paris est sa ville de pouvoir.",
+        "Colombey est son lieu de retraite.",
+        "Bruxelles est hors de France."
       ]
     },
     {

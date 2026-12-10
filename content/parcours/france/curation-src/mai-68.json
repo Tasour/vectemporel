@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "En quelles années se déroule la crise de mai-juin 1968 ?",
+      "q": "Quel président est mis en ballottage en 1965, avant la crise de Mai 68 ?",
       "o": [
-        "1968",
-        "1962",
-        "1958",
-        "1974"
+        "Le général de Gaulle",
+        "Georges Pompidou",
+        "René Coty",
+        "Valéry Giscard d'Estaing"
       ],
       "a": 0,
-      "e": "la crise de mai-juin 1968 survient au terme d'une décennie de prospérité inégalée",
-      "kind": "date",
+      "e": "le général de Gaulle a été mis en ballottage par François Mitterrand et Jean Lecanuet à la surprise",
+      "kind": "person",
+      "f": "de Gaulle",
+      "frole": "président en exercice pendant Mai 68",
       "w": [
-        "1968 : la crise éclate en mai.",
-        "1962 : fin de la guerre d'Algérie.",
-        "1958 : fondation de la Ve République.",
-        "1974 : mort de Pompidou."
+        "De Gaulle est président de 1959 à 1969.",
+        "Mitterrand est candidat en 1965.",
+        "Pompidou est Premier ministre.",
+        "Coty quitte le pouvoir en 1959."
       ]
     },
     {

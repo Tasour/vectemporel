@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "Le roi Louis-Philippe est contraint d'abdiquer en faveur de son petit-fils",
       "kind": "person",
+      "f": "Louis-Philippe",
       "why": {
         "Louis-Philippe": "Louis-Philippe abdique le 24 février 1848.",
         "Charles X": "Charles X abdique en 1830.",

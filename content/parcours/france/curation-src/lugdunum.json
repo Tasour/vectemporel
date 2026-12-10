@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "En quelle année les chrétiens de Lugdunum sont-ils persécutés ?",
+      "q": "Qui fonde la colonie romaine de Lugdunum ?",
       "o": [
-        "177",
-        "197",
-        "64",
-        "78"
+        "Lucius Munatius Plancus",
+        "Agrippa",
+        "César",
+        "Auguste"
       ],
       "a": 0,
-      "e": "Lyon est également le siège d'une christianisation précoce, connue via un document exceptionnel, la lettre « des Églises de Lyon et de Vienne aux Églises d’Asie et de Phrygie » mentionnée par Eusèbe de Césarée qui relate leur persécution en 177.",
-      "kind": "date",
+      "e": "le nom du site gaulois où une colonie de droit romain est fondée en par Lucius Munatius Plancus, alors gouverneur de la Gaule",
+      "kind": "person",
+      "f": "Lucius Munatius Plancus",
+      "frole": "gouverneur qui fonde Lugdunum",
       "w": [
-        "177 : la persécution des Églises de Lyon et de Vienne est racontée par Eusèbe de Césarée.",
-        "197 : c'est la bataille de Lyon entre Septime Sévère et Albinus.",
-        "64 : c'est l'incendie de Rome et la persécution des chrétiens sous Néron.",
-        "78 : c'est l'année où s'arrête l'atelier monétaire de Lugdunum."
+        "Plancus fonde la colonie vers -43.",
+        "Agrippa trace les voies de la Gaule.",
+        "César conquiert la Gaule.",
+        "Auguste organise les provinces."
       ]
     },
     {

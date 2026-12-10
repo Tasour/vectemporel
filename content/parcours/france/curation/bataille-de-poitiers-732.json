@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année la bataille de Poitiers est-elle datée par les chroniqueurs arabes ?",
+      "question": "Quel chef franc dirige l'armée à Poitiers en 732 ?",
       "options": [
-        "732",
-        "721",
-        "733",
-        "759"
+        "Charles Martel",
+        "Eudes d'Aquitaine",
+        "Clovis",
+        "Pépin le Bref"
       ],
       "answer": 0,
-      "kind": "date",
-      "evidence": "Selon les chroniqueurs arabes, il a lieu le premier samedi du mois de ramadan 114 de l’hégire, soit après le 23 octobre 732.",
+      "evidence": "L'un de ces chroniqueurs emploie une image passée à la postérité : autour de Charles Martel,, des hommes que rien ne fit reculer",
+      "kind": "person",
+      "f": "Charles Martel",
+      "frole": "maire du palais, vainqueur de Poitiers",
       "why": {
-        "721": "721 est l'année de la victoire d'Eudes à Toulouse.",
-        "732": "Cette source place la bataille après le 23 octobre 732.",
-        "733": "733 est l'autre année proposée par certains historiens.",
-        "759": "759 marque la fin de la présence sarrasine en Septimanie."
+        "Charles Martel": "Charles Martel commande les Francs.",
+        "Eudes d'Aquitaine": "Eudes d'Aquitaine appelle les Francs à l'aide.",
+        "Clovis": "Clovis meurt en 511.",
+        "Pépin le Bref": "Pépin le Bref est son fils, roi en 751."
       }
     },
     {

@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Norodom Sihanouk monte-t-il sur le trône ?",
+      "o": ["1941", "1953", "1955", "1960"],
+      "a": 0,
+      "e": "La carrière politique de Norodom Sihanouk débute en 1941, lorsque à la mort de son grand-père le roi Sisowath Monivong, il est appelé à lui succéder sur le trône.",
+      "kind": "date",
+      "w": [
+        "Il devient roi en 1941, à 18 ans, sous protectorat français.",
+        "1953 est l'année de l'indépendance.",
+        "1955 est l'année de son abdication.",
+        "1960 marque son retour comme chef de l'État."
+      ]
+    },
+    {
+      "q": "Quel roi meurt en 1941, ouvrant la succession au trône ?",
+      "o": ["Sisowath Monivong", "Norodom Suramarit", "Sisowath Monireth", "Norodom Sihamoni"],
+      "a": 0,
+      "e": "à la mort de son grand-père le roi Sisowath Monivong, il est appelé à lui succéder sur le trône",
+      "kind": "person",
+      "w": [
+        "Sisowath Monivong, son grand-père, meurt en 1941.",
+        "Norodom Suramarit est son père, roi de 1955 à 1960.",
+        "Sisowath Monireth est un prince candidat au trône.",
+        "Norodom Sihamoni est son fils, roi depuis 2004."
+      ]
+    },
+    {
+      "q": "Qui pousse Sihanouk à proclamer l'indépendance en 1945 ?",
+      "o": ["les Japonais", "les Français", "les Siamois", "les Vietnamiens"],
+      "a": 0,
+      "e": "Pressé par les Japonais, Norodom Sihanouk proclame l'indépendance du Cambodge",
+      "kind": "person",
+      "w": [
+        "Les Japonais poussent à une indépendance sous leur tutelle.",
+        "Les Français reprennent le contrôle dès octobre 1945.",
+        "Le Siam est alors un voisin ambitieux, non le promoteur.",
+        "Le Viêt Nam n'a pas intérêt à cette proclamation."
+      ]
+    },
+    {
+      "q": "Quand Sihanouk mène-t-il sa campagne pour l'indépendance ?",
+      "o": ["entre février et novembre 1953", "entre 1945 et 1946", "entre 1955 et 1960", "entre 1969 et 1970"],
+      "a": 0,
+      "e": "Entre février et novembre 1953, le roi menait une campagne pour redonner l’indépendance au Cambodge.",
+      "kind": "event",
+      "w": [
+        "Sa campagne dure de février à novembre 1953.",
+        "1945-1946 correspond à l'indépendance avortée sous les Japonais.",
+        "1955-1960 est la période du Sangkum après son abdication.",
+        "1969-1970 précède sa chute."
+      ]
+    },
+    {
+      "q": "Au profit de qui Sihanouk abdique-t-il en 1955 ?",
+      "o": ["Norodom Suramarit", "Sisowath Monivong", "Sisowath Monireth", "Norodom Sihamoni"],
+      "a": 0,
+      "e": "abdiquait au profit de son père, Norodom Suramarit",
+      "kind": "person",
+      "w": [
+        "Il cède le trône à son père pour faire de la politique.",
+        "Sisowath Monivong est mort en 1941.",
+        "Sisowath Monireth n'obtient jamais le trône.",
+        "Norodom Sihamoni règne à partir de 2004."
+      ]
+    },
+    {
+      "q": "Que signifie le nom du mouvement fondé par Sihanouk, le Sangkum Reastr Niyum ?",
+      "o": ["communauté socialiste populaire", "front national uni", "parti démocratique", "union royale"],
+      "a": 0,
+      "e": "le Sangkum Reastr Niyum, que l’on peut traduire par communauté socialiste populaire",
+      "kind": "concept",
+      "w": [
+        "Le nom se traduit par communauté socialiste populaire.",
+        "Le Front national uni est une autre formation, plus tardive.",
+        "Le Parti démocrate est le rival des années 1940-1950.",
+        "L'Union royale n'existe pas sous ce nom."
+      ]
+    },
+    {
+      "q": "Qui avertit Sihanouk de sa destitution par l'Assemblée en 1970 ?",
+      "o": ["Kossyguine", "Lon Nol", "Penn Nouth", "Hun Sen"],
+      "a": 0,
+      "e": "Kossyguine avertit le prince que l'assemblée nationale cambodgienne venait de le démettre de ses fonctions de chef de l'État",
+      "kind": "person",
+      "w": [
+        "Le Soviétique Kossyguine l'informe dans sa limousine, à Moscou.",
+        "Lon Nol est l'auteur du coup de force à Phnom Penh.",
+        "Penn Nouth est son Premier ministre fidèle.",
+        "Hun Sen est alors un jeune maquisard."
+      ]
+    },
+    {
+      "q": "Quel gouvernement Sihanouk forme-t-il à Pékin avec les Khmers rouges ?",
+      "o": ["Gouvernement royal d'union nationale du Kampuchéa", "République khmère", "Kampuchéa démocratique", "Front uni Issarak"],
+      "a": 0,
+      "e": "Les forces armées du front, appelé FUNK seront placées sous l'autorité du Gouvernement royal d'union nationale du Kampuchéa (GRUNK).",
+      "kind": "concept",
+      "w": [
+        "Le GRUNK réunit sihanoukistes et Khmers rouges.",
+        "La République khmère est le régime de Lon Nol, son adversaire.",
+        "Le Kampuchéa démocratique est le régime khmer rouge de 1976.",
+        "Le Front uni Issarak date des années 1950."
+      ]
+    },
+    {
+      "q": "Quel rôle Sihanouk joue-t-il sous les Khmers rouges après 1975 ?",
+      "o": ["un rôle de pure figuration", "chef de l'armée", "Premier ministre", "président du Praesidium d'État"],
+      "a": 0,
+      "e": "Sihanouk, officiellement chef de l'État, est cantonné dans un rôle de pure figuration.",
+      "kind": "concept",
+      "w": [
+        "Il est chef de l'État en titre, sans aucun pouvoir réel.",
+        "L'armée reste aux mains des Khmers rouges.",
+        "Le poste de Premier ministre revient à Penn Nouth, puis disparaît.",
+        "Le Praesidium d'État revient à Khieu Samphân."
+      ]
+    },
+    {
+      "q": "D'où Sihanouk annonce-t-il son abdication en 2004 ?",
+      "o": ["depuis Pékin", "depuis Phnom Penh", "depuis Paris", "depuis Pyongyang"],
+      "a": 0,
+      "e": "toujours depuis Pékin, Norodom Sihanouk annonçait son abdication",
+      "kind": "place",
+      "w": [
+        "Il abdique depuis Pékin, où il réside alors.",
+        "Phnom Penh est la capitale, mais il n'y est pas.",
+        "Paris est lié à sa francophonie, non à cette annonce.",
+        "Pyongyang l'accueille un temps, sans lien avec 2004."
+      ]
+    }
+  ]
+}

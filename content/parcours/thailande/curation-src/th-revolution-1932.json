@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année la révolution siamoise renverse-t-elle la monarchie absolue ?",
+      "o": ["1932", "1976", "1973", "2014"],
+      "a": 0,
+      "e": "est un coup d'État survenu en Thaïlande (Siam) le 24 juin 1932",
+      "kind": "date",
+      "w": [
+        "Le coup d'État a lieu le 24 juin 1932.",
+        "1976 est l'année du massacre de Thammasat.",
+        "1973 est le soulèvement étudiant contre Thanom.",
+        "2014 est le coup d'État du général Prayut."
+      ]
+    },
+    {
+      "q": "Quel parti lance la révolution de 1932 ?",
+      "o": ["Le Khana Ratsadon", "Le Parti démocrate", "Le Pheu Thai", "Le Parti communiste du Siam"],
+      "a": 0,
+      "e": "La révolution de 1932 a été lancée par le Khana Ratsadon (« Parti du Peuple »), le premier parti politique du Siam",
+      "kind": "person",
+      "w": [
+        "Le Khana Ratsadon est le premier parti politique du Siam.",
+        "Le Parti démocrate est fondé plus tard, en 1946.",
+        "Le Pheu Thai est un parti contemporain.",
+        "Le Parti communiste du Siam naît dans les années 1940."
+      ]
+    },
+    {
+      "q": "Quel roi la révolution de 1932 renverse-t-elle ?",
+      "o": ["Prajadhipok", "Chulalongkorn", "Mongkut", "Bhumibol Adulyadej"],
+      "a": 0,
+      "e": "Le Khana Ratsadon a renversé le gouvernement du roi Prajadhipok du royaume de Rattanakosin",
+      "kind": "person",
+      "w": [
+        "Prajadhipok règne au moment du coup d'État de 1932.",
+        "Chulalongkorn meurt en 1910, bien avant.",
+        "Mongkut règne au milieu du XIXe siècle.",
+        "Bhumibol Adulyadej monte sur le trône en 1946."
+      ]
+    },
+    {
+      "q": "Combien d'années de monarchie absolue la révolution met-elle fin ?",
+      "o": ["Près de 800 ans", "Près de 100 ans", "Près de 300 ans", "Près de 1 500 ans"],
+      "a": 0,
+      "e": "mettant fin à près de 800 ans de monarchie absolue sous les rois du Siam",
+      "kind": "number",
+      "w": [
+        "L'article compte près de huit siècles de monarchie absolue.",
+        "Cent ans correspondent à la seule dynastie Chakri.",
+        "Trois cents ans couvrent environ Ayutthaya.",
+        "Mille cinq cents ans dépassent l'histoire du Siam."
+      ]
+    },
+    {
+      "q": "Quelle innovation institutionnelle la révolution de 1932 introduit-elle ?",
+      "o": ["La première constitution", "Le suffrage universel", "Une monarchie fédérale", "L'indépendance du Siam"],
+      "a": 0,
+      "e": "l'introduction de la démocratie et la première constitution de la Thaïlande",
+      "kind": "concept",
+      "w": [
+        "La première constitution thaïlandaise est adoptée après le coup d'État.",
+        "Le suffrage universel n'est pas mentionné à cette date.",
+        "Le pays reste un État unitaire, non fédéral.",
+        "Le Siam n'a jamais été colonisé : rien à indépendantiser."
+      ]
+    }
+  ]
+}

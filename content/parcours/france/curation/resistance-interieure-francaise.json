@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "La création du Conseil national de la Résistance (CNR) par Jean Moulin, le 27 mai 1943",
       "kind": "person",
+      "f": "Jean Moulin",
       "why": {
         "Jean Moulin": "Moulin fédère les mouvements en 1943.",
         "Jacques Bingen": "Bingen crée les FFI en 1944.",

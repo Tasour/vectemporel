@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "Quel jour Hô Chi Minh naît-il à Hoàng Trù ?",
+      "o": ["Le 19 mai 1890", "Le 5 juin 1911", "Le 2 septembre 1945", "Le 2 septembre 1969"],
+      "a": 0,
+      "e": "Nguyên Sinh Cung naît le 19 mai 1890 à Hoàng Trù dans une famille de lettrés-fonctionnaires",
+      "kind": "event",
+      "w": [
+        "Il naît le 19 mai 1890 dans la province de Nghệ An.",
+        "Le 5 juin 1911 est son départ de Saïgon pour la France.",
+        "Le 2 septembre 1945 est la déclaration d'indépendance.",
+        "Le 2 septembre 1969 est la date de sa mort."
+      ]
+    },
+    {
+      "q": "En quelle année Nguyễn Tất Thành embarque-t-il pour la France ?",
+      "o": ["1911", "1920", "1930", "1941"],
+      "a": 0,
+      "e": "Le 5 juin 1911 Nguyên Tât Thanh embarque à Saïgon sur le paquebot mixte Amiral Latouche-Tréville",
+      "kind": "date",
+      "w": [
+        "1911 : il quitte Saïgon sur l'Amiral Latouche-Tréville.",
+        "1920 est son adhésion au Parti communiste français.",
+        "1930 est la fondation du Parti communiste vietnamien.",
+        "1941 est la création du Việt Minh."
+      ]
+    },
+    {
+      "q": "En quelle année Hô Chi Minh fonde-t-il le Parti communiste vietnamien ?",
+      "o": ["1930", "1920", "1941", "1945"],
+      "a": 0,
+      "e": "Fondateur du Parti communiste vietnamien en 1930",
+      "kind": "date",
+      "w": [
+        "1930 : fondation du Parti communiste vietnamien.",
+        "1920 est son ralliement au communisme, au congrès de Tours.",
+        "1941 est la fondation du Việt Minh.",
+        "1945 est la proclamation de la république démocratique."
+      ]
+    },
+    {
+      "q": "Quel pseudonyme signifie « Nguyễn le patriote » ?",
+      "o": ["Nguyễn Ái Quốc", "Nguyễn Tất Thành", "Nguyễn Sinh Cung", "Hồ Chí Minh"],
+      "a": 0,
+      "e": "Nguyễn Ái Quốc (« Nguyễn le patriote ») dans les deux décennies suivantes",
+      "kind": "person",
+      "w": [
+        "Nguyễn Ái Quốc, employé dans les années 1920 et 1930.",
+        "Nguyễn Tất Thành est son nom d'adolescence, vers dix ans.",
+        "Nguyễn Sinh Cung est son nom de naissance.",
+        "Hồ Chi Minh, « Hô à la volonté éclairée », vient en 1941."
+      ]
+    },
+    {
+      "q": "Quel jour Hô Chi Minh lit-il la déclaration d'indépendance à Hanoï ?",
+      "o": ["Le 2 septembre", "Le 25 août", "Le 29 août", "Le 6 mars"],
+      "a": 0,
+      "e": "Le 2 septembre, il lit la déclaration d'indépendance de la république démocratique du Viêt Nam devant le palais du gouverneur général",
+      "kind": "event",
+      "w": [
+        "Le 2 septembre 1945, place du palais du gouverneur général.",
+        "Le 25 août est l'abdication de Bảo Đại.",
+        "Le 29 août est la formation du gouvernement provisoire.",
+        "Le 6 mars est la convention préliminaire avec Sainteny."
+      ]
+    },
+    {
+      "q": "Quel nom porte le front politique créé en 1941 ?",
+      "o": ["Việt Minh", "FNL", "Pathet Lao", "Khmer Issarak"],
+      "a": 0,
+      "e": "plus connue sous le nom raccourci de Việt Minh",
+      "kind": "person",
+      "w": [
+        "Le Việt Minh est l'Alliance pour l'indépendance du Vietnam.",
+        "Le FNL naît en 1960, dans le Sud.",
+        "Le Pathet Lao est le mouvement communiste laotien.",
+        "Le Khmer Issarak est un mouvement cambodgien."
+      ]
+    },
+    {
+      "q": "Quelle ville est rebaptisée en son honneur en 1975 ?",
+      "o": ["Saïgon", "Hanoï", "Hué", "Đà Nẵng"],
+      "a": 0,
+      "e": "La ville la plus peuplée du Viêt Nam, anciennement nommée Saïgon, est rebaptisée Hô Chi Minh-Ville (Thành Phố Hồ Chí Minh) en son honneur en 1975.",
+      "kind": "place",
+      "w": [
+        "Saïgon devient Hô Chi Minh-Ville en 1975.",
+        "Hanoï reste la capitale du pays.",
+        "Hué fut la capitale impériale des Nguyễn.",
+        "Đà Nẵng est le grand port du Centre."
+      ]
+    },
+    {
+      "q": "En quelle année Hô Chi Minh soutient-il la création du FNL ?",
+      "o": ["1960", "1954", "1965", "1968"],
+      "a": 0,
+      "e": "En 1960, il soutient la création du Front national de libération du Sud Việt Nam (FNL), bientôt surnommé « Việt Cộng »",
+      "kind": "date",
+      "w": [
+        "1960 : création du FNL dans le Sud.",
+        "1954 est la partition issue de Genève.",
+        "1965 est l'entrée massive des États-Unis dans la guerre.",
+        "1968 est l'offensive du Tết et l'ouverture des négociations."
+      ]
+    },
+    {
+      "q": "Quelle proportion de Vietnamiens aurait voté pour Hô Chi Minh selon l'administration Eisenhower ?",
+      "o": ["80 %", "60 %", "50 %", "95 %"],
+      "a": 0,
+      "e": "L'administration Eisenhower estimait, en 1956, que la proportion de Vietnamiens qui auraient voté en faveur de Hồ Chí Minh était de près de 80 %.",
+      "kind": "number",
+      "w": [
+        "Près de 80 % des voix selon l'estimation américaine de 1956.",
+        "60 % sous-estime l'estimation américaine.",
+        "50 % supposerait un pays coupé en deux à égalité.",
+        "95 % dépasse l'estimation de l'administration Eisenhower."
+      ]
+    },
+    {
+      "q": "En quelle année Hô Chi Minh meurt-il ?",
+      "o": ["1969", "1945", "1954", "1975"],
+      "a": 0,
+      "e": "mais meurt le 2 septembre 1969",
+      "kind": "date",
+      "w": [
+        "Il meurt le 2 septembre 1969, avant la fin de la guerre.",
+        "1945 est la proclamation d'indépendance.",
+        "1954 est la fin de la guerre d'Indochine.",
+        "1975 est la chute de Saïgon, six ans après sa mort."
+      ]
+    }
+  ]
+}

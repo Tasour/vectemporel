@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année l'Union indochinoise est-elle créée ?",
+      "o": ["1887", "1863", "1893", "1899"],
+      "a": 0,
+      "e": "En 1887, l'administration de ces territoires fut centralisée avec la création de l'Union indochinoise.",
+      "kind": "date",
+      "w": [
+        "L'Union indochinoise naît en 1887, avec le Cambodge dedans.",
+        "1863 est le protectorat sur le Cambodge.",
+        "1893 est l'instauration du protectorat laotien.",
+        "1899 est le rattachement du Laos à l'Union."
+      ]
+    },
+    {
+      "q": "Quel territoire chinois est rattaché à l'Indochine française en 1900 ?",
+      "o": ["Kouang-Tchéou-Wan", "Hong Kong", "Macao", "Canton"],
+      "a": 0,
+      "e": "ainsi que le territoire à bail chinois de Kouang-Tchéou-Wan",
+      "kind": "place",
+      "w": [
+        "Kouang-Tchéou-Wan est un territoire à bail, pris en 1900.",
+        "Hong Kong appartient au Royaume-Uni.",
+        "Macao est portugaise depuis le XVIe siècle.",
+        "Canton est une ville chinoise, jamais cédée à la France."
+      ]
+    },
+    {
+      "q": "Qui signe avec Norodom le traité de protectorat de 1863 ?",
+      "o": ["l'amiral de La Grandière", "Charles Thomson", "Charles Le Myre de Vilers", "Ernest Doudart de Lagrée"],
+      "a": 0,
+      "e": "Le 11 août 1863, le gouverneur de la Cochinchine, l'amiral de La Grandière, prend l'initiative de signer avec Norodom un traité",
+      "kind": "person",
+      "w": [
+        "La Grandière, gouverneur de la Cochinchine, signe avec Norodom.",
+        "Thomson impose une convention en 1884.",
+        "Le Myre de Vilers est le premier gouverneur civil, en 1879.",
+        "Doudart de Lagrée est le représentant français à Phnom Penh."
+      ]
+    },
+    {
+      "q": "En quelle année le Siam renonce-t-il à ses droits sur le Cambodge ?",
+      "o": ["1867", "1863", "1887", "1893"],
+      "a": 0,
+      "e": "Le 15 juillet 1867, le Siam renonce à ses droits sur le Cambodge et reconnaît le protectorat français",
+      "kind": "date",
+      "w": [
+        "Le Siam reconnaît le protectorat français en 1867.",
+        "1863 est la signature du traité avec Norodom.",
+        "1887 est la création de l'Union indochinoise.",
+        "1893 est l'année du protectorat laotien."
+      ]
+    },
+    {
+      "q": "En quelle année le protectorat du Laos est-il rattaché au gouvernement d'Indochine ?",
+      "o": ["1899", "1887", "1900", "1949"],
+      "a": 0,
+      "e": "le protectorat laotien, instauré en 1893 et rattaché au gouvernement d'Indochine en 1899",
+      "kind": "date",
+      "w": [
+        "Le Laos est rattaché à l'Indochine en 1899.",
+        "1887 est la création de l'Union, sans le Laos.",
+        "1893 voit naître le protectorat, pas son rattachement.",
+        "1900 est l'ajout de Kouang-Tchéou-Wan."
+      ]
+    },
+    {
+      "q": "Pourquoi Norodom se tourne-t-il vers la France ?",
+      "o": ["se libérer de la tutelle siamoise", "obtenir des armes modernes", "étendre son territoire vers l'est", "abolir la monarchie"],
+      "a": 0,
+      "e": "qui voit dans l'arrivée des Français une occasion de se libérer de la tutelle siamoise après celle des Vietnamiens",
+      "kind": "concept",
+      "w": [
+        "Il cherche à sortir de la double tutelle siamoise et vietnamienne.",
+        "Aucune fourniture d'armes n'est évoquée comme motif.",
+        "Le Cambodge est alors plutôt en recul territorial.",
+        "Norodom veut au contraire consolider son trône."
+      ]
+    },
+    {
+      "q": "Quelle fonction l'Indochine remplit-elle pour la France ?",
+      "o": ["une entité vouée à l'exploitation économique", "une colonie de peuplement", "un dominion autonome", "un mandat de la Société des Nations"],
+      "a": 0,
+      "e": "une entité vouée à l'exploitation économique des ressources naturelles locales",
+      "kind": "concept",
+      "w": [
+        "Les Français y sont peu nombreux : hévéa, riz, minerais, opium.",
+        "La colonie de peuplement est le modèle algérien, pas indochinois.",
+        "Aucune autonomie de type dominion n'est accordée.",
+        "L'Indochine n'est pas un mandat confié par la SDN."
+      ]
+    },
+    {
+      "q": "Quel amiral français reçoit l'ultimatum japonais du 9 mars 1945 ?",
+      "o": ["Decoux", "d'Argenlieu", "Courbet", "La Grandière"],
+      "a": 0,
+      "e": "Le soir du 9 mars 1945, l'amiral Decoux reçoit l'ambassadeur japonais, qui lui présente alors un ultimatum",
+      "kind": "person",
+      "w": [
+        "Decoux, gouverneur général vichyste, reçoit l'ultimatum.",
+        "d'Argenlieu est le haut-commissaire d'après-guerre.",
+        "Courbet commande l'escadre en 1883-1885.",
+        "La Grandière signe le protectorat en 1863."
+      ]
+    },
+    {
+      "q": "Combien de Français sont recensés en Indochine en 1913 ?",
+      "o": ["23 700", "24 482", "42 345", "2 746"],
+      "a": 0,
+      "e": "En 1913, les Français sont recensés à 23700 sur 16 millions d'habitants",
+      "kind": "number",
+      "w": [
+        "Ils sont 23 700 en 1913, sur 16 millions d'habitants.",
+        "24 482 est le chiffre du recensement de 1921.",
+        "42 345 est le chiffre de 1937.",
+        "2 746 est le nombre de naturalisés recensés en 1937."
+      ]
+    },
+    {
+      "q": "Quel bagne, ouvert en 1862, détient de nombreux opposants à la colonisation ?",
+      "o": ["Poulo Condor", "le bagne de Guyane", "le bagne de Nouméa", "la prison de Hanoï"],
+      "a": 0,
+      "e": "dont la plus célèbre est le bagne de Poulo Condor, ouvert dès 1862",
+      "kind": "place",
+      "w": [
+        "Poulo Condor, ouvert dès 1862, détient les opposants politiques.",
+        "Le bagne de Guyane relève de l'empire américain, non indochinois.",
+        "Nouméa est en Nouvelle-Calédonie, autre colonie pénitentiaire.",
+        "La prison de Hanoï est une prison urbaine, pas le grand bagne."
+      ]
+    }
+  ]
+}

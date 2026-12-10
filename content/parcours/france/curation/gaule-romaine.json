@@ -29,6 +29,7 @@
       "answer": 0,
       "evidence": "Sous Domitien, la Gaule belgique est divisée en trois provinces : la Belgique, la Germanie supérieure et la Germanie inférieure.",
       "kind": "person",
+      "f": "Domitien",
       "why": {
         "Domitien": "Domitien crée la Belgique, la Germanie supérieure et la Germanie inférieure.",
         "Auguste": "Auguste organise les Trois Gaules mais pas ce découpage.",

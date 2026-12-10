@@ -137,6 +137,7 @@
       "answer": 0,
       "evidence": "Ils sont tous trois les fils de Louis le Pieux",
       "kind": "person",
+      "f": "Louis le Pieux",
       "why": {
         "Louis le Pieux": "Louis le Pieux meurt en 840 et laisse trois fils.",
         "Charlemagne": "Charlemagne est leur grand-père.",

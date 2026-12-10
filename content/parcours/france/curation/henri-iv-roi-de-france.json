@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "De quelle maison Henri IV est-il le premier roi en France ?",
+      "question": "Quel nom Henri IV porte-t-il à sa naissance à Pau ?",
       "options": [
-        "Bourbon",
-        "Valois",
-        "Orléans",
-        "Guise"
+        "Henri de Bourbon",
+        "Henri de Navarre",
+        "Henri d'Albret",
+        "Henri de Valois"
       ],
       "answer": 0,
-      "evidence": "est le premier monarque français de la maison capétienne de Bourbon",
+      "evidence": "né sous le nom d'Henri de Bourbon le à Pau et mort assassiné le à Paris",
       "kind": "person",
+      "f": "Henri de Bourbon",
+      "frole": "premier roi Bourbon de France",
       "why": {
-        "Bourbon": "Il ouvre la dynastie des Bourbons, qui règne jusqu'en 1792.",
-        "Valois": "Les Valois s'éteignent avec Henri III.",
-        "Orléans": "Les Orléans règnent au XIXe siècle.",
-        "Guise": "Les Guise ne montent jamais sur le trône."
+        "Henri de Bourbon": "Il naît Henri de Bourbon, à Pau.",
+        "Henri de Navarre": "Il devient roi de Navarre en 1572.",
+        "Henri d'Albret": "Albret est le nom de sa mère.",
+        "Henri de Valois": "Valois est la dynastie qu'il remplace."
       }
     },
     {

@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année l'Union indochinoise est-elle créée ?",
+      "o": ["1887", "1863", "1893", "1900"],
+      "a": 0,
+      "e": "En 1887, l'administration de ces territoires fut centralisée avec la création de l'Union indochinoise.",
+      "kind": "date",
+      "w": [
+        "1887 : centralisation administrative des territoires conquis.",
+        "1863 est l'instauration du protectorat sur le Cambodge.",
+        "1893 est l'instauration du protectorat laotien.",
+        "1900 est le rattachement de Kouang-Tchéou-Wan."
+      ]
+    },
+    {
+      "q": "En quelle année la Fédération indochinoise est-elle dissoute ?",
+      "o": ["1954", "1949", "1953", "1945"],
+      "a": 0,
+      "e": "Le 30 décembre 1954, la Fédération indochinoise fut dissoute.",
+      "kind": "date",
+      "w": [
+        "1954 : dissolution après les accords de Genève.",
+        "1949 est la transformation en confédération d'États associés.",
+        "1953 est l'indépendance du Cambodge et du Laos.",
+        "1945 est la destruction de l'administration par les Japonais."
+      ]
+    },
+    {
+      "q": "En quelle année commence la colonisation française de la péninsule ?",
+      "o": ["1858", "1863", "1883", "1887"],
+      "a": 0,
+      "e": "La colonisation française de la péninsule commença en 1858 sous le Second Empire, avec l'invasion de la Cochinchine",
+      "kind": "date",
+      "w": [
+        "1858 : invasion de la Cochinchine sous le Second Empire.",
+        "1863 est le protectorat sur le Cambodge.",
+        "1883 est l'expédition du Tonkin.",
+        "1887 est la création de l'Union indochinoise."
+      ]
+    },
+    {
+      "q": "Quel territoire chinois est rattaché à l'Indochine en 1900 ?",
+      "o": ["Kouang-Tchéou-Wan", "Tourane", "Poulo-Condore", "Luang Prabang"],
+      "a": 0,
+      "e": "en 1900, le Kouang-Tchéou-Wan, que la France avait commencé d'occuper deux ans plus tôt",
+      "kind": "place",
+      "w": [
+        "Kouang-Tchéou-Wan est un territoire à bail du Guangdong.",
+        "Tourane est un port du Centre du Viêt Nam.",
+        "Poulo-Condore est un archipel au large du Sud.",
+        "Luang Prabang est la capitale royale du Laos."
+      ]
+    },
+    {
+      "q": "Combien de pays d'Asie du Sud-Est l'Indochine regroupe-t-elle ?",
+      "o": ["Trois pays", "Quatre pays", "Deux pays", "Cinq pays"],
+      "a": 0,
+      "e": "trois pays d'Asie du Sud-Est aujourd'hui indépendants, le Vietnam, le Laos et le Cambodge",
+      "kind": "number",
+      "w": [
+        "Trois pays : le Vietnam, le Laos et le Cambodge.",
+        "Quatre pays compterait à tort le territoire chinois.",
+        "Deux pays omet un des trois États.",
+        "Cinq pays dépasse la composition réelle."
+      ]
+    },
+    {
+      "q": "Quel statut la Cochinchine a-t-elle au sein de l'Indochine française ?",
+      "o": ["Colonie", "Protectorat", "Territoire à bail", "Mandat"],
+      "a": 0,
+      "e": "L'Indochine française comprenait la colonie de Cochinchine (Sud du Vietnam)",
+      "kind": "concept",
+      "w": [
+        "La Cochinchine est la seule colonie de l'ensemble.",
+        "L'Annam et le Tonkin sont les protectorats vietnamiens.",
+        "Le territoire à bail est Kouang-Tchéou-Wan, en Chine.",
+        "Aucun mandat de la SDN ne concerne l'Indochine."
+      ]
+    },
+    {
+      "q": "Quel rôle économique l'Indochine joue-t-elle dans l'Empire français ?",
+      "o": ["Une zone d'exploitation économique", "Un protectorat militaire", "Une colonie de commerce", "Un dominion autonome"],
+      "a": 0,
+      "e": "qui n'était pas une colonie de peuplement mais en premier lieu une zone d'exploitation économique",
+      "kind": "concept",
+      "w": [
+        "Les Français y sont peu nombreux, l'exploitation prime.",
+        "L'Indochine n'a jamais été un protectorat militaire unique.",
+        "Le régime n'est pas celui d'un simple comptoir de commerce.",
+        "L'Indochine n'a jamais eu de statut de dominion."
+      ]
+    },
+    {
+      "q": "En quelle année les Japonais détruisent-ils l'administration coloniale ?",
+      "o": ["1945", "1940", "1941", "1946"],
+      "a": 0,
+      "e": "En mars 1945, craignant un débarquement des Alliés, les Japonais détruisirent l'administration coloniale.",
+      "kind": "date",
+      "w": [
+        "Mars 1945 : coup de force contre l'administration française.",
+        "1940 est l'entrée des troupes japonaises en Indochine.",
+        "1941 marque l'occupation de la Cochinchine par le Japon.",
+        "1946 est le début de la guerre d'Indochine."
+      ]
+    },
+    {
+      "q": "En quelle année le Cambodge proclame-t-il son indépendance ?",
+      "o": ["1953", "1954", "1949", "1945"],
+      "a": 0,
+      "e": "Le Cambodge proclama son indépendance dès novembre 1953, suivi par le Laos la même année.",
+      "kind": "date",
+      "w": [
+        "Novembre 1953 : indépendance du Cambodge.",
+        "1954 est la reconnaissance de l'indépendance du Vietnam.",
+        "1949 est la création des États associés.",
+        "1945 est la proclamation d'indépendance du Viêt Minh."
+      ]
+    },
+    {
+      "q": "Quelle matière première s'ajoute à l'hévéa, aux minerais et au riz parmi les ressources exploitées ?",
+      "o": ["Opium", "Café", "Thé", "Canne à sucre"],
+      "a": 0,
+      "e": "grâce à ses nombreuses matières premières : hévéa, minerais, riz mais aussi opium",
+      "kind": "concept",
+      "w": [
+        "L'opium figure parmi les ressources exploitées.",
+        "Le café n'est pas cité dans cette liste.",
+        "Le thé n'est pas cité dans cette liste.",
+        "La canne à sucre n'est pas citée dans cette liste."
+      ]
+    }
+  ]
+}

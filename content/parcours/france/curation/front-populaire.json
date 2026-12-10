@@ -47,6 +47,7 @@
       "answer": 0,
       "evidence": "Le premier est dirigé par le socialiste Léon Blum",
       "kind": "person",
+      "f": "Léon Blum",
       "why": {
         "Léon Blum": "Blum gouverne de juin 1936 à juin 1937.",
         "Camille Chautemps": "Chautemps dirige deux gouvernements ensuite.",

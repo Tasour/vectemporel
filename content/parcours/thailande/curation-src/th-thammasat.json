@@ -1,0 +1,79 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le massacre de Thammasat a-t-il lieu ?",
+      "o": ["1976", "1973", "1992", "2014"],
+      "a": 0,
+      "e": "Le massacre de Thammasat est un massacre perpétré le 6 octobre 1976",
+      "kind": "date",
+      "w": [
+        "Le massacre survient le 6 octobre 1976.",
+        "1973 est le soulèvement qui chasse Thanom Kittikachorn.",
+        "1992 est l'année du « mai noir » à Bangkok.",
+        "2014 est le coup d'État du général Prayut."
+      ]
+    },
+    {
+      "q": "Qui perpètre le massacre à l'université Thammasat ?",
+      "o": [
+        "Les forces de police thaïlandaises et des bandes paramilitaires d'extrême-droite",
+        "L'armée impériale japonaise",
+        "Les Khmers rouges",
+        "Les étudiants et les travailleurs pacifiques"
+      ],
+      "a": 0,
+      "e": "par les forces de police thaïlandaises et des bandes paramilitaires d'extrême-droite sur un cortège pacifique",
+      "kind": "person",
+      "w": [
+        "La police thaïlandaise agit avec des bandes paramilitaires.",
+        "L'armée japonaise n'est plus présente en 1976.",
+        "Les Khmers rouges sont au Cambodge voisin.",
+        "Le cortège visé est pacifique, composé d'étudiants et de travailleurs."
+      ]
+    },
+    {
+      "q": "Quel bilan officiel le massacre laisse-t-il ?",
+      "o": ["46 morts", "12 morts", "150 morts", "5 morts"],
+      "a": 0,
+      "e": "Le bilan officiel est de 46 morts, 67 blessés et 3000 arrestations.",
+      "kind": "number",
+      "w": [
+        "Le bilan officiel retient 46 morts.",
+        "Le chiffre officiel des morts est plus élevé.",
+        "Rien n'indique 150 morts dans le bilan officiel.",
+        "Cinq morts sous-estiment fortement le bilan."
+      ]
+    },
+    {
+      "q": "Quel dictateur militaire avait été chassé du pays en 1973 ?",
+      "o": ["Thanom Kittikachorn", "Plaek Phibunsongkhram", "Sarit Thanarat", "Prayut Chan-o-cha"],
+      "a": 0,
+      "e": "avaient permis de chasser du pays le dictateur militaire Thanom Kittikachorn",
+      "kind": "person",
+      "w": [
+        "Thanom est chassé en 1973 puis revient en 1976.",
+        "Phibun dirige le pays des années 1930 aux années 1950.",
+        "Sarit Thanarat gouverne après un coup d'État en 1957.",
+        "Prayut prend le pouvoir en 2014."
+      ]
+    },
+    {
+      "q": "Quelle est la conséquence politique immédiate du massacre ?",
+      "o": [
+        "Une prise de pouvoir par les militaires",
+        "L'instauration du communisme",
+        "L'abdication du roi",
+        "L'indépendance du pays"
+      ],
+      "a": 0,
+      "e": "le massacre du 6 octobre 1976 est immédiatement suivi d'une prise de pouvoir par les militaires",
+      "kind": "event",
+      "w": [
+        "Les militaires prennent le pouvoir juste après le massacre.",
+        "Le pays ne bascule pas au communisme, c'est la crainte des élites.",
+        "Le roi ne quitte pas le trône en 1976.",
+        "Le Siam n'a jamais perdu son indépendance."
+      ]
+    }
+  ]
+}

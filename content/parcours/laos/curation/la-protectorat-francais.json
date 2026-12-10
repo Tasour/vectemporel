@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Par quel traité le Siam reconnaît-il les droits français sur la rive gauche du Mékong ?",
+      "options": [
+        "Le traité du 3 octobre 1893",
+        "Le traité de Tokyo",
+        "La convention du 7 mai 1886",
+        "Les accords de Genève"
+      ],
+      "answer": 0,
+      "evidence": "Après plusieurs incidents entre la France et le Siam, un ultimatum adressé par Pavie le 5 août 1892, et la guerre franco-siamoise de 1893, le Siam finit par accepter de reconnaître, par le traité du 3 octobre 1893, les droits français sur la rive gauche du Mékong.",
+      "kind": "event",
+      "why": {
+        "Le traité du 3 octobre 1893": "Le traité du 3 octobre 1893 clôt la guerre franco-siamoise.",
+        "Le traité de Tokyo": "Le traité de Tokyo de 1941 cède des provinces à la Thaïlande.",
+        "La convention du 7 mai 1886": "La convention de 1886 reconnaît l'autorité siamoise sur le pays lao.",
+        "Les accords de Genève": "Les accords de Genève de 1954 terminent la guerre d'Indochine."
+      }
+    },
+    {
+      "question": "En quelle année le budget du Laos est-il intégré au budget général de l'Indochine ?",
+      "options": [
+        "1898",
+        "1899",
+        "1893",
+        "1946"
+      ],
+      "answer": 0,
+      "evidence": "Le 31 juillet 1898, le budget du Laos est intégré au budget général de l'Indochine française, créé par le gouverneur Paul Doumer.",
+      "kind": "date",
+      "why": {
+        "1893": "1893 : traité reconnaissant le protectorat.",
+        "1898": "1898 : intégration budgétaire décidée par Doumer.",
+        "1899": "1899 : réunion du Haut-Laos et du Bas-Laos.",
+        "1946": "1946 : unification du royaume du Laos."
+      }
+    },
+    {
+      "question": "Quel gouverneur crée le budget général de l'Indochine française ?",
+      "options": [
+        "Paul Doumer",
+        "Auguste Pavie",
+        "Jean Decoux",
+        "Hans Imfeld"
+      ],
+      "answer": 0,
+      "evidence": "Le 31 juillet 1898, le budget du Laos est intégré au budget général de l'Indochine française, créé par le gouverneur Paul Doumer.",
+      "kind": "person",
+      "why": {
+        "Paul Doumer": "Paul Doumer crée le budget général en 1898.",
+        "Auguste Pavie": "Auguste Pavie est le vice-consul qui pousse à la conquête.",
+        "Jean Decoux": "Jean Decoux gouverne l'Indochine sous Vichy.",
+        "Hans Imfeld": "Hans Imfeld est commissaire de la France libre en 1945."
+      }
+    },
+    {
+      "question": "Où le résident supérieur du Laos est-il installé en 1899 ?",
+      "options": [
+        "Vientiane",
+        "Luang Prabang",
+        "Khong",
+        "Phnom Penh"
+      ],
+      "answer": 0,
+      "evidence": "Le 19 avril 1899, le Haut-Laos et le Bas-Laos sont placés sous l'autorité d'un résident supérieur, subordonné au gouverneur général et installé à Vientiane.",
+      "kind": "place",
+      "why": {
+        "Vientiane": "Vientiane accueille la résidence supérieure.",
+        "Luang Prabang": "Luang Prabang garde un régime spécial de protectorat.",
+        "Khong": "Khong est le chef-lieu du Bas-Laos avant la réunion.",
+        "Phnom Penh": "Phnom Penh est la capitale du protectorat cambodgien."
+      }
+    },
+    {
+      "question": "En combien de provinces le Laos est-il réorganisé ?",
+      "options": [
+        "Dix",
+        "Neuf",
+        "Onze",
+        "Quatorze"
+      ],
+      "answer": 0,
+      "evidence": "Le Laos est ensuite réorganisé en dix provinces : le royaume de Luang Prabang garde un régime spécial de protectorat",
+      "kind": "number",
+      "why": {
+        "Dix": "Dix provinces, dont neuf sous résidents français.",
+        "Neuf": "Neuf correspond aux seules principautés administrées directement.",
+        "Onze": "Onze est le chiffre donné pour le Laos en 1930.",
+        "Quatorze": "Quatorze est le nombre de provinces de l'Annam."
+      }
+    },
+    {
+      "question": "Où la flotte thaïlandaise est-elle détruite le 17 janvier 1941 ?",
+      "options": [
+        "À Koh Chang",
+        "À Bangkok",
+        "À Paklay",
+        "À Vientiane"
+      ],
+      "answer": 0,
+      "evidence": "Les Français ripostent en attaquant sur mer et détruisent la flotte thaïlandaise à Koh Chang le 17 janvier 1941.",
+      "kind": "place",
+      "why": {
+        "À Koh Chang": "Koh Chang : la flotte thaïlandaise y est détruite.",
+        "À Bangkok": "Bangkok est bloquée en 1893, pas attaquée en 1941.",
+        "À Paklay": "Paklay est occupée par la Thaïlande sur la rive droite.",
+        "À Vientiane": "Vientiane est la capitale du protectorat."
+      }
+    },
+    {
+      "question": "Au profit de quelle monarchie la France unifie-t-elle le royaume en 1946 ?",
+      "options": [
+        "La monarchie de Luang Prabang",
+        "La monarchie de Vientiane",
+        "La monarchie de Champassak",
+        "La monarchie de Xieng Khouang"
+      ],
+      "answer": 0,
+      "evidence": "Le 27 août 1946, la France accorde au Laos l'autonomie interne dans la Fédération indochinoise et dans l'Union française, et unifie le royaume du Laos au profit de la monarchie de Luang Prabang.",
+      "kind": "concept",
+      "why": {
+        "La monarchie de Luang Prabang": "Luang Prabang l'emporte : Sisavang Vong règne sur tout le Laos.",
+        "La monarchie de Vientiane": "Vientiane n'a plus de monarchie depuis 1828.",
+        "La monarchie de Champassak": "Champassak a perdu son statut royal au XIXe siècle.",
+        "La monarchie de Xieng Khouang": "Xieng Khouang est une province rattachée en 1940."
+      }
+    },
+    {
+      "question": "En quelle année le protectorat français est-il officiellement aboli ?",
+      "options": [
+        "1949",
+        "1946",
+        "1953",
+        "1954"
+      ],
+      "answer": 0,
+      "evidence": "Le 19 juillet 1949, enfin, Boun Oum, devenu premier ministre, signe avec la France une convention par laquelle le royaume du Laos accède à l'indépendance, tout en demeurant un État associé de l'Union française",
+      "kind": "date",
+      "why": {
+        "1946": "1946 : autonomie interne dans l'Union française.",
+        "1949": "1949 : convention signée par Boun Oum.",
+        "1953": "1953 : transfert de compétences supplémentaires.",
+        "1954": "1954 : accords de Genève."
+      }
+    },
+    {
+      "question": "Quels accords mettent un terme définitif à l'Indochine française ?",
+      "options": [
+        "Accords de Genève",
+        "Accords de Paris",
+        "Accords de Vientiane",
+        "Traité de Tokyo"
+      ],
+      "answer": 0,
+      "evidence": "Le 21 juillet 1954, par la signature des accords de Genève, la France reconnaît l'indépendance des États indochinois, mettant un terme définitif à l'Indochine française",
+      "kind": "event",
+      "why": {
+        "Accords de Genève": "Genève, 21 juillet 1954, clôt l Indochine française.",
+        "Accords de Paris": "Les accords de Paris de 1973 concernent le Viêt Nam.",
+        "Accords de Vientiane": "Les accords de Vientiane de 1973 instaurent un cessez-le-feu au Laos.",
+        "Traité de Tokyo": "Le traité de Tokyo date de 1941."
+      }
+    },
+    {
+      "question": "Combien d'habitants le protectorat du Laos compte-t-il en 1900 ?",
+      "options": [
+        "470000 habitants",
+        "236800 habitants",
+        "820000 habitants",
+        "1000000 habitants"
+      ],
+      "answer": 0,
+      "evidence": "Faiblement peuplé ( 470000 habitants en 1900) le protectorat du Laos présente une économie chroniquement déficitaire",
+      "kind": "number",
+      "why": {
+        "470000 habitants": "470000 habitants en 1900, signe d'un pays sous-peuplé.",
+        "236800 habitants": "236800 est la superficie en km 2, pas la population.",
+        "820000 habitants": "820000 correspond à la préfecture de Vientiane en 2015.",
+        "1000000 habitants": "Un million d'habitants n'est atteint que vers 1948."
+      }
+    }
+  ]
+}

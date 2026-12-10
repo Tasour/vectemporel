@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "Quand Bảo Đại abdique-t-il malgré lui ?",
+      "o": ["Le 25 août 1945", "Le 9 mars 1945", "Le 23 octobre 1955", "Le 8 mars 1949"],
+      "a": 0,
+      "e": "Partisan de l'indépendance, il abdique malgré lui le 25 août 1945, remettant les symboles de sa souveraineté, le sceau et l'épée d'or, à une délégation Việt Minh",
+      "kind": "event",
+      "w": [
+        "Il remet le sceau et l'épée d'or au Việt Minh le 25 août 1945.",
+        "Le 9 mars 1945 est le coup de force japonais.",
+        "Le 23 octobre 1955 est sa destitution par référendum.",
+        "Le 8 mars 1949 est la signature des accords Auriol."
+      ]
+    },
+    {
+      "q": "De quelle circonscription Bảo Đại est-il élu député en janvier 1946 ?",
+      "o": ["Thanh Hóa", "Nghệ An", "Quảng Nam", "Hà Tĩnh"],
+      "a": 0,
+      "e": "En janvier 1946, il est élu député Việt Minh de la circonscription de Thanh Hóa.",
+      "kind": "place",
+      "w": [
+        "Il est élu député Việt Minh de Thanh Hóa.",
+        "Nghệ An est la province natale de Hô Chi Minh.",
+        "Quảng Nam est une province du Centre.",
+        "Hà Tĩnh est une province du Centre-Nord."
+      ]
+    },
+    {
+      "q": "Quand Bảo Đại est-il destitué et la République proclamée ?",
+      "o": ["Le 23 octobre 1955", "Le 25 août 1945", "Le 6 juin 1954", "Le 5 juin 1948"],
+      "a": 0,
+      "e": "Bảo Đại est destitué le 23 octobre 1955",
+      "kind": "event",
+      "w": [
+        "Le référendum truqué de Diệm met fin à son pouvoir en 1955.",
+        "Le 25 août 1945 est son abdication.",
+        "Le 6 juin 1954 est la nomination de Diệm comme Premier ministre.",
+        "Le 5 juin 1948 est la déclaration commune de la baie d'Along."
+      ]
+    },
+    {
+      "q": "Quel Premier ministre organise le référendum qui renverse Bảo Đại ?",
+      "o": ["Ngô Đình Diệm", "Trần Trọng Kim", "Nguyễn Văn Xuân", "Bửu Lộc"],
+      "a": 0,
+      "e": "la République est proclamée à la suite d'un référendum truqué organisé par Ngô Đình Diệm, qui triomphe avec 98 % des voix",
+      "kind": "person",
+      "w": [
+        "Diệm organise le référendum truqué de 1955.",
+        "Trần Trọng Kim est Premier ministre en 1945.",
+        "Nguyễn Văn Xuân dirige le gouvernement central provisoire.",
+        "Bửu Lộc est Premier ministre avant Diệm, en 1954."
+      ]
+    },
+    {
+      "q": "Quel score Diệm obtient-il au référendum de 1955 ?",
+      "o": ["98 %", "80 %", "85 %", "60 %"],
+      "a": 0,
+      "e": "qui triomphe avec 98 % des voix",
+      "kind": "number",
+      "w": [
+        "Le résultat officiel atteint 98 % des voix.",
+        "80 % est l'estimation du vote pro-Hô en 1956.",
+        "85 % ne correspond pas au score annoncé.",
+        "60 % est très inférieur au score officiel."
+      ]
+    },
+    {
+      "q": "Sous quel titre Bảo Đại revient-il au pouvoir en 1949 ?",
+      "o": ["Chef de l'État", "Président du Conseil", "Gouverneur général", "Chef du gouvernement provisoire"],
+      "a": 0,
+      "e": "non plus avec le titre d'empereur mais avec celui de chef de l'État du Viêt Nam",
+      "kind": "concept",
+      "w": [
+        "Il revient comme chef de l'État, sans titre impérial.",
+        "Le président du Conseil est le chef du gouvernement.",
+        "Le gouverneur général représente la France.",
+        "Le gouvernement central provisoire est dirigé par Nguyễn Văn Xuân."
+      ]
+    },
+    {
+      "q": "Quel Premier ministre Bảo Đại nomme-t-il en 1945 ?",
+      "o": ["Trần Trọng Kim", "Ngô Đình Diệm", "Nguyễn Văn Xuân", "Bửu Lộc"],
+      "a": 0,
+      "e": "Trần Trọng Kim est nommé Premier ministre mais le gouvernement vietnamien, dépourvu de réels moyens",
+      "kind": "person",
+      "w": [
+        "Trần Trọng Kim dirige un gouvernement sans moyens.",
+        "Diệm devient Premier ministre en 1954.",
+        "Nguyễn Văn Xuân dirige le gouvernement provisoire de 1948.",
+        "Bửu Lộc précède Diệm en 1954."
+      ]
+    },
+    {
+      "q": "Quand Bảo Đại donne-t-il lecture de l'acte d'indépendance ?",
+      "o": ["Le 11 mars 1945", "Le 9 mars 1945", "Le 14 août 1945", "Le 25 août 1945"],
+      "a": 0,
+      "e": "Le 11 mars, Bảo Đại donne lecture d'un acte d'indépendance de son pays au sein de l'empire du Việt Nam",
+      "kind": "event",
+      "w": [
+        "L'acte est lu le 11 mars, deux jours après le coup de force japonais.",
+        "Le 9 mars 1945 est le coup de force japonais.",
+        "Le 14 août 1945 est l'annexion de la Cochinchine.",
+        "Le 25 août 1945 est son abdication."
+      ]
+    },
+    {
+      "q": "Quel rang Bảo Đại occupe-t-il parmi les monarques Nguyễn ?",
+      "o": ["Treizième", "Douzième", "Quatorzième", "Onzième"],
+      "a": 0,
+      "e": "Treizième et dernier monarque de la dynastie des Nguyễn, il est aussi le dernier empereur du Viêt Nam",
+      "kind": "number",
+      "w": [
+        "Il est le treizième et dernier monarque de la dynastie.",
+        "Douzième précède le rang réel.",
+        "Quatorzième dépasse le nombre de monarques.",
+        "Onzième est trop bas dans la liste dynastique."
+      ]
+    },
+    {
+      "q": "Que signifie le nom d'intronisation Bảo Đại ?",
+      "o": ["Gardien de la Grandeur", "Parfum du Sud", "Protecteur du Peuple", "Prince de la Paix"],
+      "a": 0,
+      "e": "prend le nom de Bảo Đại (gardien de la Grandeur)",
+      "kind": "concept",
+      "w": [
+        "Bảo Đại signifie « gardien de la Grandeur ».",
+        "Parfum du Sud est le titre de l'impératrice Nam Phương.",
+        "Protecteur du Peuple n'est pas la traduction du nom.",
+        "Prince de la Paix ne correspond à aucun titre porté."
+      ]
+    }
+  ]
+}

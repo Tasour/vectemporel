@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "Quelles dates encadrent la Seconde Guerre mondiale ?",
+      "question": "Qui exprime dès 1924 les ambitions expansionnistes du parti nazi ?",
       "options": [
-        "1 septembre 1939",
-        "1914",
-        "1940",
-        "6 juin 1944"
+        "Adolf Hitler",
+        "Benito Mussolini",
+        "Joseph Staline",
+        "Winston Churchill"
       ],
       "answer": 0,
-      "evidence": "un conflit armé à l'échelle planétaire qui dure du 1 septembre 1939 au 2 septembre 1945",
-      "kind": "event",
+      "evidence": "des ambitions expansionnistes du parti nazi exprimées dès 1924 par Adolf Hitler dans Mein Kampf",
+      "kind": "person",
+      "f": "Adolf Hitler",
+      "frole": "chef du parti nazi, auteur de Mein Kampf",
       "why": {
-        "1914": "1914-1918 est la Grande Guerre.",
-        "1940": "1940-1944 ne couvre que l'occupation.",
-        "1 septembre 1939": "Six ans, du 1er septembre 1939 au 2 septembre 1945.",
-        "6 juin 1944": "1944 marque la Libération, pas la fin."
+        "Adolf Hitler": "Hitler écrit Mein Kampf en prison, en 1924.",
+        "Benito Mussolini": "Mussolini prend le pouvoir en 1922.",
+        "Joseph Staline": "Staline dirige l'URSS.",
+        "Winston Churchill": "Churchill dirige le Royaume-Uni en guerre."
       }
     },
     {

@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "q": "Quelles années couvre la Terreur ?",
+      "q": "Contre qui les factions s'unissent-elles en 1794 ?",
       "o": [
-        "1793 et 1794",
-        "1789 et 1791",
-        "1792 et 1793",
-        "1795 et 1799"
+        "Robespierre",
+        "Danton",
+        "Barras",
+        "Fouché"
       ],
       "a": 0,
-      "e": "La Terreur est une période de la Révolution française s'étendant entre 1793 et 1794.",
-      "kind": "event",
+      "e": "les hébertistes ainsi qu'une partie des Jacobins s'unissent contre Robespierre et ses alliés, soupçonnés de vouloir instaurer une dictature",
+      "kind": "person",
+      "f": "Robespierre",
+      "frole": "figure centrale de la Terreur",
       "w": [
-        "1793-1794 : de la chute des Girondins à Thermidor.",
-        "1789-1791 : c'est la monarchie constitutionnelle.",
-        "1792-1793 : c'est la naissance de la République.",
-        "1795-1799 : c'est le Directoire."
+        "Robespierre est renversé le 9 thermidor.",
+        "Danton est exécuté en avril 1794.",
+        "Hébert est exécuté en mars 1794.",
+        "Barras profite de sa chute."
       ]
     },
     {

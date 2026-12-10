@@ -101,6 +101,7 @@
       "answer": 0,
       "evidence": "selon l'historien Michel Cordillot",
       "kind": "person",
+      "f": "Michel Cordillot",
       "why": {
         "Michel Cordillot": "Cordillot travaille sur les insurrections parisiennes.",
         "Ernest Lavisse": "Lavisse écrit une histoire générale.",

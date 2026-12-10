@@ -1,0 +1,94 @@
+{
+  "questions": [
+    {
+      "q": "À partir de quelle année le royaume de Vientiane devient-il indépendant ?",
+      "o": [
+        "1707",
+        "1713",
+        "1828",
+        "1893"
+      ],
+      "a": 0,
+      "e": "Le royaume de Vientiane devient indépendant à partir de 1707.",
+      "kind": "date",
+      "w": [
+        "1707 : le Lan Xang se partage en trois États.",
+        "1713 : Champassak devient un royaume à son tour.",
+        "1828 : le Siam annexe le royaume.",
+        "1893 : le Laos passe sous protectorat français."
+      ]
+    },
+    {
+      "q": "Quelle est la capitale du royaume de Vientiane ?",
+      "o": [
+        "Vientiane",
+        "Luang Prabang",
+        "Champassak",
+        "Khong"
+      ],
+      "a": 0,
+      "e": "Il avait pour capitale Vientiane.",
+      "kind": "place",
+      "w": [
+        "Vientiane, sur la rive gauche du Mékong.",
+        "Luang Prabang est la capitale du royaume du nord.",
+        "Champassak est la capitale du royaume du sud.",
+        "Khong est le chef-lieu du Bas-Laos colonial."
+      ]
+    },
+    {
+      "q": "Qui s'insurge contre l'usurpation de Tian Thala avec l'appui des Vietnamiens ?",
+      "o": [
+        "Sai Ong Hué",
+        "Somphou",
+        "Kingkitsarath",
+        "Inthason"
+      ],
+      "a": 0,
+      "e": "Son fils Sai Ong Hué avec l'appui des Vietnamiens s'insurge contre l'usurpation du gendre du roi, Tian Thala (1694-1696).",
+      "kind": "person",
+      "w": [
+        "Sai Ong Hué reprend Vientiane avec l'aide vietnamienne.",
+        "Somphou est son père, exilé à la cour de Hué.",
+        "Kingkitsarath s'installe à Luang Prabang.",
+        "Inthason règne à Luang Prabang après 1723."
+      ]
+    },
+    {
+      "q": "Quel royaume annexe finalement le royaume de Vientiane en 1828 ?",
+      "o": [
+        "Siam",
+        "Birmanie",
+        "Viêt Nam",
+        "Chine"
+      ],
+      "a": 0,
+      "e": "avant de devenir celui du Siam qui l'annexe finalement en 1828",
+      "kind": "place",
+      "w": [
+        "Le Siam annexe le royaume en 1828.",
+        "La Birmanie en avait fait un vassal de 1765 à 1778.",
+        "Le Viêt Nam appuie Sai Ong Hué sans annexer le royaume.",
+        "La Chine n apparaît pas dans cette rivalité."
+      ]
+    },
+    {
+      "q": "De quel pays le royaume de Vientiane est-il d'abord vassal ?",
+      "o": [
+        "La Birmanie",
+        "Le Siam",
+        "Le Viêt Nam",
+        "La Chine"
+      ],
+      "a": 0,
+      "e": "Le royaume est d'abord vassal de la Birmanie (1765-1778)",
+      "kind": "place",
+      "w": [
+        "La Birmanie impose sa tutelle de 1765 à 1778.",
+        "Le Siam devient suzerain après 1778.",
+        "Le Viêt Nam soutient des prétendants sans vassaliser le royaume.",
+        "La Chine n'est pas citée comme suzeraine."
+      ]
+    }
+  ]
+}

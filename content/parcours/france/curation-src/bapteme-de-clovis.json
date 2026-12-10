@@ -4,18 +4,20 @@
       "q": "Quel évêque célèbre le baptême de Clovis ?",
       "o": [
         "Remi",
-        "Avit",
-        "Hincmar",
-        "Grégoire"
+        "Martin",
+        "Grégoire",
+        "Avit"
       ],
       "a": 0,
-      "e": "La cérémonie aurait été célébrée par l'évêque Remi la nuit de Noël, le 24 ou 25 décembre, dans le baptistère de l'église qui se trouvait à l'emplacement de la cathédrale de Reims selon une tradition presque unanime.",
+      "e": "La cérémonie aurait été célébrée par l'évêque Remi la nuit de Noël, le 24 ou 25 décembre, dans le baptistère de l'église qui se trouvait à l",
       "kind": "person",
+      "f": "Remi",
+      "frole": "évêque de Reims qui baptise Clovis",
       "w": [
-        "Remi, évêque de Reims, baptise Clovis selon la tradition.",
-        "Avit de Vienne écrit une lettre sur le baptême, sans y assister.",
-        "Hincmar, archevêque de Reims, rédige la légende de la sainte ampoule au IXe siècle.",
-        "Grégoire de Tours raconte la cérémonie un siècle plus tard."
+        "Remi, évêque de Reims, célèbre la cérémonie.",
+        "Martin de Tours meurt en 397, bien avant.",
+        "Grégoire de Tours écrit l'Histoire des Francs.",
+        "Avit est évêque de Vienne, en Gaule du Sud."
       ]
     },
     {
@@ -127,12 +129,12 @@
       ]
     },
     {
-      "q": "Combien de guerriers francs Grégoire de Tours dit-il baptisés avec Clovis ?",
+      "q": "Combien de guerriers francs le récit de Grégoire de Tours dit-il baptisés avec Clovis ?",
       "o": [
-        "3000",
-        "1000",
-        "5000",
-        "10000"
+        "3000 guerriers francs",
+        "1000 guerriers francs",
+        "5000 guerriers francs",
+        "10000 guerriers francs"
       ],
       "a": 0,
       "e": "Le récit de Grégoire de Tours sur le baptême de 3000 guerriers francs ( 6000 dans la Chronique de Frédégaire), concomitant à celui de leur chef, reste idéologique.",
@@ -142,7 +144,20 @@
         "1000 n'apparaît dans aucune source.",
         "5000 n'est pas le chiffre de Grégoire.",
         "10000 est un ordre de grandeur inventé."
-      ]
+      ],
+      "options": [
+        "Trois mille",
+        "Mille",
+        "Cinq mille",
+        "Dix mille"
+      ],
+      "why": {
+        "3000": "Chiffre de Grégoire de Tours.",
+        "1000": "N'apparaît dans aucune source.",
+        "5000": "N'est pas le chiffre de Grégoire.",
+        "10000": "Ordre de grandeur inventé."
+      },
+      "answer": 0
     },
     {
       "q": "Quel titre les rois de France portent-ils en souvenir de ce baptême ?",
@@ -178,7 +193,8 @@
         "Remi baptise mais ne laisse pas de récit.",
         "Grégoire de Tours écrit vers 590, un siècle plus tard.",
         "Hincmar écrit au IXe siècle."
-      ]
+      ],
+      "f": "Avit de Vienne"
     }
   ]
 }

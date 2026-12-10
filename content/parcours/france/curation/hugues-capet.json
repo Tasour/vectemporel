@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année Hugues Capet est-il élu et sacré roi des Francs ?",
+      "question": "De quelle famille Hugues Capet est-il issu ?",
       "options": [
-        "987",
-        "960",
-        "996",
-        "888"
+        "La famille robertienne",
+        "La famille mérovingienne",
+        "La famille carolingienne",
+        "La maison d'Anjou"
       ],
       "answer": 0,
-      "evidence": "il est enfin élu et sacré roi des Francs en 987",
-      "kind": "date",
+      "evidence": "Hugues Capet est un roi franc issu de la famille robertienne et fondateur de la dynastie cap",
+      "kind": "person",
+      "f": "Hugues Capet",
+      "frole": "fondateur de la dynastie capétienne",
       "why": {
-        "888": "888 : c'est l'élection d'Eudes, son ancêtre.",
-        "960": "960 : il devient duc des Francs.",
-        "987": "987 : il est élu avec l'appui de l'Église.",
-        "996": "996 : c'est sa mort."
+        "La famille robertienne": "Il descend des Robertiens, comtes de Paris.",
+        "La famille mérovingienne": "Les Mérovingiens règnent avant 751.",
+        "La famille carolingienne": "Les Carolingiens s'éteignent en 987.",
+        "La maison d'Anjou": "La maison d'Anjou vient plus tard."
       }
     },
     {

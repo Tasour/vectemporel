@@ -83,6 +83,7 @@
       "answer": 0,
       "evidence": "Charles de Gaulle instaure par voie référendaire la Cinquième République en 1958",
       "kind": "person",
+      "f": "Charles de Gaulle",
       "why": {
         "Charles de Gaulle": "De Gaulle revient au pouvoir en juin 1958.",
         "René Coty": "Coty est le dernier président de la IVe.",
