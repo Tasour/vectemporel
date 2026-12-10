@@ -6,36 +6,38 @@
         "Jeanne d'Arc",
         "Charles VII",
         "La Hire",
-        "Dunois"
+        "Jean de Brosse"
       ],
       "answer": 0,
-      "evidence": "Jean d'Orléans, est sauvée dans les premiers jours de mai 1429 par l'intervention de Jeanne d'Arc, qui renverse le cours de la guerre",
+      "evidence": "La ville, défendue par Jean d'Orléans, est sauvée dans les premiers jours de mai 1429 par l'intervention de Jeanne d'Arc, qui renverse le cours de la guerre.",
       "kind": "person",
       "f": "Jeanne d'Arc",
       "frole": "pucelle d'Orléans, libératrice de la ville",
       "why": {
         "Jeanne d'Arc": "Jeanne d'Arc renverse le cours de la guerre en mai 1429.",
-        "Charles VII": "Jean d'Orléans défend la ville assiégée.",
-        "La Hire": "Charles VII est sacré à Reims ensuite.",
-        "Dunois": "La Hire est un capitaine de Charles VII."
+        "Charles VII": "Charles VII est sacré à Reims après la délivrance de la ville.",
+        "La Hire": "La Hire reçoit la ville avec Jeanne quand Jean d'Orléans part.",
+        "Jean de Brosse": "Jean de Brosse, maréchal de Boussac, escorte le convoi de ravitaillement."
       }
     },
     {
       "question": "Qui défend Orléans pendant le siège ?",
       "options": [
         "Jean d'Orléans",
-        "Robert de Baudricourt",
         "La Hire",
-        "Charles VII"
+        "Jean de Brosse",
+        "Gilles de Rais"
       ],
       "answer": 0,
       "evidence": "La ville, défendue par Jean d'Orléans",
       "kind": "person",
+      "f": "Jean d'Orléans",
+      "frole": "bâtard d'Orléans, commandant la défense",
       "why": {
         "Jean d'Orléans": "Jean d'Orléans, dit le Bâtard, organise la défense.",
-        "Robert de Baudricourt": "Baudricourt envoie Jeanne vers le roi.",
-        "La Hire": "La Hire est un capitaine, arrivé avec les secours.",
-        "Charles VII": "Charles VII est le dauphin, à Chinon."
+        "La Hire": "La Hire reçoit la ville avec Jeanne pendant son absence.",
+        "Jean de Brosse": "Jean de Brosse, maréchal de Boussac, escorte le convoi.",
+        "Gilles de Rais": "Gilles de Rais escorte aussi le convoi depuis Blois."
       }
     },
     {
@@ -68,10 +70,10 @@
       "evidence": "Orléans (comptant 20000 habitants et puissamment fortifiée)",
       "kind": "date",
       "why": {
-        "5000": "2000 serait une petite bourgade.",
+        "5000": "5000 serait une petite ville, sans ce poids stratégique.",
         "20000": "20000 habitants, une des plus grandes villes du royaume.",
-        "50000": "50000 dépasse la population réelle.",
-        "100000": "100000 correspondrait à Paris."
+        "50000": "50000 dépasse la population réelle d'Orléans.",
+        "100000": "100000 est très au-dessus de la population d'Orléans."
       }
     },
     {
@@ -111,21 +113,23 @@
       }
     },
     {
-      "question": "Quel pont d'Orléans est partiellement détruit pour la défense ?",
+      "question": "Quel commandant anglais lance une diversion depuis Saint-Pouair ?",
       "options": [
-        "pont des Tourelles",
-        "Le pont de pierre",
-        "Le pont Royal",
-        "Le pont George-V"
+        "John Talbot",
+        "Thomas Montaigu",
+        "William de la Pole",
+        "William Glasdale"
       ],
       "answer": 0,
-      "evidence": "par la démolition d'une arche du pont des Tourelles",
-      "kind": "place",
+      "evidence": "Espérant créer une diversion, le commandant anglais, lord John Talbot, lança une attaque depuis Saint-Pouair, à l'extrémité nord d'Orléans, mais elle fut stoppée par une sortie française.",
+      "kind": "person",
+      "f": "John Talbot",
+      "frole": "commandant anglais du siège",
       "why": {
-        "pont des Tourelles": "Une arche du pont des Tourelles est abattue en 1428.",
-        "Le pont de pierre": "Le pont de pierre est un nom générique.",
-        "Le pont Royal": "Le pont Royal date du XVIIe siècle.",
-        "Le pont George-V": "Le pont George-V date du XVIIIe siècle."
+        "John Talbot": "Lord Talbot lance cette diversion depuis Saint-Pouair.",
+        "Thomas Montaigu": "Comte de Salisbury, il est tué par un boulet de canon.",
+        "William de la Pole": "Comte de Suffolk, il remplace Salisbury à la tête du siège.",
+        "William Glasdale": "William Glasdale, commandant des Tourelles, périt dans la Loire."
       }
     },
     {

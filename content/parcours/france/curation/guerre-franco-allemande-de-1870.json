@@ -37,21 +37,23 @@
       }
     },
     {
-      "question": "Qui capitule à Sedan le 2 septembre 1870 ?",
+      "question": "Quel député orléaniste juge le motif de la guerre insuffisant en 1870 ?",
       "options": [
-        "L’empereur",
-        "Le général Trochu",
-        "Mac Mahon",
-        "Jules Favre"
+        "Adolphe Thiers",
+        "Léon Gambetta",
+        "Jules Favre",
+        "Louis-Jules Trochu"
       ],
       "answer": 0,
-      "evidence": "Encerclé à Sedan, l'empereur capitule le 2 septembre 1870",
+      "evidence": "À la tribune, le député orléaniste Adolphe Thiers, estimant que le motif n'est pas assez solide pour déclencher la guerre, reproche au gouvernement",
       "kind": "person",
+      "f": "Adolphe Thiers",
+      "frole": "député orléaniste, opposé à la déclaration de guerre",
       "why": {
-        "L’empereur": "La candidature Hohenzollern en Espagne provoque la crise.",
-        "Le général Trochu": "La Pologne n'a pas de trône vacant en 1870.",
-        "Mac Mahon": "Le Mexique concerne l'expédition de 1862-1867.",
-        "Jules Favre": "L'Italie est unifiée en 1861."
+        "Adolphe Thiers": "Thiers juge le motif trop faible et vote contre la guerre.",
+        "Léon Gambetta": "Gambetta condamne le refus de produire les documents.",
+        "Jules Favre": "Jules Favre négocie ensuite avec Bismarck.",
+        "Louis-Jules Trochu": "Trochu préside le gouvernement de la Défense nationale."
       }
     },
     {
@@ -66,6 +68,7 @@
       "evidence": "Des maladresses politiques de l'empereur Napoléon III vis-à-vis d'autres pays européens isolent la France",
       "kind": "person",
       "f": "Napoléon III",
+      "frole": "empereur, déclare la guerre à la Prusse",
       "why": {
         "Napoléon III": "Napoléon III espère consolider son régime par la guerre.",
         "Napoléon Ier": "Napoléon Ier est mort en 1821.",
@@ -164,21 +167,23 @@
       }
     },
     {
-      "question": "Quelle conséquence la capitulation de Sedan entraîne-t-elle ?",
+      "question": "Quel chancelier prussien œuvre à isoler diplomatiquement la France ?",
       "options": [
-        "L’empereur capitule",
-        "Le retour de la monarchie",
-        "La fin de la République",
-        "L’annexion de la Belgique"
+        "Bismarck",
+        "Guillaume Ier",
+        "Moltke",
+        "Roon"
       ],
       "answer": 0,
-      "evidence": "Encerclé à Sedan, l'empereur capitule le 2 septembre 1870",
-      "kind": "concept",
+      "evidence": "Dans le même temps, le chancelier Bismarck œuvre sur le plan diplomatique pour la contraindre à cet isolement et conserver le caractère localisé du conflit.",
+      "kind": "person",
+      "f": "Bismarck",
+      "frole": "chancelier prussien, isole la France",
       "why": {
-        "L’empereur capitule": "L'Empire tombe et la République est proclamée.",
-        "Le retour de la monarchie": "La monarchie ne revient pas durablement.",
-        "La fin de la République": "La République s'installe au contraire.",
-        "L’annexion de la Belgique": "La Belgique reste neutre."
+        "Bismarck": "Bismarck isole la France avant de réécrire la dépêche d'Ems.",
+        "Guillaume Ier": "Guillaume Ier est le roi de Prusse.",
+        "Moltke": "Moltke dirige le Grand État-Major général.",
+        "Roon": "Roon est le ministre de la Guerre prussien."
       }
     }
   ]

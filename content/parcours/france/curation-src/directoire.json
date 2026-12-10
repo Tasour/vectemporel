@@ -19,24 +19,6 @@
       ]
     },
     {
-      "q": "Où siège le Directoire ?",
-      "o": [
-        "Au palais du Luxembourg",
-        "Aux Tuileries",
-        "Au Louvre",
-        "À Versailles"
-      ],
-      "a": 0,
-      "e": "dont le siège est au palais du Luxembourg",
-      "kind": "place",
-      "w": [
-        "Le Luxembourg accueille le Directoire.",
-        "Les Tuileries abritent le Consulat puis l'Empire.",
-        "Le Louvre est un musée à partir de 1793.",
-        "Versailles est abandonné depuis 1789."
-      ]
-    },
-    {
       "q": "Quand le Directoire est-il mis en place ?",
       "o": [
         "À la fin de la Terreur",
@@ -107,25 +89,8 @@
         "Carnot quitte le Directoire en 1797.",
         "Talleyrand est ministre, pas directeur."
       ],
-      "f": "Sieyès"
-    },
-    {
-      "q": "Quelles élections provoquent des coups d'État du Directoire ?",
-      "o": [
-        "Les élections annuelles",
-        "Les élections municipales",
-        "Les plébiscites",
-        "Les élections épiscopales"
-      ],
-      "a": 0,
-      "e": "Les élections annuelles sont autant de désaveux pour l'exécutif, qui organise à plusieurs reprises des coups d'État pour se maintenir",
-      "kind": "concept",
-      "w": [
-        "Chaque scrutin annuel menace la majorité sortante.",
-        "Les municipales ne sont pas le cadre de ces crises.",
-        "Aucun plébiscite n'a lieu sous le Directoire.",
-        "Les évêques ne sont pas élus ainsi."
-      ]
+      "f": "Sieyès",
+      "frole": "directeur qui fomente Brumaire"
     },
     {
       "q": "Quel complot jacobin éclate en 1796 ?",
@@ -146,39 +111,83 @@
       ]
     },
     {
-      "q": "Où le Directoire déporte-t-il ses opposants ?",
+      "q": "Qui commande la défense de la Convention contre les royalistes en 1795 ?",
       "o": [
-        "En Guyane",
-        "En Algérie",
-        "En Nouvelle-Calédonie",
-        "À Saint-Domingue"
+        "Paul Barras",
+        "Carnot",
+        "Sieyès",
+        "Lucien Bonaparte"
       ],
       "a": 0,
-      "e": "recourt à la déportation des opposants en Guyane française",
-      "kind": "place",
+      "e": "C'est à Paul Barras que revient la charge de commander les opérations de défense",
+      "kind": "person",
+      "f": "Paul Barras",
+      "frole": "directeur et homme fort du régime",
       "w": [
-        "La Guyane sert de lieu de déportation.",
-        "L'Algérie est conquise à partir de 1830.",
-        "La Nouvelle-Calédonie devient colonie en 1853.",
-        "Saint-Domingue est en pleine révolte."
+        "Barras dirige la défense de la Convention en vendémiaire.",
+        "Carnot est directeur et organisateur militaire.",
+        "Sieyès fomente le 18 Brumaire.",
+        "Lucien Bonaparte préside les Cinq-Cents."
       ]
     },
     {
-      "q": "Quel suffrage le Directoire rétablit-il ?",
+      "q": "Qui remplace le directeur démissionnaire en 1795 ?",
       "o": [
-        "Le suffrage censitaire",
-        "Le suffrage universel",
-        "Le suffrage féminin",
-        "Le suffrage indirect à deux degrés identique à 1793"
+        "Lazare Carnot",
+        "Barras",
+        "Sieyès",
+        "Napoléon Bonaparte"
       ],
       "a": 0,
-      "e": "rétablit le suffrage censitaire, qui sert à élire les deux chambres législatives",
-      "kind": "concept",
+      "e": "Ce dernier, réticent, démissionne aussitôt, et il est remplacé par Lazare Carnot.",
+      "kind": "person",
+      "f": "Lazare Carnot",
+      "frole": "directeur remplaçant",
       "w": [
-        "Seuls les contribuables aisés votent.",
-        "Le suffrage universel masculin de 1793 est abandonné.",
-        "Les femmes ne votent pas avant 1944.",
-        "Le système censitaire remplace les assemblées primaires."
+        "Carnot entre au Directoire en 1795.",
+        "Barras est déjà directeur.",
+        "Sieyès devient directeur en 1799.",
+        "Bonaparte renverse le régime en 1799."
+      ]
+    },
+    {
+      "q": "Qui préside le Conseil des Cinq-Cents lors du coup d'État du 19 brumaire ?",
+      "o": [
+        "Lucien Bonaparte",
+        "Napoléon Bonaparte",
+        "Barras",
+        "Sieyès"
+      ],
+      "a": 0,
+      "e": "Lucien Bonaparte, son président, est forcé par les Jacobins de faire prêter un serment de fidélité à la Constitution",
+      "kind": "person",
+      "f": "Lucien Bonaparte",
+      "frole": "président des Cinq-Cents",
+      "w": [
+        "Lucien Bonaparte préside les Cinq-Cents et soutient son frère.",
+        "Napoléon commande les troupes.",
+        "Barras est écarté du pouvoir.",
+        "Sieyès prépare le coup d'État."
+      ]
+    },
+    {
+      "q": "Quelle personnalité devient la figure principale du Consulat ?",
+      "o": [
+        "Napoléon Bonaparte",
+        "Barras",
+        "Sieyès",
+        "Carnot"
+      ],
+      "a": 0,
+      "e": "entraîne la formation du Consulat, dont la personnalité principale est Napoléon Bonaparte",
+      "kind": "person",
+      "f": "Napoléon Bonaparte",
+      "frole": "figure principale du Consulat",
+      "w": [
+        "Bonaparte domine le Consulat après Brumaire.",
+        "Barras quitte le pouvoir en 1799.",
+        "Sieyès croit contrôler le nouveau régime.",
+        "Carnot est écarté après Brumaire."
       ]
     }
   ]

@@ -57,22 +57,24 @@
       ]
     },
     {
-      "q": "Quand les Alamans sont-ils mentionnés pour la première fois ?",
+      "q": "Quel empereur reprend le secteur du Rhin et inflige de lourdes défaites aux barbares ?",
       "o": [
-        "213",
-        "235",
-        "260",
-        "284"
+        "Probus",
+        "Gallien",
+        "Aurélien",
+        "Dioclétien"
       ],
       "a": 0,
-      "e": "Encore simples peuplades au IIe siècle, ces tribus tendent à se coaliser et à former des confédérations ethniques au IIIe siècle comme les Alamans mentionnés pour la première fois en 213.",
-      "kind": "date",
+      "e": "Accouru d’Orient, Probus s’efforce d’abord de récupérer le secteur central du Rhin et leur inflige de lourdes défaites.",
+      "kind": "person",
       "w": [
-        "213 : première mention des Alamans, sous Caracalla.",
-        "235 : début de la crise du IIIe siècle.",
-        "260 : début de l'empire des Gaules.",
-        "284 : avènement de Dioclétien."
-      ]
+        "Probus reprend le secteur central du Rhin et bat les barbares.",
+        "Gallien règne de 253 à 268 pendant la crise.",
+        "Aurélien réintègre Palmyre dans l'Empire en 273.",
+        "Dioclétien met fin à la crise en 284."
+      ],
+      "f": "Probus",
+      "frole": "empereur-soldat qui reprend le Rhin"
     },
     {
       "q": "Quel empire remplace les Parthes comme adversaire de Rome à l'est ?",
@@ -180,7 +182,9 @@
         "Aurélien réunifie l'Empire en 274 mais meurt en 275.",
         "Probus règne de 276 à 282 et est assassiné.",
         "Constantin règne à partir de 306, après la Tétrarchie."
-      ]
+      ],
+      "f": "Dioclétien",
+      "frole": "empereur dont l'avènement clôt la crise"
     }
   ]
 }

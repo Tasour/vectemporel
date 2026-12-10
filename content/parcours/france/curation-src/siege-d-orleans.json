@@ -6,37 +6,39 @@
         "Jeanne d'Arc",
         "Charles VII",
         "La Hire",
-        "Dunois"
+        "Jean de Brosse"
       ],
       "a": 0,
-      "e": "Jean d'Orléans, est sauvée dans les premiers jours de mai 1429 par l'intervention de Jeanne d'Arc, qui renverse le cours de la guerre",
+      "e": "La ville, défendue par Jean d'Orléans, est sauvée dans les premiers jours de mai 1429 par l'intervention de Jeanne d'Arc, qui renverse le cours de la guerre.",
       "kind": "person",
       "f": "Jeanne d'Arc",
       "frole": "pucelle d'Orléans, libératrice de la ville",
       "w": [
         "Jeanne d'Arc renverse le cours de la guerre en mai 1429.",
-        "Jean d'Orléans défend la ville assiégée.",
-        "Charles VII est sacré à Reims ensuite.",
-        "La Hire est un capitaine de Charles VII."
+        "Charles VII est sacré à Reims après la délivrance de la ville.",
+        "La Hire reçoit la ville avec Jeanne quand Jean d'Orléans part.",
+        "Jean de Brosse, maréchal de Boussac, escorte le convoi de ravitaillement."
       ]
     },
     {
       "q": "Qui défend Orléans pendant le siège ?",
       "o": [
         "Jean d'Orléans",
-        "Robert de Baudricourt",
         "La Hire",
-        "Charles VII"
+        "Jean de Brosse",
+        "Gilles de Rais"
       ],
       "a": 0,
       "e": "La ville, défendue par Jean d'Orléans",
       "kind": "person",
       "w": [
         "Jean d'Orléans, dit le Bâtard, organise la défense.",
-        "Baudricourt envoie Jeanne vers le roi.",
-        "La Hire est un capitaine, arrivé avec les secours.",
-        "Charles VII est le dauphin, à Chinon."
-      ]
+        "La Hire reçoit la ville avec Jeanne pendant son absence.",
+        "Jean de Brosse, maréchal de Boussac, escorte le convoi.",
+        "Gilles de Rais escorte aussi le convoi depuis Blois."
+      ],
+      "f": "Jean d'Orléans",
+      "frole": "bâtard d'Orléans, commandant la défense"
     },
     {
       "q": "Quel fleuve Orléans protège-t-elle en tant que verrou ?",
@@ -69,9 +71,9 @@
       "kind": "date",
       "w": [
         "20000 habitants, une des plus grandes villes du royaume.",
-        "2000 serait une petite bourgade.",
-        "50000 dépasse la population réelle.",
-        "100000 correspondrait à Paris."
+        "5000 serait une petite ville, sans ce poids stratégique.",
+        "50000 dépasse la population réelle d'Orléans.",
+        "100000 est très au-dessus de la population d'Orléans."
       ]
     },
     {
@@ -111,22 +113,24 @@
       ]
     },
     {
-      "q": "Quel pont d'Orléans est partiellement détruit pour la défense ?",
+      "q": "Quel commandant anglais lance une diversion depuis Saint-Pouair ?",
       "o": [
-        "pont des Tourelles",
-        "Le pont de pierre",
-        "Le pont Royal",
-        "Le pont George-V"
+        "John Talbot",
+        "Thomas Montaigu",
+        "William de la Pole",
+        "William Glasdale"
       ],
       "a": 0,
-      "e": "par la démolition d'une arche du pont des Tourelles",
-      "kind": "place",
+      "kind": "person",
+      "f": "John Talbot",
+      "frole": "commandant anglais du siège",
       "w": [
-        "Une arche du pont des Tourelles est abattue en 1428.",
-        "Le pont de pierre est un nom générique.",
-        "Le pont Royal date du XVIIe siècle.",
-        "Le pont George-V date du XVIIIe siècle."
-      ]
+        "Lord Talbot lance cette diversion depuis Saint-Pouair.",
+        "Comte de Salisbury, il est tué par un boulet de canon.",
+        "Comte de Suffolk, il remplace Salisbury à la tête du siège.",
+        "William Glasdale, commandant des Tourelles, périt dans la Loire."
+      ],
+      "e": "Espérant créer une diversion, le commandant anglais, lord John Talbot, lança une attaque depuis Saint-Pouair, à l'extrémité nord d'Orléans, mais elle fut stoppée par une sortie française."
     },
     {
       "q": "Où Jeanne d'Arc rencontre-t-elle le roi en février 1429 ?",

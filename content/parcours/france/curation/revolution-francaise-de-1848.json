@@ -30,6 +30,7 @@
       "evidence": "Le roi Louis-Philippe est contraint d'abdiquer en faveur de son petit-fils",
       "kind": "person",
       "f": "Louis-Philippe",
+      "frole": "roi, abdique en février 1848",
       "why": {
         "Louis-Philippe": "Louis-Philippe abdique le 24 février 1848.",
         "Charles X": "Charles X abdique en 1830.",
@@ -48,6 +49,8 @@
       "answer": 0,
       "evidence": "la Deuxième République est proclamée par Alphonse de Lamartine",
       "kind": "person",
+      "f": "Alphonse de Lamartine",
+      "frole": "poète et homme politique, proclame la République",
       "why": {
         "Alphonse de Lamartine": "Lamartine proclame la République à l'Hôtel de Ville.",
         "Adolphe Thiers": "Thiers est un ministre orléaniste.",
@@ -74,21 +77,23 @@
       }
     },
     {
-      "question": "Quelle est la troisième révolution française ?",
+      "question": "Quel chef du gouvernement interdit les banquets en février 1848 ?",
       "options": [
-        "La troisième",
-        "La première",
-        "La deuxième",
-        "La quatrième"
+        "Guizot",
+        "Adolphe Thiers",
+        "Odilon Barrot",
+        "Alphonse de Lamartine"
       ],
       "answer": 0,
-      "evidence": "est la troisième révolution française après la Révolution française de 1789 et celle de 1830",
-      "kind": "concept",
+      "evidence": "Pour interrompre la Campagne des banquets, le gouvernement Guizot décide le 22 février 1848 d'interdire ces faux banquets qui sont de vraies réunions politiques.",
+      "kind": "person",
+      "f": "Guizot",
+      "frole": "chef du gouvernement, interdit la campagne des banquets",
       "why": {
-        "La troisième": "1848 est la troisième, après 1789 et 1830.",
-        "La première": "1830 est la deuxième.",
-        "La deuxième": "1789 est la première.",
-        "La quatrième": "1871 est la Commune."
+        "Guizot": "Guizot refuse la réforme électorale et fait interdire les banquets.",
+        "Adolphe Thiers": "Thiers combat le suffrage universel depuis 1840.",
+        "Odilon Barrot": "Odilon Barrot demande la mise en accusation du gouvernement.",
+        "Alphonse de Lamartine": "Lamartine proclame la Deuxième République le 24 février."
       }
     },
     {

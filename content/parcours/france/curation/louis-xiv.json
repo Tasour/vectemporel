@@ -65,6 +65,8 @@
       "answer": 0,
       "evidence": "à des finances publiques tenues en bon ordre par Colbert",
       "kind": "person",
+      "f": "Colbert",
+      "frole": "ministre des finances",
       "why": {
         "Colbert": "Colbert réorganise les finances et l'économie.",
         "Mazarin": "Mazarin gère les affaires avant 1661.",
@@ -109,24 +111,6 @@
       }
     },
     {
-      "question": "Quel âge Louis XIV a-t-il à la mort de son père ?",
-      "options": [
-        "Quelques mois avant son cinquième anniversaire",
-        "Dix ans",
-        "Deux ans",
-        "Quinze ans"
-      ],
-      "answer": 0,
-      "evidence": "quelques mois avant son cinquième anniversaire, ce qui fait de lui l'un des plus jeunes rois de France",
-      "kind": "number",
-      "why": {
-        "Quelques mois avant son cinquième anniversaire": "Il a quatre ans et huit mois environ.",
-        "Dix ans": "Dix ans serait pour un autre avènement.",
-        "Deux ans": "Deux ans est trop jeune.",
-        "Quinze ans": "Quinze ans correspond à sa majorité."
-      }
-    },
-    {
       "question": "Quel projet politique Louis XIV poursuit-il ?",
       "options": [
         "Un absolutisme de droit divin",
@@ -156,6 +140,7 @@
       "evidence": "notamment sous l'influence de sa maîtresse puis seconde épouse, Madame de Maintenon",
       "kind": "person",
       "f": "Madame de Maintenon",
+      "frole": "épouse morganatique influente",
       "why": {
         "Madame de Maintenon": "Maintenon l'épouse secrètement et pousse à la dévotion.",
         "Madame de Montespan": "Montespan est sa maîtresse des années 1670.",
@@ -179,6 +164,26 @@
         "Guerres de Religion": "Les guerres de Religion s'achèvent en 1598.",
         "Révoltes coloniales": "Les révoltes coloniales sont marginales.",
         "Guerres civiles anglaises": "La guerre civile anglaise est un événement étranger."
+      }
+    },
+    {
+      "question": "Qui construit la ceinture de fortifications du pré carré ?",
+      "options": [
+        "Vauban",
+        "Louvois",
+        "Colbert",
+        "Mansart"
+      ],
+      "answer": 0,
+      "evidence": "protégées par la « ceinture de fer » de Vauban, qui fortifie les villes conquises",
+      "kind": "person",
+      "f": "Vauban",
+      "frole": "ingénieur des fortifications",
+      "why": {
+        "Vauban": "Vauban fortifie les villes conquises pour le pré carré.",
+        "Louvois": "Louvois est secrétaire d'État à la guerre.",
+        "Colbert": "Colbert tient les finances.",
+        "Mansart": "Mansart est architecte à Versailles."
       }
     }
   ]

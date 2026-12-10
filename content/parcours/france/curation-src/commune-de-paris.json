@@ -91,23 +91,24 @@
       ]
     },
     {
-      "q": "Quel historien étudie les journées parisiennes depuis 1789 ?",
+      "q": "Qui veut rétablir l'ordre à Paris avant l'installation de l'Assemblée à Versailles ?",
       "o": [
-        "Michel Cordillot",
-        "Ernest Lavisse",
-        "Jules Michelet",
-        "Adolphe Thiers"
+        "Adolphe Thiers",
+        "Jules Favre",
+        "Ernest Picard",
+        "Léon Gambetta"
       ],
       "a": 0,
-      "e": "selon l'historien Michel Cordillot",
+      "e": "Chef du pouvoir exécutif, Adolphe Thiers est déterminé à rétablir l'ordre à Paris avant que l'Assemblée nationale ne commence à siéger à Versailles le 20 mars.",
       "kind": "person",
       "w": [
-        "Cordillot travaille sur les insurrections parisiennes.",
-        "Lavisse écrit une histoire générale.",
-        "Michelet écrit sur la Révolution.",
-        "Thiers réprime la Commune."
+        "Thiers veut reprendre les canons et arrêter les meneurs.",
+        "Jules Favre menace la Commune de guerre civile à la tribune.",
+        "Picard confie provisoirement l'administration de Paris aux élus.",
+        "Gambetta appuie en 1880 la loi qui complète l'amnistie."
       ],
-      "f": "Michel Cordillot"
+      "f": "Adolphe Thiers",
+      "frole": "chef du pouvoir exécutif, adversaire de la Commune"
     },
     {
       "q": "Quel écrivain forge l'expression décrivant Paris au XIXe siècle ?",
@@ -125,7 +126,9 @@
         "Hugo s'engage aussi, mais autrement.",
         "Zola écrit sur le Second Empire.",
         "Sand est une romancière romantique."
-      ]
+      ],
+      "f": "Jules Vallès",
+      "frole": "écrivain communard, forge l'expression décrivant Paris"
     },
     {
       "q": "Quelle place les femmes occupent-elles dans la Commune ?",
@@ -146,22 +149,24 @@
       ]
     },
     {
-      "q": "Quel retentissement la Commune a-t-elle ?",
+      "q": "Quel délégué à la Guerre fait afficher que les Versaillais sont repoussés ?",
       "o": [
-        "International",
-        "Purement local",
-        "Aucun",
-        "Uniquement militaire"
+        "Charles Delescluze",
+        "Félix Pyat",
+        "Paschal Grousset",
+        "Charles Ferdinand Gambon"
       ],
       "a": 0,
-      "e": "Cette insurrection et la violente répression qu'elle subit ont un retentissement international important",
-      "kind": "concept",
+      "e": "Dans la soirée, le délégué à la guerre Charles Delescluze fait même afficher une publication affirmant que les Versaillais sont repoussés.",
+      "kind": "person",
       "w": [
-        "Le mouvement ouvrier international s'en saisit.",
-        "Son écho dépasse Paris.",
-        "Sa postérité est considérable.",
-        "Son influence est aussi politique."
-      ]
+        "Delescluze, journaliste, devient délégué à la Guerre.",
+        "Pyat compte parmi les jacobins de la Commune.",
+        "Grousset défend la centralisation du pouvoir.",
+        "Gambon est nommé avec Eudes et Delescluze le 8 mai."
+      ],
+      "f": "Charles Delescluze",
+      "frole": "délégué à la Guerre de la Commune"
     },
     {
       "q": "Quelle pratique politique Paris défend-il ?",

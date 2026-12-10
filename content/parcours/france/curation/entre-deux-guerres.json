@@ -147,39 +147,43 @@
       }
     },
     {
-      "question": "Comment l'entre-deux-guerres est-il qualifié ?",
+      "question": "Qui est le principal promoteur de la Société des Nations ?",
       "options": [
-        "brève et relative accalmie",
-        "Une paix définitive",
-        "Une guerre continue",
-        "Une renaissance économique stable"
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "Vittorio Orlando"
       ],
       "answer": 0,
-      "evidence": "L'entre-deux-guerres apparaît ainsi comme une période de brève et relative accalmie.",
-      "kind": "concept",
+      "evidence": "Le principal promoteur de la SDN fut le président des États-Unis Woodrow Wilson, mais les États-Unis n’en firent jamais partie.",
+      "kind": "person",
+      "f": "Woodrow Wilson",
+      "frole": "président américain, promoteur de la SDN",
       "why": {
-        "brève et relative accalmie": "La paix tient vingt ans, puis rompt.",
-        "Une paix définitive": "La paix n'est pas définitive.",
-        "Une guerre continue": "Aucune guerre mondiale n'a lieu avant 1939.",
-        "Une renaissance économique stable": "La crise de 1929 brise la stabilité."
+        "Woodrow Wilson": "Wilson porte le projet de SDN, mais le Sénat refuse d'y entrer.",
+        "Georges Clemenceau": "Clemenceau négocie les traités de paix pour la France.",
+        "David Lloyd George": "Lloyd George représente le Royaume-Uni à la conférence.",
+        "Vittorio Orlando": "Orlando représente l'Italie à la conférence."
       }
     },
     {
-      "question": "Quel concept d'historien décrit la période 1900-1945 ?",
+      "question": "Quel dictateur obtient les pleins pouvoirs en Italie en 1922 ?",
       "options": [
-        "guerre civile européenne",
-        "La longue paix",
-        "La Belle Époque",
-        "La révolution mondiale"
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Joseph Staline",
+        "Francisco Franco"
       ],
       "answer": 0,
-      "evidence": "a donné lieu à l'idée d'une guerre civile européenne qui aurait duré sous diverses formes du début du siècle à 1945",
-      "kind": "concept",
+      "evidence": "En Italie, Benito Mussolini obtient les pleins pouvoirs en 1922, met en place un régime nationaliste, autoritaire et expansionniste",
+      "kind": "person",
+      "f": "Benito Mussolini",
+      "frole": "dictateur italien, prend le pouvoir en 1922",
       "why": {
-        "guerre civile européenne": "L'idée d'une guerre civile européenne court jusqu'en 1945.",
-        "La longue paix": "La longue paix désigne le XIXe siècle.",
-        "La Belle Époque": "La Belle Époque s'achève en 1914.",
-        "La révolution mondiale": "La révolution mondiale est un projet bolchevik."
+        "Benito Mussolini": "Mussolini prend le pouvoir en 1922 et signe le Pacte d'acier en 1939.",
+        "Adolf Hitler": "Hitler obtient les pleins pouvoirs du Reichstag en 1933.",
+        "Joseph Staline": "Staline impose sa dictature en URSS à la fin des années 1920.",
+        "Francisco Franco": "Franco instaure sa dictature après sa victoire de 1939."
       }
     }
   ]

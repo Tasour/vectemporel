@@ -54,7 +54,9 @@
         "Philippe V règne en Espagne.",
         "Le duc de Bourbon gouverne de 1723 à 1726.",
         "Fleury est ministre de 1726 à 1743."
-      ]
+      ],
+      "f": "Philippe, duc d’Orléans",
+      "frole": "régent du royaume"
     },
     {
       "q": "Où les intellectuels des Lumières se réunissent-ils ?",
@@ -165,21 +167,23 @@
       ]
     },
     {
-      "q": "Quelle période l'historiographie élargie retient-elle parfois ?",
+      "q": "Qui consacre plus de vingt ans à la publication de l'Encyclopédie ?",
       "o": [
-        "1670-1820",
-        "1700-1750",
-        "1650-1700",
-        "1750-1900"
+        "Diderot",
+        "Voltaire",
+        "Rousseau",
+        "Montesquieu"
       ],
       "a": 0,
-      "e": "privilégient une chronologie plus ou moins large (1670-1820)",
-      "kind": "event",
+      "e": "Diderot et D'Alembert consacrent plus de vingt ans de leur vie à la publication de l’Encyclopédie",
+      "kind": "person",
+      "f": "Diderot",
+      "frole": "auteur de l'Encyclopédie",
       "w": [
-        "Certains historiens élargissent aux années 1670-1820.",
-        "1700-1750 est trop restreint.",
-        "1650-1700 précède le mouvement.",
-        "1750-1900 déborde largement."
+        "Diderot dirige l'Encyclopédie avec d'Alembert.",
+        "Voltaire écrit des contes et des traités.",
+        "Rousseau publie le Contrat social.",
+        "Montesquieu écrit L'Esprit des lois."
       ]
     }
   ]

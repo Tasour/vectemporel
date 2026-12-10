@@ -19,22 +19,24 @@
       ]
     },
     {
-      "q": "Quel roi d'Angleterre commande à Azincourt ?",
+      "q": "Qui envahit la France à la tête de l'armée anglaise en 1415 ?",
       "o": [
         "Henri V",
-        "Édouard III",
-        "Richard II",
-        "Henri VI"
+        "Le duc d'York",
+        "Le duc d'Erpyngham",
+        "Le sire de Camoys"
       ],
       "a": 0,
-      "e": "à l'armée du roi d'Angleterre Henri V",
       "kind": "person",
+      "f": "Henri V",
+      "frole": "roi d'Angleterre, vainqueur d'Azincourt",
       "w": [
-        "Henri V, vainqueur d'Azincourt, meurt en 1422.",
-        "Édouard III combat à Crécy, en 1346.",
-        "Richard II règne jusqu'en 1399.",
-        "Henri VI est son fils, enfant à sa mort."
-      ]
+        "Roi d'Angleterre, il envahit la France après l'échec des négociations.",
+        "Il commande l'aile droite anglaise et meurt dans la bataille.",
+        "Il mène les archers anglais, protégés par des pieux.",
+        "Il commande l'aile gauche de l'armée anglaise."
+      ],
+      "e": "Henri V d'Angleterre envahit la France après l'échec des négociations avec les Français."
     },
     {
       "q": "Combien d'hommes compte l'armée française à Azincourt ?",
@@ -73,22 +75,24 @@
       ]
     },
     {
-      "q": "Quelle ville Henri V prend-il après un mois de siège ?",
+      "q": "Quel duc de Bourgogne reste absent d'Azincourt malgré ses préparatifs ?",
       "o": [
-        "Harfleur",
-        "Rouen",
-        "Caen",
-        "Cherbourg"
+        "Jean sans Peur",
+        "Antoine de Bourgogne",
+        "Charles d'Orléans",
+        "Jean Ier de Bourbon"
       ],
       "a": 0,
-      "e": "près de la ville d'Harfleur qu'elle parvient à prendre au bout d'un mois de siège",
-      "kind": "place",
+      "kind": "person",
+      "f": "Jean sans Peur",
+      "frole": "duc de Bourgogne, absent de la bataille",
       "w": [
-        "Harfleur donne aux Anglais une tête de pont en Normandie.",
-        "Rouen tombe en 1419, après un long siège.",
-        "Caen est prise en 1417.",
-        "Cherbourg résiste plus longtemps."
-      ]
+        "Duc de Bourgogne, il mobilise des troupes mais reste absent.",
+        "Son frère, duc de Brabant, combat et meurt à Azincourt.",
+        "Duc d'Orléans, il est fait prisonnier à Azincourt.",
+        "Duc de Bourbon, il meurt à Azincourt en 1415."
+      ],
+      "e": "Le plus puissant d'entre eux, le duc de Bourgogne, Jean sans Peur, est absent ; il désirait participer à la bataille et avait même mobilisé des troupes."
     },
     {
       "q": "Quel roi de France est absent d'Azincourt pour cause de maladie mentale ?",
@@ -136,7 +140,7 @@
       ],
       "a": 0,
       "e": "est transpercée par les archers anglais et gallois, équipés de grands arcs à très longue portée",
-      "kind": "person",
+      "kind": "concept",
       "w": [
         "Les archers à grand arc tirent à longue portée.",
         "Les Bourguignons sont alliés des Anglais, mais absents ici.",
@@ -163,23 +167,24 @@
       ]
     },
     {
-      "q": "Quel dramaturge célèbre la victoire anglaise d'Azincourt ?",
+      "q": "Quel maréchal de France avait préparé le plan de bataille avant Azincourt ?",
       "o": [
-        "Shakespeare",
-        "Racine",
-        "Corneille",
-        "Marlowe"
+        "Boucicaut",
+        "Charles d'Albret",
+        "Charles d'Orléans",
+        "Jean Ier de Bourbon"
       ],
       "a": 0,
-      "e": "cette bataille reste l'une des victoires les plus célébrées, notamment par William Shakespeare dans Henri V",
       "kind": "person",
+      "f": "Boucicaut",
+      "frole": "maréchal de France, commandant les troupes",
       "w": [
-        "Shakespeare écrit Henri V vers 1599.",
-        "Racine écrit des tragédies au XVIIe siècle.",
-        "Corneille écrit Le Cid en 1637.",
-        "Marlowe est contemporain de Shakespeare, sans pièce sur Azincourt."
+        "Maréchal de France, son plan ne put être appliqué sur ce terrain.",
+        "Connétable de France, il dirige la ligne principale d'hommes d'armes.",
+        "Duc d'Orléans, il est fait prisonnier à Azincourt.",
+        "Duc de Bourbon, il meurt lui aussi à Azincourt."
       ],
-      "f": "Shakespeare"
+      "e": "Jean II Le Meingre dit Boucicaut, commandant les troupes françaises, avait établi un plan de bataille quelques jours avant la bataille avec les grands nobles présents."
     }
   ]
 }

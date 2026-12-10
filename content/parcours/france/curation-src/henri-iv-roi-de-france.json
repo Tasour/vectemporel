@@ -12,7 +12,7 @@
       "e": "né sous le nom d'Henri de Bourbon le à Pau et mort assassiné le à Paris",
       "kind": "person",
       "f": "Henri de Bourbon",
-      "frole": "premier roi Bourbon de France",
+      "frole": "roi de France et de Navarre",
       "w": [
         "Il naît Henri de Bourbon, à Pau.",
         "Il devient roi de Navarre en 1572.",
@@ -36,7 +36,9 @@
         "Henri III est son prédécesseur, sans lien de filiation.",
         "Charles Quint est l'empereur, en Espagne.",
         "François de Guise dirige la Ligue catholique."
-      ]
+      ],
+      "f": "Antoine de Bourbon",
+      "frole": "père d'Henri IV"
     },
     {
       "q": "En quelle année Henri de Navarre devient-il héritier du trône de France ?",
@@ -144,7 +146,9 @@
         "Marguerite de Valois est son épouse.",
         "Catherine de Médicis est reine de France.",
         "Louise de Savoie est la mère de François Ier."
-      ]
+      ],
+      "f": "Jeanne d'Albret",
+      "frole": "mère d'Henri IV"
     },
     {
       "q": "Quel roi Henri IV descend-il à la dixième génération ?",

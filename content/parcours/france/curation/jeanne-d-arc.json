@@ -37,21 +37,23 @@
       }
     },
     {
-      "question": "Quel saint lui confie sa mission selon son récit ?",
+      "question": "Quel capitaine de Vaucouleurs permet à Jeanne d'obtenir sa lettre pour la cour ?",
       "options": [
-        "Michel",
-        "Martin",
-        "Denis",
-        "Rémi"
+        "Robert de Baudricourt",
+        "La Hire",
+        "Dunois",
+        "Charles d'Albret"
       ],
       "answer": 0,
-      "evidence": "elle a reçu de la part des saints Michel, Marguerite d'Antioche et Catherine d'Alexandrie la mission",
+      "evidence": "elle demande audience à Robert de Baudricourt en vue d'obtenir de lui la lettre de crédit qui lui ouvrirait les portes de la Cour.",
       "kind": "person",
+      "f": "Robert de Baudricourt",
+      "frole": "capitaine de Vaucouleurs",
       "why": {
-        "Michel": "Saint Michel, avec Marguerite et Catherine, lui parle.",
-        "Martin": "Saint Martin est le patron des Francs.",
-        "Denis": "Saint Denis est le patron du royaume.",
-        "Rémi": "Saint Rémi baptise Clovis."
+        "Robert de Baudricourt": "Capitaine de Vaucouleurs, il lui remet la lettre de crédit.",
+        "La Hire": "Capitaine de Charles VII, il renonce à jurer pour lui complaire.",
+        "Dunois": "Bâtard d'Orléans, il reçoit Jeanne à Orléans le 29 avril.",
+        "Charles d'Albret": "Le commandement lui est aussi confié par les conseillers du roi."
       }
     },
     {
@@ -102,11 +104,12 @@
       "evidence": "après un procès en hérésie conduit par Pierre Cauchon",
       "kind": "person",
       "f": "Pierre Cauchon",
+      "frole": "évêque de Beauvais, juge du procès",
       "why": {
         "Pierre Cauchon": "Pierre Cauchon, évêque de Beauvais, instruit le procès.",
         "Jean de Luxembourg": "Jean de Luxembourg la vend aux Anglais.",
         "Robert de Baudricourt": "Baudricourt l'envoie vers le dauphin.",
-        "Regnault de Chartres": "Regnault de Chartres est chancelier du roi."
+        "Regnault de Chartres": "Regnault de Chartres sacre Charles VII à Reims."
       }
     },
     {
@@ -115,16 +118,18 @@
         "Calixte III",
         "Nicolas V",
         "Pie II",
-        "Eugène IV"
+        "Pie X"
       ],
       "answer": 0,
       "evidence": "ce procès fait l'objet d'une révision ordonnée par le pape Calixte III en 1455",
       "kind": "person",
+      "f": "Calixte III",
+      "frole": "pape qui ordonne la révision du procès en 1455",
       "why": {
         "Calixte III": "Calixte III ordonne la révision en 1455.",
-        "Nicolas V": "Nicolas V meurt en 1455.",
-        "Pie II": "Pie II est pape à partir de 1458.",
-        "Eugène IV": "Eugène IV meurt en 1447."
+        "Nicolas V": "Nicolas V précède Calixte III sur le trône pontifical.",
+        "Pie II": "Pie II évoque Jeanne d'Arc dans ses Mémoires.",
+        "Pie X": "Pie X, pape en 1911, appelle à la conversion de la France."
       }
     },
     {

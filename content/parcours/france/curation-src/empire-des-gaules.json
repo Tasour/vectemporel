@@ -36,25 +36,29 @@
         "Gallien a tenté de reprendre les Gaules, sans y parvenir.",
         "Claude le Gothique combat les Goths, pas les empereurs gaulois.",
         "Dioclétien arrive en 284, dix ans après la réunification."
-      ]
+      ],
+      "f": "Aurélien",
+      "frole": "empereur qui réunifie l'Empire en 274"
     },
     {
-      "q": "Qui fonde l'empire des Gaules en 260 ?",
+      "q": "Quel empereur légitime tente en vain de reprendre le contrôle des Gaules ?",
       "o": [
-        "Postumus",
+        "Gallien",
+        "Aurélien",
         "Tetricus",
-        "Victorinus",
-        "Lélien"
+        "Postumus"
       ],
       "a": 0,
-      "e": "Cette usurpation commence lorsque Postumus en 260, commandant des légions du Rhin, est proclamé Auguste par ses troupes.",
+      "e": "Les empereurs légitimes Gallien puis Claude le Gothique tentent quelques expéditions pour reprendre le contrôle des Gaules, mais sont accaparés sur d'autres fronts, ce qui permet le maintien de l'empire des Gaules pendant une quinzaine d'années.",
       "kind": "person",
       "w": [
-        "Postumus, commandant des légions du Rhin, est le fondateur.",
-        "Tetricus est le dernier empereur des Gaules, vaincu en 274.",
-        "Victorinus succède à Postumus.",
-        "Lélien ne tient la frontière rhénane que six mois."
-      ]
+        "Gallien, accaparé sur d'autres fronts, ne peut reconquérir les Gaules.",
+        "Aurélien met fin à l'empire des Gaules en 274.",
+        "Tetricus est le dernier empereur des Gaules.",
+        "Postumus fonde l'empire des Gaules en 260."
+      ],
+      "f": "Gallien",
+      "frole": "empereur légitime qui échoue à reconquérir les Gaules"
     },
     {
       "q": "Que montre la titulature prise par les empereurs des Gaules ?",

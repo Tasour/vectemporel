@@ -1,24 +1,24 @@
 {
   "questions": [
     {
-      "q": "Dans quelle ville Charles de Gaulle naît-il ?",
+      "q": "Quel général français fonde la France libre pendant la guerre ?",
       "o": [
-        "Lille",
-        "Paris",
-        "Colombey-les-Deux-Églises",
-        "Bruxelles"
+        "Charles de Gaulle",
+        "Philippe Pétain",
+        "Maurice Weygand",
+        "Henri Giraud"
       ],
       "a": 0,
-      "e": "Charles de Gaulle ( ), couramment appelé le général de Gaulle ou simplement le Général, né le à Lille (Nord) et mort le à Colombey-les-Deux-É",
+      "e": "Pendant la Seconde Guerre mondiale, Charles de Gaulle fonde la France libre ; à la Libération, il préside le gouvernement provisoire à partir de 1944 jusqu'en 1946.",
       "kind": "person",
-      "f": "Charles de Gaulle",
-      "frole": "général, fondateur de la Ve République",
       "w": [
-        "Il naît à Lille en 1890.",
-        "Paris est sa ville de pouvoir.",
-        "Colombey est son lieu de retraite.",
-        "Bruxelles est hors de France."
-      ]
+        "de Gaulle fonde la France libre et préside le gouvernement provisoire.",
+        "Pétain signe l'armistice et dirige Vichy.",
+        "Weygand commande les armées françaises en 1940.",
+        "Giraud dirige le commandement civil et militaire en AFN."
+      ],
+      "f": "Charles de Gaulle",
+      "frole": "général, fonde la France libre en 1940"
     },
     {
       "q": "En quelle année de Gaulle quitte-t-il le pouvoir ?",
@@ -39,22 +39,24 @@
       ]
     },
     {
-      "q": "Où de Gaulle est-il né ?",
+      "q": "Qui est le candidat de la gauche unie face à de Gaulle en 1965 ?",
       "o": [
-        "Lille",
-        "Paris",
-        "Strasbourg",
-        "Lyon"
+        "François Mitterrand",
+        "Georges Pompidou",
+        "Michel Debré",
+        "Paul Reynaud"
       ],
       "a": 0,
-      "e": "né le à Lille (Nord) et mort le à Colombey-les-Deux-Églises",
-      "kind": "place",
+      "e": "Lors du premier tour, de Gaulle arrive en tête avec 44,65 % des suffrages, devant notamment le candidat de la gauche unie, François Mitterrand (31,72 %), et Jean Lecanuet (15,57 %).",
+      "kind": "person",
       "w": [
-        "Lille, dans le Nord, est sa ville natale.",
-        "Paris est sa ville de formation.",
-        "Colombey est sa résidence et son lieu de mort.",
-        "Lyon n'est pas liée à sa naissance."
-      ]
+        "Mitterrand est le candidat unique de la gauche en 1965.",
+        "Pompidou est Premier ministre de 1962 à 1968.",
+        "Debré est Premier ministre de 1959 à 1962.",
+        "Reynaud préside le Conseil en juin 1940."
+      ],
+      "f": "François Mitterrand",
+      "frole": "candidat de la gauche unie en 1965"
     },
     {
       "q": "Où de Gaulle meurt-il ?",
@@ -165,22 +167,24 @@
       ]
     },
     {
-      "q": "Dans quel corps de Gaulle choisit-il de servir ?",
+      "q": "Sous la protection de quel maréchal de Gaulle poursuit-il sa carrière ?",
       "o": [
-        "L'armée de Terre",
-        "La marine",
-        "L'aviation",
-        "La gendarmerie"
+        "Pétain",
+        "Weygand",
+        "Giraud",
+        "Darlan"
       ],
       "a": 0,
-      "e": "Charles de Gaulle choisit une carrière d'officier dans l'armée de Terre",
-      "kind": "concept",
+      "e": "Charles de Gaulle poursuit sa carrière militaire sous la protection de Pétain, dans un premier temps.",
+      "kind": "person",
       "w": [
-        "Il fait carrière dans l'armée de Terre.",
-        "La marine n'est pas son choix.",
-        "L'aviation n'existe pas encore comme armée autonome à sa formation.",
-        "La gendarmerie relève du maintien de l'ordre."
-      ]
+        "Pétain protège de Gaulle au début de sa carrière.",
+        "Weygand commande les armées en 1940.",
+        "Giraud dirige le commandement civil et militaire en AFN.",
+        "Darlan est l'amiral rallié aux Alliés en 1942."
+      ],
+      "f": "Pétain",
+      "frole": "maréchal, protecteur puis adversaire de de Gaulle"
     }
   ]
 }

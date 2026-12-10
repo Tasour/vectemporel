@@ -55,41 +55,44 @@
       ]
     },
     {
-      "q": "Quel roman de Tolstoï raconte la campagne de Russie ?",
+      "q": "Qui adresse une proclamation à ses soldats depuis Wilkowiski ?",
       "o": [
-        "Guerre et Paix",
-        "Les Misérables",
-        "La Chartreuse de Parme",
-        "Le Rouge et le Noir"
+        "Napoléon",
+        "Koutouzov",
+        "Barclay de Tolly",
+        "Bagration"
       ],
       "a": 0,
-      "e": "La campagne de Russie a été relatée par Léon Tolstoï dans son célèbre roman historique Guerre et Paix",
-      "kind": "concept",
-      "w": [
-        "Guerre et Paix suit les familles russes pendant l'invasion.",
-        "Les Misérables de Hugo traitent de la France du XIXe siècle.",
-        "La Chartreuse de Parme évoque Waterloo.",
-        "Le Rouge et le Noir est un roman de Stendhal."
-      ]
-    },
-    {
-      "q": "Quel compositeur évoque 1812 dans une ouverture ?",
-      "o": [
-        "Tchaïkovski",
-        "Moussorgski",
-        "Rimski-Korsakov",
-        "Prokofiev"
-      ],
-      "a": 0,
-      "e": "évoquée par Piotr Ilitch Tchaïkovski dans son Ouverture 1812",
+      "e": "Depuis son quartier général de Wilkowiski, Napoléon adressa à ses soldats une proclamation solennelle",
       "kind": "person",
       "w": [
-        "Tchaïkovski compose l'Ouverture 1812.",
-        "Moussorgski écrit Boris Godounov.",
-        "Rimski-Korsakov compose Schéhérazade.",
-        "Prokofiev écrit Pierre et le loup."
+        "Napoléon commande la Grande Armée qui franchit le Niémen.",
+        "Koutouzov commande l'armée russe après Smolensk.",
+        "Barclay de Tolly commande la première armée de l'Ouest.",
+        "Bagration commande la deuxième armée de l'Ouest."
       ],
-      "f": "Tchaïkovski"
+      "f": "Napoléon",
+      "frole": "empereur des Français, envahit la Russie en 1812"
+    },
+    {
+      "q": "Quel général russe quitte Vilna avec le tsar le 27 juin 1812 ?",
+      "o": [
+        "Barclay de Tolly",
+        "Bagration",
+        "Koutouzov",
+        "Bennigsen"
+      ],
+      "a": 0,
+      "e": "Barclay de Tolly, accompagné du tsar Alexandre Ier de Russie, quitta Vilna le 27 juin 1812 pour gagner le camp retranché de Drissa, atteint douze jours plus tard.",
+      "kind": "person",
+      "w": [
+        "Barclay de Tolly commande la première armée de l'Ouest.",
+        "Bagration commande la deuxième armée de l'Ouest.",
+        "Koutouzov remplace Barclay après Smolensk.",
+        "Bennigsen sert dans l'état-major russe."
+      ],
+      "f": "Barclay de Tolly",
+      "frole": "général, commande la première armée de l'Ouest"
     },
     {
       "q": "Quel traité de 1807 règle la paix avec la Russie ?",
@@ -125,7 +128,9 @@
         "Bagration meurt à Borodino.",
         "Barclay de Tolly commande avant Koutouzov.",
         "Bennigsen est un général russe, moins déterminant ici."
-      ]
+      ],
+      "f": "Koutouzov",
+      "frole": "général en chef russe, harcèle la retraite française"
     },
     {
       "q": "Quels facteurs causent la défaite de Napoléon en Russie ?",

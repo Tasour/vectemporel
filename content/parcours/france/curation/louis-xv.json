@@ -39,24 +39,6 @@
       }
     },
     {
-      "question": "Quel ministre gouverne de 1726 à 1743 ?",
-      "options": [
-        "Le cardinal de Fleury",
-        "Le duc de Bourbon",
-        "Le duc d'Orléans",
-        "Turgot"
-      ],
-      "answer": 0,
-      "evidence": "puis c'est son ancien précepteur, le cardinal de Fleury de juin 1726 à janvier 1743",
-      "kind": "person",
-      "why": {
-        "Le cardinal de Fleury": "Fleury, ancien précepteur du roi, gouverne dix-sept ans.",
-        "Le duc de Bourbon": "Le duc de Bourbon gouverne de 1723 à 1726.",
-        "Le duc d'Orléans": "Le duc d'Orléans assure la Régence jusqu'en 1723.",
-        "Turgot": "Turgot est ministre de Louis XVI."
-      }
-    },
-    {
       "question": "Quel duché la France acquiert-elle sous Fleury ?",
       "options": [
         "Lorraine",
@@ -157,6 +139,8 @@
       "answer": 0,
       "evidence": "Le duc de Bourbon lui succède de décembre 1723 à juin 1726",
       "kind": "person",
+      "f": "duc de Bourbon",
+      "frole": "ministre de 1723 à 1726",
       "why": {
         "Le duc de Bourbon": "Le duc de Bourbon dirige le gouvernement trois ans.",
         "Le cardinal de Fleury": "Fleury lui succède en 1726.",
@@ -180,6 +164,26 @@
         "Il est désigné par testament": "Aucun testament ne le désigne.",
         "Il est élu par les pairs": "La succession est héréditaire.",
         "Il est le fils aîné de Louis XIV": "Il est arrière-petit-fils, pas fils, de Louis XIV."
+      }
+    },
+    {
+      "question": "Quel ministre est le plus important du règne de Louis XV ?",
+      "options": [
+        "Choiseul",
+        "Fleury",
+        "Turgot",
+        "Mazarin"
+      ],
+      "answer": 0,
+      "evidence": "dont le plus important est Choiseul",
+      "kind": "person",
+      "f": "Choiseul",
+      "frole": "ministre le plus influent du règne",
+      "why": {
+        "Choiseul": "Choiseul conduit la diplomatie et prépare la guerre.",
+        "Fleury": "Fleury gouverne de 1726 à 1743.",
+        "Turgot": "Turgot sert sous Louis XVI.",
+        "Mazarin": "Mazarin gouverne sous Louis XIV."
       }
     }
   ]

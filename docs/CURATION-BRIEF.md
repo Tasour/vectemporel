@@ -87,3 +87,20 @@ la preuve, c'est la preuve ou la question qu'il faut changer.
 Travailler par lots de 5 blocs, valider le lot, puis continuer. Ne jamais
 inventer un fait : si l'article ne contient pas de quoi faire 10 questions
 utiles, en écrire 5 et le signaler dans le rapport de fin.
+
+## Figures emblématiques (règle produit)
+
+Chaque bloc incarne sa période par des visages.
+
+- **Objectif : 3 figures** par bloc de 10 questions. **Maximum 5.** Une seule
+  seulement si l'article ne contient réellement aucun individu nommé central.
+- Une question « figure » porte `f` (nom exact tel qu'écrit dans l'article) et
+  `frole` (rôle en quelques mots). Le nom doit apparaître **littéralement** dans
+  la phrase-preuve.
+- Les quatre options sont **quatre personnes du même rôle** (quatre rois, quatre
+  généraux, quatre ministres), toutes réelles et citées dans l'article.
+- Chaque option reçoit une explication qui dit ce que la personne a fait.
+- `node scripts/find-figures.mjs <pays> --only <id>` propose des candidats ;
+  `node scripts/attach-figures.mjs <pays>` annote les questions déjà écrites.
+- Le plafond de 3 questions temporelles reste : une figure remplace une question
+  faible, elle ne s'ajoute pas en onzième.

@@ -30,6 +30,7 @@
       "evidence": "sous le nom de Napoléon III",
       "kind": "person",
       "f": "Napoléon III",
+      "frole": "empereur des Français de 1852 à 1870",
       "why": {
         "Napoléon III": "Il prend le nom de Napoléon III.",
         "Louis-Napoléon Ier": "Napoléon II est le duc de Reichstadt, mort en 1832.",
@@ -48,6 +49,8 @@
       "answer": 0,
       "evidence": "qu'illustre la transformation de Paris sous l'autorité du préfet Georges Eugène Haussmann",
       "kind": "person",
+      "f": "Georges Eugène Haussmann",
+      "frole": "préfet de la Seine, transforme Paris",
       "why": {
         "Georges Eugène Haussmann": "Haussmann perce les grands boulevards.",
         "Jean-Baptiste Colbert": "Colbert agit au XVIIe siècle.",
@@ -92,21 +95,23 @@
       }
     },
     {
-      "question": "De qui Louis-Napoléon est-il le neveu ?",
+      "question": "Quel écrivain exprime une vive hostilité envers Napoléon III ?",
       "options": [
-        "L’Empereur",
-        "Louis XVIII",
-        "Charles X",
-        "Louis-Philippe"
+        "Victor Hugo",
+        "Stendhal",
+        "Prosper Mérimée",
+        "Pierre-Joseph Proudhon"
       ],
       "answer": 0,
-      "evidence": "neveu de l'Empereur, il est à la fois neveu et petit-fils de l'Impératrice Joséphine",
+      "evidence": "La vive hostilité de Victor Hugo à l'égard de Napoléon III, exprimée dans ses œuvres et sa correspondance, les multiples pamphlets et ouvrages critiques de divers auteurs",
       "kind": "person",
+      "f": "Victor Hugo",
+      "frole": "écrivain, adversaire de Napoléon III",
       "why": {
-        "L’Empereur": "Napoléon Ier est son oncle.",
-        "Louis XVIII": "Louis XVIII appartient aux Bourbons.",
-        "Charles X": "Charles X appartient aux Bourbons.",
-        "Louis-Philippe": "Louis-Philippe appartient aux Orléans."
+        "Victor Hugo": "Hugo attaque Napoléon III dans ses œuvres et sa correspondance.",
+        "Stendhal": "Stendhal est cité comme proche d'Eugénie de Montijo.",
+        "Prosper Mérimée": "Mérimée est également cité parmi les proches d'Eugénie.",
+        "Pierre-Joseph Proudhon": "Proudhon compte parmi les contacts du prince en 1848."
       }
     },
     {

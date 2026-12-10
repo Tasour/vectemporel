@@ -48,6 +48,7 @@
       "evidence": "la publication d'un pamphlet dreyfusard par Émile Zola, « J'accuse…! »",
       "kind": "person",
       "f": "Émile Zola",
+      "frole": "écrivain, publie « J'accuse… ! » en 1898",
       "why": {
         "Émile Zola": "Zola publie sa lettre ouverte dans L'Aurore.",
         "Victor Hugo": "Hugo meurt en 1885.",
@@ -66,6 +67,8 @@
       "answer": 0,
       "evidence": "autour de l'accusation de trahison faite au capitaine Alfred Dreyfus",
       "kind": "person",
+      "f": "Alfred Dreyfus",
+      "frole": "capitaine, accusé de trahison en 1894",
       "why": {
         "Alfred Dreyfus": "Dreyfus est condamné en 1894.",
         "Georges Picquart": "Picquart découvre la vérité.",
@@ -84,6 +87,8 @@
       "answer": 0,
       "evidence": "L'état-major refuse pourtant de revenir sur son jugement et affecte Picquart en Tunisie.",
       "kind": "person",
+      "f": "Picquart",
+      "frole": "colonel du contre-espionnage, découvre le vrai coupable",
       "why": {
         "Picquart": "Picquart identifie Esterhazy comme coupable.",
         "Dreyfus": "Dreyfus est la victime.",

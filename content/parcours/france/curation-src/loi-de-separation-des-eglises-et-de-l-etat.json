@@ -35,7 +35,8 @@
         "Clemenceau préside le Conseil en 1906.",
         "Waldeck-Rousseau gouverne jusqu'en 1902."
       ],
-      "f": "Aristide Briand"
+      "f": "Aristide Briand",
+      "frole": "député, rapporteur de la loi de 1905"
     },
     {
       "q": "Quel régime la loi de 1905 abroge-t-elle ?",
@@ -128,22 +129,24 @@
       ]
     },
     {
-      "q": "Quel philosophe des Lumières relance la question de la séparation ?",
+      "q": "Qui est porté au gouvernement par la poussée radicale de 1902 ?",
       "o": [
-        "John Locke",
-        "Rousseau",
-        "Voltaire",
-        "Montesquieu"
+        "Émile Combes",
+        "Aristide Briand",
+        "Pierre Waldeck-Rousseau",
+        "Émile Loubet"
       ],
       "a": 0,
-      "e": "À la suite de John Locke, les philosophes des Lumières relancent à travers l'Europe du XVIIIe siècle la question",
+      "e": "En 1902, Émile Combes, surnommé « le petit père Combes », ex-séminariste devenu athée et adversaire déterminé de la religion, est porté au gouvernement par une poussée radicale",
       "kind": "person",
       "w": [
-        "Locke écrit sur la tolérance religieuse.",
-        "Rousseau traite du contrat social.",
-        "Voltaire combat le fanatisme.",
-        "Montesquieu analyse les lois et les pouvoirs."
-      ]
+        "Combes annonce une politique « énergique de laïcité ».",
+        "Briand porte le rapport qui aboutit à la loi de 1905.",
+        "Waldeck-Rousseau a fait voter la loi de 1901.",
+        "Loubet est président de la République."
+      ],
+      "f": "Émile Combes",
+      "frole": "président du Conseil radical, applique la laïcité"
     },
     {
       "q": "Quel homme politique libéral se réconcilie avec les catholiques conservateurs ?",
@@ -161,7 +164,9 @@
         "Ferry organise l'école laïque.",
         "Gambetta défend la République opportuniste.",
         "Combes applique la loi avec fermeté."
-      ]
+      ],
+      "f": "Adolphe Thiers",
+      "frole": "homme d'État libéral, rassure les catholiques"
     },
     {
       "q": "Quel effet la polarisation de la société produit-elle ?",

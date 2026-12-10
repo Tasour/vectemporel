@@ -1,24 +1,6 @@
 {
   "questions": [
     {
-      "q": "Quelle est la première réunion des états généraux du royaume de France ?",
-      "o": [
-        "1302",
-        "1484",
-        "1614",
-        "1789"
-      ],
-      "a": 0,
-      "e": "Les États généraux de 1302-1303 se tiennent le 10 avril 1302",
-      "kind": "date",
-      "w": [
-        "1302 : première convocation des trois ordres par Philippe le Bel.",
-        "1484 : réunion sous Charles VIII, après la régence.",
-        "1614 : dernière réunion avant 1789.",
-        "1789 : celle de la Révolution."
-      ]
-    },
-    {
       "q": "Quand les états généraux de 1302 s'ouvrent-ils à Notre-Dame ?",
       "o": [
         "10 avril 1302",
@@ -40,20 +22,41 @@
       "q": "Quel roi convoque les états généraux de 1302 ?",
       "o": [
         "Philippe IV le Bel",
+        "Albert d'Autriche",
         "Louis IX",
-        "Philippe III le Hardi",
-        "Charles IV"
+        "Philippe Auguste"
       ],
       "a": 0,
       "e": "convoqués à la demande de Philippe IV le Bel pour asseoir sa légitimité",
       "kind": "person",
+      "f": "Philippe IV le Bel",
+      "frole": "roi qui convoque les états généraux",
       "w": [
-        "Philippe le Bel veut justifier l'impôt sur le clergé.",
-        "Louis IX est mort en 1270.",
-        "Philippe III le Hardi est son père.",
-        "Charles IV est son fils, roi en 1322."
+        "Il convoque l'assemblée pour légitimer l'impôt levé sur le clergé.",
+        "Boniface VIII le nomme roi de France en 1303, mais il refuse.",
+        "Souverain le plus puissant d'Europe, cité pour son tact face à l'Église.",
+        "À sa mort, le domaine royal génère seulement 450 000 livres par an."
+      ]
+    },
+    {
+      "q": "Quel pape affirme en 1302 la supériorité du pouvoir spirituel par la bulle Unam Sanctam ?",
+      "o": [
+        "Boniface VIII",
+        "Innocent III",
+        "Sylvestre II",
+        "Benoît XI"
       ],
-      "f": "Philippe IV le Bel"
+      "a": 0,
+      "e": "Cependant, en 1302, par la bulle Unam Sanctam, Boniface VIII déclare la supériorité du pouvoir spirituel sur le pouvoir temporel",
+      "kind": "person",
+      "f": "Boniface VIII",
+      "frole": "pape opposé à Philippe le Bel",
+      "w": [
+        "Il publie Unam Sanctam en 1302 et meurt après l'attentat d'Anagni.",
+        "Il instaure la théocratie pontificale au début du XIIIe siècle.",
+        "Élu en 999, il est le premier pape français.",
+        "Successeur de Boniface VIII, il meurt le 7 juillet 1304."
+      ]
     },
     {
       "q": "Quelle bulle de 1296 interdit d'imposer le clergé sans accord pontifical ?",
@@ -89,42 +92,6 @@
         "La gabelle frappe le sel.",
         "La taille frappe les roturiers.",
         "L'aide est un impôt féodal."
-      ]
-    },
-    {
-      "q": "Quel courant politique les états généraux de 1302 ouvrent-ils ?",
-      "o": [
-        "gallicanisme",
-        "Le jansénisme",
-        "Le protestantisme",
-        "La théocratie"
-      ],
-      "a": 0,
-      "e": "Cet événement peut-être considéré comme le point de départ du gallicanisme français",
-      "kind": "concept",
-      "w": [
-        "Le gallicanisme affirme l'indépendance du roi face à Rome.",
-        "Le jansénisme apparaît au XVIIe siècle.",
-        "Le protestantisme naît en 1517.",
-        "La théocratie est le pouvoir des clercs, l'inverse ici."
-      ]
-    },
-    {
-      "q": "Jusqu'à quel événement la papauté reste-t-elle sous contrôle français ?",
-      "o": [
-        "Grand Schisme de 1378",
-        "La Révolution de 1789",
-        "Le concile de Trente",
-        "La mort de Philippe le Bel"
-      ],
-      "a": 0,
-      "e": "jusqu'au Grand Schisme de 1378, tiendront la papauté sous contrôle permanent",
-      "kind": "event",
-      "w": [
-        "1378 : le Grand Schisme divise la papauté.",
-        "1789 est bien plus tardif.",
-        "Trente répond à la Réforme, au XVIe siècle.",
-        "1314 ne suffit pas : le contrôle continue après."
       ]
     },
     {
@@ -164,21 +131,59 @@
       ]
     },
     {
-      "q": "Vers quelle ville la papauté se déplace-t-elle au XIVe siècle ?",
+      "q": "Quel courant politique les états généraux de 1302 ouvrent-ils ?",
       "o": [
-        "Avignon",
-        "Lyon",
-        "Bordeaux",
-        "Reims"
+        "gallicanisme",
+        "Le jansénisme",
+        "Le protestantisme",
+        "La théocratie"
       ],
       "a": 0,
-      "e": "pour que la papauté se déplace de Rome à Avignon, plus proche de Paris",
-      "kind": "place",
+      "e": "Cet événement peut-être considéré comme le point de départ du gallicanisme français",
+      "kind": "concept",
       "w": [
-        "Avignon accueille la papauté de 1309 à 1377.",
-        "Paris n'accueille jamais le pape en résidence.",
-        "Lyon accueille des conciles, pas la papauté.",
-        "Rome reste la ville du pape, quittée puis retrouvée."
+        "Le gallicanisme affirme l'indépendance du roi face à Rome.",
+        "Le jansénisme apparaît au XVIIe siècle.",
+        "Le protestantisme naît en 1517.",
+        "La théocratie est le pouvoir des clercs, l'inverse ici."
+      ]
+    },
+    {
+      "q": "Jusqu'à quel événement la papauté reste-t-elle sous contrôle français ?",
+      "o": [
+        "Grand Schisme de 1378",
+        "La Révolution de 1789",
+        "Le concile de Trente",
+        "La mort de Philippe le Bel"
+      ],
+      "a": 0,
+      "e": "jusqu'au Grand Schisme de 1378, tiendront la papauté sous contrôle permanent",
+      "kind": "event",
+      "w": [
+        "1378 : le Grand Schisme divise la papauté.",
+        "1789 est bien plus tardif.",
+        "Trente répond à la Réforme, au XVIe siècle.",
+        "1314 ne suffit pas : le contrôle continue après."
+      ]
+    },
+    {
+      "q": "Quel prélat est porté à la tête de l'Église à Pérouse en 1305 ?",
+      "o": [
+        "Clément V",
+        "Boniface VIII",
+        "Benoît XI",
+        "Innocent III"
+      ],
+      "a": 0,
+      "e": "Le 5 juin 1305, les cardinaux, réunis en conclave à Pérouse, portent à la tête de l'Église Bertrand de Got qui choisit le nom de Clément V.",
+      "kind": "person",
+      "f": "Clément V",
+      "frole": "pape élu à Pérouse en 1305",
+      "w": [
+        "Bertrand de Got, élu en 1305, décide en 1309 de s'établir à Avignon.",
+        "Il meurt à Rome le 11 octobre 1303, un mois après Anagni.",
+        "Élu après lui, il annule les mesures qui vexaient le roi.",
+        "Un siècle plus tôt, il prétendait soumettre les rois à son autorité."
       ]
     }
   ]

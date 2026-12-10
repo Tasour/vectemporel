@@ -53,7 +53,8 @@
         "Anatole France soutient Dreyfus, sans ce texte.",
         "Lazare enquête dès 1896, avant Zola."
       ],
-      "f": "Émile Zola"
+      "f": "Émile Zola",
+      "frole": "écrivain, publie « J'accuse… ! » en 1898"
     },
     {
       "q": "Quel capitaine est accusé de trahison ?",
@@ -71,7 +72,9 @@
         "Picquart découvre la vérité.",
         "Esterhazy est le vrai coupable.",
         "Mathieu est le frère qui se bat pour l'innocence."
-      ]
+      ],
+      "f": "Alfred Dreyfus",
+      "frole": "capitaine, accusé de trahison en 1894"
     },
     {
       "q": "Quel officier est affecté en Tunisie pour l'écarter ?",
@@ -89,7 +92,9 @@
         "Dreyfus est la victime.",
         "Esterhazy est le traître.",
         "Maurras est un antidreyfusard."
-      ]
+      ],
+      "f": "Picquart",
+      "frole": "colonel du contre-espionnage, découvre le vrai coupable"
     },
     {
       "q": "De quelle origine est la famille de Dreyfus ?",

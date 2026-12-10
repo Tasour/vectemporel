@@ -4,19 +4,21 @@
       "q": "Quel pape couronne Charlemagne empereur en 800 ?",
       "o": [
         "Léon III",
-        "Adrien Ier",
+        "Zacharie",
         "Étienne II",
-        "Benoît XIV"
+        "Grégoire III"
       ],
       "a": 0,
       "e": "il doit cependant son nom à son fils, Carolus Magnus ou Charlemagne, couronné empereur par le pape Léon III en 800",
       "kind": "person",
       "w": [
-        "Léon III place la couronne sur Charlemagne, à Rome, à Noël 800.",
-        "Adrien Ier est mort en 795.",
-        "Étienne II sacre Pépin le Bref en 754.",
-        "Benoît XIV tolère le culte de Charlemagne au XVIIIe siècle."
-      ]
+        "Il couronne Charlemagne empereur romain d'Occident en 800.",
+        "En 750, il autorise Pépin à prendre la couronne de Childéric III.",
+        "Successeur de Zacharie, il demande l'aide de Pépin contre les Lombards.",
+        "Il soutient l'Église romaine contre les iconoclastes byzantins."
+      ],
+      "f": "Léon III",
+      "frole": "pape qui couronne Charlemagne en 800"
     },
     {
       "q": "Quel empereur marque la fin de l'Empire carolingien en 924 ?",
@@ -30,29 +32,31 @@
       "e": "de l'empereur Bérenger Ier de Frioul, petit-fils de Louis le Pieux",
       "kind": "person",
       "w": [
-        "Bérenger Ier de Frioul est assassiné en 924.",
-        "Charles le Gros meurt en 888, avant lui.",
-        "Otton Ier relance l'Empire en 962.",
-        "Louis le Pieux meurt en 840."
+        "Assassiné le 7 avril 924, il est le dernier empereur carolingien.",
+        "Il meurt en 877 ; son règne marque l'apogée artistique carolingienne.",
+        "Couronné en 962, il ouvre la série des empereurs germaniques.",
+        "Il reçoit la Francie médiane et veut faire valoir son titre sur ses frères."
       ]
     },
     {
       "q": "Qui reçoit le titre impérial en 962, fondant le Saint-Empire romain germanique ?",
       "o": [
         "Otton Ier",
-        "Bérenger Ier",
-        "Charles III le Gros",
-        "Lothaire Ier"
+        "Bérenger Ier de Frioul",
+        "Charles le Chauve",
+        "Louis le Pieux"
       ],
       "a": 0,
       "e": "le couronnement, le 2 février 962-, d'Otton Ier par le pape Jean XII",
       "kind": "person",
       "w": [
-        "Otton Ier, roi de Germanie, est couronné empereur à Rome.",
-        "Bérenger Ier est le dernier empereur carolingien.",
-        "Charles III le Gros réunit brièvement l'Empire en 885.",
-        "Lothaire Ier reçoit la Francie médiane en 843."
-      ]
+        "Couronné à Rome en 962, il donne naissance au Saint-Empire germanique.",
+        "Assassiné le 7 avril 924, il est le dernier empereur carolingien.",
+        "Il meurt en 877 ; son règne marque l'apogée artistique carolingienne.",
+        "Fils de Charlemagne, il partage l'Empire entre ses trois fils."
+      ],
+      "f": "Otton Ier",
+      "frole": "empereur couronné en 962, fondateur du Saint-Empire"
     },
     {
       "q": "Quelle part de l'Empire revient à l'ouest après le partage de 843 ?",
@@ -127,23 +131,24 @@
       ]
     },
     {
-      "q": "Quel roi amorce la dynastie carolingienne avant Charlemagne ?",
+      "q": "Quel souverain ouvre la deuxième dynastie des rois de France ?",
       "o": [
         "Pépin le Bref",
-        "Charles Martel",
         "Childéric III",
-        "Clotaire IV"
+        "Charlemagne",
+        "Louis le Pieux"
       ],
       "a": 0,
       "e": "Amorcé par Pépin le Bref, premier souverain de cette deuxième dynastie des rois de France",
       "kind": "person",
       "w": [
-        "Pépin le Bref prend le titre royal en 751.",
-        "Charles Martel gouverne sans être roi.",
-        "Childéric III est le dernier Mérovingien.",
-        "Clotaire IV est un roi mérovingien fictif ou obscur."
+        "Élu roi en 751 après avoir déposé Childéric III.",
+        "Dernier Mérovingien, il est déposé par Pépin en novembre 751.",
+        "Fils de Pépin, il est couronné empereur en 800.",
+        "Fils de Charlemagne, il lui succède et partage l'Empire."
       ],
-      "f": "Pépin le Bref"
+      "f": "Pépin le Bref",
+      "frole": "premier roi carolingien, en 751"
     },
     {
       "q": "Quel royaume renaît au sud de la Francie médiane ?",

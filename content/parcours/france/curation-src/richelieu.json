@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Richelieu devient-il principal ministre d'État de Louis XIII ?",
+      "o": [
+        "1624",
+        "1622",
+        "1635",
+        "1642"
+      ],
+      "a": 0,
+      "e": "devient principal ministre d'État de Louis XIII en 1624",
+      "kind": "date",
+      "w": [
+        "1624 marque son entrée durable au Conseil du roi.",
+        "1622 est l'année où il est créé cardinal.",
+        "1635 est l'année de la fondation de l'Académie française.",
+        "1642 est l'année de sa mort."
+      ]
+    },
+    {
+      "q": "Qui entre au Conseil du roi le 29 avril 1624 avec la protection de la reine mère ?",
+      "o": [
+        "Richelieu",
+        "Mazarin",
+        "Concini",
+        "Luynes"
+      ],
+      "a": 0,
+      "e": "Ce n'est que le 29 avril 1624 que Richelieu entre de nouveau au Conseil du roi, avec la protection de la reine mère.",
+      "kind": "person",
+      "f": "Richelieu",
+      "frole": "principal ministre de Louis XIII",
+      "w": [
+        "Richelieu revient au Conseil grâce à Marie de Médicis et y reste jusqu'en 1642.",
+        "Mazarin lui succède en 1643.",
+        "Concini est exécuté en 1617.",
+        "Luynes est le favori de Louis XIII qui écarte la reine mère."
+      ]
+    },
+    {
+      "q": "De quel roi Richelieu est-il le principal ministre ?",
+      "o": [
+        "Louis XIII",
+        "Louis XIV",
+        "Henri IV",
+        "Henri III"
+      ],
+      "a": 0,
+      "e": "devient principal ministre d'État de Louis XIII en 1624",
+      "kind": "person",
+      "f": "Louis XIII",
+      "frole": "roi qui nomme Richelieu",
+      "w": [
+        "Louis XIII gouverne avec Richelieu de 1624 à 1642.",
+        "Louis XIV règne après lui, avec Mazarin puis seul.",
+        "Henri IV est assassiné en 1610.",
+        "Louis XII règne au début du XVIe siècle."
+      ]
+    },
+    {
+      "q": "Qui succède à Richelieu en 1642 ?",
+      "o": [
+        "Mazarin",
+        "Séguier",
+        "Concini",
+        "Luynes"
+      ],
+      "a": 0,
+      "e": "Il reste en fonction jusqu'à sa mort, en 1642, date à laquelle le cardinal Mazarin lui succède.",
+      "kind": "person",
+      "f": "Mazarin",
+      "frole": "successeur de Richelieu",
+      "w": [
+        "Mazarin est recommandé par Richelieu et gouverne de 1643 à 1661.",
+        "Séguier est chancelier de France, pas ministre principal.",
+        "Concini est mort en 1617.",
+        "Luynes est mort en 1621."
+      ]
+    },
+    {
+      "q": "Quelle part de la population de La Rochelle meurt pendant le siège ?",
+      "o": [
+        "Quatre cinquièmes",
+        "La moitié",
+        "Le tiers",
+        "Le quart"
+      ],
+      "a": 0,
+      "e": "La Rochelle résiste pendant plus d’une année au prix de la mort des quatre cinquièmes de sa population.",
+      "kind": "number",
+      "w": [
+        "Quatre habitants sur cinq périssent pendant le siège.",
+        "La moitié sous-estime l'hécatombe.",
+        "Le tiers sous-estime l'hécatombe.",
+        "Le quart sous-estime fortement l'hécatombe."
+      ]
+    },
+    {
+      "q": "En quelle année Richelieu fonde-t-il l'Académie française ?",
+      "o": [
+        "1635",
+        "1624",
+        "1622",
+        "1642"
+      ],
+      "a": 0,
+      "e": "le fait le plus connu est la fondation en 1635 de l'Académie française",
+      "kind": "date",
+      "w": [
+        "L'Académie française est fondée en 1635.",
+        "1624 est son entrée au Conseil.",
+        "1622 est son cardinalat.",
+        "1642 est sa mort."
+      ]
+    },
+    {
+      "q": "À quoi est consacrée l'Académie française fondée par Richelieu ?",
+      "o": [
+        "Questions concernant la langue française",
+        "La censure des mœurs",
+        "La formation des magistrats",
+        "Le recensement de la noblesse"
+      ],
+      "a": 0,
+      "e": "société responsable des questions concernant la langue française",
+      "kind": "concept",
+      "w": [
+        "L'Académie travaille à fixer et purifier la langue française.",
+        "La censure des mœurs relève des tribunaux ecclésiastiques.",
+        "Les magistrats se forment dans les universités.",
+        "Le recensement de la noblesse relève des intendants."
+      ]
+    },
+    {
+      "q": "Contre quelle maison Richelieu lutte-t-il à l'extérieur ?",
+      "o": [
+        "Habsbourg",
+        "Bourbon",
+        "Orléans",
+        "Condé"
+      ],
+      "a": 0,
+      "e": "En lutte à l'extérieur contre la Maison de Habsbourg dont les possessions encerclent le royaume de France",
+      "kind": "concept",
+      "w": [
+        "Les Habsbourg encerclent la France par l'Espagne et l'Empire.",
+        "Les Bourbon sont la maison du roi.",
+        "Les Orléans sont une branche cadette du royaume.",
+        "Les Condé sont une branche princière française."
+      ]
+    },
+    {
+      "q": "Combien de temps La Rochelle résiste-t-elle au siège ?",
+      "o": [
+        "Plus d'une année",
+        "Trois mois",
+        "Six mois",
+        "Deux ans"
+      ],
+      "a": 0,
+      "e": "La Rochelle résiste pendant plus d’une année",
+      "kind": "number",
+      "w": [
+        "Le siège dure plus d'un an, jusqu'en octobre 1628.",
+        "Trois mois est très en dessous de la réalité.",
+        "Six mois est en dessous de la réalité.",
+        "Deux ans dépasse la durée réelle."
+      ]
+    },
+    {
+      "q": "Quel épisode de 1630 oppose Richelieu à la reine mère ?",
+      "o": [
+        "La journée des Dupes",
+        "La Fronde",
+        "La conspiration de Chalais",
+        "Le siège de La Rochelle"
+      ],
+      "a": 0,
+      "e": "Au cours de la journée des Dupes (1630), elle exige du roi la destitution du cardinal qu’elle juge trop indépendant.",
+      "kind": "event",
+      "w": [
+        "La journée des Dupes voit le roi confirmer Richelieu contre sa mère.",
+        "La Fronde éclate sous la minorité de Louis XIV.",
+        "La conspiration de Chalais date de 1626.",
+        "Le siège de La Rochelle date de 1627-1628."
+      ]
+    }
+  ]
+}

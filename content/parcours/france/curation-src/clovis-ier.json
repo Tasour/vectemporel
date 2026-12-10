@@ -16,7 +16,9 @@
         "Clotaire Ier est son plus jeune fils, qui réunifie le royaume.",
         "Mérovée est un ancêtre semi-légendaire, grand-père présumé.",
         "Pharamond appartient à la légende, pas à la généalogie attestée."
-      ]
+      ],
+      "f": "Childéric Ier",
+      "frole": "père de Clovis, roi des Francs saliens"
     },
     {
       "q": "De quelle dynastie Clovis est-il issu ?",
@@ -88,7 +90,9 @@
         "Alaric II est roi des Wisigoths, à Toulouse.",
         "Aetius est le général romain vainqueur d'Attila, mort en 454.",
         "Childéric Ier est le père de Clovis, roi à Tournai."
-      ]
+      ],
+      "f": "Syagrius",
+      "frole": "dernier chef romain du domaine de Soissons"
     },
     {
       "q": "Quel évêque raconte le règne de Clovis ?",
@@ -107,7 +111,8 @@
         "Avit de Vienne écrit une lettre sur le baptême, pas une histoire.",
         "Fortunat est un poète, auteur d'éloges, pas de chroniques."
       ],
-      "f": "Grégoire de Tours"
+      "f": "Grégoire de Tours",
+      "frole": "évêque qui raconte le règne de Clovis"
     },
     {
       "q": "Quelle était la langue maternelle de Clovis ?",

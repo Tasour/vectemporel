@@ -103,6 +103,8 @@
       "answer": 0,
       "evidence": "un attentat à l'arquebuse, attribué à un certain Maurevert, est perpétré contre Gaspard de Coligny",
       "kind": "person",
+      "f": "Gaspard de Coligny",
+      "frole": "amiral protestant visé",
       "why": {
         "Gaspard de Coligny": "Coligny est blessé, puis tué lors du massacre.",
         "Henri de Navarre": "Henri de Navarre échappe au massacre en se convertissant.",
@@ -147,24 +149,6 @@
       }
     },
     {
-      "question": "Quel clan s'oppose à la maison de Guise ?",
-      "options": [
-        "Châtillon-Montmorency",
-        "Les Bourbons",
-        "Les Valois",
-        "Les Lorraine"
-      ],
-      "answer": 0,
-      "evidence": "notamment de la vendetta entre la maison de Guise, catholique, et le clan des Châtillon-Montmorency",
-      "kind": "person",
-      "why": {
-        "Châtillon-Montmorency": "Les Châtillon-Montmorency, catholiques modérés et protestants.",
-        "Les Bourbons": "Les Bourbons règnent à partir de 1589.",
-        "Les Valois": "Les Valois sont la dynastie régnante.",
-        "Les Lorraine": "Les Lorraine sont la maison des Guise."
-      }
-    },
-    {
       "question": "À combien d'autres villes le massacre s'étend-il ?",
       "options": [
         "Plus d'une vingtaine",
@@ -180,6 +164,26 @@
         "Deux ou trois": "Deux ou trois villes sous-estiment l'ampleur.",
         "Une seule": "Une seule ville est faux : le massacre se diffuse.",
         "Une centaine": "Une centaine dépasse les estimations."
+      }
+    },
+    {
+      "question": "Qui la tradition historiographique désigne-t-elle avec Charles IX comme responsable du massacre ?",
+      "options": [
+        "Catherine de Médicis",
+        "Jeanne d'Albret",
+        "Marguerite de Valois",
+        "Henri de Guise"
+      ],
+      "answer": 0,
+      "evidence": "la tradition historiographique a fait du roi Charles IX et de sa mère, Catherine de Médicis, les principaux responsables du massacre",
+      "kind": "person",
+      "f": "Catherine de Médicis",
+      "frole": "reine mère accusée par la tradition",
+      "why": {
+        "Catherine de Médicis": "La tradition fait de Catherine de Médicis l'instigatrice du massacre.",
+        "Jeanne d'Albret": "Jeanne d'Albret est la mère d'Henri de Navarre.",
+        "Marguerite de Valois": "Marguerite de Valois épouse Henri de Navarre.",
+        "Henri de Guise": "Henri de Guise est un chef catholique."
       }
     }
   ]

@@ -34,7 +34,9 @@
         "Frédéric-Guillaume Ier est son père, mort en 1740.",
         "Charles VI est empereur, mort en 1740.",
         "Marie-Thérèse est impératrice, pas roi de Prusse."
-      ]
+      ],
+      "f": "Frédéric II",
+      "frole": "roi de Prusse"
     },
     {
       "q": "À quel pays la France est-elle alliée pendant la guerre de Sept Ans ?",
@@ -52,24 +54,6 @@
         "La Prusse est l'adversaire de la France.",
         "La Grande-Bretagne combat la France.",
         "La Russie rejoint l'Autriche, pas la France."
-      ]
-    },
-    {
-      "q": "Quel pays est allié à la Grande-Bretagne pendant la guerre de Sept Ans ?",
-      "o": [
-        "La Prusse",
-        "L'Autriche",
-        "L'Espagne",
-        "La Saxe"
-      ],
-      "a": 0,
-      "e": "la Grande-Bretagne alliée à la Prusse",
-      "kind": "person",
-      "w": [
-        "La Prusse reçoit les subsides britanniques.",
-        "L'Autriche combat la Prusse.",
-        "L'Espagne rejoint la France en 1762.",
-        "La Saxe est envahie par la Prusse."
       ]
     },
     {
@@ -109,24 +93,6 @@
       ]
     },
     {
-      "q": "Quel empire colonial la guerre fait-elle presque disparaître ?",
-      "o": [
-        "Le premier empire colonial français",
-        "L'empire colonial britannique",
-        "L'empire espagnol",
-        "L'empire portugais"
-      ],
-      "a": 0,
-      "e": "il fait presque entièrement disparaître le premier empire colonial français",
-      "kind": "concept",
-      "w": [
-        "La France perd le Canada et l'Inde.",
-        "La Grande-Bretagne sort renforcée.",
-        "L'Espagne perd peu de chose à ce traité.",
-        "Le Portugal reste allié britannique."
-      ]
-    },
-    {
       "q": "Sur quel continent la guerre est-elle aussi livrée ?",
       "o": [
         "Inde",
@@ -163,23 +129,64 @@
       ]
     },
     {
-      "q": "Quel historien fixe l'appellation « guerre de Sept Ans » à partir de 1789 ?",
+      "q": "Qui commande en chef les Français en Amérique du Nord ?",
       "o": [
-        "Johann Wilhelm von Archenholz",
-        "Ranke",
-        "Mommsen",
-        "Voltaire"
+        "Louis-Joseph de Montcalm",
+        "John Campbell",
+        "William Pitt",
+        "Frédéric II"
       ],
       "a": 0,
-      "e": "son utilisation par l'historien allemand Johann Wilhelm von Archenholz",
+      "e": "pour les Français Louis-Joseph de Montcalm, en remplacement du général Dieskau, prisonnier",
       "kind": "person",
+      "f": "Louis-Joseph de Montcalm",
+      "frole": "commandant en chef français en Amérique",
       "w": [
-        "Archenholz publie son histoire de la guerre en 1789.",
-        "Ranke écrit au XIXe siècle.",
-        "Mommsen est un historien de Rome.",
-        "Voltaire écrit sur Louis XIV et Charles XII."
+        "Montcalm commande les troupes françaises en Nouvelle-France.",
+        "Campbell, comte de Loudon, commande les Britanniques.",
+        "Pitt dirige la stratégie britannique.",
+        "Frédéric II est roi de Prusse."
+      ]
+    },
+    {
+      "q": "Quelle impératrice dirige l'Autriche depuis 1740 ?",
+      "o": [
+        "Marie-Thérèse",
+        "Élisabeth",
+        "Louis XV",
+        "Frédéric II"
       ],
-      "f": "Johann Wilhelm von Archenholz"
+      "a": 0,
+      "e": "L'Autriche est depuis 1740 dirigée par Marie-Thérèse",
+      "kind": "person",
+      "f": "Marie-Thérèse",
+      "frole": "impératrice d'Autriche",
+      "w": [
+        "Marie-Thérèse dirige l'Autriche et veut reprendre la Silésie.",
+        "Élisabeth est impératrice de Russie.",
+        "Louis XV est roi de France.",
+        "Frédéric II est roi de Prusse."
+      ]
+    },
+    {
+      "q": "Quel roi de France s'allie à l'Autriche en 1756 ?",
+      "o": [
+        "Louis XV",
+        "Louis XIV",
+        "Louis XVI",
+        "Louis XIII"
+      ],
+      "a": 0,
+      "e": "Louis XV se résout à un renversement d'alliance au profit de l'Autriche",
+      "kind": "person",
+      "f": "Louis XV",
+      "frole": "roi de France pendant la guerre",
+      "w": [
+        "Louis XV renverse ses alliances au profit de l'Autriche.",
+        "Louis XIV est mort en 1715.",
+        "Louis XVI règne à partir de 1774.",
+        "Louis XIII a régné au début du XVIIe siècle."
+      ]
     }
   ]
 }

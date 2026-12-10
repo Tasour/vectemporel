@@ -21,24 +21,6 @@
       ]
     },
     {
-      "q": "Depuis quand le Conseil constitutionnel reconnaît-il sa valeur constitutionnelle ?",
-      "o": [
-        "Depuis 1971",
-        "Depuis 1789",
-        "Depuis 1958",
-        "Depuis 2000"
-      ],
-      "a": 0,
-      "e": "Sa valeur constitutionnelle est reconnue par le Conseil constitutionnel depuis 1971.",
-      "kind": "event",
-      "w": [
-        "1971 : décision Liberté d'association.",
-        "1789 : c'est son adoption.",
-        "1958 : c'est la Constitution de la Ve République.",
-        "2000 : aucune décision fondatrice cette année-là."
-      ]
-    },
-    {
       "q": "Par quel préambule de Constitution la Déclaration est-elle visée ?",
       "o": [
         "4 octobre 1958",
@@ -68,7 +50,7 @@
       "e": "Le Préambule, ajouté au projet de Champion de Cicé, a été rédigé par Mirabeau et Jean-Joseph Mounier.",
       "kind": "person",
       "f": "Champion de Cicé",
-      "frole": "député auteur du projet de déclaration retenu",
+      "frole": "auteur du projet servant de base au préambule",
       "w": [
         "Son projet reçoit le préambule de Mirabeau et Mounier.",
         "La Fayette présente le premier projet, en juillet 1789.",
@@ -92,24 +74,6 @@
         "La Fayette et Sieyès ont d'autres projets.",
         "Target et Gouges-Cartou proposent des projets de déclaration.",
         "Champion de Cicé fournit le projet auquel le préambule est ajouté."
-      ]
-    },
-    {
-      "q": "Quelle place la Déclaration occupe-t-elle dans la hiérarchie des normes ?",
-      "o": [
-        "Au plus haut niveau de la hiérarchie",
-        "Au niveau des lois ordinaires",
-        "Au niveau des règlements",
-        "En dessous des traités"
-      ],
-      "a": 0,
-      "e": "se placent avec la constitution au plus haut niveau de la hiérarchie des normes en France",
-      "kind": "concept",
-      "w": [
-        "Elle a valeur constitutionnelle depuis 1971.",
-        "Une loi ordinaire peut être censurée si elle la viole.",
-        "Les règlements lui sont inférieurs.",
-        "Les traités s'inscrivent sous la Constitution."
       ]
     },
     {
@@ -167,21 +131,63 @@
       ]
     },
     {
-      "q": "Combien de textes le préambule de 1958 vise-t-il ?",
+      "q": "Quel député propose un article sur le droit naturel d'être armé ?",
       "o": [
-        "Trois textes",
-        "Un texte",
-        "Cinq textes",
-        "Sept textes"
+        "Mirabeau",
+        "Sieyès",
+        "Target",
+        "Mounier"
       ],
       "a": 0,
-      "e": "La Déclaration est un des trois textes visés par le préambule de la Constitution française du 4 octobre 1958.",
-      "kind": "number",
+      "e": "Honoré-Gabriel Riqueti de Mirabeau propose en particulier un article sur le « droit naturel qu'a tout citoyen d'être armé »",
+      "kind": "person",
+      "f": "Mirabeau",
+      "frole": "député auteur d'un article",
       "w": [
-        "Trois textes : Déclaration de 1789, préambule de 1946, charte de l'environnement.",
-        "Un seul serait incomplet.",
-        "Cinq dépasse le nombre prévu.",
-        "Sept n'a aucun fondement."
+        "Mirabeau défend le droit des citoyens à porter les armes.",
+        "Sieyès inspire l'article 3 sur la souveraineté.",
+        "Target rédige un projet de déclaration.",
+        "Mounier rédige le Préambule avec Mirabeau."
+      ]
+    },
+    {
+      "q": "Quel député propose de confier la souveraineté à la nation dans un célèbre pamphlet ?",
+      "o": [
+        "Sieyès",
+        "Mirabeau",
+        "Target",
+        "Mounier"
+      ],
+      "a": 0,
+      "e": "du célèbre pamphlet de l'abbé Sieyès, qui propose de confier la souveraineté à la nation",
+      "kind": "person",
+      "f": "Sieyès",
+      "frole": "théoricien de la souveraineté nationale",
+      "w": [
+        "Sieyès fait de la nation une entité abstraite souveraine.",
+        "Mirabeau défend le droit d'être armé.",
+        "Target est l'auteur d'un projet de déclaration.",
+        "Mounier rédige le Préambule."
+      ]
+    },
+    {
+      "q": "Qui écrit en 1791 une Déclaration des droits de la femme et de la citoyenne ?",
+      "o": [
+        "Olympe de Gouges",
+        "Sieyès",
+        "Mirabeau",
+        "Target"
+      ],
+      "a": 0,
+      "e": "Olympe de Gouges écrit en 1791 la Déclaration des droits de la femme et de la citoyenne, pastiche de la Déclaration de 1789.",
+      "kind": "person",
+      "f": "Olympe de Gouges",
+      "frole": "autrice de la Déclaration des droits de la femme",
+      "w": [
+        "Olympe de Gouges pastiche la Déclaration de 1789.",
+        "Sieyès est l'auteur d'un pamphlet sur la nation.",
+        "Mirabeau propose un article sur l'armement.",
+        "Target rédige un projet de déclaration."
       ]
     }
   ]

@@ -39,22 +39,24 @@
       ]
     },
     {
-      "q": "Quel général commande l'armée alliée à Waterloo ?",
+      "q": "Quel chef de guerre abdique le 22 juin 1815 après Waterloo ?",
       "o": [
-        "Le duc de Wellington",
-        "Le maréchal Blücher",
-        "Le prince d'Orange",
-        "Lord Nelson"
+        "Napoléon",
+        "Wellington",
+        "Blücher",
+        "Grouchy"
       ],
       "a": 0,
-      "e": "à l'armée des Alliés, dirigée par le duc de Wellington",
+      "e": "Napoléon dut en effet abdiquer quatre jours plus tard à son retour à Paris, le 22 juin, privé de soutien politique.",
       "kind": "person",
       "w": [
-        "Wellington commande les Britanniques et leurs alliés.",
-        "Blücher commande les Prussiens, qui arrivent en renfort.",
-        "Le prince d'Orange commande un corps néerlandais.",
-        "Nelson meurt à Trafalgar en 1805."
-      ]
+        "Napoléon abdique le 22 juin 1815, quatre jours après la bataille.",
+        "Wellington commande l'armée des Alliés.",
+        "Blücher commande l'armée prussienne qui rejoint le champ de bataille.",
+        "Grouchy poursuit les Prussiens sans les rattraper."
+      ],
+      "f": "Napoléon",
+      "frole": "empereur des Français, vaincu à Waterloo"
     },
     {
       "q": "Quel maréchal prussien rejoint la bataille ?",
@@ -72,7 +74,9 @@
         "Gneisenau est son chef d'état-major.",
         "Moltke est un maréchal du XIXe siècle tardif.",
         "Yorck commande un corps prussien, moins décisif ici."
-      ]
+      ],
+      "f": "Blücher",
+      "frole": "maréchal prussien, rejoint Wellington en fin de journée"
     },
     {
       "q": "En quel mois Napoléon abdique-t-il après Waterloo ?",

@@ -1,24 +1,6 @@
 {
   "questions": [
     {
-      "question": "Quand a lieu la cérémonie du sacre de Napoléon ?",
-      "options": [
-        "2 décembre 1804",
-        "Le 18 mai 1804",
-        "Le 4 mai 1804",
-        "Le 2 décembre 1805"
-      ],
-      "answer": 0,
-      "evidence": "a lieu, le dimanche 2 décembre 1804, à Notre-Dame de Paris",
-      "kind": "event",
-      "why": {
-        "2 décembre 1804": "2 décembre 1804 : sacre à Notre-Dame.",
-        "Le 18 mai 1804": "18 mai 1804 : proclamation de l'Empire.",
-        "Le 4 mai 1804": "4 mai 1804 : sénatus-consulte promulgué.",
-        "Le 2 décembre 1805": "2 décembre 1805 : Austerlitz."
-      }
-    },
-    {
       "question": "Où le sacre est-il célébré ?",
       "options": [
         "À Notre-Dame de Paris",
@@ -48,6 +30,7 @@
       "evidence": "La cérémonie religieuse du sacre, officiée par le pape Pie VII",
       "kind": "person",
       "f": "Pie VII",
+      "frole": "pape qui officie au sacre",
       "why": {
         "Pie VII": "Pie VII vient à Paris pour la cérémonie.",
         "Léon XII": "Pie VI meurt en 1799.",
@@ -66,6 +49,8 @@
       "answer": 0,
       "evidence": "sous le titre de Napoléon du 18 mai 1804",
       "kind": "event",
+      "f": "Napoléon",
+      "frole": "empereur proclamé puis sacré",
       "why": {
         "18 mai 1804": "18 mai 1804 : proclamation par le Sénat.",
         "Le 2 décembre 1804": "2 décembre 1804 : c'est le sacre.",
@@ -84,6 +69,8 @@
       "answer": 0,
       "evidence": "le peintre Jacques-Louis David en fait deux tableaux",
       "kind": "person",
+      "f": "Jacques-Louis David",
+      "frole": "peintre du sacre",
       "why": {
         "Jacques-Louis David": "David peint Le Sacre de Napoléon.",
         "Jean-Antoine Gros": "Gros peint les batailles napoléoniennes.",
@@ -146,24 +133,6 @@
       }
     },
     {
-      "question": "Où Pie VII séjourne-t-il avant la cérémonie ?",
-      "options": [
-        "Fontainebleau",
-        "À Versailles",
-        "À Saint-Cloud",
-        "À Compiègne"
-      ],
-      "answer": 0,
-      "evidence": "Accueilli au château de Fontainebleau avec les honneurs militaires dus aux chefs d'État, le pape y reste pendant quatre jours.",
-      "kind": "place",
-      "why": {
-        "Fontainebleau": "Fontainebleau accueille le pape quatre jours.",
-        "À Versailles": "Versailles n'abrite plus la cour.",
-        "À Saint-Cloud": "Saint-Cloud est une résidence de pouvoir, sans ce séjour.",
-        "À Compiègne": "Compiègne sert pour d'autres séjours."
-      }
-    },
-    {
       "question": "Quelle condition Pie VII pose-t-il pour assister au sacre ?",
       "options": [
         "Un certificat de mariage catholique",
@@ -179,6 +148,46 @@
         "Le retour de l'Alsace": "L'Alsace n'est pas en cause.",
         "La restitution des États pontificaux": "Les États pontificaux ne sont pas l'objet de cette exigence.",
         "Le couronnement à Rome": "Le sacre a lieu à Paris, non à Rome."
+      }
+    },
+    {
+      "question": "Qui commande le cortège impérial le jour du sacre ?",
+      "options": [
+        "Joachim Murat",
+        "Talleyrand",
+        "Cambacérès",
+        "Berthier"
+      ],
+      "answer": 0,
+      "evidence": "le cortège impérial commandé par le maréchal Joachim Murat",
+      "kind": "person",
+      "f": "Joachim Murat",
+      "frole": "maréchal commandant le cortège",
+      "why": {
+        "Joachim Murat": "Murat, maréchal d'Empire, commande le cortège.",
+        "Talleyrand": "Talleyrand assiste au mariage religieux.",
+        "Cambacérès": "Cambacérès discute les détails de la cérémonie.",
+        "Berthier": "Berthier assiste au mariage."
+      }
+    },
+    {
+      "question": "Qui Napoléon sacre-t-il impératrice lors de la cérémonie ?",
+      "options": [
+        "Joséphine",
+        "Talleyrand",
+        "Cambacérès",
+        "Murat"
+      ],
+      "answer": 0,
+      "evidence": "représentant en fait le moment où Napoléon sacre son épouse l'impératrice Joséphine",
+      "kind": "person",
+      "f": "Joséphine",
+      "frole": "impératrice sacrée",
+      "why": {
+        "Joséphine": "Joséphine est sacrée impératrice le 2 décembre 1804.",
+        "Talleyrand": "Talleyrand assiste à la cérémonie.",
+        "Cambacérès": "Cambacérès participe aux préparatifs.",
+        "Murat": "Murat commande le cortège."
       }
     }
   ]

@@ -35,7 +35,8 @@
         "Brossolette est un agent de Londres.",
         "Pineau fonde Libération-Nord."
       ],
-      "f": "Jean Moulin"
+      "f": "Jean Moulin",
+      "frole": "résistant, crée le CNR en 1943"
     },
     {
       "q": "Quand le CNR est-il créé ?",
@@ -71,7 +72,9 @@
         "Moulin meurt en 1943.",
         "De Gaulle dirige la France libre.",
         "Brossolette meurt en 1944."
-      ]
+      ],
+      "f": "Jacques Bingen",
+      "frole": "résistant, organise les FFI"
     },
     {
       "q": "Quand de Gaulle lance-t-il son appel à la radio ?",
@@ -128,22 +131,24 @@
       ]
     },
     {
-      "q": "Où partent les grèves patriotiques d'octobre 1942 ?",
+      "q": "Qui succède à Jean Moulin à la présidence du CNR ?",
       "o": [
-        "D'un atelier SNCF à Oullins",
-        "D'une usine Renault à Boulogne",
-        "D'une mine du Nord",
-        "D'un chantier naval de Toulon"
+        "Georges Bidault",
+        "Jacques Bingen",
+        "Pierre Brossolette",
+        "Christian Pineau"
       ],
       "a": 0,
-      "e": "les grèves patriotiques d'octobre 1942 en France partent d'un atelier SNCF à Oullins, près de Lyon",
-      "kind": "place",
+      "e": "Georges Bidault lui succède, comme président du CNR, mais celui-ci ne se réunit plus jamais en séance plénière.",
+      "kind": "person",
       "w": [
-        "Oullins, près de Lyon, déclenche le mouvement.",
-        "Boulogne-Billancourt est un bastion ouvrier, sans ce rôle ici.",
-        "Le Nord connaît la grève de 1941.",
-        "Toulon vit le sabordage de 1942."
-      ]
+        "Bidault prend la présidence du CNR après Moulin.",
+        "Bingen organise les FFI.",
+        "Brossolette est un envoyé de la France libre.",
+        "Pineau est un envoyé de la France libre."
+      ],
+      "f": "Georges Bidault",
+      "frole": "président du CNR après Jean Moulin"
     },
     {
       "q": "Qu'ont préparé les maquis ?",

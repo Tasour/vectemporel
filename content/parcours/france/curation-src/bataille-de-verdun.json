@@ -71,25 +71,28 @@
         "Foch commande plus au nord.",
         "Joffre est commandant en chef jusqu'en décembre 1916."
       ],
-      "f": "Pétain"
+      "f": "Pétain",
+      "frole": "général, commande à Verdun en 1916"
     },
     {
-      "q": "Quel général reprend le fort de Douaumont ?",
+      "q": "Quel général remplace Pétain à Verdun le 1er mai 1916 ?",
       "o": [
         "Nivelle",
-        "Foch",
         "Mangin",
-        "Castelnau"
+        "Joffre",
+        "Falkenhayn"
       ],
       "a": 0,
-      "e": "C'est au général Nivelle, qui remplace Pétain à partir du 1 mai 1916-, que revient le mérite de l'enrayement définitif",
+      "e": "C'est au général Nivelle, qui remplace Pétain à partir du 1 mai 1916-, que revient le mérite de l'enrayement définitif de l'offensive allemande",
       "kind": "person",
       "w": [
-        "Nivelle conduit la reconquête d'octobre-novembre 1916.",
-        "Pétain part commander le groupe d'armées.",
-        "Mangin est son subordonné.",
-        "Castelnau est chef d'état-major."
-      ]
+        "Nivelle enraye l'offensive et reconquiert le terrain perdu.",
+        "Mangin est chargé de reprendre Douaumont.",
+        "Joffre commande en chef en 1916.",
+        "Falkenhayn conçoit l'attaque allemande."
+      ],
+      "f": "Nivelle",
+      "frole": "général, remplace Pétain et reconquiert le terrain perdu"
     },
     {
       "q": "Quel fort est repris en 1916 avec Douaumont ?",
@@ -146,22 +149,24 @@
       ]
     },
     {
-      "q": "Quel objectif l'historiographie récente attribue-t-elle aux Allemands ?",
+      "q": "Quel général est chargé de reprendre le fort de Douaumont ?",
       "o": [
-        "Prendre le saillant de Verdun",
-        "Détruire l'économie française",
-        "Couper Paris du front",
-        "Ouvrir la route de Lyon"
+        "Charles Mangin",
+        "Robert Nivelle",
+        "Philippe Pétain",
+        "Joseph Joffre"
       ],
       "a": 0,
-      "e": "l'objectif allemand était plus simplement de prendre le saillant de Verdun",
-      "kind": "concept",
+      "e": "Ce dernier charge le général Charles Mangin de reprendre le fort de Douaumont.",
+      "kind": "person",
       "w": [
-        "La thèse de l'attrition serait une justification après coup.",
-        "Aucun objectif économique n'est retenu.",
-        "Paris n'est pas visée directement.",
-        "Lyon est très loin du front."
-      ]
+        "Mangin reprend Douaumont avec ses troupes.",
+        "Nivelle commande à Verdun à partir de mai 1916.",
+        "Pétain commande à Verdun de février à mai 1916.",
+        "Joffre dirige l'armée française en 1916."
+      ],
+      "f": "Charles Mangin",
+      "frole": "général, reprend le fort de Douaumont"
     },
     {
       "q": "À quelle bataille les Allemands comparent-ils Verdun ?",

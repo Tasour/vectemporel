@@ -55,23 +55,24 @@
       ]
     },
     {
-      "q": "Qui est la mère de Louis IX ?",
+      "q": "Quelle reine mère assure la régence du royaume à la mort de Louis VIII ?",
       "o": [
         "Blanche de Castille",
-        "Adèle de Champagne",
+        "Marguerite de Provence",
         "Isabelle d'Aragon",
-        "Aliénor d'Aquitaine"
+        "Marie de Brabant"
       ],
       "a": 0,
-      "e": "et de la reine Blanche de Castille, de laquelle il reçoit une éducation très stricte et très pieuse",
+      "e": "Cependant, bien qu'enfant, le nouveau roi fait preuve d'une grande maturité et, alors qu'aucun texte ni aucune tradition ne prévoit qui doit gouverner sous le règne d'un roi trop jeune, la tutelle passe entre les mains de la reine mère, Blanche de Castille, dès les premiers jours qui suivent la mort de son époux.",
       "kind": "person",
+      "f": "Blanche de Castille",
+      "frole": "mère de Louis IX et régente du royaume",
       "w": [
-        "Blanche de Castille assure la régence et l'éducation du roi.",
-        "Adèle de Champagne est la mère de Philippe Auguste.",
-        "Isabelle d'Aragon est la mère de Philippe le Bel.",
-        "Aliénor d'Aquitaine est la mère de Richard et Jean."
-      ],
-      "f": "Blanche de Castille"
+        "Reine mère, elle exerce la régence jusqu'à la majorité de Louis IX.",
+        "Marguerite de Provence est l'épouse de Louis IX, non sa mère.",
+        "Isabelle d'Aragon épouse Philippe III, fils de Louis IX.",
+        "Marie de Brabant épouse Philippe III après la mort d'Isabelle."
+      ]
     },
     {
       "q": "En quelle année la Sainte-Chapelle est-elle construite ?",
@@ -128,21 +129,23 @@
       ]
     },
     {
-      "q": "À quel âge Louis IX hérite-t-il de la couronne ?",
+      "q": "Quel roi réformateur institue la présomption d'innocence et la supplicatio ?",
       "o": [
-        "Douze ans",
-        "Neuf ans",
-        "Vingt ans",
-        "Cinq ans"
+        "Louis IX",
+        "Philippe II Auguste",
+        "Philippe IV le Bel",
+        "Louis VIII le Lion"
       ],
       "a": 0,
-      "e": "il hérite de la couronne à la mort de son père, alors qu'il n'est âgé que de douze ans",
-      "kind": "number",
+      "e": "Louis IX est effectivement un roi réformateur qui veut léguer un royaume dont les sujets seront soumis à un pouvoir juste : il renouvelle la « quarantaine-le-roi », ordonne la présomption d'innocence, atténue l'usage de la torture, interdit l'ordalie et la vengeance privée et institue la supplicatio, consistant à pouvoir faire appel au roi pour l'amendement d'un jugement.",
+      "kind": "person",
+      "f": "Louis IX",
+      "frole": "roi réformateur de la justice royale",
       "w": [
-        "Douze ans : la régence de sa mère commence.",
-        "Neuf ans est l'âge qu'il a à la mort de Philippe Auguste.",
-        "Vingt ans correspond à sa majorité.",
-        "Cinq ans serait trop jeune pour hériter."
+        "Il réforme la justice : présomption d'innocence, fin de l'ordalie, supplicatio.",
+        "Philippe II Auguste, son grand-père, étend le domaine royal.",
+        "Philippe IV le Bel, son petit-fils, obtient sa canonisation.",
+        "Louis VIII le Lion, son père, meurt en 1226."
       ]
     },
     {
@@ -164,21 +167,23 @@
       ]
     },
     {
-      "q": "Combien de temps Louis IX règne-t-il ?",
+      "q": "Quel petit-fils de Louis IX obtient sa canonisation en 1297 ?",
       "o": [
-        "Plus de 43 ans",
-        "Dix ans",
-        "Vingt ans",
-        "Soixante ans"
+        "Philippe IV le Bel",
+        "Louis VIII le Lion",
+        "Philippe II Auguste",
+        "Philippe III le Hardi"
       ],
       "a": 0,
-      "e": "Il régna pendant plus de 43 ans, de 1226 jusqu'à sa mort.",
-      "kind": "number",
+      "e": "Sous l'impulsion de son petit-fils Philippe IV le Bel, il est canonisé le 11 août 1297 sous le nom de saint Louis de France par le pape Boniface VIII.",
+      "kind": "person",
+      "f": "Philippe IV le Bel",
+      "frole": "petit-fils de Louis IX, artisan de sa canonisation",
       "w": [
-        "Plus de 43 ans, de 1226 à 1270.",
-        "Dix ans serait très court.",
-        "Vingt ans sous-estime son règne.",
-        "Soixante ans dépasserait sa vie."
+        "Petit-fils de Louis IX, il pousse à sa canonisation en 1297.",
+        "Louis VIII le Lion, père de Louis IX, meurt en 1226.",
+        "Philippe II Auguste, grand-père de Louis IX, meurt en 1223.",
+        "Philippe III le Hardi, fils de Louis IX, lui succède en 1270."
       ]
     }
   ]

@@ -1,0 +1,140 @@
+{
+  "questions": [
+    {
+      "q": "Quand la Renaissance française se situe-t-elle ?",
+      "o": ["Entre le milieu du XVe siècle et le début du XVIIe siècle", "Entre le XIe et le XIIIe siècle", "Entre 1789 et 1815", "Entre la fin du XVIIIe et la fin du XIXe siècle"],
+      "a": 0,
+      "e": "La Renaissance française est un mouvement artistique et culturel situé en France entre le milieu du XVe siècle et le début du XVIIe siècle.",
+      "kind": "concept",
+      "w": [
+        "La période court du milieu du XVe au début du XVIIe siècle.",
+        "Le XIe-XIIIe siècle correspond à l'art roman et gothique.",
+        "1789-1815 est la période révolutionnaire et impériale.",
+        "Le XIXe siècle est celui du romantisme, bien après la Renaissance."
+      ]
+    },
+    {
+      "q": "Quel roi incarne le monarque humaniste de la Renaissance française ?",
+      "o": ["François", "Henri II", "Louis XII", "Charles VIII"],
+      "a": 0,
+      "e": "le principal protagoniste n'est plus l'entourage du roi mais bien François lui-même qui, se comportant en monarque humaniste",
+      "kind": "person",
+      "f": "François",
+      "frole": "roi mécène de la Renaissance",
+      "w": [
+        "François devient le protagoniste du mouvement et attire les artistes italiens.",
+        "Henri II poursuit les chantiers, mais après la mort de François.",
+        "Louis XII correspond au style de transition qui précède.",
+        "Charles VIII a lancé les guerres d'Italie en 1494."
+      ]
+    },
+    {
+      "q": "Où Léonard de Vinci finit-il sa vie ?",
+      "o": ["Au Clos Lucé", "À Milan", "À Florence", "À Rome"],
+      "a": 0,
+      "e": "C'est l'époque de Léonard de Vinci qui finit sa vie au Clos Lucé",
+      "kind": "place",
+      "f": "Léonard de Vinci",
+      "frole": "artiste italien mort en France",
+      "w": [
+        "Le Clos Lucé, près d'Amboise, est sa dernière demeure.",
+        "Milan est la ville où il peint la Cène, avant de venir en France.",
+        "Florence est sa ville de formation.",
+        "Rome est une étape de sa carrière italienne."
+      ]
+    },
+    {
+      "q": "Qui est chargé en 1564 de bâtir le palais des Tuileries ?",
+      "o": ["Philibert Delorme", "Pierre Lescot", "Jean Bullant", "Nicolas Bachelier"],
+      "a": 0,
+      "e": "Philibert Delorme est chargé à partir de 1564 d'achever le château de Saint-Maur et de bâtir le palais des Tuileries",
+      "kind": "person",
+      "f": "Philibert Delorme",
+      "frole": "architecte du palais des Tuileries",
+      "w": [
+        "Delorme commence les Tuileries pour Catherine de Médicis en 1564.",
+        "Lescot édifie l'aile Renaissance du Louvre.",
+        "Bullant poursuit les Tuileries et construit Écouen.",
+        "Bachelier travaille à Toulouse, à l'hôtel d'Assézat."
+      ]
+    },
+    {
+      "q": "En quelle année l'École de Fontainebleau est-elle créée ?",
+      "o": ["1526", "1515", "1530", "1562"],
+      "a": 0,
+      "e": "le coup fatal est donné en 1526, avec la création par François, de l'École de Fontainebleau",
+      "kind": "date",
+      "w": [
+        "L'École de Fontainebleau naît en 1526 sous l'impulsion du roi.",
+        "1515 est l'avènement de François et Marignan.",
+        "1530 marque le tournant stylistique de la première Renaissance.",
+        "1562 est le massacre de Wassy, début des guerres de religion."
+      ]
+    },
+    {
+      "q": "Quel statut l'ordonnance de Villers-Cotterêts donne-t-elle au français ?",
+      "o": ["Langue du droit et de l'administration", "Langue de l'Église", "Langue des universités", "Langue de la cour"],
+      "a": 0,
+      "e": "en 1539, il signe l'ordonnance de Villers-Cotterêts, qui donne à la langue française son statut de langue du droit et de l'administration",
+      "kind": "concept",
+      "w": [
+        "Le français remplace le latin dans les actes juridiques et administratifs.",
+        "L'Église conserve le latin dans la liturgie.",
+        "L'université reste largement latine.",
+        "La cour parle français bien avant l'ordonnance, sans statut officiel."
+      ]
+    },
+    {
+      "q": "Qui édifie l'aile Renaissance du palais du Louvre ?",
+      "o": ["Pierre Lescot", "Philibert Delorme", "Jean Bullant", "Nicolas Bachelier"],
+      "a": 0,
+      "e": "Pierre Lescot édifie l'aile Renaissance du Palais du Louvre et l'Hôtel de Jacques de Ligneris",
+      "kind": "person",
+      "w": [
+        "Lescot donne au Louvre son aile Renaissance, avec Jean Goujon pour la sculpture.",
+        "Delorme est l'architecte des Tuileries.",
+        "Bullant construit Écouen et Chantilly.",
+        "Bachelier œuvre à Toulouse."
+      ]
+    },
+    {
+      "q": "Qui construit les châteaux d'Écouen et de Fère-en-Tardenois ?",
+      "o": ["Jean Bullant", "Pierre Lescot", "Philibert Delorme", "Nicolas Bachelier"],
+      "a": 0,
+      "e": "Jean Bullant construit les châteaux d'Écouen et de Fère-en-Tardenois ainsi que le Petit Château de Chantilly",
+      "kind": "person",
+      "w": [
+        "Bullant signe Écouen, Fère-en-Tardenois et le Petit Château de Chantilly.",
+        "Lescot travaille au Louvre.",
+        "Delorme bâtit les Tuileries et Anet.",
+        "Bachelier construit l'hôtel d'Assézat à Toulouse."
+      ]
+    },
+    {
+      "q": "Qu'est-ce qui favorise la diffusion des idées nouvelles à la Renaissance ?",
+      "o": ["L'imprimerie", "La boussole", "Le télégraphe", "La machine à vapeur"],
+      "a": 0,
+      "e": "les possibilités de diffusion de l'information par l'imprimerie",
+      "kind": "concept",
+      "w": [
+        "L'imprimerie multiplie les livres et diffuse les textes anciens et nouveaux.",
+        "La boussole sert à la navigation, non à la diffusion des idées.",
+        "Le télégraphe date du XIXe siècle.",
+        "La machine à vapeur date de la révolution industrielle."
+      ]
+    },
+    {
+      "q": "Quelle bataille de 1477 écarte la possibilité d'un État puissant entre la France et l'Empire ?",
+      "o": ["Nancy", "Azincourt", "Marignan", "Pavie"],
+      "a": 0,
+      "e": "l'Europe se pacifie considérablement après la bataille de Nancy en 1477",
+      "kind": "event",
+      "w": [
+        "Nancy, en 1477, met fin aux ambitions de la Bourgogne.",
+        "Azincourt, en 1415, est une défaite française de la guerre de Cent Ans.",
+        "Marignan, en 1515, est une victoire italienne de François.",
+        "Pavie, en 1525, est le désastre qui suit Marignan."
+      ]
+    }
+  ]
+}

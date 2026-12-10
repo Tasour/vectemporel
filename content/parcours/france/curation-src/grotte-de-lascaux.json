@@ -91,22 +91,24 @@
       ]
     },
     {
-      "q": "Quel surnom Henri Breuil donne-t-il à Lascaux ?",
+      "q": "Quel préhistorien surnomme Lascaux la « chapelle Sixtine de l'art pariétal » ?",
       "o": [
-        "La chapelle Sixtine de l'art pariétal",
-        "Le Louvre de la préhistoire",
-        "La cathédrale des cavernes",
-        "Le temple des bisons"
+        "Henri Breuil",
+        "André Glory",
+        "André Leroi-Gourhan",
+        "Jean Clottes"
       ],
       "a": 0,
-      "e": "Elle est parfois surnommée « la chapelle Sixtine de l'art pariétal », selon une expression attribuée à Henri Breuil",
-      "kind": "concept",
+      "e": "Elle est parfois surnommée « la chapelle Sixtine de l'art pariétal », selon une expression attribuée à Henri Breuil, qui la nomme également « Versailles de la Préhistoire ».",
+      "kind": "person",
       "w": [
-        "« Chapelle Sixtine de l'art pariétal » : la comparaison est célèbre.",
-        "« Louvre de la préhistoire » n'est pas de Breuil.",
-        "« Cathédrale des cavernes » désigne plutôt Chauvet.",
-        "« Temple des bisons » n'existe pas."
-      ]
+        "Henri Breuil donne à Lascaux ses surnoms et en définit le Clactonien.",
+        "André Glory relève les gravures de la grotte sur des calques.",
+        "André Leroi-Gourhan étudie les représentations pariétales avec son équipe.",
+        "Jean Clottes préside en 2009 un colloque sur la conservation de Lascaux."
+      ],
+      "f": "Henri Breuil",
+      "frole": "préhistorien qui surnomme Lascaux"
     },
     {
       "q": "Qui découvre l'entrée de la grotte en 1940 ?",
@@ -147,22 +149,24 @@
       ]
     },
     {
-      "q": "Qui cède la grotte à l'État en 1972 ?",
+      "q": "Qui réalise les relevés des gravures de Lascaux à la demande de Breuil ?",
       "o": [
-        "Les La Rochefoucauld",
-        "Les Lartet",
-        "Les Breuil",
-        "Les Eyzies"
+        "André Glory",
+        "André Leroi-Gourhan",
+        "Annette Laming-Emperaire",
+        "Jean Clottes"
       ],
       "a": 0,
-      "e": "En 1972, les La Rochefoucauld cèdent la grotte à l'État.",
+      "e": "De 1952 à 1963, à la demande de Breuil, les relevés des gravures sont réalisés sur 120 m 2 de calques par André Glory qui comptabilise 1433 représentations (aujourd'hui, 1900 sont répertoriées).",
       "kind": "person",
       "w": [
-        "La famille de La Rochefoucauld possédait le site.",
-        "Les Lartet fouillent Cro-Magnon.",
-        "Breuil est un préhistorien, pas un propriétaire.",
-        "Les Eyzies désignent une commune."
-      ]
+        "André Glory relève les gravures sur calques et compte 1433 représentations.",
+        "André Leroi-Gourhan étudie Lascaux avec une équipe pluridisciplinaire.",
+        "Annette Laming-Emperaire analyse elle aussi les représentations pariétales.",
+        "Jean Clottes préside en 2009 un colloque sur la conservation de la grotte."
+      ],
+      "f": "André Glory",
+      "frole": "préhistorien qui relève les gravures de Lascaux"
     },
     {
       "q": "Que permettent de visiter les fac-similés de Lascaux ?",

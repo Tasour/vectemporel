@@ -31,6 +31,8 @@
       "answer": 0,
       "evidence": "Charles II de Habsbourg (épileptique, hérédosyphilitique, stérile)",
       "kind": "person",
+      "f": "Charles II",
+      "frole": "roi d'Espagne sans héritier",
       "why": {
         "Charles II": "Charles II, dernier Habsbourg d'Espagne, meurt en 1700.",
         "Philippe IV": "Philippe IV règne au XVIIe siècle, avant lui.",
@@ -85,6 +87,8 @@
       "answer": 0,
       "evidence": "Dernière grande guerre de Louis XIV",
       "kind": "person",
+      "f": "Louis XIV",
+      "frole": "roi dont la guerre est la dernière",
       "why": {
         "Louis XIV": "Louis XIV meurt en 1715, un an après la paix.",
         "Louis XV": "Louis XV est encore enfant pendant le conflit.",

@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "Frédégonde, née vers 545 à Montdidier ou Angicourt et morte en 597 à Paris, est reine de Neustrie après son mariage avec le roi mérovingien Chilpéric Ier.",
       "kind": "person",
+      "f": "Chilpéric Ier",
+      "frole": "roi franc, époux de Frédégonde",
       "why": {
         "Chilpéric Ier": "Chilpéric Ier, roi de Neustrie, l'épouse après la mort de Galswinthe.",
         "Sigebert": "Sigebert est roi d'Austrasie et mari de Brunehaut.",
@@ -66,6 +68,7 @@
       "evidence": "Avec la reine Brunehaut, elle compte parmi les femmes ayant joué un rôle de premier plan dans la longue période de guerres entre rois francs, commencée en 570 et achevée en 613 par la victoire de son fils Clotaire II.",
       "kind": "person",
       "f": "Clotaire II",
+      "frole": "fils de Frédégonde, réunificateur du royaume",
       "why": {
         "Clotaire II": "Clotaire II, fils de Frédégonde, réunifie le royaume en 613.",
         "Chilpéric Ier": "Chilpéric Ier est son mari, assassiné en 584.",
@@ -102,6 +105,8 @@
       "answer": 0,
       "evidence": "Mais, désirant une aussi noble alliance que celle de Sigebert, qui a épousé la princesse wisigothe Brunehaut, fille d'Athanagild, Chilpéric épouse, en 566, Galswinthe, sœur aînée de Brunehaut.",
       "kind": "person",
+      "f": "Galswinthe",
+      "frole": "princesse wisigothe épousée en 566",
       "why": {
         "Galswinthe": "Galswinthe, sœur de Brunehaut, est étranglée en 568.",
         "Radegonde": "Brunehaut épouse Sigebert, le frère de Chilpéric.",

@@ -17,7 +17,8 @@
         "Arioviste est un chef suève germanique, adversaire de César en 58.",
         "Divico est un chef helvète, actif en 58 av. J.-C."
       ],
-      "f": "Vercingétorix"
+      "f": "Vercingétorix",
+      "frole": "chef de la coalition gauloise à Alésia"
     },
     {
       "q": "En quelle année av. J.-C. la révolte menée par Vercingétorix éclate-t-elle ?",
@@ -74,22 +75,24 @@
       ]
     },
     {
-      "q": "Quelle est la longueur cumulée des fortifications élevées par César ?",
+      "q": "Quel légat de César soumet les Parisii pendant que César attaque Gergovie ?",
       "o": [
-        "35 kilomètres",
-        "12 kilomètres",
-        "80 kilomètres",
-        "150 kilomètres"
+        "Labienus",
+        "Vercassivellaunos",
+        "Commios",
+        "Viridomar"
       ],
       "a": 0,
-      "e": "Longues d'environ 35 kilomètres cumulés, ces défenses sont composées d'une série de talus en mottes de gazon, de fossés, de palissades et de tours, de pièges destinés à briser les charges de piétons et de cavalerie et témoignent des compétences du génie romain.",
-      "kind": "number",
+      "e": "Plusieurs mois auparavant, César avait envoyé son lieutenant Labienus combattre et soumettre les Parisii, pendant qu'il attaquait lui-même les Arvernes à Gergovie",
+      "kind": "person",
       "w": [
-        "Environ 35 kilomètres de talus, fossés, palissades et tours entourent l'oppidum.",
-        "12 kilomètres correspondent à la seule ligne intérieure, pas à l'ensemble.",
-        "80 kilomètres dépassent largement le périmètre du site.",
-        "150 kilomètres correspondent à un front d'armée, pas à ce siège."
-      ]
+        "Labienus, légat de César, soumet les Parisii pendant la campagne de Gergovie.",
+        "Vercassivellaunos, cousin de Vercingétorix, attaque le camp supérieur.",
+        "Commios, roi des Atrébates, commande l'armée de secours.",
+        "Viridomar, Éduen, commande aussi l'armée de secours."
+      ],
+      "f": "Labienus",
+      "frole": "légat de César en Gaule"
     },
     {
       "q": "Dans quelle commune les historiens situent-ils Alésia ?",
@@ -110,22 +113,24 @@
       ]
     },
     {
-      "q": "Quel site du Jura est l'alternative à Alise-Sainte-Reine dans la querelle sur Alésia ?",
+      "q": "Qui attaque le camp supérieur depuis la montagne nord lors du siège ?",
       "o": [
-        "Chaux-des-Crotenay",
-        "Bibracte",
-        "Gergovie",
-        "Avaricum"
+        "Vercassivellaunos",
+        "Commios",
+        "Viridomar",
+        "Éporédorix"
       ],
       "a": 0,
-      "e": "Si plusieurs centaines de sites ont été proposés comme emplacement d'Alésia, au cours du dernier quart du XXe siècle la querelle a principalement porté, au niveau universitaire, scientifique et médiatique, sur deux sites : celui d'Alise-Sainte-Reine en Côte-d'Or et celui de Chaux-des-Crotenay/Syam dans le Jura.",
-      "kind": "place",
+      "e": "Après une longue marche de nuit et une matinée de repos, Vercassivellaunos attaque le camp supérieur depuis la montagne nord.",
+      "kind": "person",
       "w": [
-        "Chaux-des-Crotenay/Syam, dans le Jura, est la thèse défendue par André Berthier.",
-        "Bibracte est le site du Mont-Beuvray, capitale des Éduens.",
-        "Gergovie est le plateau auvergnat de la victoire de Vercingétorix.",
-        "Avaricum est Bourges, prise par César en 52 av. J.-C."
-      ]
+        "Vercassivellaunos, cousin de Vercingétorix, lance l'attaque de la montagne nord.",
+        "Commios, roi des Atrébates, partage le commandement de l'armée de secours.",
+        "Viridomar est l'un des chefs éduens de l'armée de secours.",
+        "Éporédorix est l'autre chef éduen de l'armée de secours."
+      ],
+      "f": "Vercassivellaunos",
+      "frole": "cousin de Vercingétorix, chef de l'armée de secours"
     },
     {
       "q": "Que décide Vercingétorix le lendemain de l'échec de l'armée de secours ?",

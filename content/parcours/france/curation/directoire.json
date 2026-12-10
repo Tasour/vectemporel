@@ -19,24 +19,6 @@
       }
     },
     {
-      "question": "Où siège le Directoire ?",
-      "options": [
-        "Au palais du Luxembourg",
-        "Aux Tuileries",
-        "Au Louvre",
-        "À Versailles"
-      ],
-      "answer": 0,
-      "evidence": "dont le siège est au palais du Luxembourg",
-      "kind": "place",
-      "why": {
-        "Au palais du Luxembourg": "Le Luxembourg accueille le Directoire.",
-        "Aux Tuileries": "Les Tuileries abritent le Consulat puis l'Empire.",
-        "Au Louvre": "Le Louvre est un musée à partir de 1793.",
-        "À Versailles": "Versailles est abandonné depuis 1789."
-      }
-    },
-    {
       "question": "Quand le Directoire est-il mis en place ?",
       "options": [
         "À la fin de la Terreur",
@@ -102,29 +84,12 @@
       "evidence": "un révisionniste, Sieyès, devient directeur, puis il fomente le coup d'État du 18 Brumaire",
       "kind": "person",
       "f": "Sieyès",
+      "frole": "directeur qui fomente Brumaire",
       "why": {
         "Sieyès": "Sieyès prépare le coup avec Bonaparte.",
         "Barras": "Barras est écarté à cette occasion.",
         "Carnot": "Carnot quitte le Directoire en 1797.",
         "Talleyrand": "Talleyrand est ministre, pas directeur."
-      }
-    },
-    {
-      "question": "Quelles élections provoquent des coups d'État du Directoire ?",
-      "options": [
-        "Les élections annuelles",
-        "Les élections municipales",
-        "Les plébiscites",
-        "Les élections épiscopales"
-      ],
-      "answer": 0,
-      "evidence": "Les élections annuelles sont autant de désaveux pour l'exécutif, qui organise à plusieurs reprises des coups d'État pour se maintenir",
-      "kind": "concept",
-      "why": {
-        "Les élections annuelles": "Chaque scrutin annuel menace la majorité sortante.",
-        "Les élections municipales": "Les municipales ne sont pas le cadre de ces crises.",
-        "Les plébiscites": "Aucun plébiscite n'a lieu sous le Directoire.",
-        "Les élections épiscopales": "Les évêques ne sont pas élus ainsi."
       }
     },
     {
@@ -146,39 +111,83 @@
       }
     },
     {
-      "question": "Où le Directoire déporte-t-il ses opposants ?",
+      "question": "Qui commande la défense de la Convention contre les royalistes en 1795 ?",
       "options": [
-        "En Guyane",
-        "En Algérie",
-        "En Nouvelle-Calédonie",
-        "À Saint-Domingue"
+        "Paul Barras",
+        "Carnot",
+        "Sieyès",
+        "Lucien Bonaparte"
       ],
       "answer": 0,
-      "evidence": "recourt à la déportation des opposants en Guyane française",
-      "kind": "place",
+      "evidence": "C'est à Paul Barras que revient la charge de commander les opérations de défense",
+      "kind": "person",
+      "f": "Paul Barras",
+      "frole": "directeur et homme fort du régime",
       "why": {
-        "En Guyane": "La Guyane sert de lieu de déportation.",
-        "En Algérie": "L'Algérie est conquise à partir de 1830.",
-        "En Nouvelle-Calédonie": "La Nouvelle-Calédonie devient colonie en 1853.",
-        "À Saint-Domingue": "Saint-Domingue est en pleine révolte."
+        "Paul Barras": "Barras dirige la défense de la Convention en vendémiaire.",
+        "Carnot": "Carnot est directeur et organisateur militaire.",
+        "Sieyès": "Sieyès fomente le 18 Brumaire.",
+        "Lucien Bonaparte": "Lucien Bonaparte préside les Cinq-Cents."
       }
     },
     {
-      "question": "Quel suffrage le Directoire rétablit-il ?",
+      "question": "Qui remplace le directeur démissionnaire en 1795 ?",
       "options": [
-        "Le suffrage censitaire",
-        "Le suffrage universel",
-        "Le suffrage féminin",
-        "Le suffrage indirect à deux degrés identique à 1793"
+        "Lazare Carnot",
+        "Barras",
+        "Sieyès",
+        "Napoléon Bonaparte"
       ],
       "answer": 0,
-      "evidence": "rétablit le suffrage censitaire, qui sert à élire les deux chambres législatives",
-      "kind": "concept",
+      "evidence": "Ce dernier, réticent, démissionne aussitôt, et il est remplacé par Lazare Carnot.",
+      "kind": "person",
+      "f": "Lazare Carnot",
+      "frole": "directeur remplaçant",
       "why": {
-        "Le suffrage censitaire": "Seuls les contribuables aisés votent.",
-        "Le suffrage universel": "Le suffrage universel masculin de 1793 est abandonné.",
-        "Le suffrage féminin": "Les femmes ne votent pas avant 1944.",
-        "Le suffrage indirect à deux degrés identique à 1793": "Le système censitaire remplace les assemblées primaires."
+        "Lazare Carnot": "Carnot entre au Directoire en 1795.",
+        "Barras": "Barras est déjà directeur.",
+        "Sieyès": "Sieyès devient directeur en 1799.",
+        "Napoléon Bonaparte": "Bonaparte renverse le régime en 1799."
+      }
+    },
+    {
+      "question": "Qui préside le Conseil des Cinq-Cents lors du coup d'État du 19 brumaire ?",
+      "options": [
+        "Lucien Bonaparte",
+        "Napoléon Bonaparte",
+        "Barras",
+        "Sieyès"
+      ],
+      "answer": 0,
+      "evidence": "Lucien Bonaparte, son président, est forcé par les Jacobins de faire prêter un serment de fidélité à la Constitution",
+      "kind": "person",
+      "f": "Lucien Bonaparte",
+      "frole": "président des Cinq-Cents",
+      "why": {
+        "Lucien Bonaparte": "Lucien Bonaparte préside les Cinq-Cents et soutient son frère.",
+        "Napoléon Bonaparte": "Napoléon commande les troupes.",
+        "Barras": "Barras est écarté du pouvoir.",
+        "Sieyès": "Sieyès prépare le coup d'État."
+      }
+    },
+    {
+      "question": "Quelle personnalité devient la figure principale du Consulat ?",
+      "options": [
+        "Napoléon Bonaparte",
+        "Barras",
+        "Sieyès",
+        "Carnot"
+      ],
+      "answer": 0,
+      "evidence": "entraîne la formation du Consulat, dont la personnalité principale est Napoléon Bonaparte",
+      "kind": "person",
+      "f": "Napoléon Bonaparte",
+      "frole": "figure principale du Consulat",
+      "why": {
+        "Napoléon Bonaparte": "Bonaparte domine le Consulat après Brumaire.",
+        "Barras": "Barras quitte le pouvoir en 1799.",
+        "Sieyès": "Sieyès croit contrôler le nouveau régime.",
+        "Carnot": "Carnot est écarté après Brumaire."
       }
     }
   ]

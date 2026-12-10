@@ -12,7 +12,7 @@
       "evidence": "Arrivé à Angers, Henri IV multiplie les gestes symboliques pour rallier les catholiques favorables à la L",
       "kind": "person",
       "f": "Henri IV",
-      "frole": "roi qui signe l'édit de tolérance",
+      "frole": "roi signataire de l'édit",
       "why": {
         "Henri": "Henri IV signe l'édit en avril 1598.",
         "Henri III": "Henri III est assassiné en 1589.",
@@ -67,6 +67,8 @@
       "answer": 0,
       "evidence": "L'édit de Nantes a été révoqué par Louis XIV en octobre 1685",
       "kind": "person",
+      "f": "Louis XIV",
+      "frole": "roi qui révoque l'édit",
       "why": {
         "Louis XIV": "Louis XIV signe l'édit de Fontainebleau en 1685.",
         "Louis XIII": "Louis XIII restreint l'édit mais ne le révoque pas.",
@@ -165,21 +167,23 @@
       }
     },
     {
-      "question": "Où est conservée la copie de la première version de l'édit ?",
+      "question": "Quel gouverneur de Bretagne tient Nantes pour la Ligue en 1597 ?",
       "options": [
-        "Genève",
-        "Nantes",
-        "Paris",
-        "La Rochelle"
+        "duc de Mercœur",
+        "Le duc de Guise",
+        "Le duc de Mayenne",
+        "Duplessis-Mornay"
       ],
       "answer": 0,
-      "evidence": "n'est plus connue que par une copie conservée à la Bibliothèque de Genève",
-      "kind": "place",
+      "evidence": "la ville de Nantes, tenue par le gouverneur de la province, Philippe-Emmanuel de Lorraine, duc de Mercœur et de Penthièvre",
+      "kind": "person",
+      "f": "duc de Mercœur",
+      "frole": "gouverneur ligueur de Bretagne",
       "why": {
-        "Genève": "La Bibliothèque de Genève conserve la copie.",
-        "Nantes": "Nantes garde le souvenir de la signature.",
-        "Paris": "Paris conserve les archives royales.",
-        "La Rochelle": "La Rochelle est une place protestante."
+        "duc de Mercœur": "Mercœur, gouverneur de Bretagne, tient Nantes pour la Ligue.",
+        "Le duc de Guise": "Guise est assassiné en 1588, avant 1597.",
+        "Le duc de Mayenne": "Mayenne est le chef de la Ligue après 1588.",
+        "Duplessis-Mornay": "Duplessis-Mornay est un conseiller protestant d'Henri IV."
       }
     }
   ]

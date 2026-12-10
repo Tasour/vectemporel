@@ -91,21 +91,23 @@
       }
     },
     {
-      "question": "À quel siècle le mot « Viking » est-il réhabilité ?",
+      "question": "Qui atteint l'Islande dans les années 870 avec Hjörleifr Hróðmarsson ?",
       "options": [
-        "XIXe siècle",
-        "Le XVIe siècle",
-        "Le XIIe siècle",
-        "Le XXe siècle"
+        "Ingólfr Arnarson",
+        "Bjarni Herjólfsson",
+        "Erik le Rouge",
+        "Flóki Vilgerðarson"
       ],
       "answer": 0,
-      "evidence": "Il est clairement réhabilité au XIXe siècle",
-      "kind": "event",
+      "evidence": "Les sources indiquent soit qu'Ingólfr Arnarson et Hjörleifr Hróðmarsson atteignent l'île dans les années 870",
+      "kind": "person",
+      "f": "Ingólfr Arnarson",
+      "frole": "colon de l'Islande",
       "why": {
-        "XIXe siècle": "Le romantisme scandinave en fait des héros.",
-        "Le XVIe siècle": "Le XVIe siècle correspond plutôt aux débuts des traductions.",
-        "Le XIIe siècle": "Le XIIe siècle est celui de la rédaction des sagas.",
-        "Le XXe siècle": "Le XXe siècle hérite de cette image, sans la créer."
+        "Ingólfr Arnarson": "Ingólfr Arnarson atteint l'île dans les années 870, selon les sources.",
+        "Bjarni Herjólfsson": "Bjarni Herjólfsson aperçoit des terres à l'ouest vers 986.",
+        "Erik le Rouge": "Erik le Rouge est le père de Leif, l'explorateur du Vinland.",
+        "Flóki Vilgerðarson": "Flóki Vilgerðarson précède Ingólfr en 868 selon une autre tradition."
       }
     },
     {
@@ -131,17 +133,19 @@
       "options": [
         "Bjarni Herjólfsson",
         "Erik le Rouge",
-        "Leif Erikson",
-        "Pythéas"
+        "Flóki Vilgerðarson",
+        "Ingólfr Arnarson"
       ],
       "answer": 0,
       "evidence": "Vers 986, un navigateur groenlandais Bjarni Herjólfsson, dérouté par une tempête, aperçoit des terres et des forêts inconnues.",
       "kind": "person",
+      "f": "Bjarni Herjólfsson",
+      "frole": "navigateur groenlandais",
       "why": {
-        "Bjarni Herjólfsson": "Bjarni Herjólfsson est dérouté et aperçoit des côtes à l'ouest.",
-        "Erik le Rouge": "Erik le Rouge colonise le Groenland vers 985.",
-        "Leif Erikson": "Leif Erikson explore ensuite, d'après le récit de Bjarni.",
-        "Pythéas": "Pythéas est un navigateur grec de l'Antiquité."
+        "Bjarni Herjólfsson": "Bjarni Herjólfsson, dérouté par une tempête, aperçoit des côtes à l'ouest.",
+        "Erik le Rouge": "Erik le Rouge est le père de Leif ; une saga porte son nom.",
+        "Flóki Vilgerðarson": "Flóki Vilgerðarson tente en 868 de retrouver l'île.",
+        "Ingólfr Arnarson": "Ingólfr Arnarson atteint l'Islande dans les années 870."
       }
     },
     {
@@ -155,7 +159,6 @@
       "answer": 0,
       "evidence": "Le navigateur grec Pythéas a effectué vers 340--325 un voyage dans les mers d'Europe du Nord",
       "kind": "person",
-      "f": "Pythéas",
       "why": {
         "Pythéas": "Pythéas, de Marseille, atteint le nord vers 325 av. J.-C.",
         "Strabon": "Strabon est un géographe, qui critique Pythéas.",
@@ -164,21 +167,23 @@
       }
     },
     {
-      "question": "Combien de guerriers compte une hird royale ?",
+      "question": "Qui entreprend, une vingtaine d'années plus tard, de vérifier le récit de Bjarni ?",
       "options": [
-        "Entre 60 et 150",
-        "Entre 5 et 10",
-        "Entre 500 et 1000",
-        "Plus de 5000"
+        "Leif",
+        "Ingólfr Arnarson",
+        "Flóki Vilgerðarson",
+        "Garðar Svavarsson"
       ],
       "answer": 0,
-      "evidence": "les conflits de maison royale engagent la hird comptant entre 60 et 150 guerriers",
-      "kind": "number",
+      "evidence": "Une vingtaine d'années plus tard, Leif, fils d'Erik le Rouge, entreprend une expédition pour vérifier le récit de Bjarni.",
+      "kind": "person",
+      "f": "Leif",
+      "frole": "explorateur du Vinland",
       "why": {
-        "Entre 60 et 150": "La hird d'une maison royale réunit 60 à 150 hommes.",
-        "Entre 5 et 10": "5 à 10 hommes correspondent à une simple escorte.",
-        "Entre 500 et 1000": "500 à 1000 dépassent l'échelle d'une hird.",
-        "Plus de 5000": "Plus de 5000 correspondrait à une armée de campagne."
+        "Leif": "Leif, fils d'Erik le Rouge, découvre Helluland, Markland puis le Vinland.",
+        "Ingólfr Arnarson": "Ingólfr Arnarson colonise l'Islande dans les années 870.",
+        "Flóki Vilgerðarson": "Flóki Vilgerðarson cherche l'île en 868.",
+        "Garðar Svavarsson": "Garðar Svavarsson identifie l'île avant les colons."
       }
     }
   ]

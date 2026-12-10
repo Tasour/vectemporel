@@ -1,185 +1,189 @@
 {
   "questions": [
     {
-      "question": "En quelle année les premiers artistes italiens arrivent-ils à Amboise ?",
+      "question": "Quand la Renaissance française se situe-t-elle ?",
       "options": [
-        "1495",
-        "1515",
-        "1530",
-        "1526"
+        "Entre le milieu du XVe siècle et le début du XVIIe siècle",
+        "Entre le XIe et le XIIIe siècle",
+        "Entre 1789 et 1815",
+        "Entre la fin du XVIIIe et la fin du XIXe siècle"
       ],
       "answer": 0,
-      "evidence": "Si l'art gothique ne meurt pas immédiatement, à l'arrivée des premiers artistes italiens à Amboise, en 1495, il n'en donne pas moins des signes de décadence.",
-      "kind": "date",
+      "evidence": "La Renaissance française est un mouvement artistique et culturel situé en France entre le milieu du XVe siècle et le début du XVIIe siècle.",
+      "kind": "concept",
       "why": {
-        "1495": "C'est l'arrivée des premiers artistes italiens, qui ouvre le style Louis XII.",
-        "1515": "1515 marque la mort de Louis XII et le début du règne de François Ier.",
-        "1526": "1526 est l'année de la création de l'École de Fontainebleau.",
-        "1530": "1530 est le tournant stylistique qui clôt le style Louis XII."
+        "Entre le milieu du XVe siècle et le début du XVIIe siècle": "La période court du milieu du XVe au début du XVIIe siècle.",
+        "Entre le XIe et le XIIIe siècle": "Le XIe-XIIIe siècle correspond à l'art roman et gothique.",
+        "Entre 1789 et 1815": "1789-1815 est la période révolutionnaire et impériale.",
+        "Entre la fin du XVIIIe et la fin du XIXe siècle": "Le XIXe siècle est celui du romantisme, bien après la Renaissance."
       }
     },
     {
-      "question": "Quel texte donne au français le statut de langue du droit et de l'administration ?",
+      "question": "Quel roi incarne le monarque humaniste de la Renaissance française ?",
       "options": [
-        "L'ordonnance de Villers-Cotterêts",
-        "L'édit de Nantes",
-        "La Pragmatique Sanction de Bourges",
-        "Le concordat de Bologne"
+        "François",
+        "Henri II",
+        "Louis XII",
+        "Charles VIII"
       ],
       "answer": 0,
-      "evidence": "François œuvre beaucoup pour la langue française : en 1539, il signe l'ordonnance de Villers-Cotterêts, qui donne à la langue française son statut de langue du droit et de l'administration.",
-      "kind": "event",
+      "evidence": "le principal protagoniste n'est plus l'entourage du roi mais bien François lui-même qui, se comportant en monarque humaniste",
+      "kind": "person",
+      "f": "François",
+      "frole": "roi mécène de la Renaissance",
       "why": {
-        "L'ordonnance de Villers-Cotterêts": "Signée en 1539, elle impose le français dans les actes juridiques et administratifs.",
-        "L'édit de Nantes": "L'édit de Nantes, en 1598, règle la coexistence religieuse, pas la langue.",
-        "La Pragmatique Sanction de Bourges": "Ce texte de 1438 limitait l'autorité du pape sur l'Église de France.",
-        "Le concordat de Bologne": "Le concordat de 1516 encadre les nominations ecclésiastiques."
+        "François": "François devient le protagoniste du mouvement et attire les artistes italiens.",
+        "Henri II": "Henri II poursuit les chantiers, mais après la mort de François.",
+        "Louis XII": "Louis XII correspond au style de transition qui précède.",
+        "Charles VIII": "Charles VIII a lancé les guerres d'Italie en 1494."
       }
     },
     {
       "question": "Où Léonard de Vinci finit-il sa vie ?",
       "options": [
         "Au Clos Lucé",
-        "Au château de Blois",
-        "Au château de Chambord",
-        "Au Louvre"
+        "À Milan",
+        "À Florence",
+        "À Rome"
       ],
       "answer": 0,
-      "evidence": "C'est l'époque de Léonard de Vinci qui finit sa vie au Clos Lucé, mais aussi de la création de l'École de Fontainebleau et de l'arrivée des Médicis à Paris au XVIe siècle.",
+      "evidence": "C'est l'époque de Léonard de Vinci qui finit sa vie au Clos Lucé",
       "kind": "place",
+      "f": "Léonard de Vinci",
+      "frole": "artiste italien mort en France",
       "why": {
-        "Au Clos Lucé": "Le manoir d'Amboise accueille Léonard de Vinci à la fin de sa vie.",
-        "Au château de Blois": "Blois abrite l'aile Louis XII et l'aile François Ier, mais pas la fin de Léonard.",
-        "Au château de Chambord": "Chambord est le grand chantier de la Première Renaissance, sans lien avec sa mort.",
-        "Au Louvre": "Le Louvre devient résidence royale, mais Léonard meurt en Touraine."
+        "Au Clos Lucé": "Le Clos Lucé, près d'Amboise, est sa dernière demeure.",
+        "À Milan": "Milan est la ville où il peint la Cène, avant de venir en France.",
+        "À Florence": "Florence est sa ville de formation.",
+        "À Rome": "Rome est une étape de sa carrière italienne."
       }
     },
     {
-      "question": "Quel style forme la transition entre l'art gothique et la Renaissance ?",
+      "question": "Qui est chargé en 1564 de bâtir le palais des Tuileries ?",
       "options": [
-        "Le style Louis XII",
-        "Le style gothique flamboyant",
-        "Le maniérisme",
-        "Le Classicisme"
+        "Philibert Delorme",
+        "Pierre Lescot",
+        "Jean Bullant",
+        "Nicolas Bachelier"
       ],
       "answer": 0,
-      "evidence": "Le premier acte est le style Louis XII (1495-1530 environ) formant la transition entre le style gothique et la Renaissance.",
+      "evidence": "Philibert Delorme est chargé à partir de 1564 d'achever le château de Saint-Maur et de bâtir le palais des Tuileries",
+      "kind": "person",
+      "f": "Philibert Delorme",
+      "frole": "architecte du palais des Tuileries",
+      "why": {
+        "Philibert Delorme": "Delorme commence les Tuileries pour Catherine de Médicis en 1564.",
+        "Pierre Lescot": "Lescot édifie l'aile Renaissance du Louvre.",
+        "Jean Bullant": "Bullant poursuit les Tuileries et construit Écouen.",
+        "Nicolas Bachelier": "Bachelier travaille à Toulouse, à l'hôtel d'Assézat."
+      }
+    },
+    {
+      "question": "En quelle année l'École de Fontainebleau est-elle créée ?",
+      "options": [
+        "1526",
+        "1515",
+        "1530",
+        "1562"
+      ],
+      "answer": 0,
+      "evidence": "le coup fatal est donné en 1526, avec la création par François, de l'École de Fontainebleau",
+      "kind": "date",
+      "why": {
+        "1515": "1515 est l'avènement de François et Marignan.",
+        "1526": "L'École de Fontainebleau naît en 1526 sous l'impulsion du roi.",
+        "1530": "1530 marque le tournant stylistique de la première Renaissance.",
+        "1562": "1562 est le massacre de Wassy, début des guerres de religion."
+      }
+    },
+    {
+      "question": "Quel statut l'ordonnance de Villers-Cotterêts donne-t-elle au français ?",
+      "options": [
+        "Langue du droit et de l'administration",
+        "Langue de l'Église",
+        "Langue des universités",
+        "Langue de la cour"
+      ],
+      "answer": 0,
+      "evidence": "en 1539, il signe l'ordonnance de Villers-Cotterêts, qui donne à la langue française son statut de langue du droit et de l'administration",
       "kind": "concept",
       "why": {
-        "Le style Louis XII": "Il assure le passage du gothique à la Renaissance, entre 1495 et 1530 environ.",
-        "Le style gothique flamboyant": "C'est la fin du gothique, avant l'arrivée des formes italiennes.",
-        "Le maniérisme": "Le maniérisme est la dernière phase, au début du XVIIe siècle.",
-        "Le Classicisme": "Le Classicisme désigne la Seconde Renaissance, entre 1540 et 1559."
+        "Langue du droit et de l'administration": "Le français remplace le latin dans les actes juridiques et administratifs.",
+        "Langue de l'Église": "L'Église conserve le latin dans la liturgie.",
+        "Langue des universités": "L'université reste largement latine.",
+        "Langue de la cour": "La cour parle français bien avant l'ordonnance, sans statut officiel."
       }
     },
     {
-      "question": "Quel sculpteur italien François fait-il travailler pour la statuaire française ?",
+      "question": "Qui édifie l'aile Renaissance du palais du Louvre ?",
       "options": [
-        "Benvenuto Cellini",
-        "Jean Goujon",
-        "Germain Pilon",
-        "Pierre Bontemps"
+        "Pierre Lescot",
+        "Philibert Delorme",
+        "Jean Bullant",
+        "Nicolas Bachelier"
       ],
       "answer": 0,
-      "evidence": "Pour la sculpture, François s'est notamment procuré les services de Benvenuto Cellini dont l'art a influencé toute la statuaire française du XVIe siècle.",
+      "evidence": "Pierre Lescot édifie l'aile Renaissance du Palais du Louvre et l'Hôtel de Jacques de Ligneris",
       "kind": "person",
       "why": {
-        "Benvenuto Cellini": "Son œuvre maniériste, dont la Nymphe de Fontainebleau, marque la statuaire française.",
-        "Jean Goujon": "Jean Goujon est un sculpteur français, auteur de la fontaine des Innocents.",
-        "Germain Pilon": "Germain Pilon est français, connu pour les gisants d'Henri II et Catherine de Médicis.",
-        "Pierre Bontemps": "Pierre Bontemps est français, chargé du tombeau de François Ier à Saint-Denis."
-      },
-      "f": "Benvenuto Cellini",
-      "frole": ""
-    },
-    {
-      "question": "Quels deux maîtres italiens imposent leur décor à Fontainebleau à partir de 1530 ?",
-      "options": [
-        "Rosso et Primatice",
-        "Jean Goujon et Germain Pilon",
-        "Philibert Delorme et Pierre Bontemps",
-        "Hugues Sambin et Jean Bullant"
-      ],
-      "answer": 0,
-      "evidence": "À partir de 1530, sous l'influence des italiens Rosso et Primatice, sont lancées les grandes formules d'un style décoratif qui va s'imposer à toute l'Europe.",
-      "kind": "person",
-      "why": {
-        "Rosso et Primatice": "Ces deux Italiens lancent le style décoratif de l'École de Fontainebleau.",
-        "Jean Goujon et Germain Pilon": "Ce sont deux sculpteurs français du XVIe siècle.",
-        "Philibert Delorme et Pierre Bontemps": "Ce sont un architecte et un sculpteur français.",
-        "Hugues Sambin et Jean Bullant": "Ce sont des artistes français, actifs loin de la première équipe italienne."
+        "Pierre Lescot": "Lescot donne au Louvre son aile Renaissance, avec Jean Goujon pour la sculpture.",
+        "Philibert Delorme": "Delorme est l'architecte des Tuileries.",
+        "Jean Bullant": "Bullant construit Écouen et Chantilly.",
+        "Nicolas Bachelier": "Bachelier œuvre à Toulouse."
       }
     },
     {
-      "question": "Quelle innovation technique bouleverse la diffusion de l'information à la Renaissance ?",
+      "question": "Qui construit les châteaux d'Écouen et de Fère-en-Tardenois ?",
+      "options": [
+        "Jean Bullant",
+        "Pierre Lescot",
+        "Philibert Delorme",
+        "Nicolas Bachelier"
+      ],
+      "answer": 0,
+      "evidence": "Jean Bullant construit les châteaux d'Écouen et de Fère-en-Tardenois ainsi que le Petit Château de Chantilly",
+      "kind": "person",
+      "why": {
+        "Jean Bullant": "Bullant signe Écouen, Fère-en-Tardenois et le Petit Château de Chantilly.",
+        "Pierre Lescot": "Lescot travaille au Louvre.",
+        "Philibert Delorme": "Delorme bâtit les Tuileries et Anet.",
+        "Nicolas Bachelier": "Bachelier construit l'hôtel d'Assézat à Toulouse."
+      }
+    },
+    {
+      "question": "Qu'est-ce qui favorise la diffusion des idées nouvelles à la Renaissance ?",
       "options": [
         "L'imprimerie",
         "La boussole",
-        "Le télescope",
-        "La poudre à canon"
+        "Le télégraphe",
+        "La machine à vapeur"
       ],
       "answer": 0,
-      "evidence": "En effet, les possibilités de diffusion de l'information par l'imprimerie, et la découverte d'un nouveau monde au-delà de l'Atlantique, modifient profondément la vision du monde des hommes de cette époque.",
+      "evidence": "les possibilités de diffusion de l'information par l'imprimerie",
       "kind": "concept",
       "why": {
-        "L'imprimerie": "Elle multiplie la diffusion des textes et transforme la vision du monde.",
-        "La boussole": "Elle sert à la navigation, mais n'est pas citée comme moteur du savoir.",
-        "Le télescope": "Il apparaît au début du XVIIe siècle, après la Renaissance française.",
-        "La poudre à canon": "Elle bouleverse la guerre, pas la diffusion de l'information."
+        "L'imprimerie": "L'imprimerie multiplie les livres et diffuse les textes anciens et nouveaux.",
+        "La boussole": "La boussole sert à la navigation, non à la diffusion des idées.",
+        "Le télégraphe": "Le télégraphe date du XIXe siècle.",
+        "La machine à vapeur": "La machine à vapeur date de la révolution industrielle."
       }
     },
     {
-      "question": "Quel navigateur François envoie-t-il en 1523 explorer la côte entre la Floride et Terre-Neuve ?",
+      "question": "Quelle bataille de 1477 écarte la possibilité d'un État puissant entre la France et l'Empire ?",
       "options": [
-        "Jean de Verrazane",
-        "Jacques Cartier",
-        "Samuel de Champlain",
-        "Christophe Colomb"
+        "Nancy",
+        "Azincourt",
+        "Marignan",
+        "Pavie"
       ],
       "answer": 0,
-      "evidence": "Alors que le Portugal a implanté une première colonie en Afrique du Nord dès 1415, et s'est lancé dans des explorations autour de l'Afrique, alors que les navigateurs espagnols ont atteint l'Amérique du centre et du sud avant la fin du XVe siècle, la France attend la fin 1523, pour envoyer Giovanni da Verrazzano, en français Jean de Verrazane explorer la zone comprise entre la Floride et Terre-Neuve.",
-      "kind": "person",
+      "evidence": "l'Europe se pacifie considérablement après la bataille de Nancy en 1477",
+      "kind": "event",
       "why": {
-        "Jean de Verrazane": "Il explore pour François Ier la côte entre la Floride et Terre-Neuve.",
-        "Jacques Cartier": "Jacques Cartier explore le Canada à partir de 1534.",
-        "Samuel de Champlain": "Champlain fonde Québec au début du XVIIe siècle.",
-        "Christophe Colomb": "Colomb atteint l'Amérique en 1492 pour le compte de l'Espagne."
-      }
-    },
-    {
-      "question": "Quel art l'art de la Renaissance française est-il resté ?",
-      "options": [
-        "Un art original",
-        "Une copie de l'art italien",
-        "Un art purement gothique",
-        "Un art exclusivement flamand"
-      ],
-      "answer": 0,
-      "evidence": "À chaque étape de son développement, l'art de la Renaissance française est resté un art original, né d'une rencontre entre les modèles italiens, des artistes flamands et les particularités françaises.",
-      "kind": "concept",
-      "why": {
-        "Un art original": "Il naît de la rencontre des modèles italiens, des artistes flamands et des particularités françaises.",
-        "Une copie de l'art italien": "Les modèles italiens sont adaptés, jamais recopiés tels quels.",
-        "Un art purement gothique": "Le gothique recule à mesure que les formes italiennes s'imposent.",
-        "Un art exclusivement flamand": "Les artistes flamands participent, mais ne définissent pas seuls le style."
-      }
-    },
-    {
-      "question": "Quel château est présenté comme la première réalisation ex nihilo de la Renaissance ?",
-      "options": [
-        "Le château de Chambord",
-        "Le château de Blois",
-        "Le château d'Azay-le-Rideau",
-        "Le château de Chenonceau"
-      ],
-      "answer": 0,
-      "evidence": "Première réalisation ex nihilo, le château de Chambord est un rendez-vous de chasses et de fêtes de la cour, conçue comme un lieu théâtral peu habité.",
-      "kind": "place",
-      "why": {
-        "Le château de Chambord": "Il est bâti de toutes pièces à partir de 1519, sans souche médiévale.",
-        "Le château de Blois": "Blois est un château ancien, transformé par Louis XII puis François Ier.",
-        "Le château d'Azay-le-Rideau": "Azay est construit sur une île, mais n'est pas donné comme la première création ex nihilo.",
-        "Le château de Chenonceau": "Chenonceau s'appuie sur un site antérieur et un moulin."
+        "Nancy": "Nancy, en 1477, met fin aux ambitions de la Bourgogne.",
+        "Azincourt": "Azincourt, en 1415, est une défaite française de la guerre de Cent Ans.",
+        "Marignan": "Marignan, en 1515, est une victoire italienne de François.",
+        "Pavie": "Pavie, en 1525, est le désastre qui suit Marignan."
       }
     }
   ]

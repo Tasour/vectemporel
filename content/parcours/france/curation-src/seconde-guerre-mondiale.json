@@ -111,22 +111,24 @@
       ]
     },
     {
-      "q": "Quels camps s'opposent pendant la guerre ?",
+      "q": "Quel général français lance son appel depuis Londres le 18 juin 1940 ?",
       "o": [
-        "Les Alliés et l'Axe",
-        "L'Entente et les Empires centraux",
-        "L'OTAN et le Pacte de Varsovie",
-        "La Triple-Alliance et la Triple-Entente"
+        "de Gaulle",
+        "Pétain",
+        "Weygand",
+        "Darlan"
       ],
       "a": 0,
-      "e": "Ce conflit oppose schématiquement les Alliés et l'Axe.",
-      "kind": "concept",
+      "e": "Le 18 juin, depuis Londres, refusant de cesser le combat, le général français de Gaulle lance un appel à le rejoindre pour poursuivre la lutte contre l'Allemagne aux côtés de l'Empire britannique.",
+      "kind": "person",
       "w": [
-        "Alliés contre Axe : le vocabulaire de 1939-1945.",
-        "Entente et Empires centraux relèvent de 1914.",
-        "OTAN et Pacte de Varsovie relèvent de la guerre froide.",
-        "Triple-Alliance et Triple-Entente relèvent de 1914."
-      ]
+        "de Gaulle refuse l'armistice et crée la France libre.",
+        "Pétain signe l'armistice et prend la tête de Vichy.",
+        "Weygand commande les armées françaises en 1940.",
+        "Darlan dirige la marine puis le gouvernement de Vichy."
+      ],
+      "f": "de Gaulle",
+      "frole": "général, crée la France libre le 18 juin 1940"
     },
     {
       "q": "Quels pays entrent en guerre aux côtés de leurs empires ?",
@@ -147,22 +149,24 @@
       ]
     },
     {
-      "q": "Quelles dimensions le conflit présente-t-il ?",
+      "q": "Quel Premier ministre britannique galvanise le pays par ses discours ?",
       "o": [
-        "Dimensions idéologiques majeures",
-        "Dimensions secondaires",
-        "Aucune dimension idéologique",
-        "Dimension uniquement coloniale"
+        "Winston Churchill",
+        "Neville Chamberlain",
+        "Franklin Delano Roosevelt",
+        "Joseph Staline"
       ],
       "a": 0,
-      "e": "conflit aux dimensions idéologiques majeures",
-      "kind": "concept",
+      "e": "Winston Churchill galvanisa le Parlement, la nation britannique et les peuples occupés à coups de discours radiodiffusés",
+      "kind": "person",
       "w": [
-        "Fascisme et antifascisme structurent le conflit.",
-        "L'idéologie est centrale, pas secondaire.",
-        "Nier cette dimension est faux.",
-        "Le conflit dépasse largement le cadre colonial."
-      ]
+        "Churchill remplace Chamberlain le 10 mai 1940.",
+        "Chamberlain est renversé après l'échec en Norvège.",
+        "Roosevelt fait voter la loi Prêt-Bail en mars 1941.",
+        "Staline presse les Alliés d'ouvrir un second front."
+      ],
+      "f": "Winston Churchill",
+      "frole": "Premier ministre britannique, galvanise le pays"
     },
     {
       "q": "Qu'est-ce qui caractérise une guerre totale ?",

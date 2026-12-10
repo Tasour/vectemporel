@@ -52,7 +52,9 @@
         "Dagobert III règne de 711 à 715.",
         "Thierry IV règne de 721 à 737.",
         "Chilpéric II règne de 715 à 721."
-      ]
+      ],
+      "f": "Childéric III",
+      "frole": "dernier roi mérovingien, déposé en 751"
     },
     {
       "q": "Quel pape reconnaît Pépin le Bref comme souverain en 751 ?",
@@ -70,7 +72,9 @@
         "Étienne II sacre Pépin en 754, après cette reconnaissance.",
         "Grégoire III meurt en 741.",
         "Léon III sacre Charlemagne en 800."
-      ]
+      ],
+      "f": "Zacharie",
+      "frole": "pape qui reconnaît Pépin en 751"
     },
     {
       "q": "De quelle famille les Pippinides sont-ils les descendants ?",
@@ -143,7 +147,8 @@
         "Sous Dagobert, ils sont déjà très puissants.",
         "Childéric III est le dernier roi, déposé en 751."
       ],
-      "f": "Clotaire II"
+      "f": "Clotaire II",
+      "frole": "roi sous lequel les maires commandent les armées"
     },
     {
       "q": "Quelle est l'origine de la fonction de maire du palais ?",

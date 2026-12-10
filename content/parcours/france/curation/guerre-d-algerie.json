@@ -111,21 +111,23 @@
       }
     },
     {
-      "question": "Quelle branche armée le FLN constitue-t-il ?",
+      "question": "Qui prend la place de Hocine Aït Ahmed à la tête du FLN en 1949 ?",
       "options": [
-        "L'Armée de libération nationale",
-        "Les FFI",
-        "La Légion étrangère",
-        "Les CRS"
+        "Ahmed Ben Bella",
+        "Mohamed Boudiaf",
+        "Mohamed Khider",
+        "Mostefa Lacheraf"
       ],
       "answer": 0,
-      "evidence": "et sa branche armée l'Armée de libération nationale (ALN",
-      "kind": "concept",
+      "evidence": "Ahmed Ben Bella prend la place de Hocine Aït Ahmed en 1949.",
+      "kind": "person",
+      "f": "Ahmed Ben Bella",
+      "frole": "dirigeant du FLN, arrêté en 1956",
       "why": {
-        "L'Armée de libération nationale": "L'ALN est la branche militaire du FLN.",
-        "Les FFI": "Les FFI relèvent de 1944.",
-        "La Légion étrangère": "La Légion sert la France.",
-        "Les CRS": "Les CRS maintiennent l'ordre."
+        "Ahmed Ben Bella": "Ben Bella devient une figure du FLN avant son arrestation en 1956.",
+        "Mohamed Boudiaf": "Boudiaf est arrêté avec Ben Bella en 1956.",
+        "Mohamed Khider": "Khider fait partie de la délégation arrêtée en 1956.",
+        "Mostefa Lacheraf": "Lacheraf est arrêté dans le même avion en 1956."
       }
     },
     {
@@ -147,21 +149,23 @@
       }
     },
     {
-      "question": "Quelle double nature le conflit présente-t-il ?",
+      "question": "Quel général commande la division parachutiste chargée de l'ordre à Alger ?",
       "options": [
-        "Militaire et diplomatique",
-        "Religieux et civil",
-        "Colonial et religieux",
-        "Économique et culturel"
+        "Massu",
+        "Salan",
+        "Challe",
+        "Bigeard"
       ],
       "answer": 0,
-      "evidence": "Elle est à la fois un double conflit, militaire et diplomatique, et une double guerre civile",
-      "kind": "concept",
+      "evidence": "Sous les ordres du général Massu, la division parachutiste fait du maintien de l'ordre dans la capitale.",
+      "kind": "person",
+      "f": "Massu",
+      "frole": "général, dirige la bataille d'Alger",
       "why": {
-        "Militaire et diplomatique": "Les combats s'accompagnent d'une guerre diplomatique.",
-        "Religieux et civil": "La religion n'est pas le clivage principal.",
-        "Colonial et religieux": "Le cadre est colonial, mais la nature est double.",
-        "Économique et culturel": "L'économie n'est pas le cœur du conflit."
+        "Massu": "Massu reçoit tous les pouvoirs de police dans Alger.",
+        "Salan": "Salan organise la contre-guérilla par le quadrillage.",
+        "Challe": "Challe commande en chef les forces armées en Algérie.",
+        "Bigeard": "Bigeard commande un régiment de parachutistes."
       }
     },
     {

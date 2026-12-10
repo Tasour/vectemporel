@@ -1,41 +1,43 @@
 {
   "questions": [
     {
-      "q": "De quelle famille Hugues Capet est-il issu ?",
+      "q": "Quel roi des Francs fonde la dynastie capétienne ?",
       "o": [
-        "La famille robertienne",
-        "La famille mérovingienne",
-        "La famille carolingienne",
-        "La maison d'Anjou"
+        "Hugues Capet",
+        "Eudes",
+        "Robert Ier",
+        "Louis V"
       ],
       "a": 0,
-      "e": "Hugues Capet est un roi franc issu de la famille robertienne et fondateur de la dynastie cap",
+      "e": "Hugues Capet est un roi franc issu de la famille robertienne et fondateur de la dynastie capétienne.",
       "kind": "person",
       "f": "Hugues Capet",
-      "frole": "fondateur de la dynastie capétienne",
+      "frole": "roi des Francs, fondateur de la dynastie capétienne",
       "w": [
-        "Il descend des Robertiens, comtes de Paris.",
-        "Les Mérovingiens règnent avant 751.",
-        "Les Carolingiens s'éteignent en 987.",
-        "La maison d'Anjou vient plus tard."
+        "Élu en 987, il est issu de la famille robertienne.",
+        "Eudes, roi des Francs de 888 à 898, est son grand-oncle.",
+        "Robert Ier, roi de 922 à 923, est son grand-père.",
+        "Louis V, dernier Carolingien, a un règne trop bref pour s'imposer."
       ]
     },
     {
       "q": "Quel évêque soutient l'élection d'Hugues Capet en 987 ?",
       "o": [
         "Adalbéron de Reims",
-        "Hincmar",
         "Adalbéron de Laon",
-        "Suger"
+        "Gérard de Cambrai",
+        "Brunon de Cologne"
       ],
       "a": 0,
-      "e": "C'est avec le soutien de l'Église, et en particulier de l'évêque Adalbéron de Reims et de Gerbert d'Aurillac",
+      "e": "C'est avec le soutien de l'Église, et en particulier de l'évêque Adalbéron de Reims et de Gerbert d'Aurillac, tous deux proches de la cour ottonienne, qu'il est enfin élu et sacré roi des Francs en 987.",
       "kind": "person",
+      "f": "Adalbéron de Reims",
+      "frole": "archevêque de Reims qui sacre Hugues Capet",
       "w": [
-        "Adalbéron, archevêque de Reims, joue un rôle décisif.",
-        "Gerbert d'Aurillac est l'autre soutien, futur pape Sylvestre II.",
-        "Adalbéron de Laon soutient Charles de Lorraine.",
-        "Suger est abbé de Saint-Denis au XIIe siècle."
+        "Archevêque de Reims, il soutient et sacre Hugues Capet en 987.",
+        "Adalbéron de Laon théorise les trois ordres et conspire contre le roi en 993.",
+        "Gérard de Cambrai critique la Paix de Dieu au nord de la Loire.",
+        "Brunon de Cologne, frère d'Otton Ier, exerce la tutelle du jeune Hugues."
       ]
     },
     {
@@ -75,21 +77,23 @@
       ]
     },
     {
-      "q": "De quelle famille Hugues Capet est-il l'héritier ?",
+      "q": "Qui Hugues Capet associe-t-il à la couronne le jour de Noël 987 ?",
       "o": [
-        "famille robertienne",
-        "famille carolingienne",
-        "famille ottonienne",
-        "famille plantagenêt"
+        "Robert II le Pieux",
+        "Louis IV d'Outremer",
+        "Lothaire",
+        "Louis V"
       ],
       "a": 0,
-      "e": "Hugues Capet est un roi franc issu de la famille robertienne et fondateur de la dynastie capétienne.",
+      "e": "La Francia occidentalis se trouve définitivement séparée de l'Empire et le premier Capétien, comme ses successeurs, met toute son énergie à créer une dynastie pérenne en consolidant son pouvoir sur son domaine et en y associant son fils Robert II le Pieux le jour de Noël de l'an 987.",
       "kind": "person",
+      "f": "Robert II le Pieux",
+      "frole": "fils d'Hugues Capet, associé au trône en 987",
       "w": [
-        "Les Robertiens, rivaux des Carolingiens, donnent les Capétiens.",
-        "Les Carolingiens règnent encore, mais perdent le trône en 987.",
-        "Les Ottoniens sont la dynastie germanique.",
-        "Les Plantagenêts apparaissent au XIIe siècle."
+        "Fils d'Hugues Capet, il est associé au trône à Noël 987 et couronné en 996.",
+        "Louis IV d'Outremer, Carolingien, est placé sur le trône en 936.",
+        "Lothaire, frère de Charles de Lorraine, règne à partir de 954.",
+        "Louis V, dernier Carolingien, a un règne trop bref pour s'imposer."
       ]
     },
     {

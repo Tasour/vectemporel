@@ -25,17 +25,19 @@
       "options": [
         "Celtillos",
         "Bituitos",
-        "Divico",
-        "Orgétorix"
+        "Lucterios",
+        "Arioviste"
       ],
       "answer": 0,
-      "evidence": "Fils de Celtillos, aristocrate arverne, Vercingétorix arrive au pouvoir après sa désignation officielle comme roi des Arvernes en -52 Il établit immédiatement une alliance avec d'autres peuples gaulois, prend la tête du commandement, combine toutes les forces et les conduit dans la plus importante révolte des Gaulois contre le pouvoir romain.",
+      "evidence": "Fils de Celtillos, aristocrate arverne, Vercingétorix arrive au pouvoir après sa désignation officielle comme roi des Arvernes en -52",
       "kind": "person",
+      "f": "Celtillos",
+      "frole": "père arverne de Vercingétorix",
       "why": {
-        "Celtillos": "Celtillos est l'aristocrate arverne dont Vercingétorix est le fils.",
-        "Bituitos": "Bituitos est un roi arverne vaincu par Rome en -121.",
-        "Divico": "Divico est un chef helvète, adversaire de César en 58.",
-        "Orgétorix": "Orgétorix est le chef helvète qui organise la migration de 58."
+        "Celtillos": "Celtillos, aristocrate arverne, est mis à mort par les familles aristocratiques.",
+        "Bituitos": "Bituitos, roi arverne, est vaincu près d'Orange vers -120.",
+        "Lucterios": "Lucterios, Cadurque, est envoyé vers la province narbonnaise.",
+        "Arioviste": "Arioviste, chef suève, traverse le Rhin en -61."
       }
     },
     {
@@ -129,21 +131,23 @@
       }
     },
     {
-      "question": "Quel événement nourrit la propagande autour de Vercingétorix après 1870 ?",
+      "question": "Quel auteur grec estropie le nom de Vercingétorix dans les Vies parallèles ?",
       "options": [
-        "La défaite de 1870 contre l'Allemagne",
-        "La Révolution de 1848",
-        "La Commune de Paris",
-        "La guerre de Crimée"
+        "Plutarque",
+        "Strabon",
+        "Dion Cassius",
+        "Florus"
       ],
       "answer": 0,
-      "evidence": "Cette propagande est destinée à exalter le patriotisme des Français en exacerbant le sentiment de revanche après la défaite de 1870 contre l'Allemagne fraîchement unifiée derrière la Prusse.",
-      "kind": "event",
+      "evidence": "Plutarque, dans ses Vies parallèles des hommes illustres, à propos de la biographie de César, estropie son nom en « Ουεργεντοριξ »",
+      "kind": "person",
+      "f": "Plutarque",
+      "frole": "auteur des Vies parallèles",
       "why": {
-        "La défaite de 1870 contre l'Allemagne": "La défaite de 1870 nourrit un sentiment de revanche dont le héros gaulois devient l'emblème.",
-        "La Révolution de 1848": "La Révolution de 1848 renverse Louis-Philippe, sans lien avec la Gaule.",
-        "La Commune de Paris": "La Commune de Paris est une insurrection sociale de 1871, pas un thème gaulois.",
-        "La guerre de Crimée": "La guerre de Crimée (1853-1856) oppose la France à la Russie."
+        "Plutarque": "Plutarque déforme le nom dans ses Vies parallèles des hommes illustres.",
+        "Strabon": "Strabon écrit le nom sous la forme Ὀυερκιγγέτοριξ.",
+        "Dion Cassius": "Dion Cassius est l'un des auteurs tardifs qui racontent Vercingétorix.",
+        "Florus": "Florus résume Tite-Live pour raconter les Gaules."
       }
     },
     {

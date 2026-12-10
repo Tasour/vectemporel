@@ -54,7 +54,9 @@
         "Henri III est assassiné en 1589.",
         "Louis XIII restreint l'édit en 1629.",
         "Louis XIV le révoque en 1685."
-      ]
+      ],
+      "f": "Henri IV",
+      "frole": "roi qui accorde la liberté de culte"
     },
     {
       "q": "Quelle paix de 1629 avait déjà annulé les clauses politiques de l'édit ?",
@@ -90,7 +92,9 @@
         "Colbert applique la politique économique de Louis XIV.",
         "Mazarin gouverne après Richelieu.",
         "Sully est le ministre d'Henri IV."
-      ]
+      ],
+      "f": "Richelieu",
+      "frole": "ministre pragmatique"
     },
     {
       "q": "Quelle formule résume le programme de Louis XIV ?",

@@ -35,7 +35,8 @@
         "Louis-Philippe règne à partir de 1830.",
         "Napoléon est vaincu en 1815."
       ],
-      "f": "Louis XVIII"
+      "f": "Louis XVIII",
+      "frole": "roi, octroie la Charte de 1814"
     },
     {
       "q": "Quelle période interrompt la Première Restauration ?",
@@ -128,40 +129,44 @@
       ]
     },
     {
-      "q": "Quel régime politique revient en France en 1814 ?",
+      "q": "Quel ministre forme le gouvernement le plus long de la Restauration ?",
       "o": [
-        "La monarchie",
-        "La république",
-        "Le consulat",
-        "Le directoire"
+        "Villèle",
+        "Richelieu",
+        "Decazes",
+        "Polignac"
       ],
       "a": 0,
-      "e": "correspondant à la restauration de la monarchie en tant que régime politique en France",
-      "kind": "concept",
+      "e": "Le ministère Villèle qui débute donc fin 1821 est le plus long de la Restauration, et voit l'application des idées ultras.",
+      "kind": "person",
       "w": [
-        "Les Bourbons retrouvent le trône.",
-        "La république n'existe plus depuis 1804.",
-        "Le consulat s'achève en 1804.",
-        "Le directoire s'achève en 1799."
-      ]
+        "Le ministère Villèle dure de 1821 à 1828.",
+        "Richelieu dirige le gouvernement à partir de 1815.",
+        "Decazes est le favori de Louis XVIII et mène la période libérale.",
+        "Polignac forme le dernier ministère de Charles X."
+      ],
+      "f": "Villèle",
+      "frole": "chef du gouvernement ultra, le plus long du régime"
     },
     {
-      "q": "Quel contexte international accompagne la Restauration ?",
+      "q": "Qui mène les négociations avec les puissances étrangères en 1814 ?",
       "o": [
-        "paix à peine retrouvée",
-        "Une guerre mondiale",
-        "Une révolution européenne",
-        "Une famine générale"
+        "Talleyrand",
+        "Richelieu",
+        "Decazes",
+        "Villèle"
       ],
       "a": 0,
-      "e": "dans un contexte international de paix à peine retrouvée",
-      "kind": "concept",
+      "e": "Dans le même temps, Napoléon se retire à Fontainebleau, laissant à Paris un Talleyrand chargé de mener les négociations avec les puissances étrangères.",
+      "kind": "person",
       "w": [
-        "La paix sort de vingt ans de guerres.",
-        "Aucune guerre mondiale n'a lieu.",
-        "Aucune révolution européenne ne suit 1815.",
-        "Aucune famine générale n'est signalée."
-      ]
+        "Talleyrand négocie et fait revenir les Bourbons sur le trône.",
+        "Richelieu, ancien émigré, rassure la Chambre en 1815.",
+        "Decazes partage l'influence au gouvernement avec Richelieu.",
+        "Villèle applique les idées ultras à partir de 1821."
+      ],
+      "f": "Talleyrand",
+      "frole": "diplomate, négocie le retour des Bourbons"
     },
     {
       "q": "Quels bouleversements marquent l'époque de la Restauration ?",

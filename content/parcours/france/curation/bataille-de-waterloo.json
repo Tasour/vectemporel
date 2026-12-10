@@ -39,21 +39,23 @@
       }
     },
     {
-      "question": "Quel général commande l'armée alliée à Waterloo ?",
+      "question": "Quel chef de guerre abdique le 22 juin 1815 après Waterloo ?",
       "options": [
-        "Le duc de Wellington",
-        "Le maréchal Blücher",
-        "Le prince d'Orange",
-        "Lord Nelson"
+        "Napoléon",
+        "Wellington",
+        "Blücher",
+        "Grouchy"
       ],
       "answer": 0,
-      "evidence": "à l'armée des Alliés, dirigée par le duc de Wellington",
+      "evidence": "Napoléon dut en effet abdiquer quatre jours plus tard à son retour à Paris, le 22 juin, privé de soutien politique.",
       "kind": "person",
+      "f": "Napoléon",
+      "frole": "empereur des Français, vaincu à Waterloo",
       "why": {
-        "Le duc de Wellington": "Wellington commande les Britanniques et leurs alliés.",
-        "Le maréchal Blücher": "Blücher commande les Prussiens, qui arrivent en renfort.",
-        "Le prince d'Orange": "Le prince d'Orange commande un corps néerlandais.",
-        "Lord Nelson": "Nelson meurt à Trafalgar en 1805."
+        "Napoléon": "Napoléon abdique le 22 juin 1815, quatre jours après la bataille.",
+        "Wellington": "Wellington commande l'armée des Alliés.",
+        "Blücher": "Blücher commande l'armée prussienne qui rejoint le champ de bataille.",
+        "Grouchy": "Grouchy poursuit les Prussiens sans les rattraper."
       }
     },
     {
@@ -67,6 +69,8 @@
       "answer": 0,
       "evidence": "rejointe par l'armée prussienne commandée par le maréchal Blücher",
       "kind": "person",
+      "f": "Blücher",
+      "frole": "maréchal prussien, rejoint Wellington en fin de journée",
       "why": {
         "Blücher": "Blücher arrive en fin de journée et décide l'issue.",
         "Gneisenau": "Gneisenau est son chef d'état-major.",

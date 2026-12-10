@@ -37,22 +37,24 @@
       ]
     },
     {
-      "q": "Qui capitule à Sedan le 2 septembre 1870 ?",
+      "q": "Quel député orléaniste juge le motif de la guerre insuffisant en 1870 ?",
       "o": [
-        "L’empereur",
-        "Le général Trochu",
-        "Mac Mahon",
-        "Jules Favre"
+        "Adolphe Thiers",
+        "Léon Gambetta",
+        "Jules Favre",
+        "Louis-Jules Trochu"
       ],
       "a": 0,
-      "e": "Encerclé à Sedan, l'empereur capitule le 2 septembre 1870",
+      "e": "À la tribune, le député orléaniste Adolphe Thiers, estimant que le motif n'est pas assez solide pour déclencher la guerre, reproche au gouvernement",
       "kind": "person",
       "w": [
-        "La candidature Hohenzollern en Espagne provoque la crise.",
-        "La Pologne n'a pas de trône vacant en 1870.",
-        "Le Mexique concerne l'expédition de 1862-1867.",
-        "L'Italie est unifiée en 1861."
-      ]
+        "Thiers juge le motif trop faible et vote contre la guerre.",
+        "Gambetta condamne le refus de produire les documents.",
+        "Jules Favre négocie ensuite avec Bismarck.",
+        "Trochu préside le gouvernement de la Défense nationale."
+      ],
+      "f": "Adolphe Thiers",
+      "frole": "député orléaniste, opposé à la déclaration de guerre"
     },
     {
       "q": "Quel empereur français pousse à la confrontation en 1870 ?",
@@ -71,7 +73,8 @@
         "Louis-Philippe abdique en 1848.",
         "Charles X abdique en 1830."
       ],
-      "f": "Napoléon III"
+      "f": "Napoléon III",
+      "frole": "empereur, déclare la guerre à la Prusse"
     },
     {
       "q": "Quelle bataille de 1866 la Prusse venge-t-elle selon Bismarck ?",
@@ -164,22 +167,24 @@
       ]
     },
     {
-      "q": "Quelle conséquence la capitulation de Sedan entraîne-t-elle ?",
+      "q": "Quel chancelier prussien œuvre à isoler diplomatiquement la France ?",
       "o": [
-        "L’empereur capitule",
-        "Le retour de la monarchie",
-        "La fin de la République",
-        "L’annexion de la Belgique"
+        "Bismarck",
+        "Guillaume Ier",
+        "Moltke",
+        "Roon"
       ],
       "a": 0,
-      "e": "Encerclé à Sedan, l'empereur capitule le 2 septembre 1870",
-      "kind": "concept",
+      "e": "Dans le même temps, le chancelier Bismarck œuvre sur le plan diplomatique pour la contraindre à cet isolement et conserver le caractère localisé du conflit.",
+      "kind": "person",
       "w": [
-        "L'Empire tombe et la République est proclamée.",
-        "La monarchie ne revient pas durablement.",
-        "La République s'installe au contraire.",
-        "La Belgique reste neutre."
-      ]
+        "Bismarck isole la France avant de réécrire la dépêche d'Ems.",
+        "Guillaume Ier est le roi de Prusse.",
+        "Moltke dirige le Grand État-Major général.",
+        "Roon est le ministre de la Guerre prussien."
+      ],
+      "f": "Bismarck",
+      "frole": "chancelier prussien, isole la France"
     }
   ]
 }

@@ -12,7 +12,7 @@
       "evidence": "Maximilien de Robespierre, ou Maximilien Robespierre, est un avocat et homme politique français né le à Arras",
       "kind": "person",
       "f": "Maximilien de Robespierre",
-      "frole": "avocat et homme politique, figure de la Révolution",
+      "frole": "figure de la Révolution",
       "why": {
         "Avocat": "Il est avocat au Conseil d'Artois.",
         "Médecin": "Il n'est pas médecin.",
@@ -54,24 +54,6 @@
         "Place de Grève": "La place de Grève accueille les exécutions avant 1789.",
         "Place Vendôme": "La place Vendôme porte une colonne impériale.",
         "Place de la Bastille": "La place de la Bastille est un lieu de mémoire."
-      }
-    },
-    {
-      "question": "Quelle profession Robespierre exerce-t-il avant la politique ?",
-      "options": [
-        "Avocat",
-        "Médecin",
-        "Prêtre",
-        "Officier"
-      ],
-      "answer": 0,
-      "evidence": "licencié en droit, il devient avocat et s'inscrit en 1781 au Conseil provincial d'Artois",
-      "kind": "person",
-      "why": {
-        "Avocat": "Avocat au Conseil provincial d'Artois.",
-        "Médecin": "Il n'est pas médecin.",
-        "Prêtre": "Il n'appartient pas au clergé.",
-        "Officier": "Il n'est pas officier."
       }
     },
     {
@@ -147,39 +129,63 @@
       }
     },
     {
-      "question": "Combien d'enfants compte la fratrie de Robespierre ?",
+      "question": "Qui Robespierre fait-il arrêter au printemps 1794 avec les indulgents ?",
       "options": [
-        "Cinq",
-        "Deux",
-        "Huit",
-        "Douze"
+        "Danton",
+        "Marat",
+        "Saint-Just",
+        "Couthon"
       ],
       "answer": 0,
-      "evidence": "Maximilien de Robespierre est l'aîné d'une fratrie de cinq enfants.",
-      "kind": "number",
+      "evidence": "font arrêter successivement les hébertistes, meneurs du club des Cordeliers, puis Danton et les indulgents",
+      "kind": "person",
+      "f": "Danton",
+      "frole": "chef des indulgents arrêté",
       "why": {
-        "Cinq": "Cinq enfants, dont Maximilien l'aîné.",
-        "Deux": "Deux seulement est faux.",
-        "Huit": "Huit dépasse la réalité.",
-        "Douze": "Douze n'a aucun fondement."
+        "Danton": "Danton est arrêté et exécuté en avril 1794.",
+        "Marat": "Marat est assassiné en juillet 1793.",
+        "Saint-Just": "Saint-Just est un allié de Robespierre.",
+        "Couthon": "Couthon est arrêté avec lui le 9 thermidor."
       }
     },
     {
-      "question": "Qui prend en charge Maximilien après l'abandon de son père ?",
+      "question": "Qui est arrêté avec Robespierre le 9 thermidor ?",
       "options": [
-        "Son grand-père maternel",
-        "Son oncle paternel",
-        "Un tuteur juré",
-        "Le collège d'Arras"
+        "Saint-Just",
+        "Danton",
+        "Marat",
+        "Fouché"
       ],
       "answer": 0,
-      "evidence": "dès lors, Maximilien est pris en charge par son grand-père maternel",
+      "evidence": "il est arrêté avec son frère Augustin et ses amis Couthon, Saint-Just et Le Bas",
       "kind": "person",
+      "f": "Saint-Just",
+      "frole": "allié de Robespierre",
       "why": {
-        "Son grand-père maternel": "Son grand-père maternel l'élève.",
-        "Son oncle paternel": "Aucun oncle paternel n'est cité.",
-        "Un tuteur juré": "Aucun tuteur juré n'est mentionné.",
-        "Le collège d'Arras": "Le collège assure l'instruction, pas la charge familiale."
+        "Saint-Just": "Saint-Just est arrêté et guillotiné avec Robespierre.",
+        "Danton": "Danton est mort depuis avril 1794.",
+        "Marat": "Marat est mort en juillet 1793.",
+        "Fouché": "Fouché échappe à l'arrestation."
+      }
+    },
+    {
+      "question": "Qui est le condisciple de Robespierre au collège Louis-le-Grand ?",
+      "options": [
+        "Camille Desmoulins",
+        "Danton",
+        "Marat",
+        "Saint-Just"
+      ],
+      "answer": 0,
+      "evidence": "il a pour condisciples Camille Desmoulins et Louis-Marie Fréron",
+      "kind": "person",
+      "f": "Camille Desmoulins",
+      "frole": "condisciple et ami de Robespierre",
+      "why": {
+        "Camille Desmoulins": "Desmoulins étudie avec Robespierre à Louis-le-Grand.",
+        "Danton": "Danton est un camarade politique, pas de collège.",
+        "Marat": "Marat est plus âgé.",
+        "Saint-Just": "Saint-Just est son cadet."
       }
     }
   ]

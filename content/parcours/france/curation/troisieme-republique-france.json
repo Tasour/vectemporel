@@ -111,21 +111,23 @@
       }
     },
     {
-      "question": "Quel historien parle d'une forte identité démocratique ?",
+      "question": "Qui domine les premiers gouvernements républicains de 1879 à 1885 ?",
       "options": [
-        "Philip Nord",
-        "Ernest Lavisse",
-        "Michel Cordillot",
-        "Vincent Duclert"
+        "Jules Ferry",
+        "Léon Gambetta",
+        "Georges Clemenceau",
+        "Jules Grévy"
       ],
       "answer": 0,
-      "evidence": "La constitue ce que Philip Nord a appelé",
+      "evidence": "Jules Ferry est la personnalité dominante des premiers gouvernements républicains de 1879 à 1885, chargé soit de l'Instruction publique, soit des Affaires étrangères.",
       "kind": "person",
+      "f": "Jules Ferry",
+      "frole": "figure dominante des gouvernements républicains",
       "why": {
-        "Philip Nord": "Nord analyse le modèle républicain français.",
-        "Ernest Lavisse": "Lavisse écrit une histoire générale.",
-        "Michel Cordillot": "Cordillot étudie les insurrections.",
-        "Vincent Duclert": "Duclert travaille sur l'affaire Dreyfus."
+        "Jules Ferry": "Ferry cumule Instruction publique et Affaires étrangères.",
+        "Léon Gambetta": "Gambetta dirige l'Union républicaine.",
+        "Georges Clemenceau": "Clemenceau anime les radicaux.",
+        "Jules Grévy": "Grévy est élu président de la République en 1879."
       }
     },
     {
@@ -147,21 +149,23 @@
       }
     },
     {
-      "question": "Combien de régimes la France a-t-elle connus en quatre-vingts ans ?",
+      "question": "Qui est nommé chef du pouvoir exécutif le 17 février 1871 ?",
       "options": [
-        "Sept",
-        "Trois",
-        "Cinq",
-        "Douze"
+        "Adolphe Thiers",
+        "Jules Grévy",
+        "Jules Ferry",
+        "Léon Gambetta"
       ],
       "answer": 0,
-      "evidence": "la France vient de connaître, en 80 ans, sept régimes politiques",
-      "kind": "number",
+      "evidence": "Le 17 février 1871, Adolphe Thiers, ancien ministre de l'Intérieur de Louis-Philippe, est nommé chef du pouvoir exécutif de la République française à une quasi-unanimité",
+      "kind": "person",
+      "f": "Adolphe Thiers",
+      "frole": "chef du pouvoir exécutif, pacte de Bordeaux",
       "why": {
-        "Sept": "Sept régimes de 1789 à 1870.",
-        "Trois": "Trois serait trop peu.",
-        "Cinq": "Cinq sous-estime l'instabilité.",
-        "Douze": "Douze dépasse la réalité."
+        "Adolphe Thiers": "Thiers gouverne en attendant que l'Assemblée choisisse le régime.",
+        "Jules Grévy": "Grévy est élu président de l'Assemblée le 16 février 1871.",
+        "Jules Ferry": "Ferry devient la figure dominante des gouvernements de 1879.",
+        "Léon Gambetta": "Gambetta proclame la République à l'hôtel de ville en 1870."
       }
     },
     {

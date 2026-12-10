@@ -31,6 +31,8 @@
       "answer": 0,
       "evidence": "Au printemps 507, sous le commandement de Clovis et de son fils aîné Thierry, l'armée franque franchit la Loire en direction de Poitiers.",
       "kind": "person",
+      "f": "Thierry",
+      "frole": "fils de Clovis, chef franc à Vouillé",
       "why": {
         "Thierry": "Thierry, fils aîné de Clovis, marche avec lui vers Poitiers.",
         "Clodomir": "Clodomir est un autre fils, né vers 495.",
@@ -121,6 +123,8 @@
       "answer": 0,
       "evidence": "Avec l'appui de l'empereur romain d'Orient Anastase, très inquiet des visées expansionnistes des Goths chrétiens ariens, Clovis s'attaque alors aux Wisigoths qui dominent la majeure partie de la péninsule Ibérique et le Sud-Ouest de la Gaule (la Septimanie ou « marquisat de Gothie »), jusqu'à la Loire au nord et jusqu'aux Cévennes à l'est.",
       "kind": "person",
+      "f": "Anastase",
+      "frole": "empereur d'Orient allié de Clovis",
       "why": {
         "Anastase": "Anastase, empereur d'Orient, soutient Clovis pour contenir les Goths ariens.",
         "Justinien": "Justinien règne à partir de 527, après Vouillé.",

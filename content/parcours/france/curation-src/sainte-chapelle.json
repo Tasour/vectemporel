@@ -4,20 +4,20 @@
       "q": "Quel roi veut disposer d'un lieu de prière tranquille à l'origine de la Sainte-Chapelle ?",
       "o": [
         "Louis IX",
-        "Philippe Auguste",
         "Charles V",
-        "Louis XI"
+        "Charles VIII",
+        "François I"
       ],
       "a": 0,
       "e": "L'on pense que c'est la volonté de Louis IX de disposer d'un lieu de prière tranquille qui motive ce parti",
       "kind": "person",
       "f": "Louis IX",
-      "frole": "roi à l'origine de la Sainte-Chapelle",
+      "frole": "roi fondateur de la Sainte-Chapelle",
       "w": [
-        "Louis IX, futur saint Louis, commande l'édifice.",
-        "Philippe Auguste règne avant lui.",
-        "Charles V transforme le Louvre.",
-        "Louis XI règne au XVe siècle."
+        "Saint Louis acquiert les reliques à partir de 1239 et décide l'édification.",
+        "Charles V abandonne le Palais de la Cité comme résidence royale.",
+        "Charles VIII fait poser la rose flamboyante de la façade occidentale.",
+        "François Ier fait ajouter la ceinture de bois sculptée de la grande châsse."
       ]
     },
     {
@@ -39,6 +39,26 @@
       ]
     },
     {
+      "q": "Quel architecte la tradition orale attribue-t-elle à la Sainte-Chapelle ?",
+      "o": [
+        "Pierre de Montreuil",
+        "Thomas de Cormont",
+        "Robert de Luzarches",
+        "Jean de Chelles"
+      ],
+      "a": 0,
+      "e": "La tradition orale, remontant au XVIe siècle, évoque Pierre de Montreuil, architecte de la chapelle de la Vierge de l'abbaye de Saint-Germain-des-Prés et du bras sud du transept de la cathédrale Notre-Dame de Paris.",
+      "kind": "person",
+      "f": "Pierre de Montreuil",
+      "frole": "architecte attribué par la tradition",
+      "w": [
+        "La tradition le nomme, mais l'architecte du chantier reste inconnu.",
+        "Robert Branner avance Thomas de Cormont, maître-maçon d'Amiens.",
+        "Kimpel et Suckale proposent Robert de Luzarches, son prédécesseur à Amiens.",
+        "Jean de Chelles travaille à Notre-Dame dans les années 1240, autre courant."
+      ]
+    },
+    {
       "q": "Sur quelle île parisienne la Sainte-Chapelle est-elle édifiée ?",
       "o": [
         "L'île de la Cité",
@@ -47,7 +67,7 @@
         "L'île Louviers"
       ],
       "a": 0,
-      "e": "est une édifiée sur l’île de la Cité, à Paris",
+      "e": "sur l’île de la Cité, à Paris",
       "kind": "place",
       "w": [
         "L'île de la Cité, au cœur du palais royal.",
@@ -72,60 +92,6 @@
         "Saint-Denis est la nécropole royale, au nord.",
         "Saint-Michel est une chapelle du palais, plus tard.",
         "Sainte-Geneviève est sur la montagne, rive gauche."
-      ]
-    },
-    {
-      "q": "En quelle année le sauvetage de la Sainte-Chapelle est-il décidé ?",
-      "o": [
-        "1836",
-        "1797",
-        "1862",
-        "1790"
-      ],
-      "a": 0,
-      "e": "Son sauvetage est décidé en 1836 sous la pression de l'opinion publique",
-      "kind": "date",
-      "w": [
-        "1836 : l'opinion impose la sauvegarde du monument.",
-        "1797 : elle devient dépôt d'archives.",
-        "1862 : elle est classée monument historique.",
-        "1790 : le culte y est fermé."
-      ]
-    },
-    {
-      "q": "Combien de temps dure la restauration de la Sainte-Chapelle ?",
-      "o": [
-        "Vingt-six ans",
-        "Sept ans",
-        "Trois ans",
-        "Cinquante ans"
-      ],
-      "a": 0,
-      "e": "sa restauration est lancée un an plus tard et dure vingt-six ans",
-      "kind": "number",
-      "w": [
-        "Vingt-six ans de travaux au XIXe siècle.",
-        "Sept ans est le temps de la construction initiale.",
-        "Trois ans serait très rapide.",
-        "Cinquante ans dépasse la durée réelle."
-      ]
-    },
-    {
-      "q": "En quelle année la Sainte-Chapelle est-elle classée monument historique ?",
-      "o": [
-        "1862",
-        "1836",
-        "1797",
-        "1905"
-      ],
-      "a": 0,
-      "e": "la Sainte-Chapelle est classée monument historique par liste de 1862",
-      "kind": "date",
-      "w": [
-        "1862 : première grande liste des monuments historiques.",
-        "1836 : c'est le début de la restauration.",
-        "1797 : elle sert alors de dépôt d'archives.",
-        "1905 : c'est la loi de séparation des Églises et de l'État."
       ]
     },
     {
@@ -165,21 +131,59 @@
       ]
     },
     {
-      "q": "En quoi la Sainte-Chapelle est-elle transformée vers 1790 ?",
+      "q": "En quelle année le sauvetage de la Sainte-Chapelle est-il décidé ?",
       "o": [
-        "En siège du Club de la Sainte-Chapelle",
-        "En musée",
-        "En entrepôt de sel",
-        "En caserne"
+        "1836",
+        "1797",
+        "1862",
+        "1790"
       ],
       "a": 0,
-      "e": "a été fermée au culte vers 1790, puis vidée de tout son contenu et détournée en siège du Club de la Sainte-Chapelle",
-      "kind": "event",
+      "e": "Son sauvetage est décidé en 1836 sous la pression de l'opinion publique",
+      "kind": "date",
       "w": [
-        "Elle sert de siège au Club de la Sainte-Chapelle.",
-        "Le musée n'existe pas encore à cet emplacement.",
-        "Aucun entrepôt de sel n'est mentionné.",
-        "Aucune caserne n'y est installée."
+        "1836 : l'opinion impose la sauvegarde du monument.",
+        "1797 : elle devient dépôt d'archives.",
+        "1862 : elle est classée monument historique.",
+        "1790 : le culte y est fermé."
+      ]
+    },
+    {
+      "q": "En quelle année la Sainte-Chapelle est-elle classée monument historique ?",
+      "o": [
+        "1862",
+        "1836",
+        "1797",
+        "1905"
+      ],
+      "a": 0,
+      "e": "la Sainte-Chapelle est classée monument historique par liste de 1862",
+      "kind": "date",
+      "w": [
+        "1862 : première grande liste des monuments historiques.",
+        "1836 : c'est le début de la restauration.",
+        "1797 : elle sert alors de dépôt d'archives.",
+        "1905 : c'est la loi de séparation des Églises et de l'État."
+      ]
+    },
+    {
+      "q": "Quel musicien devient maître de musique de la Sainte-Chapelle en 1704 ?",
+      "o": [
+        "Nicolas Bernier",
+        "Marc-Antoine Charpentier",
+        "François Chaperon",
+        "Artus Aux-Couteaux"
+      ],
+      "a": 0,
+      "e": "Nicolas Bernier après le décès de son illustre prédécesseur est nommé maître de musique le 5 avril 1704.",
+      "kind": "person",
+      "f": "Nicolas Bernier",
+      "frole": "maître de musique de la Sainte-Chapelle",
+      "w": [
+        "Nommé le 5 avril 1704, il garde la charge jusqu'en 1726.",
+        "Charpentier la détient de 1698 à sa mort, le 27 février 1704.",
+        "Chaperon précède Charpentier comme maître de musique.",
+        "Artus Aux-Couteaux, haute-contre, est maître de musique en 1634."
       ]
     }
   ]

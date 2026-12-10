@@ -37,24 +37,6 @@
       ]
     },
     {
-      "q": "En quelle année Louis XVI épouse-t-il Marie-Antoinette ?",
-      "o": [
-        "1770",
-        "1774",
-        "1765",
-        "1789"
-      ],
-      "a": 0,
-      "e": "le 16 mai 1770 à Versailles, en la paroisse Notre-Dame en la chapelle du roi",
-      "kind": "date",
-      "w": [
-        "1770 : le mariage est célébré à Versailles.",
-        "1774 : c'est son avènement.",
-        "1765 : c'est la mort de son père.",
-        "1789 : c'est le début de la Révolution."
-      ]
-    },
-    {
       "q": "De quel roi Louis XVI est-il le petit-fils ?",
       "o": [
         "Louis XV",
@@ -71,7 +53,8 @@
         "Louis XIII est bien plus lointain.",
         "Louis XVIII est son frère."
       ],
-      "f": "Louis XV"
+      "f": "Louis XV",
+      "frole": "grand-père de Louis XVI"
     },
     {
       "q": "Quel ministre des finances Louis XVI appelle-t-il ?",
@@ -89,7 +72,9 @@
         "Colbert meurt en 1683.",
         "Fleury gouverne sous Louis XV.",
         "Mazarin meurt en 1661."
-      ]
+      ],
+      "f": "Turgot",
+      "frole": "ministre des Finances"
     },
     {
       "q": "Pourquoi les réformes financières échouent-elles ?",
@@ -179,6 +164,26 @@
         "1774 : avènement de Louis XVI.",
         "1792 : chute de la monarchie.",
         "1765 : mort de son père."
+      ]
+    },
+    {
+      "q": "Qui Louis XVI épouse-t-il à Versailles le 16 mai 1770 ?",
+      "o": [
+        "Marie-Antoinette d'Autriche",
+        "Madame Élisabeth",
+        "Marie-Thérèse",
+        "Madame du Barry"
+      ],
+      "a": 0,
+      "e": "Celui-ci est célébré à Versailles le 16 mai 1770 avec la jeune archiduchesse Marie-Antoinette d'Autriche.",
+      "kind": "person",
+      "f": "Marie-Antoinette d'Autriche",
+      "frole": "épouse de Louis XVI",
+      "w": [
+        "Marie-Antoinette d'Autriche devient reine en 1774.",
+        "Madame Élisabeth est la sœur de Louis XVI.",
+        "Marie-Thérèse est l'impératrice d'Autriche.",
+        "Madame du Barry est la favorite de Louis XV."
       ]
     }
   ]

@@ -31,11 +31,12 @@
       "kind": "person",
       "w": [
         "Charles le Gros vient lever le siège, puis traite avec les Vikings.",
-        "Charles le Chauve est mort en 877.",
+        "Charles le Chauve a fait fortifier la Seine par l'édit de Pîtres en 864.",
         "Louis III a battu les Vikings à Saucourt en 881.",
         "Eudes défend Paris, il n'est pas empereur."
       ],
-      "f": "Charles le Gros"
+      "f": "Charles le Gros",
+      "frole": "empereur qui vient lever le siège"
     },
     {
       "q": "Quel tribut Charles le Gros promet-il aux Normands ?",
@@ -128,40 +129,44 @@
       ]
     },
     {
-      "q": "Quel rang ce siège occupe-t-il parmi les sièges de Paris ?",
+      "q": "Qui défend Paris avec l'évêque Gozlin lors du premier assaut ?",
       "o": [
-        "Le quatrième",
-        "Le premier",
-        "Le deuxième",
-        "Le dixième"
+        "Eudes",
+        "Charles le Gros",
+        "Louis III",
+        "Charles le Chauve"
       ],
       "a": 0,
-      "e": "C'est le quatrième siège de l'actuelle capitale.",
-      "kind": "concept",
+      "e": "Eudes, comte de Paris, et l’évêque Gozlin défendent fermement la ville.",
+      "kind": "person",
       "w": [
-        "Le quatrième siège de Paris, après trois épisodes antérieurs.",
-        "Le premier siège viking est plus ancien.",
-        "Le deuxième est une attaque plus limitée.",
-        "Le dixième n'existe pas dans les sources."
-      ]
+        "Eudes, comte de Paris, organise la défense avec l'évêque.",
+        "Charles le Gros est l'empereur qui arrive en novembre 886.",
+        "Louis III a battu les Vikings à Saucourt en 881.",
+        "Charles le Chauve a fait fortifier la Seine par l'édit de Pîtres."
+      ],
+      "f": "Eudes",
+      "frole": "comte de Paris, défenseur de la ville"
     },
     {
-      "q": "Où Louis III bat-il les Vikings en 881 ?",
+      "q": "Quel chef viking rassemble les bandes à Rouen le 5 septembre 885 ?",
       "o": [
-        "Saucourt-en-Vimeu",
-        "Fontenoy",
-        "Tertry",
-        "Bouvines"
+        "Siegfried",
+        "Rollon",
+        "Godfred",
+        "Vurm"
       ],
       "a": 0,
-      "e": "sont rejetés à la bataille de Saucourt-en-Vimeu par Louis III en 881",
-      "kind": "place",
+      "e": "Le 5 septembre 885, le chef viking Siegfried rassemble plusieurs bandes à Rouen (cité conquise l'année précédente) pour remonter la Seine jusqu'à Paris et y organiser des expéditions de pillage tout le long du fleuve.",
+      "kind": "person",
       "w": [
-        "Saucourt-en-Vimeu est une victoire franque de 881.",
-        "Fontenoy est une bataille entre fils de Louis le Pieux.",
-        "Tertry oppose Austrasie et Neustrie en 687.",
-        "Bouvines est la victoire de Philippe Auguste en 1214."
-      ]
+        "Siegfried mène la flotte et négocie au nom des Vikings.",
+        "Rollon s'installe plus tard dans la basse vallée de la Seine.",
+        "Godfred est l'un des chefs dont les bandes quittent la région en 882.",
+        "Vurm figure parmi ces chefs de bandes payés en 882."
+      ],
+      "f": "Siegfried",
+      "frole": "chef viking de l'expédition"
     },
     {
       "q": "Quand le siège de Paris se termine-t-il ?",

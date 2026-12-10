@@ -19,57 +19,63 @@
       }
     },
     {
-      "question": "Contre quel frère les Serments de Strasbourg sont-ils dirigés ?",
+      "question": "Qui est l'aîné des trois frères et revendique le titre d'empereur d'Occident ?",
       "options": [
         "Lothaire",
-        "Pépin",
-        "Louis le Pieux",
-        "Charles le Gros"
+        "Charles le Chauve",
+        "Louis le Germanique",
+        "Pépin II d'Aquitaine"
       ],
       "answer": 0,
-      "evidence": "signent l'alliance militaire entre Charles le Chauve et Louis le Germanique, contre leur frère aîné, Lothaire",
+      "evidence": "Lothaire, l'aîné des trois frères, revendique le titre d'empereur d'Occident, hérité de leur père Louis le Pieux et restauré par leur grand-père, Charlemagne.",
       "kind": "person",
+      "f": "Lothaire",
+      "frole": "frère aîné, revendique l'Empire",
       "why": {
-        "Lothaire": "Lothaire, frère aîné, revendique tout l'héritage.",
-        "Pépin": "Pépin est mort en 838, avant les serments.",
-        "Louis le Pieux": "Louis le Pieux est leur père, mort en 840.",
-        "Charles le Gros": "Charles le Gros est un neveu, bien plus tard."
+        "Lothaire": "L'aîné des trois frères revendique l'Empire hérité de leur père.",
+        "Charles le Chauve": "Charles le Chauve s'allie à Louis et récite son serment en tudesque.",
+        "Louis le Germanique": "Louis le Germanique jure en roman pour être compris des Francs de l'Ouest.",
+        "Pépin II d'Aquitaine": "Pépin II d'Aquitaine tend en 844 l'embuscade où meurt Nithard."
       }
     },
     {
-      "question": "Dans quel quartier de Strasbourg les serments sont-ils échangés ?",
+      "question": "Aux côtés de quel parent Nithard combat-il pendant la guerre civile ?",
       "options": [
-        "La Meinau",
-        "La Krutenau",
-        "Le Neudorf",
-        "La Robertsau"
+        "Charles le Chauve",
+        "Lothaire",
+        "Louis le Germanique",
+        "Louis le Pieux"
       ],
       "answer": 0,
-      "evidence": "sur le lieu actuel de la plaine des Bouchers dans le quartier de la Meinau à Strasbourg",
-      "kind": "place",
+      "evidence": "Il se battait aux côtés de son cousin Charles le Chauve et écrivit ces quatre livres qui relatent la guerre civile à laquelle il a donc participé.",
+      "kind": "person",
+      "f": "Charles le Chauve",
+      "frole": "roi franc, cousin de Nithard",
       "why": {
-        "La Meinau": "La Meinau, plaine des Bouchers, accueille la rencontre.",
-        "La Krutenau": "La Krutenau est un quartier ancien près de l'Ill.",
-        "Le Neudorf": "Le Neudorf est un quartier plus au sud.",
-        "La Robertsau": "La Robertsau est au nord de la ville."
+        "Charles le Chauve": "Charles le Chauve est le cousin de Nithard, qui combat à ses côtés.",
+        "Lothaire": "Lothaire est leur aîné, contre qui l'alliance est conclue.",
+        "Louis le Germanique": "Louis le Germanique s'allie à Charles contre Lothaire.",
+        "Louis le Pieux": "Louis le Pieux est leur père, dont Lothaire revendique l'héritage."
       }
     },
     {
-      "question": "Dans quelle langue Louis le Germanique prête-t-il serment ?",
+      "question": "Qui prononce son serment en langue romane pour être compris des soldats de son frère ?",
       "options": [
-        "langue romane",
-        "La langue tudesque",
-        "Le latin",
-        "Le gotique"
+        "Louis le Germanique",
+        "Lothaire",
+        "Louis le Pieux",
+        "Pépin II d'Aquitaine"
       ],
       "answer": 0,
-      "evidence": "Louis le Germanique prononce son serment en langue romane pour être compris des soldats de Charles le Chauve",
-      "kind": "concept",
+      "evidence": "Louis le Germanique prononce son serment en langue romane pour être compris des soldats de Charles le Chauve qui récite le sien en langue tudesque pour qu'il soit entendu des soldats de son frère.",
+      "kind": "person",
+      "f": "Louis le Germanique",
+      "frole": "roi franc, serment en roman",
       "why": {
-        "langue romane": "Il parle roman pour être compris des Francs de l'Ouest.",
-        "La langue tudesque": "Le tudesque est la langue de Charles le Chauve, ici.",
-        "Le latin": "Le latin sert au récit qui encadre les serments.",
-        "Le gotique": "Le gotique n'est plus parlé à cette date."
+        "Louis le Germanique": "Il jure en roman pour être compris des soldats de Charles le Chauve.",
+        "Lothaire": "Lothaire est l'aîné, celui contre qui l'alliance est conclue.",
+        "Louis le Pieux": "Louis le Pieux est le père des trois frères.",
+        "Pépin II d'Aquitaine": "Pépin II d'Aquitaine tend l'embuscade où Nithard est tué en 844."
       }
     },
     {
@@ -137,7 +143,6 @@
       "answer": 0,
       "evidence": "Ils sont tous trois les fils de Louis le Pieux",
       "kind": "person",
-      "f": "Louis le Pieux",
       "why": {
         "Louis le Pieux": "Louis le Pieux meurt en 840 et laisse trois fils.",
         "Charlemagne": "Charlemagne est leur grand-père.",

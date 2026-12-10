@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Quand la Bastille est-elle prise d'assaut ?",
+      "o": [
+        "14 juillet 1789",
+        "Le 12 juillet 1789",
+        "Le 4 août 1789",
+        "Le 20 juin 1789"
+      ],
+      "a": 0,
+      "e": "La prise de la Bastille, survenue le mardi 14 juillet 1789 à Paris",
+      "kind": "event",
+      "w": [
+        "La forteresse tombe le mardi 14 juillet 1789.",
+        "Le 12 juillet, Desmoulins harangue la foule et Necker est renvoyé.",
+        "Le 4 août, les députés abolissent les privilèges.",
+        "Le 20 juin est le serment du Jeu de paume."
+      ]
+    },
+    {
+      "q": "Qui est gouverneur de la Bastille le 14 juillet 1789 ?",
+      "o": [
+        "Bernard-René Jourdan de Launay",
+        "Pierre-Victor de Besenval",
+        "Jacques de Flesselles",
+        "Louis Éthis de Corny"
+      ],
+      "a": 0,
+      "e": "les électeurs envoient une délégation au gouverneur de la Bastille, Bernard-René Jourdan de Launay",
+      "kind": "person",
+      "f": "Bernard-René Jourdan de Launay",
+      "frole": "gouverneur de la Bastille",
+      "w": [
+        "Launay commande la forteresse et finit tué après la reddition.",
+        "Besenval commande les troupes royales massées à Paris.",
+        "Flesselles est prévôt des marchands de Paris.",
+        "Corny est procureur de la ville et négocie avec Launay."
+      ]
+    },
+    {
+      "q": "Le renvoi de quel ministre est annoncé le 12 juillet 1789 ?",
+      "o": [
+        "Jacques Necker",
+        "Jacques de Flesselles",
+        "Pierre-Victor de Besenval",
+        "Louis Éthis de Corny"
+      ],
+      "a": 0,
+      "e": "L'agitation du peuple parisien est à son comble à la suite du renvoi de Jacques Necker",
+      "kind": "person",
+      "f": "Jacques Necker",
+      "frole": "ministre renvoyé à l'origine de l'insurrection",
+      "w": [
+        "Necker, ministre des Finances, est renvoyé le 11 juillet.",
+        "Flesselles est prévôt des marchands, pas ministre.",
+        "Besenval est officier commandant les troupes.",
+        "Corny est procureur de la ville de Paris."
+      ]
+    },
+    {
+      "q": "Quel journaliste harangue la foule au Palais-Royal le 12 juillet ?",
+      "o": [
+        "Camille Desmoulins",
+        "Jacques Alexis Thuriot",
+        "Claude Fauchet",
+        "Honoré Mirabeau"
+      ],
+      "a": 0,
+      "e": "un avocat et journaliste alors peu connu, Camille Desmoulins, monte sur une chaise du café de Foy et harangue la foule",
+      "kind": "person",
+      "f": "Camille Desmoulins",
+      "frole": "journaliste qui appelle à l'insurrection",
+      "w": [
+        "Desmoulins appelle le peuple aux armes au café de Foy.",
+        "Thuriot mène la deuxième délégation à la Bastille.",
+        "Fauchet participe à une délégation à la Bastille.",
+        "Mirabeau siège à l'Assemblée nationale."
+      ]
+    },
+    {
+      "q": "Combien de prisonniers la Bastille renferme-t-elle le 14 juillet 1789 ?",
+      "o": [
+        "Sept",
+        "Quatre",
+        "Douze",
+        "Trente"
+      ],
+      "a": 0,
+      "e": "la forteresse ne comptait que sept prisonniers",
+      "kind": "number",
+      "w": [
+        "Sept détenus seulement sont libérés le 14 juillet.",
+        "Quatre désigne les faussaires parmi ces détenus.",
+        "Douze ne correspond à aucun compte du texte.",
+        "Trente est la durée en années de la détention de Tavernier."
+      ]
+    },
+    {
+      "q": "Quel régiment suisse fournit les soldats de la garnison de la Bastille ?",
+      "o": [
+        "Salis-Samade",
+        "Royal-Allemand",
+        "Gardes françaises",
+        "Gardes-Suisses"
+      ],
+      "a": 0,
+      "e": "une garnison de seulement 32 soldats suisses détachés du régiment de Salis-Samade",
+      "kind": "concept",
+      "w": [
+        "Trente-deux soldats de Salis-Samade défendent la Bastille.",
+        "Royal-Allemand charge la foule aux Tuileries.",
+        "Les Gardes françaises rejoignent les insurgés.",
+        "Les Gardes-Suisses servent la maison du roi."
+      ]
+    },
+    {
+      "q": "Combien de fusils les émeutiers prennent-ils aux Invalides ?",
+      "o": [
+        "30 000 à 40 000",
+        "10 000 à 20 000",
+        "Environ 5 000",
+        "Environ 80 000"
+      ],
+      "a": 0,
+      "e": "s’empare des 30000 à 40000 fusils à poudre noire qui y sont stockés",
+      "kind": "number",
+      "w": [
+        "Les caves des Invalides livrent 30 000 à 40 000 fusils.",
+        "10 000 à 20 000 sous-estime le stock.",
+        "Environ 5 000 sous-estime fortement le stock.",
+        "80 000 correspond à la foule devant les Invalides, pas aux fusils."
+      ]
+    },
+    {
+      "q": "Qui est prévôt des marchands de Paris en juillet 1789 ?",
+      "o": [
+        "Jacques de Flesselles",
+        "Bernard-René Jourdan de Launay",
+        "Pierre-Victor de Besenval",
+        "Louis Éthis de Corny"
+      ],
+      "a": 0,
+      "e": "À leur tête se trouve le prévôt des marchands de Paris, Jacques de Flesselles.",
+      "kind": "person",
+      "w": [
+        "Flesselles dirige la municipalité et lance la fabrication des piques.",
+        "Launay est gouverneur de la Bastille.",
+        "Besenval commande les troupes royales.",
+        "Corny est procureur de la ville."
+      ]
+    },
+    {
+      "q": "Combien d'hommes compte la milice bourgeoise créée le 12 juillet ?",
+      "o": [
+        "48 000",
+        "50 000",
+        "32 000",
+        "80 000"
+      ],
+      "a": 0,
+      "e": "prennent la décision de créer une « milice bourgeoise » de 48000 hommes",
+      "kind": "number",
+      "w": [
+        "La milice compte 48 000 hommes et porte la cocarde rouge et bleu.",
+        "50 000 est le nombre de piques dont Flesselles ordonne la fabrication.",
+        "32 000 est l'effectif des soldats suisses de la garnison.",
+        "80 000 est la foule massée devant les Invalides."
+      ]
+    },
+    {
+      "q": "Quand le 14 juillet devient-il la fête nationale française ?",
+      "o": [
+        "1880",
+        "1789",
+        "1790",
+        "1848"
+      ],
+      "a": 0,
+      "e": "La date du 14 juillet fut ensuite choisie en 1880 en France pour célébrer la fête nationale française.",
+      "kind": "date",
+      "w": [
+        "La loi de 1880 fait du 14 juillet la fête nationale.",
+        "1789 est l'année de la prise de la Bastille.",
+        "1790 est l'année de la Fête de la Fédération.",
+        "1848 est une autre révolution, sans lien avec cette loi."
+      ]
+    }
+  ]
+}

@@ -31,6 +31,8 @@
       "answer": 0,
       "evidence": "pendant la minorité du roi Louis XIV (1643-1651)",
       "kind": "person",
+      "f": "Louis XIV",
+      "frole": "roi mineur pendant la Fronde",
       "why": {
         "Louis XIV": "Louis XIV est enfant, sous la régence de sa mère.",
         "Louis XIII": "Louis XIII meurt en 1643, avant la Fronde.",
@@ -103,6 +105,8 @@
       "answer": 0,
       "evidence": "Après la mort de Richelieu en 1642, puis celle de Louis XIII en 1643, le pouvoir royal est affaibli",
       "kind": "person",
+      "f": "Richelieu",
+      "frole": "ministre mort en 1642",
       "why": {
         "Richelieu": "Richelieu meurt en décembre 1642.",
         "Mazarin": "Mazarin gouverne après lui.",

@@ -1,23 +1,23 @@
 {
   "questions": [
     {
-      "question": "Dans quelle ville Charles de Gaulle naît-il ?",
+      "question": "Quel général français fonde la France libre pendant la guerre ?",
       "options": [
-        "Lille",
-        "Paris",
-        "Colombey-les-Deux-Églises",
-        "Bruxelles"
+        "Charles de Gaulle",
+        "Philippe Pétain",
+        "Maurice Weygand",
+        "Henri Giraud"
       ],
       "answer": 0,
-      "evidence": "Charles de Gaulle ( ), couramment appelé le général de Gaulle ou simplement le Général, né le à Lille (Nord) et mort le à Colombey-les-Deux-É",
+      "evidence": "Pendant la Seconde Guerre mondiale, Charles de Gaulle fonde la France libre ; à la Libération, il préside le gouvernement provisoire à partir de 1944 jusqu'en 1946.",
       "kind": "person",
       "f": "Charles de Gaulle",
-      "frole": "général, fondateur de la Ve République",
+      "frole": "général, fonde la France libre en 1940",
       "why": {
-        "Lille": "Il naît à Lille en 1890.",
-        "Paris": "Paris est sa ville de pouvoir.",
-        "Colombey-les-Deux-Églises": "Colombey est son lieu de retraite.",
-        "Bruxelles": "Bruxelles est hors de France."
+        "Charles de Gaulle": "de Gaulle fonde la France libre et préside le gouvernement provisoire.",
+        "Philippe Pétain": "Pétain signe l'armistice et dirige Vichy.",
+        "Maurice Weygand": "Weygand commande les armées françaises en 1940.",
+        "Henri Giraud": "Giraud dirige le commandement civil et militaire en AFN."
       }
     },
     {
@@ -39,21 +39,23 @@
       }
     },
     {
-      "question": "Où de Gaulle est-il né ?",
+      "question": "Qui est le candidat de la gauche unie face à de Gaulle en 1965 ?",
       "options": [
-        "Lille",
-        "Paris",
-        "Strasbourg",
-        "Lyon"
+        "François Mitterrand",
+        "Georges Pompidou",
+        "Michel Debré",
+        "Paul Reynaud"
       ],
       "answer": 0,
-      "evidence": "né le à Lille (Nord) et mort le à Colombey-les-Deux-Églises",
-      "kind": "place",
+      "evidence": "Lors du premier tour, de Gaulle arrive en tête avec 44,65 % des suffrages, devant notamment le candidat de la gauche unie, François Mitterrand (31,72 %), et Jean Lecanuet (15,57 %).",
+      "kind": "person",
+      "f": "François Mitterrand",
+      "frole": "candidat de la gauche unie en 1965",
       "why": {
-        "Lille": "Lille, dans le Nord, est sa ville natale.",
-        "Paris": "Paris est sa ville de formation.",
-        "Strasbourg": "Colombey est sa résidence et son lieu de mort.",
-        "Lyon": "Lyon n'est pas liée à sa naissance."
+        "François Mitterrand": "Mitterrand est le candidat unique de la gauche en 1965.",
+        "Georges Pompidou": "Pompidou est Premier ministre de 1962 à 1968.",
+        "Michel Debré": "Debré est Premier ministre de 1959 à 1962.",
+        "Paul Reynaud": "Reynaud préside le Conseil en juin 1940."
       }
     },
     {
@@ -165,21 +167,23 @@
       }
     },
     {
-      "question": "Dans quel corps de Gaulle choisit-il de servir ?",
+      "question": "Sous la protection de quel maréchal de Gaulle poursuit-il sa carrière ?",
       "options": [
-        "L'armée de Terre",
-        "La marine",
-        "L'aviation",
-        "La gendarmerie"
+        "Pétain",
+        "Weygand",
+        "Giraud",
+        "Darlan"
       ],
       "answer": 0,
-      "evidence": "Charles de Gaulle choisit une carrière d'officier dans l'armée de Terre",
-      "kind": "concept",
+      "evidence": "Charles de Gaulle poursuit sa carrière militaire sous la protection de Pétain, dans un premier temps.",
+      "kind": "person",
+      "f": "Pétain",
+      "frole": "maréchal, protecteur puis adversaire de de Gaulle",
       "why": {
-        "L'armée de Terre": "Il fait carrière dans l'armée de Terre.",
-        "La marine": "La marine n'est pas son choix.",
-        "L'aviation": "L'aviation n'existe pas encore comme armée autonome à sa formation.",
-        "La gendarmerie": "La gendarmerie relève du maintien de l'ordre."
+        "Pétain": "Pétain protège de Gaulle au début de sa carrière.",
+        "Weygand": "Weygand commande les armées en 1940.",
+        "Giraud": "Giraud dirige le commandement civil et militaire en AFN.",
+        "Darlan": "Darlan est l'amiral rallié aux Alliés en 1942."
       }
     }
   ]

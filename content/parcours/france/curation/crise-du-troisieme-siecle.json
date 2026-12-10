@@ -57,21 +57,23 @@
       }
     },
     {
-      "question": "Quand les Alamans sont-ils mentionnés pour la première fois ?",
+      "question": "Quel empereur reprend le secteur du Rhin et inflige de lourdes défaites aux barbares ?",
       "options": [
-        "213",
-        "235",
-        "260",
-        "284"
+        "Probus",
+        "Gallien",
+        "Aurélien",
+        "Dioclétien"
       ],
       "answer": 0,
-      "evidence": "Encore simples peuplades au IIe siècle, ces tribus tendent à se coaliser et à former des confédérations ethniques au IIIe siècle comme les Alamans mentionnés pour la première fois en 213.",
-      "kind": "date",
+      "evidence": "Accouru d’Orient, Probus s’efforce d’abord de récupérer le secteur central du Rhin et leur inflige de lourdes défaites.",
+      "kind": "person",
+      "f": "Probus",
+      "frole": "empereur-soldat qui reprend le Rhin",
       "why": {
-        "213": "213 : première mention des Alamans, sous Caracalla.",
-        "235": "235 : début de la crise du IIIe siècle.",
-        "260": "260 : début de l'empire des Gaules.",
-        "284": "284 : avènement de Dioclétien."
+        "Probus": "Probus reprend le secteur central du Rhin et bat les barbares.",
+        "Gallien": "Gallien règne de 253 à 268 pendant la crise.",
+        "Aurélien": "Aurélien réintègre Palmyre dans l'Empire en 273.",
+        "Dioclétien": "Dioclétien met fin à la crise en 284."
       }
     },
     {
@@ -175,6 +177,8 @@
       "answer": 0,
       "evidence": "Se basant sur ce jugement, la majorité des historiens de l'Antiquité firent coïncider la période des empereurs-soldats, dite « période d'anarchie militaire» avec celle de la « Crise du Troisième siècle », la faisant commencer avec l'an 235 (mort de Sévère Alexandre et avènement de Maximin) et terminer en 284 (avènement de Dioclétien).",
       "kind": "person",
+      "f": "Dioclétien",
+      "frole": "empereur dont l'avènement clôt la crise",
       "why": {
         "Dioclétien": "Dioclétien arrive en 284 et réorganise l'Empire.",
         "Aurélien": "Aurélien réunifie l'Empire en 274 mais meurt en 275.",

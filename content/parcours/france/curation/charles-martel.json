@@ -5,17 +5,18 @@
       "options": [
         "Pépin de Herstal",
         "Pépin de Landen",
-        "Charles le Chauve",
+        "Carloman",
         "Ébroïn"
       ],
       "answer": 0,
       "evidence": "Fils de l'homme d'État franc Pépin de Herstal et d'une noble nommée Alpaïde, Charles Martel affirme avec succès ses prétentions au pouvoir en successeur de son père, et en tant que maire du palais, dans la politique franque.",
       "kind": "person",
       "f": "Pépin de Herstal",
+      "frole": "maire du palais, père de Charles Martel",
       "why": {
         "Pépin de Herstal": "Pépin de Herstal, maire du palais, meurt en 714.",
         "Pépin de Landen": "Pépin de Landen est l'ancêtre fondateur, deux générations avant.",
-        "Charles le Chauve": "Charles le Chauve est un petit-fils, empereur au IXe siècle.",
+        "Carloman": "Carloman, fils de Charles, gouverne l'Austrasie à partir de 741.",
         "Ébroïn": "Ébroïn est un maire du palais de Neustrie, rival de la famille."
       }
     },
@@ -110,21 +111,23 @@
       }
     },
     {
-      "question": "Sur quel territoire Charles Martel établit-il un contrôle franc ?",
+      "question": "Quel roi mérovingien Charles Martel installe-t-il sur le trône en le tirant de l'abbaye de Chelles ?",
       "options": [
-        "Bavière",
-        "Bretagne",
-        "Aquitaine",
-        "Septimanie"
+        "Thierry IV",
+        "Chilpéric II",
+        "Clotaire IV",
+        "Childéric III"
       ],
       "answer": 0,
-      "evidence": "Par la suite, il réalise d'importants gains externes contre d'autres royaumes chrétiens, établissant un contrôle franc sur la Bavière, l'Alémanie et la Frise, et contraignant certaines des tribus saxonnes à s'acquitter d'un tribut (738).",
-      "kind": "place",
+      "evidence": "Charles appela alors le fils de Dagobert III, Thierry IV, retiré à l'abbaye de Chelles, et l'installa sur le trône.",
+      "kind": "person",
+      "f": "Thierry IV",
+      "frole": "roi mérovingien placé sur le trône par Charles Martel",
       "why": {
-        "Bavière": "La Bavière passe sous contrôle franc, comme l'Alémanie et la Frise.",
-        "Bretagne": "La Bretagne reste hors de son autorité.",
-        "Aquitaine": "L'Aquitaine est un duché autonome, jamais soumis durablement.",
-        "Septimanie": "La Septimanie reste wisigothe puis sarrasine."
+        "Thierry IV": "Thierry IV est tiré de l'abbaye de Chelles et installé sur le trône.",
+        "Chilpéric II": "Chilpéric II est remis sur le trône en 719, après Clotaire IV.",
+        "Clotaire IV": "Clotaire IV règne avant Thierry IV, jusqu'en 719.",
+        "Childéric III": "Childéric III est proclamé en 743, après l'interrègne."
       }
     },
     {
@@ -156,6 +159,8 @@
       "answer": 0,
       "evidence": "Le pape Grégoire III, dont le royaume était menacé par les Lombards, et qui ne pouvait plus compter sur l'aide de Constantinople, demanda à Charles de défendre le Saint-Siège, et lui offrit le consulat romain, bien que Charles refusât.",
       "kind": "person",
+      "f": "Grégoire III",
+      "frole": "pape qui offre le consulat romain à Charles Martel",
       "why": {
         "Grégoire III": "Grégoire III cherche l'appui franc contre les Lombards.",
         "Zacharie": "Zacharie autorise la déposition de Childéric III, en 751.",

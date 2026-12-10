@@ -1,21 +1,23 @@
 {
   "questions": [
     {
-      "question": "En quelle année Léon III sacre-t-il Charlemagne empereur d'Occident ?",
+      "question": "Quel pape couronne Charlemagne empereur d'Occident en l'an 800 ?",
       "options": [
-        "800",
-        "795",
-        "799",
-        "816"
+        "Léon III",
+        "Adrien Ier",
+        "Clément X",
+        "Léon Ier"
       ],
       "answer": 0,
-      "evidence": "Il sacre l'empereur d'Occident Charlemagne en l'an 800.",
-      "kind": "date",
+      "evidence": "À Noël, en 800, Léon III couronne Charlemagne Empereur des Romains (Imperator Romanorum) à Rome.",
+      "kind": "person",
+      "f": "Léon III",
+      "frole": "pape qui couronne Charlemagne en 800",
       "why": {
-        "795": "795 : c'est son élection comme pape.",
-        "799": "799 : c'est l'attaque dont il est victime.",
-        "800": "800 : le couronnement a lieu à Rome, à Noël.",
-        "816": "816 : c'est sa mort."
+        "Léon III": "Il couronne Charlemagne empereur à Rome, à Noël de l'an 800.",
+        "Adrien Ier": "Prédécesseur de Léon III, il meurt en 795 et l'avait nommé trésorier.",
+        "Clément X": "En 1673, il fait inscrire le nom de Léon III au Martyrologe romain.",
+        "Léon Ier": "Il repose dans les grottes vaticanes, aux côtés de Léon III."
       }
     },
     {
@@ -58,19 +60,20 @@
       "question": "Quel pape Léon III remplace-t-il en 795 ?",
       "options": [
         "Adrien Ier",
-        "Étienne III",
-        "Paul Ier",
-        "Serge II"
+        "Léon III",
+        "Clément X",
+        "Léon II"
       ],
       "answer": 0,
       "evidence": "Il est élu pape le 26 décembre 795, le jour même de l'enterrement de son prédécesseur, Adrien Ier.",
       "kind": "person",
       "f": "Adrien Ier",
+      "frole": "prédécesseur de Léon III, mort en 795",
       "why": {
-        "Adrien Ier": "Adrien Ier meurt en 795 et Léon III est élu le jour de ses funérailles.",
-        "Étienne III": "Étienne III est pape au VIIIe siècle, avant Adrien Ier.",
-        "Paul Ier": "Paul Ier est pape de 757 à 767.",
-        "Serge II": "Serge II est pape au IXe siècle, après Léon III."
+        "Adrien Ier": "Mort en 795, il est enterré le jour même de l'élection de Léon III.",
+        "Léon III": "Élu en 795, il avait été nommé trésorier pontifical par Adrien Ier.",
+        "Clément X": "En 1673, il fait inscrire Léon III au Martyrologe romain.",
+        "Léon II": "Lui aussi inhumé dans les grottes vaticanes, près de Léon III."
       }
     },
     {
@@ -110,21 +113,23 @@
       }
     },
     {
-      "question": "Quel trésor Charlemagne partage-t-il avec le pape en réponse ?",
+      "question": "Quel pape inscrit Léon III au Martyrologe romain en 1673 ?",
       "options": [
-        "Avars",
-        "Lombards",
-        "Saxons",
-        "Byzantins"
+        "Clément X",
+        "Adrien Ier",
+        "Léon Ier",
+        "Léon II"
       ],
       "answer": 0,
-      "evidence": "Charlemagne rappelle qu'il est le défenseur de l'Église et joint à son message une partie du trésor pris récemment aux Avars.",
-      "kind": "concept",
+      "evidence": "son nom a été inclus dans le Martyrologe romain depuis 1673 par le pape Clément X.",
+      "kind": "person",
+      "f": "Clément X",
+      "frole": "pape qui inscrit Léon III au Martyrologe en 1673",
       "why": {
-        "Avars": "Le butin pris aux Avars finance l'Église et le pape.",
-        "Lombards": "Les Lombards ont été vaincus en 774, plus tôt.",
-        "Saxons": "Ravenne est byzantine puis franque.",
-        "Byzantins": "La Saxe est en cours de conquête, sans trésor comparable."
+        "Clément X": "En 1673, il fait inscrire Léon III au Martyrologe romain.",
+        "Adrien Ier": "Prédécesseur de Léon III, il meurt en 795 et l'avait nommé trésorier.",
+        "Léon Ier": "Inhumé dans les grottes vaticanes, il repose aux côtés de Léon III.",
+        "Léon II": "Lui aussi inhumé sous la basilique Saint-Pierre, près de Léon III."
       }
     },
     {
@@ -173,7 +178,7 @@
       ],
       "answer": 0,
       "evidence": "il est créé cardinal-prêtre au titre cardinalice de Sainte-Suzanne de Rome, et est nommé trésorier pontifical par Adrien Ier",
-      "kind": "person",
+      "kind": "concept",
       "why": {
         "Trésorier pontifical": "Il gère les finances de l'Église comme trésorier pontifical.",
         "Préfet de Rome": "Le préfet de Rome est un officier civil, distinct.",

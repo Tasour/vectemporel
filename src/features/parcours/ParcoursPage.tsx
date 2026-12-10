@@ -640,6 +640,17 @@ function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: 
   const [corrections, setCorrections] = useState<Correction[]>([]);
   const [attempt, setAttempt] = useState(0);
 
+  /** Figures du bloc, dédoublonnées : ce qu'on retient de la période. */
+  const figures = useMemo(() => {
+    const seen = new Map<string, { name: string; role: string }>();
+    for (const question of quiz?.questions ?? []) {
+      if (question.figure && !seen.has(question.figure.name)) {
+        seen.set(question.figure.name, question.figure);
+      }
+    }
+    return [...seen.values()];
+  }, [quiz]);
+
   const submit = useParcoursStore((s) => s.attempt);
   const recordAnswers = useParcoursStore((s) => s.recordAnswers);
 
@@ -868,6 +879,20 @@ function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: 
         />
       ) : (
         <p className={styles['notice']}>Chargement de l’article…</p>
+      )}
+
+      {figures.length > 0 && (
+        <section className={styles['figures']} aria-label="Figures du bloc">
+          <h2 className={styles['figuresTitle']}>Figures du bloc</h2>
+          <ul className={styles['figuresList']}>
+            {figures.map((item) => (
+              <li key={item.name} className={styles['figureItem']}>
+                <strong>{item.name}</strong>
+                {item.role ? <span> — {item.role}</span> : null}
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       <section className={styles['quiz']} aria-label="Quizz du bloc">

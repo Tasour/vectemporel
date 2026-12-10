@@ -35,43 +35,48 @@
         "Claude étend la citoyenneté, il ne découpe pas la Belgique.",
         "Dioclétien réorganise l'Empire plus tard, vers 300."
       ],
-      "f": "Domitien"
+      "f": "Domitien",
+      "frole": "empereur qui divise la Gaule belgique"
     },
     {
-      "q": "Quels peuples se révoltent en 21 à cause de mesures fiscales ?",
+      "q": "Quel empereur nomme Quintus Petillius Cerialis légat de Basse-Germanie ?",
       "o": [
-        "Les Andécaves et les Turones",
-        "Les Éduens et les Séquanes",
-        "Les Trévires et les Bataves",
-        "Les Helvètes et les Arvernes"
+        "Vespasien",
+        "Domitien",
+        "Claude",
+        "Julien"
       ],
       "a": 0,
-      "e": "En 21, sous Tibère, des mesures fiscales poussent à la révolte plusieurs peuples gaulois du bassin inférieur de la Loire, dont les Andécaves et les Turones.",
-      "kind": "event",
+      "e": "Vespasien nomme Quintus Petillius Cerialis légat de Basse-Germanie.",
+      "kind": "person",
       "w": [
-        "Andécaves et Turones se soulèvent dans le bassin inférieur de la Loire.",
-        "Éduens et Séquanes se révoltent en 21 apr. J.-C. sous Sacrovir, plus à l'est.",
-        "Trévires et Bataves sont au cœur de la crise de 69-70.",
-        "Helvètes et Arvernes ne sont pas concernés par cette révolte fiscale."
-      ]
+        "Vespasien nomme Cerialis légat de Basse-Germanie.",
+        "Domitien divise la Gaule belgique en trois provinces.",
+        "Claude prononce en 48 un discours en faveur des Gaulois.",
+        "Julien rétablit la situation en Gaule de 355 à 360."
+      ],
+      "f": "Vespasien",
+      "frole": "empereur qui nomme Cerialis en Germanie"
     },
     {
-      "q": "Quel détail prouve que le mode de vie romain gagne la Gaule ?",
+      "q": "Quel empereur convoque le concile d'Arles en 314 ?",
       "o": [
-        "Des libraires à Lugdunum",
-        "Des thermes à Narbonne",
-        "Des amphithéâtres à Lyon",
-        "Des routes pavées en Bretagne"
+        "Constantin Ier",
+        "Domitien",
+        "Vespasien",
+        "Julien"
       ],
       "a": 0,
-      "e": "S'étonnant que ses livres soient vendus dans la capitale des Trois Gaules, Pline le Jeune écrit : « Je ne pensais pas qu'il y eût des libraires à Lugdunum ! » Cette boutade donne la mesure de la romanisation : il ne suffit pas de reconstituer le cadre de la vie publique, ni de recenser les vestiges de l'architecture romaine, pour apprécier la diffusion de ce qu'on appellerait aujourd'hui « mode de vie romain ».",
-      "kind": "concept",
+      "e": "convoqué par l'empereur Constantin Ier, premier concile tenu en Gaule.",
+      "kind": "person",
       "w": [
-        "Un marché du livre latin en Gaule : la culture romaine est diffusée bien au-delà des monuments.",
-        "Les thermes montrent un équipement, pas la diffusion d'un mode de vie lettré.",
-        "Les amphithéâtres sont des équipements publics, cités juste avant comme insuffisants.",
-        "Les routes témoignent de la logistique militaire, pas de la culture de soi."
-      ]
+        "Constantin Ier convoque en 314 le premier concile tenu en Gaule.",
+        "Domitien divise la Gaule belgique en trois provinces.",
+        "Vespasien nomme Cerialis légat de Basse-Germanie.",
+        "Julien repousse les Alamans entre 355 et 360."
+      ],
+      "f": "Constantin Ier",
+      "frole": "empereur qui convoque le concile d'Arles"
     },
     {
       "q": "Comment nomme-t-on la grave crise que traverse l'Empire au IIIe siècle ?",

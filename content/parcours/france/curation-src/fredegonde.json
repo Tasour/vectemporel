@@ -16,7 +16,9 @@
         "Sigebert est roi d'Austrasie et mari de Brunehaut.",
         "Gontran est roi de Bourgogne et frère de Chilpéric.",
         "Caribert est roi de Paris, mort en 567."
-      ]
+      ],
+      "f": "Chilpéric Ier",
+      "frole": "roi franc, époux de Frédégonde"
     },
     {
       "q": "En quelle année Frédégonde meurt-elle ?",
@@ -71,7 +73,8 @@
         "Mérovée est un prince neustrien, fils de Chilpéric.",
         "Dagobert est son arrière-petit-fils, au VIIe siècle."
       ],
-      "f": "Clotaire II"
+      "f": "Clotaire II",
+      "frole": "fils de Frédégonde, réunificateur du royaume"
     },
     {
       "q": "Combien de royaumes sont créés à la mort de Clovis en 511 ?",
@@ -107,7 +110,9 @@
         "Brunehaut épouse Sigebert, le frère de Chilpéric.",
         "Radegonde est l'épouse de Clotaire Ier.",
         "Bertrude est la mère de Dagobert, au siècle suivant."
-      ]
+      ],
+      "f": "Galswinthe",
+      "frole": "princesse wisigothe épousée en 566"
     },
     {
       "q": "En quelle année Galswinthe est-elle trouvée étranglée ?",

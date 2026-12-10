@@ -1,22 +1,23 @@
 {
   "questions": [
     {
-      "question": "Quel roi d'Angleterre commande à Crécy en 1346 ?",
+      "question": "Quel roi d'Angleterre revendique la couronne de France en 1337 ?",
       "options": [
         "Édouard III",
-        "Henri V",
-        "Richard II",
-        "Édouard le Prince Noir"
+        "Philippe VI de Valois",
+        "Jean Ier de Bohême",
+        "Charles IV"
       ],
       "answer": 0,
-      "evidence": "Édouard III d'Angleterre, revendique le trône de France",
+      "evidence": "Le 7 octobre 1337, à l'abbaye de Westminster, le roi d'Angleterre Édouard III lance publiquement un défi à son cousin, le roi de France.",
       "kind": "person",
       "f": "Édouard III",
+      "frole": "roi d'Angleterre, prétendant à la couronne de France",
       "why": {
-        "Édouard III": "Édouard III mène la chevauchée de 1346.",
-        "Henri V": "Henri V combat à Azincourt, en 1415.",
-        "Richard II": "Richard II règne à partir de 1377.",
-        "Édouard le Prince Noir": "Le Prince Noir est son fils, présent à Crécy mais pas commandant en chef."
+        "Édouard III": "Roi d'Angleterre, il revendique la couronne de France en 1337.",
+        "Philippe VI de Valois": "Roi de France, il fait saisir la Guyenne la même année.",
+        "Jean Ier de Bohême": "Roi de Bohême, il charge aveugle à Crécy.",
+        "Charles IV": "Élu roi des Romains, il rejoint l'ost français."
       }
     },
     {
@@ -74,21 +75,23 @@
       }
     },
     {
-      "question": "Combien de navires Édouard III réunit-il pour embarquer ?",
+      "question": "Quel roi aveugle charge à Crécy entouré de ses gens ?",
       "options": [
-        "1200",
-        "900",
-        "5000",
-        "300"
+        "Jean Ier de Bohême",
+        "Édouard III",
+        "Philippe VI de Valois",
+        "Charles IV"
       ],
       "answer": 0,
-      "evidence": "le roi d'Angleterre réunit 1200 navires",
-      "kind": "date",
+      "evidence": "Sur le champ de bataille, les actes de vain héroïsme se succèdent, dont celui de Jean Ier de Bohême, aveugle, qui charge entouré de ses gens sur son cheval lié par la bride à ceux de sa maison.",
+      "kind": "person",
+      "f": "Jean Ier de Bohême",
+      "frole": "roi de Bohême, charge héroïque et mortelle",
       "why": {
-        "300": "300 correspondrait à un simple raid.",
-        "900": "200 serait insuffisant pour une armée de 14000 hommes.",
-        "1200": "1200 navires, un effort logistique considérable.",
-        "5000": "5000 dépasse les capacités anglaises."
+        "Jean Ier de Bohême": "Roi de Bohême, il charge aveugle, sa bride liée à celle de ses gens.",
+        "Édouard III": "Roi d'Angleterre, il attend les Français sur le plateau.",
+        "Philippe VI de Valois": "Roi de France, blessé au visage, il quitte le champ de bataille.",
+        "Charles IV": "Roi des Romains, il figure dans les rangs français."
       }
     },
     {
@@ -164,21 +167,23 @@
       }
     },
     {
-      "question": "Quel est le but de la troisième chevauchée d'Édouard III en 1346 ?",
+      "question": "Quel roi de France commande l'armée écrasée à Crécy ?",
       "options": [
-        "Piller les provinces françaises",
-        "Prendre l’Aquitaine",
-        "Débarquer en Bretagne",
-        "Soutenir la Bourgogne"
+        "Philippe VI de Valois",
+        "Édouard III",
+        "Jean Ier de Bohême",
+        "Charles IV"
       ],
       "answer": 0,
-      "evidence": "En 1346, Édouard III entreprend une troisième chevauchée ayant pour but de piller les provinces françaises proches de la Manche.",
+      "evidence": "De son côté, Philippe VI de Valois sort d’Abbeville à la tête d’une impressionnante armée composée, selon Froissart, de 20000 hommes d'armes à cheval et de plus de 100000 hommes.",
       "kind": "person",
+      "f": "Philippe VI de Valois",
+      "frole": "roi de France, vaincu à Crécy",
       "why": {
-        "Piller les provinces françaises": "Il descend de Philippe le Bel par sa mère, ce qui fonde sa revendication.",
-        "Prendre l’Aquitaine": "Philippe VI est son cousin, roi de France.",
-        "Débarquer en Bretagne": "Charles V est son adversaire, plus tard.",
-        "Soutenir la Bourgogne": "Louis IX est son arrière-arrière-grand-père."
+        "Philippe VI de Valois": "Roi de France, il sort d'Abbeville à la tête d'une armée immense.",
+        "Édouard III": "Roi d'Angleterre, il laisse la première ligne au Prince Noir.",
+        "Jean Ier de Bohême": "Roi de Bohême, il meurt dans une charge héroïque.",
+        "Charles IV": "Élu roi des Romains, il accompagne l'ost français."
       }
     }
   ]

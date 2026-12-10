@@ -36,7 +36,9 @@
         "Clodomir est un autre fils, né vers 495.",
         "Childebert règne à Paris après 511.",
         "Clotaire hérite de Soissons et finit par réunifier le royaume."
-      ]
+      ],
+      "f": "Thierry",
+      "frole": "fils de Clovis, chef franc à Vouillé"
     },
     {
       "q": "Quel roi wisigoth meurt à la bataille de Vouillé ?",
@@ -126,7 +128,9 @@
         "Justinien règne à partir de 527, après Vouillé.",
         "Constantin règne au IVe siècle.",
         "Théodose règne de 379 à 395."
-      ]
+      ],
+      "f": "Anastase",
+      "frole": "empereur d'Orient allié de Clovis"
     },
     {
       "q": "Quel fleuve l'armée franque franchit-elle pour marcher sur Poitiers ?",

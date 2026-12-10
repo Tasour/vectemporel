@@ -88,39 +88,38 @@ let annotated = 0;
 for (const block of blocks) {
   const loaded = await loadBlock(block.id);
   if (!loaded) { rows.push({ id: block.id, status: 'sans curation' }); continue; }
-  if (loaded.questions.some((q) => q.f)) { rows.push({ id: block.id, status: 'déjà' }); continue; }
-
-  let chosen = null;
+  // Toutes les questions « personne » vérifiables deviennent des figures :
+  // viser trois par bloc, jamais plus de cinq.
+  const found = [];
   for (const question of loaded.questions) {
+    if (question.f) { found.push(question.f); continue; }
     const options = question.options ?? question.o ?? [];
     const answer = Number(question.answer ?? question.a);
     const good = String(options[answer] ?? '').trim();
     const evidence = norm(question.evidence ?? question.e ?? '');
     if (!good || !evidence.includes(norm(good))) continue;
     if (!await isPerson(good)) continue;
-    chosen = { question, good };
-    break;
+    found.push(good);
+    if (apply && found.length <= 5) {
+      question.f = good;
+      if (loaded.kind === 'published') question.frole ??= '';
+    }
   }
 
-  if (!chosen) { rows.push({ id: block.id, status: 'aucune figure' }); continue; }
-  rows.push({ id: block.id, status: 'figure', name: chosen.good });
-
-  if (apply) {
-    const target = chosen.question;
-    if (loaded.kind === 'compact') {
-      target.f = chosen.good;
-    } else {
-      target.f = chosen.good;
-      target.frole = '';
-    }
+  if (found.length === 0) { rows.push({ id: block.id, status: 'aucune figure' }); continue; }
+  rows.push({ id: block.id, status: 'figure', count: Math.min(found.length, 5), name: found.slice(0, 3).join(', ') });
+  if (apply && found.length) {
     await writeFile(loaded.file, `${JSON.stringify(loaded.data, null, 2)}\n`);
     annotated += 1;
   }
 }
 
 for (const row of rows) {
-  const label = row.status === 'figure' ? `figure : ${row.name}` : row.status;
+  const label = row.status === 'figure' ? `${String(row.count)} figure(s) : ${row.name}` : row.status;
   console.log(`  ${row.id.padEnd(34)} ${label}`);
 }
 const missing = rows.filter((r) => r.status === 'aucune figure').length;
-console.log(`\n${String(rows.length)} blocs · ${String(rows.filter((r) => r.status === 'figure').length)} avec figure · ${String(missing)} à écrire${apply ? ` · ${String(annotated)} annotés` : ''}`);
+const counts = rows.filter((r) => r.status === 'figure').map((r) => r.count);
+const average = counts.length ? (counts.reduce((a, b) => a + b, 0) / counts.length).toFixed(1) : '0';
+const three = counts.filter((c) => c >= 3).length;
+console.log(`\n${String(rows.length)} blocs · ${String(counts.length)} avec figure · moyenne ${average} · ${String(three)} blocs à 3+ · ${String(missing)} sans figure${apply ? ` · ${String(annotated)} annotés` : ''}`);

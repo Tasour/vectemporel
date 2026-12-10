@@ -37,22 +37,23 @@
       }
     },
     {
-      "question": "Quel historien impose le découpage du Second Empire en deux périodes ?",
+      "question": "Qui devient empereur des Français le 2 décembre 1852 ?",
       "options": [
-        "Ernest Lavisse",
-        "Jules Michelet",
-        "Hippolyte Taine",
-        "François Guizot"
+        "Napoléon III",
+        "Louis-Philippe",
+        "Louis XVIII",
+        "Charles X"
       ],
       "answer": 0,
-      "evidence": "Depuis L'Histoire de la France contemporaine d'Ernest Lavisse, le Second Empire est analysé en deux périodes",
+      "evidence": "Le Second Empire est le système constitutionnel et politique instauré en France le 2 décembre 1852 lorsque Louis-Napoléon Bonaparte, premier président de la République française, devient le souverain Napoléon III, empereur des Français, un an jour pour jour après son coup d'État du 2 décembre 1851.",
       "kind": "person",
-      "f": "Ernest Lavisse",
+      "f": "Napoléon III",
+      "frole": "empereur des Français de 1852 à 1870",
       "why": {
-        "Ernest Lavisse": "Lavisse distingue Empire autoritaire et Empire libéral.",
-        "Jules Michelet": "Michelet écrit sur la Révolution.",
-        "Hippolyte Taine": "Taine analyse les origines de la France contemporaine.",
-        "François Guizot": "Guizot est un homme d'État et historien orléaniste."
+        "Napoléon III": "Napoléon III est proclamé empereur un an après son coup d'État.",
+        "Louis-Philippe": "Louis-Philippe a abdiqué en février 1848.",
+        "Louis XVIII": "Louis XVIII a régné de 1814 à 1824.",
+        "Charles X": "Charles X a été renversé par la révolution de 1830."
       }
     },
     {
@@ -102,6 +103,8 @@
       "answer": 0,
       "evidence": "dirigée par le chancelier impérial Otto von Bismarck",
       "kind": "person",
+      "f": "Otto von Bismarck",
+      "frole": "chancelier prussien, vainqueur de 1870",
       "why": {
         "Otto von Bismarck": "Bismarck conduit l'unification allemande.",
         "Guillaume II": "Guillaume II règne à partir de 1888.",
@@ -164,21 +167,23 @@
       }
     },
     {
-      "question": "Quelle fermeture provoque des soulèvements en juin 1848 ?",
+      "question": "Qui Napoléon III nomme-t-il pour diriger son gouvernement en janvier 1870 ?",
       "options": [
-        "Ateliers nationaux",
-        "Les usines textiles",
-        "Les halles",
-        "Les théâtres"
+        "Émile Ollivier",
+        "Eugène Rouher",
+        "Charles de Morny",
+        "Adolphe Thiers"
       ],
       "answer": 0,
-      "evidence": "Le 21 juin 1848, la fermeture des Ateliers nationaux provoque des soulèvements",
-      "kind": "event",
+      "evidence": "En janvier 1870, Napoléon III nomme Émile Ollivier, issu des bancs de l'opposition républicaine et l'un des chefs du Tiers Parti, pour diriger de fait son gouvernement.",
+      "kind": "person",
+      "f": "Émile Ollivier",
+      "frole": "chef du gouvernement de l'Empire libéral",
       "why": {
-        "Ateliers nationaux": "La fermeture des Ateliers nationaux jette les ouvriers dans la rue.",
-        "Les usines textiles": "Les usines ne sont pas fermées par décret.",
-        "Les halles": "Les halles ne sont pas concernées.",
-        "Les théâtres": "Les théâtres ne déclenchent pas d'émeute."
+        "Émile Ollivier": "Ollivier forme un gouvernement d'hommes nouveaux en 1870.",
+        "Eugène Rouher": "Rouher est l'homme de confiance de l'empereur de 1863 à 1869.",
+        "Charles de Morny": "Morny mène les réformistes vers une pratique plus parlementaire.",
+        "Adolphe Thiers": "Thiers est le chef de l'opposition orléaniste."
       }
     }
   ]

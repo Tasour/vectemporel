@@ -37,22 +37,24 @@
       ]
     },
     {
-      "q": "Quel saint lui confie sa mission selon son récit ?",
+      "q": "Quel capitaine de Vaucouleurs permet à Jeanne d'obtenir sa lettre pour la cour ?",
       "o": [
-        "Michel",
-        "Martin",
-        "Denis",
-        "Rémi"
+        "Robert de Baudricourt",
+        "La Hire",
+        "Dunois",
+        "Charles d'Albret"
       ],
       "a": 0,
-      "e": "elle a reçu de la part des saints Michel, Marguerite d'Antioche et Catherine d'Alexandrie la mission",
       "kind": "person",
+      "f": "Robert de Baudricourt",
+      "frole": "capitaine de Vaucouleurs",
       "w": [
-        "Saint Michel, avec Marguerite et Catherine, lui parle.",
-        "Saint Martin est le patron des Francs.",
-        "Saint Denis est le patron du royaume.",
-        "Saint Rémi baptise Clovis."
-      ]
+        "Capitaine de Vaucouleurs, il lui remet la lettre de crédit.",
+        "Capitaine de Charles VII, il renonce à jurer pour lui complaire.",
+        "Bâtard d'Orléans, il reçoit Jeanne à Orléans le 29 avril.",
+        "Le commandement lui est aussi confié par les conseillers du roi."
+      ],
+      "e": "elle demande audience à Robert de Baudricourt en vue d'obtenir de lui la lettre de crédit qui lui ouvrirait les portes de la Cour."
     },
     {
       "q": "Où Jeanne d'Arc est-elle capturée en 1430 ?",
@@ -105,9 +107,10 @@
         "Pierre Cauchon, évêque de Beauvais, instruit le procès.",
         "Jean de Luxembourg la vend aux Anglais.",
         "Baudricourt l'envoie vers le dauphin.",
-        "Regnault de Chartres est chancelier du roi."
+        "Regnault de Chartres sacre Charles VII à Reims."
       ],
-      "f": "Pierre Cauchon"
+      "f": "Pierre Cauchon",
+      "frole": "évêque de Beauvais, juge du procès"
     },
     {
       "q": "Quel pape ordonne la révision du procès en 1455 ?",
@@ -115,17 +118,19 @@
         "Calixte III",
         "Nicolas V",
         "Pie II",
-        "Eugène IV"
+        "Pie X"
       ],
       "a": 0,
       "e": "ce procès fait l'objet d'une révision ordonnée par le pape Calixte III en 1455",
       "kind": "person",
       "w": [
         "Calixte III ordonne la révision en 1455.",
-        "Nicolas V meurt en 1455.",
-        "Pie II est pape à partir de 1458.",
-        "Eugène IV meurt en 1447."
-      ]
+        "Nicolas V précède Calixte III sur le trône pontifical.",
+        "Pie II évoque Jeanne d'Arc dans ses Mémoires.",
+        "Pie X, pape en 1911, appelle à la conversion de la France."
+      ],
+      "f": "Calixte III",
+      "frole": "pape qui ordonne la révision du procès en 1455"
     },
     {
       "q": "Quel siège Jeanne d'Arc fait-elle lever en 1429 ?",

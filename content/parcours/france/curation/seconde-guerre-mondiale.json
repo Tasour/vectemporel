@@ -111,21 +111,23 @@
       }
     },
     {
-      "question": "Quels camps s'opposent pendant la guerre ?",
+      "question": "Quel général français lance son appel depuis Londres le 18 juin 1940 ?",
       "options": [
-        "Les Alliés et l'Axe",
-        "L'Entente et les Empires centraux",
-        "L'OTAN et le Pacte de Varsovie",
-        "La Triple-Alliance et la Triple-Entente"
+        "de Gaulle",
+        "Pétain",
+        "Weygand",
+        "Darlan"
       ],
       "answer": 0,
-      "evidence": "Ce conflit oppose schématiquement les Alliés et l'Axe.",
-      "kind": "concept",
+      "evidence": "Le 18 juin, depuis Londres, refusant de cesser le combat, le général français de Gaulle lance un appel à le rejoindre pour poursuivre la lutte contre l'Allemagne aux côtés de l'Empire britannique.",
+      "kind": "person",
+      "f": "de Gaulle",
+      "frole": "général, crée la France libre le 18 juin 1940",
       "why": {
-        "Les Alliés et l'Axe": "Alliés contre Axe : le vocabulaire de 1939-1945.",
-        "L'Entente et les Empires centraux": "Entente et Empires centraux relèvent de 1914.",
-        "L'OTAN et le Pacte de Varsovie": "OTAN et Pacte de Varsovie relèvent de la guerre froide.",
-        "La Triple-Alliance et la Triple-Entente": "Triple-Alliance et Triple-Entente relèvent de 1914."
+        "de Gaulle": "de Gaulle refuse l'armistice et crée la France libre.",
+        "Pétain": "Pétain signe l'armistice et prend la tête de Vichy.",
+        "Weygand": "Weygand commande les armées françaises en 1940.",
+        "Darlan": "Darlan dirige la marine puis le gouvernement de Vichy."
       }
     },
     {
@@ -147,21 +149,23 @@
       }
     },
     {
-      "question": "Quelles dimensions le conflit présente-t-il ?",
+      "question": "Quel Premier ministre britannique galvanise le pays par ses discours ?",
       "options": [
-        "Dimensions idéologiques majeures",
-        "Dimensions secondaires",
-        "Aucune dimension idéologique",
-        "Dimension uniquement coloniale"
+        "Winston Churchill",
+        "Neville Chamberlain",
+        "Franklin Delano Roosevelt",
+        "Joseph Staline"
       ],
       "answer": 0,
-      "evidence": "conflit aux dimensions idéologiques majeures",
-      "kind": "concept",
+      "evidence": "Winston Churchill galvanisa le Parlement, la nation britannique et les peuples occupés à coups de discours radiodiffusés",
+      "kind": "person",
+      "f": "Winston Churchill",
+      "frole": "Premier ministre britannique, galvanise le pays",
       "why": {
-        "Dimensions idéologiques majeures": "Fascisme et antifascisme structurent le conflit.",
-        "Dimensions secondaires": "L'idéologie est centrale, pas secondaire.",
-        "Aucune dimension idéologique": "Nier cette dimension est faux.",
-        "Dimension uniquement coloniale": "Le conflit dépasse largement le cadre colonial."
+        "Winston Churchill": "Churchill remplace Chamberlain le 10 mai 1940.",
+        "Neville Chamberlain": "Chamberlain est renversé après l'échec en Norvège.",
+        "Franklin Delano Roosevelt": "Roosevelt fait voter la loi Prêt-Bail en mars 1941.",
+        "Joseph Staline": "Staline presse les Alliés d'ouvrir un second front."
       }
     },
     {

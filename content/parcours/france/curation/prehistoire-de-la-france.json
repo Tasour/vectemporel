@@ -30,7 +30,7 @@
       "evidence": "découvert en 1868 par Louis Lartet",
       "kind": "person",
       "f": "Louis Lartet",
-      "frole": "préhistorien, découvreur de Cro-Magnon",
+      "frole": "préhistorien découvreur de l'abri de Cro-Magnon",
       "why": {
         "Louis Lartet": "Il fouille l'abri de Cro-Magnon aux Eyzies en 1868.",
         "Édouard Lartet": "Son père, pionnier de la préhistoire française.",
@@ -93,22 +93,24 @@
       }
     },
     {
-      "question": "Quand les premiers mégalithes sont-ils érigés en France ?",
+      "question": "Quel préhistorien a défini l'industrie clactonienne ?",
       "options": [
-        "Au milieu du Ve millénaire av. J.-C.",
-        "Au milieu du VIe millénaire av. J.-C.",
-        "Au début du XIXe siècle",
-        "À l'âge du bronze"
+        "Henri Breuil",
+        "François Bordes",
+        "Éric Boëda",
+        "André Leroi-Gourhan"
       ],
       "answer": 0,
-      "evidence": "Les premiers mégalithes sont érigés au milieu du Ve millénaire av. J.-C. et se multiplient par la suite jusqu'au Néolithique final.",
-      "kind": "event",
+      "evidence": "Le Clactonien est une industrie définie par Henri Breuil.",
+      "kind": "person",
       "why": {
-        "Au milieu du Ve millénaire av. J.-C.": "C'est la date des premiers mégalithes, qui se multiplient jusqu'au Néolithique final.",
-        "Au milieu du VIe millénaire av. J.-C.": "C'est le début du Néolithique dans le sud de la France.",
-        "Au début du XIXe siècle": "C'est le début de la recherche préhistorique, pas des mégalithes.",
-        "À l'âge du bronze": "C'est une période bien plus tardive, après le Néolithique."
-      }
+        "Henri Breuil": "Henri Breuil définit le Clactonien et surnomme Lascaux la « chapelle Sixtine ».",
+        "François Bordes": "François Bordes définit la méthode Levallois comme un débitage préparé.",
+        "Éric Boëda": "Éric Boëda développe ces définitions pour les éclats Levallois récurrents.",
+        "André Leroi-Gourhan": "André Leroi-Gourhan compte parmi les grands chercheurs de la Préhistoire française."
+      },
+      "f": "Henri Breuil",
+      "frole": "préhistorien qui définit le Clactonien"
     },
     {
       "question": "Quel courant néolithique arrive par la côte méditerranéenne ?",
@@ -147,22 +149,24 @@
       }
     },
     {
-      "question": "De quel site l'Acheuléen tire-t-il son nom ?",
+      "question": "Quel préhistorien est cité parmi les pionniers de la recherche préhistorique en France ?",
       "options": [
-        "Saint-Acheul, à Amiens",
-        "Le Moustier, en Dordogne",
-        "Châtelperron, dans l'Allier",
-        "Aurignac, en Haute-Garonne"
+        "Paul Tournal",
+        "Éric Boëda",
+        "Joseph Déchelette",
+        "Jean-Jacques Hatt"
       ],
       "answer": 0,
-      "evidence": "Cette industrie doit son nom au site français de Saint-Acheul, à Amiens, et comprend des bifaces et des hachereaux.",
-      "kind": "place",
+      "evidence": "Elle a bénéficié des travaux de pionniers comme Paul Tournal, Jacques Boucher de Perthes et Jean-Baptiste Noulet, puis de grands chercheurs comme Henri Breuil, François Bordes et André Leroi-Gourhan.",
+      "kind": "person",
       "why": {
-        "Saint-Acheul, à Amiens": "C'est le site éponyme de l'Acheuléen, industrie à bifaces et hachereaux.",
-        "Le Moustier, en Dordogne": "C'est le site éponyme du Moustérien, la culture des Néandertaliens.",
-        "Châtelperron, dans l'Allier": "C'est le site éponyme du Châtelperronien, au début du Paléolithique supérieur.",
-        "Aurignac, en Haute-Garonne": "C'est le site éponyme de l'Aurignacien, apporté par Homo sapiens."
-      }
+        "Paul Tournal": "Paul Tournal fait partie des pionniers de la recherche préhistorique française.",
+        "Éric Boëda": "Éric Boëda développe les définitions de la méthode Levallois.",
+        "Joseph Déchelette": "Joseph Déchelette publie en 1910 un manuel d'archéologie devenu référence.",
+        "Jean-Jacques Hatt": "Jean-Jacques Hatt propose en 1954 une subdivision de l'âge du bronze."
+      },
+      "f": "Paul Tournal",
+      "frole": "pionnier de la recherche préhistorique française"
     },
     {
       "question": "Quelle est la principale culture du Paléolithique moyen en Europe ?",

@@ -73,22 +73,24 @@
       ]
     },
     {
-      "q": "De combien la correction des eaux du Jura abaisse-t-elle le lac ?",
+      "q": "Quel géologue de Neuchâtel voit dans le site une manufacture d'armes ?",
       "o": [
-        "Près de 3 m",
-        "Près de 30 m",
-        "Près de 30 cm",
-        "Près de 300 m"
+        "Pierre Jean Édouard Desor",
+        "Ferdinand Keller",
+        "Joseph Déchelette",
+        "Paul Reinecke"
       ],
       "a": 0,
-      "e": "la correction des eaux du Jura qui a abaissé le niveau du lac de Neuchâtel de près de 3 m",
-      "kind": "number",
+      "e": "Pierre Jean Édouard Desor, un géologue de Neuchâtel, considère le site comme une manufacture d'armes construite sur pilotis, puis détruite par un ennemi.",
+      "kind": "person",
       "w": [
-        "Près de 3 mètres, ce qui découvre les vestiges.",
-        "30 mètres est impossible pour ce lac.",
-        "30 centimètres n'auraient pas découvert le site.",
-        "300 mètres dépassent la profondeur du lac."
-      ]
+        "Desor voit dans La Tène une manufacture d'armes sur pilotis.",
+        "Ferdinand Keller y voit un village celtique sur pilotis.",
+        "Joseph Déchelette corrige en 1914 la chronologie de Tischler.",
+        "Paul Reinecke découpe la période en quatre phases en 1902."
+      ],
+      "f": "Pierre Jean Édouard Desor",
+      "frole": "géologue qui voit une manufacture d'armes"
     },
     {
       "q": "Quel archéologue suisse interprète le site en 1863 ?",
@@ -147,22 +149,24 @@
       ]
     },
     {
-      "q": "Quel adjectif la Tène donne-t-elle ?",
+      "q": "Quel archéologue corrige en 1914 la chronologie de Tischler pour la France ?",
       "o": [
-        "Laténien",
-        "Hallstattien",
-        "Celto-ligure",
-        "Gallo-romain"
+        "Joseph Déchelette",
+        "Bror Emil Hildebrand",
+        "Ferdinand Keller",
+        "Pierre Jean Édouard Desor"
       ],
       "a": 0,
-      "e": "La Tène donne l'adjectif « laténien(ne) ».",
-      "kind": "concept",
+      "e": "La période a néanmoins été découpée à nouveau en quatre phases par Paul Reinecke en 1902 pour l'Allemagne, et par Joseph Déchelette qui corrige la chronologie de Tischler en 1914 pour la France.",
+      "kind": "person",
       "w": [
-        "« Laténien » désigne ce qui relève de La Tène.",
-        "« Hallstattien » relève de Hallstatt.",
-        "« Celto-ligure » désigne un autre ensemble.",
-        "« Gallo-romain » relève de la période romaine."
-      ]
+        "Joseph Déchelette corrige en 1914 la chronologie de Tischler.",
+        "Bror Emil Hildebrand donne son nom au second âge du fer en 1872.",
+        "Ferdinand Keller interprète le site de La Tène en 1863.",
+        "Desor voit d'abord une manufacture d'armes sur pilotis."
+      ],
+      "f": "Joseph Déchelette",
+      "frole": "archéologue qui corrige la chronologie en 1914"
     },
     {
       "q": "Quelle place la Tène occupe-t-elle dans la culture celtique ?",

@@ -1,0 +1,192 @@
+{
+  "questions": [
+    {
+      "question": "Quand les Khmers rouges prennent-ils Phnom Penh ?",
+      "options": [
+        "17 avril 1975",
+        "12 avril 1975",
+        "18 avril 1975",
+        "30 avril 1975"
+      ],
+      "answer": 0,
+      "evidence": "La chute de Phnom Penh est la prise de Phnom Penh, capitale de la République khmère (dans l'actuel Cambodge), par les Khmers rouges le 17 avril 1975, mettant ainsi fin à la guerre civile cambodgienne.",
+      "kind": "date",
+      "why": {
+        "17 avril 1975": "La capitale tombe le 17 avril 1975, ce qui clôt la guerre civile.",
+        "12 avril 1975": "Le 12 avril 1975 est l'évacuation des ressortissants américains.",
+        "18 avril 1975": "Le 18 avril 1975, les derniers dirigeants s'envolent vers U-Tapao.",
+        "30 avril 1975": "Le 30 avril 1975, les expatriés de l'ambassade de France partent."
+      }
+    },
+    {
+      "question": "Quand les États-Unis évacuent-ils leurs ressortissants et les Cambodgiens alliés ?",
+      "options": [
+        "12 avril 1975",
+        "17 avril 1975",
+        "21 avril 1975",
+        "30 avril 1975"
+      ],
+      "answer": 0,
+      "evidence": "Avec une victoire imminente des Khmers rouges, le gouvernement des États-Unis a évacué les ressortissants américains et les cambodgiens alliés le 12 avril 1975.",
+      "kind": "date",
+      "why": {
+        "12 avril 1975": "L'évacuation américaine a lieu le 12 avril 1975.",
+        "17 avril 1975": "Le 17 avril 1975 est la chute de la ville.",
+        "21 avril 1975": "Le 21 avril 1975 est la date probable de l'exécution de Long Boret.",
+        "30 avril 1975": "Le 30 avril 1975 marque le départ des expatriés de l'ambassade de France."
+      }
+    },
+    {
+      "question": "Qui arrive dans un Phnom Penh désert le 23 avril 1975 ?",
+      "options": [
+        "Pol Pot",
+        "Lon Nol",
+        "Sak Sutsakhan",
+        "Long Boret"
+      ],
+      "answer": 0,
+      "evidence": "Pol Pot est arrivé dans un Phnom Penh désert le 23 avril.",
+      "kind": "person",
+      "f": "Pol Pot",
+      "frole": "dirigeant des Khmers rouges",
+      "why": {
+        "Pol Pot": "Pol Pot entre dans la capitale vidée de ses habitants.",
+        "Lon Nol": "Lon Nol a quitté le pays en exil dès avril 1975.",
+        "Sak Sutsakhan": "Sak Sutsakhan s'envole vers U-Tapao le 18 avril.",
+        "Long Boret": "Long Boret est exécuté vers le 21 avril."
+      }
+    },
+    {
+      "question": "Qui le Comité suprême élit-il chef du gouvernement et de l'État par intérim ?",
+      "options": [
+        "Sak Sutsakhan",
+        "Saukam Khoy",
+        "Lon Nol",
+        "Sisowath Sirik Matak"
+      ],
+      "answer": 0,
+      "evidence": "À, le Comité suprême a tenu sa première session et a élu à l'unanimité le président Sak Sutsakhan, devenant à la fois le chef du gouvernement et le chef de l'État par intérim.",
+      "kind": "person",
+      "f": "Sak Sutsakhan",
+      "frole": "dernier chef d'État de la République khmère",
+      "why": {
+        "Sak Sutsakhan": "Sak Sutsakhan cumule les deux fonctions jusqu'à l'exil du 18 avril.",
+        "Saukam Khoy": "Saukam Khoy est président par intérim avant lui, après Lon Nol.",
+        "Lon Nol": "Lon Nol démissionne et part en exil début avril 1975.",
+        "Sisowath Sirik Matak": "Sirik Matak refuse l'évacuation et reste dans la ville."
+      }
+    },
+    {
+      "question": "Quel Premier ministre est emmené en hélicoptère vers l'exil depuis Chamcar Mon ?",
+      "options": [
+        "Lon Nol",
+        "Long Boret",
+        "Sak Sutsakhan",
+        "Saukam Khoy"
+      ],
+      "answer": 0,
+      "evidence": "Depuis le terrain de Chamcar Mon, des hélicoptères ont emmené Lon Nol, sa famille et son groupe à Pochentong, où Lon Nol a rencontré l'ambassadeur américain John Gunther Dean avant d'embarquer sur un vol d'Air Cambodge pour U-Tapao en Thaïlande et en exil.",
+      "kind": "person",
+      "f": "Lon Nol",
+      "frole": "Premier ministre de la République khmère",
+      "why": {
+        "Lon Nol": "Lon Nol part en exil via Pochentong puis U-Tapao.",
+        "Long Boret": "Long Boret reste à Phnom Penh et y est exécuté.",
+        "Sak Sutsakhan": "Sak Sutsakhan ne s'envole que le 18 avril.",
+        "Saukam Khoy": "Saukam Khoy part dès l'évacuation américaine du 12 avril."
+      }
+    },
+    {
+      "question": "Quel dirigeant est exécuté sur le terrain du Cercle Sportif après la chute de la ville ?",
+      "options": [
+        "Long Boret",
+        "Sak Sutsakhan",
+        "Saukam Khoy",
+        "Sisowath Sirik Matak"
+      ],
+      "answer": 0,
+      "evidence": "Long Boret a été exécuté sur le terrain du Cercle Sportif à Phnom Penh (aujourd'hui siège de l'ambassade des États-Unis) le 21 avril ou vers cette date.",
+      "kind": "person",
+      "f": "Long Boret",
+      "frole": "Premier ministre de la République khmère",
+      "why": {
+        "Long Boret": "Long Boret est exécuté vers le 21 avril 1975.",
+        "Sak Sutsakhan": "Sak Sutsakhan échappe au sort en s'envolant le 18 avril.",
+        "Saukam Khoy": "Saukam Khoy est parti avec l'évacuation américaine.",
+        "Sisowath Sirik Matak": "Sirik Matak est expulsé de l'ambassade de France puis exécuté."
+      }
+    },
+    {
+      "question": "Quelle opération évacue tout le personnel de l'ambassade américaine ?",
+      "options": [
+        "Eagle Pull",
+        "Menu",
+        "Chenla II",
+        "Mayagüez"
+      ],
+      "answer": 0,
+      "evidence": "Avec l'aggravation de la situation à Phnom Penh, le 12 avril, l'ambassade américaine a lancé l'opération Eagle Pull, l'évacuation de tout le personnel américain.",
+      "kind": "event",
+      "why": {
+        "Eagle Pull": "Eagle Pull évacue l'ambassade américaine le 12 avril 1975.",
+        "Menu": "Menu désigne les bombardements secrets de 1969-1970.",
+        "Chenla II": "Chenla II est l'opération de 1971 vers Kampong Thom.",
+        "Mayagüez": "Mayagüez est l'incident naval de mai 1975."
+      }
+    },
+    {
+      "question": "Quel avant-poste défensif sur le Mékong tombe après un siège de trois mois ?",
+      "options": [
+        "Neak Luong",
+        "Phú Mỹ",
+        "Pochentong",
+        "Kampong Spoe"
+      ],
+      "answer": 0,
+      "evidence": "L'aggravation rapide de la situation de mars a été couronnée dans la nuit du avril par la chute de Neak Luong, malgré une résistance féroce et après un siège de trois mois.",
+      "kind": "place",
+      "why": {
+        "Neak Luong": "Neak Luong verrouillait la route fluviale du ravitaillement.",
+        "Phú Mỹ": "Phú Mỹ est le point où des mines coulent un convoi.",
+        "Pochentong": "Pochentong est l'aéroport qui ravitaille la capitale.",
+        "Kampong Spoe": "Kampong Spoe abrite le poste de commandement de la 3e division."
+      }
+    },
+    {
+      "question": "Où les forces capturées de la République khmère sont-elles exécutées ?",
+      "options": [
+        "au stade olympique",
+        "au Cercle Sportif",
+        "à l'ambassade de France",
+        "au palais Chamcar Mon"
+      ],
+      "answer": 0,
+      "evidence": "Les forces capturées de la république khmère ont été emmenées au stade olympique où elles ont été exécutées.",
+      "kind": "place",
+      "why": {
+        "au stade olympique": "Les soldats désarmés marchent vers le stade olympique pour y être tués.",
+        "au Cercle Sportif": "Le Cercle Sportif est le lieu d'exécution de Long Boret.",
+        "à l'ambassade de France": "L'ambassade de France abrite des expatriés jusqu'au 30 avril.",
+        "au palais Chamcar Mon": "Chamcar Mon est le palais d'où Lon Nol part en hélicoptère."
+      }
+    },
+    {
+      "question": "À combien les estimations évaluent-elles la population sous contrôle gouvernemental ?",
+      "options": [
+        "six millions",
+        "deux millions",
+        "quatre millions",
+        "huit millions"
+      ],
+      "answer": 0,
+      "evidence": "Les estimations placent la population sous contrôle gouvernemental à six millions et celle sous contrôle khmer rouge à un million.",
+      "kind": "number",
+      "why": {
+        "six millions": "Six millions d'habitants restent sous contrôle du gouvernement.",
+        "deux millions": "Deux millions est l'ordre de grandeur de Phnom Penh assiégée.",
+        "quatre millions": "Quatre millions sous-estime la population gouvernementale.",
+        "huit millions": "Huit millions dépasse la population totale du pays."
+      }
+    }
+  ]
+}

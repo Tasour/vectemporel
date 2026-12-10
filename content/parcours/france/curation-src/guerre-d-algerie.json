@@ -111,22 +111,24 @@
       ]
     },
     {
-      "q": "Quelle branche armée le FLN constitue-t-il ?",
+      "q": "Qui prend la place de Hocine Aït Ahmed à la tête du FLN en 1949 ?",
       "o": [
-        "L'Armée de libération nationale",
-        "Les FFI",
-        "La Légion étrangère",
-        "Les CRS"
+        "Ahmed Ben Bella",
+        "Mohamed Boudiaf",
+        "Mohamed Khider",
+        "Mostefa Lacheraf"
       ],
       "a": 0,
-      "e": "et sa branche armée l'Armée de libération nationale (ALN",
-      "kind": "concept",
+      "e": "Ahmed Ben Bella prend la place de Hocine Aït Ahmed en 1949.",
+      "kind": "person",
       "w": [
-        "L'ALN est la branche militaire du FLN.",
-        "Les FFI relèvent de 1944.",
-        "La Légion sert la France.",
-        "Les CRS maintiennent l'ordre."
-      ]
+        "Ben Bella devient une figure du FLN avant son arrestation en 1956.",
+        "Boudiaf est arrêté avec Ben Bella en 1956.",
+        "Khider fait partie de la délégation arrêtée en 1956.",
+        "Lacheraf est arrêté dans le même avion en 1956."
+      ],
+      "f": "Ahmed Ben Bella",
+      "frole": "dirigeant du FLN, arrêté en 1956"
     },
     {
       "q": "Quels attentats frappent la métropole pendant la guerre ?",
@@ -147,22 +149,24 @@
       ]
     },
     {
-      "q": "Quelle double nature le conflit présente-t-il ?",
+      "q": "Quel général commande la division parachutiste chargée de l'ordre à Alger ?",
       "o": [
-        "Militaire et diplomatique",
-        "Religieux et civil",
-        "Colonial et religieux",
-        "Économique et culturel"
+        "Massu",
+        "Salan",
+        "Challe",
+        "Bigeard"
       ],
       "a": 0,
-      "e": "Elle est à la fois un double conflit, militaire et diplomatique, et une double guerre civile",
-      "kind": "concept",
+      "e": "Sous les ordres du général Massu, la division parachutiste fait du maintien de l'ordre dans la capitale.",
+      "kind": "person",
       "w": [
-        "Les combats s'accompagnent d'une guerre diplomatique.",
-        "La religion n'est pas le clivage principal.",
-        "Le cadre est colonial, mais la nature est double.",
-        "L'économie n'est pas le cœur du conflit."
-      ]
+        "Massu reçoit tous les pouvoirs de police dans Alger.",
+        "Salan organise la contre-guérilla par le quadrillage.",
+        "Challe commande en chef les forces armées en Algérie.",
+        "Bigeard commande un régiment de parachutistes."
+      ],
+      "f": "Massu",
+      "frole": "général, dirige la bataille d'Alger"
     },
     {
       "q": "Comment l'indépendance est-elle validée ?",

@@ -52,7 +52,9 @@
         "Ramsauer fouille le site dès 1846.",
         "Szombathy dirige une fouille en 1887.",
         "Lubbock forge le mot Néolithique."
-      ]
+      ],
+      "f": "Hans Hildebrand",
+      "frole": "archéologue qui nomme la culture en 1874"
     },
     {
       "q": "Qui conduit les premières fouilles de Hallstatt entre 1846 et 1863 ?",
@@ -75,22 +77,24 @@
       "frole": "fouilleur du site de Hallstatt"
     },
     {
-      "q": "Combien de sépultures Ramsauer met-il au jour ?",
+      "q": "Quel savant allemand subdivise le Hallstatt en quatre périodes au début du XXe siècle ?",
       "o": [
-        "980",
-        "100",
-        "5000",
-        "50"
+        "Paul Reinecke",
+        "Hans Hildebrand",
+        "Otto Tischler",
+        "Josef Szombathy"
       ],
       "a": 0,
-      "e": "Près d'un millier de sépultures (980 au total) datées des sont mises au jour durant cette campagne.",
-      "kind": "date",
+      "e": "au début du XXe siècle, le savant allemand Paul Reinecke propose une nouvelle subdivision du Hallstatt en 4 périodes",
+      "kind": "person",
       "w": [
-        "980 sépultures lors de la première campagne.",
-        "100 serait bien en dessous.",
-        "5000 dépasse largement le site.",
-        "50 ne correspond pas aux chiffres."
-      ]
+        "Paul Reinecke découpe le Hallstatt en quatre périodes au XXe siècle.",
+        "Hans Hildebrand nomme la culture de Hallstatt en 1874.",
+        "Otto Tischler propose en 1881 une classification pour l'Allemagne du Sud.",
+        "Josef Szombathy dirige la troisième campagne de fouilles en 1887."
+      ],
+      "f": "Paul Reinecke",
+      "frole": "savant qui subdivise le Hallstatt"
     },
     {
       "q": "Dans quelle région d'Autriche se trouve le site de Hallstatt ?",

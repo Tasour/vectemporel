@@ -36,7 +36,9 @@
         "Louis XIII meurt en 1643, avant la Fronde.",
         "Louis XV naît en 1710.",
         "Louis XVI naît en 1754."
-      ]
+      ],
+      "f": "Louis XIV",
+      "frole": "roi mineur pendant la Fronde"
     },
     {
       "q": "Quel événement de 1648 marque le début de la Fronde parlementaire ?",
@@ -108,7 +110,9 @@
         "Mazarin gouverne après lui.",
         "Louis XIII meurt en 1643.",
         "Colbert sert à partir de 1661."
-      ]
+      ],
+      "f": "Richelieu",
+      "frole": "ministre mort en 1642"
     },
     {
       "q": "Contre quel pays la France est-elle en guerre pendant la Fronde ?",

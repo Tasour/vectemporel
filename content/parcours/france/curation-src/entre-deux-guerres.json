@@ -147,40 +147,44 @@
       ]
     },
     {
-      "q": "Comment l'entre-deux-guerres est-il qualifié ?",
+      "q": "Qui est le principal promoteur de la Société des Nations ?",
       "o": [
-        "brève et relative accalmie",
-        "Une paix définitive",
-        "Une guerre continue",
-        "Une renaissance économique stable"
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "Vittorio Orlando"
       ],
       "a": 0,
-      "e": "L'entre-deux-guerres apparaît ainsi comme une période de brève et relative accalmie.",
-      "kind": "concept",
+      "e": "Le principal promoteur de la SDN fut le président des États-Unis Woodrow Wilson, mais les États-Unis n’en firent jamais partie.",
+      "kind": "person",
       "w": [
-        "La paix tient vingt ans, puis rompt.",
-        "La paix n'est pas définitive.",
-        "Aucune guerre mondiale n'a lieu avant 1939.",
-        "La crise de 1929 brise la stabilité."
-      ]
+        "Wilson porte le projet de SDN, mais le Sénat refuse d'y entrer.",
+        "Clemenceau négocie les traités de paix pour la France.",
+        "Lloyd George représente le Royaume-Uni à la conférence.",
+        "Orlando représente l'Italie à la conférence."
+      ],
+      "f": "Woodrow Wilson",
+      "frole": "président américain, promoteur de la SDN"
     },
     {
-      "q": "Quel concept d'historien décrit la période 1900-1945 ?",
+      "q": "Quel dictateur obtient les pleins pouvoirs en Italie en 1922 ?",
       "o": [
-        "guerre civile européenne",
-        "La longue paix",
-        "La Belle Époque",
-        "La révolution mondiale"
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Joseph Staline",
+        "Francisco Franco"
       ],
       "a": 0,
-      "e": "a donné lieu à l'idée d'une guerre civile européenne qui aurait duré sous diverses formes du début du siècle à 1945",
-      "kind": "concept",
+      "e": "En Italie, Benito Mussolini obtient les pleins pouvoirs en 1922, met en place un régime nationaliste, autoritaire et expansionniste",
+      "kind": "person",
       "w": [
-        "L'idée d'une guerre civile européenne court jusqu'en 1945.",
-        "La longue paix désigne le XIXe siècle.",
-        "La Belle Époque s'achève en 1914.",
-        "La révolution mondiale est un projet bolchevik."
-      ]
+        "Mussolini prend le pouvoir en 1922 et signe le Pacte d'acier en 1939.",
+        "Hitler obtient les pleins pouvoirs du Reichstag en 1933.",
+        "Staline impose sa dictature en URSS à la fin des années 1920.",
+        "Franco instaure sa dictature après sa victoire de 1939."
+      ],
+      "f": "Benito Mussolini",
+      "frole": "dictateur italien, prend le pouvoir en 1922"
     }
   ]
 }

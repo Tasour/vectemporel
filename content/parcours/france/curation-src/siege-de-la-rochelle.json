@@ -17,7 +17,8 @@
         "Henri IV est mort en 1610.",
         "Charles IX règne au XVIe siècle."
       ],
-      "f": "Louis XIII"
+      "f": "Louis XIII",
+      "frole": "roi qui ordonne le siège"
     },
     {
       "q": "Quel ministre commande le siège de La Rochelle ?",
@@ -35,7 +36,9 @@
         "Mazarin lui succède en 1642.",
         "Colbert sert Louis XIV.",
         "Sully est le ministre d'Henri IV."
-      ]
+      ],
+      "f": "Richelieu",
+      "frole": "ministre qui commande le siège"
     },
     {
       "q": "Quand le siège de La Rochelle commence-t-il ?",
@@ -89,7 +92,9 @@
         "Le titre de Buckinghamshire n'existe pas ainsi.",
         "Warwick est un comte anglais, sans rôle ici.",
         "Blake est un amiral de Cromwell."
-      ]
+      ],
+      "f": "duc de Buckingham",
+      "frole": "duc anglais débarqué sur l'île de Ré"
     },
     {
       "q": "Quel dispositif Richelieu fait-il construire pour bloquer le port ?",

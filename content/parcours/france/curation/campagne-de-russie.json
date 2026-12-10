@@ -55,40 +55,43 @@
       }
     },
     {
-      "question": "Quel roman de Tolstoï raconte la campagne de Russie ?",
+      "question": "Qui adresse une proclamation à ses soldats depuis Wilkowiski ?",
       "options": [
-        "Guerre et Paix",
-        "Les Misérables",
-        "La Chartreuse de Parme",
-        "Le Rouge et le Noir"
+        "Napoléon",
+        "Koutouzov",
+        "Barclay de Tolly",
+        "Bagration"
       ],
       "answer": 0,
-      "evidence": "La campagne de Russie a été relatée par Léon Tolstoï dans son célèbre roman historique Guerre et Paix",
-      "kind": "concept",
+      "evidence": "Depuis son quartier général de Wilkowiski, Napoléon adressa à ses soldats une proclamation solennelle",
+      "kind": "person",
+      "f": "Napoléon",
+      "frole": "empereur des Français, envahit la Russie en 1812",
       "why": {
-        "Guerre et Paix": "Guerre et Paix suit les familles russes pendant l'invasion.",
-        "Les Misérables": "Les Misérables de Hugo traitent de la France du XIXe siècle.",
-        "La Chartreuse de Parme": "La Chartreuse de Parme évoque Waterloo.",
-        "Le Rouge et le Noir": "Le Rouge et le Noir est un roman de Stendhal."
+        "Napoléon": "Napoléon commande la Grande Armée qui franchit le Niémen.",
+        "Koutouzov": "Koutouzov commande l'armée russe après Smolensk.",
+        "Barclay de Tolly": "Barclay de Tolly commande la première armée de l'Ouest.",
+        "Bagration": "Bagration commande la deuxième armée de l'Ouest."
       }
     },
     {
-      "question": "Quel compositeur évoque 1812 dans une ouverture ?",
+      "question": "Quel général russe quitte Vilna avec le tsar le 27 juin 1812 ?",
       "options": [
-        "Tchaïkovski",
-        "Moussorgski",
-        "Rimski-Korsakov",
-        "Prokofiev"
+        "Barclay de Tolly",
+        "Bagration",
+        "Koutouzov",
+        "Bennigsen"
       ],
       "answer": 0,
-      "evidence": "évoquée par Piotr Ilitch Tchaïkovski dans son Ouverture 1812",
+      "evidence": "Barclay de Tolly, accompagné du tsar Alexandre Ier de Russie, quitta Vilna le 27 juin 1812 pour gagner le camp retranché de Drissa, atteint douze jours plus tard.",
       "kind": "person",
-      "f": "Tchaïkovski",
+      "f": "Barclay de Tolly",
+      "frole": "général, commande la première armée de l'Ouest",
       "why": {
-        "Tchaïkovski": "Tchaïkovski compose l'Ouverture 1812.",
-        "Moussorgski": "Moussorgski écrit Boris Godounov.",
-        "Rimski-Korsakov": "Rimski-Korsakov compose Schéhérazade.",
-        "Prokofiev": "Prokofiev écrit Pierre et le loup."
+        "Barclay de Tolly": "Barclay de Tolly commande la première armée de l'Ouest.",
+        "Bagration": "Bagration commande la deuxième armée de l'Ouest.",
+        "Koutouzov": "Koutouzov remplace Barclay après Smolensk.",
+        "Bennigsen": "Bennigsen sert dans l'état-major russe."
       }
     },
     {
@@ -120,6 +123,8 @@
       "answer": 0,
       "evidence": "Mais le prince russe Mikhaïl Koutouzov, général en chef, relève le moral de son armée",
       "kind": "person",
+      "f": "Koutouzov",
+      "frole": "général en chef russe, harcèle la retraite française",
       "why": {
         "Koutouzov": "Koutouzov conduit la contre-offensive après Borodino.",
         "Bagration": "Bagration meurt à Borodino.",

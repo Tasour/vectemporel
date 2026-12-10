@@ -30,6 +30,7 @@
       "evidence": "par Napoléon Bonaparte",
       "kind": "person",
       "f": "Napoléon Bonaparte",
+      "frole": "empereur, promulgue le Code civil en 1804",
       "why": {
         "Napoléon Bonaparte": "Napoléon en fait son œuvre législative majeure.",
         "Louis XVI": "Louis XVI est mort en 1793.",
@@ -128,21 +129,23 @@
       }
     },
     {
-      "question": "Quels systèmes juridiques le Code civil a-t-il inspirés ?",
+      "question": "Quel juriste publie en 1689 la première synthèse du droit civil français ?",
       "options": [
-        "De nombreux pays",
-        "Uniquement la Belgique",
-        "Aucun pays",
-        "Seulement les colonies françaises"
+        "Jean Domat",
+        "Robert-Joseph Pothier",
+        "François Bourjon",
+        "Jean-Étienne-Marie Portalis"
       ],
       "answer": 0,
-      "evidence": "Le Code civil des Français a inspiré le système juridique de nombreux pays",
-      "kind": "concept",
+      "evidence": "C'est avec la publication des Lois civiles dans leur ordre naturel (1689), par Jean Domat, qu'apparaît la première œuvre de synthèse du droit civil français",
+      "kind": "person",
+      "f": "Jean Domat",
+      "frole": "juriste, auteur de la première synthèse du droit civil",
       "why": {
-        "De nombreux pays": "Il inspire le droit civil de nombreux États.",
-        "Uniquement la Belgique": "La Belgique n'est pas le seul cas.",
-        "Aucun pays": "Son influence est considérable.",
-        "Seulement les colonies françaises": "Les colonies ne résument pas sa diffusion."
+        "Jean Domat": "Domat publie en 1689 les Lois civiles dans leur ordre naturel.",
+        "Robert-Joseph Pothier": "Pothier recueille le droit civil au XVIIIe siècle.",
+        "François Bourjon": "Bourjon publie en 1747 Le Droit commun de la France.",
+        "Jean-Étienne-Marie Portalis": "Portalis est l'un des quatre rédacteurs du Code civil en 1800."
       }
     },
     {
@@ -167,18 +170,20 @@
       "question": "Quel juriste du XVIe siècle sert de base au droit coutumier ?",
       "options": [
         "Barthélemy de Chasseneuz",
-        "Jean Bodin",
-        "Charles Dumoulin",
-        "Domat"
+        "Jean Domat",
+        "Robert-Joseph Pothier",
+        "François Bourjon"
       ],
       "answer": 0,
       "evidence": "L'œuvre majeure de Barthélemy de Chasseneuz, intitulée Commentaria de consuetudinibus ducatus Burgundiae et publiée en 1517",
       "kind": "person",
+      "f": "Barthélemy de Chasseneuz",
+      "frole": "juriste dont l'œuvre fonde le droit coutumier",
       "why": {
-        "Barthélemy de Chasseneuz": "Chasseneuz publie un commentaire des coutumes de Bourgogne en 1517.",
-        "Jean Bodin": "Bodin écrit sur la souveraineté.",
-        "Charles Dumoulin": "Dumoulin commente les coutumes de Paris.",
-        "Domat": "Domat écrit au XVIIe siècle."
+        "Barthélemy de Chasseneuz": "Chasseneuz commente les coutumes de Bourgogne en 1517.",
+        "Jean Domat": "Domat écrit à la fin du XVIIe siècle.",
+        "Robert-Joseph Pothier": "Pothier recueille le droit civil au XVIIIe siècle.",
+        "François Bourjon": "Bourjon publie en 1747."
       }
     }
   ]

@@ -37,24 +37,6 @@
       }
     },
     {
-      "question": "En quelle année Louis XVI épouse-t-il Marie-Antoinette ?",
-      "options": [
-        "1770",
-        "1774",
-        "1765",
-        "1789"
-      ],
-      "answer": 0,
-      "evidence": "le 16 mai 1770 à Versailles, en la paroisse Notre-Dame en la chapelle du roi",
-      "kind": "date",
-      "why": {
-        "1765": "1765 : c'est la mort de son père.",
-        "1770": "1770 : le mariage est célébré à Versailles.",
-        "1774": "1774 : c'est son avènement.",
-        "1789": "1789 : c'est le début de la Révolution."
-      }
-    },
-    {
       "question": "De quel roi Louis XVI est-il le petit-fils ?",
       "options": [
         "Louis XV",
@@ -66,6 +48,7 @@
       "evidence": "à la mort de son grand-père le roi Louis XV",
       "kind": "person",
       "f": "Louis XV",
+      "frole": "grand-père de Louis XVI",
       "why": {
         "Louis XV": "Louis XV est son grand-père et prédécesseur.",
         "Louis XIV": "Louis XIV est son arrière-arrière-grand-père.",
@@ -84,6 +67,8 @@
       "answer": 0,
       "evidence": "notamment portées par les ministres Turgot, Calonne et Necker",
       "kind": "person",
+      "f": "Turgot",
+      "frole": "ministre des Finances",
       "why": {
         "Turgot": "Turgot tente des réformes dès 1774.",
         "Colbert": "Colbert meurt en 1683.",
@@ -179,6 +164,26 @@
         "En 1774": "1774 : avènement de Louis XVI.",
         "En 1792": "1792 : chute de la monarchie.",
         "En 1765": "1765 : mort de son père."
+      }
+    },
+    {
+      "question": "Qui Louis XVI épouse-t-il à Versailles le 16 mai 1770 ?",
+      "options": [
+        "Marie-Antoinette d'Autriche",
+        "Madame Élisabeth",
+        "Marie-Thérèse",
+        "Madame du Barry"
+      ],
+      "answer": 0,
+      "evidence": "Celui-ci est célébré à Versailles le 16 mai 1770 avec la jeune archiduchesse Marie-Antoinette d'Autriche.",
+      "kind": "person",
+      "f": "Marie-Antoinette d'Autriche",
+      "frole": "épouse de Louis XVI",
+      "why": {
+        "Marie-Antoinette d'Autriche": "Marie-Antoinette d'Autriche devient reine en 1774.",
+        "Madame Élisabeth": "Madame Élisabeth est la sœur de Louis XVI.",
+        "Marie-Thérèse": "Marie-Thérèse est l'impératrice d'Autriche.",
+        "Madame du Barry": "Madame du Barry est la favorite de Louis XV."
       }
     }
   ]

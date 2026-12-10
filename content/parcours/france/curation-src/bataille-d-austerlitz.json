@@ -129,40 +129,44 @@
       ]
     },
     {
-      "q": "Quelle bataille navale laisse le Royaume-Uni maître des mers en 1805 ?",
+      "q": "Quel maréchal lance l'attaque française au centre à 9 heures ?",
       "o": [
-        "Trafalgar",
-        "Aboukir",
-        "Copenhague",
-        "Sainte-Hélène"
+        "Soult",
+        "Davout",
+        "Lannes",
+        "Murat"
       ],
       "a": 0,
-      "e": "Victorieux sur mer à la bataille de Trafalgar en octobre 1805",
-      "kind": "event",
+      "e": "Pendant les combats sur la droite des Français, le maréchal Soult a lancé son attaque au centre à 9 heures.",
+      "kind": "person",
       "w": [
-        "Trafalgar consacre la supériorité navale britannique.",
-        "Aboukir a lieu en 1798.",
-        "Copenhague est bombardée en 1807.",
-        "Sainte-Hélène est le lieu d'exil de Napoléon."
-      ]
+        "Soult commande le IVe corps, qui enlève les hauteurs de Pratzen.",
+        "Davout commande le corps dont la division Friant arrive en retard.",
+        "Lannes commande le Ve corps face à Bagration.",
+        "Murat mène la réserve de cavalerie."
+      ],
+      "f": "Soult",
+      "frole": "maréchal, perce le centre allié aux Pratzen"
     },
     {
-      "q": "Que font les Français le 13 novembre 1805 ?",
+      "q": "Sous quel maréchal se trouve la division de Friant à Austerlitz ?",
       "o": [
-        "Pénétrèrent dans la ville sans rencontrer de résistance",
-        "Assiègent Vienne",
-        "Signent un armistice",
-        "Se replient sur Brünn"
+        "Davout",
+        "Soult",
+        "Lannes",
+        "Murat"
       ],
       "a": 0,
-      "e": "le 13 novembre 1805, les Français pénétrèrent dans la ville sans rencontrer de résistance",
-      "kind": "place",
+      "e": "Comme la division de Friant, sous le commandement du maréchal Davout, n'était pas encore arrivée de Gross Raigern, la droite française était fortement débordée.",
+      "kind": "person",
       "w": [
-        "Vienne est occupée sans combat avant Austerlitz.",
-        "Berlin est prise en 1806.",
-        "Munich est une alliée bavaroise.",
-        "Prague n'est pas occupée en 1805."
-      ]
+        "Davout commande le corps dont la division Friant arrive trop tard.",
+        "Soult attaque le centre à 9 heures.",
+        "Lannes tient le Ve corps face à Bagration.",
+        "Murat commande la réserve de cavalerie."
+      ],
+      "f": "Davout",
+      "frole": "maréchal, commande le corps de la droite française"
     },
     {
       "q": "Où la manœuvre d'Austerlitz est-elle enseignée ?",

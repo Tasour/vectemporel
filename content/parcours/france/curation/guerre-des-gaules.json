@@ -18,7 +18,7 @@
         "Arioviste": "Chef suève germanique, il est un adversaire de César en Gaule."
       },
       "f": "Jules César",
-      "frole": ""
+      "frole": "général romain qui conquiert la Gaule"
     },
     {
       "question": "Selon la plupart des historiens, quel est le vrai moteur de la guerre des Gaules ?",
@@ -108,7 +108,9 @@
         "Tite-Live": "Historien romain contemporain, il n'écrit pas les Commentaires.",
         "Pompée": "Rival de César, il ne participe pas à ce récit.",
         "Vercingétorix": "Chef gaulois vaincu, il n'écrit rien : il est le sujet du récit."
-      }
+      },
+      "f": "Aulus Hirtius",
+      "frole": "auteur du huitième livre des Commentaires"
     },
     {
       "question": "En quelle année César affirme-t-il la souveraineté de Rome sur la Gaule à l'ouest du Rhin ?",
@@ -180,7 +182,9 @@
         "Vercingétorix": "Il est vaincu bien plus tard, à Alésia, en 52 av. J.-C.",
         "Arioviste": "C'est un chef suève germanique, pas un Arverne.",
         "Orgétorix": "C'est un chef helvète, artisan de la migration de 58 av. J.-C."
-      }
+      },
+      "f": "Bituitos",
+      "frole": "roi arverne vaincu avant la guerre"
     }
   ]
 }

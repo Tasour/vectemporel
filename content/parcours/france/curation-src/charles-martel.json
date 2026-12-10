@@ -5,7 +5,7 @@
       "o": [
         "Pépin de Herstal",
         "Pépin de Landen",
-        "Charles le Chauve",
+        "Carloman",
         "Ébroïn"
       ],
       "a": 0,
@@ -14,10 +14,11 @@
       "w": [
         "Pépin de Herstal, maire du palais, meurt en 714.",
         "Pépin de Landen est l'ancêtre fondateur, deux générations avant.",
-        "Charles le Chauve est un petit-fils, empereur au IXe siècle.",
+        "Carloman, fils de Charles, gouverne l'Austrasie à partir de 741.",
         "Ébroïn est un maire du palais de Neustrie, rival de la famille."
       ],
-      "f": "Pépin de Herstal"
+      "f": "Pépin de Herstal",
+      "frole": "maire du palais, père de Charles Martel"
     },
     {
       "q": "Qui est la mère de Charles Martel ?",
@@ -110,21 +111,23 @@
       ]
     },
     {
-      "q": "Sur quel territoire Charles Martel établit-il un contrôle franc ?",
+      "q": "Quel roi mérovingien Charles Martel installe-t-il sur le trône en le tirant de l'abbaye de Chelles ?",
       "o": [
-        "Bavière",
-        "Bretagne",
-        "Aquitaine",
-        "Septimanie"
+        "Thierry IV",
+        "Chilpéric II",
+        "Clotaire IV",
+        "Childéric III"
       ],
       "a": 0,
-      "e": "Par la suite, il réalise d'importants gains externes contre d'autres royaumes chrétiens, établissant un contrôle franc sur la Bavière, l'Alémanie et la Frise, et contraignant certaines des tribus saxonnes à s'acquitter d'un tribut (738).",
-      "kind": "place",
+      "e": "Charles appela alors le fils de Dagobert III, Thierry IV, retiré à l'abbaye de Chelles, et l'installa sur le trône.",
+      "kind": "person",
+      "f": "Thierry IV",
+      "frole": "roi mérovingien placé sur le trône par Charles Martel",
       "w": [
-        "La Bavière passe sous contrôle franc, comme l'Alémanie et la Frise.",
-        "La Bretagne reste hors de son autorité.",
-        "L'Aquitaine est un duché autonome, jamais soumis durablement.",
-        "La Septimanie reste wisigothe puis sarrasine."
+        "Thierry IV est tiré de l'abbaye de Chelles et installé sur le trône.",
+        "Chilpéric II est remis sur le trône en 719, après Clotaire IV.",
+        "Clotaire IV règne avant Thierry IV, jusqu'en 719.",
+        "Childéric III est proclamé en 743, après l'interrègne."
       ]
     },
     {
@@ -161,7 +164,9 @@
         "Zacharie autorise la déposition de Childéric III, en 751.",
         "Étienne II sacre Pépin le Bref en 754.",
         "Léon III sacre Charlemagne empereur en 800."
-      ]
+      ],
+      "f": "Grégoire III",
+      "frole": "pape qui offre le consulat romain à Charles Martel"
     },
     {
       "q": "En quelle année les Arabes et Berbères franchissent-ils les Pyrénées ?",

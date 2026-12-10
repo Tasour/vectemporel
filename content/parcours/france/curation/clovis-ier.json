@@ -11,6 +11,8 @@
       "answer": 0,
       "evidence": "Issu de la dynastie des Mérovingiens, il est le fils de Childéric Ier, roi des Francs saliens de Tournai (aujourd'hui en Belgique), et de la reine Basine de Thuringe.",
       "kind": "person",
+      "f": "Childéric Ier",
+      "frole": "père de Clovis, roi des Francs saliens",
       "why": {
         "Childéric Ier": "Childéric Ier règne à Tournai, sa tombe est découverte en 1653.",
         "Clotaire Ier": "Clotaire Ier est son plus jeune fils, qui réunifie le royaume.",
@@ -83,6 +85,8 @@
       "answer": 0,
       "evidence": "À la mort de son père, en 481 ou 482, Clovis hérite du royaume franc salien qui correspond à la Belgique seconde, province située entre la mer du Nord, l'Escaut et le Cambrésis, soit un territoire allant de Reims à Amiens et Boulogne, à l'exception de la région de Soissons, qui est contrôlée par Syagrius.",
       "kind": "person",
+      "f": "Syagrius",
+      "frole": "dernier chef romain du domaine de Soissons",
       "why": {
         "Syagrius": "Syagrius, fils d'Aegidius, tient le dernier domaine « romain » de Gaule.",
         "Alaric II": "Alaric II est roi des Wisigoths, à Toulouse.",
@@ -102,6 +106,7 @@
       "evidence": "Le règne de Clovis est surtout connu par la description qu'en fit Grégoire de Tours, évêque gallo-romain dont lHistoire des Francs est riche d'enseignements.",
       "kind": "person",
       "f": "Grégoire de Tours",
+      "frole": "évêque qui raconte le règne de Clovis",
       "why": {
         "Grégoire de Tours": "Grégoire de Tours écrit l'Histoire des Francs vers 590.",
         "Remi de Reims": "Remi de Reims baptise Clovis mais n'écrit pas son histoire.",

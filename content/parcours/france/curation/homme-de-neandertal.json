@@ -93,21 +93,23 @@
       }
     },
     {
-      "question": "Quel autre hominine partage un ancêtre commun avec Néandertal ?",
+      "question": "Quel paléoanthropologue publie en 1911 l'étude du squelette de La Chapelle-aux-Saints ?",
       "options": [
-        "L'Homme de Denisova",
-        "Homo sapiens",
-        "L'Homme de Cro-Magnon",
-        "Le chimpanzé"
+        "Marcellin Boule",
+        "Lewis Binford",
+        "Joao Zilhão",
+        "Ivan Turk"
       ],
       "answer": 0,
-      "evidence": "il partage avec l'Homme de Denisova un ancêtre commun remontant à environ 450000 ans",
+      "evidence": "Ce fut le cas de l'étude de l'Homme de La Chapelle-aux-Saints 1 publiée par Marcellin Boule en 1911",
       "kind": "person",
+      "f": "Marcellin Boule",
+      "frole": "paléoanthropologue qui étudie La Chapelle-aux-Saints",
       "why": {
-        "L'Homme de Denisova": "Denisova et Néandertal se séparent il y a environ 450000 ans.",
-        "Homo sapiens": "Homo sapiens partage un ancêtre plus lointain encore.",
-        "L'Homme de Cro-Magnon": "Cro-Magnon est un Homo sapiens.",
-        "Le chimpanzé": "Le chimpanzé diverge il y a plusieurs millions d'années."
+        "Marcellin Boule": "Marcellin Boule publie en 1911 une étude qui présente un Néandertal voûté.",
+        "Lewis Binford": "Lewis Binford soutient en 1981 que les Néandertaliens ne pratiquaient que le charognage.",
+        "Joao Zilhão": "Joao Zilhão critique les résultats sur les capacités cognitives des Néandertaliens.",
+        "Ivan Turk": "Ivan Turk découvre l'objet interprété comme une flûte néandertalienne."
       }
     },
     {
@@ -129,21 +131,23 @@
       }
     },
     {
-      "question": "Quelle forme de crâne distingue Néandertal ?",
+      "question": "Quel prêtre catholique découvre le squelette néandertalien de La Chapelle-aux-Saints ?",
       "options": [
-        "Oblongue",
-        "Arrondie",
-        "Carrée",
-        "Pyramidale"
+        "Jean Bouyssonie",
+        "Dragutin Gorjanović-Kramberger",
+        "Ivan Turk",
+        "Johann Carl Fuhlrott"
       ],
       "answer": 0,
-      "evidence": "La forme oblongue de son crâne se distingue nettement de celle de l'Homme moderne, plus globulaire.",
-      "kind": "concept",
+      "evidence": "Ils reprochaient au prêtre catholique Jean Bouyssonie, qui découvrit le squelette d'un Néandertalien à La Chapelle-aux-Saints 1, de soutenir la théorie de l'évolution.",
+      "kind": "person",
+      "f": "Jean Bouyssonie",
+      "frole": "prêtre découvreur de La Chapelle-aux-Saints",
       "why": {
-        "Oblongue": "Le crâne néandertalien est allongé vers l'arrière.",
-        "Arrondie": "Le crâne globulaire est celui d'Homo sapiens.",
-        "Carrée": "Aucune forme carrée n'est décrite.",
-        "Pyramidale": "Aucune forme pyramidale n'est décrite."
+        "Jean Bouyssonie": "Jean Bouyssonie découvre le squelette de La Chapelle-aux-Saints en 1908.",
+        "Dragutin Gorjanović-Kramberger": "Dragutin Gorjanović-Kramberger fouille 800 fossiles à Krapina, en Croatie.",
+        "Ivan Turk": "Ivan Turk découvre l'objet tenu pour une flûte néandertalienne.",
+        "Johann Carl Fuhlrott": "Johann Carl Fuhlrott reçoit les ossements de la vallée de Neander en 1856."
       }
     },
     {

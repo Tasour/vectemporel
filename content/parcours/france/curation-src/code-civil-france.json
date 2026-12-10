@@ -35,7 +35,8 @@
         "Louis XIV a préparé le terrain par un édit.",
         "Louis XVIII règne à partir de 1814."
       ],
-      "f": "Napoléon Bonaparte"
+      "f": "Napoléon Bonaparte",
+      "frole": "empereur, promulgue le Code civil en 1804"
     },
     {
       "q": "À partir de quel texte ancien le Code civil reprend-il des articles ?",
@@ -128,22 +129,24 @@
       ]
     },
     {
-      "q": "Quels systèmes juridiques le Code civil a-t-il inspirés ?",
+      "q": "Quel juriste publie en 1689 la première synthèse du droit civil français ?",
       "o": [
-        "De nombreux pays",
-        "Uniquement la Belgique",
-        "Aucun pays",
-        "Seulement les colonies françaises"
+        "Jean Domat",
+        "Robert-Joseph Pothier",
+        "François Bourjon",
+        "Jean-Étienne-Marie Portalis"
       ],
       "a": 0,
-      "e": "Le Code civil des Français a inspiré le système juridique de nombreux pays",
-      "kind": "concept",
+      "e": "C'est avec la publication des Lois civiles dans leur ordre naturel (1689), par Jean Domat, qu'apparaît la première œuvre de synthèse du droit civil français",
+      "kind": "person",
       "w": [
-        "Il inspire le droit civil de nombreux États.",
-        "La Belgique n'est pas le seul cas.",
-        "Son influence est considérable.",
-        "Les colonies ne résument pas sa diffusion."
-      ]
+        "Domat publie en 1689 les Lois civiles dans leur ordre naturel.",
+        "Pothier recueille le droit civil au XVIIIe siècle.",
+        "Bourjon publie en 1747 Le Droit commun de la France.",
+        "Portalis est l'un des quatre rédacteurs du Code civil en 1800."
+      ],
+      "f": "Jean Domat",
+      "frole": "juriste, auteur de la première synthèse du droit civil"
     },
     {
       "q": "Quels domaines le Code civil régit-il ?",
@@ -167,19 +170,21 @@
       "q": "Quel juriste du XVIe siècle sert de base au droit coutumier ?",
       "o": [
         "Barthélemy de Chasseneuz",
-        "Jean Bodin",
-        "Charles Dumoulin",
-        "Domat"
+        "Jean Domat",
+        "Robert-Joseph Pothier",
+        "François Bourjon"
       ],
       "a": 0,
       "e": "L'œuvre majeure de Barthélemy de Chasseneuz, intitulée Commentaria de consuetudinibus ducatus Burgundiae et publiée en 1517",
       "kind": "person",
       "w": [
-        "Chasseneuz publie un commentaire des coutumes de Bourgogne en 1517.",
-        "Bodin écrit sur la souveraineté.",
-        "Dumoulin commente les coutumes de Paris.",
-        "Domat écrit au XVIIe siècle."
-      ]
+        "Chasseneuz commente les coutumes de Bourgogne en 1517.",
+        "Domat écrit à la fin du XVIIe siècle.",
+        "Pothier recueille le droit civil au XVIIIe siècle.",
+        "Bourjon publie en 1747."
+      ],
+      "f": "Barthélemy de Chasseneuz",
+      "frole": "juriste dont l'œuvre fonde le droit coutumier"
     }
   ]
 }

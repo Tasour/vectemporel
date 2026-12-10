@@ -1,0 +1,140 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année se déroule la bataille de Marignan ?",
+      "o": ["1515", "1516", "1525", "1494"],
+      "a": 0,
+      "e": "eut lieu les 13 septembre- 1515- et 14 septembre 1515 et opposa le roi de France",
+      "kind": "date",
+      "w": [
+        "Marignan est livrée les 13 et 14 septembre 1515.",
+        "1516 est l'année des traités de Noyon et de Fribourg.",
+        "1525 est l'année du désastre de Pavie.",
+        "1494 marque le début des guerres d'Italie sous Charles VIII."
+      ]
+    },
+    {
+      "q": "De quel roi la bataille de Marignan est-elle la première victoire ?",
+      "o": ["François Ier", "Louis XII", "Charles VIII", "Charles Quint"],
+      "a": 0,
+      "e": "Première victoire du jeune roi François Ier, acquise dès la première année de son règne",
+      "kind": "person",
+      "f": "François Ier",
+      "frole": "roi de France vainqueur à Marignan",
+      "w": [
+        "François Ier vient de succéder à Louis XII et gagne sa première bataille.",
+        "Louis XII meurt le 1er janvier 1515, avant la campagne.",
+        "Charles VIII a lancé les guerres d'Italie en 1494.",
+        "Charles Quint est le jeune roi des Espagnes, pas le roi de France."
+      ]
+    },
+    {
+      "q": "Qui aurait adoubé François Ier sur le champ de bataille de Marignan ?",
+      "o": ["Bayard", "La Trémoille", "Trivulce", "d'Alviano"],
+      "a": 0,
+      "e": "Plusieurs auteurs évoquent l'adoubement du roi par Bayard sur le champ de bataille de Marignan le 15 septembre 1515.",
+      "kind": "person",
+      "f": "Bayard",
+      "frole": "chevalier qui adoube le roi",
+      "w": [
+        "Bayard est le chevalier sans peur qui aurait armé le roi chevalier.",
+        "La Trémoille commande l'armée et se replie lors de l'escarmouche.",
+        "Trivulce est l'un des chefs de l'armée française.",
+        "d'Alviano mène les Vénitiens arrivés le 14 septembre."
+      ]
+    },
+    {
+      "q": "Quel prélat pousse les Suisses à sortir de Milan pour livrer bataille ?",
+      "o": ["Schiner", "Ulrich von Hohensax", "Werner Steiner", "Jakob de Watteville"],
+      "a": 0,
+      "e": "le cardinal Schiner choisit de provoquer la bataille par la ruse devant Milan",
+      "kind": "person",
+      "f": "Schiner",
+      "frole": "cardinal qui pousse les Suisses au combat",
+      "w": [
+        "Schiner, cardinal et évêque de Sion, conduit les Confédérés hors de Milan.",
+        "Ulrich von Hohensax est le commandant en chef suisse, retenu par la maladie.",
+        "Werner Steiner est un landamman de Zoug à la tête de l'avant-garde.",
+        "Jakob de Watteville négocie la paix perpétuelle après la défaite."
+      ]
+    },
+    {
+      "q": "Combien de Suisses périssent sur le champ de bataille ?",
+      "o": ["Entre 9 000 et 10 000", "Environ 2 000", "Environ 4 000", "Environ 20 000"],
+      "a": 0,
+      "e": "le soir, entre 9000 et 10000 Suisses gisent sans vie sur le champ de bataille",
+      "kind": "number",
+      "w": [
+        "Près de la moitié des contingents engagés reste sur le terrain.",
+        "Les pertes suisses sont bien plus lourdes que deux mille hommes.",
+        "Quatre mille hommes ne correspondent ni aux pertes suisses ni aux pertes françaises.",
+        "Vingt mille Suisses désigne l'effectif engagé, pas les morts."
+      ]
+    },
+    {
+      "q": "Quel traité confirme à François Ier la possession du Milanais en 1516 ?",
+      "o": ["Le traité de Noyon", "Le traité de Viterbe", "Le traité de Fribourg", "Le traité de Gallarate"],
+      "a": 0,
+      "e": "le 13 août 1516, François Ier et le jeune roi des Espagnes Charles Quint, futur Charles Quint, signèrent le traité de Noyon",
+      "kind": "event",
+      "w": [
+        "Noyon confirme le Milanais au roi et lui promet la main de sa fille au jeune Charles.",
+        "Viterbe est signé avec Léon X le 13 octobre 1515.",
+        "Fribourg est la paix perpétuelle conclue avec les cantons suisses.",
+        "Gallarate est un traité passé avec les Confédérés avant la bataille."
+      ]
+    },
+    {
+      "q": "Quelle conséquence durable la défaite de Marignan a-t-elle pour les Suisses ?",
+      "o": ["Le début d'une longue politique de neutralité", "La fin de la Confédération", "L'annexion du Milanais", "Une alliance permanente avec l'Empire"],
+      "a": 0,
+      "e": "les Suisses se retirent de la scène diplomatique et militaire européenne, ce qui marque le début d'une longue politique de neutralité qui durera plusieurs siècles",
+      "kind": "process",
+      "w": [
+        "Vaincus, les Confédérés quittent la scène européenne et se replient sur la neutralité.",
+        "La Confédération survit à la défaite et reste intacte.",
+        "Le Milanais reste aux mains du roi de France.",
+        "Aucune alliance permanente avec l'Empire ne découle de la bataille."
+      ]
+    },
+    {
+      "q": "Qui commande l'artillerie française à Marignan ?",
+      "o": ["Galiot de Genouillac", "Pedro Navarro", "Bartolomeo d'Alviano", "Charles III de Bourbon"],
+      "a": 0,
+      "e": "un important train des équipages, sous le commandement de Galiot de Genouillac, sénéchal d'Armagnac",
+      "kind": "person",
+      "w": [
+        "Genouillac, sénéchal d'Armagnac, dirige le train d'artillerie.",
+        "Pedro Navarro conseille l'armée et ouvre les chemins alpins.",
+        "d'Alviano commande la cavalerie vénitienne.",
+        "Charles III de Bourbon est connétable de France."
+      ]
+    },
+    {
+      "q": "Qui assure la régence du royaume pendant la campagne d'Italie ?",
+      "o": ["Louise de Savoie", "Anne de Bretagne", "Claude de France", "Marguerite de Navarre"],
+      "a": 0,
+      "e": "En l'absence du roi, sa mère, Louise de Savoie assura la régence",
+      "kind": "person",
+      "w": [
+        "Louise de Savoie, mère du roi, gouverne pendant que son fils est en Italie.",
+        "Anne de Bretagne est morte en 1514, avant la campagne.",
+        "Claude de France est l'épouse du roi.",
+        "Marguerite de Navarre est la sœur du roi."
+      ]
+    },
+    {
+      "q": "Quel artiste italien organise à Amboise une reconstitution de la bataille en 1518 ?",
+      "o": ["Léonard de Vinci", "Boccador", "Clément Janequin", "Ferdinand Hodler"],
+      "a": 0,
+      "e": "Léonard de Vinci organise d'ailleurs en mai 1518 un simulacre de la bataille de Marignan.",
+      "kind": "person",
+      "w": [
+        "Léonard de Vinci monte un faux château attaqué par des canons chargés à blanc.",
+        "Boccador est l'architecte qui l'aide pour la structure.",
+        "Clément Janequin compose une chanson sur la bataille en 1528.",
+        "Ferdinand Hodler peint un guerrier suisse en 1896."
+      ]
+    }
+  ]
+}

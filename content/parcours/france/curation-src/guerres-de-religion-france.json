@@ -12,7 +12,7 @@
       "e": "L'affaiblissement du pouvoir royal après la mort d'Henri II, sous la régence de Catherine de Médicis, accentue l'antagonisme entre protestants et catholiques",
       "kind": "person",
       "f": "Catherine de Médicis",
-      "frole": "régente, mère de Charles IX",
+      "frole": "reine mère et régente",
       "w": [
         "Catherine de Médicis assure la régence à partir de 1560.",
         "Anne d'Autriche régente sous Louis XIII.",
@@ -90,7 +90,9 @@
         "Henri de Guise dirige la Ligue catholique.",
         "Jacques Clément assassine Henri III.",
         "Henri III est le roi assassiné."
-      ]
+      ],
+      "f": "Henri de Navarre",
+      "frole": "chef protestant héritier du trône"
     },
     {
       "q": "Qui assassine Henri III en 1589 ?",
@@ -180,7 +182,9 @@
         "Les Montmorency comptent des catholiques modérés et des protestants.",
         "Les Condé sont protestants.",
         "Les Coligny sont protestants."
-      ]
+      ],
+      "f": "Guise",
+      "frole": "famille ultra-catholique"
     }
   ]
 }

@@ -36,7 +36,9 @@
         "Philippe IV règne au XVIIe siècle, avant lui.",
         "Charles III règne au XVIIIe siècle, après la guerre.",
         "Ferdinand VI règne au XVIIIe siècle."
-      ]
+      ],
+      "f": "Charles II",
+      "frole": "roi d'Espagne sans héritier"
     },
     {
       "q": "En quelle année Charles II meurt-il ?",
@@ -90,7 +92,9 @@
         "Louis XV est encore enfant pendant le conflit.",
         "Louis XIII meurt en 1643.",
         "Louis XVI règne à partir de 1774."
-      ]
+      ],
+      "f": "Louis XIV",
+      "frole": "roi dont la guerre est la dernière"
     },
     {
       "q": "Quelle dynastie règne encore en Espagne trois siècles plus tard ?",

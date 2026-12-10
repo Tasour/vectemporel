@@ -3,26 +3,26 @@
 
 ## Les origines (-1000 → 1353)
 
-- · `la-histoire` — **Histoire du Laos** — Comprendre les grandes périodes du pays
-- · `la-plaine-jarres` — **Plaine des Jarres** — Reconnaître le site mégalithique
+- ✓ `la-histoire` — **Histoire du Laos** — Comprendre les grandes périodes du pays
+- ✓ `la-plaine-jarres` — **Plaine des Jarres** — Reconnaître le site mégalithique
 
 ## Lan Xang (1353 → 1707)
 
-- · `la-lan-xang` — **Lan Xang** — Situer le royaume fondateur
-- · `la-fa-ngum` — **Fa Ngum** — Identifier le fondateur du royaume
-- · `la-bouddhisme` — **Bouddhisme au Laos** — Comprendre la religion du royaume
+- ✓ `la-lan-xang` — **Lan Xang** — Situer le royaume fondateur
+- ✓ `la-fa-ngum` — **Fa Ngum** — Identifier le fondateur du royaume
+- ✓ `la-bouddhisme` — **Bouddhisme au Laos** — Comprendre la religion du royaume
 
 ## Les royaumes divisés (1707 → 1893)
 
-- · `la-luang-prabang` — **Royaume de Luang Prabang** — Situer le royaume du nord
-- · `la-vientiane-royaume` — **Royaume de Vientiane** — Situer le royaume du centre
-- · `la-anouvong` — **Anouvong** — Reconnaître le roi qui résiste au Siam
+- ✓ `la-luang-prabang` — **Royaume de Luang Prabang** — Situer le royaume du nord
+- ✓ `la-vientiane-royaume` — **Royaume de Vientiane** — Situer le royaume du centre
+- ✓ `la-anouvong` — **Anouvong** — Reconnaître le roi qui résiste au Siam
 
 ## Le protectorat français (1893 → 1953)
 
-- · `la-protectorat-francais` — **Protectorat français du Laos** — Comprendre le passage sous tutelle
+- ✓ `la-protectorat-francais` — **Protectorat français du Laos** — Comprendre le passage sous tutelle
 - · `la-indochine` — **Indochine française** — Situer le Laos dans l’Union indochinoise
-- · `la-laos` — **Laos** — Décrire le pays et son relief
+- ✓ `la-laos` — **Laos** — Décrire le pays et son relief
 
 ## L'indépendance et la guerre secrète (1945 → 1975)
 

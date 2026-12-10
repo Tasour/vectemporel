@@ -30,6 +30,7 @@
       "evidence": "octroyée par le nouveau roi de France Louis XVIII au peuple français",
       "kind": "person",
       "f": "Louis XVIII",
+      "frole": "roi, octroie la Charte de 1814",
       "why": {
         "Louis XVIII": "Louis XVIII règne de 1814 à 1824.",
         "Charles X": "Charles X lui succède en 1824.",
@@ -128,39 +129,43 @@
       }
     },
     {
-      "question": "Quel régime politique revient en France en 1814 ?",
+      "question": "Quel ministre forme le gouvernement le plus long de la Restauration ?",
       "options": [
-        "La monarchie",
-        "La république",
-        "Le consulat",
-        "Le directoire"
+        "Villèle",
+        "Richelieu",
+        "Decazes",
+        "Polignac"
       ],
       "answer": 0,
-      "evidence": "correspondant à la restauration de la monarchie en tant que régime politique en France",
-      "kind": "concept",
+      "evidence": "Le ministère Villèle qui débute donc fin 1821 est le plus long de la Restauration, et voit l'application des idées ultras.",
+      "kind": "person",
+      "f": "Villèle",
+      "frole": "chef du gouvernement ultra, le plus long du régime",
       "why": {
-        "La monarchie": "Les Bourbons retrouvent le trône.",
-        "La république": "La république n'existe plus depuis 1804.",
-        "Le consulat": "Le consulat s'achève en 1804.",
-        "Le directoire": "Le directoire s'achève en 1799."
+        "Villèle": "Le ministère Villèle dure de 1821 à 1828.",
+        "Richelieu": "Richelieu dirige le gouvernement à partir de 1815.",
+        "Decazes": "Decazes est le favori de Louis XVIII et mène la période libérale.",
+        "Polignac": "Polignac forme le dernier ministère de Charles X."
       }
     },
     {
-      "question": "Quel contexte international accompagne la Restauration ?",
+      "question": "Qui mène les négociations avec les puissances étrangères en 1814 ?",
       "options": [
-        "paix à peine retrouvée",
-        "Une guerre mondiale",
-        "Une révolution européenne",
-        "Une famine générale"
+        "Talleyrand",
+        "Richelieu",
+        "Decazes",
+        "Villèle"
       ],
       "answer": 0,
-      "evidence": "dans un contexte international de paix à peine retrouvée",
-      "kind": "concept",
+      "evidence": "Dans le même temps, Napoléon se retire à Fontainebleau, laissant à Paris un Talleyrand chargé de mener les négociations avec les puissances étrangères.",
+      "kind": "person",
+      "f": "Talleyrand",
+      "frole": "diplomate, négocie le retour des Bourbons",
       "why": {
-        "paix à peine retrouvée": "La paix sort de vingt ans de guerres.",
-        "Une guerre mondiale": "Aucune guerre mondiale n'a lieu.",
-        "Une révolution européenne": "Aucune révolution européenne ne suit 1815.",
-        "Une famine générale": "Aucune famine générale n'est signalée."
+        "Talleyrand": "Talleyrand négocie et fait revenir les Bourbons sur le trône.",
+        "Richelieu": "Richelieu, ancien émigré, rassure la Chambre en 1815.",
+        "Decazes": "Decazes partage l'influence au gouvernement avec Richelieu.",
+        "Villèle": "Villèle applique les idées ultras à partir de 1821."
       }
     },
     {

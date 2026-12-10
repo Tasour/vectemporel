@@ -35,7 +35,8 @@
         "Louis-Napoléon devient président puis empereur.",
         "Louis XVIII meurt sur le trône en 1824."
       ],
-      "f": "Louis-Philippe"
+      "f": "Louis-Philippe",
+      "frole": "roi, abdique en février 1848"
     },
     {
       "q": "Qui proclame la Deuxième République ?",
@@ -53,7 +54,9 @@
         "Thiers est un ministre orléaniste.",
         "Hugo est un écrivain engagé, sans ce rôle.",
         "Guizot est le ministre renversé."
-      ]
+      ],
+      "f": "Alphonse de Lamartine",
+      "frole": "poète et homme politique, proclame la République"
     },
     {
       "q": "À quelle heure la République est-elle proclamée ?",
@@ -74,22 +77,24 @@
       ]
     },
     {
-      "q": "Quelle est la troisième révolution française ?",
+      "q": "Quel chef du gouvernement interdit les banquets en février 1848 ?",
       "o": [
-        "La troisième",
-        "La première",
-        "La deuxième",
-        "La quatrième"
+        "Guizot",
+        "Adolphe Thiers",
+        "Odilon Barrot",
+        "Alphonse de Lamartine"
       ],
       "a": 0,
-      "e": "est la troisième révolution française après la Révolution française de 1789 et celle de 1830",
-      "kind": "concept",
+      "e": "Pour interrompre la Campagne des banquets, le gouvernement Guizot décide le 22 février 1848 d'interdire ces faux banquets qui sont de vraies réunions politiques.",
+      "kind": "person",
       "w": [
-        "1848 est la troisième, après 1789 et 1830.",
-        "1830 est la deuxième.",
-        "1789 est la première.",
-        "1871 est la Commune."
-      ]
+        "Guizot refuse la réforme électorale et fait interdire les banquets.",
+        "Thiers combat le suffrage universel depuis 1840.",
+        "Odilon Barrot demande la mise en accusation du gouvernement.",
+        "Lamartine proclame la Deuxième République le 24 février."
+      ],
+      "f": "Guizot",
+      "frole": "chef du gouvernement, interdit la campagne des banquets"
     },
     {
       "q": "En faveur de qui Louis-Philippe abdique-t-il ?",

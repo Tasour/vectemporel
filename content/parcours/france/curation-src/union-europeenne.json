@@ -39,22 +39,24 @@
       ]
     },
     {
-      "q": "Quel rang économique l'Union européenne occupe-t-elle ?",
+      "q": "Qui prononce le 9 mai 1950 la déclaration fondatrice de l'Europe ?",
       "o": [
-        "Deuxième puissance économique mondiale",
-        "Première puissance mondiale",
-        "Troisième puissance mondiale",
-        "Dixième puissance mondiale"
+        "Robert Schuman",
+        "Jean Monnet",
+        "Konrad Adenauer",
+        "Alcide De Gasperi"
       ],
       "a": 0,
-      "e": "est la deuxième puissance économique mondiale par son PIB nominal derrière les États-Unis",
-      "kind": "concept",
+      "e": "La déclaration du 9 mai 1950 de Robert Schuman, alors ministre français des Affaires étrangères, est considérée comme le texte fondateur de la construction européenne.",
+      "kind": "person",
       "w": [
-        "L'UE est deuxième derrière les États-Unis.",
-        "Les États-Unis sont premiers.",
-        "La Chine devance parfois l'UE selon les mesures.",
-        "Le dixième rang est très en dessous."
-      ]
+        "Schuman propose de placer le charbon et l'acier sous une Haute Autorité.",
+        "Monnet inspire la déclaration et prépare le plan.",
+        "Adenauer dirige l'Allemagne de l'Ouest.",
+        "De Gasperi gouverne l'Italie."
+      ],
+      "f": "Robert Schuman",
+      "frole": "ministre français, déclaration du 9 mai 1950"
     },
     {
       "q": "Quel traité fonde l'Union européenne ?",
@@ -93,22 +95,24 @@
       ]
     },
     {
-      "q": "Quelle superficie couvre l'Union européenne ?",
+      "q": "Qui prononce à Zurich en 1946 un discours décisif pour l'Europe ?",
       "o": [
-        "4,2 millions de kilomètres carrés",
-        "500 000 km²",
-        "10 millions de km²",
-        "1 million de km²"
+        "Winston Churchill",
+        "Robert Schuman",
+        "Jean Monnet",
+        "Konrad Adenauer"
       ],
       "a": 0,
-      "e": "Elle s'étend sur un territoire de 4,2 millions de kilomètres carrés",
-      "kind": "number",
+      "e": "le discours du Britannique Winston Churchill à Zurich le 19 septembre 1946 a été déterminant",
+      "kind": "person",
       "w": [
-        "4,2 millions de km², après le Brexit.",
-        "500 000 km² correspondraient à la France.",
-        "10 millions dépassent la réalité.",
-        "1 million est bien trop faible."
-      ]
+        "Churchill appelle à Zurich à une Europe unie en 1946.",
+        "Schuman lance la CECA en 1950.",
+        "Monnet est l'inspirateur de la CECA.",
+        "Adenauer dirige la RFA."
+      ],
+      "f": "Winston Churchill",
+      "frole": "Britannique, discours de Zurich en 1946"
     },
     {
       "q": "Comment le Parlement européen est-il élu ?",

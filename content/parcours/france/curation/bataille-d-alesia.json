@@ -12,6 +12,7 @@
       "evidence": "Le siège d'Alésia est une bataille décisive de la fin de la guerre des Gaules qui voit la défaite d'une coalition de peuples gaulois menée par Vercingétorix face à l'armée romaine de Jules César.",
       "kind": "person",
       "f": "Vercingétorix",
+      "frole": "chef de la coalition gauloise à Alésia",
       "why": {
         "Vercingétorix": "Vercingétorix fédère les peuples gaulois révoltés contre César.",
         "Bituitos": "Bituitos est un roi arverne vaincu en -121, bien avant Alésia.",
@@ -74,21 +75,23 @@
       }
     },
     {
-      "question": "Quelle est la longueur cumulée des fortifications élevées par César ?",
+      "question": "Quel légat de César soumet les Parisii pendant que César attaque Gergovie ?",
       "options": [
-        "35 kilomètres",
-        "12 kilomètres",
-        "80 kilomètres",
-        "150 kilomètres"
+        "Labienus",
+        "Vercassivellaunos",
+        "Commios",
+        "Viridomar"
       ],
       "answer": 0,
-      "evidence": "Longues d'environ 35 kilomètres cumulés, ces défenses sont composées d'une série de talus en mottes de gazon, de fossés, de palissades et de tours, de pièges destinés à briser les charges de piétons et de cavalerie et témoignent des compétences du génie romain.",
-      "kind": "number",
+      "evidence": "Plusieurs mois auparavant, César avait envoyé son lieutenant Labienus combattre et soumettre les Parisii, pendant qu'il attaquait lui-même les Arvernes à Gergovie",
+      "kind": "person",
+      "f": "Labienus",
+      "frole": "légat de César en Gaule",
       "why": {
-        "35 kilomètres": "Environ 35 kilomètres de talus, fossés, palissades et tours entourent l'oppidum.",
-        "12 kilomètres": "12 kilomètres correspondent à la seule ligne intérieure, pas à l'ensemble.",
-        "80 kilomètres": "80 kilomètres dépassent largement le périmètre du site.",
-        "150 kilomètres": "150 kilomètres correspondent à un front d'armée, pas à ce siège."
+        "Labienus": "Labienus, légat de César, soumet les Parisii pendant la campagne de Gergovie.",
+        "Vercassivellaunos": "Vercassivellaunos, cousin de Vercingétorix, attaque le camp supérieur.",
+        "Commios": "Commios, roi des Atrébates, commande l'armée de secours.",
+        "Viridomar": "Viridomar, Éduen, commande aussi l'armée de secours."
       }
     },
     {
@@ -110,21 +113,23 @@
       }
     },
     {
-      "question": "Quel site du Jura est l'alternative à Alise-Sainte-Reine dans la querelle sur Alésia ?",
+      "question": "Qui attaque le camp supérieur depuis la montagne nord lors du siège ?",
       "options": [
-        "Chaux-des-Crotenay",
-        "Bibracte",
-        "Gergovie",
-        "Avaricum"
+        "Vercassivellaunos",
+        "Commios",
+        "Viridomar",
+        "Éporédorix"
       ],
       "answer": 0,
-      "evidence": "Si plusieurs centaines de sites ont été proposés comme emplacement d'Alésia, au cours du dernier quart du XXe siècle la querelle a principalement porté, au niveau universitaire, scientifique et médiatique, sur deux sites : celui d'Alise-Sainte-Reine en Côte-d'Or et celui de Chaux-des-Crotenay/Syam dans le Jura.",
-      "kind": "place",
+      "evidence": "Après une longue marche de nuit et une matinée de repos, Vercassivellaunos attaque le camp supérieur depuis la montagne nord.",
+      "kind": "person",
+      "f": "Vercassivellaunos",
+      "frole": "cousin de Vercingétorix, chef de l'armée de secours",
       "why": {
-        "Chaux-des-Crotenay": "Chaux-des-Crotenay/Syam, dans le Jura, est la thèse défendue par André Berthier.",
-        "Bibracte": "Bibracte est le site du Mont-Beuvray, capitale des Éduens.",
-        "Gergovie": "Gergovie est le plateau auvergnat de la victoire de Vercingétorix.",
-        "Avaricum": "Avaricum est Bourges, prise par César en 52 av. J.-C."
+        "Vercassivellaunos": "Vercassivellaunos, cousin de Vercingétorix, lance l'attaque de la montagne nord.",
+        "Commios": "Commios, roi des Atrébates, partage le commandement de l'armée de secours.",
+        "Viridomar": "Viridomar est l'un des chefs éduens de l'armée de secours.",
+        "Éporédorix": "Éporédorix est l'autre chef éduen de l'armée de secours."
       }
     },
     {

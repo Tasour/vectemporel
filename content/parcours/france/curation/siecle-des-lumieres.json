@@ -49,6 +49,8 @@
       "answer": 0,
       "evidence": "plus précisément avec la Régence de Philippe, duc d'Orléans",
       "kind": "person",
+      "f": "Philippe, duc d’Orléans",
+      "frole": "régent du royaume",
       "why": {
         "Philippe, duc d’Orléans": "Philippe d'Orléans gouverne de 1715 à 1723.",
         "Philippe V d’Espagne": "Philippe V règne en Espagne.",
@@ -165,21 +167,23 @@
       }
     },
     {
-      "question": "Quelle période l'historiographie élargie retient-elle parfois ?",
+      "question": "Qui consacre plus de vingt ans à la publication de l'Encyclopédie ?",
       "options": [
-        "1670-1820",
-        "1700-1750",
-        "1650-1700",
-        "1750-1900"
+        "Diderot",
+        "Voltaire",
+        "Rousseau",
+        "Montesquieu"
       ],
       "answer": 0,
-      "evidence": "privilégient une chronologie plus ou moins large (1670-1820)",
-      "kind": "event",
+      "evidence": "Diderot et D'Alembert consacrent plus de vingt ans de leur vie à la publication de l’Encyclopédie",
+      "kind": "person",
+      "f": "Diderot",
+      "frole": "auteur de l'Encyclopédie",
       "why": {
-        "1670-1820": "Certains historiens élargissent aux années 1670-1820.",
-        "1700-1750": "1700-1750 est trop restreint.",
-        "1650-1700": "1650-1700 précède le mouvement.",
-        "1750-1900": "1750-1900 déborde largement."
+        "Diderot": "Diderot dirige l'Encyclopédie avec d'Alembert.",
+        "Voltaire": "Voltaire écrit des contes et des traités.",
+        "Rousseau": "Rousseau publie le Contrat social.",
+        "Montesquieu": "Montesquieu écrit L'Esprit des lois."
       }
     }
   ]

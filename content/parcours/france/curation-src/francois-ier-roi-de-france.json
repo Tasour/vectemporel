@@ -89,7 +89,8 @@
         "Soliman est un allié de François Ier.",
         "Philippe II règne après Charles Quint."
       ],
-      "f": "Charles Quint"
+      "f": "Charles Quint",
+      "frole": "empereur rival de François Ier"
     },
     {
       "q": "Quelle période François Ier incarne-t-il ?",
@@ -125,25 +126,9 @@
         "Anne de Bretagne est l'épouse de Louis XII.",
         "Marguerite de Navarre est sa sœur.",
         "Catherine de Médicis épouse son fils Henri II."
-      ]
-    },
-    {
-      "q": "En quelle année François devient-il comte d'Angoulême ?",
-      "o": [
-        "1496",
-        "1494",
-        "1507",
-        "1515"
       ],
-      "a": 0,
-      "e": "En 1496, son père meurt et François, âgé de deux ans, devient comte d'Angoulême.",
-      "kind": "date",
-      "w": [
-        "1496 : la mort de son père lui donne le comté.",
-        "1494 : c'est sa naissance.",
-        "1507 : il devient premier prince du sang.",
-        "1515 : il devient roi."
-      ]
+      "f": "Louise de Savoie",
+      "frole": "mère et régente de François Ier"
     },
     {
       "q": "Quel titre Louis XII donne-t-il à François en 1507 ?",
@@ -179,6 +164,26 @@
         "La primogéniture s'applique dans la même lignée.",
         "Aucun testament ne fonde sa position.",
         "La coutume d'Anjou n'a pas ce rôle."
+      ]
+    },
+    {
+      "q": "Quel artiste italien François Ier charge-t-il des plans du château de Romorantin ?",
+      "o": [
+        "Léonard de Vinci",
+        "Benvenuto Cellini",
+        "Rosso Fiorentino",
+        "Le Primatice"
+      ],
+      "a": 0,
+      "e": "Il confie également à Léonard de Vinci l’élaboration des plans du nouveau château de Romorantin",
+      "kind": "person",
+      "f": "Léonard de Vinci",
+      "frole": "artiste italien au service du roi",
+      "w": [
+        "Léonard de Vinci dessine les plans de Romorantin.",
+        "Cellini est orfèvre et sculpteur pour le roi.",
+        "Rosso Fiorentino travaille à Fontainebleau.",
+        "Le Primatice décore Fontainebleau après Rosso."
       ]
     }
   ]

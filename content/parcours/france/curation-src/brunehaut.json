@@ -29,6 +29,8 @@
       "a": 0,
       "e": "La reine Brunehaut ou Brunehilde (en latin médiéval Brunichildis ), née vers 547 dans le royaume wisigoth d'Espagne et morte exécutée en 613 à Renève (actuelle Côte-d'Or), est une princesse wisigothe devenue reine des Francs par son mariage en 566 à Metz avec Sigebert, roi d'Austrasie à partir de 561.",
       "kind": "person",
+      "f": "Sigebert",
+      "frole": "roi d'Austrasie, époux de Brunehaut",
       "w": [
         "Sigebert, roi d'Austrasie, est assassiné en 575.",
         "Chilpéric Ier est roi de Neustrie et épouse sa sœur Galswinthe.",
@@ -143,7 +145,8 @@
         "Thierry II est son petit-fils, mort en 613.",
         "Thibert II est son autre petit-fils, assassiné en 612."
       ],
-      "f": "Clotaire II"
+      "f": "Clotaire II",
+      "frole": "roi de Neustrie qui livre Brunehaut au supplice"
     },
     {
       "q": "Où Brunehaut est-elle exécutée en 613 ?",
@@ -164,21 +167,23 @@
       ]
     },
     {
-      "q": "Quel texte du VIIe siècle donne déjà une image défavorable de Brunehaut ?",
+      "q": "Quelle reine de Neustrie assure la régence face à Brunehaut après 592 ?",
       "o": [
-        "Vie de saint Colomban",
-        "Histoire des Francs",
-        "Chronique de Frédegaire",
-        "Gesta Dagoberti"
+        "Frédégonde",
+        "Galswinthe",
+        "Goswinthe",
+        "Ingonde"
       ],
       "a": 0,
-      "e": "Reine et régente qui a probablement voulu maintenir un pouvoir royal fort, elle a suscité de son vivant l'hostilité de la noblesse franque, ce qui s'est ensuite traduit par une historiographie très défavorable, qui apparait dès le milieu du VIIe siècle (Vie de saint Colomban de Jonas de Bobbio).",
-      "kind": "concept",
+      "e": "À la mort de Gontran en 592, Childebert hérite comme prévu de la couronne de Bourgogne et sa mère Brunehaut gouverne à la fois l’Austrasie et la Boourgogne, mais doit faire face aux attaques de Frédégonde, régente de Neustrie pour le compte de Clotaire II âgé de 8 ans.",
+      "kind": "person",
+      "f": "Frédégonde",
+      "frole": "régente de Neustrie, rivale de Brunehaut",
       "w": [
-        "Jonas de Bobbio écrit cette vie au milieu du VIIe siècle, contre elle.",
-        "L'Histoire des Francs de Grégoire de Tours s'arrête avant sa mort.",
-        "La Chronique de Frédégaire est plus neutre sur son compte.",
-        "Les Gesta Dagoberti concernent Dagobert, pas Brunehaut."
+        "Régente de Neustrie pour Clotaire II, elle attaque Brunehaut.",
+        "Sœur de Brunehaut et reine de Neustrie, elle est assassinée vers 570.",
+        "Mère de Brunehaut, reine wisigothe, épouse d'Athanagilde Ier.",
+        "Fille de Brunehaut, mariée au prince wisigoth Herménégild."
       ]
     }
   ]

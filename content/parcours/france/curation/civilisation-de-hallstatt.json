@@ -47,6 +47,8 @@
       "answer": 0,
       "evidence": "Le nom de cette culture a été proposé par l'archéologue Hans Hildebrand en 1874.",
       "kind": "person",
+      "f": "Hans Hildebrand",
+      "frole": "archéologue qui nomme la culture en 1874",
       "why": {
         "Hans Hildebrand": "Hildebrand nomme la culture d'après le site.",
         "Johann Ramsauer": "Ramsauer fouille le site dès 1846.",
@@ -75,21 +77,23 @@
       }
     },
     {
-      "question": "Combien de sépultures Ramsauer met-il au jour ?",
+      "question": "Quel savant allemand subdivise le Hallstatt en quatre périodes au début du XXe siècle ?",
       "options": [
-        "980",
-        "100",
-        "5000",
-        "50"
+        "Paul Reinecke",
+        "Hans Hildebrand",
+        "Otto Tischler",
+        "Josef Szombathy"
       ],
       "answer": 0,
-      "evidence": "Près d'un millier de sépultures (980 au total) datées des sont mises au jour durant cette campagne.",
-      "kind": "date",
+      "evidence": "au début du XXe siècle, le savant allemand Paul Reinecke propose une nouvelle subdivision du Hallstatt en 4 périodes",
+      "kind": "person",
+      "f": "Paul Reinecke",
+      "frole": "savant qui subdivise le Hallstatt",
       "why": {
-        "50": "50 ne correspond pas aux chiffres.",
-        "100": "100 serait bien en dessous.",
-        "980": "980 sépultures lors de la première campagne.",
-        "5000": "5000 dépasse largement le site."
+        "Paul Reinecke": "Paul Reinecke découpe le Hallstatt en quatre périodes au XXe siècle.",
+        "Hans Hildebrand": "Hans Hildebrand nomme la culture de Hallstatt en 1874.",
+        "Otto Tischler": "Otto Tischler propose en 1881 une classification pour l'Allemagne du Sud.",
+        "Josef Szombathy": "Josef Szombathy dirige la troisième campagne de fouilles en 1887."
       }
     },
     {

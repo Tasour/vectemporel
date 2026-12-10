@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "jour de l'attaque de la Saxe par Frédéric II",
       "kind": "person",
+      "f": "Frédéric II",
+      "frole": "roi de Prusse",
       "why": {
         "Frédéric II": "Frédéric II devance l'offensive autrichienne.",
         "Frédéric-Guillaume Ier": "Frédéric-Guillaume Ier est son père, mort en 1740.",
@@ -52,24 +54,6 @@
         "L’Espagne": "La Prusse est l'adversaire de la France.",
         "La Russie": "La Grande-Bretagne combat la France.",
         "La Saxe": "La Russie rejoint l'Autriche, pas la France."
-      }
-    },
-    {
-      "question": "Quel pays est allié à la Grande-Bretagne pendant la guerre de Sept Ans ?",
-      "options": [
-        "La Prusse",
-        "L'Autriche",
-        "L'Espagne",
-        "La Saxe"
-      ],
-      "answer": 0,
-      "evidence": "la Grande-Bretagne alliée à la Prusse",
-      "kind": "person",
-      "why": {
-        "La Prusse": "La Prusse reçoit les subsides britanniques.",
-        "L'Autriche": "L'Autriche combat la Prusse.",
-        "L'Espagne": "L'Espagne rejoint la France en 1762.",
-        "La Saxe": "La Saxe est envahie par la Prusse."
       }
     },
     {
@@ -109,24 +93,6 @@
       }
     },
     {
-      "question": "Quel empire colonial la guerre fait-elle presque disparaître ?",
-      "options": [
-        "Le premier empire colonial français",
-        "L'empire colonial britannique",
-        "L'empire espagnol",
-        "L'empire portugais"
-      ],
-      "answer": 0,
-      "evidence": "il fait presque entièrement disparaître le premier empire colonial français",
-      "kind": "concept",
-      "why": {
-        "Le premier empire colonial français": "La France perd le Canada et l'Inde.",
-        "L'empire colonial britannique": "La Grande-Bretagne sort renforcée.",
-        "L'empire espagnol": "L'Espagne perd peu de chose à ce traité.",
-        "L'empire portugais": "Le Portugal reste allié britannique."
-      }
-    },
-    {
       "question": "Sur quel continent la guerre est-elle aussi livrée ?",
       "options": [
         "Inde",
@@ -163,22 +129,63 @@
       }
     },
     {
-      "question": "Quel historien fixe l'appellation « guerre de Sept Ans » à partir de 1789 ?",
+      "question": "Qui commande en chef les Français en Amérique du Nord ?",
       "options": [
-        "Johann Wilhelm von Archenholz",
-        "Ranke",
-        "Mommsen",
-        "Voltaire"
+        "Louis-Joseph de Montcalm",
+        "John Campbell",
+        "William Pitt",
+        "Frédéric II"
       ],
       "answer": 0,
-      "evidence": "son utilisation par l'historien allemand Johann Wilhelm von Archenholz",
+      "evidence": "pour les Français Louis-Joseph de Montcalm, en remplacement du général Dieskau, prisonnier",
       "kind": "person",
-      "f": "Johann Wilhelm von Archenholz",
+      "f": "Louis-Joseph de Montcalm",
+      "frole": "commandant en chef français en Amérique",
       "why": {
-        "Johann Wilhelm von Archenholz": "Archenholz publie son histoire de la guerre en 1789.",
-        "Ranke": "Ranke écrit au XIXe siècle.",
-        "Mommsen": "Mommsen est un historien de Rome.",
-        "Voltaire": "Voltaire écrit sur Louis XIV et Charles XII."
+        "Louis-Joseph de Montcalm": "Montcalm commande les troupes françaises en Nouvelle-France.",
+        "John Campbell": "Campbell, comte de Loudon, commande les Britanniques.",
+        "William Pitt": "Pitt dirige la stratégie britannique.",
+        "Frédéric II": "Frédéric II est roi de Prusse."
+      }
+    },
+    {
+      "question": "Quelle impératrice dirige l'Autriche depuis 1740 ?",
+      "options": [
+        "Marie-Thérèse",
+        "Élisabeth",
+        "Louis XV",
+        "Frédéric II"
+      ],
+      "answer": 0,
+      "evidence": "L'Autriche est depuis 1740 dirigée par Marie-Thérèse",
+      "kind": "person",
+      "f": "Marie-Thérèse",
+      "frole": "impératrice d'Autriche",
+      "why": {
+        "Marie-Thérèse": "Marie-Thérèse dirige l'Autriche et veut reprendre la Silésie.",
+        "Élisabeth": "Élisabeth est impératrice de Russie.",
+        "Louis XV": "Louis XV est roi de France.",
+        "Frédéric II": "Frédéric II est roi de Prusse."
+      }
+    },
+    {
+      "question": "Quel roi de France s'allie à l'Autriche en 1756 ?",
+      "options": [
+        "Louis XV",
+        "Louis XIV",
+        "Louis XVI",
+        "Louis XIII"
+      ],
+      "answer": 0,
+      "evidence": "Louis XV se résout à un renversement d'alliance au profit de l'Autriche",
+      "kind": "person",
+      "f": "Louis XV",
+      "frole": "roi de France pendant la guerre",
+      "why": {
+        "Louis XV": "Louis XV renverse ses alliances au profit de l'Autriche.",
+        "Louis XIV": "Louis XIV est mort en 1715.",
+        "Louis XVI": "Louis XVI règne à partir de 1774.",
+        "Louis XIII": "Louis XIII a régné au début du XVIIe siècle."
       }
     }
   ]

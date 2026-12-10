@@ -19,58 +19,63 @@
       }
     },
     {
-      "question": "Quel empereur mène la coalition vaincue à Bouvines ?",
+      "question": "Qui dirige la coalition vaincue à Bouvines ?",
       "options": [
         "Otton IV",
-        "Frédéric II",
-        "Jean sans Terre",
-        "Ferrand de Flandre"
+        "Ferrand de Flandre",
+        "Renaud de Dammartin",
+        "Jean sans Terre"
       ],
       "answer": 0,
-      "evidence": "à une coalition menée par l’empereur du Saint-Empire Otton IV",
+      "evidence": "Elle oppose les troupes royales françaises de Philippe Auguste, renforcées par quelques milices communales, soit environ 7000 combattants, à une coalition menée par l’empereur du Saint-Empire Otton IV.",
       "kind": "person",
       "f": "Otton IV",
+      "frole": "empereur du Saint-Empire, chef de la coalition vaincue",
       "why": {
-        "Otton IV": "Otton IV commande la coalition et doit fuir.",
-        "Frédéric II": "Frédéric II le remplace après sa déposition.",
-        "Jean sans Terre": "Jean sans Terre attaque séparément depuis la Saintonge.",
-        "Ferrand de Flandre": "Ferrand de Flandre est un prince de la coalition."
+        "Otton IV": "Empereur du Saint-Empire, il commande la coalition et doit fuir.",
+        "Ferrand de Flandre": "Ferrand de Flandre commande l'aile gauche coalisée et est capturé.",
+        "Renaud de Dammartin": "Renaud de Dammartin commande le flanc droit et se rend le dernier.",
+        "Jean sans Terre": "Jean sans Terre attaque séparément depuis la Saintonge."
       }
     },
     {
-      "question": "Qui remplace Otton IV après sa déposition ?",
+      "question": "Quel souverain rentre triomphalement à Paris après la victoire de Bouvines ?",
       "options": [
-        "Frédéric II",
         "Philippe Auguste",
-        "Innocent III",
-        "Henri VI"
+        "Jean sans Terre",
+        "Otton IV",
+        "Frédéric II"
       ],
       "answer": 0,
-      "evidence": "Contraint de fuir, Otton IV est déposé et remplacé par Frédéric II.",
+      "evidence": "Le retour de Philippe Auguste à Paris est triomphal ; les festivités — qui durèrent six jours — seront exploitées par la monarchie pour en faire l’une des premières manifestations de l’unité nationale",
       "kind": "person",
+      "f": "Philippe Auguste",
+      "frole": "roi de France vainqueur de Bouvines",
       "why": {
-        "Frédéric II": "Frédéric II, roi de Sicile, devient empereur.",
-        "Philippe Auguste": "Philippe Auguste est le vainqueur français.",
-        "Innocent III": "Innocent III est le pape qui arbitre.",
-        "Henri VI": "Henri VI est le père de Frédéric II, mort en 1197."
+        "Philippe Auguste": "Roi de France, il remporte la victoire et rentre triomphalement à Paris.",
+        "Jean sans Terre": "Jean sans Terre, roi d'Angleterre, attaque depuis la Saintonge et doit se retirer.",
+        "Otton IV": "Otton IV, empereur, fuit le champ de bataille et perd sa couronne.",
+        "Frédéric II": "Frédéric II remplace Otton IV après sa déposition."
       }
     },
     {
-      "question": "Quel traité Jean sans Terre doit-il accepter après Bouvines ?",
+      "question": "Quel roi d'Angleterre attaque conjointement la France depuis la Saintonge ?",
       "options": [
-        "Le traité de Chinon",
-        "Le traité de Paris",
-        "Le traité de Boves",
-        "Le traité de Verdun"
+        "Jean sans Terre",
+        "Philippe Auguste",
+        "Otton IV",
+        "Frédéric II"
       ],
       "answer": 0,
-      "evidence": "doit accepter le traité de Chinon et se retirer",
-      "kind": "event",
+      "evidence": "Jean sans Terre, qui attaquait conjointement depuis la Saintonge, doit accepter le traité de Chinon et se retirer.",
+      "kind": "person",
+      "f": "Jean sans Terre",
+      "frole": "roi d'Angleterre, adversaire de Philippe Auguste",
       "why": {
-        "Le traité de Chinon": "Chinon consacre la perte de ses fiefs continentaux.",
-        "Le traité de Paris": "Paris est signé en 1229 avec Raymond VII.",
-        "Le traité de Boves": "Boves date de 1185, avant la bataille.",
-        "Le traité de Verdun": "Verdun partage l'Empire en 843."
+        "Jean sans Terre": "Roi d'Angleterre, il attaque depuis la Saintonge puis accepte le traité de Chinon.",
+        "Philippe Auguste": "Philippe Auguste, roi de France, confisque ses fiefs en 1202.",
+        "Otton IV": "Otton IV, empereur du Saint-Empire, mène la coalition vaincue.",
+        "Frédéric II": "Frédéric II remplace Otton IV après sa déposition."
       }
     },
     {

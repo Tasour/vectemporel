@@ -38,9 +38,9 @@ const reportPath = path.join(root, 'docs', slug === 'france' ? 'quiz-curation-re
 const KINDS = new Set(['date', 'person', 'place', 'concept', 'process', 'number', 'event']);
 /** Plafond de questions portant sur une date ou une période. */
 const MAX_TEMPORAL = 3;
-/** Chaque bloc met en avant au moins une figure, au plus trois. */
+/** Chaque bloc met en avant une figure ; viser trois, jamais plus de cinq. */
 const MIN_FIGURES = 1;
-const MAX_FIGURES = 3;
+const MAX_FIGURES = 5;
 const TEMPORAL = /\b(En quelle ann[ée]e|Quelle ann[ée]e|À quelle date|À quand|Depuis quand|Jusqu'à quand|Quand|À partir de quand|Quelle p[ée]riode|Quel si[èe]cle)\b/iu;
 const RESIDUE = /\[\[|\]\]|\{\{|\}\}|<ref|modifier|={2,}/iu;
 // Bornes de mot explicites : « \b » ne suffit pas avec les accents, et

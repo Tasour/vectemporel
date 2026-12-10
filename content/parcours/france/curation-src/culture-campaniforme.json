@@ -75,22 +75,24 @@
       ]
     },
     {
-      "q": "Combien de tombes campaniformes sont connues dans l'Ouest de la France ?",
+      "q": "Quel préhistorien propose en 1963 la théorie du flux et reflux du Campaniforme ?",
       "o": [
-        "Près de 300",
-        "Une dizaine",
-        "Mille",
-        "Trois"
+        "Sangmeister",
+        "Vere Gordon Childe",
+        "Marija Gimbutas",
+        "Peter Kitson"
       ],
       "a": 0,
-      "e": "Dans l'Ouest de la France où plus de 100 sites domestiques et près de 300 tombes campaniformes sont connus",
-      "kind": "number",
+      "e": "Ainsi, en 1963, le professeur Sangmeister propose une théorie du flux et reflux, selon laquelle le Campaniforme naît dans la péninsule Ibérique",
+      "kind": "person",
       "w": [
-        "Près de 300 tombes identifiées.",
-        "Une dizaine serait très en dessous.",
-        "Mille dépasse les inventaires.",
-        "Trois n'a aucun fondement."
-      ]
+        "Sangmeister défend en 1963 un flux puis un reflux depuis l'Ibérie.",
+        "Vere Gordon Childe voit des « envahisseurs guerriers ».",
+        "Marija Gimbutas relie le Campaniforme aux cultures des steppes.",
+        "Peter Kitson y voit le vecteur des noms de rivières paléo-européens."
+      ],
+      "f": "Sangmeister",
+      "frole": "préhistorien de la théorie du flux et reflux"
     },
     {
       "q": "Quelle innovation alimentaire révèle l'ADN campaniforme ?",
@@ -147,22 +149,24 @@
       ]
     },
     {
-      "q": "Quel autre nom désigne les vases campaniformes ?",
+      "q": "Quel archéologue décrit les campaniformes comme des « envahisseurs guerriers » ?",
       "o": [
-        "Caliciformes",
-        "Céramiques rubanées",
-        "Vases cordés",
-        "Tessons"
+        "Vere Gordon Childe",
+        "Marija Gimbutas",
+        "Sangmeister",
+        "Peter Kitson"
       ],
       "a": 0,
-      "e": "qui furent ainsi baptisés « campaniformes » ou « caliciformes »",
-      "kind": "concept",
+      "e": "Vere Gordon Childe, qui décrivait les campaniformes comme des « envahisseurs guerriers imbus de coutumes aux propensions hégémoniques et dominatrices",
+      "kind": "person",
       "w": [
-        "« Caliciformes » vient du calice, forme de coupe.",
-        "La céramique rubanée est néolithique.",
-        "Les vases cordés sont une autre culture.",
-        "Un tesson est un fragment de poterie."
-      ]
+        "Vere Gordon Childe explique la diffusion par des envahisseurs guerriers.",
+        "Marija Gimbutas propose une hypothèse liée aux steppes.",
+        "Sangmeister avance en 1963 la théorie du flux et reflux.",
+        "Peter Kitson relie le Campaniforme aux noms de rivières."
+      ],
+      "f": "Vere Gordon Childe",
+      "frole": "archéologue des « envahisseurs guerriers »"
     },
     {
       "q": "Pourquoi l'étude du Campaniforme est-elle complexe ?",

@@ -1,24 +1,6 @@
 {
   "questions": [
     {
-      "q": "Quand a lieu la cérémonie du sacre de Napoléon ?",
-      "o": [
-        "2 décembre 1804",
-        "Le 18 mai 1804",
-        "Le 4 mai 1804",
-        "Le 2 décembre 1805"
-      ],
-      "a": 0,
-      "e": "a lieu, le dimanche 2 décembre 1804, à Notre-Dame de Paris",
-      "kind": "event",
-      "w": [
-        "2 décembre 1804 : sacre à Notre-Dame.",
-        "18 mai 1804 : proclamation de l'Empire.",
-        "4 mai 1804 : sénatus-consulte promulgué.",
-        "2 décembre 1805 : Austerlitz."
-      ]
-    },
-    {
       "q": "Où le sacre est-il célébré ?",
       "o": [
         "À Notre-Dame de Paris",
@@ -53,7 +35,8 @@
         "Léon XII est pape à partir de 1823.",
         "Grégoire XVI règne à partir de 1831."
       ],
-      "f": "Pie VII"
+      "f": "Pie VII",
+      "frole": "pape qui officie au sacre"
     },
     {
       "q": "Quand Napoléon est-il proclamé empereur des Français ?",
@@ -71,7 +54,9 @@
         "2 décembre 1804 : c'est le sacre.",
         "4 mai 1804 : sénatus-consulte adopté.",
         "1805 : année d'Austerlitz."
-      ]
+      ],
+      "f": "Napoléon",
+      "frole": "empereur proclamé puis sacré"
     },
     {
       "q": "Quel peintre immortalise la cérémonie ?",
@@ -89,7 +74,9 @@
         "Gros peint les batailles napoléoniennes.",
         "Gérard peint des portraits officiels.",
         "Ingres peint Jupiter et Thétis, puis des portraits."
-      ]
+      ],
+      "f": "Jacques-Louis David",
+      "frole": "peintre du sacre"
     },
     {
       "q": "Combien de temps dure la cérémonie ?",
@@ -146,24 +133,6 @@
       ]
     },
     {
-      "q": "Où Pie VII séjourne-t-il avant la cérémonie ?",
-      "o": [
-        "Fontainebleau",
-        "À Versailles",
-        "À Saint-Cloud",
-        "À Compiègne"
-      ],
-      "a": 0,
-      "e": "Accueilli au château de Fontainebleau avec les honneurs militaires dus aux chefs d'État, le pape y reste pendant quatre jours.",
-      "kind": "place",
-      "w": [
-        "Fontainebleau accueille le pape quatre jours.",
-        "Versailles n'abrite plus la cour.",
-        "Saint-Cloud est une résidence de pouvoir, sans ce séjour.",
-        "Compiègne sert pour d'autres séjours."
-      ]
-    },
-    {
       "q": "Quelle condition Pie VII pose-t-il pour assister au sacre ?",
       "o": [
         "Un certificat de mariage catholique",
@@ -179,6 +148,46 @@
         "L'Alsace n'est pas en cause.",
         "Les États pontificaux ne sont pas l'objet de cette exigence.",
         "Le sacre a lieu à Paris, non à Rome."
+      ]
+    },
+    {
+      "q": "Qui commande le cortège impérial le jour du sacre ?",
+      "o": [
+        "Joachim Murat",
+        "Talleyrand",
+        "Cambacérès",
+        "Berthier"
+      ],
+      "a": 0,
+      "e": "le cortège impérial commandé par le maréchal Joachim Murat",
+      "kind": "person",
+      "f": "Joachim Murat",
+      "frole": "maréchal commandant le cortège",
+      "w": [
+        "Murat, maréchal d'Empire, commande le cortège.",
+        "Talleyrand assiste au mariage religieux.",
+        "Cambacérès discute les détails de la cérémonie.",
+        "Berthier assiste au mariage."
+      ]
+    },
+    {
+      "q": "Qui Napoléon sacre-t-il impératrice lors de la cérémonie ?",
+      "o": [
+        "Joséphine",
+        "Talleyrand",
+        "Cambacérès",
+        "Murat"
+      ],
+      "a": 0,
+      "e": "représentant en fait le moment où Napoléon sacre son épouse l'impératrice Joséphine",
+      "kind": "person",
+      "f": "Joséphine",
+      "frole": "impératrice sacrée",
+      "w": [
+        "Joséphine est sacrée impératrice le 2 décembre 1804.",
+        "Talleyrand assiste à la cérémonie.",
+        "Cambacérès participe aux préparatifs.",
+        "Murat commande le cortège."
       ]
     }
   ]

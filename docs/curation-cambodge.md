@@ -18,30 +18,30 @@
 ## Entre Siam et Viêt Nam (1431 → 1863)
 
 - ✓ `kh-ayutthaya` — **Royaume d'Ayutthaya** — Comprendre la puissance qui pressure le Cambodge
-- · `kh-cambodge` — **Cambodge** — Situer le Cambodge moderne dans ses frontières
+- ✓ `kh-cambodge` — **Cambodge** — Situer le Cambodge moderne dans ses frontières
 
 ## Le protectorat français (1863 → 1953)
 
-- · `kh-protectorat-francais` — **Protectorat français du Cambodge** — Comprendre le passage sous tutelle française
-- · `kh-norodom` — **Norodom** — Identifier le roi qui signe le protectorat
-- · `kh-indochine` — **Indochine française** — Situer le Cambodge dans l'Union indochinoise
+- ✓ `kh-protectorat-francais` — **Protectorat français du Cambodge** — Comprendre le passage sous tutelle française
+- ✓ `kh-norodom` — **Norodom** — Identifier le roi qui signe le protectorat
+- ✓ `kh-indochine` — **Indochine française** — Situer le Cambodge dans l'Union indochinoise
 
 ## L'indépendance et Sihanouk (1953 → 1970)
 
-- · `kh-sihanouk` — **Norodom Sihanouk** — Reconnaître le prince qui mène le pays à l’indépendance
+- ✓ `kh-sihanouk` — **Norodom Sihanouk** — Reconnaître le prince qui mène le pays à l’indépendance
 - · `kh-guerre-civile` — **Guerre civile cambodgienne (1967-1975)** — Comprendre les causes de la guerre civile
 
 ## La République khmère (1970 → 1975)
 
-- · `kh-republique-khmere` — **République khmère** — Identifier le régime qui renverse Sihanouk
+- ✓ `kh-republique-khmere` — **République khmère** — Identifier le régime qui renverse Sihanouk
 - · `kh-guerre-civile-suite` — **Chute de Phnom Penh** — Comprendre la victoire des Khmers rouges
 
 ## Le Kampuchéa démocratique (1975 → 1979)
 
-- · `kh-khmers-rouges` — **Khmers rouges** — Reconnaître le mouvement et son projet
-- · `kh-pol-pot` — **Pol Pot** — Identifier le dirigeant du régime
-- · `kh-kampuchea-democratique` — **Kampuchéa démocratique** — Décrire le régime du Kampuchéa démocratique
-- · `kh-tuol-sleng` — **Tuol Sleng** — Reconnaître le centre de détention S-21
+- ✓ `kh-khmers-rouges` — **Khmers rouges** — Reconnaître le mouvement et son projet
+- ✓ `kh-pol-pot` — **Pol Pot** — Identifier le dirigeant du régime
+- ✓ `kh-kampuchea-democratique` — **Kampuchéa démocratique** — Décrire le régime du Kampuchéa démocratique
+- ✓ `kh-tuol-sleng` — **Tuol Sleng** — Reconnaître le centre de détention S-21
 - · `kh-genocide` — **Génocide cambodgien** — Mesurer l’ampleur des violences
 
 ## La reconstruction (1979 → 1993)

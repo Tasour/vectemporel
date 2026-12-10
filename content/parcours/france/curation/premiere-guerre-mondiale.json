@@ -30,6 +30,7 @@
       "evidence": "un jeune nationaliste serbe de Bosnie, Gavrilo Princip, assassine le couple héritier du trône austro-hongrois",
       "kind": "person",
       "f": "Gavrilo Princip",
+      "frole": "nationaliste serbe, assassine François-Ferdinand",
       "why": {
         "Gavrilo Princip": "Princip tire sur le couple impérial le 28 juin 1914.",
         "Nicolas II": "Nicolas II est tsar de Russie.",
@@ -128,21 +129,23 @@
       }
     },
     {
-      "question": "Quelles puissances le conflit implique-t-il d'abord ?",
+      "question": "Quel général en chef organise le renforcement des troupes vers l'ouest ?",
       "options": [
-        "Les puissances européennes",
-        "Les États-Unis",
-        "L’Empire ottoman",
-        "Le Japon"
+        "Joffre",
+        "Foch",
+        "Pétain",
+        "Gallieni"
       ],
       "answer": 0,
-      "evidence": "un conflit militaire impliquant dans un premier temps les puissances européennes et s'étendant ensuite à plusieurs continents",
-      "kind": "concept",
+      "evidence": "Joffre, général en chef de l'armée française, organise le renforcement de ses troupes vers l'ouest pour éviter le débordement et l'encerclement de ses armées.",
+      "kind": "person",
+      "f": "Joffre",
+      "frole": "général en chef, renforce l'ouest avant la Marne",
       "why": {
-        "Les puissances européennes": "Les combats touchent l'Afrique et le Moyen-Orient.",
-        "Les États-Unis": "1870 reste européen.",
-        "L’Empire ottoman": "La Crimée reste régionale.",
-        "Le Japon": "La guerre des Boers est coloniale et limitée."
+        "Joffre": "Joffre renforce l'ouest pour éviter l'encerclement.",
+        "Foch": "Foch coordonne les armées alliées en 1918.",
+        "Pétain": "Pétain devient général en chef à la place de Nivelle.",
+        "Gallieni": "Gallieni assure le gouvernement militaire de Paris."
       }
     },
     {
@@ -164,21 +167,23 @@
       }
     },
     {
-      "question": "Que disent les dates de la guerre ?",
+      "question": "Quel général coordonne les armées alliées à la fin de 1918 ?",
       "options": [
-        "1914 à 1918",
-        "1916 à 1918",
-        "1914 à 1919",
-        "1918 à 1939"
+        "Foch",
+        "Joffre",
+        "Pétain",
+        "Nivelle"
       ],
       "answer": 0,
-      "evidence": "Cette guerre s'est déroulée de 1914 à 1918.",
-      "kind": "event",
+      "evidence": "Les troupes allemandes ne peuvent résister aux armées alliées maintenant coordonnées par le général Foch.",
+      "kind": "person",
+      "f": "Foch",
+      "frole": "général, coordonne les armées alliées en 1918",
       "why": {
-        "1914 à 1918": "L'armistice est signé le 11 novembre 1918.",
-        "1916 à 1918": "Versailles est signé en juin 1919.",
-        "1914 à 1919": "Verdun est une bataille de 1916.",
-        "1918 à 1939": "La révolution russe sort la Russie du conflit."
+        "Foch": "Foch coordonne la contre-attaque générale de 1918.",
+        "Joffre": "Joffre commande en chef en 1914.",
+        "Pétain": "Pétain remplace Nivelle en 1917.",
+        "Nivelle": "Nivelle élabore le plan d'attaque frontale de 1917."
       }
     }
   ]

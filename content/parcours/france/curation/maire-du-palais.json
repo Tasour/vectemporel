@@ -47,6 +47,8 @@
       "answer": 0,
       "evidence": "En 751, Pépin le Bref dépose le dernier roi mérovingien, Childéric III, se fait reconnaître comme souverain du royaume franc par le pape Zacharie et fonde ainsi la dynastie carolingienne.",
       "kind": "person",
+      "f": "Childéric III",
+      "frole": "dernier roi mérovingien, déposé en 751",
       "why": {
         "Childéric III": "Childéric III finit sa vie dans un monastère.",
         "Dagobert III": "Dagobert III règne de 711 à 715.",
@@ -65,6 +67,8 @@
       "answer": 0,
       "evidence": "En 751, Pépin le Bref dépose le dernier roi mérovingien, Childéric III, se fait reconnaître comme souverain du royaume franc par le pape Zacharie et fonde ainsi la dynastie carolingienne.",
       "kind": "person",
+      "f": "Zacharie",
+      "frole": "pape qui reconnaît Pépin en 751",
       "why": {
         "Zacharie": "Zacharie cautionne le changement de dynastie en 751.",
         "Étienne II": "Étienne II sacre Pépin en 754, après cette reconnaissance.",
@@ -138,6 +142,7 @@
       "evidence": "Leur institution n’était que pour commander dans le palais, mais leur puissance s’accrut, ils devinrent bientôt ministres, et l’on vit ces ministres, sous le règne de Clotaire II, à la tête des armées.",
       "kind": "person",
       "f": "Clotaire II",
+      "frole": "roi sous lequel les maires commandent les armées",
       "why": {
         "Clotaire II": "Sous Clotaire II, ils commandent déjà les armées.",
         "Clovis": "Clovis est mort en 511, avant l'essor de la fonction.",

@@ -19,21 +19,23 @@
       }
     },
     {
-      "question": "Où Philippe le Bel naît-il en 1268 ?",
+      "question": "Quelle reine Philippe le Bel épouse-t-il en 1284, devenant roi de Navarre ?",
       "options": [
-        "Fontainebleau",
-        "Poissy",
-        "Paris",
-        "Vincennes"
+        "Jeanne Ire de Navarre",
+        "Marguerite de Bourgogne",
+        "Blanche de Bourgogne",
+        "Isabelle de France"
       ],
       "answer": 0,
-      "evidence": "né au printemps 1268 au château de Fontainebleau",
-      "kind": "place",
+      "evidence": "Le 14 août 1284, Philippe épouse à l'âge de 16 ans Jeanne Ire de Navarre (1273-1305), comtesse de Champagne et reine de Navarre qui en a 11.",
+      "kind": "person",
+      "f": "Jeanne Ire de Navarre",
+      "frole": "reine de Navarre, épouse de Philippe le Bel",
       "why": {
-        "Fontainebleau": "Fontainebleau, où il naît et où il meurt.",
-        "Poissy": "Poissy est le lieu de naissance de Louis IX.",
-        "Paris": "Paris est sa capitale.",
-        "Vincennes": "Vincennes est une résidence royale, sans lien avec sa naissance."
+        "Jeanne Ire de Navarre": "Héritière de Navarre et du comté de Champagne, elle meurt en 1305.",
+        "Marguerite de Bourgogne": "Épouse de Louis le Hutin, elle est dénoncée pour adultère en 1314.",
+        "Blanche de Bourgogne": "Femme de Charles de la Marche, elle est tondue puis emprisonnée.",
+        "Isabelle de France": "Fille de Philippe le Bel, elle devient reine consort d'Angleterre en 1308."
       }
     },
     {
@@ -55,40 +57,43 @@
       }
     },
     {
-      "question": "Par quel mariage Philippe le Bel devient-il roi de Navarre ?",
-      "options": [
-        "Jeanne Ire",
-        "Blanche de Navarre",
-        "Aliénor de Castille",
-        "Isabelle de France"
-      ],
-      "answer": 0,
-      "evidence": "par son mariage avec la reine Jeanne Ire",
-      "kind": "person",
-      "why": {
-        "Jeanne Ire": "Jeanne Ire de Navarre lui apporte le royaume.",
-        "Blanche de Navarre": "Blanche de Navarre est sa fille.",
-        "Aliénor de Castille": "Aliénor de Castille épouse Édouard Ier.",
-        "Isabelle de France": "Isabelle de France est sa fille, reine d'Angleterre."
-      }
-    },
-    {
       "question": "Quel pape s'oppose à Philippe le Bel sur la fiscalité du clergé ?",
       "options": [
         "Boniface VIII",
-        "Innocent III",
         "Clément V",
-        "Grégoire VII"
+        "Nicolas IV",
+        "Jean XXII"
       ],
       "answer": 0,
       "evidence": "notamment lors du différend avec le pape Boniface VIII",
       "kind": "person",
       "f": "Boniface VIII",
+      "frole": "pape affronté par Philippe le Bel",
       "why": {
-        "Boniface VIII": "Boniface VIII publie Clericis laicos contre lui.",
-        "Innocent III": "Innocent III meurt en 1216.",
-        "Clément V": "Clément V est le pape d'Avignon, élu après ce conflit.",
-        "Grégoire VII": "Grégoire VII réforme l'Église au XIe siècle."
+        "Boniface VIII": "Il publie Clericis laicos en 1296, puis Unam Sanctam en 1302.",
+        "Clément V": "Couronné à Lyon en 1305, il s'installe à Avignon en 1309.",
+        "Nicolas IV": "Il reçoit en 1290 un message du khan mongol Arghoun.",
+        "Jean XXII": "Il prononce la nullité du mariage de Blanche de Bourgogne."
+      }
+    },
+    {
+      "question": "Quel pape, archevêque de Bordeaux, est couronné à Lyon en 1305 ?",
+      "options": [
+        "Clément V",
+        "Boniface VIII",
+        "Benoît XI",
+        "Nicolas IV"
+      ],
+      "answer": 0,
+      "evidence": "Clément V, archevêque de Bordeaux, est couronné pape à Lyon (1305).",
+      "kind": "person",
+      "f": "Clément V",
+      "frole": "pape couronné à Lyon en 1305",
+      "why": {
+        "Clément V": "Bertrand de Got, élu en 1305, s'installe à Avignon en 1309.",
+        "Boniface VIII": "Il meurt à Rome le 11 octobre 1303, après l'attentat d'Anagni.",
+        "Benoît XI": "Son très court pontificat précède l'élection de Clément V.",
+        "Nicolas IV": "Il reçoit en 1290 un message du khan mongol Arghoun."
       }
     },
     {

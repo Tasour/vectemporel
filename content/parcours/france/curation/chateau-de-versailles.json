@@ -12,7 +12,7 @@
       "evidence": "Il fut la résidence principale des rois de France Louis XIV, Louis XV et Louis XVI",
       "kind": "person",
       "f": "Louis XIV",
-      "frole": "roi qui installe la cour à Versailles",
+      "frole": "roi qui fait de Versailles sa résidence",
       "why": {
         "Louis XIV": "Louis XIV y installe la cour en 1682.",
         "François Ier": "François Ier règne au XVIe siècle.",
@@ -72,24 +72,6 @@
         "815 ha": "815 hectares, c'est le parc actuel.",
         "93 ha": "93 hectares correspondent aux jardins.",
         "8000 ha": "8000 hectares étaient la surface avant la Révolution."
-      }
-    },
-    {
-      "question": "Combien de pièces compte le château de Versailles ?",
-      "options": [
-        "2300",
-        "700",
-        "5000",
-        "1200"
-      ],
-      "answer": 0,
-      "evidence": "répartis en 2300 pièces dont 1000 sont affectées au musée national des châteaux de Versailles et de Trianon",
-      "kind": "date",
-      "why": {
-        "700": "700 serait trop peu.",
-        "1200": "5000 dépasse la réalité.",
-        "2300": "2300 pièces, dont 1000 pour le musée.",
-        "5000": "1000 est le nombre de pièces du musée."
       }
     },
     {
@@ -165,21 +147,43 @@
       }
     },
     {
-      "question": "Quelle fête est commémorée par une procession à Versailles ?",
+      "question": "Qui triple la superficie du château de Versailles ?",
       "options": [
-        "L'Assomption",
-        "La Saint-Louis",
-        "Pâques",
-        "La Pentecôte"
+        "Le Vau",
+        "Jules Hardouin-Mansart",
+        "André Le Nôtre",
+        "Charles Le Brun"
       ],
       "answer": 0,
-      "evidence": "Le 15 août, fête de l'Assomption, est commémoré par une grande procession",
-      "kind": "event",
+      "evidence": "Le Vau tripla la superficie du château",
+      "kind": "person",
+      "f": "Le Vau",
+      "frole": "architecte qui agrandit le château",
       "why": {
-        "L'Assomption": "Le 15 août, l'Assomption, donne lieu à une procession.",
-        "La Saint-Louis": "La Saint-Louis est le 25 août.",
-        "Pâques": "Pâques ne suit pas ce cérémonial.",
-        "La Pentecôte": "La Pentecôte n'est pas mentionnée."
+        "Le Vau": "Le Vau triple la superficie du château sous Louis XIV.",
+        "Jules Hardouin-Mansart": "Mansart dirige ensuite les travaux.",
+        "André Le Nôtre": "Le Nôtre dessine les jardins.",
+        "Charles Le Brun": "Le Brun dirige la décoration intérieure."
+      }
+    },
+    {
+      "question": "Qui dirige les travaux qui donnent au château son aspect actuel ?",
+      "options": [
+        "Jules Hardouin-Mansart",
+        "Le Vau",
+        "André Le Nôtre",
+        "Charles Le Brun"
+      ],
+      "answer": 0,
+      "evidence": "Sous la direction de Jules Hardouin-Mansart, le château prend les aspects ce que nous lui connaissons aujourd’hui.",
+      "kind": "person",
+      "f": "Jules Hardouin-Mansart",
+      "frole": "architecte de Versailles",
+      "why": {
+        "Jules Hardouin-Mansart": "Mansart donne au château son aspect classique.",
+        "Le Vau": "Le Vau a d'abord triplé la superficie.",
+        "André Le Nôtre": "Le Nôtre est le jardinier.",
+        "Charles Le Brun": "Le Brun est le peintre décorateur."
       }
     }
   ]

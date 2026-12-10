@@ -84,6 +84,7 @@
       "evidence": "Il possède un puissant rival en la personne de l'empereur Charles Quint",
       "kind": "person",
       "f": "Charles Quint",
+      "frole": "empereur rival de François Ier",
       "why": {
         "Charles Quint": "Charles Quint cumule l'Empire et l'Espagne.",
         "Henri VIII": "Henri VIII est un allié versatile.",
@@ -120,29 +121,13 @@
       "answer": 0,
       "evidence": "Fils de Charles d'Orléans et de Louise de Savoie",
       "kind": "person",
+      "f": "Louise de Savoie",
+      "frole": "mère et régente de François Ier",
       "why": {
         "Louise de Savoie": "Louise de Savoie assure la régence en 1515 et 1525.",
         "Anne de Bretagne": "Anne de Bretagne est l'épouse de Louis XII.",
         "Marguerite de Navarre": "Marguerite de Navarre est sa sœur.",
         "Catherine de Médicis": "Catherine de Médicis épouse son fils Henri II."
-      }
-    },
-    {
-      "question": "En quelle année François devient-il comte d'Angoulême ?",
-      "options": [
-        "1496",
-        "1494",
-        "1507",
-        "1515"
-      ],
-      "answer": 0,
-      "evidence": "En 1496, son père meurt et François, âgé de deux ans, devient comte d'Angoulême.",
-      "kind": "date",
-      "why": {
-        "1494": "1494 : c'est sa naissance.",
-        "1496": "1496 : la mort de son père lui donne le comté.",
-        "1507": "1507 : il devient premier prince du sang.",
-        "1515": "1515 : il devient roi."
       }
     },
     {
@@ -179,6 +164,26 @@
         "La loi de primogéniture": "La primogéniture s'applique dans la même lignée.",
         "Le testament de Louis XII": "Aucun testament ne fonde sa position.",
         "La coutume d'Anjou": "La coutume d'Anjou n'a pas ce rôle."
+      }
+    },
+    {
+      "question": "Quel artiste italien François Ier charge-t-il des plans du château de Romorantin ?",
+      "options": [
+        "Léonard de Vinci",
+        "Benvenuto Cellini",
+        "Rosso Fiorentino",
+        "Le Primatice"
+      ],
+      "answer": 0,
+      "evidence": "Il confie également à Léonard de Vinci l’élaboration des plans du nouveau château de Romorantin",
+      "kind": "person",
+      "f": "Léonard de Vinci",
+      "frole": "artiste italien au service du roi",
+      "why": {
+        "Léonard de Vinci": "Léonard de Vinci dessine les plans de Romorantin.",
+        "Benvenuto Cellini": "Cellini est orfèvre et sculpteur pour le roi.",
+        "Rosso Fiorentino": "Rosso Fiorentino travaille à Fontainebleau.",
+        "Le Primatice": "Le Primatice décore Fontainebleau après Rosso."
       }
     }
   ]

@@ -12,6 +12,7 @@
       "evidence": "Ce régime a à sa tête le maréchal Philippe Pétain",
       "kind": "person",
       "f": "Philippe Pétain",
+      "frole": "maréchal, chef de l'État français",
       "why": {
         "Philippe Pétain": "Pétain prend le titre de chef de l'État français.",
         "Charles de Gaulle": "De Gaulle dirige la France libre.",
@@ -102,6 +103,8 @@
       "answer": 0,
       "evidence": "secondé par le chef du gouvernement Pierre Laval en 1940 et de 1942 à 1944, ainsi que par l'amiral François Darlan de 1940 à 1942",
       "kind": "person",
+      "f": "Pierre Laval",
+      "frole": "chef du gouvernement de Vichy en 1942-1944",
       "why": {
         "Pierre Laval": "Laval revient au pouvoir en 1942.",
         "Paul Reynaud": "Darlan le précède.",
@@ -110,21 +113,23 @@
       }
     },
     {
-      "question": "Quel statut le régime donne-t-il dans l'histoire de France ?",
+      "question": "Qui déclare le régime de Vichy « illégitime, nul et non avenu » en 1944 ?",
       "options": [
-        "régime illégitime",
-        "Un régime légitime",
-        "Un régime provisoire reconnu",
-        "Un régime de transition neutre"
+        "de Gaulle",
+        "Philippe Pétain",
+        "Pierre Laval",
+        "François Darlan"
       ],
       "answer": 0,
-      "evidence": "ce régime illégitime est le plus souvent désigné sous les appellations « régime de Vichy »",
-      "kind": "concept",
+      "evidence": "Considérant que la République française n’a jamais cessé d'exister, le général de Gaulle déclare le régime de Vichy « illégitime, nul et non avenu » à la Libération de la métropole à l'été 1944.",
+      "kind": "person",
+      "f": "de Gaulle",
+      "frole": "général, déclare Vichy nul et non avenu",
       "why": {
-        "régime illégitime": "Sa légitimité est contestée depuis 1944.",
-        "Un régime légitime": "La légitimité est niée par la République.",
-        "Un régime provisoire reconnu": "Le régime n'est pas reconnu comme provisoire.",
-        "Un régime de transition neutre": "Sa neutralité est démentie."
+        "de Gaulle": "de Gaulle affirme que la République n'a jamais cessé d'exister.",
+        "Philippe Pétain": "Pétain dirige l'État français de 1940 à 1944.",
+        "Pierre Laval": "Laval est chef du gouvernement de 1942 à 1944.",
+        "François Darlan": "Darlan est chef du gouvernement de 1940 à 1942."
       }
     },
     {

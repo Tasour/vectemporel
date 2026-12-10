@@ -30,6 +30,7 @@
       "evidence": "le roi Charles X tente par un coup de force constitutionnel",
       "kind": "person",
       "f": "Charles X",
+      "frole": "roi, signe les ordonnances de Juillet",
       "why": {
         "Charles X": "Charles X publie les ordonnances de juillet.",
         "Louis XVIII": "Louis XVIII meurt en 1824.",
@@ -66,6 +67,8 @@
       "answer": 0,
       "evidence": "affrontent les forces armées, commandées par le maréchal Marmont, duc de Raguse",
       "kind": "person",
+      "f": "Marmont",
+      "frole": "maréchal, commande la répression de Juillet",
       "why": {
         "Marmont": "Marmont, duc de Raguse, commande la répression.",
         "Soult": "Soult sert sous Louis-Philippe.",
@@ -102,6 +105,8 @@
       "answer": 0,
       "evidence": "Elle porte sur le trône un nouveau roi, Louis-Philippe Ier",
       "kind": "person",
+      "f": "Louis-Philippe Ier",
+      "frole": "roi, porté au pouvoir par la révolution de Juillet",
       "why": {
         "Louis-Philippe Ier": "Louis-Philippe fonde la monarchie de Juillet.",
         "Charles X": "Charles X abdique et part en exil.",

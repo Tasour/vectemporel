@@ -48,6 +48,7 @@
       "evidence": "Le premier est dirigé par le socialiste Léon Blum",
       "kind": "person",
       "f": "Léon Blum",
+      "frole": "socialiste, président du Conseil en 1936",
       "why": {
         "Léon Blum": "Blum gouverne de juin 1936 à juin 1937.",
         "Camille Chautemps": "Chautemps dirige deux gouvernements ensuite.",
@@ -146,39 +147,43 @@
       }
     },
     {
-      "question": "Quel effet la victoire du Front populaire produit-elle sur la bourgeoisie ?",
+      "question": "Qui appelle à l'unité d'action avec les socialistes en juin 1934 ?",
       "options": [
-        "Un choc",
-        "Une indifférence",
-        "Un ralliement massif",
-        "Une joie"
+        "Maurice Thorez",
+        "Léon Blum",
+        "Édouard Daladier",
+        "Édouard Herriot"
       ],
       "answer": 0,
-      "evidence": "La victoire du Front populaire aux élections est un choc pour une grande partie de la bourgeoisie.",
-      "kind": "concept",
+      "evidence": "Pourtant, le 26 juin 1934 à Ivry, Maurice Thorez opère un virage en appelant à l'unité d'action avec les socialistes.",
+      "kind": "person",
+      "f": "Maurice Thorez",
+      "frole": "secrétaire du PCF, lance l'unité d'action en 1934",
       "why": {
-        "Un choc": "Une partie de la bourgeoisie s'inquiète.",
-        "Une indifférence": "L'indifférence est démentie par les faits.",
-        "Un ralliement massif": "Le ralliement est minoritaire.",
-        "Une joie": "La joie est du côté des grévistes."
+        "Maurice Thorez": "Thorez engage le PCF dans l'unité d'action en 1934.",
+        "Léon Blum": "Blum dirige le premier gouvernement du Front populaire.",
+        "Édouard Daladier": "Daladier succède à Blum en 1938.",
+        "Édouard Herriot": "Herriot accepte le rapprochement avec la SFIO en 1935."
       }
     },
     {
-      "question": "Les communistes participent-ils au gouvernement ?",
+      "question": "Quel radical succède à Léon Blum à la présidence du Conseil en 1938 ?",
       "options": [
-        "les soutiennent",
-        "Ils y participent",
-        "Ils les dirigent",
-        "Ils s’y opposent"
+        "Édouard Daladier",
+        "Édouard Herriot",
+        "Camille Chautemps",
+        "Maurice Thorez"
       ],
       "answer": 0,
-      "evidence": "Les communistes les soutiennent mais n'y participent pas.",
-      "kind": "concept",
+      "evidence": "Le radical Édouard Daladier lui succède à la présidence du Conseil en avril 1938.",
+      "kind": "person",
+      "f": "Édouard Daladier",
+      "frole": "radical, dernier président du Conseil du Front populaire",
       "why": {
-        "les soutiennent": "Ils soutiennent sans entrer au gouvernement.",
-        "Ils y participent": "Aucun ministre communiste n'y siège.",
-        "Ils les dirigent": "Blum, socialiste, dirige.",
-        "Ils s’y opposent": "Ils ne s'y opposent pas."
+        "Édouard Daladier": "Daladier met fin au Front populaire en 1938.",
+        "Édouard Herriot": "Herriot préside le Parti radical et accepte le rapprochement en 1935.",
+        "Camille Chautemps": "Chautemps dirige un gouvernement après Blum.",
+        "Maurice Thorez": "Thorez est le secrétaire général du PCF."
       }
     }
   ]

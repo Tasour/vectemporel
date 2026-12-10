@@ -12,7 +12,7 @@
       "e": "les hébertistes ainsi qu'une partie des Jacobins s'unissent contre Robespierre et ses alliés, soupçonnés de vouloir instaurer une dictature",
       "kind": "person",
       "f": "Robespierre",
-      "frole": "figure centrale de la Terreur",
+      "frole": "figure de la Terreur",
       "w": [
         "Robespierre est renversé le 9 thermidor.",
         "Danton est exécuté en avril 1794.",
@@ -57,24 +57,6 @@
       ]
     },
     {
-      "q": "Contre quelles puissances la France est-elle en guerre depuis avril 1792 ?",
-      "o": [
-        "monarchies européennes",
-        "Les États-Unis",
-        "L'Empire ottoman",
-        "Les républiques italiennes"
-      ],
-      "a": 0,
-      "e": "la France est depuis avril 1792 en guerre extérieure face aux monarchies européennes",
-      "kind": "concept",
-      "w": [
-        "L'Autriche et la Prusse menacent la Révolution.",
-        "Les États-Unis restent neutres.",
-        "L'Empire ottoman est hors du conflit.",
-        "Les républiques italiennes n'existent pas encore toutes."
-      ]
-    },
-    {
       "q": "Quel événement de septembre 1792 sauve la Révolution ?",
       "o": [
         "La bataille de Valmy",
@@ -90,42 +72,6 @@
         "La Bastille tombe en juillet 1789.",
         "Jemmapes est une victoire de novembre 1792.",
         "Brumaire date de 1799."
-      ]
-    },
-    {
-      "q": "Quelle constitution est suspendue pendant la Terreur ?",
-      "o": [
-        "Constitution de l’an I",
-        "Constitution de l’an III",
-        "Constitution de 1791",
-        "Constitution de 1795"
-      ],
-      "a": 0,
-      "e": "la suspension temporaire de la Constitution de l'an I et donc de la légalité républicaine",
-      "kind": "concept",
-      "w": [
-        "La Constitution de l'an I, jamais appliquée, est suspendue.",
-        "L'an III est celle du Directoire.",
-        "La Constitution de 1791 instaure la monarchie constitutionnelle.",
-        "1795 correspond à l'an III."
-      ]
-    },
-    {
-      "q": "Quels députés prennent le pouvoir à la Convention en juin 1793 ?",
-      "o": [
-        "montagnards",
-        "Les girondins",
-        "Les feuillants",
-        "Les royalistes"
-      ],
-      "a": 0,
-      "e": "les députés montagnards prennent le pouvoir à la Convention",
-      "kind": "person",
-      "w": [
-        "Les montagnards, avec Robespierre, dominent alors.",
-        "Les girondins sont arrêtés.",
-        "Les feuillants ont quitté la scène en 1792.",
-        "Les royalistes sont exclus de la Convention."
       ]
     },
     {
@@ -165,21 +111,83 @@
       ]
     },
     {
-      "q": "Quelle révolte régionale éclate contre Paris en 1793 ?",
+      "q": "Qui entre au grand Comité de salut public avec Barère de Vieuzac ?",
       "o": [
-        "révolte fédéraliste",
-        "La révolte des Camisards",
-        "La révolte des Bonnets rouges",
-        "La révolte des Va-nu-pieds"
+        "Danton",
+        "Robespierre",
+        "Saint-Just",
+        "Carnot"
       ],
       "a": 0,
-      "e": "révolte fédéraliste, insurrection vendéenne",
-      "kind": "event",
+      "e": "le grand Comité de salut public où entrèrent Bertrand Barère de Vieuzac et Georges-Jacques Danton",
+      "kind": "person",
+      "f": "Danton",
+      "frole": "membre du Comité de salut public",
       "w": [
-        "Le fédéralisme provincial refuse la domination parisienne.",
-        "Les Camisards se soulèvent en 1702.",
-        "Les Bonnets rouges se révoltent en Bretagne en 1675.",
-        "Les Va-nu-pieds se révoltent en 1639."
+        "Danton siège au Comité de salut public dès avril 1793.",
+        "Robespierre en devient la figure dominante.",
+        "Saint-Just y entre plus tard.",
+        "Carnot y dirige la guerre."
+      ]
+    },
+    {
+      "q": "Qui réorganise les armées républicaines, surnommé l'Organisateur de la victoire ?",
+      "o": [
+        "Lazare Carnot",
+        "Danton",
+        "Saint-Just",
+        "Fouché"
+      ],
+      "a": 0,
+      "e": "Les armées républicaines sont réorganisées, notamment par Lazare Carnot, surnommé l’Organisateur de la victoire",
+      "kind": "person",
+      "f": "Lazare Carnot",
+      "frole": "organisateur des armées",
+      "w": [
+        "Carnot réorganise les armées et la levée en masse.",
+        "Danton siège au Comité de salut public.",
+        "Saint-Just est envoyé en mission aux armées.",
+        "Fouché réprime la révolte de Lyon."
+      ]
+    },
+    {
+      "q": "Qui rédige le rapport sur l'unité retrouvée du gouvernement en thermidor ?",
+      "o": [
+        "Saint-Just",
+        "Danton",
+        "Carnot",
+        "Fouché"
+      ],
+      "a": 0,
+      "e": "Saint-Just se chargea de rédiger un rapport manifestant l'unité retrouvée du gouvernement",
+      "kind": "person",
+      "f": "Saint-Just",
+      "frole": "membre du Comité de salut public",
+      "w": [
+        "Saint-Just rédige le rapport des 4 et 5 thermidor.",
+        "Danton est exécuté en avril 1794.",
+        "Carnot dirige les armées.",
+        "Fouché conspire contre Robespierre."
+      ]
+    },
+    {
+      "q": "Qui prend la tête des opérations contre Robespierre avec Tallien ?",
+      "o": [
+        "Fouché",
+        "Carnot",
+        "Saint-Just",
+        "Danton"
+      ],
+      "a": 0,
+      "e": "Fouché prit la tête des opérations en concertation avec Tallien et Bourdon de l’Oise",
+      "kind": "person",
+      "f": "Fouché",
+      "frole": "conspirateur du 9 thermidor",
+      "w": [
+        "Fouché organise la chute de Robespierre.",
+        "Carnot siège au Comité de salut public.",
+        "Saint-Just est arrêté avec Robespierre.",
+        "Danton est déjà exécuté."
       ]
     }
   ]

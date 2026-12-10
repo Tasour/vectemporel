@@ -19,21 +19,23 @@
       ]
     },
     {
-      "q": "Où Philippe le Bel naît-il en 1268 ?",
+      "q": "Quelle reine Philippe le Bel épouse-t-il en 1284, devenant roi de Navarre ?",
       "o": [
-        "Fontainebleau",
-        "Poissy",
-        "Paris",
-        "Vincennes"
+        "Jeanne Ire de Navarre",
+        "Marguerite de Bourgogne",
+        "Blanche de Bourgogne",
+        "Isabelle de France"
       ],
       "a": 0,
-      "e": "né au printemps 1268 au château de Fontainebleau",
-      "kind": "place",
+      "e": "Le 14 août 1284, Philippe épouse à l'âge de 16 ans Jeanne Ire de Navarre (1273-1305), comtesse de Champagne et reine de Navarre qui en a 11.",
+      "kind": "person",
+      "f": "Jeanne Ire de Navarre",
+      "frole": "reine de Navarre, épouse de Philippe le Bel",
       "w": [
-        "Fontainebleau, où il naît et où il meurt.",
-        "Poissy est le lieu de naissance de Louis IX.",
-        "Paris est sa capitale.",
-        "Vincennes est une résidence royale, sans lien avec sa naissance."
+        "Héritière de Navarre et du comté de Champagne, elle meurt en 1305.",
+        "Épouse de Louis le Hutin, elle est dénoncée pour adultère en 1314.",
+        "Femme de Charles de la Marche, elle est tondue puis emprisonnée.",
+        "Fille de Philippe le Bel, elle devient reine consort d'Angleterre en 1308."
       ]
     },
     {
@@ -55,41 +57,44 @@
       ]
     },
     {
-      "q": "Par quel mariage Philippe le Bel devient-il roi de Navarre ?",
-      "o": [
-        "Jeanne Ire",
-        "Blanche de Navarre",
-        "Aliénor de Castille",
-        "Isabelle de France"
-      ],
-      "a": 0,
-      "e": "par son mariage avec la reine Jeanne Ire",
-      "kind": "person",
-      "w": [
-        "Jeanne Ire de Navarre lui apporte le royaume.",
-        "Blanche de Navarre est sa fille.",
-        "Aliénor de Castille épouse Édouard Ier.",
-        "Isabelle de France est sa fille, reine d'Angleterre."
-      ]
-    },
-    {
       "q": "Quel pape s'oppose à Philippe le Bel sur la fiscalité du clergé ?",
       "o": [
         "Boniface VIII",
-        "Innocent III",
         "Clément V",
-        "Grégoire VII"
+        "Nicolas IV",
+        "Jean XXII"
       ],
       "a": 0,
       "e": "notamment lors du différend avec le pape Boniface VIII",
       "kind": "person",
+      "f": "Boniface VIII",
+      "frole": "pape affronté par Philippe le Bel",
       "w": [
-        "Boniface VIII publie Clericis laicos contre lui.",
-        "Innocent III meurt en 1216.",
-        "Clément V est le pape d'Avignon, élu après ce conflit.",
-        "Grégoire VII réforme l'Église au XIe siècle."
+        "Il publie Clericis laicos en 1296, puis Unam Sanctam en 1302.",
+        "Couronné à Lyon en 1305, il s'installe à Avignon en 1309.",
+        "Il reçoit en 1290 un message du khan mongol Arghoun.",
+        "Il prononce la nullité du mariage de Blanche de Bourgogne."
+      ]
+    },
+    {
+      "q": "Quel pape, archevêque de Bordeaux, est couronné à Lyon en 1305 ?",
+      "o": [
+        "Clément V",
+        "Boniface VIII",
+        "Benoît XI",
+        "Nicolas IV"
       ],
-      "f": "Boniface VIII"
+      "a": 0,
+      "e": "Clément V, archevêque de Bordeaux, est couronné pape à Lyon (1305).",
+      "kind": "person",
+      "f": "Clément V",
+      "frole": "pape couronné à Lyon en 1305",
+      "w": [
+        "Bertrand de Got, élu en 1305, s'installe à Avignon en 1309.",
+        "Il meurt à Rome le 11 octobre 1303, après l'attentat d'Anagni.",
+        "Son très court pontificat précède l'élection de Clément V.",
+        "Il reçoit en 1290 un message du khan mongol Arghoun."
+      ]
     },
     {
       "q": "Quel ordre militaire Philippe le Bel abat-il pour des raisons financières ?",

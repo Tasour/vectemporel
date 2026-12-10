@@ -80,16 +80,18 @@
         "Lucterios",
         "Vercingétorix",
         "Bituitos",
-        "Divico"
+        "Orgétorix"
       ],
       "answer": 0,
-      "evidence": "une ultime victoire sur les restes des coalisés rassemblés sous les ordres du chef Lucterios",
+      "evidence": "L'historiographie romaine ne situe toutefois la fin de la pacification qu'en -51, à la suite d'une ultime victoire sur les restes des coalisés rassemblés sous les ordres du chef Lucterios.",
       "kind": "person",
+      "f": "Lucterios",
+      "frole": "dernier chef gaulois à résister en -51",
       "why": {
-        "Lucterios": "Lucterios mène les derniers combats en -51.",
-        "Vercingétorix": "Vercingétorix s'est rendu en -52.",
-        "Bituitos": "Bituitos est vaincu en -121.",
-        "Divico": "Divico combat en -58."
+        "Lucterios": "Lucterios tient tête aux Romains jusqu'à la victoire de -51.",
+        "Vercingétorix": "Vercingétorix s'est rendu à Alésia, en -52.",
+        "Bituitos": "Bituitos, roi arverne, a été vaincu vers -120.",
+        "Orgétorix": "Orgétorix, chef helvète, se suicide après la découverte de son complot."
       }
     },
     {
@@ -147,21 +149,23 @@
       }
     },
     {
-      "question": "Quel peuple est cité dans le Languedoc ?",
+      "question": "Quel chef éduen est le frère cadet du druide Diviciacos ?",
       "options": [
-        "Les Ibères",
-        "Les Belges",
-        "Les Vénètes",
-        "Les Trévires"
+        "Dumnorix",
+        "Bituitos",
+        "Lucterios",
+        "Vercingétorix"
       ],
       "answer": 0,
-      "evidence": "on peut mentionner ainsi les Ibères dans le Languedoc et les Ligures en Provence",
+      "evidence": "Dumnorix, chef éduen de haute naissance, frère cadet du druide Diviciacos",
       "kind": "person",
+      "f": "Dumnorix",
+      "frole": "chef éduen, frère de Diviciacos",
       "why": {
-        "Les Ibères": "Les Ibères occupent le Languedoc.",
-        "Les Belges": "Les Ligures sont en Provence.",
-        "Les Vénètes": "Les Belges sont au nord de la Gaule.",
-        "Les Trévires": "Les Vénètes sont en Armorique."
+        "Dumnorix": "Dumnorix, chef éduen, est le frère du druide Diviciacos.",
+        "Bituitos": "Bituitos est un roi arverne vaincu avant Vercingétorix.",
+        "Lucterios": "Lucterios est le chef cadurque qui résiste jusqu'en -51.",
+        "Vercingétorix": "Vercingétorix est le chef arverne de la coalition de -52."
       }
     },
     {

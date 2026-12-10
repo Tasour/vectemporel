@@ -55,6 +55,22 @@ sont versés qu'une fois (`claimed`), et une tentative ratée ne coûte rien.
 Ces règles sont testées (`economy.test.ts`) ; `worstCaseBalance` vérifie que le
 score ne peut que croître.
 
+## Figures emblématiques
+
+Un cours rattache une période à des visages : chaque bloc porte **1 à 5
+questions « figure »**, avec une cible de **3**. Le nom doit figurer
+littéralement dans la phrase-preuve, les quatre options sont quatre personnes du
+même rôle, et chaque option est expliquée.
+
+```
+node scripts/find-figures.mjs <slug> [--only id,id]   # candidats extraits de l'article
+node scripts/attach-figures.mjs <slug> [--apply]      # annote les questions existantes
+node scripts/figures-report.mjs [slug...]             # couverture : 3+, 2, 1, 0
+```
+
+Le validateur refuse un bloc sans figure et plus de cinq ; l'audit et le rapport
+de couverture mesurent l'écart à la cible.
+
 ## Curation des quizz
 
 Les quizz ne sont plus générés à l'aveugle. Un curateur (agent) lit un extrait

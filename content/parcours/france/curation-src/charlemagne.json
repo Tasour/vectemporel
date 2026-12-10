@@ -1,22 +1,24 @@
 {
   "questions": [
     {
-      "q": "À quelle dynastie Charlemagne appartient-il ?",
+      "q": "Quel roi des Francs est le père de Charlemagne ?",
       "o": [
-        "Carolingiens",
-        "Mérovingiens",
-        "Capétiens",
-        "Ottoniens"
+        "Pépin le Bref",
+        "Carloman Ier",
+        "Louis le Pieux",
+        "Pépin d'Italie"
       ],
       "a": 0,
-      "e": "Il appartient à la dynastie des Carolingiens.",
+      "e": "Petit-fils de Charles Martel, il est le fils de Pépin le Bref et de Bertrade de Laon dite « au Grand Pied ».",
       "kind": "person",
       "w": [
-        "Les Carolingiens règnent de 751 à la fin du Xe siècle.",
-        "Les Mérovingiens l'ont précédé, déposés en 751.",
-        "Les Capétiens arrivent au pouvoir en 987.",
-        "Les Ottoniens sont la dynastie germanique, à partir de 962."
-      ]
+        "Père de Charlemagne, il meurt en 768 et partage le royaume entre Charles et Carloman.",
+        "Frère de Charlemagne, il règne avec lui de 768 à sa mort, en 771.",
+        "Fils de Charlemagne, il est le seul survivant de ses fils et lui succède.",
+        "Fils de Charlemagne, il meurt en 810, avant son père."
+      ],
+      "f": "Pépin le Bref",
+      "frole": "roi des Francs, père de Charlemagne"
     },
     {
       "q": "Où Charlemagne meurt-il en 814 ?",
@@ -109,22 +111,24 @@
       ]
     },
     {
-      "q": "Qui écrit la Vita Caroli, biographie de Charlemagne ?",
+      "q": "Qui rédige la Vita Caroli, biographie de Charlemagne ?",
       "o": [
         "Éginhard",
+        "Notker le Bègue",
         "Alcuin",
-        "Thégan",
-        "Hilduin"
+        "Nithard"
       ],
       "a": 0,
-      "e": "la Vita Caroli d'Éginhard et la Gesta Karoli Magni attribuée à Notker le Bègue",
+      "e": "Le texte le plus important est la Vita Caroli rédigée par Éginhard après la mort de l'empereur, mais présent à la cour et membre du cercle des proches à partir des années 790.",
       "kind": "person",
       "w": [
-        "Éginhard, son proche, écrit la Vita Caroli vers 830.",
-        "Notker le Bègue écrit une autre vie, plus tardive et légendaire.",
-        "Alcuin est son conseiller, auteur de traités et de poèmes.",
-        "Thégan rédige la vie de Louis le Pieux."
-      ]
+        "Proche de Charlemagne, il rédige la Vita Caroli après la mort de l'empereur.",
+        "Moine de Saint-Gall, il compose la Gesta Karoli Magni, plus légendaire.",
+        "Principal conseiller de Charlemagne, il est l'auteur de 270 lettres.",
+        "Petit-fils de Charlemagne, il est le premier à écrire « Carolus Magnus », vers 840."
+      ],
+      "f": "Éginhard",
+      "frole": "biographe de Charlemagne"
     },
     {
       "q": "En quelle année Otton Ier fonde-t-il le Saint-Empire romain germanique ?",
@@ -163,23 +167,24 @@
       ]
     },
     {
-      "q": "Quel pape autorise le culte local de Charlemagne comme bienheureux ?",
+      "q": "Quel pape couronne Charlemagne empereur à Rome ?",
       "o": [
-        "Benoît XIV",
         "Léon III",
-        "Adrien Ier",
-        "Grégoire VII"
+        "Benoît XIV",
+        "Pascal III",
+        "Étienne II"
       ],
       "a": 0,
-      "e": "par tolérance du pape Benoît XIV, un bienheureux catholique fêté localement le 28 janvier",
+      "e": "Fils de Pépin le Bref et de Bertrade de Laon, il est roi des Francs à partir de 768, devient par conquête roi des Lombards en 774 et est couronné empereur à Rome par le pape Léon III le 24 ou 25 décembre 800, relevant une dignité disparue en Occident depuis la déposition, trois siècles auparavant, de Romulus Augustule en 476.",
       "kind": "person",
       "w": [
-        "Benoît XIV tolère au XVIIIe siècle ce culte local.",
-        "Léon III le couronne empereur en 800.",
-        "Adrien Ier est pape avant Léon III.",
-        "Grégoire VII réforme l'Église au XIe siècle."
+        "Il couronne Charlemagne empereur à Rome le 24 ou 25 décembre 800.",
+        "Il tolère le culte local de Charlemagne comme bienheureux, fêté le 28 janvier.",
+        "Antipape, il canonise Charlemagne en 1165 avec Frédéric Barberousse.",
+        "En 754, Charlemagne l'accueille en Champagne et il le sacre avec son frère."
       ],
-      "f": "Benoît XIV"
+      "f": "Léon III",
+      "frole": "pape qui couronne Charlemagne en 800"
     }
   ]
 }

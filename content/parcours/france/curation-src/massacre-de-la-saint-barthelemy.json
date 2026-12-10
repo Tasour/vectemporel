@@ -108,7 +108,9 @@
         "Henri de Navarre échappe au massacre en se convertissant.",
         "Condé est prisonnier ou mort à cette date.",
         "La Noue est un chef protestant, absent de Paris."
-      ]
+      ],
+      "f": "Gaspard de Coligny",
+      "frole": "amiral protestant visé"
     },
     {
       "q": "Dans quelle rue l'attentat contre Coligny a-t-il lieu ?",
@@ -147,24 +149,6 @@
       ]
     },
     {
-      "q": "Quel clan s'oppose à la maison de Guise ?",
-      "o": [
-        "Châtillon-Montmorency",
-        "Les Bourbons",
-        "Les Valois",
-        "Les Lorraine"
-      ],
-      "a": 0,
-      "e": "notamment de la vendetta entre la maison de Guise, catholique, et le clan des Châtillon-Montmorency",
-      "kind": "person",
-      "w": [
-        "Les Châtillon-Montmorency, catholiques modérés et protestants.",
-        "Les Bourbons règnent à partir de 1589.",
-        "Les Valois sont la dynastie régnante.",
-        "Les Lorraine sont la maison des Guise."
-      ]
-    },
-    {
       "q": "À combien d'autres villes le massacre s'étend-il ?",
       "o": [
         "Plus d'une vingtaine",
@@ -180,6 +164,26 @@
         "Deux ou trois villes sous-estiment l'ampleur.",
         "Une seule ville est faux : le massacre se diffuse.",
         "Une centaine dépasse les estimations."
+      ]
+    },
+    {
+      "q": "Qui la tradition historiographique désigne-t-elle avec Charles IX comme responsable du massacre ?",
+      "o": [
+        "Catherine de Médicis",
+        "Jeanne d'Albret",
+        "Marguerite de Valois",
+        "Henri de Guise"
+      ],
+      "a": 0,
+      "e": "la tradition historiographique a fait du roi Charles IX et de sa mère, Catherine de Médicis, les principaux responsables du massacre",
+      "kind": "person",
+      "f": "Catherine de Médicis",
+      "frole": "reine mère accusée par la tradition",
+      "w": [
+        "La tradition fait de Catherine de Médicis l'instigatrice du massacre.",
+        "Jeanne d'Albret est la mère d'Henri de Navarre.",
+        "Marguerite de Valois épouse Henri de Navarre.",
+        "Henri de Guise est un chef catholique."
       ]
     }
   ]

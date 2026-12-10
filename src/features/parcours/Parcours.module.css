@@ -719,3 +719,35 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
+
+/* Figures du bloc : les visages à retenir, avant le quizz. */
+.figures {
+  margin: 18px 0 6px;
+  padding: 12px 14px;
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
+  border-radius: 12px;
+}
+
+.figuresTitle {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-secondary, #a6adb8);
+  margin: 0 0 8px;
+}
+
+.figuresList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.figureItem {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+}

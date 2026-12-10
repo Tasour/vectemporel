@@ -11,8 +11,6 @@
       "a": 0,
       "e": "Dagobert Ier ( ), né vers 600 et mort le 19 janvier 639, est un roi des Francs. Membre de la dynastie des Mérovingiens",
       "kind": "person",
-      "f": "Dagobert Ier",
-      "frole": "roi des Francs de 629 à 639",
       "w": [
         "Dagobert appartient aux Mérovingiens.",
         "Les Carolingiens arrivent avec Pépin le Bref.",
@@ -37,7 +35,8 @@
         "Clovis II est son second fils, roi de Neustrie et Bourgogne.",
         "Chilpéric est un roi de Neustrie du VIe siècle."
       ],
-      "f": "Clotaire II"
+      "f": "Clotaire II",
+      "frole": "roi des Francs, père de Dagobert"
     },
     {
       "q": "Qui mène la noblesse austrasienne qui impose Dagobert en 623 ?",
@@ -55,7 +54,9 @@
         "Charles Martel est son arrière-petit-fils, au siècle suivant.",
         "Ébroïn est maire du palais de Neustrie, après 660.",
         "Pépin de Herstal est son descendant, maire du palais en 687."
-      ]
+      ],
+      "f": "Pépin de Landen",
+      "frole": "maire du palais d'Austrasie"
     },
     {
       "q": "Quels territoires Dagobert acquiert-il à la mort de son père en 629 ?",
@@ -145,7 +146,9 @@
         "Ouen est aussi un conseiller, mais la chanson ne le cite pas.",
         "Arnoul est évêque de Metz, mort en 640.",
         "Remi est l'évêque qui baptise Clovis."
-      ]
+      ],
+      "f": "Éloi",
+      "frole": "orfèvre et conseiller du roi"
     },
     {
       "q": "Quel fils Dagobert nomme-t-il roi d'Austrasie en 634 ?",

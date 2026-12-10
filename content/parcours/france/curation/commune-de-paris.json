@@ -91,22 +91,23 @@
       }
     },
     {
-      "question": "Quel historien étudie les journées parisiennes depuis 1789 ?",
+      "question": "Qui veut rétablir l'ordre à Paris avant l'installation de l'Assemblée à Versailles ?",
       "options": [
-        "Michel Cordillot",
-        "Ernest Lavisse",
-        "Jules Michelet",
-        "Adolphe Thiers"
+        "Adolphe Thiers",
+        "Jules Favre",
+        "Ernest Picard",
+        "Léon Gambetta"
       ],
       "answer": 0,
-      "evidence": "selon l'historien Michel Cordillot",
+      "evidence": "Chef du pouvoir exécutif, Adolphe Thiers est déterminé à rétablir l'ordre à Paris avant que l'Assemblée nationale ne commence à siéger à Versailles le 20 mars.",
       "kind": "person",
-      "f": "Michel Cordillot",
+      "f": "Adolphe Thiers",
+      "frole": "chef du pouvoir exécutif, adversaire de la Commune",
       "why": {
-        "Michel Cordillot": "Cordillot travaille sur les insurrections parisiennes.",
-        "Ernest Lavisse": "Lavisse écrit une histoire générale.",
-        "Jules Michelet": "Michelet écrit sur la Révolution.",
-        "Adolphe Thiers": "Thiers réprime la Commune."
+        "Adolphe Thiers": "Thiers veut reprendre les canons et arrêter les meneurs.",
+        "Jules Favre": "Jules Favre menace la Commune de guerre civile à la tribune.",
+        "Ernest Picard": "Picard confie provisoirement l'administration de Paris aux élus.",
+        "Léon Gambetta": "Gambetta appuie en 1880 la loi qui complète l'amnistie."
       }
     },
     {
@@ -120,6 +121,8 @@
       "answer": 0,
       "evidence": "selon l'expression forgée par l'écrivain Jules Vallès",
       "kind": "person",
+      "f": "Jules Vallès",
+      "frole": "écrivain communard, forge l'expression décrivant Paris",
       "why": {
         "Jules Vallès": "Vallès, communard, écrit sur Paris.",
         "Victor Hugo": "Hugo s'engage aussi, mais autrement.",
@@ -146,21 +149,23 @@
       }
     },
     {
-      "question": "Quel retentissement la Commune a-t-elle ?",
+      "question": "Quel délégué à la Guerre fait afficher que les Versaillais sont repoussés ?",
       "options": [
-        "International",
-        "Purement local",
-        "Aucun",
-        "Uniquement militaire"
+        "Charles Delescluze",
+        "Félix Pyat",
+        "Paschal Grousset",
+        "Charles Ferdinand Gambon"
       ],
       "answer": 0,
-      "evidence": "Cette insurrection et la violente répression qu'elle subit ont un retentissement international important",
-      "kind": "concept",
+      "evidence": "Dans la soirée, le délégué à la guerre Charles Delescluze fait même afficher une publication affirmant que les Versaillais sont repoussés.",
+      "kind": "person",
+      "f": "Charles Delescluze",
+      "frole": "délégué à la Guerre de la Commune",
       "why": {
-        "International": "Le mouvement ouvrier international s'en saisit.",
-        "Purement local": "Son écho dépasse Paris.",
-        "Aucun": "Sa postérité est considérable.",
-        "Uniquement militaire": "Son influence est aussi politique."
+        "Charles Delescluze": "Delescluze, journaliste, devient délégué à la Guerre.",
+        "Félix Pyat": "Pyat compte parmi les jacobins de la Commune.",
+        "Paschal Grousset": "Grousset défend la centralisation du pouvoir.",
+        "Charles Ferdinand Gambon": "Gambon est nommé avec Eudes et Delescluze le 8 mai."
       }
     },
     {

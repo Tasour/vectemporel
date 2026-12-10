@@ -30,6 +30,7 @@
       "evidence": "à l'initiative du député républicain-socialiste Aristide Briand",
       "kind": "person",
       "f": "Aristide Briand",
+      "frole": "député, rapporteur de la loi de 1905",
       "why": {
         "Aristide Briand": "Briand rapporte la loi et négocie son application.",
         "Jean Jaurès": "Jaurès est un socialiste, non rapporteur du texte.",
@@ -128,21 +129,23 @@
       }
     },
     {
-      "question": "Quel philosophe des Lumières relance la question de la séparation ?",
+      "question": "Qui est porté au gouvernement par la poussée radicale de 1902 ?",
       "options": [
-        "John Locke",
-        "Rousseau",
-        "Voltaire",
-        "Montesquieu"
+        "Émile Combes",
+        "Aristide Briand",
+        "Pierre Waldeck-Rousseau",
+        "Émile Loubet"
       ],
       "answer": 0,
-      "evidence": "À la suite de John Locke, les philosophes des Lumières relancent à travers l'Europe du XVIIIe siècle la question",
+      "evidence": "En 1902, Émile Combes, surnommé « le petit père Combes », ex-séminariste devenu athée et adversaire déterminé de la religion, est porté au gouvernement par une poussée radicale",
       "kind": "person",
+      "f": "Émile Combes",
+      "frole": "président du Conseil radical, applique la laïcité",
       "why": {
-        "John Locke": "Locke écrit sur la tolérance religieuse.",
-        "Rousseau": "Rousseau traite du contrat social.",
-        "Voltaire": "Voltaire combat le fanatisme.",
-        "Montesquieu": "Montesquieu analyse les lois et les pouvoirs."
+        "Émile Combes": "Combes annonce une politique « énergique de laïcité ».",
+        "Aristide Briand": "Briand porte le rapport qui aboutit à la loi de 1905.",
+        "Pierre Waldeck-Rousseau": "Waldeck-Rousseau a fait voter la loi de 1901.",
+        "Émile Loubet": "Loubet est président de la République."
       }
     },
     {
@@ -156,6 +159,8 @@
       "answer": 0,
       "evidence": "la bourgeoisie libérale incarnée par Adolphe Thiers se réconcilie avec les conservateurs catholiques",
       "kind": "person",
+      "f": "Adolphe Thiers",
+      "frole": "homme d'État libéral, rassure les catholiques",
       "why": {
         "Adolphe Thiers": "Thiers recherche l'ordre contre la peur sociale.",
         "Jules Ferry": "Ferry organise l'école laïque.",

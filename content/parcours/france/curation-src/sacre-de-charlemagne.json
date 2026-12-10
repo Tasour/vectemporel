@@ -1,22 +1,24 @@
 {
   "questions": [
     {
-      "q": "En quelle année Léon III sacre-t-il Charlemagne empereur d'Occident ?",
+      "q": "Quel pape couronne Charlemagne empereur d'Occident en l'an 800 ?",
       "o": [
-        "800",
-        "795",
-        "799",
-        "816"
+        "Léon III",
+        "Adrien Ier",
+        "Clément X",
+        "Léon Ier"
       ],
       "a": 0,
-      "e": "Il sacre l'empereur d'Occident Charlemagne en l'an 800.",
-      "kind": "date",
+      "e": "À Noël, en 800, Léon III couronne Charlemagne Empereur des Romains (Imperator Romanorum) à Rome.",
+      "kind": "person",
       "w": [
-        "800 : le couronnement a lieu à Rome, à Noël.",
-        "795 : c'est son élection comme pape.",
-        "799 : c'est l'attaque dont il est victime.",
-        "816 : c'est sa mort."
-      ]
+        "Il couronne Charlemagne empereur à Rome, à Noël de l'an 800.",
+        "Prédécesseur de Léon III, il meurt en 795 et l'avait nommé trésorier.",
+        "En 1673, il fait inscrire le nom de Léon III au Martyrologe romain.",
+        "Il repose dans les grottes vaticanes, aux côtés de Léon III."
+      ],
+      "f": "Léon III",
+      "frole": "pape qui couronne Charlemagne en 800"
     },
     {
       "q": "Quel titre reçoit Charlemagne lors du couronnement de l'an 800 ?",
@@ -58,20 +60,21 @@
       "q": "Quel pape Léon III remplace-t-il en 795 ?",
       "o": [
         "Adrien Ier",
-        "Étienne III",
-        "Paul Ier",
-        "Serge II"
+        "Léon III",
+        "Clément X",
+        "Léon II"
       ],
       "a": 0,
       "e": "Il est élu pape le 26 décembre 795, le jour même de l'enterrement de son prédécesseur, Adrien Ier.",
       "kind": "person",
       "w": [
-        "Adrien Ier meurt en 795 et Léon III est élu le jour de ses funérailles.",
-        "Étienne III est pape au VIIIe siècle, avant Adrien Ier.",
-        "Paul Ier est pape de 757 à 767.",
-        "Serge II est pape au IXe siècle, après Léon III."
+        "Mort en 795, il est enterré le jour même de l'élection de Léon III.",
+        "Élu en 795, il avait été nommé trésorier pontifical par Adrien Ier.",
+        "En 1673, il fait inscrire Léon III au Martyrologe romain.",
+        "Lui aussi inhumé dans les grottes vaticanes, près de Léon III."
       ],
-      "f": "Adrien Ier"
+      "f": "Adrien Ier",
+      "frole": "prédécesseur de Léon III, mort en 795"
     },
     {
       "q": "Qui dirige l'agression contre Léon III le 25 avril 799 ?",
@@ -110,21 +113,23 @@
       ]
     },
     {
-      "q": "Quel trésor Charlemagne partage-t-il avec le pape en réponse ?",
+      "q": "Quel pape inscrit Léon III au Martyrologe romain en 1673 ?",
       "o": [
-        "Avars",
-        "Lombards",
-        "Saxons",
-        "Byzantins"
+        "Clément X",
+        "Adrien Ier",
+        "Léon Ier",
+        "Léon II"
       ],
       "a": 0,
-      "e": "Charlemagne rappelle qu'il est le défenseur de l'Église et joint à son message une partie du trésor pris récemment aux Avars.",
-      "kind": "concept",
+      "e": "son nom a été inclus dans le Martyrologe romain depuis 1673 par le pape Clément X.",
+      "kind": "person",
+      "f": "Clément X",
+      "frole": "pape qui inscrit Léon III au Martyrologe en 1673",
       "w": [
-        "Le butin pris aux Avars finance l'Église et le pape.",
-        "Les Lombards ont été vaincus en 774, plus tôt.",
-        "Ravenne est byzantine puis franque.",
-        "La Saxe est en cours de conquête, sans trésor comparable."
+        "En 1673, il fait inscrire Léon III au Martyrologe romain.",
+        "Prédécesseur de Léon III, il meurt en 795 et l'avait nommé trésorier.",
+        "Inhumé dans les grottes vaticanes, il repose aux côtés de Léon III.",
+        "Lui aussi inhumé sous la basilique Saint-Pierre, près de Léon III."
       ]
     },
     {
@@ -173,7 +178,7 @@
       ],
       "a": 0,
       "e": "il est créé cardinal-prêtre au titre cardinalice de Sainte-Suzanne de Rome, et est nommé trésorier pontifical par Adrien Ier",
-      "kind": "person",
+      "kind": "concept",
       "w": [
         "Il gère les finances de l'Église comme trésorier pontifical.",
         "Le préfet de Rome est un officier civil, distinct.",

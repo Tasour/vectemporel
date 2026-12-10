@@ -84,6 +84,7 @@
       "evidence": "Charles de Gaulle instaure par voie référendaire la Cinquième République en 1958",
       "kind": "person",
       "f": "Charles de Gaulle",
+      "frole": "général, instaure la Cinquième République",
       "why": {
         "Charles de Gaulle": "De Gaulle revient au pouvoir en juin 1958.",
         "René Coty": "Coty est le dernier président de la IVe.",
@@ -92,21 +93,23 @@
       }
     },
     {
-      "question": "Quel régime précède la Quatrième République ?",
+      "question": "Qui est élu président de la République après treize tours de scrutin ?",
       "options": [
-        "Gouvernement provisoire de la République",
-        "Le régime de Vichy",
-        "La Troisième République",
-        "Le Second Empire"
+        "René Coty",
+        "Vincent Auriol",
+        "Léon Blum",
+        "Pierre Mendès France"
       ],
       "answer": 0,
-      "evidence": "Elle est instituée après la période du GPRF (Gouvernement Provisoire de la République Française)",
-      "kind": "concept",
+      "evidence": "Les rivalités politiques se donnent libre cours lors de l’élection du second président de la République : René Coty est élu à l'issue de six jours et treize tours de scrutin.",
+      "kind": "person",
+      "f": "René Coty",
+      "frole": "second président de la Quatrième République",
       "why": {
-        "Gouvernement provisoire de la République": "Le GPRF prépare la nouvelle constitution.",
-        "Le régime de Vichy": "Vichy s'effondre en 1944.",
-        "La Troisième République": "La IIIe République s'achève en 1940.",
-        "Le Second Empire": "Le Second Empire s'achève en 1870."
+        "René Coty": "Coty est élu en 1953 après treize tours de scrutin.",
+        "Vincent Auriol": "Auriol est le premier président de la Quatrième République.",
+        "Léon Blum": "Blum préside un gouvernement en 1946-1947.",
+        "Pierre Mendès France": "Mendès France gouverne de 1954 à 1955."
       }
     },
     {
@@ -164,21 +167,23 @@
       }
     },
     {
-      "question": "Dans quelles alliances la France s'engage-t-elle ?",
+      "question": "Qui tente de résoudre les problèmes après le désastre de Diên Biên Phủ ?",
       "options": [
-        "Les alliances occidentales",
-        "Le bloc soviétique",
-        "Le mouvement des non-alignés",
-        "L'Axe"
+        "Pierre Mendès France",
+        "Edgar Faure",
+        "Léon Blum",
+        "Vincent Auriol"
       ],
       "answer": 0,
-      "evidence": "Elle engage la France dans les alliances occidentales",
-      "kind": "place",
+      "evidence": "Après le désastre de Ðiện Biên Phủ en 1954, Pierre Mendès France tente de résoudre les problèmes que la faiblesse du pouvoir exécutif a laissé empirer.",
+      "kind": "person",
+      "f": "Pierre Mendès France",
+      "frole": "président du Conseil, règle la CED et l'Indochine",
       "why": {
-        "Les alliances occidentales": "OECE, OTAN et communautés européennes.",
-        "Le bloc soviétique": "Le PCF est dans l'opposition.",
-        "Le mouvement des non-alignés": "La France reste alignée à l'Ouest.",
-        "L'Axe": "L'Axe est vaincu en 1945."
+        "Pierre Mendès France": "Mendès France gouverne de juin 1954 à février 1955.",
+        "Edgar Faure": "Edgar Faure lui succède en février 1955.",
+        "Léon Blum": "Blum est un des présidents du Conseil issus de la SFIO.",
+        "Vincent Auriol": "Auriol est président de la République de 1947 à 1954."
       }
     }
   ]

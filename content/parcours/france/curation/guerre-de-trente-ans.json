@@ -39,24 +39,6 @@
       }
     },
     {
-      "question": "Quel jour la défenestration de Prague a-t-elle lieu ?",
-      "options": [
-        "Le 23 mai 1618",
-        "Le 24 octobre 1648",
-        "Le 1er novembre 1618",
-        "Le 23 mai 1648"
-      ],
-      "answer": 0,
-      "evidence": "Le 23 mai 1618, dans du Château de Prague",
-      "kind": "event",
-      "why": {
-        "Le 23 mai 1618": "23 mai 1618 : début conventionnel de la guerre.",
-        "Le 24 octobre 1648": "24 octobre 1648 : signature des traités de Westphalie.",
-        "Le 1er novembre 1618": "1er novembre 1618 : aucune date marquante.",
-        "Le 23 mai 1648": "23 mai 1648 : la guerre dure encore."
-      }
-    },
-    {
       "question": "Sur quoi les émissaires catholiques tombent-ils après leur chute ?",
       "options": [
         "Un tas d'ordures",
@@ -111,24 +93,6 @@
       }
     },
     {
-      "question": "Quel pays ne participe pas directement à la guerre de Trente Ans ?",
-      "options": [
-        "La Russie",
-        "La France",
-        "La Suède",
-        "L'Espagne"
-      ],
-      "answer": 0,
-      "evidence": "à l'exception de l'Angleterre et de la Russie",
-      "kind": "place",
-      "why": {
-        "La Russie": "La Russie reste à l'écart du conflit.",
-        "La France": "La France intervient ouvertement à partir de 1635.",
-        "La Suède": "La Suède intervient en 1630.",
-        "L'Espagne": "L'Espagne soutient les Habsbourg."
-      }
-    },
-    {
       "question": "Combien de morts la guerre provoque-t-elle ?",
       "options": [
         "Plusieurs millions",
@@ -180,6 +144,46 @@
         "Munich": "Munich est la capitale de la Bavière.",
         "Nuremberg": "Nuremberg est une ville libre impériale.",
         "Augsbourg": "Augsbourg est liée à la paix de 1555."
+      }
+    },
+    {
+      "question": "Qui commande l'armée impériale levée contre les Danois ?",
+      "options": [
+        "Albrecht von Wallenstein",
+        "Tilly",
+        "Condé",
+        "Turenne"
+      ],
+      "answer": 0,
+      "evidence": "une armée impériale nouvellement levée et placée sous le commandement d’Albrecht von Wallenstein",
+      "kind": "person",
+      "f": "Albrecht von Wallenstein",
+      "frole": "général de l'empereur",
+      "why": {
+        "Albrecht von Wallenstein": "Wallenstein est le condottiere qui lève l'armée impériale.",
+        "Tilly": "Tilly commande les troupes de la Sainte Ligue.",
+        "Condé": "Condé est un prince français.",
+        "Turenne": "Turenne sert la France au XVIIe siècle."
+      }
+    },
+    {
+      "question": "Quel empereur veut ramener la Bohême dans l'Église catholique ?",
+      "options": [
+        "Ferdinand II",
+        "Ferdinand III",
+        "Matthias",
+        "Charles Quint"
+      ],
+      "answer": 0,
+      "evidence": "Ferdinand II, catholique zélé qui a été éduqué chez les jésuites, veut voir revenir la Bohême dans le giron de l’Église catholique.",
+      "kind": "person",
+      "f": "Ferdinand II",
+      "frole": "empereur catholique",
+      "why": {
+        "Ferdinand II": "Ferdinand II engage la reconquête catholique de la Bohême.",
+        "Ferdinand III": "Ferdinand III lui succède en 1637.",
+        "Matthias": "Matthias est l'empereur précédent.",
+        "Charles Quint": "Charles Quint a régné un siècle plus tôt."
       }
     }
   ]

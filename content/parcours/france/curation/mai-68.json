@@ -39,21 +39,23 @@
       }
     },
     {
-      "question": "Quel taux de croissance la France connaît-elle alors ?",
+      "question": "Quel Premier ministre ordonne la réouverture des universités le 11 mai ?",
       "options": [
-        "5 %",
-        "1 %",
-        "15 %",
-        "0 %"
+        "Georges Pompidou",
+        "Michel Debré",
+        "André Malraux",
+        "Georges Séguy"
       ],
       "answer": 0,
-      "evidence": "avec un taux de croissance stable de l'ordre de 5 %",
-      "kind": "number",
+      "evidence": "Le 11 mai, de retour d'Afghanistan, le Premier ministre Georges Pompidou cède aux revendications du SNESup et de l'UNEF et ordonne la réouverture des universités.",
+      "kind": "person",
+      "f": "Georges Pompidou",
+      "frole": "Premier ministre, joue l'apaisement en mai 1968",
       "why": {
-        "5 %": "5 % par an, une croissance exceptionnelle.",
-        "1 %": "1 % serait une stagnation.",
-        "15 %": "15 % est irréaliste.",
-        "0 %": "0 % contredit l'apogée décrite."
+        "Georges Pompidou": "Pompidou cède et fait rouvrir les universités le 11 mai.",
+        "Michel Debré": "Debré mène la marche de soutien au gouvernement.",
+        "André Malraux": "Malraux mène aussi cette marche sur les Champs-Élysées.",
+        "Georges Séguy": "Séguy est le secrétaire général de la CGT."
       }
     },
     {
@@ -147,21 +149,23 @@
       }
     },
     {
-      "question": "Quel équipement se diffuse dans les foyers entre 1954 et 1968 ?",
+      "question": "Quel étudiant de Nanterre est menacé de conseil de discipline en mai 1968 ?",
       "options": [
-        "Baignoire",
-        "Téléphone portable",
-        "Ordinateur",
-        "Voiture électrique"
+        "Daniel Cohn-Bendit",
+        "Jacques Sauvageot",
+        "Alain Krivine",
+        "Henri Weber"
       ],
       "answer": 0,
-      "evidence": "le taux de foyers disposant d'une baignoire ou d'une douche passe de 10 % à la moitié",
-      "kind": "concept",
+      "evidence": "Parmi eux, l'un des sept étudiants qui doivent passer en conseil de discipline à Nanterre le lundi suivant, Daniel Cohn-Bendit est filmé par l'ORTF.",
+      "kind": "person",
+      "f": "Daniel Cohn-Bendit",
+      "frole": "étudiant de Nanterre, figure de Mai 68",
       "why": {
-        "Baignoire": "La salle de bains se généralise.",
-        "Téléphone portable": "Le portable apparaît dans les années 1990.",
-        "Ordinateur": "L'ordinateur personnel arrive dans les années 1980.",
-        "Voiture électrique": "La voiture électrique reste marginale."
+        "Daniel Cohn-Bendit": "Cohn-Bendit devient l'une des figures médiatiques du mouvement.",
+        "Jacques Sauvageot": "Sauvageot dirige l'UNEF.",
+        "Alain Krivine": "Krivine est arrêté lors des manifestations.",
+        "Henri Weber": "Weber figure parmi les personnes arrêtées."
       }
     },
     {

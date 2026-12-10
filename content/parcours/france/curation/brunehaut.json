@@ -29,6 +29,8 @@
       "answer": 0,
       "evidence": "La reine Brunehaut ou Brunehilde (en latin médiéval Brunichildis ), née vers 547 dans le royaume wisigoth d'Espagne et morte exécutée en 613 à Renève (actuelle Côte-d'Or), est une princesse wisigothe devenue reine des Francs par son mariage en 566 à Metz avec Sigebert, roi d'Austrasie à partir de 561.",
       "kind": "person",
+      "f": "Sigebert",
+      "frole": "roi d'Austrasie, époux de Brunehaut",
       "why": {
         "Sigebert": "Sigebert, roi d'Austrasie, est assassiné en 575.",
         "Chilpéric Ier": "Chilpéric Ier est roi de Neustrie et épouse sa sœur Galswinthe.",
@@ -138,6 +140,7 @@
       "evidence": "Mais la noblesse austrasienne entrée en rébellion la capture et la livre à Clotaire II, roi de Neustrie et fils de Frédégonde (morte en 597), qui assure à Brunehaut une mort atroce après trois jours de supplices.",
       "kind": "person",
       "f": "Clotaire II",
+      "frole": "roi de Neustrie qui livre Brunehaut au supplice",
       "why": {
         "Clotaire II": "Clotaire II, fils de Frédégonde, la fait supplicier trois jours.",
         "Chilpéric Ier": "Chilpéric Ier est mort en 584, avant ces événements.",
@@ -164,21 +167,23 @@
       }
     },
     {
-      "question": "Quel texte du VIIe siècle donne déjà une image défavorable de Brunehaut ?",
+      "question": "Quelle reine de Neustrie assure la régence face à Brunehaut après 592 ?",
       "options": [
-        "Vie de saint Colomban",
-        "Histoire des Francs",
-        "Chronique de Frédegaire",
-        "Gesta Dagoberti"
+        "Frédégonde",
+        "Galswinthe",
+        "Goswinthe",
+        "Ingonde"
       ],
       "answer": 0,
-      "evidence": "Reine et régente qui a probablement voulu maintenir un pouvoir royal fort, elle a suscité de son vivant l'hostilité de la noblesse franque, ce qui s'est ensuite traduit par une historiographie très défavorable, qui apparait dès le milieu du VIIe siècle (Vie de saint Colomban de Jonas de Bobbio).",
-      "kind": "concept",
+      "evidence": "À la mort de Gontran en 592, Childebert hérite comme prévu de la couronne de Bourgogne et sa mère Brunehaut gouverne à la fois l’Austrasie et la Boourgogne, mais doit faire face aux attaques de Frédégonde, régente de Neustrie pour le compte de Clotaire II âgé de 8 ans.",
+      "kind": "person",
+      "f": "Frédégonde",
+      "frole": "régente de Neustrie, rivale de Brunehaut",
       "why": {
-        "Vie de saint Colomban": "Jonas de Bobbio écrit cette vie au milieu du VIIe siècle, contre elle.",
-        "Histoire des Francs": "L'Histoire des Francs de Grégoire de Tours s'arrête avant sa mort.",
-        "Chronique de Frédegaire": "La Chronique de Frédégaire est plus neutre sur son compte.",
-        "Gesta Dagoberti": "Les Gesta Dagoberti concernent Dagobert, pas Brunehaut."
+        "Frédégonde": "Régente de Neustrie pour Clotaire II, elle attaque Brunehaut.",
+        "Galswinthe": "Sœur de Brunehaut et reine de Neustrie, elle est assassinée vers 570.",
+        "Goswinthe": "Mère de Brunehaut, reine wisigothe, épouse d'Athanagilde Ier.",
+        "Ingonde": "Fille de Brunehaut, mariée au prince wisigoth Herménégild."
       }
     }
   ]

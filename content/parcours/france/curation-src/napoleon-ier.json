@@ -1,0 +1,194 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Napoléon Bonaparte est-il proclamé empereur des Français ?",
+      "o": [
+        "1804",
+        "1799",
+        "1814",
+        "1815"
+      ],
+      "a": 0,
+      "e": "Le 18 mai 1804 (28 floréal an XII), Napoléon Bonaparte est proclamé empereur des Français",
+      "kind": "date",
+      "f": "Napoléon Bonaparte",
+      "frole": "empereur des Français",
+      "w": [
+        "Le 18 mai 1804, le Sénat le proclame empereur.",
+        "1799 est le coup d'État du 18 Brumaire.",
+        "1814 est sa première abdication.",
+        "1815 marque les Cent-Jours et Waterloo."
+      ]
+    },
+    {
+      "q": "Où Joséphine de Beauharnais est-elle née ?",
+      "o": [
+        "Martinique",
+        "La Guadeloupe",
+        "Saint-Domingue",
+        "La Corse"
+      ],
+      "a": 0,
+      "e": "Joséphine est née en Martinique en 1763",
+      "kind": "place",
+      "f": "Joséphine",
+      "frole": "épouse et impératrice de Napoléon",
+      "w": [
+        "Joséphine naît en Martinique dans une famille de planteurs.",
+        "La Guadeloupe est une autre colonie antillaise.",
+        "Saint-Domingue est la colonie devenue Haïti.",
+        "La Corse est l'île natale de Napoléon."
+      ]
+    },
+    {
+      "q": "Qui commande l'armée britannique débarquée au Portugal en 1808 ?",
+      "o": [
+        "Wellington",
+        "Blücher",
+        "Ney",
+        "Masséna"
+      ],
+      "a": 0,
+      "e": "L'armée britannique commandée par le futur duc de Wellington débarque au Portugal",
+      "kind": "person",
+      "f": "Wellington",
+      "frole": "général britannique",
+      "w": [
+        "Wellington conduit l'armée britannique dans la péninsule Ibérique.",
+        "Blücher commande les armées prussiennes.",
+        "Ney est un maréchal de Napoléon.",
+        "Masséna est un maréchal français."
+      ]
+    },
+    {
+      "q": "Qui commande les armées prussiennes que Napoléon doit battre en 1814 ?",
+      "o": [
+        "Blücher",
+        "Wellington",
+        "Ney",
+        "Davout"
+      ],
+      "a": 0,
+      "e": "Napoléon doit battre les armées prussiennes de Blücher",
+      "kind": "person",
+      "f": "Blücher",
+      "frole": "général prussien",
+      "w": [
+        "Blücher mène les Prussiens contre Napoléon en 1814 et 1815.",
+        "Wellington commande les Britanniques.",
+        "Ney est maréchal d'Empire.",
+        "Davout est maréchal d'Empire."
+      ]
+    },
+    {
+      "q": "Quel maréchal, qui avait juré de ramener Bonaparte dans une cage de fer, se rallie à lui en 1815 ?",
+      "o": [
+        "Ney",
+        "Murat",
+        "Davout",
+        "Lannes"
+      ],
+      "a": 0,
+      "e": "Le maréchal Ney, qui avait juré à Louis XVIII de lui ramener Bonaparte dans une cage de fer, s’incline devant son ancien souverain",
+      "kind": "person",
+      "f": "Ney",
+      "frole": "maréchal qui se rallie à Napoléon",
+      "w": [
+        "Ney se rallie aux Cent-Jours et sera le seul maréchal exécuté pour trahison.",
+        "Murat règne à Naples et se retourne contre Napoléon.",
+        "Davout reste fidèle et commande à Paris en 1815.",
+        "Lannes est tué à Essling en 1809."
+      ]
+    },
+    {
+      "q": "Quel code Napoléon promulgue-t-il le 21 mars 1804 ?",
+      "o": [
+        "Le Code civil",
+        "Le Code pénal",
+        "Le Code de commerce",
+        "Le Code du travail"
+      ],
+      "a": 0,
+      "e": "le 21 mars 1804 ( ), Napoléon Bonaparte promulgue le Code civil français qui définit de nouveaux droits et obligations pour les Français",
+      "kind": "concept",
+      "w": [
+        "Le Code civil, dit Code Napoléon, est promulgué en 1804.",
+        "Le Code pénal est un autre code, non visé par cette date.",
+        "Le Code de commerce n'est pas celui promulgué en 1804.",
+        "Le Code du travail n'existe qu'au XXe siècle."
+      ]
+    },
+    {
+      "q": "Quelle institution financière Bonaparte instaure-t-il le 13 février 1800 ?",
+      "o": [
+        "La Banque de France",
+        "Le Conseil d'État",
+        "La Légion d'honneur",
+        "Les lycées"
+      ],
+      "a": 0,
+      "e": "il instaure la Banque de France",
+      "kind": "concept",
+      "w": [
+        "La Banque de France est créée en 1800 pour stabiliser le crédit.",
+        "Le Conseil d'État est créé la même année, mais par une autre décision.",
+        "La Légion d'honneur est instaurée en 1802.",
+        "Les lycées sont créés en 1802."
+      ]
+    },
+    {
+      "q": "Quelle réforme aboutit le 1er mai 1802 ?",
+      "o": [
+        "La création des lycées",
+        "La création des préfets",
+        "La création de la Banque de France",
+        "La création de la Légion d'honneur"
+      ],
+      "a": 0,
+      "e": "il lance une grande réforme qui aboutit le 1er mai 1802 ( ) à la création des lycées et de l'École militaire Saint-Cyr",
+      "kind": "event",
+      "w": [
+        "Les lycées et Saint-Cyr naissent de la réforme de l'enseignement.",
+        "Les préfets sont créés en 1800.",
+        "La Banque de France est créée en 1800.",
+        "La Légion d'honneur est instaurée en 1802, par une autre loi."
+      ]
+    },
+    {
+      "q": "Quelle défaite met fin à l'Empire napoléonien en 1815 ?",
+      "o": [
+        "Waterloo",
+        "Austerlitz",
+        "Iéna",
+        "Friedland"
+      ],
+      "a": 0,
+      "e": "la lourde défaite de Waterloo qui met fin à l'Empire napoléonien",
+      "kind": "event",
+      "w": [
+        "Waterloo, le 18 juin 1815, clôt les Cent-Jours.",
+        "Austerlitz est une victoire de 1805.",
+        "Iéna est une victoire de 1806.",
+        "Friedland est une victoire de 1807."
+      ]
+    },
+    {
+      "q": "Où Napoléon est-il exilé après son abdication de 1814 ?",
+      "o": [
+        "À l'île d'Elbe",
+        "À Sainte-Hélène",
+        "À Malte",
+        "En Corse"
+      ],
+      "a": 0,
+      "e": "et à se retirer à l'île d'Elbe",
+      "kind": "place",
+      "w": [
+        "Il devient prince souverain de l'île d'Elbe.",
+        "Sainte-Hélène est son exil définitif après 1815.",
+        "Malte est une île méditerranéenne britannique.",
+        "La Corse est son île natale."
+      ]
+    }
+  ]
+}

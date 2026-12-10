@@ -19,23 +19,24 @@
       ]
     },
     {
-      "q": "De quel empereur les signataires du traité sont-ils les fils ?",
+      "q": "Qui s'arroge la succession de son père en vertu de l'Ordinatio Imperii de 817 ?",
       "o": [
-        "Louis le Pieux",
-        "Charles Martel",
-        "Pépin le Bref",
-        "Clotaire II"
+        "Lothaire",
+        "Charles le Chauve",
+        "Louis le Germanique",
+        "Charles III le Gros"
       ],
       "a": 0,
-      "e": "par les trois fils survivants de Louis le Pieux, donc petits-fils de Charlemagne",
+      "e": "À la mort de Louis le Pieux, le 29 juin 840, son fils aîné, Lothaire, s'arroge sa succession en vertu de lOrdinatio Imperii de juillet 817.",
       "kind": "person",
       "w": [
-        "Louis le Pieux, mort en 840, laisse trois fils survivants.",
-        "Charlemagne est leur grand-père.",
-        "Pépin le Bref est leur arrière-grand-père.",
-        "Charles Martel est leur arrière-arrière-grand-père."
+        "Fils aîné, il invoque l'Ordinatio Imperii pour tout l'Empire.",
+        "Charles le Chauve reçoit la Francie occidentale, future France.",
+        "Louis le Germanique reçoit la Francie orientale, futur Saint Empire.",
+        "Charles III le Gros réunit l'Empire de façon éphémère."
       ],
-      "f": "Louis le Pieux"
+      "f": "Lothaire",
+      "frole": "fils aîné, revendique l'Empire"
     },
     {
       "q": "Quelle part reçoit Charles II le Chauve à Verdun ?",
@@ -92,22 +93,24 @@
       ]
     },
     {
-      "q": "Que reste-t-il du texte même du traité de Verdun ?",
+      "q": "Quel souverain récupère le royaume d'Italie en 875, à la mort de son neveu ?",
       "o": [
-        "Perdu",
-        "Conservé à Rome",
-        "Gravé sur un mur",
-        "Recopié dans les annales"
+        "Charles le Chauve",
+        "Lothaire",
+        "Louis le Germanique",
+        "Charles III le Gros"
       ],
       "a": 0,
-      "e": "Le texte du traité, perdu, ne nous est pas connu.",
-      "kind": "concept",
+      "e": "En 875, Charles le Chauve, roi de Francie occidentale, récupère le royaume d'Italie à la suite de la mort de son neveu Louis II.",
+      "kind": "person",
       "w": [
-        "Aucun exemplaire du texte n'a survécu.",
-        "Rome ne conserve pas ce traité.",
-        "Aucune inscription murale ne le reproduit.",
-        "Les annales en parlent, mais ne le recopient pas."
-      ]
+        "Roi de Francie occidentale, il récupère l'Italie en 875.",
+        "Lothaire, l'aîné, obtient la Francie médiane et le titre impérial.",
+        "Louis le Germanique reçoit la Francie orientale en 843.",
+        "Charles III le Gros récupère l'Italie en 879, puis l'Empire."
+      ],
+      "f": "Charles le Chauve",
+      "frole": "roi de Francie occidentale"
     },
     {
       "q": "Quel nom prend la Gaule après le traité de Verdun ?",
@@ -157,11 +160,13 @@
       "e": "une éphémère réunification sous le règne de Charles III le Gros",
       "kind": "person",
       "w": [
-        "Charles III le Gros réunit l'Empire de 885 à 888.",
-        "Charles le Chauve devient empereur en 875, sans réunifier.",
+        "Charles III le Gros réunit l'Empire de façon éphémère.",
+        "Charles le Chauve récupère l'Italie en 875, sans réunifier l'Empire.",
         "Lothaire II règne sur la Lotharingie.",
         "Louis le Germanique règne sur l'est."
-      ]
+      ],
+      "f": "Charles III le Gros",
+      "frole": "empereur, réunification éphémère"
     },
     {
       "q": "Quelles annales racontent le traité de Verdun ?",

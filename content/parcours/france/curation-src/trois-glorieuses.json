@@ -35,7 +35,8 @@
         "Louis-Philippe en profite pour régner.",
         "Napoléon III règne après 1848."
       ],
-      "f": "Charles X"
+      "f": "Charles X",
+      "frole": "roi, signe les ordonnances de Juillet"
     },
     {
       "q": "Quels jours les combats de Juillet ont-ils lieu ?",
@@ -71,7 +72,9 @@
         "Soult sert sous Louis-Philippe.",
         "Ney est fusillé en 1815.",
         "Gérard est un maréchal orléaniste."
-      ]
+      ],
+      "f": "Marmont",
+      "frole": "maréchal, commande la répression de Juillet"
     },
     {
       "q": "Quel palais est attaqué le 29 juillet 1830 ?",
@@ -107,7 +110,9 @@
         "Charles X abdique et part en exil.",
         "Henri V est le petit-fils écarté.",
         "Louis-Napoléon devient président en 1848."
-      ]
+      ],
+      "f": "Louis-Philippe Ier",
+      "frole": "roi, porté au pouvoir par la révolution de Juillet"
     },
     {
       "q": "Quel régime succède à la Seconde Restauration ?",

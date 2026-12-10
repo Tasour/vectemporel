@@ -11,8 +11,6 @@
       "answer": 0,
       "evidence": "Dagobert Ier ( ), né vers 600 et mort le 19 janvier 639, est un roi des Francs. Membre de la dynastie des Mérovingiens",
       "kind": "person",
-      "f": "Dagobert Ier",
-      "frole": "roi des Francs de 629 à 639",
       "why": {
         "Mérovingiens": "Dagobert appartient aux Mérovingiens.",
         "Carolingiens": "Les Carolingiens arrivent avec Pépin le Bref.",
@@ -32,6 +30,7 @@
       "evidence": "Fils de Clotaire II et de son épouse Bertrude, il est nommé par son père roi d'Austrasie en 623 pour satisfaire la noblesse locale, menée par le maire du palais Pépin de Landen et l'évêque Arnoul de Metz.",
       "kind": "person",
       "f": "Clotaire II",
+      "frole": "roi des Francs, père de Dagobert",
       "why": {
         "Clotaire II": "Dagobert est d'abord roi d'Austrasie, avant de régner sur tout le royaume.",
         "Chilpéric Ier": "Sigebert III est son fils, nommé roi d'Austrasie en 634.",
@@ -50,6 +49,8 @@
       "answer": 0,
       "evidence": "Fils de Clotaire II et de son épouse Bertrude, il est nommé par son père roi d'Austrasie en 623 pour satisfaire la noblesse locale, menée par le maire du palais Pépin de Landen et l'évêque Arnoul de Metz.",
       "kind": "person",
+      "f": "Pépin de Landen",
+      "frole": "maire du palais d'Austrasie",
       "why": {
         "Pépin de Landen": "Pépin de Landen, dit l'Ancien, est maire du palais d'Austrasie.",
         "Charles Martel": "Charles Martel est son arrière-petit-fils, au siècle suivant.",
@@ -140,6 +141,8 @@
       "answer": 0,
       "evidence": "Il passe à la postérité par la chanson populaire Le Bon Roi Dagobert, écrite à la fin du XVIIIe siècle, qui le met en scène aux côtés de son contemporain et proche conseiller, saint Éloi.",
       "kind": "person",
+      "f": "Éloi",
+      "frole": "orfèvre et conseiller du roi",
       "why": {
         "Éloi": "Saint Éloi est orfèvre, monétaire et conseiller du roi.",
         "Ouen": "Ouen est aussi un conseiller, mais la chanson ne le cite pas.",

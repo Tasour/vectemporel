@@ -39,24 +39,6 @@
       ]
     },
     {
-      "q": "Quel ministre gouverne de 1726 à 1743 ?",
-      "o": [
-        "Le cardinal de Fleury",
-        "Le duc de Bourbon",
-        "Le duc d'Orléans",
-        "Turgot"
-      ],
-      "a": 0,
-      "e": "puis c'est son ancien précepteur, le cardinal de Fleury de juin 1726 à janvier 1743",
-      "kind": "person",
-      "w": [
-        "Fleury, ancien précepteur du roi, gouverne dix-sept ans.",
-        "Le duc de Bourbon gouverne de 1723 à 1726.",
-        "Le duc d'Orléans assure la Régence jusqu'en 1723.",
-        "Turgot est ministre de Louis XVI."
-      ]
-    },
-    {
       "q": "Quel duché la France acquiert-elle sous Fleury ?",
       "o": [
         "Lorraine",
@@ -162,7 +144,9 @@
         "Fleury lui succède en 1726.",
         "Le duc d'Orléans meurt en 1723.",
         "Colbert meurt en 1683."
-      ]
+      ],
+      "f": "duc de Bourbon",
+      "frole": "ministre de 1723 à 1726"
     },
     {
       "q": "Pourquoi Louis XV est-il l'héritier du trône en 1715 ?",
@@ -180,6 +164,26 @@
         "Aucun testament ne le désigne.",
         "La succession est héréditaire.",
         "Il est arrière-petit-fils, pas fils, de Louis XIV."
+      ]
+    },
+    {
+      "q": "Quel ministre est le plus important du règne de Louis XV ?",
+      "o": [
+        "Choiseul",
+        "Fleury",
+        "Turgot",
+        "Mazarin"
+      ],
+      "a": 0,
+      "e": "dont le plus important est Choiseul",
+      "kind": "person",
+      "f": "Choiseul",
+      "frole": "ministre le plus influent du règne",
+      "w": [
+        "Choiseul conduit la diplomatie et prépare la guerre.",
+        "Fleury gouverne de 1726 à 1743.",
+        "Turgot sert sous Louis XVI.",
+        "Mazarin gouverne sous Louis XIV."
       ]
     }
   ]

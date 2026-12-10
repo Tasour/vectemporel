@@ -9,12 +9,12 @@
         "Carolingiens"
       ],
       "answer": 0,
-      "evidence": "opposant le royaume d'Angleterre de la dynastie Plantagenêt et le royaume de France de la dynastie des Valois",
+      "evidence": "le royaume de France de la dynastie des Valois",
       "kind": "person",
       "why": {
-        "Valois": "Les Valois règnent en France, les Plantagenêts en Angleterre.",
-        "Plantagenêts": "Les Ottoniens sont la dynastie germanique.",
-        "Bourbons": "Les Bourbons arrivent au pouvoir en 1589, et les Habsbourg règnent en Espagne et en Autriche.",
+        "Valois": "Les Valois règnent en France de 1328 à 1589.",
+        "Plantagenêts": "Les Plantagenêts sont la dynastie anglaise qui revendique la couronne.",
+        "Bourbons": "Les Bourbons arrivent au trône en 1589, après les Valois.",
         "Carolingiens": "Les Carolingiens ont disparu depuis 987."
       }
     },
@@ -127,10 +127,10 @@
       }
     },
     {
-      "question": "Quel roi de Navarre renonce à ses prétentions après Cocherel ?",
+      "question": "Qui renonce à ses prétentions au trône après la bataille de Cocherel ?",
       "options": [
         "Charles II le Mauvais",
-        "Charles le Sage",
+        "Charles V le Sage",
         "Jean II le Bon",
         "Philippe VI"
       ],
@@ -138,47 +138,52 @@
       "evidence": "au détriment de Charles II le Mauvais, qui renonce à ses prétentions",
       "kind": "person",
       "f": "Charles II le Mauvais",
+      "frole": "roi de Navarre, adversaire des Valois",
       "why": {
-        "Charles II le Mauvais": "Charles II le Mauvais, roi de Navarre, intrigue contre les Valois.",
-        "Charles le Sage": "Charles le Sage est le vainqueur de Cocherel.",
-        "Jean II le Bon": "Jean II le Bon est prisonnier à Londres.",
-        "Philippe VI": "Philippe VI est mort en 1350."
+        "Charles II le Mauvais": "Roi de Navarre, il intrigue contre les Valois et perd à Cocherel.",
+        "Charles V le Sage": "Vainqueur à Cocherel, il est sacré roi de France en 1364.",
+        "Jean II le Bon": "Capturé à Poitiers en 1356, il meurt prisonnier à Londres.",
+        "Philippe VI": "Premier Valois, il règne de 1328 à 1350."
       }
     },
     {
       "question": "Quel chef conduit la reconquête française dans les années 1370 ?",
       "options": [
         "Bertrand du Guesclin",
+        "Robert Knolles",
         "Jean de Luxembourg",
-        "Édouard de Woodstock",
-        "Jean II le Bon"
+        "Édouard de Woodstock"
       ],
       "answer": 0,
       "evidence": "Grâce à la stratégie de Bertrand du Guesclin, les armées françaises reprennent une grande partie des territoires cédés aux Anglais.",
       "kind": "person",
+      "f": "Bertrand du Guesclin",
+      "frole": "chef de la reconquête française",
       "why": {
-        "Bertrand du Guesclin": "Du Guesclin pratique la guerre d'usure et reprend les places.",
-        "Jean de Luxembourg": "Jean de Luxembourg est un seigneur bourguignon.",
-        "Édouard de Woodstock": "Édouard de Woodstock, le Prince Noir, est anglais.",
-        "Jean II le Bon": "Jean II est mort en captivité en 1364."
+        "Bertrand du Guesclin": "Il pratique la guerre d'usure et reprend les places cédées.",
+        "Robert Knolles": "Capitaine anglais, il doit se replier devant cette stratégie.",
+        "Jean de Luxembourg": "Roi de Bohême, il meurt à Crécy en 1346.",
+        "Édouard de Woodstock": "Le Prince Noir mène les chevauchées anglaises depuis Bordeaux."
       }
     },
     {
-      "question": "Quelle épidémie interrompt brièvement les hostilités ?",
+      "question": "Qui relève le siège d'Orléans en 1429 et permet le sacre de Charles VII ?",
       "options": [
-        "La peste noire",
-        "Le choléra",
-        "La variole",
-        "La dysenterie"
+        "Jeanne d'Arc",
+        "Dunois",
+        "La Hire",
+        "Barbazan"
       ],
       "answer": 0,
-      "evidence": "Cette période est marquée par un bref arrêt des hostilités à cause de l'épidémie de la peste noire",
-      "kind": "event",
+      "evidence": "L'intervention de Jeanne d'Arc en 1429, notamment lors du siège d’Orléans, redonne espoir aux Français, permettant au Dauphin d'être finalement couronné à Reims sous le nom de Charles VII.",
+      "kind": "person",
+      "f": "Jeanne d'Arc",
+      "frole": "cheffe de guerre, libératrice d'Orléans",
       "why": {
-        "La peste noire": "La peste noire frappe la France à partir de 1348.",
-        "Le choléra": "Le choléra apparaît au XIXe siècle.",
-        "La variole": "La variole ne provoque pas d'arrêt des combats.",
-        "La dysenterie": "La dysenterie frappe les armées en campagne, sans trêve officielle."
+        "Jeanne d'Arc": "Elle délivre Orléans en 1429 et fait sacrer Charles VII à Reims.",
+        "Dunois": "Capitaine français, il harcèle l'ennemi avec La Hire.",
+        "La Hire": "Il taille en pièces l'armée anglaise à Gerberoy en 1435.",
+        "Barbazan": "Capitaine français cité parmi ceux qui multiplient les coups de main."
       }
     }
   ]

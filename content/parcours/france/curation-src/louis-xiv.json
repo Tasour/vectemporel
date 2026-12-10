@@ -70,7 +70,9 @@
         "Mazarin gère les affaires avant 1661.",
         "Fouquet est disgracié en 1661.",
         "Louvois réforme l'armée."
-      ]
+      ],
+      "f": "Colbert",
+      "frole": "ministre des finances"
     },
     {
       "q": "Quel édit Louis XIV révoque-t-il en 1685 ?",
@@ -109,24 +111,6 @@
       ]
     },
     {
-      "q": "Quel âge Louis XIV a-t-il à la mort de son père ?",
-      "o": [
-        "Quelques mois avant son cinquième anniversaire",
-        "Dix ans",
-        "Deux ans",
-        "Quinze ans"
-      ],
-      "a": 0,
-      "e": "quelques mois avant son cinquième anniversaire, ce qui fait de lui l'un des plus jeunes rois de France",
-      "kind": "number",
-      "w": [
-        "Il a quatre ans et huit mois environ.",
-        "Dix ans serait pour un autre avènement.",
-        "Deux ans est trop jeune.",
-        "Quinze ans correspond à sa majorité."
-      ]
-    },
-    {
       "q": "Quel projet politique Louis XIV poursuit-il ?",
       "o": [
         "Un absolutisme de droit divin",
@@ -161,7 +145,8 @@
         "La Vallière se retire au couvent en 1674.",
         "Marie Mancini est un amour de jeunesse."
       ],
-      "f": "Madame de Maintenon"
+      "f": "Madame de Maintenon",
+      "frole": "épouse morganatique influente"
     },
     {
       "q": "Quelles révoltes s'éteignent sous le règne de Louis XIV ?",
@@ -179,6 +164,26 @@
         "Les guerres de Religion s'achèvent en 1598.",
         "Les révoltes coloniales sont marginales.",
         "La guerre civile anglaise est un événement étranger."
+      ]
+    },
+    {
+      "q": "Qui construit la ceinture de fortifications du pré carré ?",
+      "o": [
+        "Vauban",
+        "Louvois",
+        "Colbert",
+        "Mansart"
+      ],
+      "a": 0,
+      "e": "protégées par la « ceinture de fer » de Vauban, qui fortifie les villes conquises",
+      "kind": "person",
+      "f": "Vauban",
+      "frole": "ingénieur des fortifications",
+      "w": [
+        "Vauban fortifie les villes conquises pour le pré carré.",
+        "Louvois est secrétaire d'État à la guerre.",
+        "Colbert tient les finances.",
+        "Mansart est architecte à Versailles."
       ]
     }
   ]

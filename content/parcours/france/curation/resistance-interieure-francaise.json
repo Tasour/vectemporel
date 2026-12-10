@@ -30,6 +30,7 @@
       "evidence": "La création du Conseil national de la Résistance (CNR) par Jean Moulin, le 27 mai 1943",
       "kind": "person",
       "f": "Jean Moulin",
+      "frole": "résistant, crée le CNR en 1943",
       "why": {
         "Jean Moulin": "Moulin fédère les mouvements en 1943.",
         "Jacques Bingen": "Bingen crée les FFI en 1944.",
@@ -66,6 +67,8 @@
       "answer": 0,
       "evidence": "puis celle des Forces françaises de l'intérieur (FFI) par Jacques Bingen, le 1 février 1944",
       "kind": "person",
+      "f": "Jacques Bingen",
+      "frole": "résistant, organise les FFI",
       "why": {
         "Jacques Bingen": "Bingen organise les FFI en 1944.",
         "Jean Moulin": "Moulin meurt en 1943.",
@@ -128,21 +131,23 @@
       }
     },
     {
-      "question": "Où partent les grèves patriotiques d'octobre 1942 ?",
+      "question": "Qui succède à Jean Moulin à la présidence du CNR ?",
       "options": [
-        "D'un atelier SNCF à Oullins",
-        "D'une usine Renault à Boulogne",
-        "D'une mine du Nord",
-        "D'un chantier naval de Toulon"
+        "Georges Bidault",
+        "Jacques Bingen",
+        "Pierre Brossolette",
+        "Christian Pineau"
       ],
       "answer": 0,
-      "evidence": "les grèves patriotiques d'octobre 1942 en France partent d'un atelier SNCF à Oullins, près de Lyon",
-      "kind": "place",
+      "evidence": "Georges Bidault lui succède, comme président du CNR, mais celui-ci ne se réunit plus jamais en séance plénière.",
+      "kind": "person",
+      "f": "Georges Bidault",
+      "frole": "président du CNR après Jean Moulin",
       "why": {
-        "D'un atelier SNCF à Oullins": "Oullins, près de Lyon, déclenche le mouvement.",
-        "D'une usine Renault à Boulogne": "Boulogne-Billancourt est un bastion ouvrier, sans ce rôle ici.",
-        "D'une mine du Nord": "Le Nord connaît la grève de 1941.",
-        "D'un chantier naval de Toulon": "Toulon vit le sabordage de 1942."
+        "Georges Bidault": "Bidault prend la présidence du CNR après Moulin.",
+        "Jacques Bingen": "Bingen organise les FFI.",
+        "Pierre Brossolette": "Brossolette est un envoyé de la France libre.",
+        "Christian Pineau": "Pineau est un envoyé de la France libre."
       }
     },
     {

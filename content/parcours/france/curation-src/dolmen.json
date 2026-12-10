@@ -111,22 +111,24 @@
       ]
     },
     {
-      "q": "De quelle longueur sont les grands coffres mégalithiques ?",
+      "q": "Qui semble avoir employé le terme « dolmin » avant l'invention du mot « dolmen » ?",
       "o": [
-        "3 m de longueur",
-        "10 m de longueur",
-        "50 cm de longueur",
-        "20 m de longueur"
+        "Théophile-Malo de La Tour d'Auvergne-Corret",
+        "Pierre Jean-Baptiste Legrand d'Aussy",
+        "Jacques Cambry",
+        "Gabriel Camps"
       ],
       "a": 0,
-      "e": "de grands coffres mégalithiques dépassant rarement 3 m de longueur",
-      "kind": "number",
+      "e": "Il semble que Théophile-Malo de La Tour d'Auvergne-Corret soit le premier à avoir utilisé le terme « dolmin » pour désigner un monument",
+      "kind": "person",
       "w": [
-        "Ils dépassent rarement 3 mètres.",
-        "10 mètres concernerait les allées couvertes.",
-        "50 centimètres est trop petit pour un coffre.",
-        "20 mètres correspondrait à un monument exceptionnel."
-      ]
+        "La Tour d'Auvergne-Corret aurait employé « dolmin » avant 1805.",
+        "Legrand d'Aussy reprend « dolmine » en 1799 devant l'Institut.",
+        "Jacques Cambry impose l'orthographe « dolmen » en 1805.",
+        "Gabriel Camps décrit en 1962 les coffres mégalithiques de Kabylie."
+      ],
+      "f": "Théophile-Malo de La Tour d'Auvergne-Corret",
+      "frole": "premier auteur présumé du mot « dolmin »"
     },
     {
       "q": "Dans quel pays le mot « dolmen » s'est-il diffusé ?",
@@ -147,22 +149,24 @@
       ]
     },
     {
-      "q": "Quel type de dolmen possède plusieurs chambres latérales ?",
+      "q": "Quel érudit reprend le terme « dolmin » sous la forme « dolmine » en 1799 ?",
       "o": [
-        "Les dolmens à chambres latérales",
-        "Les allées couvertes",
-        "Les dolmens simples",
-        "Les cromlechs"
+        "Pierre Jean-Baptiste Legrand d'Aussy",
+        "Théophile-Malo de La Tour d'Auvergne-Corret",
+        "Jacques Cambry",
+        "Gabriel Camps"
       ],
       "a": 0,
-      "e": "les dolmens à chambres latérales, plusieurs chambres sont placées de chaque côté du couloir",
-      "kind": "concept",
+      "e": "Le terme « dolmin » est repris sous la forme « dolmine » par Pierre Jean-Baptiste Legrand d'Aussy le 25 février 1799",
+      "kind": "person",
       "w": [
-        "Les chambres se répartissent de part et d'autre du couloir.",
-        "L'allée couverte a une chambre unique très allongée.",
-        "Le dolmen simple n'a qu'une chambre.",
-        "Le cromlech est un cercle de pierres."
-      ]
+        "Legrand d'Aussy lit en 1799 son ouvrage sur les sépultures nationales.",
+        "La Tour d'Auvergne-Corret aurait employé « dolmin » le premier.",
+        "Jacques Cambry fixe l'orthographe « dolmen » en 1805.",
+        "Gabriel Camps étudie les dolmens de Grande Kabylie en 1962."
+      ],
+      "f": "Pierre Jean-Baptiste Legrand d'Aussy",
+      "frole": "érudit qui reprend le mot « dolmine » en 1799"
     },
     {
       "q": "Quel monument breton est cité comme exemple de dolmen ?",

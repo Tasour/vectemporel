@@ -84,6 +84,7 @@
       "evidence": "Elle est mise en place par Charles de Gaulle, qui en est élu premier président.",
       "kind": "person",
       "f": "Charles de Gaulle",
+      "frole": "général, fonde le régime en 1958",
       "why": {
         "Charles de Gaulle": "De Gaulle fonde le régime et le préside.",
         "René Coty": "Coty transmet les pouvoirs.",
@@ -110,21 +111,23 @@
       }
     },
     {
-      "question": "Quel référendum constitutionnel a lieu en 2000 ?",
+      "question": "Qui succède à Charles de Gaulle à la présidence en 1969 ?",
       "options": [
-        "Référendum constitutionnel de 2000",
-        "Référendum de 1962",
-        "Référendum de 1969",
-        "Référendum de 2005"
+        "Georges Pompidou",
+        "Michel Debré",
+        "Alain Poher",
+        "François Mitterrand"
       ],
       "answer": 0,
-      "evidence": "à la suite du référendum constitutionnel de 2000",
-      "kind": "event",
+      "evidence": "Il est alors remplacé par Georges Pompidou qui est un ancien collaborateur du général de Gaulle.",
+      "kind": "person",
+      "f": "Georges Pompidou",
+      "frole": "ancien collaborateur de de Gaulle, président en 1969",
       "why": {
-        "Référendum constitutionnel de 2000": "2000 : le mandat présidentiel passe à cinq ans.",
-        "Référendum de 1962": "Le septennat datait de 1873.",
-        "Référendum de 1969": "La proportionnelle date de 1986.",
-        "Référendum de 2005": "Les femmes votent depuis 1944."
+        "Georges Pompidou": "Pompidou est président de 1969 à 1974.",
+        "Michel Debré": "Debré rédige la Constitution de 1958.",
+        "Alain Poher": "Poher assure l'intérim en 1969 et en 1974.",
+        "François Mitterrand": "Mitterrand est battu par de Gaulle en 1965."
       }
     },
     {
@@ -164,21 +167,23 @@
       }
     },
     {
-      "question": "À quoi les putschistes de 1958 en appellent-ils ?",
+      "question": "Qui conduit l'équipe qui rédige la Constitution de 1958 ?",
       "options": [
-        "Général Charles de Gaulle",
-        "Départ de de Gaulle",
-        "Indépendance de l’Algérie",
-        "Assemblée constituante"
+        "Michel Debré",
+        "Charles de Gaulle",
+        "Georges Pompidou",
+        "François Mitterrand"
       ],
       "answer": 0,
-      "evidence": "Les putschistes en appellent au retour au pouvoir du général Charles de Gaulle.",
-      "kind": "event",
+      "evidence": "la Constitution de 1958 est rédigée sous l'autorité du Gouvernement par une équipe conduite par Michel Debré (Garde des Sceaux et futur Premier ministre)",
+      "kind": "person",
+      "f": "Michel Debré",
+      "frole": "Garde des Sceaux, rédige la Constitution de 1958",
       "why": {
-        "Général Charles de Gaulle": "La crise du 13 mai 1958 ramène de Gaulle.",
-        "Départ de de Gaulle": "Mai 68 vient après.",
-        "Indépendance de l’Algérie": "Suez date de 1956.",
-        "Assemblée constituante": "1969 est son départ."
+        "Michel Debré": "Debré est Garde des Sceaux puis Premier ministre.",
+        "Charles de Gaulle": "de Gaulle met en place la Cinquième République.",
+        "Georges Pompidou": "Pompidou lui succède à la présidence en 1969.",
+        "François Mitterrand": "Mitterrand est battu à l'élection de 1965."
       }
     }
   ]

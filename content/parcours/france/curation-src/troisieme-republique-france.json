@@ -111,22 +111,24 @@
       ]
     },
     {
-      "q": "Quel historien parle d'une forte identité démocratique ?",
+      "q": "Qui domine les premiers gouvernements républicains de 1879 à 1885 ?",
       "o": [
-        "Philip Nord",
-        "Ernest Lavisse",
-        "Michel Cordillot",
-        "Vincent Duclert"
+        "Jules Ferry",
+        "Léon Gambetta",
+        "Georges Clemenceau",
+        "Jules Grévy"
       ],
       "a": 0,
-      "e": "La constitue ce que Philip Nord a appelé",
+      "e": "Jules Ferry est la personnalité dominante des premiers gouvernements républicains de 1879 à 1885, chargé soit de l'Instruction publique, soit des Affaires étrangères.",
       "kind": "person",
       "w": [
-        "Nord analyse le modèle républicain français.",
-        "Lavisse écrit une histoire générale.",
-        "Cordillot étudie les insurrections.",
-        "Duclert travaille sur l'affaire Dreyfus."
-      ]
+        "Ferry cumule Instruction publique et Affaires étrangères.",
+        "Gambetta dirige l'Union républicaine.",
+        "Clemenceau anime les radicaux.",
+        "Grévy est élu président de la République en 1879."
+      ],
+      "f": "Jules Ferry",
+      "frole": "figure dominante des gouvernements républicains"
     },
     {
       "q": "Quelle réforme sociale naît sous le Front populaire ?",
@@ -147,22 +149,24 @@
       ]
     },
     {
-      "q": "Combien de régimes la France a-t-elle connus en quatre-vingts ans ?",
+      "q": "Qui est nommé chef du pouvoir exécutif le 17 février 1871 ?",
       "o": [
-        "Sept",
-        "Trois",
-        "Cinq",
-        "Douze"
+        "Adolphe Thiers",
+        "Jules Grévy",
+        "Jules Ferry",
+        "Léon Gambetta"
       ],
       "a": 0,
-      "e": "la France vient de connaître, en 80 ans, sept régimes politiques",
-      "kind": "number",
+      "e": "Le 17 février 1871, Adolphe Thiers, ancien ministre de l'Intérieur de Louis-Philippe, est nommé chef du pouvoir exécutif de la République française à une quasi-unanimité",
+      "kind": "person",
       "w": [
-        "Sept régimes de 1789 à 1870.",
-        "Trois serait trop peu.",
-        "Cinq sous-estime l'instabilité.",
-        "Douze dépasse la réalité."
-      ]
+        "Thiers gouverne en attendant que l'Assemblée choisisse le régime.",
+        "Grévy est élu président de l'Assemblée le 16 février 1871.",
+        "Ferry devient la figure dominante des gouvernements de 1879.",
+        "Gambetta proclame la République à l'hôtel de ville en 1870."
+      ],
+      "f": "Adolphe Thiers",
+      "frole": "chef du pouvoir exécutif, pacte de Bordeaux"
     },
     {
       "q": "Combien de régimes de type monarchique la France a-t-elle connus en quatre-vingts ans ?",

@@ -109,21 +109,23 @@
       ]
     },
     {
-      "q": "Sur quel royaume les Capétiens ont-ils aussi régné ?",
+      "q": "Qui est élu roi des Francs en 987 grâce au soutien de l'archevêque Adalbéron ?",
       "o": [
-        "Portugal",
-        "L'Écosse",
-        "La Russie",
-        "La Suède"
+        "Hugues Capet",
+        "Eudes",
+        "Robert Ier",
+        "Philippe II Auguste"
       ],
       "a": 0,
-      "e": "le royaume de Portugal",
-      "kind": "place",
+      "e": "En 987, le duc des Francs Hugues Capet est élu roi au détriment du prétendant carolingien Charles de Basse-Lotharingie, oncle du défunt roi Louis V le Fainéant, grâce au soutien actif d'Adalbéron, l'archevêque de Reims.",
+      "kind": "person",
+      "f": "Hugues Capet",
+      "frole": "élu en 987, fondateur de la dynastie capétienne",
       "w": [
-        "Le Portugal est gouverné par une branche capétienne.",
-        "L'Écosse reste indépendante de cette famille.",
-        "La Russie relève des Riourikides puis des Romanov.",
-        "La Suède est gouvernée par d'autres dynasties."
+        "Élu en 987, il fonde la dynastie qui règne jusqu'en 1792.",
+        "Eudes, roi robertien, est un fils de Robert le Fort.",
+        "Robert Ier, second roi robertien, précède Hugues Capet.",
+        "Philippe II Auguste est le dernier roi élu du vivant de son père."
       ]
     },
     {
@@ -132,18 +134,19 @@
         "Louis-Philippe",
         "Charles X",
         "Louis XVIII",
-        "Henri V"
+        "Louis XVI"
       ],
       "a": 0,
       "e": "Louis-Philippe (quatrième maison capétienne d’Orléans) est le dernier souverain de la dynastie en France.",
       "kind": "person",
       "w": [
         "Louis-Philippe, de la branche d'Orléans, règne jusqu'en 1848.",
-        "Charles X est le dernier Bourbon sacré, en 1825.",
-        "Louis XVIII meurt en 1824.",
-        "Henri V est un prétendant, jamais roi."
+        "Charles X est chassé par les Trois Glorieuses de juillet 1830.",
+        "Louis XVIII règne de 1814 à 1824, avec l'interruption des Cent-Jours.",
+        "Louis XVI, dernier monarque absolu, est exécuté en 1793."
       ],
-      "f": "Louis-Philippe"
+      "f": "Louis-Philippe",
+      "frole": "dernier souverain capétien à régner en France"
     },
     {
       "q": "Quelle branche capétienne règne de 1328 à 1589 ?",
@@ -164,21 +167,23 @@
       ]
     },
     {
-      "q": "En quelle année Robert le Fort meurt-il ?",
+      "q": "Quel petit-fils de Philippe Auguste met fin au conflit avec les Plantagenêt ?",
       "o": [
-        "866",
-        "888",
-        "987",
-        "911"
+        "Louis IX",
+        "Louis VIII le Lion",
+        "Philippe IV le Bel",
+        "Louis VII le Jeune"
       ],
       "a": 0,
-      "e": "Robert le Fort, marquis de Neustrie mort en 866",
-      "kind": "date",
+      "e": "Petit-fils de Philippe Auguste, Louis IX signe enfin la paix avec les Plantagenêt.",
+      "kind": "person",
+      "f": "Louis IX",
+      "frole": "petit-fils de Philippe Auguste, artisan de la paix avec les Plantagenêt",
       "w": [
-        "866 : Robert le Fort meurt en combattant les Vikings.",
-        "888 est l'élection d'Eudes, son fils.",
-        "987 est l'avènement d'Hugues Capet.",
-        "911 est le traité de Saint-Clair avec Rollon."
+        "Petit-fils de Philippe Auguste, il signe la paix avec les Plantagenêt.",
+        "Louis VIII le Lion, fils de Philippe Auguste, soumet le Poitou et la Saintonge.",
+        "Philippe IV le Bel, dernier des grands Capétiens directs, règne de 1285 à 1314.",
+        "Louis VII le Jeune, père de Philippe Auguste, participe à la deuxième croisade."
       ]
     }
   ]

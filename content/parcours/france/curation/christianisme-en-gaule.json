@@ -96,18 +96,20 @@
       "question": "Quel roi franc reçoit le baptême vers l'an 500 ?",
       "options": [
         "Clovis",
-        "Clotaire",
-        "Dagobert",
-        "Chilpéric"
+        "Louis IX",
+        "Philippe le Bel",
+        "Louis XVI"
       ],
       "answer": 0,
       "evidence": "À la fin du Ve siècle, l'occupation des Francs affecte un temps l'implantation chrétienne dans les régions où ils s'installent, mais le baptême de leur roi Clovis vers l'an 500 favorise la fusion de ce peuple germanique avec le peuple gallo-romain sous le couvert du christianisme nicéen de la Gaule.",
       "kind": "person",
+      "f": "Clovis",
+      "frole": "roi franc baptisé vers l'an 500",
       "why": {
-        "Clovis": "Clovis, roi des Francs, se fait baptiser vers 500, peut-être à Reims.",
-        "Clotaire": "Clotaire succède à Clovis et règne de 511 à 561.",
-        "Dagobert": "Dagobert règne au VIIe siècle, longtemps après le baptême.",
-        "Chilpéric": "Chilpéric règne au VIe siècle, après Clovis."
+        "Clovis": "Clovis reçoit le baptême vers l'an 500.",
+        "Louis IX": "Louis IX fait rassembler les Grandes Chroniques de France.",
+        "Philippe le Bel": "Philippe le Bel affronte le pape au début du XIVe siècle.",
+        "Louis XVI": "Louis XVI accepte en 1790 la constitution civile du clergé."
       }
     },
     {
@@ -147,21 +149,23 @@
       }
     },
     {
-      "question": "Quel siècle marque une forte expansion chrétienne en Gaule franque ?",
+      "question": "Quel roi place la France sous la protection de la Vierge Marie en 1638 ?",
       "options": [
-        "Le VIIe siècle",
-        "Le IIe siècle",
-        "Le IVe siècle",
-        "Le Xe siècle"
+        "Louis XIII",
+        "Louis XIV",
+        "Louis IX",
+        "Philippe le Bel"
       ],
       "answer": 0,
-      "evidence": "Le VIIe siècle est une période importante, pour l'Europe comme pour la Gaule franque, de pénétration et d'expansion chrétienne.",
-      "kind": "event",
+      "evidence": "Le développement du culte marial en France voit son couronnement à l'occasion du vœu de Louis XIII en 1638 au cours duquel la Vierge Marie est proclamée sainte patronne de la France.",
+      "kind": "person",
+      "f": "Louis XIII",
+      "frole": "roi du vœu de 1638",
       "why": {
-        "Le VIIe siècle": "Le VIIe siècle voit se développer les paroisses rurales.",
-        "Le IIe siècle": "Le IIe siècle est celui des premières communautés urbaines.",
-        "Le IVe siècle": "Le IVe siècle est celui de la conversion de l'Empire.",
-        "Le Xe siècle": "Le Xe siècle est celui de la réforme monastique clunisienne."
+        "Louis XIII": "Louis XIII voue la France à la Vierge Marie en 1638.",
+        "Louis XIV": "Louis XIV veut faire disparaître le protestantisme du royaume.",
+        "Louis IX": "Louis IX fait rassembler les Grandes Chroniques de France.",
+        "Philippe le Bel": "Philippe le Bel s'oppose au pape sur la primauté du pouvoir."
       }
     },
     {

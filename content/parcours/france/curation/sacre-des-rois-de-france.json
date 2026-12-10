@@ -19,21 +19,23 @@
       }
     },
     {
-      "question": "Quel évêque conduit le premier sacre de Pépin le Bref ?",
+      "question": "Quel archevêque conduit le premier sacre de Pépin le Bref à Soissons ?",
       "options": [
         "Boniface",
-        "Étienne II",
-        "Hincmar",
-        "Léon III"
+        "Hincmar de Reims",
+        "Adalbéron",
+        "saint Remi"
       ],
       "answer": 0,
       "evidence": "Il est sacré une première fois en mars 752 par une assemblée d'évêques du royaume des Francs réunie à Soissons et sans doute conduite par l'archevêque de Mayence, Boniface.",
       "kind": "person",
+      "f": "Boniface",
+      "frole": "archevêque de Mayence, premier sacre de 752",
       "why": {
-        "Boniface": "Boniface, archevêque de Mayence, évangélise la Germanie.",
-        "Étienne II": "Remi baptise Clovis, deux siècles et demi plus tôt.",
-        "Hincmar": "Étienne II préside le second sacre, en 754.",
-        "Léon III": "Hincmar écrit au IXe siècle."
+        "Boniface": "Archevêque de Mayence, il conduit sans doute le premier sacre, à Soissons en 752.",
+        "Hincmar de Reims": "Il rédige l'ordo du sacre de Charles le Chauve, à Orléans en 848.",
+        "Adalbéron": "Archevêque de Reims, il sacre Hugues Capet à Noyon en 987.",
+        "saint Remi": "Il baptise Clovis à Reims en 496, modèle de l'onction des rois."
       }
     },
     {
@@ -66,6 +68,7 @@
       "evidence": "Le premier monarque français à être couronné et sacré dans la cathédrale de Reims est Louis le Pieux en octobre 816.",
       "kind": "person",
       "f": "Louis le Pieux",
+      "frole": "premier roi sacré à Reims, en 816",
       "why": {
         "Louis le Pieux": "Louis le Pieux, fils de Charlemagne, inaugure le sacre à Reims.",
         "Charlemagne": "Charlemagne est couronné à Rome en 800.",
@@ -77,18 +80,18 @@
       "question": "Quel roi des Francs est baptisé à Reims par saint Remi ?",
       "options": [
         "Clovis Ier",
-        "Clotaire",
-        "Childéric III",
-        "Dagobert"
+        "Dagobert Ier",
+        "Charlemagne",
+        "Louis le Pieux"
       ],
       "answer": 0,
       "evidence": "Cela fut lié au premier roi de tous les Francs, Clovis Ier, baptisé en 496 (ou 499) par l'archevêque saint Remi à Reims.",
       "kind": "person",
       "why": {
-        "Clovis Ier": "Clovis Ier est baptisé à Reims, modèle des sacres futurs.",
-        "Clotaire": "Clotaire est son fils, mort en 561.",
-        "Childéric III": "Childéric III est le dernier Mérovingien, déposé en 751.",
-        "Dagobert": "Dagobert est enterré à Saint-Denis, au VIIe siècle."
+        "Clovis Ier": "Baptisé à Reims par saint Remi, il est le premier roi franc chrétien.",
+        "Dagobert Ier": "Roi mérovingien, son trône et son sceptre servent aux sacres.",
+        "Charlemagne": "Sa couronne sert au couronnement des rois de France à Reims.",
+        "Louis le Pieux": "Premier roi sacré à Reims, en octobre 816."
       }
     },
     {
@@ -115,16 +118,18 @@
         "Charles X",
         "Louis XVIII",
         "Louis-Philippe",
-        "Napoléon III"
+        "Henri IV"
       ],
       "answer": 0,
       "evidence": "Le dernier sacre d'un roi de France fut celui de Charles X de France le 29 mai 1825 dans la cathédrale de Reims, où trente-trois souverains ont été sacrés en un peu plus de 1000 ans.",
       "kind": "person",
+      "f": "Charles X",
+      "frole": "dernier roi sacré à Reims, en 1825",
       "why": {
         "Charles X": "Charles X est sacré à Reims en 1825, dernier de la série.",
         "Louis XVIII": "Louis XVIII n'a jamais été sacré.",
-        "Louis-Philippe": "Louis-Philippe est un roi des Français, non sacré.",
-        "Napoléon III": "Napoléon III est empereur, non sacré à Reims."
+        "Louis-Philippe": "Il accède au trône en renonçant au sacre.",
+        "Henri IV": "Sacré à Chartres en 1594, Reims étant alors aux mains de la Ligue."
       }
     },
     {

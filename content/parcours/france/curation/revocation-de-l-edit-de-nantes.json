@@ -49,6 +49,8 @@
       "answer": 0,
       "evidence": "En annulant l'édit par lequel Henri IV, en 1598, avait octroyé une certaine liberté de culte",
       "kind": "person",
+      "f": "Henri IV",
+      "frole": "roi qui accorde la liberté de culte",
       "why": {
         "Henri IV": "Henri IV signe l'édit de Nantes en 1598.",
         "Henri III": "Henri III est assassiné en 1589.",
@@ -85,6 +87,8 @@
       "answer": 0,
       "evidence": "Le cardinal de Richelieu, Premier ministre de 1624 à 1642, respecta les clauses religieuses",
       "kind": "person",
+      "f": "Richelieu",
+      "frole": "ministre pragmatique",
       "why": {
         "Richelieu": "Richelieu ménage les huguenots pour sa politique étrangère.",
         "Colbert": "Colbert applique la politique économique de Louis XIV.",

@@ -12,7 +12,7 @@
       "e": "Il fut la résidence principale des rois de France Louis XIV, Louis XV et Louis XVI",
       "kind": "person",
       "f": "Louis XIV",
-      "frole": "roi qui installe la cour à Versailles",
+      "frole": "roi qui fait de Versailles sa résidence",
       "w": [
         "Louis XIV y installe la cour en 1682.",
         "François Ier règne au XVIe siècle.",
@@ -72,24 +72,6 @@
         "815 hectares, c'est le parc actuel.",
         "93 hectares correspondent aux jardins.",
         "8000 hectares étaient la surface avant la Révolution."
-      ]
-    },
-    {
-      "q": "Combien de pièces compte le château de Versailles ?",
-      "o": [
-        "2300",
-        "700",
-        "5000",
-        "1200"
-      ],
-      "a": 0,
-      "e": "répartis en 2300 pièces dont 1000 sont affectées au musée national des châteaux de Versailles et de Trianon",
-      "kind": "date",
-      "w": [
-        "2300 pièces, dont 1000 pour le musée.",
-        "700 serait trop peu.",
-        "1000 est le nombre de pièces du musée.",
-        "5000 dépasse la réalité."
       ]
     },
     {
@@ -165,21 +147,43 @@
       ]
     },
     {
-      "q": "Quelle fête est commémorée par une procession à Versailles ?",
+      "q": "Qui triple la superficie du château de Versailles ?",
       "o": [
-        "L'Assomption",
-        "La Saint-Louis",
-        "Pâques",
-        "La Pentecôte"
+        "Le Vau",
+        "Jules Hardouin-Mansart",
+        "André Le Nôtre",
+        "Charles Le Brun"
       ],
       "a": 0,
-      "e": "Le 15 août, fête de l'Assomption, est commémoré par une grande procession",
-      "kind": "event",
+      "e": "Le Vau tripla la superficie du château",
+      "kind": "person",
+      "f": "Le Vau",
+      "frole": "architecte qui agrandit le château",
       "w": [
-        "Le 15 août, l'Assomption, donne lieu à une procession.",
-        "La Saint-Louis est le 25 août.",
-        "Pâques ne suit pas ce cérémonial.",
-        "La Pentecôte n'est pas mentionnée."
+        "Le Vau triple la superficie du château sous Louis XIV.",
+        "Mansart dirige ensuite les travaux.",
+        "Le Nôtre dessine les jardins.",
+        "Le Brun dirige la décoration intérieure."
+      ]
+    },
+    {
+      "q": "Qui dirige les travaux qui donnent au château son aspect actuel ?",
+      "o": [
+        "Jules Hardouin-Mansart",
+        "Le Vau",
+        "André Le Nôtre",
+        "Charles Le Brun"
+      ],
+      "a": 0,
+      "e": "Sous la direction de Jules Hardouin-Mansart, le château prend les aspects ce que nous lui connaissons aujourd’hui.",
+      "kind": "person",
+      "f": "Jules Hardouin-Mansart",
+      "frole": "architecte de Versailles",
+      "w": [
+        "Mansart donne au château son aspect classique.",
+        "Le Vau a d'abord triplé la superficie.",
+        "Le Nôtre est le jardinier.",
+        "Le Brun est le peintre décorateur."
       ]
     }
   ]

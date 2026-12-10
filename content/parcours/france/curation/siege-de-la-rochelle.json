@@ -12,6 +12,7 @@
       "evidence": "Le siège de La Rochelle, ordonné par Louis XIII et commandé par le cardinal de Richelieu",
       "kind": "person",
       "f": "Louis XIII",
+      "frole": "roi qui ordonne le siège",
       "why": {
         "Louis XIII": "Louis XIII ordonne le siège, Richelieu le commande.",
         "Louis XIV": "Louis XIV est enfant en 1627.",
@@ -30,6 +31,8 @@
       "answer": 0,
       "evidence": "commandé par le cardinal de Richelieu, principal ministre du roi",
       "kind": "person",
+      "f": "Richelieu",
+      "frole": "ministre qui commande le siège",
       "why": {
         "Richelieu": "Richelieu dirige la politique de Louis XIII.",
         "Mazarin": "Mazarin lui succède en 1642.",
@@ -84,6 +87,8 @@
       "answer": 0,
       "evidence": "George Villiers, duc de Buckingham, quitte le port de Portsmouth avec 110 vaisseaux et 8000 hommes",
       "kind": "person",
+      "f": "duc de Buckingham",
+      "frole": "duc anglais débarqué sur l'île de Ré",
       "why": {
         "duc de Buckingham": "Buckingham commande l'expédition de secours anglais.",
         "Le duc de Buckinghamshire": "Le titre de Buckinghamshire n'existe pas ainsi.",

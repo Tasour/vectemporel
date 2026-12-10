@@ -35,7 +35,8 @@
         "Napoléon Ier est son oncle.",
         "Le titre de Louis-Napoléon Ier n'existe pas."
       ],
-      "f": "Napoléon III"
+      "f": "Napoléon III",
+      "frole": "empereur des Français de 1852 à 1870"
     },
     {
       "q": "Quel préfet transforme Paris sous le Second Empire ?",
@@ -53,7 +54,9 @@
         "Colbert agit au XVIIe siècle.",
         "Viollet-le-Duc restaure des monuments.",
         "Garnier construit l'Opéra."
-      ]
+      ],
+      "f": "Georges Eugène Haussmann",
+      "frole": "préfet de la Seine, transforme Paris"
     },
     {
       "q": "En quelle année Napoléon III échoue-t-il à Strasbourg ?",
@@ -92,22 +95,24 @@
       ]
     },
     {
-      "q": "De qui Louis-Napoléon est-il le neveu ?",
+      "q": "Quel écrivain exprime une vive hostilité envers Napoléon III ?",
       "o": [
-        "L’Empereur",
-        "Louis XVIII",
-        "Charles X",
-        "Louis-Philippe"
+        "Victor Hugo",
+        "Stendhal",
+        "Prosper Mérimée",
+        "Pierre-Joseph Proudhon"
       ],
       "a": 0,
-      "e": "neveu de l'Empereur, il est à la fois neveu et petit-fils de l'Impératrice Joséphine",
+      "e": "La vive hostilité de Victor Hugo à l'égard de Napoléon III, exprimée dans ses œuvres et sa correspondance, les multiples pamphlets et ouvrages critiques de divers auteurs",
       "kind": "person",
       "w": [
-        "Napoléon Ier est son oncle.",
-        "Louis XVIII appartient aux Bourbons.",
-        "Charles X appartient aux Bourbons.",
-        "Louis-Philippe appartient aux Orléans."
-      ]
+        "Hugo attaque Napoléon III dans ses œuvres et sa correspondance.",
+        "Stendhal est cité comme proche d'Eugénie de Montijo.",
+        "Mérimée est également cité parmi les proches d'Eugénie.",
+        "Proudhon compte parmi les contacts du prince en 1848."
+      ],
+      "f": "Victor Hugo",
+      "frole": "écrivain, adversaire de Napoléon III"
     },
     {
       "q": "Quel essor caractérise son règne ?",

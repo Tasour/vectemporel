@@ -12,7 +12,7 @@
       "e": "Arrivé à Angers, Henri IV multiplie les gestes symboliques pour rallier les catholiques favorables à la L",
       "kind": "person",
       "f": "Henri IV",
-      "frole": "roi qui signe l'édit de tolérance",
+      "frole": "roi signataire de l'édit",
       "w": [
         "Henri IV signe l'édit en avril 1598.",
         "Henri III est assassiné en 1589.",
@@ -72,7 +72,9 @@
         "Louis XIII restreint l'édit mais ne le révoque pas.",
         "Louis XV règne à partir de 1715.",
         "Henri IV est l'auteur de l'édit."
-      ]
+      ],
+      "f": "Louis XIV",
+      "frole": "roi qui révoque l'édit"
     },
     {
       "q": "Quel édit de 1685 révoque celui de Nantes ?",
@@ -165,21 +167,23 @@
       ]
     },
     {
-      "q": "Où est conservée la copie de la première version de l'édit ?",
+      "q": "Quel gouverneur de Bretagne tient Nantes pour la Ligue en 1597 ?",
       "o": [
-        "Genève",
-        "Nantes",
-        "Paris",
-        "La Rochelle"
+        "duc de Mercœur",
+        "Le duc de Guise",
+        "Le duc de Mayenne",
+        "Duplessis-Mornay"
       ],
       "a": 0,
-      "e": "n'est plus connue que par une copie conservée à la Bibliothèque de Genève",
-      "kind": "place",
+      "e": "la ville de Nantes, tenue par le gouverneur de la province, Philippe-Emmanuel de Lorraine, duc de Mercœur et de Penthièvre",
+      "kind": "person",
+      "f": "duc de Mercœur",
+      "frole": "gouverneur ligueur de Bretagne",
       "w": [
-        "La Bibliothèque de Genève conserve la copie.",
-        "Nantes garde le souvenir de la signature.",
-        "Paris conserve les archives royales.",
-        "La Rochelle est une place protestante."
+        "Mercœur, gouverneur de Bretagne, tient Nantes pour la Ligue.",
+        "Guise est assassiné en 1588, avant 1597.",
+        "Mayenne est le chef de la Ligue après 1588.",
+        "Duplessis-Mornay est un conseiller protestant d'Henri IV."
       ]
     }
   ]

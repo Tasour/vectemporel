@@ -80,17 +80,19 @@
         "Lucterios",
         "Vercingétorix",
         "Bituitos",
-        "Divico"
+        "Orgétorix"
       ],
       "a": 0,
-      "e": "une ultime victoire sur les restes des coalisés rassemblés sous les ordres du chef Lucterios",
+      "e": "L'historiographie romaine ne situe toutefois la fin de la pacification qu'en -51, à la suite d'une ultime victoire sur les restes des coalisés rassemblés sous les ordres du chef Lucterios.",
       "kind": "person",
       "w": [
-        "Lucterios mène les derniers combats en -51.",
-        "Vercingétorix s'est rendu en -52.",
-        "Bituitos est vaincu en -121.",
-        "Divico combat en -58."
-      ]
+        "Lucterios tient tête aux Romains jusqu'à la victoire de -51.",
+        "Vercingétorix s'est rendu à Alésia, en -52.",
+        "Bituitos, roi arverne, a été vaincu vers -120.",
+        "Orgétorix, chef helvète, se suicide après la découverte de son complot."
+      ],
+      "f": "Lucterios",
+      "frole": "dernier chef gaulois à résister en -51"
     },
     {
       "q": "Quelle ville actuelle se trouvait en Gaule Belgique ?",
@@ -147,22 +149,24 @@
       ]
     },
     {
-      "q": "Quel peuple est cité dans le Languedoc ?",
+      "q": "Quel chef éduen est le frère cadet du druide Diviciacos ?",
       "o": [
-        "Les Ibères",
-        "Les Belges",
-        "Les Vénètes",
-        "Les Trévires"
+        "Dumnorix",
+        "Bituitos",
+        "Lucterios",
+        "Vercingétorix"
       ],
       "a": 0,
-      "e": "on peut mentionner ainsi les Ibères dans le Languedoc et les Ligures en Provence",
+      "e": "Dumnorix, chef éduen de haute naissance, frère cadet du druide Diviciacos",
       "kind": "person",
       "w": [
-        "Les Ibères occupent le Languedoc.",
-        "Les Ligures sont en Provence.",
-        "Les Belges sont au nord de la Gaule.",
-        "Les Vénètes sont en Armorique."
-      ]
+        "Dumnorix, chef éduen, est le frère du druide Diviciacos.",
+        "Bituitos est un roi arverne vaincu avant Vercingétorix.",
+        "Lucterios est le chef cadurque qui résiste jusqu'en -51.",
+        "Vercingétorix est le chef arverne de la coalition de -52."
+      ],
+      "f": "Dumnorix",
+      "frole": "chef éduen, frère de Diviciacos"
     },
     {
       "q": "Quel peuple occupe la Provence avant la conquête romaine ?",

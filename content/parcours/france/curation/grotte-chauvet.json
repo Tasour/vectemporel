@@ -39,21 +39,23 @@
       }
     },
     {
-      "question": "Combien de représentations animales compte la grotte Chauvet ?",
+      "question": "Qui conduit la première expertise de la grotte le 29 décembre 1994 ?",
       "options": [
-        "447",
-        "1200",
-        "100",
-        "2000"
+        "Jean Clottes",
+        "Jean-Michel Geneste",
+        "Dominique Baffier",
+        "Marie Bardisa"
       ],
       "answer": 0,
-      "evidence": "Le site comporte un millier de peintures et de gravures, dont 447 représentations d'animaux de quatorze espèces différentes.",
-      "kind": "date",
+      "evidence": "Elle a lieu le 29 décembre 1994 sous la conduite des découvreurs, avec Jean Clottes, spécialiste de l'art paléolithique, Jean-Pierre Daugas, conservateur régional de l'Archéologie, et son collaborateur Bernard Gély, qui travaille depuis des années dans les grottes de la région.",
+      "kind": "person",
+      "f": "Jean Clottes",
+      "frole": "préhistorien qui expertise la grotte en 1994",
       "why": {
-        "100": "100 sous-estime fortement le corpus.",
-        "447": "447 animaux de quatorze espèces.",
-        "1200": "1200 dépasse le nombre de figures animales.",
-        "2000": "2000 correspondrait à l'ensemble des grottes de la vallée."
+        "Jean Clottes": "Jean Clottes, spécialiste de l'art paléolithique, expertisa la grotte dès 1994.",
+        "Jean-Michel Geneste": "Jean-Michel Geneste prend la direction des recherches après Clottes, en 2006.",
+        "Dominique Baffier": "Dominique Baffier dirige le service de la grotte de 2000 à 2014.",
+        "Marie Bardisa": "Marie Bardisa dirige ce même service de 2014 à 2022."
       }
     },
     {
@@ -129,21 +131,23 @@
       }
     },
     {
-      "question": "Quelle hauteur atteint le puits qui suit la chatière d'entrée ?",
+      "question": "Quelle conservatrice dirige le service de la grotte de 2000 à 2014 ?",
       "options": [
-        "10 m",
-        "2 m",
-        "20 m",
-        "50 m"
+        "Dominique Baffier",
+        "Marie Bardisa",
+        "Marie-Blanche Potte",
+        "Gilles Soubigou"
       ],
       "answer": 0,
-      "evidence": "ouvre sur un puits de 10 m",
-      "kind": "number",
+      "evidence": "Ce service est d'abord dirigé par la conservatrice et préhistorienne Dominique Baffier (2000-2014), détachée du CNRS",
+      "kind": "person",
+      "f": "Dominique Baffier",
+      "frole": "conservatrice de la grotte de 2000 à 2014",
       "why": {
-        "10 m": "10 mètres de puits après la chatière.",
-        "2 m": "25 mètres est la profondeur sous le plateau.",
-        "20 m": "2 mètres serait trop court.",
-        "50 m": "50 mètres dépassent la description."
+        "Dominique Baffier": "Dominique Baffier, conservatrice et préhistorienne, dirige le service dès 2000.",
+        "Marie Bardisa": "Marie Bardisa lui succède à la tête du service de 2014 à 2022.",
+        "Marie-Blanche Potte": "Marie-Blanche Potte dirige le service de 2022 à 2025.",
+        "Gilles Soubigou": "Gilles Soubigou prend la direction du service en 2025."
       }
     },
     {

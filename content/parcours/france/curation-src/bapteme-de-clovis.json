@@ -108,7 +108,9 @@
         "Grégoire de Tours écrit un siècle plus tôt, sans la sainte ampoule.",
         "Remi est le baptiseur, pas l'auteur du récit.",
         "Frédegaire écrit une chronique au VIIe siècle."
-      ]
+      ],
+      "f": "Hincmar",
+      "frole": "auteur de la Vita sancti Remigii"
     },
     {
       "q": "Quel objet la colombe apporte-t-elle dans la légende du baptême ?",
@@ -152,8 +154,8 @@
         "Dix mille"
       ],
       "why": {
-        "3000": "Chiffre de Grégoire de Tours.",
         "1000": "N'apparaît dans aucune source.",
+        "3000": "Chiffre de Grégoire de Tours.",
         "5000": "N'est pas le chiffre de Grégoire.",
         "10000": "Ordre de grandeur inventé."
       },
@@ -194,7 +196,8 @@
         "Grégoire de Tours écrit vers 590, un siècle plus tard.",
         "Hincmar écrit au IXe siècle."
       ],
-      "f": "Avit de Vienne"
+      "f": "Avit de Vienne",
+      "frole": "évêque auteur de la lettre contemporaine"
     }
   ]
 }

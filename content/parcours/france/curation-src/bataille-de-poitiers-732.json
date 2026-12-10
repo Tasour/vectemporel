@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "q": "Qui commande les Francs et les Burgondes à la bataille de Poitiers ?",
+      "o": [
+        "Charles Martel",
+        "Pépin le Bref",
+        "Charlemagne",
+        "Clovis"
+      ],
+      "a": 0,
+      "e": "les Francs et les Burgondes dirigés par Charles Martel appelés en renfort par les Aquitains dirigés par Eudes d'Aquitaine, et d'autre part, une armée omeyyade menée par Abd al-Rahman al-Ghafiqi, gouverneur général d'al-Andalus, venu faire des razzias en Aquitaine.",
+      "kind": "person",
+      "f": "Charles Martel",
+      "frole": "maire du palais, chef des Francs",
+      "w": [
+        "Charles Martel, maire du palais, dirige les Francs et les Burgondes.",
+        "Pépin le Bref prend la Septimanie en 759, vingt-sept ans plus tard.",
+        "Charlemagne, son petit-fils, combat les Maures vers 800.",
+        "Les fils de Clovis ont conquis la Gaule, deux siècles avant."
+      ]
+    },
+    {
+      "q": "En quelle année la bataille de Poitiers est-elle généralement située ?",
+      "o": [
+        "732",
+        "721",
+        "711",
+        "759"
+      ],
+      "a": 0,
+      "e": "celle-ci reste débattue, les propositions oscillant entre 732 et 733, généralement située au mois d'octobre de ces deux années.",
+      "kind": "date",
+      "w": [
+        "732 : la date la plus couramment retenue, au mois d'octobre.",
+        "721 : c'est Toulouse, où Eudes arrête les Omeyyades.",
+        "711 : c'est la conquête de la péninsule Ibérique.",
+        "759 : c'est la prise de Narbonne par Pépin le Bref."
+      ]
+    },
+    {
+      "q": "Quel gouverneur d'al-Andalus mène l'armée omeyyade à Poitiers ?",
+      "o": [
+        "Abd al-Rahman al-Ghafiqi",
+        "Ambiza",
+        "al-Samh",
+        "Munuza"
+      ],
+      "a": 0,
+      "e": "les Francs et les Burgondes dirigés par Charles Martel appelés en renfort par les Aquitains dirigés par Eudes d'Aquitaine, et d'autre part, une armée omeyyade menée par Abd al-Rahman al-Ghafiqi, gouverneur général d'al-Andalus, venu faire des razzias en Aquitaine.",
+      "kind": "person",
+      "f": "Abd al-Rahman al-Ghafiqi",
+      "frole": "gouverneur d'al-Andalus",
+      "w": [
+        "Abd al-Rahman al-Ghafiqi, gouverneur général d'al-Andalus, meurt dans la bataille.",
+        "Ambiza est le gouverneur d'al-Andalus avant lui, jusqu'en 730.",
+        "al-Samh meurt sous les murs de Toulouse face à Eudes, en 721.",
+        "Munuza, gouverneur subordonné, est tué en Cerdagne avant l'expédition."
+      ]
+    },
+    {
+      "q": "Qui commande les Vascons qui prennent le camp omeyyade à revers ?",
+      "o": [
+        "Eudes",
+        "Charles Martel",
+        "Abd el-Rahman",
+        "Munuza"
+      ],
+      "a": 0,
+      "e": "Mais ceux-ci n'ont pas l'occasion d'attaquer une seconde fois car de leur côté les Vascons, commandés par Eudes, prennent l'ennemi à revers et se jettent sur le camp musulman.",
+      "kind": "person",
+      "f": "Eudes",
+      "frole": "duc d'Aquitaine et de Vasconie",
+      "w": [
+        "Eudes, duc d'Aquitaine et de Vasconie, commande les Vascons.",
+        "Charles Martel commande les Francs, sur le front principal.",
+        "Abd el-Rahman lance sa cavalerie sur les lignes franques.",
+        "Munuza est tué en Cerdagne, avant l'expédition de 732."
+      ]
+    },
+    {
+      "q": "En quelle année Eudes arrête-t-il les envahisseurs à Toulouse ?",
+      "o": [
+        "721",
+        "732",
+        "711",
+        "737"
+      ],
+      "a": 0,
+      "e": "En 721, il parvient à arrêter les envahisseurs à Toulouse, allié pour la première fois aux Francs.",
+      "kind": "date",
+      "w": [
+        "721 : Eudes bat les Omeyyades devant Toulouse.",
+        "732 : c'est Poitiers, où Eudes appelle Charles à l'aide.",
+        "711 : c'est la conquête de la péninsule Ibérique.",
+        "737 : c'est la bataille de la Berre, près de Narbonne."
+      ]
+    },
+    {
+      "q": "Quel nom les sources arabes donnent-elles à la bataille ?",
+      "o": [
+        "bataille de la Berre",
+        "bataille du Pavé des Martyrs",
+        "bataille de Toulouse",
+        "bataille de l'Orbiel"
+      ],
+      "a": 1,
+      "e": "La bataille de Poitiers, anciennement en français bataille de Tours appelée dans des sources arabes « bataille du Pavé des Martyrs »",
+      "kind": "concept",
+      "w": [
+        "La Berre, en 737, est une autre victoire franque, près de Narbonne.",
+        "Les sources arabes parlent du « Pavé des Martyrs ».",
+        "Toulouse, en 721, est la victoire d'Eudes sur al-Samh.",
+        "L'Orbiel, près de Carcassonne, est citée en 793."
+      ]
+    },
+    {
+      "q": "Comment les Francs se forment-ils face à la cavalerie omeyyade ?",
+      "o": [
+        "En palissade",
+        "En tortue",
+        "En coin",
+        "En cercle"
+      ],
+      "a": 0,
+      "e": "Ceux-ci, formés en palissade, les lances pointées en avant des boucliers, attendent le choc.",
+      "kind": "concept",
+      "w": [
+        "Formés en palissade, lances pointées devant les boucliers, ils attendent le choc.",
+        "La tortue est une formation de siège, qui protège des projectiles.",
+        "Le coin est une formation d'attaque de la cavalerie.",
+        "Le cercle protège les bagages, pas une ligne de bataille."
+      ]
+    },
+    {
+      "q": "Quelle ville, prise en 759, met un terme aux incursions sarrasines terrestres ?",
+      "o": [
+        "Toulouse",
+        "Bordeaux",
+        "Narbonne",
+        "Poitiers"
+      ],
+      "a": 2,
+      "e": "C'est la prise de sa capitale, Narbonne, en 759, puis la bataille de l'Orbiel près de Carcassonne en 793, et la prise de Barcelone en 801 qui mettent un terme définitif aux incursions sarrasines terrestres menées depuis Al-Andalus vers la Gaule franque.",
+      "kind": "place",
+      "w": [
+        "Toulouse est dégagée dès 721 par Eudes, bien avant.",
+        "Bordeaux est prise par Charles après sa victoire.",
+        "Narbonne, capitale de la Septimanie, tombe en 759.",
+        "Poitiers est pillée par l'armée omeyyade avant la bataille."
+      ]
+    },
+    {
+      "q": "Combien de sites ont été proposés comme lieu exact de la bataille ?",
+      "o": [
+        "Douze",
+        "Vingt-cinq",
+        "Trente-huit",
+        "Cinquante"
+      ],
+      "a": 2,
+      "e": "Le lieu de la bataille n'est pas connu, et pas moins de trente-huit sites ont été avancés comme lieu exact de la bataille.",
+      "kind": "number",
+      "w": [
+        "Douze : bien moins que le nombre réellement avancé.",
+        "Vingt-cinq : aucun décompte ne donne ce chiffre.",
+        "Trente-huit sites ont été avancés, sans certitude.",
+        "Cinquante : au-delà du nombre recensé par l'article."
+      ]
+    },
+    {
+      "q": "Quel peuple combat aux côtés des Francs à Poitiers ?",
+      "o": [
+        "Les Burgondes",
+        "Les Vascons",
+        "Les Berbères",
+        "Les Lombards"
+      ],
+      "a": 0,
+      "e": "les Francs et les Burgondes dirigés par Charles Martel appelés en renfort par les Aquitains dirigés par Eudes d'Aquitaine, et d'autre part, une armée omeyyade menée par Abd al-Rahman al-Ghafiqi, gouverneur général d'al-Andalus, venu faire des razzias en Aquitaine.",
+      "kind": "concept",
+      "w": [
+        "Les Burgondes forment l'armée avec les Francs, sous Charles.",
+        "Les Vascons d'Eudes prennent le camp omeyyade à revers.",
+        "Les Berbères composent le gros de l'armée omeyyade.",
+        "Les Lombards s'allient à Charles plus tard, en Provence."
+      ]
+    }
+  ]
+}

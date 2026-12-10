@@ -52,7 +52,9 @@
         "Dagobert III règne de 711 à 715.",
         "Thierry IV règne de 721 à 737.",
         "Chilpéric II règne de 715 à 721."
-      ]
+      ],
+      "f": "Childéric III",
+      "frole": "dernier roi mérovingien déposé en 751"
     },
     {
       "q": "Qui dépose le dernier roi mérovingien en 751 ?",
@@ -71,7 +73,8 @@
         "Carloman, frère de Pépin, se retire au monastère en 747.",
         "Charlemagne succède à Pépin en 768."
       ],
-      "f": "Pépin le Bref"
+      "f": "Pépin le Bref",
+      "frole": "maire du palais qui dépose le dernier roi"
     },
     {
       "q": "Qui nomme les rois mérovingiens des « rois fainéants » ?",
@@ -89,7 +92,9 @@
         "Grégoire de Tours écrit un siècle avant cette époque.",
         "Frédegaire écrit une chronique au VIIe siècle, sans ce jugement.",
         "Hincmar écrit au IXe siècle, mais sur le sacre, pas sur ce point."
-      ]
+      ],
+      "f": "Éginhard",
+      "frole": "chroniqueur des « rois fainéants »"
     },
     {
       "q": "En quelle année Clovis réunit-il les églises des Gaules sous son autorité ?",

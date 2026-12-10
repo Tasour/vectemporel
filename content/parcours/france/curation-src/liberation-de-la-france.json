@@ -125,7 +125,8 @@
         "Laval collabore avec l'occupant.",
         "Giraud rejoint les Alliés en Afrique du Nord."
       ],
-      "f": "De Gaulle"
+      "f": "De Gaulle",
+      "frole": "général, chef de la France libre"
     },
     {
       "q": "Quels Alliés aident à libérer la France ?",
@@ -146,40 +147,44 @@
       ]
     },
     {
-      "q": "Quel jour de mai 1940 l'offensive allemande commence-t-elle ?",
+      "q": "Quel colonel dirige les maquisards qui investissent Limoges ?",
       "o": [
-        "Le 10",
-        "Le 22",
-        "Le 3",
-        "Le 6"
+        "Georges Guingouin",
+        "Jacques Chapou",
+        "Louis Godefroy",
+        "Walter Gleiniger"
       ],
       "a": 0,
-      "e": "L'offensive allemande sur le front ouest (aux Pays-Bas, en Belgique, au Luxembourg, et en France) commence le 10",
-      "kind": "event",
+      "e": "Le 21 août 1944, les maquisards, dirigés par le colonel Georges Guingouin, décident d'investir la ville de Limoges.",
+      "kind": "person",
       "w": [
-        "10 mai 1940 : attaque à l'Ouest.",
-        "1er septembre 1939 : Pologne.",
-        "22 juin 1940 : armistice.",
-        "6 juin 1944 : débarquement allié."
-      ]
+        "Guingouin, « préfet du maquis », investit Limoges le 21 août.",
+        "Chapou dirige les maquisards FTP qui attaquent Tulle.",
+        "Godefroy commande avec Chapou les maquisards de Tulle.",
+        "Gleiniger est le général allemand qui signe la reddition."
+      ],
+      "f": "Georges Guingouin",
+      "frole": "colonel, dirige les maquisards du Limousin"
     },
     {
-      "q": "Quel objectif poursuit la Résistance ?",
+      "q": "Qui est transféré contre son gré de Vichy vers Belfort le 20 août 1944 ?",
       "o": [
-        "Libérer la France de l'occupation",
-        "Rétablir la monarchie",
-        "Signer la paix avec l'Allemagne",
-        "Annexer la Belgique"
+        "Pétain",
+        "de Gaulle",
+        "Georges Guingouin",
+        "Walter Gleiniger"
       ],
       "a": 0,
-      "e": "L'objectif de cette Résistance est de libérer la France de l'occupation allemande",
-      "kind": "concept",
+      "e": "Le 20, le maréchal Pétain est transféré contre son gré par les Allemands de Vichy vers Belfort.",
+      "kind": "person",
       "w": [
-        "La libération du territoire est le but.",
-        "La monarchie n'est pas revendiquée.",
-        "La paix suppose la défaite allemande.",
-        "Aucune annexion n'est envisagée."
-      ]
+        "Pétain, chef de Vichy, est emmené par les Allemands.",
+        "de Gaulle dirige la France libre depuis Londres.",
+        "Guingouin dirige les maquisards du Limousin.",
+        "Gleiniger signe la reddition de Limoges."
+      ],
+      "f": "Pétain",
+      "frole": "maréchal, chef de l'État français déporté à Belfort"
     }
   ]
 }

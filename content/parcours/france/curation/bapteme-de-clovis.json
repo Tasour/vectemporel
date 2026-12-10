@@ -103,6 +103,8 @@
       "answer": 0,
       "evidence": "Selon un épisode de mythologie chrétienne rapporté dans la Vita sancti Remigii rédigée vers 876-878 par Hincmar, archevêque de Reims (vers 802-882), une colombe aurait apporté la sainte ampoule remplie de saint chrême à l'évêque Rémi, pour oindre le front de Clovis.",
       "kind": "person",
+      "f": "Hincmar",
+      "frole": "auteur de la Vita sancti Remigii",
       "why": {
         "Hincmar": "Hincmar, archevêque de Reims, écrit cette vie vers 876-878.",
         "Grégoire de Tours": "Grégoire de Tours écrit un siècle plus tôt, sans la sainte ampoule.",
@@ -176,6 +178,7 @@
       "evidence": "D’une part, parce que les sources manquent : le seul document contemporain des faits est la lettre que l'évêque Avit de Vienne écrit à propos du baptême de Clovis bien qu'il n'y assiste pas.",
       "kind": "person",
       "f": "Avit de Vienne",
+      "frole": "évêque auteur de la lettre contemporaine",
       "why": {
         "Avit de Vienne": "Avit de Vienne écrit à propos du baptême sans y avoir assisté.",
         "Remi de Reims": "Remi baptise mais ne laisse pas de récit.",

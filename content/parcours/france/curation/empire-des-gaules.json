@@ -31,6 +31,8 @@
       "answer": 0,
       "evidence": "En 274, Aurélien obtient la capitulation de Tetricus, dernier empereur des Gaules, et réunifie l'Empire.",
       "kind": "person",
+      "f": "Aurélien",
+      "frole": "empereur qui réunifie l'Empire en 274",
       "why": {
         "Aurélien": "Aurélien réunifie l'Empire en obtenant la capitulation de Tetricus.",
         "Gallien": "Gallien a tenté de reprendre les Gaules, sans y parvenir.",
@@ -39,21 +41,23 @@
       }
     },
     {
-      "question": "Qui fonde l'empire des Gaules en 260 ?",
+      "question": "Quel empereur légitime tente en vain de reprendre le contrôle des Gaules ?",
       "options": [
-        "Postumus",
+        "Gallien",
+        "Aurélien",
         "Tetricus",
-        "Victorinus",
-        "Lélien"
+        "Postumus"
       ],
       "answer": 0,
-      "evidence": "Cette usurpation commence lorsque Postumus en 260, commandant des légions du Rhin, est proclamé Auguste par ses troupes.",
+      "evidence": "Les empereurs légitimes Gallien puis Claude le Gothique tentent quelques expéditions pour reprendre le contrôle des Gaules, mais sont accaparés sur d'autres fronts, ce qui permet le maintien de l'empire des Gaules pendant une quinzaine d'années.",
       "kind": "person",
+      "f": "Gallien",
+      "frole": "empereur légitime qui échoue à reconquérir les Gaules",
       "why": {
-        "Postumus": "Postumus, commandant des légions du Rhin, est le fondateur.",
-        "Tetricus": "Tetricus est le dernier empereur des Gaules, vaincu en 274.",
-        "Victorinus": "Victorinus succède à Postumus.",
-        "Lélien": "Lélien ne tient la frontière rhénane que six mois."
+        "Gallien": "Gallien, accaparé sur d'autres fronts, ne peut reconquérir les Gaules.",
+        "Aurélien": "Aurélien met fin à l'empire des Gaules en 274.",
+        "Tetricus": "Tetricus est le dernier empereur des Gaules.",
+        "Postumus": "Postumus fonde l'empire des Gaules en 260."
       }
     },
     {

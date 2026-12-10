@@ -90,7 +90,9 @@
         "Perpetuus est un évêque de Tours, bien plus tard.",
         "Brice est le successeur de Martin à l'évêché de Tours.",
         "Grégoire de Tours écrit son histoire deux siècles plus tard."
-      ]
+      ],
+      "f": "Hilaire",
+      "frole": "évêque de Poitiers"
     },
     {
       "q": "Qui écrit la Vie de saint Martin ?",
@@ -108,7 +110,9 @@
         "Grégoire de Tours écrit son Histoire des Francs vers 590.",
         "Paulin de Nole est un ami et correspondant, pas le biographe.",
         "Venance Fortunat met des miracles en vers un siècle plus tard."
-      ]
+      ],
+      "f": "Sulpice-Sévère",
+      "frole": "auteur de la Vie de saint Martin"
     },
     {
       "q": "Quel est le principal apport historique de Martin de Tours ?",
