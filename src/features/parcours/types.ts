@@ -252,3 +252,13 @@ export function validateParcours(parcours: Parcours): string[] {
 
   return problems;
 }
+
+/** Figure emblématique, telle qu'affichée au niveau du parcours. */
+export interface ParcoursFigure {
+  name: string;
+  role: string;
+  blockId: string;
+  blockTitle: string;
+  moduleId: string;
+  moduleTitle: string;
+}

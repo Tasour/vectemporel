@@ -119,10 +119,45 @@ const out = {
   },
 };
 
+// Les figures emblématiques vivent dans les quizz ; on les extrait dans un
+// fichier à part pour pouvoir les afficher au niveau du parcours, à côté des
+// modules, sans télécharger 112 quizz.
+const figures = [];
+const seenFigure = new Set();
+const seenFigureName = new Set();
+for (const module of parcours.modules) {
+  for (const chapter of module.chapters) {
+    for (const axis of chapter.axes) {
+      for (const block of axis.blocks) {
+        const quiz = block.quizFile ? quizzes.get(block.quizFile.replace(/\.json$/u, '')) : null;
+        for (const question of quiz?.questions ?? []) {
+          if (!question.figure?.name) continue;
+          const key = `${block.id}::${question.figure.name}`;
+          if (seenFigure.has(key)) continue;
+          seenFigure.add(key);
+          // Une seule carte par personne : le parcours compte des visages, pas
+          // des occurrences. Le premier bloc cité reste la porte d'entrée.
+          if (seenFigureName.has(question.figure.name)) continue;
+          seenFigureName.add(question.figure.name);
+          figures.push({
+            name: question.figure.name,
+            role: question.figure.role ?? '',
+            blockId: block.id,
+            blockTitle: block.title,
+            moduleId: module.id,
+            moduleTitle: module.title,
+          });
+        }
+      }
+    }
+  }
+}
+await writeFile(path.join('public', 'parcours', parcours.slug, 'figures.json'), JSON.stringify({ count: figures.length, figures }));
+
 const outPath = path.join('public', 'parcours', parcours.slug, 'index.json');
 await mkdir(path.dirname(outPath), { recursive: true });
 await writeFile(outPath, JSON.stringify(out));
 
 console.log(`${parcours.slug} : ${String(out.stats.modules)} modules · ${String(out.stats.chapters)} chapitres · ${String(out.stats.axes)} axes`);
-console.log(`${String(blocks)} blocs · ${String(playable)} jouables · ${String(withoutQuiz.length)} sans quizz · ${String(Math.round(minutes / 60))} h de lecture`);
+console.log(`${String(blocks)} blocs · ${String(playable)} jouables · ${String(withoutQuiz.length)} sans quizz · ${String(figures.length)} figures · ${String(Math.round(minutes / 60))} h de lecture`);
 if (withoutQuiz.length > 0) console.log(`sans quizz : ${withoutQuiz.slice(0, 8).join(', ')}${withoutQuiz.length > 8 ? '…' : ''}`);

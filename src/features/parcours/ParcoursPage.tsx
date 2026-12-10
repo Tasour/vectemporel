@@ -14,7 +14,7 @@ import {
   computeProgress,
   dueForRevision,
 } from './economy';
-import type { BlockRef, Parcours, ParcoursBlock, Quiz } from './types';
+import type { BlockRef, Parcours, ParcoursBlock, ParcoursFigure, Quiz } from './types';
 import { blockPassScore, flattenBlocks, isPlayable, parcoursStats } from './types';
 import { ratioOf, readingRatio, saveReadingRatio } from './readingPosition';
 import { ImageLightbox, type LightboxImage } from './ImageLightbox';
@@ -66,6 +66,8 @@ export function ParcoursPage(): React.ReactElement {
   const { slug = 'france' } = useParams<{ slug: string }>();
   const navigate = useNavigate();
   const [parcours, setParcours] = useState<Parcours | null>(null);
+  /** Figures emblématiques du parcours, servies à part du manifeste. */
+  const [figures, setFigures] = useState<ParcoursFigure[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [view, setView] = useState<View>({ kind: 'list' });
   const [notice, setNotice] = useState<string | null>(null);
@@ -98,6 +100,21 @@ export function ParcoursPage(): React.ReactElement {
     () => (parcours ? dueForRevision(state, parcours) : []),
     [parcours, state],
   );
+
+  useEffect(() => {
+    const guard = { cancelled: false };
+    void (async () => {
+      try {
+        const response = await fetch(new URL(`parcours/${slug}/figures.json`, document.baseURI).toString());
+        if (!response.ok) throw new Error(String(response.status));
+        const data = (await response.json()) as { figures: ParcoursFigure[] };
+        if (!guard.cancelled) setFigures(data.figures);
+      } catch {
+        // Pas de figures : la page reste utilisable.
+      }
+    })();
+    return () => { guard.cancelled = true; };
+  }, [slug]);
 
   useEffect(() => {
     const guard = { cancelled: false };
@@ -258,6 +275,11 @@ export function ParcoursPage(): React.ReactElement {
               last={(refs.find((r) => r.block.id === state.lastBlockId) ?? null)}
               onResume={openBlock}
               onOpen={openModule}
+              figures={figures}
+              onOpenFigure={(blockId) => {
+                const ref = refs.find((item) => item.block.id === blockId);
+                if (ref) openBlock(ref);
+              }}
             />
           )}
 
@@ -468,9 +490,15 @@ interface ModuleListProps {
   progress: ReturnType<typeof computeProgress>;
   balance: number;
   onOpen: (moduleId: string) => void;
+  /** Figures emblématiques, au même niveau que les modules. */
+  figures: ParcoursFigure[];
+  onOpenFigure: (blockId: string) => void;
 }
 
-function ModuleList({ parcours, openModules, last, onResume, done, total, percent, minutes, progress, balance, onOpen }: ModuleListProps): React.ReactElement {
+function ModuleList({ parcours, openModules, last, onResume, done, total, percent, minutes, progress, balance, onOpen, figures, onOpenFigure }: ModuleListProps): React.ReactElement {
+  // 340 figures sur la France : on en montre un échantillon, le reste à la demande.
+  const [showAll, setShowAll] = useState(false);
+  const visible = showAll ? figures : figures.slice(0, 24);
   return (
     <>
       <p className={styles['subtitle']}>{parcours.subtitle}</p>
@@ -524,6 +552,39 @@ function ModuleList({ parcours, openModules, last, onResume, done, total, percen
           );
         })}
       </div>
+
+      {figures.length > 0 && (
+        <section className={styles['figuresSection']} aria-label="Figures emblématiques du parcours">
+          <h2 className={styles['figuresTitle']}>Figures emblématiques</h2>
+          <p className={styles['figuresHint']}>
+            Les visages du parcours, module par module. Cliquez pour ouvrir le bloc où ils apparaissent.
+          </p>
+          <ul className={styles['figuresGrid']}>
+            {visible.map((figure) => (
+              <li key={`${figure.blockId}::${figure.name}`}>
+                <button
+                  type="button"
+                  className={styles['figureCard']}
+                  onClick={() => { onOpenFigure(figure.blockId); }}
+                >
+                  <span className={styles['figureName']}>{figure.name}</span>
+                  {figure.role ? <span className={styles['figureRole']}>{figure.role}</span> : null}
+                  <span className={styles['figureModule']}>{figure.moduleTitle}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          {figures.length > visible.length && (
+            <button
+              type="button"
+              className={styles['figuresMore']}
+              onClick={() => { setShowAll(true); }}
+            >
+              Voir les {figures.length} figures
+            </button>
+          )}
+        </section>
+      )}
     </>
   );
 }
@@ -639,17 +700,6 @@ function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: 
   /** Erreurs de la dernière tentative : chaque option est expliquée. */
   const [corrections, setCorrections] = useState<Correction[]>([]);
   const [attempt, setAttempt] = useState(0);
-
-  /** Figures du bloc, dédoublonnées : ce qu'on retient de la période. */
-  const figures = useMemo(() => {
-    const seen = new Map<string, { name: string; role: string }>();
-    for (const question of quiz?.questions ?? []) {
-      if (question.figure && !seen.has(question.figure.name)) {
-        seen.set(question.figure.name, question.figure);
-      }
-    }
-    return [...seen.values()];
-  }, [quiz]);
 
   const submit = useParcoursStore((s) => s.attempt);
   const recordAnswers = useParcoursStore((s) => s.recordAnswers);
@@ -879,20 +929,6 @@ function BlockView({ parcours, target, scroller, onReading, onDone, onReward }: 
         />
       ) : (
         <p className={styles['notice']}>Chargement de l’article…</p>
-      )}
-
-      {figures.length > 0 && (
-        <section className={styles['figures']} aria-label="Figures du bloc">
-          <h2 className={styles['figuresTitle']}>Figures du bloc</h2>
-          <ul className={styles['figuresList']}>
-            {figures.map((item) => (
-              <li key={item.name} className={styles['figureItem']}>
-                <strong>{item.name}</strong>
-                {item.role ? <span> — {item.role}</span> : null}
-              </li>
-            ))}
-          </ul>
-        </section>
       )}
 
       <section className={styles['quiz']} aria-label="Quizz du bloc">
