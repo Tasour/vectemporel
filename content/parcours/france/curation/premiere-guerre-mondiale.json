@@ -9,7 +9,7 @@
         "1918 à 1939"
       ],
       "answer": 0,
-      "evidence": "Cette guerre s'est déroulée de 1914 à 1918.",
+      "evidence": "De 1914 à 1918, près de 70 % des pertes en vies humaines ont été provoquées par l'artillerie lourde, contre moins de 20 % dans les conflits précédents, ce qui explique les nombreux corps disparus, non reconnaissables ou mutilés, empêchant souvent l'identification du soldat (un tiers des corps des poilus ne sont pas identifiés) et rendant le travail de deuil difficile.",
       "kind": "event",
       "why": {
         "1914 à 1918": "Quatre ans de guerre, de 1914 à 1918.",
@@ -47,7 +47,7 @@
         "Le 21 février 1916"
       ],
       "answer": 0,
-      "evidence": "Le 28 juin 1914, à Sarajevo",
+      "evidence": "Le 28 juin 1914, à Sarajevo, un jeune nationaliste serbe de Bosnie, Gavrilo Princip, assassine le couple héritier du trône austro-hongrois, l'archiduc François-Ferdinand d'Autriche et son épouse, la duchesse de Hohenberg.",
       "kind": "event",
       "why": {
         "Le 28 juin 1914": "28 juin 1914 : attentat de Sarajevo.",
@@ -83,7 +83,7 @@
         "En novembre 1918"
       ],
       "answer": 0,
-      "evidence": "la Russie sort du conflit en décembre 1917",
+      "evidence": "En revanche, la Russie sort du conflit en décembre 1917 lorsque la République russe devient un état bolchevik et signe un cessez-le-feu.",
       "kind": "event",
       "why": {
         "En décembre 1917": "Décembre 1917 : cessez-le-feu bolchevik.",
@@ -157,7 +157,7 @@
         "La Bulgarie"
       ],
       "answer": 0,
-      "evidence": "l'Italie en mai 1915",
+      "evidence": "Ces tensions d'abord entre Français et Britanniques en Égypte et surtout au Soudan avec la crise de Fachoda en 1898, ainsi que des tensions entre la France et l'Italie en Tunisie en 1881, vont entraîner l'adhésion de l'Italie à la Triplice.",
       "kind": "place",
       "why": {
         "L'Italie": "L'Italie rejoint l'Entente en mai 1915.",

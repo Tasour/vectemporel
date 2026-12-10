@@ -9,7 +9,7 @@
         "Le 23 mars 1954"
       ],
       "a": 0,
-      "e": "L'attaque débute le 13 mars 1954",
+      "e": "L'attaque débute le 13 mars 1954- vers par une intense préparation d'artillerie visant le centre de résistance Béatrice, l'un des PA les plus éloignés du dispositif, tenu par le de la de Légion étrangère (III/ DBLE), commandé par le chef de bataillon Pégot.",
       "kind": "event",
       "w": [
         "L'attaque débute le 13 mars 1954 par une intense préparation d'artillerie.",
@@ -65,7 +65,7 @@
         "Jean Langlais"
       ],
       "a": 0,
-      "e": "sous le commandement du colonel de Castries",
+      "e": "Le colonel de Castries baptise de noms féminins ces différents points d’appui (PA).",
       "kind": "person",
       "f": "de Castries",
       "frole": "colonel commandant le camp retranché français",
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "q": "À quelle date les élections générales prévues pour unifier le pays doivent-elles se tenir ?",
+      "q": "Quand les élections censées unifier le pays devaient-elles se tenir ?",
       "o": [
         "Juillet 1956",
         "Juillet 1954",

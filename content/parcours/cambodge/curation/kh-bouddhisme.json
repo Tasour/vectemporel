@@ -161,6 +161,7 @@
       "answer": 0,
       "evidence": "L’antagonisme avec les tenants des traditions devient si profond que le roi Sisowath devra rendre une ordonnance, avec le soutien des Français, interdisant l’enseignement de nature à répandre parmi les fidèles des idées modernistes en contradiction avec la religion classique.",
       "kind": "person",
+      "f": "Sisowath",
       "why": {
         "Sisowath": "Sisowath cède aux traditionalistes et interdit la propagande moderniste.",
         "Norodom": "Norodom invite les moines du Dhammayuttika au Cambodge.",
@@ -179,6 +180,7 @@
       "answer": 0,
       "evidence": "Peu après, quand en novembre 1991, Norodom Sihanouk retrouve, après plus de vingt années d’exil, son poste de chef de l’État, il amène avec lui Bour Kry qui sera nommé vénérable du Dhammayuttika Nikaya restauré, mettant officiellement un terme à l’unification des deux ordres mis en place dans les années 1980.",
       "kind": "person",
+      "f": "Bour Kry",
       "why": {
         "Bour Kry": "Bour Kry devient vénérable du Dhammayuttika Nikaya restauré.",
         "Chuon Nath": "Chuon Nath est le vénérable du Maha Nikaya dans les années 1950.",

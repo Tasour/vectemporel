@@ -47,7 +47,7 @@
         "Jeanne de Navarre"
       ],
       "a": 0,
-      "e": "Sa mère est Isabelle d'Aragon",
+      "e": "Sa mère est Isabelle d'Aragon (1247-1271), fille du roi d'Aragon Jacques Ier (1208-1276)",
       "kind": "person",
       "w": [
         "Isabelle d'Aragon, fille de Jacques Ier.",
@@ -159,7 +159,7 @@
         "1314"
       ],
       "a": 0,
-      "e": "dont il obtient la canonisation en 1297",
+      "e": "L'alliance est scellée en 1297, entre Édouard Ier et la Flandre.",
       "kind": "date",
       "w": [
         "1297 : son grand-père est canonisé.",

@@ -97,21 +97,21 @@
       ]
     },
     {
-      "q": "Quelle religion rassemble plus de 95 % de la population cambodgienne ?",
+      "q": "Quel programme de l'UNESCO classe les archives du génocide ?",
       "o": [
-        "Bouddhisme",
-        "Islam",
-        "Christianisme",
-        "Hindouisme"
+        "Mémoire du monde",
+        "Patrimoine mondial",
+        "Patrimoine immatériel",
+        "Villes créatives"
       ],
       "a": 0,
-      "e": "Bouddhisme au Cambodge (> 95%)",
+      "e": "Le programme Mémoire du monde (UNESCO, 1992) a inscrit dans son registre international Mémoire du monde",
       "kind": "concept",
       "w": [
-        "Le bouddhisme theravāda réunit plus de 95 % des Cambodgiens.",
-        "L'islam compte moins de 2 % de la population.",
-        "Le christianisme reste sous 1 %, avec 0,5 % de catholiques.",
-        "L'hindouisme n'est plus qu'une traces de l'époque d'Angkor."
+        "Mémoire du monde protège les archives.",
+        "Le Patrimoine mondial concerne les sites.",
+        "Le Patrimoine immatériel couvre les pratiques vivantes.",
+        "Les Villes créatives forment un réseau urbain."
       ]
     },
     {
@@ -133,57 +133,57 @@
       ]
     },
     {
-      "q": "Quel est l'hymne national du Cambodge ?",
+      "q": "Quel programme de l'UNESCO protège les sites khmers ?",
       "o": [
-        "Nokoreach",
-        "La Marseillaise",
-        "Phleng Chat",
-        "Indonesia Raya"
+        "Patrimoine mondial",
+        "Mémoire du monde",
+        "Patrimoine immatériel",
+        "Réserve de biosphère"
       ],
       "a": 0,
-      "e": "Nokoreach, hymne national du Cambodge",
+      "e": "Le programme Patrimoine mondial (UNESCO, 1971) a inscrit dans sa liste du Patrimoine mondial",
       "kind": "concept",
       "w": [
-        "Le Nokoreach est l'hymne national cambodgien.",
-        "La Marseillaise est l'hymne français, hérité du protectorat.",
-        "Phleng Chat est l'hymne thaïlandais.",
-        "Indonesia Raya est l'hymne indonésien."
+        "Le Patrimoine mondial classe les sites.",
+        "Mémoire du monde concerne les archives.",
+        "Le Patrimoine immatériel concerne les pratiques.",
+        "Les réserves de biosphère protègent la nature."
       ]
     },
     {
-      "q": "Quel théâtre d'ombres khmer est inscrit au patrimoine immatériel de l'UNESCO en 2008 ?",
+      "q": "En quelle année le programme Mémoire du monde a-t-il été créé ?",
       "o": [
-        "Sbek Thom",
-        "Lakhon Khol",
-        "Yike",
-        "Lakhon bassac"
+        "1992",
+        "1971",
+        "2003",
+        "1972"
       ],
       "a": 0,
-      "e": "2008 : Le Sbek Thom, théâtre d’ombres khmer.",
-      "kind": "concept",
+      "e": "Le programme Mémoire du monde (UNESCO, 1992) a inscrit dans son registre international Mémoire du monde (au 15/01/2016)",
+      "kind": "date",
       "w": [
-        "Le Sbek Thom, grand théâtre d'ombres, est inscrit en 2008.",
-        "Le Lakhon Khol est un théâtre masqué, non inscrit cette année-là.",
-        "Le Yike est une forme de théâtre chanté populaire.",
-        "Le Lakhon bassac est un théâtre né dans les années 1920."
+        "Le programme date de 1992.",
+        "1971 est la convention du Patrimoine mondial.",
+        "2003 est celle du Patrimoine immatériel.",
+        "1972 est l'année de la convention, pas du programme."
       ]
     },
     {
-      "q": "Quel site est inscrit au registre Mémoire du monde de l'UNESCO en 2009 ?",
+      "q": "Quel organisme tient le registre qui classe les archives khmères ?",
       "o": [
-        "Musée de Tuol Sleng",
-        "Choeung Ek",
-        "Cambodian Landmine Museum",
-        "Musée national du Cambodge"
+        "UNESCO",
+        "ONU",
+        "ICOMOS",
+        "ICCROM"
       ],
       "a": 0,
-      "e": "2009 : Musée de Tuol Sleng",
+      "e": "Le programme Mémoire du monde (UNESCO, 1992) a inscrit dans son registre international Mémoire du monde (au 15/01/2016)",
       "kind": "place",
       "w": [
-        "Les archives de Tuol Sleng entrent au registre Mémoire du monde en 2009.",
-        "Choeung Ek est le site des charniers, non inscrit en 2009.",
-        "Le Landmine Museum est un musée privé sur les mines.",
-        "Le Musée national conserve l'art khmer à Phnom Penh."
+        "L'UNESCO tient le registre Mémoire du monde.",
+        "L'ONU chapeaute l'UNESCO mais ne tient pas le registre.",
+        "L'ICOMOS conseille sur les monuments.",
+        "L'ICCROM forme à la conservation."
       ]
     }
   ]

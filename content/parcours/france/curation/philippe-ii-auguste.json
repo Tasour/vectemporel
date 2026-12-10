@@ -9,7 +9,7 @@
         "1204"
       ],
       "answer": 0,
-      "evidence": "mort à Mantes le 14 juillet 1223",
+      "evidence": "On peut considérer que, d'une certaine façon, la couronne de France est devenue héréditaire ce 14 juillet 1223-., quartier Saint-Gervais).",
       "kind": "date",
       "why": {
         "1180": "1180 : c'est le début de son règne.",
@@ -45,7 +45,7 @@
         "Le traité de Paris"
       ],
       "answer": 0,
-      "evidence": "en juillet 1185 (traité de Boves)",
+      "evidence": "En juillet 1185, le traité de Boves confirme au roi la possession du Vermandois, de l'Artois et de l'Amiénois.",
       "kind": "event",
       "why": {
         "traité de Boves": "Boves apporte l'Artois, le Valois, Amiens et le Vermandois.",
@@ -137,7 +137,7 @@
         "1223"
       ],
       "answer": 0,
-      "evidence": "né le 21 août 1165 à Paris",
+      "evidence": "La naissance de Philippe Auguste, en 1165, est accueillie comme un miracle par la famille royale.",
       "kind": "date",
       "why": {
         "1123": "1123 : c'est la mort de Louis VI.",

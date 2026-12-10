@@ -779,9 +779,19 @@ export const useTimelineStore = create<TimelineStore>((set, get) => ({
       // Fetch all epic items from the API
       // The response may include a battles-by-wars mapping object as the first element
       // when 'ew' subtype is included, so we use unknown[] and filter
-      const response = await apiClient.get<unknown[]>(EPICS.GET_ALL);
-      
-      console.log('[Timeline] API response received, total items:', Array.isArray(response) ? response.length : 0);
+      // L'API peut répondre un objet (`{ items }`, `{ data }`) ou une erreur
+      // sérialisée : sans ce garde-fou, `response.filter` lève et la frise
+      // reste vide avec une erreur console à chaque chargement.
+      const raw = await apiClient.get<unknown>(EPICS.GET_ALL);
+      const response: unknown[] = Array.isArray(raw)
+        ? raw
+        : Array.isArray((raw as { items?: unknown } | null)?.items)
+          ? ((raw as { items: unknown[] }).items)
+          : Array.isArray((raw as { data?: unknown } | null)?.data)
+            ? ((raw as { data: unknown[] }).data)
+            : [];
+
+      console.log('[Timeline] API response received, total items:', response.length);
       
       // Extract battles-by-wars mapping (first element if it's not an epic item)
       let battlesMapping: BattlesMapping = {};

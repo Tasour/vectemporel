@@ -9,7 +9,7 @@
         "1895"
       ],
       "a": 0,
-      "e": "Il meurt le 23 octobre 1910",
+      "e": "Il meurt le 23 octobre 1910, après avoir eu 77 enfants de 36 de ses 92 femmes.",
       "kind": "date",
       "w": [
         "Il meurt le 23 octobre 1910, après un long règne.",
@@ -65,7 +65,7 @@
         "1909"
       ],
       "a": 0,
-      "e": "est aboli le 31 mars 1895",
+      "e": "L'esclavage (thaï: ทาส) est aboli le 31 mars 1895, ainsi que la corvée due par les hommes libres (thaï : ไพร่หลวง ; phrai luang).",
       "kind": "date",
       "w": [
         "L'esclavage est aboli le 31 mars 1895.",
@@ -78,18 +78,18 @@
       "q": "En quelle année les services postaux sont-ils organisés ?",
       "o": [
         "1885",
-        "1893",
         "1895",
-        "1902"
+        "1902",
+        "1889"
       ],
       "a": 0,
-      "e": "il organise les services postaux (1885)",
+      "e": "En 1874, il fonde le musée national de Bangkok ; il organise les services postaux (1885) et les chemins de fer (1893)",
       "kind": "date",
       "w": [
         "Les postes sont organisées en 1885.",
-        "1893 est l'année des chemins de fer.",
         "1895 voit l'abolition de l'esclavage.",
-        "1902 est l'introduction des billets de banque."
+        "1902 est l'introduction des billets de banque.",
+        "1889 n'est pas une date du règne citée ici."
       ]
     },
     {

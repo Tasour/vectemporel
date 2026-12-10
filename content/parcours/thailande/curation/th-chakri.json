@@ -47,7 +47,7 @@
         "Sukhothaï"
       ],
       "answer": 0,
-      "evidence": "Bangkok devint la nouvelle capitale",
+      "evidence": "Ce changement dynastique fut aussi l'occasion de la fondation de Bangkok comme capitale du royaume.",
       "kind": "place",
       "why": {
         "Bangkok": "Le roi déplace la capitale sur l'autre rive, à Bangkok.",
@@ -113,21 +113,21 @@
       }
     },
     {
-      "question": "Quelle pratique Rama VII interdit-il en 1934 ?",
+      "question": "Qui tente de renverser la monarchie en 1912 ?",
       "options": [
-        "La polygamie",
-        "L'esclavage",
-        "La corvée",
-        "Le port du sabre"
+        "Des officiers",
+        "Des paysans",
+        "Des moines",
+        "Des marchands"
       ],
       "answer": 0,
-      "evidence": "En 1934, le roi interdisait la polygamie.",
-      "kind": "concept",
+      "evidence": "Il dut faire face aussi à la première tentative de coup d’État : en 1912, des officiers tentèrent, sans succès, de renverser la monarchie",
+      "kind": "event",
       "why": {
-        "La polygamie": "La polygamie est interdite en 1934.",
-        "L'esclavage": "L'esclavage a été aboli en 1895, sous Rama V.",
-        "La corvée": "La corvée est abolie en même temps que l'esclavage.",
-        "Le port du sabre": "Le port du sabre n'est pas mentionné."
+        "Des officiers": "Le complot de 1912 vient d'officiers.",
+        "Des paysans": "Aucune révolte paysanne n'est décrite ici.",
+        "Des moines": "Le clergé bouddhiste n'est pas mentionné.",
+        "Des marchands": "Les marchands ne sont pas cités."
       }
     },
     {

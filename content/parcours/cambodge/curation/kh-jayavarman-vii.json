@@ -9,7 +9,7 @@
         "1177"
       ],
       "answer": 0,
-      "evidence": "Il régna de 1181 à 1218 ou 1219",
+      "evidence": "Il régna de 1181 à 1218 ou 1219 (?). Son nom posthume est Mahā Paramasangata Pada.",
       "kind": "date",
       "why": {
         "1113": "1113 est l'avènement de Suryavarman II.",
@@ -63,7 +63,7 @@
         "Indravarman III"
       ],
       "answer": 0,
-      "evidence": "Il était le fils de Dharanindra Varman II.",
+      "evidence": "Son nom posthume est Mahā Paramasangata Pada. Il était le fils de Dharanindra Varman II.",
       "kind": "person",
       "f": "Dharanindra Varman II",
       "frole": "père de Jayavarman VII",
@@ -83,7 +83,7 @@
         "à Sri Lanka"
       ],
       "answer": 0,
-      "evidence": "il s'exile avec sa famille au Champā",
+      "evidence": "Après le meurtre de Yaçovarman II en 1165 ou 1166 alors qu'il était absent du royaume, il s'exile avec sa famille au Champā.",
       "kind": "place",
       "why": {
         "au Champā": "Il se réfugie au Champā, chez les futurs envahisseurs.",

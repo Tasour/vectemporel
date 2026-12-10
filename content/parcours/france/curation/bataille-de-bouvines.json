@@ -123,7 +123,7 @@
         "1185"
       ],
       "answer": 0,
-      "evidence": "Philippe s’empare de la Normandie en 1204",
+      "evidence": "Philippe s’empare de la Normandie en 1204, puis des terres des pays de la Loire au cours des années suivantes.",
       "kind": "date",
       "why": {
         "1185": "1185 : c'est le traité de Boves.",
@@ -141,7 +141,7 @@
         "Environ 2000"
       ],
       "answer": 0,
-      "evidence": "soit environ 7000 combattants",
+      "evidence": "Elle oppose les troupes royales françaises de Philippe Auguste, renforcées par quelques milices communales, soit environ 7000 combattants, à une coalition menée par l’empereur du Saint-Empire Otton IV.",
       "kind": "number",
       "why": {
         "Environ 7000": "Environ 7000 hommes, renforcés par des milices communales.",
@@ -159,7 +159,7 @@
         "Les Valois et les Habsbourg"
       ],
       "answer": 0,
-      "evidence": "qui oppose les Capétiens et les Plantagenêts",
+      "evidence": "La bataille est une des péripéties de la première guerre de Cent Ans qui oppose les Capétiens et les Plantagenêts aux et plus précisément de l’affrontement entre le roi de France Philippe Auguste et le roi d’Angleterre Jean sans Terre.",
       "kind": "person",
       "why": {
         "Les Capétiens et les Plantagenêts": "Capétiens contre Plantagenêts : le conflit franco-anglais.",

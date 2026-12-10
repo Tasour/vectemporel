@@ -75,21 +75,21 @@
       ]
     },
     {
-      "q": "À quelle date est célébré le mariage royal qui précède le massacre ?",
+      "q": "Quelle date le mariage d'Henri de Navarre et de Marguerite de France prend-il finalement ?",
       "o": [
-        "Le 18 août 1572",
-        "Le 24 août 1572",
-        "Le 22 août 1572",
-        "Le 1er mars 1572"
+        "18 août 1572",
+        "24 août 1572",
+        "8 août 1570",
+        "22 août 1572"
       ],
       "a": 0,
-      "e": "Le mariage, célébré le 18 août 1572, est l'occasion de festivités grandioses",
+      "e": "Le mariage princier initialement prévu pour le mois de mai 1572, est repoussé au 18 août 1572, à la suite du décès de Jeanne d'Albret, mère d'Henri de",
       "kind": "event",
       "w": [
-        "18 août 1572 : mariage d'Henri de Navarre et de Marguerite.",
-        "24 août 1572 : c'est le massacre.",
-        "22 août 1572 : c'est l'attentat contre Coligny.",
-        "1er mars 1572 : aucune date marquante ici."
+        "Le mariage a lieu le 18 août 1572.",
+        "Le 24 août est le massacre lui-même.",
+        "Le 8 août 1570 est la paix de Saint-Germain.",
+        "Le 22 août est la tentative contre Coligny."
       ]
     },
     {

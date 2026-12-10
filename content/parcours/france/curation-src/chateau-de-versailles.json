@@ -65,7 +65,7 @@
         "8000 ha"
       ],
       "a": 0,
-      "e": "Il s'étend sur 63154 m 2",
+      "e": "Il s'étend sur 63154 m 2, répartis en 2300 pièces dont 1000 sont affectées au musée national des châteaux de Versailles et de Trianon.",
       "kind": "number",
       "w": [
         "63154 mètres carrés bâtis.",
@@ -101,7 +101,7 @@
         "100 kilomètres"
       ],
       "a": 0,
-      "e": "à 16 kilomètres au sud-ouest de Paris",
+      "e": "Le château de Versailles est situé au nord-ouest du territoire de la commune de Versailles sur la place d'Armes, à 16 kilomètres au sud-ouest de Paris.",
       "kind": "number",
       "w": [
         "16 kilomètres au sud-ouest de Paris.",
@@ -155,7 +155,7 @@
         "Charles Le Brun"
       ],
       "a": 0,
-      "e": "Le Vau tripla la superficie du château",
+      "e": "Le Vau tripla la superficie du château, omniprésent à Versailles.",
       "kind": "person",
       "f": "Le Vau",
       "frole": "architecte qui agrandit le château",

@@ -9,7 +9,7 @@
         "Le 4 août 1789"
       ],
       "a": 0,
-      "e": "Ils s'ouvrent, à Versailles, le 5 mai 1789.",
+      "e": "Cette assemblée des trois ordres (clergé, noblesse et tiers état) est convoquée par le roi pour régler la crise financière. Ils s'ouvrent, à Versailles, le 5 mai 1789.",
       "kind": "event",
       "w": [
         "La séance royale d'ouverture a lieu le 5 mai 1789.",
@@ -135,21 +135,21 @@
       ]
     },
     {
-      "q": "Quelle part des députés le tiers état représente-t-il ?",
+      "q": "Quels sont les trois ordres convoqués aux états généraux ?",
       "o": [
-        "50,7 %",
-        "23,7 %",
-        "25,5 %",
-        "51,3 %"
+        "Clergé, noblesse et tiers état",
+        "Privilégiés et roturiers",
+        "Cour, Église et armée",
+        "Noblesse et bourgeoisie"
       ],
       "a": 0,
-      "e": "578 pour le tiers état (50,7 %)",
+      "e": "Cette assemblée des trois ordres (clergé, noblesse et tiers état) est convoquée par le roi pour régler la crise financière",
       "kind": "number",
       "w": [
-        "Le tiers état réunit 50,7 % des députés.",
-        "23,7 % est la part de la noblesse.",
-        "25,5 % est la part du clergé.",
-        "51,3 % correspond à une autre estimation."
+        "Les trois ordres : clergé, noblesse, tiers état.",
+        "« Privilégiés » ne forme pas un ordre unique.",
+        "La cour et l'armée ne sont pas des ordres.",
+        "La bourgeoisie appartient au tiers état."
       ]
     },
     {

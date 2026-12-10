@@ -49,7 +49,7 @@
         "Orléans"
       ],
       "answer": 0,
-      "evidence": "probablement à Dourdan",
+      "evidence": "Il est né vers 939-941, probablement à Dourdan, et mort le 24 octobre 996, probablement au lieu-dit aujourd'hui inhabité « Les Juifs », près de Prasville.",
       "kind": "place",
       "why": {
         "Dourdan": "Dourdan, au sud de Paris, est le lieu probable de sa naissance.",
@@ -67,7 +67,7 @@
         "1000"
       ],
       "answer": 0,
-      "evidence": "et mort le 24 octobre 996",
+      "evidence": "Il est né vers 939-941, probablement à Dourdan, et mort le 24 octobre 996, probablement au lieu-dit aujourd'hui inhabité « Les Juifs », près de Prasville.",
       "kind": "date",
       "why": {
         "960": "960 : il devient duc des Francs.",

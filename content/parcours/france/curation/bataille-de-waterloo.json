@@ -105,7 +105,7 @@
         "De Malte"
       ],
       "answer": 0,
-      "evidence": "qui a quitté l'île d'Elbe",
+      "evidence": "En mars 1815, une nouvelle coalition se constitue au congrès de Vienne pour combattre Napoléon, qui a quitté l'île d'Elbe.",
       "kind": "place",
       "why": {
         "l'île d'Elbe": "L'île d'Elbe est son exil depuis 1814.",
@@ -159,7 +159,7 @@
         "La Dyle"
       ],
       "answer": 0,
-      "evidence": "il franchit la Sambre à Charleroi le 15 juin",
+      "evidence": "Repoussant les Prussiens, il franchit la Sambre à Charleroi le 15 juin.",
       "kind": "place",
       "why": {
         "La Sambre": "La Sambre passe à Charleroi.",

@@ -1,7 +1,7 @@
 {
   "questions": [
     {
-      "q": "À quelle date le Japon envahit-il la Thaïlande, officiellement neutre ?",
+      "q": "Quel pays envahit la Thaïlande le 8 décembre 1941 ?",
       "o": [
         "Le 8 décembre 1941",
         "Le 7 décembre 1941",
@@ -9,7 +9,7 @@
         "Le 21 décembre 1941"
       ],
       "a": 0,
-      "e": "Le 8 décembre 1941, le Japon envahit la Thaïlande, celle-ci ayant tardé à donner l'autorisation de traverser son territoire.",
+      "e": "officiellement neutre) le 8 décembre 1941, invasion qui conduisit à un traité d'armistice et d'alliance militaire entre la Thaïlande et l'empire du Japon",
       "kind": "event",
       "w": [
         "L'invasion japonaise du 8 décembre 1941 ouvre la guerre en Thaïlande.",

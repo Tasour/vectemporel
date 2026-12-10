@@ -27,7 +27,7 @@
         "Norodom Suramarit"
       ],
       "answer": 0,
-      "evidence": "Ang Voddey, fils aîné du roi Ang Duong",
+      "evidence": "Ang Voddey, fils aîné du roi Ang Duong, passe sa jeunesse à étudier à Bangkok, afin de renforcer les liens entre le royaume khmer et le Siam qui exerce alors sa suzeraineté sur le Cambodge.",
       "kind": "person",
       "f": "Ang Duong",
       "frole": "roi père de Norodom",
@@ -47,7 +47,7 @@
         "à Saïgon"
       ],
       "answer": 0,
-      "evidence": "passe sa jeunesse à étudier à Bangkok",
+      "evidence": "Ang Voddey, fils aîné du roi Ang Duong, passe sa jeunesse à étudier à Bangkok, afin de renforcer les liens entre le royaume khmer et le Siam qui exerce alors sa suzeraineté sur le Cambodge.",
       "kind": "place",
       "why": {
         "à Bangkok": "Il est élevé à Bangkok, pour resserrer les liens avec le Siam.",
@@ -65,7 +65,7 @@
         "Siem Reap"
       ],
       "answer": 0,
-      "evidence": "qui le réinstalle sur le trône à Oudong",
+      "evidence": "Norodom est obligé d’aller chercher à Bangkok une armée siamoise qui le réinstalle sur le trône à Oudong.",
       "kind": "place",
       "why": {
         "Oudong": "Il est réinstallé à Oudong par une armée siamoise.",

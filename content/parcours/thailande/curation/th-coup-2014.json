@@ -67,7 +67,7 @@
         "La nomination d'une assemblée"
       ],
       "answer": 0,
-      "evidence": "instaure la loi martiale",
+      "evidence": "Le 20 mai 2014, le général Prayuth Chan-ocha, commandant en chef de l'Armée royale thaïlandaise, instaure la loi martiale.",
       "kind": "concept",
       "why": {
         "La loi martiale": "La loi martiale est instaurée deux jours avant le putsch.",
@@ -85,7 +85,7 @@
         "300 morts"
       ],
       "answer": 0,
-      "evidence": "dont le bilan s'élève à 28 morts",
+      "evidence": "L'armée organise des pourparlers entre représentants des deux factions rivales afin de mettre fin aux troubles, dont le bilan s'élève à 28 morts.",
       "kind": "number",
       "why": {
         "28 morts": "Les troubles font 28 morts avant l'intervention militaire.",

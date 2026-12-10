@@ -29,7 +29,7 @@
         "La Corse"
       ],
       "answer": 0,
-      "evidence": "Joséphine est née en Martinique en 1763",
+      "evidence": "Joséphine est née en Martinique en 1763 : son père y possédait une plantation de cannes à sucre.",
       "kind": "place",
       "f": "Joséphine",
       "frole": "épouse et impératrice de Napoléon",
@@ -127,7 +127,7 @@
         "Les lycées"
       ],
       "answer": 0,
-      "evidence": "il instaure la Banque de France",
+      "evidence": "En 1800, le Premier consul Bonaparte crée deux institutions importantes, existant toujours : d'une part, le 13 février 1800- ( ), il instaure la Banque de France ; d'autre part, le 17 février 1800- (loi du ), Bonaparte crée les préfectures avec à leur tête un corps préfectoral nommé par le Premier consul puis par l'Empereur et représentant de l'État.",
       "kind": "concept",
       "why": {
         "La Banque de France": "La Banque de France est créée en 1800 pour stabiliser le crédit.",
@@ -181,7 +181,7 @@
         "En Corse"
       ],
       "answer": 0,
-      "evidence": "et à se retirer à l'île d'Elbe",
+      "evidence": "Amené à abdiquer en 1814 après la prise de Paris, capitale de l'Empire français, et à se retirer à l'île d'Elbe, il tente de reprendre le pouvoir en France, lors de l'épisode des Cent-Jours en 1815.",
       "kind": "place",
       "why": {
         "À l'île d'Elbe": "Il devient prince souverain de l'île d'Elbe.",

@@ -9,7 +9,7 @@
         "1680"
       ],
       "answer": 0,
-      "evidence": "Il fut fondé en 1351 et disparut en 1767.",
+      "evidence": "Le roi Ramathibodi Ier (Uthong) fait de la ville d’Ayutthaya (อยุธยา) la capitale de son royaume en 1351, et en 1376 annexe l'ancienne capitale, Sukhothaï (สุโขทัย).",
       "kind": "date",
       "why": {
         "1351": "Le royaume naît en 1351 avec Ramathibodi Ier.",
@@ -67,6 +67,7 @@
       "answer": 0,
       "evidence": "Il ne fut abattu que deux siècles plus tard par le roi birman Hsinbyushin (1767).",
       "kind": "person",
+      "f": "Hsinbyushin",
       "why": {
         "Hsinbyushin": "Hsinbyushin prend la ville en 1767 et détruit le royaume.",
         "Bayinnaung": "Bayinnaung prend Ayutthaya en 1569, sans la détruire.",

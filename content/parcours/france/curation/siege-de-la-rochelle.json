@@ -49,7 +49,7 @@
         "En mai 1621"
       ],
       "answer": 0,
-      "evidence": "commence le 10 septembre 1627",
+      "evidence": "Le siège de La Rochelle, ordonné par Louis XIII et commandé par le cardinal de Richelieu, principal ministre du roi, commence le 10 septembre 1627",
       "kind": "event",
       "why": {
         "Le 10 septembre 1627": "10 septembre 1627 : début du siège.",
@@ -126,10 +126,10 @@
       "evidence": "la construction par 4000 ouvriers d’une digue longue de 1500 mètres",
       "kind": "number",
       "why": {
-        "1000": "40 n'a aucun rapport.",
-        "2000": "40000 dépasse les moyens de l'époque.",
-        "4000": "4000 ouvriers pour un chantier titanesque.",
-        "6000": "400 serait insuffisant pour cette vitesse."
+        "1000": "1000 est très en dessous du réel.",
+        "2000": "2000 sous-estime le chantier.",
+        "4000": "4000 ouvriers, chiffre de la source.",
+        "6000": "6000 n'est pas le chiffre donné."
       }
     },
     {
@@ -144,10 +144,10 @@
       "evidence": "La Rochelle, cité riche de 28000 habitants dont près de 18000 protestants",
       "kind": "number",
       "why": {
-        "3000": "2000 serait une bourgade.",
-        "12000": "8000 est l'effectif anglais débarqué.",
+        "3000": "3000 décrit une bourgade, pas La Rochelle.",
+        "12000": "12000 sous-estime la ville.",
         "28000": "28000 habitants, dont 18000 protestants.",
-        "50000": "100000 correspondrait à Paris."
+        "50000": "50000 dépasse le chiffre de la source."
       }
     },
     {

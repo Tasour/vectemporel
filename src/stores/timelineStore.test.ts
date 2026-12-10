@@ -1327,6 +1327,30 @@ describe('loadEpicItems', () => {
     useTimelineStore.setState(initialState);
   });
 
+  it('survit à une réponse qui n’est pas un tableau', async () => {
+    // L'API peut répondre un objet ou une erreur sérialisée : la frise doit
+    // rester vide sans lever d'exception.
+    for (const payload of [{ items: [] }, { data: [] }, { error: 'boom' }, null, 'oops', 42]) {
+      mockGet.mockResolvedValueOnce(payload);
+      await expect(useTimelineStore.getState().loadEpicItems()).resolves.toBeUndefined();
+      expect(useTimelineStore.getState().epicItems).toEqual([]);
+    }
+  });
+
+  it('lit un tableau encapsulé dans `items` ou `data`', async () => {
+    const item: EpicApiResponse = {
+      _id: 'roman-empire',
+      name: 'Roman Empire',
+      wiki: 'https://en.wikipedia.org/wiki/Roman_Empire',
+      year: -27,
+      subtype: 'ei',
+      data: { title: 'Roman Empire', start: -27, end: 476 },
+    };
+    mockGet.mockResolvedValueOnce({ items: [item] });
+    await useTimelineStore.getState().loadEpicItems();
+    expect(useTimelineStore.getState().epicItems.length).toBe(1);
+  });
+
   it('should load and transform epic items from API', async () => {
     const mockApiResponse: EpicApiResponse[] = [
       {

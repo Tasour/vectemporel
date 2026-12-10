@@ -9,7 +9,7 @@
         "1218"
       ],
       "answer": 0,
-      "evidence": "est roi de l'Empire khmer de 1113 à 1150",
+      "evidence": "Suryavarman (khmer : ព្រះបាទសូរ្យវរ្ម័នទី២ ; nom posthume Paramavishnuloka) est roi de l'Empire khmer de 1113 à 1150, constructeur d'Angkor Vat, son temple d'État, qu'il dédie au dieu hindou Vishnou.",
       "kind": "date",
       "why": {
         "1080": "1080 précède son accession d'une génération.",
@@ -27,7 +27,7 @@
         "Jayavarman II"
       ],
       "answer": 0,
-      "evidence": "construit sur l'ordre de Suryavarman II.",
+      "evidence": "Il doit de plus éliminer un autre souverain, identifié avec Nripatindravarman. construit sur l'ordre de Suryavarman II.",
       "kind": "person",
       "f": "Suryavarman II",
       "frole": "roi bâtisseur d'Angkor Vat",

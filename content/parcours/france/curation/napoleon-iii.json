@@ -27,7 +27,7 @@
         "L’Empereur des Français"
       ],
       "answer": 0,
-      "evidence": "sous le nom de Napoléon III",
+      "evidence": "Napoléon III se serait exclamé à cette occasion :.",
       "kind": "person",
       "f": "Napoléon III",
       "frole": "empereur des Français de 1852 à 1870",
@@ -177,7 +177,7 @@
         "À Londres"
       ],
       "answer": 0,
-      "evidence": "mort le à Chislehurst (Royaume-Uni)",
+      "evidence": "L'empereur déchu décide alors de rejoindre ses proches en Angleterre où il retrouve son épouse et son fils, installés à Camden Place, une gentilhommière de style georgien, à Chislehurst, à une vingtaine de kilomètres au sud-est de Londres.",
       "kind": "place",
       "why": {
         "À Chislehurst": "Chislehurst, en Angleterre, où il vit exilé.",

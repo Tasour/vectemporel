@@ -63,7 +63,7 @@
         "Haïphong"
       ],
       "answer": 0,
-      "evidence": "Sa capitale est Hanoï,",
+      "evidence": "Sa capitale est Hanoï, tandis que sa municipalité la plus peuplée est Hô Chi Minh-Ville (ex Saïgon).",
       "kind": "place",
       "why": {
         "Hanoï": "Hanoï est la capitale politique du pays.",

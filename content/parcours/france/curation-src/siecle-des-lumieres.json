@@ -26,16 +26,16 @@
         "La Révolution française",
         "La mort de Louis XV",
         "La Glorieuse Révolution",
-        "La Régence"
+        "Le Directoire"
       ],
       "a": 0,
-      "e": "se termine avec la Révolution française",
+      "e": "mence conventionnellement, en 1715, à la mort de ce roi, plus précisément avec la Régence de Philippe, duc d'Orléans, et se termine avec la Révolution française",
       "kind": "event",
       "w": [
-        "La Révolution française ferme la période.",
-        "Louis XV meurt en 1774, en pleine période.",
-        "La Glorieuse Révolution ouvre la réflexion, en 1688.",
-        "La Régence marque le début."
+        "Le siècle se termine avec la Révolution française.",
+        "Louis XV meurt en 1774, avant la fin du siècle.",
+        "La Glorieuse Révolution date de 1688, en Angleterre.",
+        "Le Directoire vient après la Révolution."
       ]
     },
     {
@@ -103,7 +103,7 @@
         "Les Philalèthes"
       ],
       "a": 0,
-      "e": "dans des loges (comme celle des Neuf Sœurs)",
+      "e": "Des intellectuels qui se réunissent dans des salons (comme celui du Baron d'Holbach), dans des loges (comme celle des Neuf Sœurs)",
       "kind": "concept",
       "w": [
         "La loge des Neuf Sœurs compte des savants et des artistes.",
@@ -139,7 +139,7 @@
         "Les Jansénistes"
       ],
       "a": 0,
-      "e": "ce qui les fera appeler les Encyclopédistes",
+      "e": "Des intellectuels qui se réunissent dans des salons (comme celui du Baron d'Holbach), dans des loges (comme celle des Neuf Sœurs), et autour du projet de traduction de lEncyclopédie d'Ephraïm Chambers, ce qui les fera appeler les Encyclopédistes",
       "kind": "person",
       "w": [
         "Diderot et d'Alembert dirigent les Encyclopédistes.",

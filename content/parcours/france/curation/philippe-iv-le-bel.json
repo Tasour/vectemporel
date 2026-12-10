@@ -47,7 +47,7 @@
         "Jeanne de Navarre"
       ],
       "answer": 0,
-      "evidence": "Sa mère est Isabelle d'Aragon",
+      "evidence": "Sa mère est Isabelle d'Aragon (1247-1271), fille du roi d'Aragon Jacques Ier (1208-1276)",
       "kind": "person",
       "why": {
         "Isabelle d'Aragon": "Isabelle d'Aragon, fille de Jacques Ier.",
@@ -159,7 +159,7 @@
         "1314"
       ],
       "answer": 0,
-      "evidence": "dont il obtient la canonisation en 1297",
+      "evidence": "L'alliance est scellée en 1297, entre Édouard Ier et la Flandre.",
       "kind": "date",
       "why": {
         "1270": "1270 : Louis IX meurt.",

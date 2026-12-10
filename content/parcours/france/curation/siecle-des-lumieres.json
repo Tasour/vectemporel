@@ -26,16 +26,16 @@
         "La Révolution française",
         "La mort de Louis XV",
         "La Glorieuse Révolution",
-        "La Régence"
+        "Le Directoire"
       ],
       "answer": 0,
-      "evidence": "se termine avec la Révolution française",
+      "evidence": "mence conventionnellement, en 1715, à la mort de ce roi, plus précisément avec la Régence de Philippe, duc d'Orléans, et se termine avec la Révolution française",
       "kind": "event",
       "why": {
-        "La Révolution française": "La Révolution française ferme la période.",
-        "La mort de Louis XV": "Louis XV meurt en 1774, en pleine période.",
-        "La Glorieuse Révolution": "La Glorieuse Révolution ouvre la réflexion, en 1688.",
-        "La Régence": "La Régence marque le début."
+        "La Révolution française": "Le siècle se termine avec la Révolution française.",
+        "La mort de Louis XV": "Louis XV meurt en 1774, avant la fin du siècle.",
+        "La Glorieuse Révolution": "La Glorieuse Révolution date de 1688, en Angleterre.",
+        "Le Directoire": "Le Directoire vient après la Révolution."
       }
     },
     {
@@ -103,7 +103,7 @@
         "Les Philalèthes"
       ],
       "answer": 0,
-      "evidence": "dans des loges (comme celle des Neuf Sœurs)",
+      "evidence": "Des intellectuels qui se réunissent dans des salons (comme celui du Baron d'Holbach), dans des loges (comme celle des Neuf Sœurs)",
       "kind": "concept",
       "why": {
         "Neuf Sœurs": "La loge des Neuf Sœurs compte des savants et des artistes.",
@@ -139,7 +139,7 @@
         "Les Jansénistes"
       ],
       "answer": 0,
-      "evidence": "ce qui les fera appeler les Encyclopédistes",
+      "evidence": "Des intellectuels qui se réunissent dans des salons (comme celui du Baron d'Holbach), dans des loges (comme celle des Neuf Sœurs), et autour du projet de traduction de lEncyclopédie d'Ephraïm Chambers, ce qui les fera appeler les Encyclopédistes",
       "kind": "person",
       "why": {
         "Les Encyclopédistes": "Diderot et d'Alembert dirigent les Encyclopédistes.",

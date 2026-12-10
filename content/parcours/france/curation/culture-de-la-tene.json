@@ -9,7 +9,7 @@
         "Le Bronze final"
       ],
       "answer": 0,
-      "evidence": "La culture de La Tène, ou second âge du fer",
+      "evidence": "La culture de La Tène, ou second âge du fer, est une culture archéologique qui se développe en Europe entre environ 450 av.",
       "kind": "concept",
       "why": {
         "second âge du fer": "La Tène correspond au second âge du fer.",
@@ -27,7 +27,7 @@
         "La culture rubanée"
       ],
       "answer": 0,
-      "evidence": "elle succède à la culture de Hallstatt",
+      "evidence": "Considérée comme l'apogée de la culture celtique, elle succède à la culture de Hallstatt (1200 av.",
       "kind": "event",
       "why": {
         "Hallstatt": "Hallstatt précède La Tène d'environ huit siècles.",
@@ -63,7 +63,7 @@
         "Le lac de Zurich"
       ],
       "answer": 0,
-      "evidence": "sur les bords du lac de Neuchâtel en Suisse",
+      "evidence": "Son nom provient du site archéologique de La Tène découvert en 1857 à Marin-Epagnier, sur les bords du lac de Neuchâtel en Suisse.",
       "kind": "place",
       "why": {
         "lac de Neuchâtel": "Le lac de Neuchâtel, en Suisse romande.",
