@@ -18,8 +18,11 @@
 import { readFile, writeFile, mkdir, readdir, access } from 'node:fs/promises';
 import path from 'node:path';
 
-const srcDir = path.join('content', 'parcours', 'france', 'curation-src');
-const outDir = path.join('content', 'parcours', 'france', 'curation');
+const slugArg = process.argv.indexOf('--parcours');
+const SLUG = slugArg > 0 ? process.argv[slugArg + 1] : 'france';
+
+const srcDir = path.join('content', 'parcours', SLUG, 'curation-src');
+const outDir = path.join('content', 'parcours', SLUG, 'curation');
 const cacheDir = path.join('.cache', 'parcours');
 
 function norm(value) {
@@ -50,7 +53,11 @@ function answerVariants(option) {
     .filter((variant) => variant && variant !== option);
 }
 
-let ids = process.argv.slice(2);
+let ids = process.argv.slice(2).filter((arg, index, all) => {
+  if (arg.startsWith('--')) return false;
+  const previous = all[index - 1];
+  return previous !== '--parcours';
+});
 
 if (ids[0] === '--pending') {
   const have = new Set(

@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année l'État d'Âu Lạc commence-t-il ?",
+      "o": ["257", "2877 av. J.-C.", "179 av. J.-C.", "111 av. J.-C."],
+      "a": 0,
+      "e": "est le nom de l'État vietnamien entre 257 et 207",
+      "kind": "date",
+      "w": [
+        "257 est le début du règne d'An Dương Vương sur Âu Lạc.",
+        "2877 av. J.-C. est la fondation légendaire du Văn Lang.",
+        "179 av. J.-C. est une date du royaume du Nam Việt.",
+        "111 av. J.-C. marque la conquête chinoise du Nam Việt."
+      ]
+    },
+    {
+      "q": "À quel royaume Âu Lạc succède-t-elle ?",
+      "o": ["Văn Lang", "Champā", "Đại Việt", "Phù Nam"],
+      "a": 0,
+      "e": "il succède à Văn Lang et précède Nam Viêt",
+      "kind": "concept",
+      "w": [
+        "Âu Lạc prend la suite du Văn Lang, qu'elle remplace.",
+        "Le Champā est le royaume des Chams, plus au sud.",
+        "Le Đại Việt est le nom du pays à partir du XIe siècle.",
+        "Le Phù Nam est un royaume du delta du Mékong."
+      ]
+    },
+    {
+      "q": "Quelle était la capitale d'Âu Lạc ?",
+      "o": ["Cổ Loa", "Thăng Long", "Hoa Lư", "Hué"],
+      "a": 0,
+      "e": "Sa capitale était la citadelle Cổ Loa",
+      "kind": "place",
+      "w": [
+        "Cổ Loa, dont les vestiges subsistent au nord de Hanoï.",
+        "Thăng Long devient capitale en 1009, sous les Lý.",
+        "Hoa Lư est la capitale des Đinh et des Lê antérieurs.",
+        "Hué est la capitale des Nguyễn, à partir de 1802."
+      ]
+    },
+    {
+      "q": "Qui fonde Âu Lạc ?",
+      "o": ["Thục Phán", "Hùng Vương", "Lê Lợi", "Trần Hưng Đạo"],
+      "a": 0,
+      "e": "Le pays fut fondé par Thục Phán, qui le gouverna, sous le titre d'An Dương Vương",
+      "kind": "person",
+      "w": [
+        "Thục Phán gouverne Âu Lạc sous le titre d'An Dương Vương.",
+        "Hùng Vương est le souverain légendaire du Văn Lang.",
+        "Lê Lợi fonde la dynastie Lê au XVe siècle.",
+        "Trần Hưng Đạo bat les Mongols à Bạch Đằng en 1288."
+      ]
+    },
+    {
+      "q": "Quel territoire montagneux Thục Phán unifie-t-il au Lạc Việt ?",
+      "o": ["Âu Việt", "Lạc Việt", "Văn Lang", "Nam Việt"],
+      "a": 0,
+      "e": "en unifiant la région montagneuse d'Âu Việt, qui recouvre l'actuel Nord du Vietnam et une partie de la Chine méridionale",
+      "kind": "place",
+      "w": [
+        "Âu Việt désigne la région montagneuse du Nord, unie au Lạc Việt.",
+        "Le Lạc Việt occupe le delta du Fleuve Rouge, l'autre composante.",
+        "Le Văn Lang est le royaume qui précède Âu Lạc.",
+        "Le Nam Việt est l'État qui succède à Âu Lạc."
+      ]
+    }
+  ]
+}

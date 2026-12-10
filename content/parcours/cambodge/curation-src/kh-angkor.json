@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "Combien de temples le site d'Angkor compte-t-il ?",
+      "o": ["Environ 200", "Environ 50", "Environ 500", "Environ 2 000"],
+      "a": 0,
+      "e": "composé d’environ 200 temples et d’importants aménagements hydrauliques",
+      "kind": "number",
+      "w": [
+        "Le site réunit environ 200 temples.",
+        "Cinquante est très en dessous du compte.",
+        "Cinq cents doublerait le nombre réel.",
+        "Deux mille multiplierait le compte par dix."
+      ]
+    },
+    {
+      "q": "Sur quelle surface s'étend la « ville hydraulique » révélée en 2007 ?",
+      "o": ["Au moins 1 000 km²", "Au moins 100 km²", "Au moins 4 000 km²", "Au moins 250 km²"],
+      "a": 0,
+      "e": "une véritable « ville hydraulique » s’étendant sur au moins 1 000 km²",
+      "kind": "number",
+      "w": [
+        "La ville hydraulique couvre au moins 1 000 km².",
+        "Cent kilomètres carrés correspondent au seul noyau monumental.",
+        "Quatre mille kilomètres carrés dépassent largement la mesure.",
+        "Deux cent cinquante kilomètres carrés sous-estiment l'emprise."
+      ]
+    },
+    {
+      "q": "Combien d'habitants le réseau hydraulique d'Angkor pouvait-il faire vivre ?",
+      "o": ["Entre 750 000 et un million", "Entre 100 000 et 200 000", "Entre 2 et 3 millions", "Entre 20 000 et 50 000"],
+      "a": 0,
+      "e": "aurait permis de soutenir entre 750 000 et un million d’habitants",
+      "kind": "number",
+      "w": [
+        "Le réseau permettait de nourrir 750 000 à un million d'habitants.",
+        "Cent à deux cent mille habitants est cinq fois trop bas.",
+        "Deux à trois millions dépassent l'estimation.",
+        "Vingt à cinquante mille habitants correspondent à une simple bourgade."
+      ]
+    },
+    {
+      "q": "Depuis quand Angkor est-il inscrit au patrimoine mondial de l'UNESCO ?",
+      "o": ["1992", "1980", "2004", "2007"],
+      "a": 0,
+      "e": "sont inscrites au patrimoine mondial de l’UNESCO depuis 1992",
+      "kind": "date",
+      "w": [
+        "L'inscription date de 1992, l'année du retour de la paix.",
+        "1980 est trop tôt : le pays sort alors de guerre.",
+        "2004 marque la fin de l'inscription sur la liste en danger.",
+        "2007 est l'année des travaux sur la ville hydraulique."
+      ]
+    },
+    {
+      "q": "Quel diplomate chinois séjourne à Angkor en 1296 ?",
+      "o": ["Zhou Daguan", "Marco Polo", "Ibn Battûta", "Rabban Bar Sauma"],
+      "a": 0,
+      "e": "En 1296, le diplomate chinois Zhou Daguan est envoyé par la dynastie Yuan à Angkor",
+      "kind": "person",
+      "w": [
+        "Zhou Daguan laisse le seul témoignage direct sur la vie à Angkor.",
+        "Marco Polo voyage en Chine et en Asie centrale, pas à Angkor.",
+        "Ibn Battûta parcourt le monde musulman et l'Inde.",
+        "Rabban Bar Sauma voyage de Chine vers l'Europe."
+      ]
+    },
+    {
+      "q": "Combien de personnes l'inscription de Ta Prohm affecte-t-elle à ce seul temple ?",
+      "o": ["Plus de 12 000", "Plus de 900", "Plus de 25 000", "Six cents"],
+      "a": 0,
+      "e": "une inscription de Ta Prohm mentionne plus de 12 000 personnes affectées à ce seul temple",
+      "kind": "number",
+      "w": [
+        "Ta Prohm mobilise plus de 12 000 personnes à lui seul.",
+        "Neuf cents personnes ne suffiraient pas à un temple de cette taille.",
+        "Vingt-cinq mille doublerait le chiffre de l'inscription.",
+        "Six cents ne couvriraient pas le personnel d'un seul sanctuaire."
+      ]
+    },
+    {
+      "q": "Où s'élève le premier temple-montagne, édifié en 881 ?",
+      "o": ["au Bakong", "au Preah Kô", "au Phnom Bakheng", "au Baphuon"],
+      "a": 0,
+      "e": "Le premier temple-montagne, configuration caractéristique de la cosmologie hindouiste, est édifié par ses soins en 881 au Bakong.",
+      "kind": "place",
+      "w": [
+        "Le Bakong est le premier temple-montagne, en 881.",
+        "Le Preah Kô est consacré en 879 mais n'est pas un temple-montagne.",
+        "Le Phnom Bakheng est aménagé vers 900.",
+        "Le Baphuon est édifié vers 1060."
+      ]
+    },
+    {
+      "q": "Qui fait creuser le baray occidental ?",
+      "o": ["Udayādityavarman II", "Indravarman I", "Yaśovarman", "Sūryavarman II"],
+      "a": 0,
+      "e": "son successeur Udayādityavarman II fait creuser le baray occidental",
+      "kind": "person",
+      "w": [
+        "Udayādityavarman II creuse le baray occidental et bâtit le Baphuon.",
+        "Indravarman I lance les premiers grands travaux hydrauliques.",
+        "Yaśovarman fait creuser le baray oriental.",
+        "Sūryavarman II construit Angkor Vat."
+      ]
+    },
+    {
+      "q": "Quelle institution reçoit en 1907 la mission de préserver Angkor ?",
+      "o": ["l'École française d'Extrême-Orient", "l'UNESCO", "le Greater Angkor Project", "l'APSARA"],
+      "a": 0,
+      "e": "l’École française d’Extrême-Orient (EFEO) reçoit en 1907 la mission officielle d’inventorier et de préserver le site",
+      "kind": "person",
+      "w": [
+        "L'EFEO installe la Conservation d'Angkor dès 1908.",
+        "L'UNESCO inscrit le site en 1992, bien plus tard.",
+        "Le Greater Angkor Project travaille de 2001 à 2012.",
+        "L'APSARA est l'autorité cambodgienne créée en 1995."
+      ]
+    },
+    {
+      "q": "Quelle technique de relevé renouvelle la cartographie d'Angkor à partir de 2012 ?",
+      "o": ["les campagnes LiDAR", "la photographie aérienne", "le géoradar", "la fouille stratigraphique"],
+      "a": 0,
+      "e": "puis les campagnes LiDAR à partir de 2012",
+      "kind": "concept",
+      "w": [
+        "Le LiDAR révèle le réseau hydraulique et la trame viaire sous la forêt.",
+        "La photographie aérienne est utilisée dès le XXe siècle.",
+        "Le géoradar sert à des prospections ponctuelles, non à cartographier tout le site.",
+        "La fouille stratigraphique est une méthode de chantier, pas de cartographie."
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ export const ROUTES = {
   DISCOVER: '/discover',
   LOGIN: '/login',
   ARTICLE: '/article',
+  PARCOURS_INDEX: '/parcours',
   PARCOURS: '/parcours/:slug',
 } as const;
 

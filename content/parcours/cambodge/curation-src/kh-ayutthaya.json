@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le royaume d'Ayutthaya est-il fondé ?",
+      "o": ["1351", "1431", "1569", "1680"],
+      "a": 0,
+      "e": "Il fut fondé en 1351 et disparut en 1767.",
+      "kind": "date",
+      "w": [
+        "Le royaume naît en 1351 avec Ramathibodi Ier.",
+        "1431 correspond à la prise d'Angkor.",
+        "1569 est la prise de la ville par les Birmans.",
+        "1680 est le monopole français du commerce des épices."
+      ]
+    },
+    {
+      "q": "Quel roi fait d'Ayutthaya la capitale de son royaume en 1351 ?",
+      "o": ["Ramathibodi Ier", "Naresuan", "Narai", "Taksin"],
+      "a": 0,
+      "e": "Le roi Ramathibodi Ier (Uthong) fait de la ville d’Ayutthaya (อยุธยา) la capitale de son royaume en 1351",
+      "kind": "person",
+      "w": [
+        "Ramathibodi Ier fonde la capitale sur une île du fleuve.",
+        "Naresuan règne de 1590 à 1605 et étend le royaume.",
+        "Narai règne de 1656 à 1688 et reçoit Louis XIV.",
+        "Taksin libère le pays après 1767 et règne depuis Thonburi."
+      ]
+    },
+    {
+      "q": "En quelle année les Birmans détruisent-ils Ayutthaya ?",
+      "o": ["1767", "1351", "1569", "1782"],
+      "a": 0,
+      "e": "la détruisirent en 1767, mettant fin au royaume d'Ayutthaya.",
+      "kind": "date",
+      "w": [
+        "La ville est détruite en 1767, ce qui met fin au royaume.",
+        "1351 est l'année de la fondation.",
+        "1569 voit un pillage qui laisse la ville debout.",
+        "1782 marque la fin du règne de Taksin."
+      ]
+    },
+    {
+      "q": "Quel roi birman abat le royaume d'Ayutthaya en 1767 ?",
+      "o": ["Hsinbyushin", "Bayinnaung", "Alaungpaya", "Thalun"],
+      "a": 0,
+      "e": "Il ne fut abattu que deux siècles plus tard par le roi birman Hsinbyushin (1767).",
+      "kind": "person",
+      "w": [
+        "Hsinbyushin prend la ville en 1767 et détruit le royaume.",
+        "Bayinnaung prend Ayutthaya en 1569, sans la détruire.",
+        "Alaungpaya fonde la dynastie Konbaung en 1752.",
+        "Thalun règne en Birmanie au XVIIe siècle."
+      ]
+    },
+    {
+      "q": "Quel roi birman prend Ayutthaya en 1569 ?",
+      "o": ["Bayinnaung", "Hsinbyushin", "Alaungpaya", "Naresuan"],
+      "a": 0,
+      "e": "Le roi birman Bayinnaung prit la ville en 1569",
+      "kind": "person",
+      "w": [
+        "Bayinnaung prend la ville en 1569 et impose sa suzeraineté.",
+        "Hsinbyushin détruit la ville en 1767.",
+        "Alaungpaya est le fondateur de la dynastie Konbaung.",
+        "Naresuan est un roi siamois, qui libère le pays en 1584."
+      ]
+    },
+    {
+      "q": "Quel général libère le pays après la chute d'Ayutthaya ?",
+      "o": ["Taksin", "Rama Ier", "Naresuan", "Narai"],
+      "a": 0,
+      "e": "Un des généraux d'Ayutthaya, Taksin, libéra rapidement le pays (1767-1782).",
+      "kind": "person",
+      "w": [
+        "Taksin chasse les Birmans et gouverne de 1767 à 1782.",
+        "Rama Ier fonde la dynastie Chakri après lui.",
+        "Naresuan règne de 1590 à 1605.",
+        "Narai règne de 1656 à 1688."
+      ]
+    },
+    {
+      "q": "Où Taksin installe-t-il sa capitale ?",
+      "o": ["à Thonburi", "à Bangkok", "à Ayutthaya", "à Lopburi"],
+      "a": 0,
+      "e": "celui-ci installe sa capitale plus au sud, à Thonburi",
+      "kind": "place",
+      "w": [
+        "Taksin choisit Thonburi, plus au sud sur le fleuve.",
+        "Bangkok devient capitale avec la dynastie Chakri.",
+        "Ayutthaya est en ruine depuis 1767.",
+        "Lopburi est l'ancien royaume de Lavo absorbé par Ayutthaya."
+      ]
+    },
+    {
+      "q": "Quelle cité Ramathibodi parvient-il à prendre à la fin de son règne ?",
+      "o": ["Angkor", "Malacca", "Sukhothaï", "Lavo"],
+      "a": 0,
+      "e": "Dans les dernières années de son règne, Ramathibodi parvient à s'emparer d'Angkor.",
+      "kind": "place",
+      "w": [
+        "Il s'empare d'Angkor, ouvrant la pression siamoise sur le Cambodge.",
+        "Malacca résiste et reste sous protection chinoise.",
+        "Sukhothaï est annexée dès 1376, plus tôt dans le règne.",
+        "Lavo est absorbée au siècle suivant."
+      ]
+    },
+    {
+      "q": "Quelle religion devient officielle à Ayutthaya en 1360 ?",
+      "o": ["le bouddhisme theravāda", "le bouddhisme mahāyāna", "l'hindouisme", "l'islam"],
+      "a": 0,
+      "e": "En 1360, il déclare le Bouddhisme theravāda religion officielle d'Ayutthaya",
+      "kind": "concept",
+      "w": [
+        "Le theravāda devient religion officielle en 1360.",
+        "Le mahāyāna domine à Angkor sous Jayavarman VII.",
+        "L'hindouisme recule avec l'expansion thaïe.",
+        "L'islam gagne Malacca, non Ayutthaya."
+      ]
+    },
+    {
+      "q": "En quelle année Louis XIV décide-t-il d'envoyer une ambassade au Siam ?",
+      "o": ["1685", "1664", "1680", "1767"],
+      "a": 0,
+      "e": "le roi Louis XIV décida en 1685 d’envoyer une ambassade au Siam",
+      "kind": "date",
+      "w": [
+        "L'ambassade de Chaumont part en 1685.",
+        "1664 correspond aux premières compagnies françaises en Asie.",
+        "1680 est l'année du monopole français des épices.",
+        "1767 est la chute d'Ayutthaya."
+      ]
+    }
+  ]
+}

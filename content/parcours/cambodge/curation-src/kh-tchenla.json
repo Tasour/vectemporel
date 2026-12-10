@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quel nom donne-t-on à la puissance dominante entre la fin du Fou-nan et 802 ?",
+      "o": [
+        "Chenla",
+        "Fou-nan",
+        "Empire khmer",
+        "Royaume d’Ayutthaya"
+      ],
+      "a": 0,
+      "e": "Le nom Chenla est communément utilisé pour se référer à la puissance dominante de l’Asie du Sud-Est",
+      "kind": "concept",
+      "w": [
+        "Chenla couvre la période qui précède Angkor.",
+        "Le Fou-nan est l'entité antérieure.",
+        "L'empire khmer commence en 802.",
+        "Ayutthaya naît en 1351."
+      ]
+    },
+    {
+      "q": "Quel roi fonde l'empire khmer en 802, mettant fin à la période du Chenla ?",
+      "o": [
+        "Jayavarman II",
+        "Içanavarman",
+        "Suryavarman II",
+        "Yasovarman Ier"
+      ],
+      "a": 0,
+      "e": "et la fondation de l’empire khmer par Jayavarman II en 802",
+      "kind": "person",
+      "w": [
+        "Jayavarman II fonde l'empire en 802.",
+        "Içanavarman règne au VIIe siècle.",
+        "Suryavarman II règne au XIIe siècle.",
+        "Yasovarman Ier règne de 889 à 910."
+      ]
+    },
+    {
+      "q": "Quelle région le Chenla occupait-il ?",
+      "o": [
+        "L’actuel Cambodge",
+        "Le delta du fleuve Rouge",
+        "Le centre de Java",
+        "La péninsule Malaise"
+      ],
+      "a": 0,
+      "e": "qui occupait, de la fin du, l’emplacement de l’actuel Cambodge, l’est de la Thaïlande ainsi que le sud du Laos et du Viêt Nam",
+      "kind": "place",
+      "w": [
+        "Chenla couvre le Cambodge et ses marges.",
+        "Le fleuve Rouge est au nord du Viêt Nam.",
+        "Java relève des royaumes indonésiens.",
+        "La péninsule Malaise est plus au sud."
+      ]
+    },
+    {
+      "q": "Quelle était la nature politique du Chenla selon l'historiographie récente ?",
+      "o": [
+        "Un agrégat de principautés",
+        "Un empire centralisé",
+        "Une cité-État unique",
+        "Une confédération marchande"
+      ],
+      "a": 0,
+      "e": "il est maintenant admis qu’il s’agissait plutôt d’un agrégat de principautés",
+      "kind": "concept",
+      "w": [
+        "Les principautés s'associent ou se combattent au gré du temps.",
+        "L'empire unifié est une thèse abandonnée.",
+        "Ce n'est pas une cité-État unique.",
+        "La confédération marchande n'est pas la formule retenue."
+      ]
+    },
+    {
+      "q": "Qui remet en cause la vision traditionnelle du Chenla à partir des années 1970 ?",
+      "o": [
+        "Claude Jacques",
+        "Gustaaf Schlegel",
+        "George Cœdès",
+        "Jayavarman II"
+      ],
+      "a": 0,
+      "e": "Ces informations sont contestées à partir des années 1970, notamment par Claude Jacques.",
+      "kind": "person",
+      "w": [
+        "Claude Jacques critique la conquête du Fou-nan.",
+        "Schlegel écrit à la fin du XIXe siècle.",
+        "Cœdès précède cette révision.",
+        "Jayavarman II est un roi du IXe siècle."
+      ]
+    },
+    {
+      "q": "Dans quel texte le nom Chenla apparaît-il pour la première fois ?",
+      "o": [
+        "Le livre des Sui",
+        "Le livre des Liang",
+        "Les inscriptions en khmer ancien",
+        "Les chroniques d'Angkor"
+      ],
+      "a": 0,
+      "e": "Si le nom Chenla est utilisé dès le livre des Sui pour désigner un territoire envoyant des tributs",
+      "kind": "concept",
+      "w": [
+        "Le livre des Sui mentionne un territoire tributaire.",
+        "Le livre des Liang traite du Fou-nan.",
+        "Aucune inscription khmère ancienne ne le nomme.",
+        "Les chroniques d'Angkor sont bien plus tardives."
+      ]
+    },
+    {
+      "q": "En quelle année une ambassade d'Içanavarman est-elle attestée à la cour des Sui ?",
+      "o": [
+        "616 ou 617",
+        "802",
+        "434",
+        "700"
+      ],
+      "a": 0,
+      "e": "est celle de l’envoi d’une ambassade à la cour des Sui en 616 ou 617",
+      "kind": "date",
+      "w": [
+        "616-617 : première date attestée du règne.",
+        "802 est la fondation de l'empire khmer.",
+        "434 concerne une ambassade du Fou-nan.",
+        "700 est une date tardive pour ce règne."
+      ]
+    },
+    {
+      "q": "Quel produit le Chenla fournissait-il, selon une hypothèse étymologique ?",
+      "o": [
+        "Cire d’abeille",
+        "Poivre",
+        "Soie",
+        "Étain"
+      ],
+      "a": 0,
+      "e": "il serait la traduction en chinois de cire d’abeille pure",
+      "kind": "concept",
+      "w": [
+        "La cire d'abeille expliquerait le nom chinois.",
+        "Le poivre n'est pas cité dans cette hypothèse.",
+        "La soie relève d'autres réseaux.",
+        "L'étain vient de Malaisie et d'Indonésie."
+      ]
+    },
+    {
+      "q": "Avec quelle ville cambodgienne le nom Tsienliäp a-t-il été rapproché ?",
+      "o": [
+        "Siem Reap",
+        "Phnom Penh",
+        "Battambang",
+        "Kampong Cham"
+      ],
+      "a": 0,
+      "e": "une théorie reposant sur une similitude phonétique avec la ville cambodgienne de Siem Reap",
+      "kind": "place",
+      "w": [
+        "Siem Reap serait lié à une victoire sur les Siamois.",
+        "Phnom Penh est la capitale actuelle.",
+        "Battambang est à l'ouest.",
+        "Kampong Cham est sur le Mékong."
+      ]
+    },
+    {
+      "q": "Où certaines sources situent-elles la ville de Śresthapura ?",
+      "o": [
+        "Au Vat Phou",
+        "À Angkor",
+        "À Oc Eo",
+        "À Sambor Prei Kuk"
+      ],
+      "a": 0,
+      "e": "que certaines sources situent au Vat Phou, très au nord, actuellement au Laos",
+      "kind": "place",
+      "w": [
+        "Le Vat Phou est au sud du Laos.",
+        "Angkor est la capitale des IXe-XVe siècles.",
+        "Oc Eo relève du Fou-nan.",
+        "Sambor Prei Kuk est la capitale d'Içanavarman."
+      ]
+    }
+  ]
+}

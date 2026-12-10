@@ -1,5 +1,11 @@
 # Parcours — cours d'histoire, adossés à Wikipédia
 
+Cinq parcours sont publiés : France, Cambodge, Viêt Nam, Laos, Thaïlande.
+`/parcours` liste les pays ; `/parcours/<slug>` ouvre l'un d'eux. La liste est
+lue depuis `public/parcours/index.json`, produit par
+`scripts/build-parcours-index.mjs` à partir des parcours assemblés : ajouter un
+pays ne demande aucune modification du code de l'interface.
+
 Un **parcours** est un cours linéaire construit sur des articles Wikipédia, avec
 deux choses que Wikipédia ne donne pas : la **continuité** (on ne saute plus
 d'article en article) et la **mesure de complétion** (on sait ce qui reste).
@@ -83,14 +89,19 @@ Chaîne de production :
 ## Assemblage et publication
 
 ```
-npm run quiz:sources   # articles → .cache/parcours (réseau, une fois)
-node scripts/curate.mjs --pending # curation-src → curation, preuves vérifiées
-npm run quiz:validate  # curation → quizz v3, avec refus des preuves non littérales
-npm run quiz:build     # manifeste public/parcours/france/index.json
+node scripts/scaffold-sea.mjs     # trame des quatre pays → content/parcours/*.json
+npm run quiz:sources              # articles → .cache/parcours (réseau, une fois)
+node scripts/curation-todo.mjs <slug>   # liste de travail docs/curation-<slug>.md
+node scripts/curate.mjs --parcours <slug> <id>...  # curation-src → curation vérifiée
+node scripts/validate-curation.mjs content/parcours/<slug>.json  # → quizz v3
+node scripts/build-parcours.mjs content/parcours/<slug>.json     # manifeste du pays
+npm run quiz:index                # public/parcours/index.json (liste des pays)
 ```
 
 `build-parcours.mjs` refuse d'écrire un parcours incohérent (identifiants
 dupliqués, quizz mal formé) et écrit `public/parcours/<slug>/index.json`.
+`build-parcours-index.mjs` agrège ces manifestes : les compteurs affichés sur
+`/parcours` ne peuvent donc pas diverger du contenu réel.
 
 ## Défenses
 

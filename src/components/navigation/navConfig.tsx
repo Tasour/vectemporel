@@ -98,7 +98,7 @@ export const NAV_ITEMS: NavItemConfig[] = [
     label: 'Cours',
     action: 'cours',
     // Route directe : le parcours est une page plein écran, pas un tiroir.
-    to: '/parcours/france',
+    to: '/parcours',
     section: 'top',
   },
   {

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quel roi fait construire Angkor Vat ?",
+      "o": [
+        "Suryavarman II",
+        "Jayavarman VII",
+        "Yasovarman Ier",
+        "Indravarman Ier"
+      ],
+      "a": 0,
+      "e": "Angkor Vat fut construit dans la première moitié du par le roi Suryavarman II (règne 1113 - 1150).",
+      "kind": "person",
+      "w": [
+        "Suryavarman II règne de 1113 à 1150.",
+        "Jayavarman VII construit le Bayon.",
+        "Yasovarman Ier fonde Yaśodharapura en 889.",
+        "Indravarman Ier règne de 877 à 889."
+      ]
+    },
+    {
+      "q": "Quel dieu le temple d'Angkor Vat honore-t-il à l'origine ?",
+      "o": [
+        "Vishnou",
+        "Shiva",
+        "Bouddha",
+        "Brahmā"
+      ],
+      "a": 0,
+      "e": "initialement hindou et dédié au dieu Vishnou pour l'empire khmer",
+      "kind": "concept",
+      "w": [
+        "Vishnou rompt avec la tradition shivaïte des rois précédents.",
+        "Shiva était le dieu des temples antérieurs.",
+        "Bouddha ne devient central qu'au XIIe siècle finissant.",
+        "Brahmā n'est pas le dieu dédicataire."
+      ]
+    },
+    {
+      "q": "Quelles dimensions le complexe d’Angkor Vat occupe-t-il ?",
+      "o": [
+        "1500 mètres sur 1300 mètres",
+        "300 mètres sur 200 mètres",
+        "5 kilomètres sur 4 kilomètres",
+        "800 mètres sur 600 mètres"
+      ],
+      "a": 0,
+      "e": "Le complexe occupe une surface totale de 1500 mètres sur 1300 mètres.",
+      "kind": "number",
+      "w": [
+        "1500 m sur 1300 m, soit 162,6 hectares.",
+        "300 m sur 200 m est bien trop petit.",
+        "5 km sur 4 km dépassent la mesure.",
+        "800 m sur 600 m sous-estiment l’emprise."
+      ]
+    },
+    {
+      "q": "Quelle est la longueur de la douve qui entoure Angkor Vat ?",
+      "o": [
+        "Plus de cinq kilomètres",
+        "Un kilomètre",
+        "Dix kilomètres",
+        "Trois cents mètres"
+      ],
+      "a": 0,
+      "e": "À l'intérieur d'une douve de plus de cinq kilomètres de long",
+      "kind": "number",
+      "w": [
+        "La douve dépasse cinq kilomètres.",
+        "Un kilomètre est bien trop court.",
+        "Dix kilomètres dépassent la mesure.",
+        "Trois cents mètres ne correspondent pas."
+      ]
+    },
+    {
+      "q": "À quelle distance d'Angkor Vat se trouve Siem Reap ?",
+      "o": [
+        "6 km",
+        "12 km",
+        "2 km",
+        "30 km"
+      ],
+      "a": 0,
+      "e": "Angkor Vat se trouve à environ 6 km au nord de la ville de Siem Reap",
+      "kind": "number",
+      "w": [
+        "Six kilomètres séparent le temple de la ville.",
+        "Trente kilomètres correspondent à Tonlé Bati.",
+        "Un kilomètre est trop proche.",
+        "Cinquante kilomètres dépassent la distance."
+      ]
+    },
+    {
+      "q": "Que devient Angkor Vat après sa fonction de temple d’État ?",
+      "o": [
+        "Éventuel mausolée",
+        "Marché",
+        "Forteresse",
+        "Monastère dès l’origine"
+      ],
+      "a": 0,
+      "e": "en tant que « temple d'État » et éventuel mausolée",
+      "kind": "concept",
+      "w": [
+        "Le temple d'État sert aussi de mausolée au roi.",
+        "Aucune fonction marchande n'est attestée.",
+        "Ce n'est pas une forteresse militaire.",
+        "Le bouddhisme s'y installe plus tard."
+      ]
+    },
+    {
+      "q": "Quand Angkor Vat devient-il progressivement un temple bouddhiste ?",
+      "o": [
+        "Vers la fin du XIIe siècle",
+        "Dès sa fondation",
+        "Au XVe siècle",
+        "Au XIXe siècle"
+      ],
+      "a": 0,
+      "e": "Il a progressivement été transformé en temple bouddhiste vers la fin du XIIe siècle.",
+      "kind": "event",
+      "w": [
+        "La transformation commence à la fin du XIIe siècle.",
+        "Le temple est hindou à l'origine.",
+        "Le XVe siècle voit l'abandon d'Angkor.",
+        "Le XIXe siècle est celui des redécouvertes."
+      ]
+    },
+    {
+      "q": "Que représente Angkor Vat sur le drapeau cambodgien ?",
+      "o": [
+        "Le symbole du Cambodge",
+        "Le Bayon",
+        "Une rizière",
+        "Un éléphant"
+      ],
+      "a": 0,
+      "e": "Il est devenu le symbole du Cambodge et figure sur son drapeau national.",
+      "kind": "concept",
+      "w": [
+        "Le temple est l'emblème national.",
+        "Le Bayon n'y figure pas.",
+        "Une rizière n'y figure pas.",
+        "Un éléphant n'y figure pas."
+      ]
+    },
+    {
+      "q": "De quel style architectural Angkor Vat est-il l'archétype ?",
+      "o": [
+        "Style classique de l’architecture khmère",
+        "Style cham",
+        "Style siamois",
+        "Style indien du Nord"
+      ],
+      "a": 0,
+      "e": "Le temple est l'archétype du style classique de l'architecture khmère.",
+      "kind": "concept",
+      "w": [
+        "Il fixe les proportions du classicisme khmer.",
+        "Le style cham relève du centre du Viêt Nam.",
+        "Le style siamois se développe à Ayutthaya.",
+        "L'Inde du Nord suit d'autres canons."
+      ]
+    },
+    {
+      "q": "Quelle capitale l'empire khmer occupait-il au moment de la construction ?",
+      "o": [
+        "Yaśodharapura",
+        "Hariharalaya",
+        "Angkor Thom",
+        "Koh Ker"
+      ],
+      "a": 0,
+      "e": "au début du à Yaśodharapura (Angkor actuel), capitale de l'empire khmer",
+      "kind": "place",
+      "w": [
+        "Yaśodharapura est l'Angkor des débuts.",
+        "Hariharalaya précède Yaśodharapura.",
+        "Angkor Thom est fondée par Jayavarman VII.",
+        "Koh Ker est une capitale temporaire du Xe siècle."
+      ]
+    }
+  ]
+}

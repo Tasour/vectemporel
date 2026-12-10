@@ -1,0 +1,94 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année Suryavarman II devient-il roi de l'Empire khmer ?",
+      "options": [
+        "1113",
+        "1080",
+        "1181",
+        "1218"
+      ],
+      "answer": 0,
+      "evidence": "est roi de l'Empire khmer de 1113 à 1150",
+      "kind": "date",
+      "why": {
+        "1080": "1080 précède son accession d'une génération.",
+        "1113": "Il accède au trône en 1113 et règne jusqu'en 1150.",
+        "1181": "1181 est l'avènement de Jayavarman VII.",
+        "1218": "1218 est la mort de Jayavarman VII."
+      }
+    },
+    {
+      "question": "Quel temple d'État Suryavarman II fait-il construire ?",
+      "options": [
+        "Angkor Vat",
+        "le Bayon",
+        "Banteay Srei",
+        "Preah Vihear"
+      ],
+      "answer": 0,
+      "evidence": "constructeur d'Angkor Vat, son temple d'État",
+      "kind": "place",
+      "why": {
+        "Angkor Vat": "Angkor Vat est son œuvre majeure, dédiée à Vishnou.",
+        "le Bayon": "Le Bayon est le temple d'État de Jayavarman VII.",
+        "Banteay Srei": "Banteay Srei est un temple du Xe siècle, plus ancien.",
+        "Preah Vihear": "Preah Vihear est un sanctuaire perché, antérieur à son règne."
+      }
+    },
+    {
+      "question": "À quel dieu Suryavarman II dédie-t-il Angkor Vat ?",
+      "options": [
+        "Vishnou",
+        "Shiva",
+        "Brahmā",
+        "Bouddha"
+      ],
+      "answer": 0,
+      "evidence": "son temple d'État, qu'il dédie au dieu hindou Vishnou",
+      "kind": "person",
+      "why": {
+        "Vishnou": "Le temple est voué à Vishnou, et non à Shiva.",
+        "Shiva": "Shiva domine les temples des rois précédents.",
+        "Brahmā": "Brahmā figure dans la trimūrti mais n'est pas le dédicataire.",
+        "Bouddha": "Le bouddhisme ne s'installe à Angkor Vat que plus tard."
+      }
+    },
+    {
+      "question": "En quelle année Suryavarman II meurt-il ?",
+      "options": [
+        "1150",
+        "1113",
+        "1177",
+        "1218"
+      ],
+      "answer": 0,
+      "evidence": "Suryavarman meurt en 1150 pendant une nouvelle campagne contre le Champā.",
+      "kind": "date",
+      "why": {
+        "1113": "1113 est le début de son règne.",
+        "1150": "Il meurt en 1150, en pleine campagne contre le Champā.",
+        "1177": "1177 est le sac de Yasodharapura par les Chams.",
+        "1218": "1218 est la mort de Jayavarman VII."
+      }
+    },
+    {
+      "question": "Qui succède à Suryavarman II ?",
+      "options": [
+        "Dharanindra Varman",
+        "Indravarman II",
+        "Jayavarman VII",
+        "Yasovarman II"
+      ],
+      "answer": 0,
+      "evidence": "Il a comme successeur son cousin germain Dharanindra Varman.",
+      "kind": "person",
+      "why": {
+        "Dharanindra Varman": "Son cousin germain Dharanindra Varman lui succède.",
+        "Indravarman II": "Indravarman II succède à Jayavarman VII.",
+        "Jayavarman VII": "Jayavarman VII règne à partir de 1181.",
+        "Yasovarman II": "Yasovarman II est assassiné en 1165 ou 1166."
+      }
+    }
+  ]
+}

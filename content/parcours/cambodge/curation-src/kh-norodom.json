@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Norodom monte-t-il sur le trône du Cambodge ?",
+      "o": ["1860", "1841", "1856", "1884"],
+      "a": 0,
+      "e": "est le roi du Cambodge de 1860 jusqu’à sa mort",
+      "kind": "date",
+      "w": [
+        "Il règne à partir de 1860, après son père Ang Duong.",
+        "1841 est une date antérieure à son accession.",
+        "1856 est l'année où Ang Duong réclame son retour de Bangkok.",
+        "1884 est l'année de la convention imposée par Thomson."
+      ]
+    },
+    {
+      "q": "De quel roi Norodom est-il le fils aîné ?",
+      "o": ["Ang Duong", "Sisowath", "Si Votha", "Norodom Suramarit"],
+      "a": 0,
+      "e": "Ang Voddey, fils aîné du roi Ang Duong",
+      "kind": "person",
+      "w": [
+        "Il est le fils aîné d'Ang Duong.",
+        "Sisowath est son demi-frère, monté sur le trône après lui.",
+        "Si Votha est un autre fils d'Ang Duong, révolté contre lui.",
+        "Norodom Suramarit est son descendant, roi au XXe siècle."
+      ]
+    },
+    {
+      "q": "Où Norodom passe-t-il sa jeunesse ?",
+      "o": ["à Bangkok", "à Oudong", "à Phnom Penh", "à Saïgon"],
+      "a": 0,
+      "e": "passe sa jeunesse à étudier à Bangkok",
+      "kind": "place",
+      "w": [
+        "Il est élevé à Bangkok, pour resserrer les liens avec le Siam.",
+        "Oudong est la capitale où il est réinstallé par une armée siamoise.",
+        "Phnom Penh est la capitale du protectorat, où il réside ensuite.",
+        "Saïgon est la capitale de la Cochinchine française."
+      ]
+    },
+    {
+      "q": "Quelle ville Norodom regagne-t-il grâce à une armée siamoise ?",
+      "o": ["Oudong", "Angkor Borei", "Battambang", "Siem Reap"],
+      "a": 0,
+      "e": "qui le réinstalle sur le trône à Oudong",
+      "kind": "place",
+      "w": [
+        "Il est réinstallé à Oudong par une armée siamoise.",
+        "Angkor Borei est son lieu de naissance.",
+        "Battambang est cédée au Siam en 1867.",
+        "Siem Reap est cédée au Siam en 1867."
+      ]
+    },
+    {
+      "q": "Quelles provinces la France cède-t-elle au Siam en 1867 ?",
+      "o": ["Battambang et Siem Reap", "Angkor et Oudong", "Prey Veng et Kampot", "Koh Ker et Sambor"],
+      "a": 0,
+      "e": "cédaient leurs droits nouvellement acquis sur les provinces de Battambang et Siem Reap au Siam",
+      "kind": "place",
+      "w": [
+        "Battambang et Siem Reap passent au Siam dès 1867.",
+        "Angkor et Oudong ne font pas partie de cette cession.",
+        "Prey Veng et Kampot restent cambodgiennes.",
+        "Koh Ker et Sambor ne sont pas concernées."
+      ]
+    },
+    {
+      "q": "Quel traité Norodom signe-t-il le 11 août 1863 ?",
+      "o": ["un traité de protectorat", "un traité de paix avec le Siam", "un traité commercial avec la Chine", "un traité d'alliance avec le Japon"],
+      "a": 0,
+      "e": "Un traité de protectorat est signé le 11 août 1863, qui garantit notamment une aide française en cas d’agression extérieure",
+      "kind": "concept",
+      "w": [
+        "Le traité place le Cambodge sous protection française.",
+        "Aucun traité de paix n'est signé avec le Siam en 1863.",
+        "La Chine n'est pas partie à ce traité.",
+        "Le Japon n'intervient au Cambodge qu'en 1941."
+      ]
+    },
+    {
+      "q": "Qui impose à Norodom une convention renforçant le protectorat en 1884 ?",
+      "o": ["Charles Thomson", "Ernest Doudart de Lagrée", "Louis Albert Huyn de Vernéville", "Paul Doumer"],
+      "a": 0,
+      "e": "le gouverneur de la Cochinchine Charles Thomson impose à Norodom la signature d'une convention",
+      "kind": "person",
+      "w": [
+        "Thomson impose la convention sous la menace de canonnières.",
+        "Doudart de Lagrée est le représentant français auprès du roi.",
+        "Huyn de Vernéville tente de remplacer le roi en 1896.",
+        "Paul Doumer est gouverneur général en 1896-1897."
+      ]
+    },
+    {
+      "q": "Qui le résident général veut-il mettre sur le trône en 1896 ?",
+      "o": ["Sisowath", "Si Votha", "Yukanthor", "Norodom Suramarit"],
+      "a": 0,
+      "e": "il proposait donc de mettre sans tarder sur le trône Sisowath un autre des fils d’Ang Duong",
+      "kind": "person",
+      "w": [
+        "Sisowath, demi-frère du roi, est proposé pour le remplacer.",
+        "Si Votha est le prince révolté des années 1870-1880.",
+        "Yukanthor est le fils qui porte plainte à Paris en 1900.",
+        "Norodom Suramarit règne au milieu du XXe siècle."
+      ]
+    },
+    {
+      "q": "Quel prince remet un mémorandum aux autorités françaises en 1900 ?",
+      "o": ["le prince Yukanthor", "le prince Si Votha", "le prince Sisowath", "le prince Norodom Sutharot"],
+      "a": 0,
+      "e": "envoie un de ses fils, le prince Yukanthor, qui lors de son séjour remet un mémorandum aux autorités françaises",
+      "kind": "person",
+      "w": [
+        "Yukanthor dénonce le traitement infligé à son père.",
+        "Si Votha prend les armes contre le protectorat.",
+        "Sisowath succède à Norodom en 1904.",
+        "Norodom Sutharot est le père de Norodom Suramarit."
+      ]
+    },
+    {
+      "q": "Quelle place Norodom occupe-t-il dans l'histoire du protectorat ?",
+      "o": ["Premier monarque du protectorat français", "Dernier roi avant l'indépendance", "Premier roi de l'Indochine unifiée", "Souverain de l'Union française"],
+      "a": 0,
+      "e": "Il est connu pour être le premier monarque du protectorat français du Cambodge.",
+      "kind": "concept",
+      "w": [
+        "Il est le premier roi du Cambodge sous protectorat français.",
+        "L'indépendance de 1953 est proclamée par Sihanouk.",
+        "L'Indochine unifiée n'a jamais eu de roi commun.",
+        "L'Union française naît en 1946, bien après son règne."
+      ]
+    }
+  ]
+}

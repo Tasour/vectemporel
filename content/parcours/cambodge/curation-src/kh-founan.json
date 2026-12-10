@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelle inscription plaide pour un Fou-nan centré sur le bassin du Mékong ?",
+      "o": [
+        "L'inscription K40",
+        "L'inscription de Vat Phou",
+        "L'inscription de Sdok Kok Thom",
+        "L'inscription de Baksei Chamkrong"
+      ],
+      "a": 0,
+      "e": "Toutefois l’inscription K40, un des rares témoignages en sanskrit de l’époque, retrouvé à Tonlé Bati",
+      "kind": "concept",
+      "w": [
+        "K40, retrouvée près de Phnom Penh, situe le pays sur le Mékong.",
+        "Vat Phou relève du pays khmer, plus au nord.",
+        "Sdok Kok Thom raconte la fondation de l'empire de 802.",
+        "Baksei Chamkrong est un temple d'Angkor."
+      ]
+    },
+    {
+      "q": "Quel livre chinois situe l'emplacement du Fou-nan ?",
+      "o": [
+        "Le livre des Liang",
+        "Le livre des Sui",
+        "Le livre des Tang",
+        "Le livre des Han"
+      ],
+      "a": 0,
+      "e": "Le livre des Liang cite un emplacement à 500 Li (unité) li (250 kilomètres) de la mer",
+      "kind": "concept",
+      "w": [
+        "Le livre des Liang est la source chinoise la plus citée sur le Fou-nan.",
+        "Le livre des Sui décrit le Tchen-la.",
+        "Les Tang sont postérieurs au VIIe siècle.",
+        "Les Han couvrent une époque bien plus ancienne."
+      ]
+    },
+    {
+      "q": "À quelle distance de la mer le livre des Liang place-t-il le Fou-nan ?",
+      "o": [
+        "250 kilomètres",
+        "120 kilomètres",
+        "380 kilomètres",
+        "800 kilomètres"
+      ],
+      "a": 0,
+      "e": "cite un emplacement à 500 Li (unité) li (250 kilomètres) de la mer",
+      "kind": "number",
+      "w": [
+        "250 kilomètres, soit 500 li.",
+        "120 kilomètres ne correspondent à aucun chiffre cité.",
+        "380 kilomètres ne correspondent à aucun chiffre cité.",
+        "800 kilomètres dépassent la mesure indiquée."
+      ]
+    },
+    {
+      "q": "Que signifie « Punal Nadu », dont Fou-Nan serait la déformation ?",
+      "o": [
+        "Le pays de l'eau",
+        "Le pays des montagnes",
+        "Le pays du riz",
+        "Le pays des marchands"
+      ],
+      "a": 0,
+      "e": "Fou-Nan serait la déformation de Punal Nadu புநல் நாடு, le pays de l'eau.",
+      "kind": "concept",
+      "w": [
+        "L'expression tamoule désigne le pays de l'eau.",
+        "Le pays des montagnes ne correspond pas à la traduction.",
+        "Le pays du riz est une image agricole, pas cette étymologie.",
+        "Le pays des marchands décrit le rôle commercial, pas le nom."
+      ]
+    },
+    {
+      "q": "En quelle année trouve-t-on trace d'une nouvelle ambassade du Fou-nan ?",
+      "o": [
+        "434",
+        "250",
+        "616",
+        "700"
+      ],
+      "a": 0,
+      "e": "Ce n’est en effet qu’en 434, qu’on trouve trace d’une nouvelle ambassade.",
+      "kind": "date",
+      "w": [
+        "434 marque la reprise des échanges diplomatiques.",
+        "250 renvoie à la distance en kilomètres.",
+        "616 concerne une ambassade du Tchen-la.",
+        "700 est une date approximative du Tchen-la."
+      ]
+    },
+    {
+      "q": "Quelle région le Fou-nan évite-t-il au profit du bassin du Mékong ?",
+      "o": [
+        "La Chao Phraya",
+        "Le Tonlé Sap",
+        "Le Mékong delta",
+        "La plaine des Jarres"
+      ],
+      "a": 0,
+      "e": "plutôt que de la Chao Phraya, à 700 kilomètres de là",
+      "kind": "place",
+      "w": [
+        "Le bassin de la Chao Phraya est écarté au profit du Mékong.",
+        "Le Tonlé Sap fait partie du bassin du Mékong.",
+        "Le delta du Mékong est au cœur de l'hypothèse.",
+        "La plaine des Jarres est au Laos, hors de ce débat."
+      ]
+    },
+    {
+      "q": "Qui énonce à la fin du XIXe siècle une théorie sur l'origine du Fou-nan ?",
+      "o": [
+        "Gustaaf Schlegel",
+        "Claude Jacques",
+        "George Cœdès",
+        "Jayavarman II"
+      ],
+      "a": 0,
+      "e": "Une théorie, énoncée à la fin du XIXe siècle par Gustaaf Schlegel",
+      "kind": "person",
+      "w": [
+        "Schlegel propose une lecture philologique du nom.",
+        "Claude Jacques critique les thèses anciennes à partir des années 1970.",
+        "Cœdès est un épigraphiste du XXe siècle.",
+        "Jayavarman II est un roi, pas un savant."
+      ]
+    },
+    {
+      "q": "Pourquoi les informations sur le Fou-nan sont-elles si incertaines ?",
+      "o": [
+        "L’absence de textes vernaculaires",
+        "La destruction des archives",
+        "Un incendie de bibliothèque",
+        "Le refus des sources chinoises"
+      ],
+      "a": 0,
+      "e": "L’absence de textes vernaculaires sur la période concernée contraint à se fier à des sources externes",
+      "kind": "concept",
+      "w": [
+        "Aucun texte local n'a survécu pour la période.",
+        "Aucune destruction d'archives n'est évoquée.",
+        "Aucun incendie n'est mentionné.",
+        "Les sources chinoises sont au contraire utilisées."
+      ]
+    },
+    {
+      "q": "À quelles sources faut-il se fier faute de textes locaux ?",
+      "o": [
+        "Des sources externes",
+        "Des traditions orales khmères",
+        "Des inscriptions en khmer ancien",
+        "Des chroniques royales"
+      ],
+      "a": 0,
+      "e": "contraint à se fier à des sources externes provenant de diplomates et de voyageurs",
+      "kind": "concept",
+      "w": [
+        "Les diplomates et voyageurs étrangers fournissent l'essentiel.",
+        "Les traditions orales ne sont pas la source citée.",
+        "Les inscriptions en khmer ancien sont trop tardives.",
+        "Les chroniques royales sont postérieures."
+      ]
+    },
+    {
+      "q": "Pourquoi les informations disponibles sur le Fou-nan prêtent-elles à controverse ?",
+      "o": [
+        "Sujettes à interprétations",
+        "Toutes datées",
+        "D’un seul auteur",
+        "Falsifiées"
+      ],
+      "a": 0,
+      "e": "les informations disponibles sont sujettes à interprétations et immanquablement donnent lieu à des controverses",
+      "kind": "concept",
+      "w": [
+        "Les sources étrangères laissent place à plusieurs lectures.",
+        "Les datations sont justement rares.",
+        "Plusieurs auteurs, et non un seul, sont cités.",
+        "Aucune falsification n'est évoquée."
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import { Routes, Route, Navigate } from 'react-router';
 import { lazy, Suspense, useState } from 'react';
 import { ROUTES } from './routes';
 import { ParcoursPage } from '../features/parcours/ParcoursPage';
+import { ParcoursIndexPage } from '../features/parcours/ParcoursIndexPage';
 import { AppShell, DiscoverPage, FeaturePlaceholder, HomePage as HomePageComponent } from '../components';
 import { useAnalytics } from '../hooks/useAnalytics';
 
@@ -63,6 +64,7 @@ export default function AppRoutes() {
 
   return (
     <Routes>
+        <Route path={ROUTES.PARCOURS_INDEX} element={<ParcoursIndexPage />} />
         <Route path={ROUTES.PARCOURS} element={<ParcoursPage />} />
       <Route path={ROUTES.HOME} element={<HomePage />} />
       <Route path={ROUTES.CONFIGURATION} element={<ConfigurationPage />} />

@@ -2,7 +2,7 @@
   "slug": "france",
   "title": "Histoire de France",
   "subtitle": "Des premières occupations humaines au XXIe siècle",
-  "version": 2,
+  "version": 3,
   "modules": [
     {
       "id": "prehistoire",

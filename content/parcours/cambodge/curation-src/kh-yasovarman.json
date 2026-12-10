@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "q": "Quelle capitale Yasovarman Ier établit-il ?",
+      "o": ["Angkor", "Hariharalaya", "Koh Ker", "Vat Phou"],
+      "a": 0,
+      "e": "Yasovarman établit sa capitale à Angkor, qui prendra d’abord son nom (Yasodharapura)",
+      "kind": "place",
+      "w": [
+        "Il déplace le centre du pouvoir à Angkor, la future Yasodharapura.",
+        "Hariharalaya est la capitale de son père Indravarman Ier.",
+        "Koh Ker devient capitale au Xe siècle, après un transfert temporaire.",
+        "Vat Phou est un sanctuaire du sud du Laos, non la capitale."
+      ]
+    },
+    {
+      "q": "En quelle année Yasovarman Ier accède-t-il au trône ?",
+      "o": ["889", "802", "1113", "1181"],
+      "a": 0,
+      "e": "est un roi qui a régné sur l'Empire khmer de 889 à 910",
+      "kind": "date",
+      "w": [
+        "Il monte sur le trône en 889, à la mort d'Indravarman Ier.",
+        "802 est la fondation de l'Empire khmer par Jayavarman II.",
+        "1113 est l'avènement de Suryavarman II.",
+        "1181 est l'avènement de Jayavarman VII."
+      ]
+    },
+    {
+      "q": "De quel roi Yasovarman Ier est-il le fils ?",
+      "o": ["Indravarman", "Jayavarman II", "Suryavarman Ier", "Yasovarman II"],
+      "a": 0,
+      "e": "Fils d'Indravarman et de la reine Indradevi.",
+      "kind": "person",
+      "w": [
+        "Il hérite du trône de son père Indravarman Ier.",
+        "Jayavarman II fonde l'Empire khmer en 802.",
+        "Suryavarman Ier règne au XIe siècle.",
+        "Yasovarman II est un roi du XIIe siècle, assassiné en 1165."
+      ]
+    },
+    {
+      "q": "Sur quelle colline Yasovarman construit-il son temple d'État ?",
+      "o": ["le Phnom Bakheng", "le Phnom Kulen", "le Phnom Bok", "le Phnom Krom"],
+      "a": 0,
+      "e": "Il construit son temple d'État sur le Phnom Bakheng",
+      "kind": "place",
+      "w": [
+        "Le Phnom Bakheng porte son temple d'État, au centre d'Angkor.",
+        "Le Phnom Kulen abrite les sculptures du lit de la rivière, plus au nord.",
+        "Le Phnom Bok reçoit seulement un groupe de trois temples.",
+        "Le Phnom Krom reçoit lui aussi un groupe de trois temples."
+      ]
+    },
+    {
+      "q": "Quelle innovation la tradition attribue-t-elle à Yasovarman Ier ?",
+      "o": ["Une écriture khmère", "Le temple-montagne", "Le baray occidental", "Le bouddhisme theravāda"],
+      "a": 0,
+      "e": "Il est réputé avoir inventé une écriture khmère.",
+      "kind": "concept",
+      "w": [
+        "Il est réputé avoir inventé une écriture khmère.",
+        "Le premier temple-montagne est le Bakong, édifié en 881.",
+        "Le baray occidental est creusé par Udayādityavarman II.",
+        "Le bouddhisme theravāda s'impose après le règne de Jayavarman VII."
+      ]
+    }
+  ]
+}

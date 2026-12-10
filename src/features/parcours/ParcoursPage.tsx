@@ -224,7 +224,7 @@ export function ParcoursPage(): React.ReactElement {
           onClick={() => {
             if (view.kind === 'block') setView({ kind: 'module', moduleId: view.target.moduleId });
             else if (view.kind === 'module') setView({ kind: 'list' });
-            else void navigate('/');
+            else void navigate('/parcours');
           }}
         >
           ‹
@@ -658,6 +658,9 @@ function BlockView({ parcours, target, scroller, onReading, onImage, onDone, onR
     void (async () => {
       try {
         const url = new URL(`parcours/${parcours.slug}/quiz/${quizFile}`, document.baseURI);
+        // Sans cette empreinte, un quizz corrigé resterait servi depuis le cache
+        // HTTP du navigateur après une republication.
+        url.searchParams.set('v', String(parcours.version));
         const response = await fetch(url);
         if (!response.ok) return;
         const data = (await response.json()) as Quiz;
@@ -667,7 +670,7 @@ function BlockView({ parcours, target, scroller, onReading, onImage, onDone, onR
       }
     })();
     return () => { guard.cancelled = true; };
-  }, [block.quiz, block.quizFile, parcours.slug]);
+  }, [block.quiz, block.quizFile, parcours.slug, parcours.version]);
 
   const begin = useCallback((): void => {
     if (!quiz) return;

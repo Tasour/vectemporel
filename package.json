@@ -25,6 +25,8 @@
     "quiz:curate": "node scripts/curate.mjs --pending",
     "quiz:validate": "node scripts/validate-curation.mjs",
     "quiz:build": "node scripts/build-parcours.mjs content/parcours/france.json",
+    "quiz:index": "node scripts/build-parcours-index.mjs",
+    "quiz:audit": "node scripts/audit-quiz-quality.mjs",
     "articles:extract": "python3 scripts/extract-wiki.py scripts/selection-example.json",
     "articles:verify": "node scripts/finalize-articles.mjs",
     "deploy": "tsx scripts/deploy.ts",

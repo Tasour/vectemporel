@@ -25,14 +25,15 @@ import { readFile, writeFile, mkdir, readdir, access } from 'node:fs/promises';
 import path from 'node:path';
 
 const contentPath = process.argv[2]?.endsWith('.json') ? process.argv[2] : 'content/parcours/france.json';
+const slug = path.basename(contentPath, '.json');
 const onlyArg = process.argv.indexOf('--only');
 const only = onlyArg > 0 ? new Set(process.argv[onlyArg + 1].split(',')) : null;
 
 const root = process.cwd();
 const cacheDir = path.join(root, '.cache', 'parcours');
-const curationDir = path.join(root, 'content', 'parcours', 'france', 'curation');
-const quizDir = path.join(root, 'public', 'parcours', 'france', 'quiz');
-const reportPath = path.join(root, 'docs', 'quiz-curation-report.md');
+const curationDir = path.join(root, 'content', 'parcours', slug, 'curation');
+const quizDir = path.join(root, 'public', 'parcours', slug, 'quiz');
+const reportPath = path.join(root, 'docs', slug === 'france' ? 'quiz-curation-report.md' : `quiz-curation-report-${slug}.md`);
 
 const KINDS = new Set(['date', 'person', 'place', 'concept', 'process', 'number', 'event']);
 const RESIDUE = /\[\[|\]\]|\{\{|\}\}|<ref|modifier|={2,}/iu;
