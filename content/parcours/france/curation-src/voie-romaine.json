@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelle longueur atteint le réseau routier romain principal à son apogée ?",
+      "o": [
+        "400000 kilomètres",
+        "80000 kilomètres",
+        "40000 kilomètres",
+        "100000 kilomètres"
+      ],
+      "a": 0,
+      "e": "À son apogée, le réseau routier romain principal atteint ainsi environ 400000 kilomètres.",
+      "kind": "number",
+      "w": [
+        "Environ 400000 kilomètres de voies principales quadrillent l'Empire.",
+        "80000 kilomètres correspondent à la seule part pavée.",
+        "40000 kilomètres sont l'ordre de grandeur des routes de Gaule.",
+        "100000 kilomètres sous-estiment largement le réseau."
+      ]
+    },
+    {
+      "q": "Quelle distance une légion parcourt-elle par jour à marche forcée ?",
+      "o": [
+        "Trente kilomètres",
+        "Dix kilomètres",
+        "Cinquante kilomètres",
+        "Cent kilomètres"
+      ],
+      "a": 0,
+      "e": "La vitesse de déplacement d'une légion est ainsi améliorée, atteignant entre 3 et 4 km/h en moyenne, mais le transport des impedimenta (cargaison collective) et de la sarcina (paquetage comprenant les vivres et les armes) ne leur permet de parcourir que trente kilomètres par jour à marche forcée.",
+      "kind": "number",
+      "w": [
+        "Le paquetage limite la marche à trente kilomètres par jour.",
+        "Dix kilomètres correspondent à une étape de repos, pas à une marche forcée.",
+        "Cinquante kilomètres dépassent les capacités d'une troupe chargée.",
+        "Cent kilomètres correspondent à plusieurs jours de marche."
+      ]
+    },
+    {
+      "q": "Quel relais permet de changer de monture tous les 10 à 15 km ?",
+      "o": [
+        "La mutatio",
+        "Le burgus",
+        "Le castellum",
+        "Le vicus"
+      ],
+      "a": 0,
+      "e": "La tradition historiographique distingue la mutatio (halte-relais réparti tous les 10 à 15 km, pour la simple détente et le changement éventuel de monture) et la mansio (gîte d'étape où l'on peut séjourner, réparti toutes les trois mutationes).",
+      "kind": "concept",
+      "w": [
+        "La mutatio est la halte courte : on y change de monture et on repart.",
+        "Le burgus est un petit poste fortifié tardif.",
+        "Le castellum est un fort militaire.",
+        "Le vicus est un bourg, pas un relais routier."
+      ]
+    },
+    {
+      "q": "Tous les combien de kilomètres trouve-t-on une mansio ?",
+      "o": [
+        "30 à 50 km",
+        "10 à 15 km",
+        "5 à 8 km",
+        "100 à 150 km"
+      ],
+      "a": 0,
+      "e": "Les mansiones sont distantes entre elles d'environ 30 à 50 km.",
+      "kind": "number",
+      "w": [
+        "Une étape de 30 à 50 km correspond à une journée de marche.",
+        "10 à 15 km, c'est l'espacement des mutationes.",
+        "5 à 8 km serait trop court pour un gîte d'étape.",
+        "100 à 150 km représenteraient trois jours de marche."
+      ]
+    },
+    {
+      "q": "Qui surveille la gestion des voies publiques en Italie ?",
+      "o": [
+        "Curator viarum",
+        "Consul",
+        "Préfet du prétoire",
+        "Agrimenseur"
+      ],
+      "a": 0,
+      "e": "En Italie, la gestion en est ensuite placée sous la surveillance du curator viarum, fonctionnaire d’État.",
+      "kind": "person",
+      "w": [
+        "Le curator viarum est le fonctionnaire d’État chargé des voies en Italie.",
+        "Le consul a l’imperium, pas l’entretien des routes.",
+        "Le préfet du prétoire commande la garde impériale.",
+        "L’agrimenseur trace la voie, il ne la gère pas."
+      ]
+    },
+    {
+      "q": "À qui confie-t-on la délimitation du tracé d'une voie romaine ?",
+      "o": [
+        "Les agrimenseurs",
+        "Les légionnaires",
+        "Les curatores viarum",
+        "Les consuls"
+      ],
+      "a": 0,
+      "e": "Lorsque la décision de construction est prise, la délimitation du tracé est ensuite confiée à des arpenteurs, les agrimenseurs ou mensores.",
+      "kind": "person",
+      "w": [
+        "Les agrimenseurs, ou mensores, tracent la voie avant les travaux.",
+        "Les légionnaires construisent ensuite, mais ne délimitent pas le tracé.",
+        "Le curator viarum surveille l'entretien du réseau en Italie.",
+        "Les consuls décident politiquement, ils ne posent pas le tracé."
+      ]
+    },
+    {
+      "q": "À quoi sert la groma des arpenteurs romains ?",
+      "o": [
+        "Faciliter le tracé des angles droits",
+        "Mesurer la profondeur des fossés",
+        "Calculer le poids des cargaisons",
+        "Compter les milles parcourus"
+      ],
+      "a": 0,
+      "e": "Ces arpenteurs utilisent quelques instruments éprouvés : * la groma, ancêtre de l'actuelle équerre d'arpenteur est utilisée pour faciliter le tracé des angles droits.",
+      "kind": "concept",
+      "w": [
+        "La groma, ancêtre de l'équerre, sert à tracer des angles droits.",
+        "Le nivellement se fait avec un autre instrument, la dioptre.",
+        "Le poids des cargaisons n'est pas l'affaire de l'arpenteur.",
+        "Les milles sont indiqués par les bornes milliaires, pas par la groma."
+      ]
+    },
+    {
+      "q": "Où prélève-t-on des droits de péage sur les voies romaines ?",
+      "o": [
+        "Aux entrées des villes",
+        "Aux portes des camps",
+        "Au pied des bornes milliaires",
+        "Aux carrefours des vicus"
+      ],
+      "a": 0,
+      "e": "Des droits de péage sont prélevés au passage de certains cours d’eau ou aux entrées des villes.",
+      "kind": "place",
+      "w": [
+        "Les entrées de ville et certains passages de cours d'eau sont taxés.",
+        "Les camps militaires ne lèvent pas de péage routier.",
+        "Les bornes milliaires indiquent les distances, elles ne taxent rien.",
+        "Les carrefours ne sont pas des points de péage."
+      ]
+    },
+    {
+      "q": "Quel autre nom donne-t-on aux viae publicae ?",
+      "o": [
+        "Viae militares",
+        "Viae vicinales",
+        "Viae privatae",
+        "Diverticula"
+      ],
+      "a": 0,
+      "e": "Ces voies publiques sont également appelées viae praetoriae (voies prétoriennes), viae militares (voies militaires) ou viae consulares (voies consulaires).",
+      "kind": "concept",
+      "w": [
+        "Viae militares : le nom rappelle leur usage militaire.",
+        "Viae vicinales désignent les voies secondaires locales.",
+        "Viae privatae désignent les voies privées.",
+        "Diverticula désignent de simples sentiers."
+      ]
+    },
+    {
+      "q": "Quelle est la largeur moyenne d'une via vicinalis ?",
+      "o": [
+        "Environ 4 m",
+        "Environ 2 m",
+        "Environ 8 m",
+        "Environ 12 m"
+      ],
+      "a": 0,
+      "e": "La largeur moyenne d'une via vicinalis est d'environ 4 m.",
+      "kind": "number",
+      "w": [
+        "Environ 4 m : assez large pour un char, c'est une voie locale importante.",
+        "Environ 2 m correspondrait à un simple sentier.",
+        "Environ 8 m est la largeur d'une grande voie publique.",
+        "Environ 12 m dépasserait toutes les voies romaines connues."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelle relique la Sainte-Chapelle est-elle construite pour abriter ?",
+      "o": [
+        "La Sainte Couronne d'épines",
+        "Le suaire de Turin",
+        "La chape de saint Martin",
+        "Le manteau de la Vierge"
+      ],
+      "a": 0,
+      "e": "à la demande de saint Louis afin d’abriter la Sainte Couronne d’épines",
+      "kind": "concept",
+      "w": [
+        "La Couronne d'épines, achetée à Byzance, est la relique principale.",
+        "Le suaire de Turin n'a jamais été en France.",
+        "La chape de saint Martin est à Tours, puis à Aix-la-Chapelle.",
+        "Aucun manteau de la Vierge n'est conservé là."
+      ]
+    },
+    {
+      "q": "À partir de quelle année Louis IX acquiert-il les reliques de la Passion ?",
+      "o": [
+        "1239",
+        "1242",
+        "1270",
+        "1297"
+      ],
+      "a": 0,
+      "e": "diverses autres reliques de la Passion qu’il avait acquises à partir de 1239",
+      "kind": "date",
+      "w": [
+        "1239 : l'achat des reliques précède la construction.",
+        "1242 : c'est le début de la construction.",
+        "1270 : c'est sa mort.",
+        "1297 : c'est sa canonisation."
+      ]
+    },
+    {
+      "q": "Sur quelle île parisienne la Sainte-Chapelle est-elle édifiée ?",
+      "o": [
+        "L'île de la Cité",
+        "L'île Saint-Louis",
+        "L'île aux Cygnes",
+        "L'île Louviers"
+      ],
+      "a": 0,
+      "e": "est une édifiée sur l’île de la Cité, à Paris",
+      "kind": "place",
+      "w": [
+        "L'île de la Cité, au cœur du palais royal.",
+        "L'île Saint-Louis est urbanisée au XVIIe siècle.",
+        "L'île aux Cygnes est un terre-plein du XIXe siècle.",
+        "L'île Louviers a disparu, rattachée au rivage."
+      ]
+    },
+    {
+      "q": "Quel édifice occupait l'emplacement avant la Sainte-Chapelle ?",
+      "o": [
+        "La chapelle Saint-Nicolas-du-Palais",
+        "La basilique Saint-Denis",
+        "La chapelle Saint-Michel",
+        "L'église Sainte-Geneviève"
+      ],
+      "a": 0,
+      "e": "à l'emplacement de la chapelle Saint-Nicolas-du-Palais",
+      "kind": "place",
+      "w": [
+        "Saint-Nicolas-du-Palais, chapelle du palais royal.",
+        "Saint-Denis est la nécropole royale, au nord.",
+        "Saint-Michel est une chapelle du palais, plus tard.",
+        "Sainte-Geneviève est sur la montagne, rive gauche."
+      ]
+    },
+    {
+      "q": "En quelle année le sauvetage de la Sainte-Chapelle est-il décidé ?",
+      "o": [
+        "1836",
+        "1797",
+        "1862",
+        "1790"
+      ],
+      "a": 0,
+      "e": "Son sauvetage est décidé en 1836 sous la pression de l'opinion publique",
+      "kind": "date",
+      "w": [
+        "1836 : l'opinion impose la sauvegarde du monument.",
+        "1797 : elle devient dépôt d'archives.",
+        "1862 : elle est classée monument historique.",
+        "1790 : le culte y est fermé."
+      ]
+    },
+    {
+      "q": "Combien de temps dure la restauration de la Sainte-Chapelle ?",
+      "o": [
+        "Vingt-six ans",
+        "Sept ans",
+        "Trois ans",
+        "Cinquante ans"
+      ],
+      "a": 0,
+      "e": "sa restauration est lancée un an plus tard et dure vingt-six ans",
+      "kind": "number",
+      "w": [
+        "Vingt-six ans de travaux au XIXe siècle.",
+        "Sept ans est le temps de la construction initiale.",
+        "Trois ans serait très rapide.",
+        "Cinquante ans dépasse la durée réelle."
+      ]
+    },
+    {
+      "q": "En quelle année la Sainte-Chapelle est-elle classée monument historique ?",
+      "o": [
+        "1862",
+        "1836",
+        "1797",
+        "1905"
+      ],
+      "a": 0,
+      "e": "la Sainte-Chapelle est classée monument historique par liste de 1862",
+      "kind": "date",
+      "w": [
+        "1862 : première grande liste des monuments historiques.",
+        "1836 : c'est le début de la restauration.",
+        "1797 : elle sert alors de dépôt d'archives.",
+        "1905 : c'est la loi de séparation des Églises et de l'État."
+      ]
+    },
+    {
+      "q": "En combien de temps la Sainte-Chapelle est-elle édifiée ?",
+      "o": [
+        "Sept ans",
+        "Vingt ans",
+        "Un an",
+        "Cinquante ans"
+      ],
+      "a": 0,
+      "e": "Bien qu'édifiée dans un bref délai ne dépassant pas sept ans",
+      "kind": "number",
+      "w": [
+        "Moins de sept ans, sans défaut de construction relevé.",
+        "Vingt ans serait le double du temps réel.",
+        "Un an est impossible pour un tel édifice.",
+        "Cinquante ans correspondrait à une cathédrale gothique."
+      ]
+    },
+    {
+      "q": "Quand la Sainte-Chapelle perd-elle ses reliques ?",
+      "o": [
+        "À la Révolution française",
+        "Sous Louis XIV",
+        "En 1836",
+        "En 2008"
+      ],
+      "a": 0,
+      "e": "elle a été privée de ses reliques à la Révolution française",
+      "kind": "event",
+      "w": [
+        "La Révolution disperse les reliques et vide l'édifice.",
+        "Louis XIV ne les retire pas.",
+        "1836 est le début de la restauration.",
+        "2008 concerne la gestion du monument."
+      ]
+    },
+    {
+      "q": "En quelle année la Sainte-Chapelle devient-elle dépôt d'archives ?",
+      "o": [
+        "1797",
+        "1790",
+        "1836",
+        "1862"
+      ],
+      "a": 0,
+      "e": "En 1797, elle est transformée en dépôt d'archives du Palais de Justice",
+      "kind": "date",
+      "w": [
+        "1797 : elle sert de dépôt d'archives.",
+        "1790 : le culte y est fermé.",
+        "1836 : son sauvetage est décidé.",
+        "1862 : elle est classée."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quel rang les maires du palais occupent-ils dans les royaumes francs ?",
+      "o": [
+        "Après les rois",
+        "Avant les évêques",
+        "Au-dessus des rois",
+        "Au dernier rang des officiers"
+      ],
+      "a": 0,
+      "e": "Pendant la période mérovingienne, les maires du palais, parfois préfets du palais, étaient les plus hauts dignitaires des royaumes francs, après les rois.",
+      "kind": "concept",
+      "w": [
+        "Ils sont les premiers dignitaires, juste après le roi.",
+        "Les évêques relèvent de l'Église, pas de la hiérarchie du palais.",
+        "Ils ne dépassent le roi qu'à partir de 660, par usurpation.",
+        "Ils ne sont pas des officiers subalternes mais des ministres."
+      ]
+    },
+    {
+      "q": "Comment la fonction de maire du palais devient-elle au fil du temps ?",
+      "o": [
+        "Héréditaire",
+        "Élective",
+        "Annuelle",
+        "Alternée entre royaumes"
+      ],
+      "a": 0,
+      "e": "Ils n’étaient d’abord établis que pour une période définie, puis à vie, et la fonction devint finalement héréditaire.",
+      "kind": "concept",
+      "w": [
+        "De temporaire, la charge devient viagère puis héréditaire.",
+        "Aucune élection n'est attestée pour cette fonction.",
+        "Elle n'est jamais redevenue annuelle.",
+        "Aucune alternance réglée entre royaumes n'existe."
+      ]
+    },
+    {
+      "q": "Quel dernier roi mérovingien Pépin le Bref dépose-t-il en 751 ?",
+      "o": [
+        "Childéric III",
+        "Dagobert III",
+        "Thierry IV",
+        "Chilpéric II"
+      ],
+      "a": 0,
+      "e": "En 751, Pépin le Bref dépose le dernier roi mérovingien, Childéric III, se fait reconnaître comme souverain du royaume franc par le pape Zacharie et fonde ainsi la dynastie carolingienne.",
+      "kind": "person",
+      "w": [
+        "Childéric III finit sa vie dans un monastère.",
+        "Dagobert III règne de 711 à 715.",
+        "Thierry IV règne de 721 à 737.",
+        "Chilpéric II règne de 715 à 721."
+      ]
+    },
+    {
+      "q": "Quel pape reconnaît Pépin le Bref comme souverain en 751 ?",
+      "o": [
+        "Zacharie",
+        "Étienne II",
+        "Grégoire III",
+        "Léon III"
+      ],
+      "a": 0,
+      "e": "En 751, Pépin le Bref dépose le dernier roi mérovingien, Childéric III, se fait reconnaître comme souverain du royaume franc par le pape Zacharie et fonde ainsi la dynastie carolingienne.",
+      "kind": "person",
+      "w": [
+        "Zacharie cautionne le changement de dynastie en 751.",
+        "Étienne II sacre Pépin en 754, après cette reconnaissance.",
+        "Grégoire III meurt en 741.",
+        "Léon III sacre Charlemagne en 800."
+      ]
+    },
+    {
+      "q": "De quelle famille les Pippinides sont-ils les descendants ?",
+      "o": [
+        "Pépin de Landen",
+        "Arnoul de Metz",
+        "Charles Martel",
+        "Ébroïn"
+      ],
+      "a": 0,
+      "e": "Tout au long de cette période, on vit l'avènement de la famille des Pépinides (descendants de Pépin de Landen ou Pépin l'Ancien), qui donna naissance à la dynastie carolingienne.",
+      "kind": "person",
+      "w": [
+        "Pépin de Landen, dit l'Ancien, est la souche des Pippinides.",
+        "Arnoul de Metz est l'autre ancêtre, par alliance.",
+        "Charles Martel est un descendant, pas l'ancêtre fondateur.",
+        "Ébroïn est un maire du palais de Neustrie, rival des Pippinides."
+      ]
+    },
+    {
+      "q": "Quel maire du palais rend l'usurpation du pouvoir sensible en 660 ?",
+      "o": [
+        "Ébroïn",
+        "Pépin de Herstal",
+        "Berchaire",
+        "Wulfoald"
+      ],
+      "a": 0,
+      "e": "L’usurpation du pouvoir ne devint sensible qu’en 660, par la tyrannie du maire Ébroïn, ils déposaient souvent les rois, et en mettaient d’autres à leur place.",
+      "kind": "person",
+      "w": [
+        "Ébroïn, maire de Neustrie, dépose et impose des rois.",
+        "Pépin de Herstal l'emporte à Tertry en 687.",
+        "Berchaire est maire de Neustrie, vaincu en 687.",
+        "Wulfoald est maire d'Austrasie, mort vers 680."
+      ]
+    },
+    {
+      "q": "Quel autre titre porte le maire du palais ?",
+      "o": [
+        "Ducs du palais",
+        "Comtes de Paris",
+        "Préfets de la Ville",
+        "Sénéchaux"
+      ],
+      "a": 0,
+      "e": "Les maires du palais portaient aussi le titre de princes ou ducs du palais, et de ducs de Neustrie, d'Austrasie ou de Bourgogne.",
+      "kind": "concept",
+      "w": [
+        "Prince ou duc du palais : le titre dit sa place dans l'entourage royal.",
+        "Comte de Paris est un titre bien plus tardif.",
+        "Préfet de la Ville est une charge romaine puis franque, non liée.",
+        "Sénéchal apparaît plus tard, à l'époque capétienne."
+      ]
+    },
+    {
+      "q": "Sous quel roi les maires du palais prennent-ils la tête des armées ?",
+      "o": [
+        "Clotaire II",
+        "Clovis",
+        "Dagobert Ier",
+        "Childéric III"
+      ],
+      "a": 0,
+      "e": "Leur institution n’était que pour commander dans le palais, mais leur puissance s’accrut, ils devinrent bientôt ministres, et l’on vit ces ministres, sous le règne de Clotaire II, à la tête des armées.",
+      "kind": "person",
+      "w": [
+        "Sous Clotaire II, ils commandent déjà les armées.",
+        "Clovis est mort en 511, avant l'essor de la fonction.",
+        "Sous Dagobert, ils sont déjà très puissants.",
+        "Childéric III est le dernier roi, déposé en 751."
+      ]
+    },
+    {
+      "q": "Quelle est l'origine de la fonction de maire du palais ?",
+      "o": [
+        "Intendants du roi",
+        "Chefs de l'armée",
+        "Juges du royaume",
+        "Évêques du palais"
+      ],
+      "a": 0,
+      "e": "À l'origine simples intendants du roi dans son palais, ils vont progressivement étendre leur pouvoir et leurs fonctions, à partir du, jusqu'à se trouver en mesure de déposer les rois.",
+      "kind": "concept",
+      "w": [
+        "Au départ, simple intendant de la maison royale.",
+        "Le commandement militaire vient plus tard, sous Clotaire II.",
+        "La justice relève du roi et de ses comtes.",
+        "L'évêque du palais est un clerc, fonction distincte."
+      ]
+    },
+    {
+      "q": "De quel maire du palais Pépin le Bref est-il le fils ?",
+      "o": [
+        "Charles Martel",
+        "Pépin de Landen",
+        "Pépin de Herstal",
+        "Ébroïn"
+      ],
+      "a": 0,
+      "e": "Pépin, fils de Charles Martel, lequel fut après son père maire du palais, étant parvenu à la couronne en 751, mit fin à leur fonction.",
+      "kind": "person",
+      "w": [
+        "Charles Martel, vainqueur de Poitiers en 732, est son père.",
+        "Pépin de Landen est l'ancêtre fondateur, deux siècles avant.",
+        "Pépin de Herstal est son grand-père.",
+        "Ébroïn est le rival neustrien de la famille."
+      ]
+    }
+  ]
+}

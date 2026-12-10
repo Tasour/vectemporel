@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quel auteur grec mentionne les Celtes pour la première fois ?",
+      "o": [
+        "Hécatée de Milet",
+        "Hérodote",
+        "Strabon",
+        "Polybe"
+      ],
+      "a": 0,
+      "e": "est due à Hécatée de Milet, historien et géographe grec, en -517",
+      "kind": "person",
+      "w": [
+        "Hécatée de Milet les situe près de Massilia.",
+        "Hérodote écrit plus tard, au Ve siècle.",
+        "Strabon est un géographe du Ier siècle.",
+        "Polybe raconte la conquête romaine."
+      ]
+    },
+    {
+      "q": "En quelle année cette première mention est-elle datée ?",
+      "o": [
+        "-517",
+        "-1200",
+        "-52",
+        "-58"
+      ],
+      "a": 0,
+      "e": "en -517, qui parlait d'un peuple vivant près de Massilia",
+      "kind": "date",
+      "w": [
+        "-517 : Hécatée les place près de Marseille.",
+        "-1200 : début de la culture de Hallstatt.",
+        "-52 : c'est Alésia.",
+        "-58 : début de la guerre des Gaules."
+      ]
+    },
+    {
+      "q": "Quel nom les Gaulois se donnaient-ils dans leur langue, selon César ?",
+      "o": [
+        "Celtii",
+        "Belgae",
+        "Aquitani",
+        "Helvetii"
+      ],
+      "a": 0,
+      "e": "les peuples connus des Romains comme Gaulois (Galli) s'appelaient Celtii dans leur langue et Gallii dans la sienne",
+      "kind": "concept",
+      "w": [
+        "C'est le nom que César leur prête dans leur propre langue.",
+        "Les Belges sont un des peuples de Gaule, pas le nom collectif.",
+        "Les Aquitains forment un ensemble distinct, au sud-ouest.",
+        "Les Helvètes sont un peuple de l'Est, qui migre en 58."
+      ]
+    },
+    {
+      "q": "À quelle culture appartiennent les premiers peuples celtes ?",
+      "o": [
+        "Hallstatt",
+        "La Tène",
+        "Campaniforme",
+        "Rubanée"
+      ],
+      "a": 0,
+      "e": "les premiers peuples celtes appartiennent à la culture de Hallstatt",
+      "kind": "event",
+      "w": [
+        "Hallstatt est le premier âge du fer celtique.",
+        "La Tène est l'apogée, qui vient après.",
+        "Le Campaniforme précède largement.",
+        "La culture rubanée est néolithique."
+      ]
+    },
+    {
+      "q": "Quelle origine linguistique les Celtes partagent-ils ?",
+      "o": [
+        "Indo-européenne",
+        "Sémitique",
+        "Ouralienne",
+        "Finno-ougrienne"
+      ],
+      "a": 0,
+      "e": "un groupe de populations indo-européennes parlant des langues celtiques",
+      "kind": "concept",
+      "w": [
+        "Les langues celtiques sont indo-européennes.",
+        "Les langues sémitiques sont au Proche-Orient.",
+        "L'ouralien concerne le nord de l'Eurasie.",
+        "Le finno-ougrien comprend le finnois et le hongrois."
+      ]
+    },
+    {
+      "q": "À quelle période la diffusion celtique atteint-elle son apogée ?",
+      "o": [
+        "À l'âge du fer",
+        "Au Néolithique",
+        "À l'âge du bronze",
+        "Au Moyen Âge"
+      ],
+      "a": 0,
+      "e": "atteint son apogée à l'Âge du fer lors des périodes dites de Hallstatt et de La Tène",
+      "kind": "event",
+      "w": [
+        "L'âge du fer, avec Hallstatt et La Tène, est l'apogée.",
+        "Le Néolithique précède la formation celtique.",
+        "L'âge du bronze est une phase antérieure.",
+        "Le Moyen Âge voit les Celtes disparaître comme peuple."
+      ]
+    },
+    {
+      "q": "Dans quel pays actuel les Celtes s'étendent-ils ?",
+      "o": [
+        "Autriche",
+        "Grèce",
+        "Portugal",
+        "Norvège"
+      ],
+      "a": 0,
+      "e": "Ils s'étendent en Autriche, Suisse, grande moitié sud de l'Allemagne",
+      "kind": "place",
+      "w": [
+        "L'Autriche, avec Hallstatt, est au cœur de l'expansion.",
+        "La Grèce les repousse et les combat.",
+        "Le Portugal relève des Ibères.",
+        "La Norvège est scandinave, hors du domaine celtique."
+      ]
+    },
+    {
+      "q": "Quelles inscriptions sont les premiers exemples directs d'une langue celtique ?",
+      "o": [
+        "Les inscriptions lépontiques",
+        "Les inscriptions Ogham",
+        "Les tablettes de Vindolanda",
+        "Les graffitis de Pompéi"
+      ],
+      "a": 0,
+      "e": "Les premiers exemples directs incontestés d'une langue celtique sont les inscriptions lépontiques",
+      "kind": "concept",
+      "w": [
+        "Les inscriptions lépontiques, en Italie du Nord, sont les plus anciennes.",
+        "Les inscriptions Ogham apparaissent au IVe siècle.",
+        "Vindolanda est un camp romain britannique.",
+        "Pompéi est détruite en 79."
+      ]
+    },
+    {
+      "q": "À partir de quel siècle les inscriptions Ogham sont-elles attestées ?",
+      "o": [
+        "IVe siècle",
+        "Le Ier siècle",
+        "Le Xe siècle",
+        "Le IIe siècle av. J.-C."
+      ],
+      "a": 0,
+      "e": "ne sont attestées qu'à partir du IVe siècle dans les inscriptions Ogham",
+      "kind": "event",
+      "w": [
+        "Les Ogham apparaissent au IVe siècle.",
+        "Le Ier siècle ne connaît que les plombs de Bath.",
+        "Le Xe siècle est trop tardif.",
+        "Le IIe siècle av. J.-C. précède de loin ces inscriptions."
+      ]
+    },
+    {
+      "q": "Qu'est-ce qui unit les populations celtes ?",
+      "o": [
+        "Une certaine unité culturelle",
+        "Un seul royaume",
+        "Une religion écrite",
+        "Une monnaie commune"
+      ],
+      "a": 0,
+      "e": "un groupe de populations indo-européennes parlant des langues celtiques et présentant une certaine unité culturelle",
+      "kind": "concept",
+      "w": [
+        "Une unité culturelle, sans État commun.",
+        "Aucun royaume celte unifié n'existe.",
+        "La religion celtique est orale, transmise par les druides.",
+        "Aucune monnaie commune n'est attestée."
+      ]
+    }
+  ]
+}

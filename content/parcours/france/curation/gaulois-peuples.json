@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Près de quelle ville vivait le peuple mentionné par Hécatée de Milet ?",
+      "options": [
+        "Massilia",
+        "Lutetia",
+        "Narbo",
+        "Burdigala"
+      ],
+      "answer": 0,
+      "evidence": "qui parlait d'un peuple vivant près de Massilia (actuelle Marseille)",
+      "kind": "place",
+      "why": {
+        "Massilia": "Massilia, l'actuelle Marseille, est la cité grecque de référence.",
+        "Lutetia": "Lutetia est l'actuelle Paris.",
+        "Narbo": "Narbo est Narbonne.",
+        "Burdigala": "Burdigala est Bordeaux."
+      }
+    },
+    {
+      "question": "Quel nom César donne-t-il à la Gaule septentrionale ?",
+      "options": [
+        "Gallia comata",
+        "Gallia togata",
+        "Gallia cisalpina",
+        "Gallia narbonensis"
+      ],
+      "answer": 0,
+      "evidence": "La Gaule septentrionale (nommée Gallia comata, c'est-à-dire Gaule chevelue, par Jules César)",
+      "kind": "concept",
+      "why": {
+        "Gallia comata": "Gallia comata : la Gaule chevelue, celle du Nord.",
+        "Gallia togata": "Gallia togata désigne la Gaule déjà romanisée du Sud.",
+        "Gallia cisalpina": "Gallia cisalpina est en Italie du Nord.",
+        "Gallia narbonensis": "Gallia narbonensis est la province du Sud."
+      }
+    },
+    {
+      "question": "Entre quelles années la Gaule septentrionale est-elle soumise ?",
+      "options": [
+        "-58 et -51",
+        "-52 et -46",
+        "-121 et -118",
+        "-58 et -52"
+      ],
+      "answer": 0,
+      "evidence": "fut soumise entre -58 et -51 par les légions de ce dernier",
+      "kind": "event",
+      "why": {
+        "-58 et -51": "-58 à -51 : toute la durée de la guerre des Gaules.",
+        "-52 et -46": "-52 à -46 : après Alésia, jusqu'au triomphe.",
+        "-121 et -118": "-121 à -118 : conquête du Sud.",
+        "-58 et -52": "-58 à -52 : la guerre continue après Alésia."
+      }
+    },
+    {
+      "question": "Où la coalition gauloise est-elle défaite en -52 ?",
+      "options": [
+        "Alésia",
+        "Gergovie",
+        "Bibracte",
+        "Avaricum"
+      ],
+      "answer": 0,
+      "evidence": "la défaite d'une coalition gauloise menée par l'Arverne Vercingétorix, à Alésia, en -52",
+      "kind": "place",
+      "why": {
+        "Alésia": "Alésia voit la reddition de Vercingétorix.",
+        "Gergovie": "Gergovie est sa victoire, la même année.",
+        "Bibracte": "Bibracte est la capitale des Éduens.",
+        "Avaricum": "Avaricum est prise par César avant Alésia."
+      }
+    },
+    {
+      "question": "Quel chef gaulois résiste encore après Alésia ?",
+      "options": [
+        "Lucterios",
+        "Vercingétorix",
+        "Bituitos",
+        "Divico"
+      ],
+      "answer": 0,
+      "evidence": "une ultime victoire sur les restes des coalisés rassemblés sous les ordres du chef Lucterios",
+      "kind": "person",
+      "why": {
+        "Lucterios": "Lucterios mène les derniers combats en -51.",
+        "Vercingétorix": "Vercingétorix s'est rendu en -52.",
+        "Bituitos": "Bituitos est vaincu en -121.",
+        "Divico": "Divico combat en -58."
+      }
+    },
+    {
+      "question": "Quelle ville actuelle se trouvait en Gaule Belgique ?",
+      "options": [
+        "Trèves",
+        "Marseille",
+        "Lyon",
+        "Narbonne"
+      ],
+      "answer": 0,
+      "evidence": "la ville de Trèves actuelle, allemande, est située sur le territoire de la Gaule Belgique",
+      "kind": "place",
+      "why": {
+        "Trèves": "Trèves, en Allemagne, était en Gaule Belgique.",
+        "Marseille": "Marseille est en Narbonnaise.",
+        "Lyon": "Lyon est en Gaule lyonnaise.",
+        "Narbonne": "Narbonne est en Narbonnaise."
+      }
+    },
+    {
+      "question": "Quelle langue parle la majeure partie des Gaulois ?",
+      "options": [
+        "La langue gauloise",
+        "Le latin",
+        "Le grec",
+        "Le germanique"
+      ],
+      "answer": 0,
+      "evidence": "Sur le plan linguistique, la majeure partie parle la langue gauloise, documentée par de nombreuses inscriptions.",
+      "kind": "concept",
+      "why": {
+        "La langue gauloise": "Le gaulois est une langue celtique continentale.",
+        "Le latin": "Le latin se diffuse avec la conquête.",
+        "Le grec": "Le grec est la langue de Marseille.",
+        "Le germanique": "Le germanique est parlé au-delà du Rhin."
+      }
+    },
+    {
+      "question": "Quelle langue parlent les Aquitains ?",
+      "options": [
+        "Le proto-basque",
+        "Le gaulois",
+        "Le latin",
+        "Le ligure"
+      ],
+      "answer": 0,
+      "evidence": "Seul fait exception l'isolat linguistique constitué par les Aquitains, qui parlent le proto-basque.",
+      "kind": "concept",
+      "why": {
+        "Le proto-basque": "Le proto-basque, ancêtre du basque, est un isolat.",
+        "Le gaulois": "Le gaulois est parlé ailleurs en Gaule.",
+        "Le latin": "Le latin arrive avec Rome.",
+        "Le ligure": "Le ligure concerne la Provence."
+      }
+    },
+    {
+      "question": "Quel peuple est cité dans le Languedoc ?",
+      "options": [
+        "Les Ibères",
+        "Les Belges",
+        "Les Vénètes",
+        "Les Trévires"
+      ],
+      "answer": 0,
+      "evidence": "on peut mentionner ainsi les Ibères dans le Languedoc et les Ligures en Provence",
+      "kind": "person",
+      "why": {
+        "Les Ibères": "Les Ibères occupent le Languedoc.",
+        "Les Belges": "Les Ligures sont en Provence.",
+        "Les Vénètes": "Les Belges sont au nord de la Gaule.",
+        "Les Trévires": "Les Vénètes sont en Armorique."
+      }
+    },
+    {
+      "question": "Quel peuple occupe la Provence avant la conquête romaine ?",
+      "options": [
+        "Les Ligures",
+        "Les Aquitains",
+        "Les Arvernes",
+        "Les Trévires"
+      ],
+      "answer": 0,
+      "evidence": "les Ibères dans le Languedoc et les Ligures en Provence",
+      "kind": "person",
+      "why": {
+        "Les Ligures": "Les Ligures occupent la Provence.",
+        "Les Aquitains": "Les Aquitains sont au sud-ouest.",
+        "Les Arvernes": "Les Arvernes sont en Auvergne.",
+        "Les Trévires": "Les Trévires sont en Gaule Belgique."
+      }
+    }
+  ]
+}

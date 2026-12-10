@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Pour quelle raison Louis XVI convoque-t-il les états généraux en 1789 ?",
+      "options": [
+        "Pour régler la crise financière",
+        "Pour déclarer la guerre à l'Autriche",
+        "Pour abolir la monarchie",
+        "Pour rédiger une constitution"
+      ],
+      "answer": 0,
+      "evidence": "Cette assemblée des trois ordres (clergé, noblesse et tiers état) est convoquée par le roi pour régler la crise financière.",
+      "kind": "concept",
+      "why": {
+        "Pour régler la crise financière": "C'est le motif officiel de la convocation : le royaume est au bord de la banqueroute.",
+        "Pour déclarer la guerre à l'Autriche": "La guerre contre les monarchies européennes ne commence qu'en avril 1792.",
+        "Pour abolir la monarchie": "La royauté ne tombe qu'après la journée du 10 août 1792.",
+        "Pour rédiger une constitution": "Ce projet naît après coup, avec le serment du Jeu de paume du 20 juin 1789."
+      }
+    },
+    {
+      "question": "Quel avantage le Conseil du roi accorde-t-il au tiers état à la fin de décembre 1788 ?",
+      "options": [
+        "Doublement de la représentation du tiers état",
+        "Le vote par tête dans les trois chambres",
+        "La suppression des ordres privilégiés",
+        "La présidence de l'assemblée"
+      ],
+      "answer": 0,
+      "evidence": "Le 27, le Conseil du roi décide que le bailliage serait l'unité électorale de base, qu'il y aurait au moins 1000 députés en fonction de la population et du montant des contributions de chaque bailliage, et surtout qu'il y aurait doublement de la représentation du tiers état.",
+      "kind": "process",
+      "why": {
+        "Doublement de la représentation du tiers état": "Le tiers état obtient autant de députés que les deux autres ordres réunis.",
+        "Le vote par tête dans les trois chambres": "Le tiers état le réclame en vain ; le Conseil du roi maintient le vote par ordre.",
+        "La suppression des ordres privilégiés": "Elle n'est votée que dans la nuit du 4 août 1789.",
+        "La présidence de l'assemblée": "La présidence revient aux ordres privilégiés ; elle n'est pas concédée au tiers."
+      }
+    },
+    {
+      "question": "Quel mode de vote le clergé et la noblesse défendent-ils aux états généraux ?",
+      "options": [
+        "Le vote par ordre",
+        "Le vote par tête",
+        "Le vote censitaire",
+        "Le vote à deux degrés"
+      ],
+      "answer": 0,
+      "evidence": "L'aristocratie conservatrice, mais qui souhaite en finir avec la monarchie absolue imposée par Louis XIV et incarnée par Louis XVI, et reprendre ainsi ses pouvoirs d'autrefois, est favorable au statu quo, le vote par ordre.",
+      "kind": "concept",
+      "why": {
+        "Le vote par ordre": "Chaque ordre ne compte que pour une voix : le clergé et la noblesse s'assurent ainsi la majorité.",
+        "Le vote par tête": "C'est la revendication du tiers état, qui y gagnerait l'égalité et des débats en commun.",
+        "Le vote censitaire": "Ce suffrage restreint par la fortune s'impose plus tard, sous le Directoire.",
+        "Le vote à deux degrés": "Ce mode d'élection indirect ne tranche pas la question du poids de chaque ordre."
+      }
+    },
+    {
+      "question": "En quelle année les états généraux s'ouvrent-ils à Versailles ?",
+      "options": [
+        "1789",
+        "1787",
+        "1788",
+        "1790"
+      ],
+      "answer": 0,
+      "evidence": "Ils s'ouvrent, à Versailles, le 5 mai 1789.",
+      "kind": "date",
+      "why": {
+        "1789": "L'ouverture a lieu le 5 mai 1789 dans la salle des trois ordres, à Versailles.",
+        "1787": "Cette année-là, l'agitation parlementaire précède seulement la convocation.",
+        "1788": "C'est l'année de la convocation par le roi, le 8 août, pas de l'ouverture.",
+        "1790": "Les états généraux ont alors disparu depuis un an, remplacés par l'Assemblée."
+      }
+    },
+    {
+      "question": "Sur la motion de quel député le tiers état se proclame-t-il Assemblée nationale ?",
+      "options": [
+        "L'abbé Sieyès",
+        "Honoré-Gabriel de Mirabeau",
+        "Jean-Joseph Mounier",
+        "Jean Sylvain Bailly"
+      ],
+      "answer": 0,
+      "evidence": "Le groupe ainsi constitué se proclame donc Assemblée nationale, sur la motion de l'abbé Sieyès, le 17 juin, car « il représente 96 pour cent de la nation », se donnant ainsi le pouvoir de consentir les impôts.",
+      "kind": "person",
+      "why": {
+        "L'abbé Sieyès": "C'est lui qui propose la motion du 17 juin, en s'appuyant sur l'idée que le tiers représente la nation.",
+        "Honoré-Gabriel de Mirabeau": "Il est l'un des orateurs du tiers état, mais la motion vient de Sieyès.",
+        "Jean-Joseph Mounier": "Il propose en juillet que la Constitution soit précédée d'une Déclaration des droits.",
+        "Jean Sylvain Bailly": "Il préside le tiers état puis devient le premier maire de Paris."
+      }
+    },
+    {
+      "question": "Que promettent les députés lors du serment du Jeu de paume ?",
+      "options": [
+        "De ne pas se séparer avant d'avoir rédigé une constitution",
+        "De renverser Louis XVI et la monarchie",
+        "De supprimer les privilèges de la noblesse",
+        "De convoquer de nouveaux états généraux"
+      ],
+      "answer": 0,
+      "evidence": "Lors de la séance dite du serment du Jeu de Paume, le 20, les députés promettent de ne pas se séparer avant d'avoir rédigé une constitution pour le pays : l'Assemblée nationale constituante siège ainsi jusqu'au 3 et exerce en même temps le pouvoir législatif.",
+      "kind": "event",
+      "why": {
+        "De ne pas se séparer avant d'avoir rédigé une constitution": "C'est le contenu exact du serment du 20 juin 1789.",
+        "De renverser Louis XVI et la monarchie": "La monarchie ne tombe que le 10 août 1792, trois ans plus tard.",
+        "De supprimer les privilèges de la noblesse": "L'abolition des privilèges est votée dans la nuit du 4 août 1789.",
+        "De convoquer de nouveaux états généraux": "L'assemblée s'y refuse : elle se maintient et devient constituante."
+      }
+    },
+    {
+      "question": "Dans quelle salle de Versailles l'Assemblée nationale trouve-t-elle un nouveau lieu de réunion ?",
+      "options": [
+        "La salle du Jeu de paume",
+        "L'hôtel des Menus Plaisirs",
+        "La salle du Manège",
+        "L'église Saint-Louis"
+      ],
+      "answer": 0,
+      "evidence": "La nouvelle Assemblée nationale trouve, sur proposition du Guillotin, un autre lieu de réunion à Versailles, la salle du Jeu de paume située au cœur du quartier du Vieux-Versailles.",
+      "kind": "place",
+      "why": {
+        "La salle du Jeu de paume": "C'est le local prêté après la fermeture de la salle des trois ordres.",
+        "L'hôtel des Menus Plaisirs": "Il abrite la salle des trois ordres, fermée au moment du serment.",
+        "La salle du Manège": "Elle accueille plus tard la Convention nationale, près des Tuileries.",
+        "L'église Saint-Louis": "C'est le lieu de la messe d'ouverture, pas celui des délibérations."
+      }
+    },
+    {
+      "question": "Que rédige-t-on dans les assemblées de bailliage réunies à partir de mars 1789 ?",
+      "options": [
+        "La rédaction des cahiers de doléances",
+        "Le partage des biens du clergé",
+        "La nomination des présidents d'ordre",
+        "Le tirage au sort des députés"
+      ],
+      "answer": 0,
+      "evidence": "En mars débutent les assemblées électorales de bailliage et sénéchaussée, ainsi que la rédaction des cahiers de doléances.",
+      "kind": "process",
+      "why": {
+        "La rédaction des cahiers de doléances": "Chaque bailliage consigne les plaintes et vœux qui seront portés au roi.",
+        "Le partage des biens du clergé": "La nationalisation des biens du clergé vient plus tard, en novembre 1789.",
+        "La nomination des présidents d'ordre": "Les présidents de chambre sont désignés séparément, à l'ouverture.",
+        "Le tirage au sort des députés": "Les députés sont élus par les assemblées électorales, pas tirés au sort."
+      }
+    },
+    {
+      "question": "Que fait Louis XVI le 27 juin 1789, après l'échec de la séance royale ?",
+      "options": [
+        "Rejoindre celle du tiers état",
+        "Dissoudre l'Assemblée nationale",
+        "Faire arrêter les députés du tiers",
+        "Convoquer une nouvelle séance royale"
+      ],
+      "answer": 0,
+      "evidence": "Le 27, après l'échec de la séance royale du 23 juin, Louis XVI enjoint aux chambres des députés des deux premiers ordres — le clergé et la noblesse — de rejoindre celle du tiers état.",
+      "kind": "event",
+      "why": {
+        "Rejoindre celle du tiers état": "Le roi cède et ordonne au clergé et à la noblesse de siéger avec les Communes.",
+        "Dissoudre l'Assemblée nationale": "Il en est incapable : l'assemblée refuse de se disperser depuis le 20 juin.",
+        "Faire arrêter les députés du tiers": "Aucune arrestation n'a lieu ; c'est le roi qui recule.",
+        "Convoquer une nouvelle séance royale": "La séance royale du 23 juin a justement échoué."
+      }
+    },
+    {
+      "question": "Quelle part de la nation le tiers état affirme-t-il représenter en juin 1789 ?",
+      "options": [
+        "96 pour cent",
+        "50 pour cent",
+        "75 pour cent",
+        "100 pour cent"
+      ],
+      "answer": 0,
+      "evidence": "Le groupe ainsi constitué se proclame donc Assemblée nationale, sur la motion de l'abbé Sieyès, le 17 juin, car « il représente 96 pour cent de la nation », se donnant ainsi le pouvoir de consentir les impôts.",
+      "kind": "number",
+      "why": {
+        "96 pour cent": "C'est l'argument avancé pour justifier que le tiers se proclame à lui seul la nation.",
+        "50 pour cent": "Le tiers représente bien plus que la moitié de la population du royaume.",
+        "75 pour cent": "Chiffre trop faible au regard de l'argumentation des députés des Communes.",
+        "100 pour cent": "Le clergé et la noblesse restent des ordres distincts à cette date."
+      }
+    }
+  ]
+}

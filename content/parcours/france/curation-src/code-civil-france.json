@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quand le Code civil est-il promulgué ?",
+      "o": [
+        "Le 21 mars 1804",
+        "Le 2 décembre 1804",
+        "En 1807",
+        "En 1679"
+      ],
+      "a": 0,
+      "e": "Promulgué le 21 mars 1804 en droit",
+      "kind": "event",
+      "w": [
+        "21 mars 1804 : promulgation du Code civil.",
+        "2 décembre 1804 : c'est le sacre.",
+        "1807 : il prend le nom de Code Napoléon.",
+        "1679 : c'est l'édit de Saint-Germain."
+      ]
+    },
+    {
+      "q": "Quel souverain promulgue le Code civil ?",
+      "o": [
+        "Napoléon Bonaparte",
+        "Louis XVI",
+        "Louis XIV",
+        "Louis XVIII"
+      ],
+      "a": 0,
+      "e": "par Napoléon Bonaparte",
+      "kind": "person",
+      "w": [
+        "Napoléon en fait son œuvre législative majeure.",
+        "Louis XVI est mort en 1793.",
+        "Louis XIV a préparé le terrain par un édit.",
+        "Louis XVIII règne à partir de 1814."
+      ]
+    },
+    {
+      "q": "À partir de quel texte ancien le Code civil reprend-il des articles ?",
+      "o": [
+        "La coutume de Paris",
+        "Le Code Justinien",
+        "Les Établissements de saint Louis",
+        "La coutume de Bretagne"
+      ],
+      "a": 0,
+      "e": "il reprend une partie des articles de la coutume de Paris et du droit écrit du Sud de la France",
+      "kind": "concept",
+      "w": [
+        "La coutume de Paris fournit le socle du nord.",
+        "Le droit romain inspire le sud, indirectement.",
+        "Les Établissements sont médiévaux.",
+        "La coutume bretonne n'est pas la référence."
+      ]
+    },
+    {
+      "q": "Quel autre nom porte le Code civil ?",
+      "o": [
+        "Code Napoléon",
+        "Code Justinien",
+        "Code pénal",
+        "Code de procédure"
+      ],
+      "a": 0,
+      "e": "« Code Napoléon » ou encore « Code napoléonien »",
+      "kind": "concept",
+      "w": [
+        "Il prend le nom de Code Napoléon en 1807.",
+        "Le Code Justinien est byzantin.",
+        "Le Code pénal est un autre texte.",
+        "Le Code de procédure régit les procès."
+      ]
+    },
+    {
+      "q": "Combien d'articles d'origine le Code civil comptait-il ?",
+      "o": [
+        "2281",
+        "945",
+        "630",
+        "5000"
+      ],
+      "a": 0,
+      "e": "plus de 1120 au début des années 2000 sur les 2281 articles d'origine",
+      "kind": "date",
+      "w": [
+        "2281 articles à l'origine.",
+        "1120 subsistaient encore au début des années 2000.",
+        "630 correspond au Code pénal de 1810.",
+        "5000 dépasse le chiffre."
+      ]
+    },
+    {
+      "q": "Comment le Code civil est-il encore utilisé ?",
+      "o": [
+        "Fondement du droit civil français",
+        "Texte abrogé",
+        "Objet d’histoire seulement",
+        "Droit colonial"
+      ],
+      "a": 0,
+      "e": "reste, aujourd'hui encore, le fondement du droit civil français",
+      "kind": "concept",
+      "w": [
+        "Il est toujours en vigueur, modifié et complété.",
+        "Il n'a jamais été abrogé dans son ensemble.",
+        "Il est une source vivante du droit.",
+        "Il s'applique à toute la France."
+      ]
+    },
+    {
+      "q": "Quel édit de 1679 impose l'enseignement du droit français ?",
+      "o": [
+        "L'édit de Saint-Germain-en-Laye",
+        "L'édit de Nantes",
+        "L'édit de Fontainebleau",
+        "L'édit de Roussillon"
+      ],
+      "a": 0,
+      "e": "l'édit de Saint-Germain-en-Laye d'avril 1679 qui rend obligatoire un enseignement du « droit français »",
+      "kind": "event",
+      "w": [
+        "Saint-Germain-en-Laye crée des chaires de droit français.",
+        "Nantes concerne la tolérance religieuse.",
+        "Fontainebleau révoque Nantes.",
+        "Roussillon réforme la justice en 1564."
+      ]
+    },
+    {
+      "q": "Quels systèmes juridiques le Code civil a-t-il inspirés ?",
+      "o": [
+        "De nombreux pays",
+        "Uniquement la Belgique",
+        "Aucun pays",
+        "Seulement les colonies françaises"
+      ],
+      "a": 0,
+      "e": "Le Code civil des Français a inspiré le système juridique de nombreux pays",
+      "kind": "concept",
+      "w": [
+        "Il inspire le droit civil de nombreux États.",
+        "La Belgique n'est pas le seul cas.",
+        "Son influence est considérable.",
+        "Les colonies ne résument pas sa diffusion."
+      ]
+    },
+    {
+      "q": "Quels domaines le Code civil régit-il ?",
+      "o": [
+        "Statut des personnes",
+        "Crimes et peines",
+        "Impôts",
+        "Élections"
+      ],
+      "a": 0,
+      "e": "l'ensemble des règles qui déterminent le statut des personnes (livre ), celui des biens (livre II) et celui des relations entre les personnes privées",
+      "kind": "concept",
+      "w": [
+        "Personnes, biens et obligations : le droit civil.",
+        "Crimes et peines relèvent du Code pénal.",
+        "Les impôts relèvent du droit fiscal.",
+        "Les élections relèvent du droit électoral."
+      ]
+    },
+    {
+      "q": "Quel juriste du XVIe siècle sert de base au droit coutumier ?",
+      "o": [
+        "Barthélemy de Chasseneuz",
+        "Jean Bodin",
+        "Charles Dumoulin",
+        "Domat"
+      ],
+      "a": 0,
+      "e": "L'œuvre majeure de Barthélemy de Chasseneuz, intitulée Commentaria de consuetudinibus ducatus Burgundiae et publiée en 1517",
+      "kind": "person",
+      "w": [
+        "Chasseneuz publie un commentaire des coutumes de Bourgogne en 1517.",
+        "Bodin écrit sur la souveraineté.",
+        "Dumoulin commente les coutumes de Paris.",
+        "Domat écrit au XVIIe siècle."
+      ]
+    }
+  ]
+}

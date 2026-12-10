@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quand de Gaulle devient-il président de la République ?",
+      "o": [
+        "8 janvier 1959",
+        "Le 4 octobre 1958",
+        "Le 18 juin 1940",
+        "Le 28 avril 1969"
+      ],
+      "a": 0,
+      "e": "il en est le premier président du 8 janvier 1959 au 28 avril 1969",
+      "kind": "event",
+      "w": [
+        "8 janvier 1959 : investiture du premier président de la Ve République.",
+        "4 octobre 1958 : promulgation de la Constitution.",
+        "18 juin 1940 : appel à la résistance.",
+        "28 avril 1969 : sa démission."
+      ]
+    },
+    {
+      "q": "En quelle année de Gaulle quitte-t-il le pouvoir ?",
+      "o": [
+        "1969",
+        "1958",
+        "1968",
+        "1946"
+      ],
+      "a": 0,
+      "e": "du 8 janvier 1959 au 28 avril 1969",
+      "kind": "date",
+      "w": [
+        "1969 : démission après le référendum perdu.",
+        "1958 : il revient au pouvoir.",
+        "1968 : Mai 68 l'ébranle.",
+        "1946 : il quitte le GPRF."
+      ]
+    },
+    {
+      "q": "Où de Gaulle est-il né ?",
+      "o": [
+        "Lille",
+        "Paris",
+        "Strasbourg",
+        "Lyon"
+      ],
+      "a": 0,
+      "e": "né le à Lille (Nord) et mort le à Colombey-les-Deux-Églises",
+      "kind": "place",
+      "w": [
+        "Lille, dans le Nord, est sa ville natale.",
+        "Paris est sa ville de formation.",
+        "Colombey est sa résidence et son lieu de mort.",
+        "Lyon n'est pas liée à sa naissance."
+      ]
+    },
+    {
+      "q": "Où de Gaulle meurt-il ?",
+      "o": [
+        "Colombey-les-Deux-Églises",
+        "Lille",
+        "Paris",
+        "Strasbourg"
+      ],
+      "a": 0,
+      "e": "mort le à Colombey-les-Deux-Églises (Haute-Marne)",
+      "kind": "place",
+      "w": [
+        "Colombey, sa résidence, en Haute-Marne.",
+        "Lille est son lieu de naissance.",
+        "Paris est sa capitale politique.",
+        "Strasbourg est une ville de ses voyages."
+      ]
+    },
+    {
+      "q": "Quelle division de Gaulle commande-t-il en mai 1940 ?",
+      "o": [
+        "Une division blindée",
+        "Une division d'infanterie",
+        "Une division coloniale",
+        "Une division de réserve"
+      ],
+      "a": 0,
+      "e": "il est placé à la tête d'une division blindée",
+      "kind": "concept",
+      "w": [
+        "Il commande la 4e division cuirassée.",
+        "L'infanterie n'est pas son arme.",
+        "Les troupes coloniales sont commandées ailleurs.",
+        "La réserve n'est pas concernée."
+      ]
+    },
+    {
+      "q": "Où de Gaulle contre-attaque-t-il le 17 mai 1940 ?",
+      "o": [
+        "Montcornet",
+        "Sedan",
+        "Dunkerque",
+        "Verdun"
+      ],
+      "a": 0,
+      "e": "notamment le 17 mai à Montcornet et début juin à Abbeville",
+      "kind": "place",
+      "w": [
+        "Montcornet, dans l'Aisne, le 17 mai 1940.",
+        "Abbeville vient début juin.",
+        "Sedan est le point de percée allemande.",
+        "Dunkerque est l'évacuation de mai-juin."
+      ]
+    },
+    {
+      "q": "D'où de Gaulle lance-t-il son appel le 18 juin 1940 ?",
+      "o": [
+        "De Londres",
+        "De Paris",
+        "D'Alger",
+        "De Brazzaville"
+      ],
+      "a": 0,
+      "e": "il lance de Londres, à la BBC, l'« appel du 18 Juin »",
+      "kind": "place",
+      "w": [
+        "Londres abrite la France libre naissante.",
+        "Paris est occupée en juin 1940.",
+        "Alger rejoint les Alliés en 1942.",
+        "Brazzaville rallie en 1940, après l'appel."
+      ]
+    },
+    {
+      "q": "Quel armistice de Gaulle rejette-t-il en 1940 ?",
+      "o": [
+        "Armistice du 22 juin 1940",
+        "Armistice de 1918",
+        "Armistice de 1871",
+        "Armistice du 8 mai 1945"
+      ],
+      "a": 0,
+      "e": "Rejetant l'armistice du 22 juin 1940 demandé par Pétain à l'Allemagne nazie",
+      "kind": "event",
+      "w": [
+        "22 juin 1940 : armistice avec l'Allemagne.",
+        "11 novembre 1918 : fin de la Grande Guerre.",
+        "1871 : défaite face à la Prusse.",
+        "8 mai 1945 : capitulation allemande."
+      ]
+    },
+    {
+      "q": "Quel comité de Gaulle dirige-t-il en 1943 ?",
+      "o": [
+        "Comité français de libération nationale",
+        "Le Conseil national de la Résistance",
+        "Le Gouvernement provisoire",
+        "La France libre seule"
+      ],
+      "a": 0,
+      "e": "il fusionne la France libre au sein du Comité français de libération nationale",
+      "kind": "concept",
+      "w": [
+        "Le CFLN, à Alger, unifie la France combattante.",
+        "Le CNR est créé par Jean Moulin.",
+        "Le GPRF vient en 1944.",
+        "La France libre est fusionnée, justement."
+      ]
+    },
+    {
+      "q": "Dans quel corps de Gaulle choisit-il de servir ?",
+      "o": [
+        "L'armée de Terre",
+        "La marine",
+        "L'aviation",
+        "La gendarmerie"
+      ],
+      "a": 0,
+      "e": "Charles de Gaulle choisit une carrière d'officier dans l'armée de Terre",
+      "kind": "concept",
+      "w": [
+        "Il fait carrière dans l'armée de Terre.",
+        "La marine n'est pas son choix.",
+        "L'aviation n'existe pas encore comme armée autonome à sa formation.",
+        "La gendarmerie relève du maintien de l'ordre."
+      ]
+    }
+  ]
+}

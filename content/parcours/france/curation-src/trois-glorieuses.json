@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelles ordonnances déclenchent la révolution de Juillet 1830 ?",
+      "o": [
+        "ordonnances de Saint-Cloud",
+        "Les ordonnances de juillet 1831",
+        "Les décrets de Brumaire",
+        "Les ordonnances de Vincennes"
+      ],
+      "a": 0,
+      "e": "par ses ordonnances de Saint-Cloud du 25 juillet 1830",
+      "kind": "event",
+      "w": [
+        "Les ordonnances de Saint-Cloud restreignent la presse et le vote.",
+        "Les ordonnances de 1831 n'existent pas.",
+        "Brumaire relève du calendrier révolutionnaire.",
+        "Vincennes est une résidence militaire."
+      ]
+    },
+    {
+      "q": "Quel roi tente un coup de force constitutionnel en 1830 ?",
+      "o": [
+        "Charles X",
+        "Louis XVIII",
+        "Louis-Philippe",
+        "Napoléon III"
+      ],
+      "a": 0,
+      "e": "le roi Charles X tente par un coup de force constitutionnel",
+      "kind": "person",
+      "w": [
+        "Charles X publie les ordonnances de juillet.",
+        "Louis XVIII meurt en 1824.",
+        "Louis-Philippe en profite pour régner.",
+        "Napoléon III règne après 1848."
+      ]
+    },
+    {
+      "q": "Quels jours les combats de Juillet ont-ils lieu ?",
+      "o": [
+        "Du 27 au 29 juillet",
+        "Du 13 au 15 juillet",
+        "Du 1er au 3 août",
+        "Du 22 au 25 février"
+      ],
+      "a": 0,
+      "e": "Du 27 au 29 juillet, les combats font rage dans toute la capitale.",
+      "kind": "event",
+      "w": [
+        "Les Trois Glorieuses durent du 27 au 29 juillet 1830.",
+        "Du 13 au 15 juillet ne correspond pas.",
+        "Le 1er au 3 août sont des jours de reddition.",
+        "Du 22 au 25 février est la révolution de 1848."
+      ]
+    },
+    {
+      "q": "Quel maréchal commande les forces armées en juillet 1830 ?",
+      "o": [
+        "Marmont",
+        "Soult",
+        "Ney",
+        "Gérard"
+      ],
+      "a": 0,
+      "e": "affrontent les forces armées, commandées par le maréchal Marmont, duc de Raguse",
+      "kind": "person",
+      "w": [
+        "Marmont, duc de Raguse, commande la répression.",
+        "Soult sert sous Louis-Philippe.",
+        "Ney est fusillé en 1815.",
+        "Gérard est un maréchal orléaniste."
+      ]
+    },
+    {
+      "q": "Quel palais est attaqué le 29 juillet 1830 ?",
+      "o": [
+        "palais des Tuileries",
+        "Le Louvre",
+        "Le Palais-Royal",
+        "Le Luxembourg"
+      ],
+      "a": 0,
+      "e": "Après une attaque du palais des Tuileries le 29 juillet 1830",
+      "kind": "place",
+      "w": [
+        "Les Tuileries sont prises par les insurgés.",
+        "Le Louvre n'est pas le théâtre principal.",
+        "Le Palais-Royal est la résidence de Louis-Philippe.",
+        "Le Luxembourg abrite le Sénat et la Chambre des pairs."
+      ]
+    },
+    {
+      "q": "Quel roi la révolution de Juillet porte-t-elle au pouvoir ?",
+      "o": [
+        "Louis-Philippe Ier",
+        "Charles X",
+        "Henri V",
+        "Louis-Napoléon"
+      ],
+      "a": 0,
+      "e": "Elle porte sur le trône un nouveau roi, Louis-Philippe Ier",
+      "kind": "person",
+      "w": [
+        "Louis-Philippe fonde la monarchie de Juillet.",
+        "Charles X abdique et part en exil.",
+        "Henri V est le petit-fils écarté.",
+        "Louis-Napoléon devient président en 1848."
+      ]
+    },
+    {
+      "q": "Quel régime succède à la Seconde Restauration ?",
+      "o": [
+        "La monarchie de Juillet",
+        "La Deuxième République",
+        "Le Second Empire",
+        "La Restauration"
+      ],
+      "a": 0,
+      "e": "à la tête d'un nouveau régime, la monarchie de Juillet, qui succède à la Seconde Restauration",
+      "kind": "concept",
+      "w": [
+        "La monarchie de Juillet dure de 1830 à 1848.",
+        "La Deuxième République arrive en février 1848.",
+        "Le Second Empire commence en 1852.",
+        "La Restauration s'achève en 1830."
+      ]
+    },
+    {
+      "q": "Quelle place la révolution de Juillet occupe-t-elle parmi les révolutions françaises ?",
+      "o": [
+        "La deuxième",
+        "La première",
+        "La troisième",
+        "La quatrième"
+      ],
+      "a": 0,
+      "e": "La révolution de Juillet est la deuxième, après celle de 1789.",
+      "kind": "concept",
+      "w": [
+        "1848 est la troisième révolution du siècle.",
+        "1830 est la deuxième.",
+        "1789 est la première.",
+        "1871 est la Commune, après la guerre."
+      ]
+    },
+    {
+      "q": "Qui prend en main la révolution populaire en 1830 ?",
+      "o": [
+        "Les députés libéraux",
+        "Les ouvriers seuls",
+        "Les généraux",
+        "Le clergé"
+      ],
+      "a": 0,
+      "e": "Les députés libéraux, majoritairement monarchistes, prennent en main la révolution populaire.",
+      "kind": "concept",
+      "w": [
+        "Les députés détournent l'insurrection à leur profit.",
+        "Les ouvriers declenchent le mouvement, sans le diriger.",
+        "Les généraux sont du côté du roi.",
+        "Le clergé ne dirige pas ces journées."
+      ]
+    },
+    {
+      "q": "Devant quoi Charles X doit-il fuir Paris ?",
+      "o": [
+        "insurrection",
+        "Une invasion étrangère",
+        "Une émeute fiscale",
+        "Un complot militaire"
+      ],
+      "a": 0,
+      "e": "L'émeute se transforme rapidement en insurrection révolutionnaire.",
+      "kind": "concept",
+      "w": [
+        "Les barricades renversent le régime en trois jours.",
+        "Aucune armée étrangère n'intervient.",
+        "La cause est politique, non fiscale.",
+        "Aucun complot militaire n'est en cause."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année l'édit de Nantes est-il promulgué ?",
+      "o": [
+        "1598",
+        "1562",
+        "1585",
+        "1685"
+      ],
+      "a": 0,
+      "e": "L'édit de Nantes est un édit de tolérance promulgué en avril 1598",
+      "kind": "date",
+      "w": [
+        "1598 : la paix religieuse est signée par Henri IV.",
+        "1562 : début des guerres de Religion.",
+        "1585 : début de la huitième guerre.",
+        "1685 : révocation par Louis XIV."
+      ]
+    },
+    {
+      "q": "Quel roi signe l'édit de Nantes ?",
+      "o": [
+        "Henri",
+        "Charles IX",
+        "Louis XIII",
+        "François II"
+      ],
+      "a": 0,
+      "e": "promulgué en avril 1598 par le roi de France Henri",
+      "kind": "person",
+      "w": [
+        "Henri IV, ancien protestant converti, impose la tolérance.",
+        "Henri III est assassiné en 1589.",
+        "Louis XIII applique l'édit, puis le restreint.",
+        "Charles IX ordonne le massacre de 1572."
+      ]
+    },
+    {
+      "q": "Quelle guerre l'édit de Nantes vient-il clore ?",
+      "o": [
+        "La huitième guerre",
+        "La première guerre",
+        "La guerre de Trente Ans",
+        "La Fronde"
+      ],
+      "a": 0,
+      "e": "et particulièrement à la huitième guerre, commencée en 1585",
+      "kind": "event",
+      "w": [
+        "La huitième guerre, commencée en 1585, est la plus longue.",
+        "La première guerre date de 1562-1563.",
+        "La guerre de Trente Ans est extérieure au royaume.",
+        "La Fronde éclate en 1648."
+      ]
+    },
+    {
+      "q": "Quel roi révoque l'édit de Nantes en 1685 ?",
+      "o": [
+        "Louis XIV",
+        "Louis XIII",
+        "Louis XV",
+        "Henri IV"
+      ],
+      "a": 0,
+      "e": "L'édit de Nantes a été révoqué par Louis XIV en octobre 1685",
+      "kind": "person",
+      "w": [
+        "Louis XIV signe l'édit de Fontainebleau en 1685.",
+        "Louis XIII restreint l'édit mais ne le révoque pas.",
+        "Louis XV règne à partir de 1715.",
+        "Henri IV est l'auteur de l'édit."
+      ]
+    },
+    {
+      "q": "Quel édit de 1685 révoque celui de Nantes ?",
+      "o": [
+        "édit de Fontainebleau",
+        "L'édit de Saint-Germain",
+        "L'édit d'Amboise",
+        "L'édit de Beaulieu"
+      ],
+      "a": 0,
+      "e": "octobre 1685 (édit de Fontainebleau)",
+      "kind": "event",
+      "w": [
+        "Fontainebleau interdit le culte protestant.",
+        "Saint-Germain (1562) accorde la liberté de culte.",
+        "Amboise (1563) conclut la première guerre.",
+        "Beaulieu (1576) est un édit de pacification."
+      ]
+    },
+    {
+      "q": "Quelle paix de 1629 restreint déjà les garanties protestantes ?",
+      "o": [
+        "La paix d'Alès",
+        "La paix de Vervins",
+        "La paix de Saint-Germain",
+        "La paix d'Amboise"
+      ],
+      "a": 0,
+      "e": "à la suite de la crise de 1627-1629 marquée par le siège de La Rochelle et conclue par la paix d'Alès",
+      "kind": "event",
+      "w": [
+        "Alès supprime les places de sûreté protestantes.",
+        "Vervins conclut la paix avec l'Espagne en 1598.",
+        "Saint-Germain date de 1570.",
+        "Amboise date de 1563."
+      ]
+    },
+    {
+      "q": "Quel édit de 1562 accorde la liberté de culte dans les faubourgs ?",
+      "o": [
+        "L'édit de Saint-Germain",
+        "L'édit de Nantes",
+        "L'édit de Fontainebleau",
+        "L'édit de Roussillon"
+      ],
+      "a": 0,
+      "e": "Charles IX signe le 17 janvier 1562 l'édit de Saint-Germain (ou édit de Janvier)",
+      "kind": "event",
+      "w": [
+        "Saint-Germain, dit édit de Janvier, tolère le culte hors des villes.",
+        "Nantes date de 1598.",
+        "Fontainebleau révoque Nantes en 1685.",
+        "Roussillon date de 1564."
+      ]
+    },
+    {
+      "q": "Dans quelle ville des protestants sont-ils massacrés le 1er mars 1562 ?",
+      "o": [
+        "Wassy",
+        "Nîmes",
+        "La Rochelle",
+        "Montauban"
+      ],
+      "a": 0,
+      "e": "des protestants sont massacrés parce qu'ils célèbrent leur culte dans une ville (Wassy)",
+      "kind": "place",
+      "w": [
+        "Wassy : le massacre déclenche la première guerre.",
+        "Nîmes est un bastion protestant.",
+        "La Rochelle est assiégée en 1627-1628.",
+        "Montauban est une place protestante."
+      ]
+    },
+    {
+      "q": "Combien de places de sûreté l'édit concède-t-il aux protestants ?",
+      "o": [
+        "Une soixantaine",
+        "Deux",
+        "Trois cents",
+        "Mille"
+      ],
+      "a": 0,
+      "e": "dont une soixantaine de places de sûreté",
+      "kind": "number",
+      "w": [
+        "Une soixantaine de places de sûreté, garanties militaires.",
+        "Deux serait dérisoire pour protéger les réformés.",
+        "Trois cents dépasse le nombre accordé.",
+        "Mille n'a aucun fondement."
+      ]
+    },
+    {
+      "q": "Où est conservée la copie de la première version de l'édit ?",
+      "o": [
+        "Genève",
+        "Nantes",
+        "Paris",
+        "La Rochelle"
+      ],
+      "a": 0,
+      "e": "n'est plus connue que par une copie conservée à la Bibliothèque de Genève",
+      "kind": "place",
+      "w": [
+        "La Bibliothèque de Genève conserve la copie.",
+        "Nantes garde le souvenir de la signature.",
+        "Paris conserve les archives royales.",
+        "La Rochelle est une place protestante."
+      ]
+    }
+  ]
+}

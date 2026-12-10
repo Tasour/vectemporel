@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "À quel âge Louis XV succède-t-il à Louis XIV ?",
+      "options": [
+        "Cinq ans",
+        "Dix ans",
+        "Deux ans",
+        "Quinze ans"
+      ],
+      "answer": 0,
+      "evidence": "il succède à son arrière-grand-père Louis XIV à l'âge de cinq ans",
+      "kind": "number",
+      "why": {
+        "Cinq ans": "Cinq ans : la Régence est nécessaire.",
+        "Dix ans": "Dix ans est trop tardif.",
+        "Deux ans": "Deux ans est l'âge auquel il devient orphelin.",
+        "Quinze ans": "Quinze ans correspond à sa majorité."
+      }
+    },
+    {
+      "question": "Quand Louis XV règne-t-il sur la France ?",
+      "options": [
+        "Du 1er septembre 1715 à sa mort",
+        "De 1643 à 1715",
+        "De 1722 à 1774",
+        "De 1743 à 1774"
+      ],
+      "answer": 0,
+      "evidence": "il règne sur le royaume de France du 1er septembre 1715 à sa mort",
+      "kind": "event",
+      "why": {
+        "Du 1er septembre 1715 à sa mort": "1715-1774 : près de cinquante-neuf ans de règne.",
+        "De 1643 à 1715": "1643-1715 est le règne de Louis XIV.",
+        "De 1722 à 1774": "1722 est son sacre.",
+        "De 1743 à 1774": "1743 est la mort de Fleury."
+      }
+    },
+    {
+      "question": "Quel ministre gouverne de 1726 à 1743 ?",
+      "options": [
+        "Le cardinal de Fleury",
+        "Le duc de Bourbon",
+        "Le duc d'Orléans",
+        "Turgot"
+      ],
+      "answer": 0,
+      "evidence": "puis c'est son ancien précepteur, le cardinal de Fleury de juin 1726 à janvier 1743",
+      "kind": "person",
+      "why": {
+        "Le cardinal de Fleury": "Fleury, ancien précepteur du roi, gouverne dix-sept ans.",
+        "Le duc de Bourbon": "Le duc de Bourbon gouverne de 1723 à 1726.",
+        "Le duc d'Orléans": "Le duc d'Orléans assure la Régence jusqu'en 1723.",
+        "Turgot": "Turgot est ministre de Louis XVI."
+      }
+    },
+    {
+      "question": "Quel duché la France acquiert-elle sous Fleury ?",
+      "options": [
+        "Lorraine",
+        "La Bourgogne",
+        "La Savoie",
+        "Le Roussillon"
+      ],
+      "answer": 0,
+      "evidence": "s'assure l'héritage des duchés de Lorraine et de Bar",
+      "kind": "place",
+      "why": {
+        "Lorraine": "Lorraine et Bar reviennent à la France en 1766.",
+        "La Bourgogne": "La Bourgogne est française depuis 1477.",
+        "La Savoie": "La Savoie n'est acquise qu'en 1860.",
+        "Le Roussillon": "Le Roussillon est acquis en 1659."
+      }
+    },
+    {
+      "question": "Quel roi de France naît et meurt à Versailles ?",
+      "options": [
+        "Il est le seul roi de France",
+        "Un autre roi de France",
+        "Louis XIV",
+        "Louis XVI"
+      ],
+      "answer": 0,
+      "evidence": "Il est le seul roi de France à naître et mourir au château de Versailles.",
+      "kind": "person",
+      "why": {
+        "Il est le seul roi de France": "Louis XV naît en 1710 et meurt en 1774 à Versailles.",
+        "Un autre roi de France": "Louis XIV naît à Saint-Germain et meurt à Versailles.",
+        "Louis XIV": "Louis XVI naît à Versailles et meurt à Paris.",
+        "Louis XVI": "Louis XIII naît à Fontainebleau."
+      }
+    },
+    {
+      "question": "Quel surnom Louis XV reçoit-il au début de son règne ?",
+      "options": [
+        "Bien-Aimé",
+        "Le Grand",
+        "Le Juste",
+        "Le Hardi"
+      ],
+      "answer": 0,
+      "evidence": "S'il est surnommé le « Bien-Aimé » en début de règne",
+      "kind": "concept",
+      "why": {
+        "Bien-Aimé": "« Le Bien-Aimé » salue son avènement, enfant.",
+        "Le Grand": "« Le Grand » désigne Louis XIV.",
+        "Le Juste": "« Le Juste » n'est pas son surnom.",
+        "Le Hardi": "« Le Hardi » désigne Philippe III."
+      }
+    },
+    {
+      "question": "Comment Paris réagit-il à la mort de Louis XV ?",
+      "options": [
+        "Des fêtes joyeuses",
+        "Un deuil national",
+        "Une émeute",
+        "Un silence total"
+      ],
+      "answer": 0,
+      "evidence": "sa mort donne lieu à des fêtes joyeuses dans la capitale",
+      "kind": "event",
+      "why": {
+        "Des fêtes joyeuses": "Le roi est très impopulaire à Paris à la fin du règne.",
+        "Un deuil national": "Le deuil national est décrété ailleurs.",
+        "Une émeute": "Des émeutes ont lieu de son vivant, pas à sa mort.",
+        "Un silence total": "Le silence n'est pas la réaction décrite."
+      }
+    },
+    {
+      "question": "En quelle année Louis XV est-il sacré ?",
+      "options": [
+        "1722",
+        "1715",
+        "1723",
+        "1743"
+      ],
+      "answer": 0,
+      "evidence": "Sacré en 1722, Louis XV maintient le duc d'Orléans comme premier ministre",
+      "kind": "date",
+      "why": {
+        "1715": "1715 : il devient roi.",
+        "1722": "1722 : il est sacré à Reims.",
+        "1723": "1723 : mort du duc d'Orléans.",
+        "1743": "1743 : mort du cardinal de Fleury."
+      }
+    },
+    {
+      "question": "Qui gouverne de décembre 1723 à juin 1726 ?",
+      "options": [
+        "Le duc de Bourbon",
+        "Le cardinal de Fleury",
+        "Le duc d'Orléans",
+        "Colbert"
+      ],
+      "answer": 0,
+      "evidence": "Le duc de Bourbon lui succède de décembre 1723 à juin 1726",
+      "kind": "person",
+      "why": {
+        "Le duc de Bourbon": "Le duc de Bourbon dirige le gouvernement trois ans.",
+        "Le cardinal de Fleury": "Fleury lui succède en 1726.",
+        "Le duc d'Orléans": "Le duc d'Orléans meurt en 1723.",
+        "Colbert": "Colbert meurt en 1683."
+      }
+    },
+    {
+      "question": "Pourquoi Louis XV est-il l'héritier du trône en 1715 ?",
+      "options": [
+        "Il est l'unique descendant mâle légitime",
+        "Il est désigné par testament",
+        "Il est élu par les pairs",
+        "Il est le fils aîné de Louis XIV"
+      ],
+      "answer": 0,
+      "evidence": "Il est l'unique descendant mâle légitime de vivant en France",
+      "kind": "concept",
+      "why": {
+        "Il est l'unique descendant mâle légitime": "La branche espagnole est exclue par les traités.",
+        "Il est désigné par testament": "Aucun testament ne le désigne.",
+        "Il est élu par les pairs": "La succession est héréditaire.",
+        "Il est le fils aîné de Louis XIV": "Il est arrière-petit-fils, pas fils, de Louis XIV."
+      }
+    }
+  ]
+}

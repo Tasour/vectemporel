@@ -1,0 +1,94 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année la bataille de Tertry a-t-elle lieu ?",
+      "o": [
+        "687",
+        "679",
+        "719",
+        "511"
+      ],
+      "a": 0,
+      "e": "La bataille de Tertry, en juin 687, se déroula sur le territoire de l'actuelle commune de Tertry (Somme), dans le cadre des luttes (faides) de clans francs.",
+      "kind": "date",
+      "w": [
+        "687 : Pépin de Herstal l'emporte sur la Neustrie.",
+        "679 : Ébroïn est maire du palais de Neustrie.",
+        "719 : c'est Néry, autre victoire de Charles Martel.",
+        "511 : c'est la mort de Clovis."
+      ]
+    },
+    {
+      "q": "Quel royaume l'emporte à Tertry ?",
+      "o": [
+        "L’Austrasie",
+        "La Bourgogne",
+        "L’Aquitaine",
+        "La Provence"
+      ],
+      "a": 0,
+      "e": "Elle vit la victoire de l'Austrasie sur la Neustrie.",
+      "kind": "concept",
+      "w": [
+        "L'Austrasie, au nord-est, s'impose durablement.",
+        "La Neustrie, à l'ouest, est vaincue.",
+        "La Bourgogne n'est pas belligérante ici.",
+        "L'Aquitaine est un duché du sud, hors du conflit."
+      ]
+    },
+    {
+      "q": "Qui commande l'Austrasie à la bataille de Tertry ?",
+      "o": [
+        "Pépin de Herstal",
+        "Berchaire",
+        "Charles Martel",
+        "Wulfoald"
+      ],
+      "a": 0,
+      "e": "Ébroïn était maire du palais de Neustrie en 679 et Pépin de Herstal celui de l'Austrasie.",
+      "kind": "person",
+      "w": [
+        "Pépin de Herstal, maire du palais d'Austrasie, gagne la bataille.",
+        "Ébroïn est le maire de Neustrie, mort en 680.",
+        "Berchaire est le maire de Neustrie vaincu en 687.",
+        "Charles Martel est son petit-fils."
+      ]
+    },
+    {
+      "q": "Quel avènement la victoire de Tertry prépare-t-elle ?",
+      "o": [
+        "Carolingiens",
+        "Capétiens",
+        "Mérovingiens",
+        "Valois"
+      ],
+      "a": 0,
+      "e": "La victoire de Pépin de Herstal marqua donc le tournant qui prépara l'avènement des Carolingiens.",
+      "kind": "concept",
+      "w": [
+        "Les Carolingiens arriveront au trône en 751, avec Pépin le Bref.",
+        "Les Capétiens prennent le pouvoir en 987.",
+        "Les Mérovingiens règnent déjà et déclinent.",
+        "Les Valois sont une branche capétienne du XIVe siècle."
+      ]
+    },
+    {
+      "q": "Qui gouverne la Neustrie pour le roi Thierry III à Tertry ?",
+      "o": [
+        "Berchaire",
+        "Nordebert",
+        "Ébroïn",
+        "Wulfoald"
+      ],
+      "a": 0,
+      "e": "La Gaule franque était alors divisée en deux royaumes rivaux, qui furent souvent en guerre, l'Austrasie au nord-est, capitale Metz, contrôlée par Pépin de Herstal, et la Neustrie à l'ouest, capitales Paris et Soissons, sous les ordres de Berchaire, maire du palais du roi mérovingien Thierry III.",
+      "kind": "person",
+      "w": [
+        "Berchaire commande la Neustrie et perd la bataille.",
+        "Pépin de Herstal est le chef adverse, en Austrasie.",
+        "Ébroïn est mort depuis 680.",
+        "Nordebert reçoit la Neustrie après la victoire de Pépin."
+      ]
+    }
+  ]
+}

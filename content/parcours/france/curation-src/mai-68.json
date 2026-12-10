@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelles années se déroule la crise de mai-juin 1968 ?",
+      "o": [
+        "1968",
+        "1962",
+        "1958",
+        "1974"
+      ],
+      "a": 0,
+      "e": "la crise de mai-juin 1968 survient au terme d'une décennie de prospérité inégalée",
+      "kind": "date",
+      "w": [
+        "1968 : la crise éclate en mai.",
+        "1962 : fin de la guerre d'Algérie.",
+        "1958 : fondation de la Ve République.",
+        "1974 : mort de Pompidou."
+      ]
+    },
+    {
+      "q": "Quelle période économique précède la crise ?",
+      "o": [
+        "Trente Glorieuses",
+        "La Belle Époque",
+        "Les années noires",
+        "La reconstruction"
+      ],
+      "a": 0,
+      "e": "c'est l'apogée des « Trente Glorieuses », avec un taux de croissance stable de l'ordre de 5 %",
+      "kind": "concept",
+      "w": [
+        "Les Trente Glorieuses durent de 1945 à 1975.",
+        "La Belle Époque s'achève en 1914.",
+        "Les années noires sont l'Occupation.",
+        "La reconstruction suit 1945."
+      ]
+    },
+    {
+      "q": "Quel taux de croissance la France connaît-elle alors ?",
+      "o": [
+        "5 %",
+        "1 %",
+        "15 %",
+        "0 %"
+      ],
+      "a": 0,
+      "e": "avec un taux de croissance stable de l'ordre de 5 %",
+      "kind": "number",
+      "w": [
+        "5 % par an, une croissance exceptionnelle.",
+        "1 % serait une stagnation.",
+        "15 % est irréaliste.",
+        "0 % contredit l'apogée décrite."
+      ]
+    },
+    {
+      "q": "Quel mouvement la révolte étudiante rejoint-elle ?",
+      "o": [
+        "Le monde ouvrier",
+        "L'armée",
+        "Le patronat",
+        "Le clergé"
+      ],
+      "a": 0,
+      "e": "La révolte étudiante parisienne et dans les villes universitaires a ensuite gagné le monde ouvrier",
+      "kind": "event",
+      "w": [
+        "Les ouvriers rejoignent la grève en mai 1968.",
+        "L'armée reste à l'écart.",
+        "Le patronat est visé par le mouvement.",
+        "Le clergé n'est pas le vecteur de la grève."
+      ]
+    },
+    {
+      "q": "Quelle ampleur le mouvement prend-il ?",
+      "o": [
+        "Le plus important mouvement social du XXe siècle",
+        "Un mouvement local",
+        "Une émeute de trois jours",
+        "Une grève d'une semaine"
+      ],
+      "a": 0,
+      "e": "pour constituer le plus important mouvement social du XXe siècle en France",
+      "kind": "concept",
+      "w": [
+        "Le mouvement dépasse toutes les grèves précédentes.",
+        "Il touche tout le territoire.",
+        "Il dure plusieurs semaines.",
+        "Il s'étend à presque toutes les catégories."
+      ]
+    },
+    {
+      "q": "Contre quoi la révolte se dirige-t-elle ?",
+      "o": [
+        "Les structures autoritaires",
+        "La démocratie",
+        "Les syndicats",
+        "L'école publique"
+      ],
+      "a": 0,
+      "e": "dirigée contre le patriarcat, le paternalisme, les structures autoritaires, le capitalisme, le consumérisme",
+      "kind": "concept",
+      "w": [
+        "L'antiautoritarisme est au cœur du mouvement.",
+        "La démocratie n'est pas rejetée.",
+        "Les syndicats participent au mouvement.",
+        "L'école publique est plutôt un terrain de contestation."
+      ]
+    },
+    {
+      "q": "Combien de morts les affrontements de mai-juin provoquent-ils ?",
+      "o": [
+        "Au moins sept",
+        "Aucun",
+        "Une centaine",
+        "Trois"
+      ],
+      "a": 0,
+      "e": "provoquent la mort d'au moins sept personnes et des centaines de blessés graves",
+      "kind": "number",
+      "w": [
+        "Au moins sept morts, manifestants et forces de l'ordre.",
+        "Aucun mort est faux.",
+        "Une centaine surestime largement.",
+        "Trois sous-estime le bilan."
+      ]
+    },
+    {
+      "q": "Quelle société s'est installée avant la crise ?",
+      "o": [
+        "La société de consommation",
+        "La société agraire",
+        "La société industrielle naissante",
+        "La société féodale"
+      ],
+      "a": 0,
+      "e": "La société de consommation s'est installée dans les mœurs",
+      "kind": "concept",
+      "w": [
+        "La consommation de masse structure les modes de vie.",
+        "La société agraire a reculé.",
+        "L'industrialisation est plus ancienne.",
+        "La féodalité a disparu."
+      ]
+    },
+    {
+      "q": "Quel équipement se diffuse dans les foyers entre 1954 et 1968 ?",
+      "o": [
+        "Baignoire",
+        "Téléphone portable",
+        "Ordinateur",
+        "Voiture électrique"
+      ],
+      "a": 0,
+      "e": "le taux de foyers disposant d'une baignoire ou d'une douche passe de 10 % à la moitié",
+      "kind": "concept",
+      "w": [
+        "La salle de bains se généralise.",
+        "Le portable apparaît dans les années 1990.",
+        "L'ordinateur personnel arrive dans les années 1980.",
+        "La voiture électrique reste marginale."
+      ]
+    },
+    {
+      "q": "Quel pouvoir le mouvement conteste-t-il immédiatement ?",
+      "o": [
+        "Le pouvoir gaulliste",
+        "Le pouvoir soviétique",
+        "Le pouvoir monarchique",
+        "Le pouvoir colonial"
+      ],
+      "a": 0,
+      "e": "plus immédiatement, contre le pouvoir gaulliste en place",
+      "kind": "concept",
+      "w": [
+        "De Gaulle est au pouvoir depuis 1958.",
+        "L'URSS n'est pas en cause.",
+        "La monarchie est abolie.",
+        "La décolonisation est en cours d'achèvement."
+      ]
+    }
+  ]
+}

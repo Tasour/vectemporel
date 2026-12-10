@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelles années couvre l'Encyclopédie de Diderot et d'Alembert ?",
+      "o": [
+        "1751-1772",
+        "1700-1750",
+        "1789-1799",
+        "1800-1820"
+      ],
+      "a": 0,
+      "e": "avec l Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers (1751-1772)",
+      "kind": "event",
+      "w": [
+        "1751-1772 : vingt et un ans de publication.",
+        "1700-1750 précède le projet.",
+        "1789-1799 est la Révolution.",
+        "1800-1820 est l'Empire et la Restauration."
+      ]
+    },
+    {
+      "q": "Sur quoi porte une encyclopédie, contrairement à un dictionnaire ?",
+      "o": [
+        "Des choses ou réalités du monde",
+        "Le sens des mots",
+        "La grammaire d’une langue",
+        "Les citations littéraires"
+      ],
+      "a": 0,
+      "e": "alors que l'encyclopédie traite des choses ou réalités du monde et de la culture",
+      "kind": "concept",
+      "w": [
+        "L'encyclopédie organise des connaissances sur le monde.",
+        "Le dictionnaire traite le sens et l'emploi des mots.",
+        "La grammaire relève de la langue.",
+        "Les citations illustrent, sans définir l'ouvrage."
+      ]
+    },
+    {
+      "q": "Quel dictionnaire moderne accentue son caractère encyclopédique ?",
+      "o": [
+        "Le Petit Larousse",
+        "Le Littré",
+        "Le Robert historique",
+        "Le dictionnaire de l'Académie"
+      ],
+      "a": 0,
+      "e": "bien des dictionnaires modernes accentuent leur caractère encyclopédique, tel Le Petit Larousse",
+      "kind": "concept",
+      "w": [
+        "Le Petit Larousse mêle définitions et notices encyclopédiques.",
+        "Le Littré reste un dictionnaire de langue.",
+        "Le Robert historique suit l'évolution des mots.",
+        "L'Académie publie un dictionnaire de langue."
+      ]
+    },
+    {
+      "q": "En quelle année Abril publie-t-il la Polyanthea ?",
+      "o": [
+        "1503",
+        "1751",
+        "1697",
+        "1886"
+      ],
+      "a": 0,
+      "e": "Domenico Nani Mirabelli publie la Polyanthea (1503)",
+      "kind": "date",
+      "w": [
+        "1503 : la Polyanthea paraît à la Renaissance.",
+        "1751 : début de l'Encyclopédie de Diderot.",
+        "1697 : dictionnaire de Bayle.",
+        "1886 : début de la Grande Encyclopédie."
+      ]
+    },
+    {
+      "q": "Quel ouvrage de la Renaissance regroupe des citations par ordre alphabétique ?",
+      "o": [
+        "La Polyanthea",
+        "L'Encyclopédie",
+        "Le Dictionnaire de Bayle",
+        "Les Étymologies"
+      ],
+      "a": 0,
+      "e": "Domenico Nani Mirabelli publie la Polyanthea (1503), gros in-folio comportant un florilège de citations",
+      "kind": "concept",
+      "w": [
+        "La Polyanthea compile des citations savantes.",
+        "L'Encyclopédie date du XVIIIe siècle.",
+        "Bayle publie en 1697.",
+        "Les Étymologies sont d'Isidore de Séville."
+      ]
+    },
+    {
+      "q": "Qui perçoit en 1946 l'intérêt de l'indexation automatique ?",
+      "o": [
+        "Roberto Busa",
+        "Domenico Mirabelli",
+        "Ephraïm Chambers",
+        "Denis Diderot"
+      ],
+      "a": 0,
+      "e": "En 1946, Roberto Busa en perçoit l’intérêt pour l’établissement d’un index des œuvres de Thomas d’Aquin",
+      "kind": "person",
+      "w": [
+        "Busa lance l'index de Thomas d'Aquin par ordinateur.",
+        "Mirabelli publie en 1503.",
+        "Chambers publie sa Cyclopaedia en 1728.",
+        "Diderot meurt en 1784."
+      ]
+    },
+    {
+      "q": "À quelle discipline Busa ouvre-t-il la voie ?",
+      "o": [
+        "humanités numériques",
+        "L'intelligence artificielle",
+        "La linguistique comparée",
+        "La bibliothéconomie"
+      ],
+      "a": 0,
+      "e": "frayant ainsi la voie aux humanités numériques",
+      "kind": "concept",
+      "w": [
+        "Busa préfigure le traitement informatique des textes.",
+        "L'IA naît plus tard, dans les années 1950.",
+        "La linguistique comparée est plus ancienne.",
+        "La bibliothéconomie gère les collections."
+      ]
+    },
+    {
+      "q": "Quel auteur arabe est associé à une encyclopédie médicale ?",
+      "o": [
+        "Charaka",
+        "Averroès",
+        "Avicenne",
+        "Al-Razi"
+      ],
+      "a": 0,
+      "e": "Elle est attribuée à Charaka",
+      "kind": "person",
+      "w": [
+        "La Charaka Samhita est un traité médical indien.",
+        "Averroès commente Aristote.",
+        "Avicenne écrit le Canon de médecine.",
+        "Al-Razi compile des traités cliniques."
+      ]
+    },
+    {
+      "q": "Que peuvent désigner les deux mots suivis de « de » ?",
+      "o": [
+        "Un livre de proportions modestes",
+        "Un ouvrage de référence international",
+        "Un recueil de citations",
+        "Un manuel scolaire"
+      ],
+      "a": 0,
+      "e": "dictionnaire et encyclopédie peuvent l'un et l'autre désigner un livre de proportions modestes portant sur un domaine restreint",
+      "kind": "concept",
+      "w": [
+        "La Cyclopaedia de Chambers est traduite puis dépassée.",
+        "La Polyanthea date de 1503.",
+        "Bayle publie en 1697.",
+        "L'Encyclopédie méthodique vient après 1782."
+      ]
+    },
+    {
+      "q": "Comment les finalités des encyclopédies ont-elles évolué ?",
+      "o": [
+        "ont varié",
+        "Elles sont restées identiques",
+        "Elles ont disparu",
+        "Elles se limitent au vocabulaire"
+      ],
+      "a": 0,
+      "e": "Les finalités ont varié au fil du temps",
+      "kind": "concept",
+      "w": [
+        "L'ouvrage de Diderot fixe le sens moderne.",
+        "Le XVIe siècle connaît la Polyanthea, autre genre.",
+        "Le XIXe siècle hérite de ce sens.",
+        "Le XXe siècle ajoute l'édition numérique."
+      ]
+    }
+  ]
+}

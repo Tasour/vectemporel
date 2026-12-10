@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Qui propose le terme « Néolithique » en 1865 ?",
+      "o": [
+        "John Lubbock",
+        "Jacques Cambry",
+        "Hans Hildebrand",
+        "Johann Ramsauer"
+      ],
+      "a": 0,
+      "e": "Ce terme est proposé en 1865 par le préhistorien John Lubbock",
+      "kind": "person",
+      "w": [
+        "Lubbock subdivise l'âge de la pierre en Paléolithique et Néolithique.",
+        "Cambry invente le mot « dolmen » en 1805.",
+        "Hildebrand nomme la culture de Hallstatt en 1874.",
+        "Ramsauer fouille Hallstatt au XIXe siècle."
+      ]
+    },
+    {
+      "q": "Que signifie « Néolithique » à l'origine ?",
+      "o": [
+        "Âge de la pierre polie",
+        "Âge de la pierre taillée",
+        "Âge du bronze",
+        "Âge des mégalithes"
+      ],
+      "a": 0,
+      "e": "Défini à l'origine comme un « âge de la pierre polie »",
+      "kind": "concept",
+      "w": [
+        "La pierre polie distingue le Néolithique du Paléolithique.",
+        "La pierre taillée caractérise le Paléolithique.",
+        "L'âge du bronze suit le Néolithique.",
+        "Les mégalithes ne définissent pas toute la période."
+      ]
+    },
+    {
+      "q": "Quelle activité nouvelle définit le Néolithique ?",
+      "o": [
+        "L'agriculture",
+        "La métallurgie du fer",
+        "L'écriture",
+        "La navigation à voile"
+      ],
+      "a": 0,
+      "e": "il est principalement caractérisé actuellement par la domestication de certaines plantes et animaux, et le début de l’agriculture et de l’élevage",
+      "kind": "concept",
+      "w": [
+        "Domestication des plantes et des animaux : le vrai marqueur.",
+        "Le fer apparaît bien plus tard, à Hallstatt.",
+        "L'écriture naît en Mésopotamie, hors de ce cadre.",
+        "La voile existe déjà au Néolithique, sans le définir."
+      ]
+    },
+    {
+      "q": "Quel événement climatique ouvre le Néolithique ?",
+      "o": [
+        "Le réchauffement climatique de l'Holocène",
+        "Une glaciation",
+        "Une baisse des mers",
+        "Une aridification générale"
+      ],
+      "a": 0,
+      "e": "Le Néolithique est une période de la Préhistoire, qui débute durant le réchauffement climatique de l'Holocène.",
+      "kind": "event",
+      "w": [
+        "L'Holocène installe un climat tempéré propice à l'agriculture.",
+        "La dernière glaciation s'achève vers 10000 av. J.-C.",
+        "La baisse des mers caractérise au contraire les glaciations.",
+        "L'aridification concerne les zones désertiques."
+      ]
+    },
+    {
+      "q": "Quelle expression désigne cette transformation profonde ?",
+      "o": [
+        "Révolution néolithique",
+        "Révolution industrielle",
+        "Révolution urbaine",
+        "Révolution agricole moderne"
+      ],
+      "a": 0,
+      "e": "qui a souvent été désignée comme une « révolution néolithique »",
+      "kind": "concept",
+      "w": [
+        "« Révolution néolithique » : le changement est fondamental.",
+        "La révolution industrielle date du XIXe siècle.",
+        "La révolution urbaine apparaît en Mésopotamie, plus tard.",
+        "La révolution agricole moderne date du XVIIIe siècle."
+      ]
+    },
+    {
+      "q": "La chasse et la collecte disparaissent-elles au Néolithique ?",
+      "o": [
+        "Pas été systématiquement abandonnés",
+        "Totalement abandonnés",
+        "Abandonnés sauf en Europe",
+        "Abandonnés après un recul"
+      ],
+      "a": 0,
+      "e": "La chasse et la collecte des populations mésolithiques n'ont cependant pas été systématiquement abandonnés.",
+      "kind": "concept",
+      "w": [
+        "Les sociétés néolithiques continuent de chasser et cueillir.",
+        "L'abandon n'est jamais total ni immédiat.",
+        "La persistance ne se limite pas à l'Europe.",
+        "Elles ne s'arrêtent pas après un recul."
+      ]
+    },
+    {
+      "q": "Quand le passage au Néolithique s'effectue-t-il hors d'Europe ?",
+      "o": [
+        "10000-7000 av.",
+        "3000 av.",
+        "500 av.",
+        "1000 apr."
+      ],
+      "a": 0,
+      "e": "s'effectue dans d'autres régions du monde durant le début de l'Holocène (v. 10000-7000 av.",
+      "kind": "event",
+      "w": [
+        "Entre 10000 et 7000 av. J.-C., au début de l'Holocène.",
+        "3000 av. J.-C. est déjà l'âge du bronze.",
+        "500 av. J.-C. est l'époque celtique.",
+        "1000 apr. J.-C. est le Moyen Âge."
+      ]
+    },
+    {
+      "q": "En Chine, quand le Néolithique apparaît-il selon les régions ?",
+      "o": [
+        "7000 et 5000 av.",
+        "3000 et 2000 av.",
+        "Vers 1000 av.",
+        "Vers 500 av."
+      ],
+      "a": 0,
+      "e": "En Chine elle apparaît selon les lieux entre 7000 et 5000 av.",
+      "kind": "event",
+      "w": [
+        "Entre 7000 et 5000 av. J.-C. en Chine.",
+        "3000-2000 av. J.-C. correspond au bronze chinois.",
+        "1000 av. J.-C. est l'époque des Zhou.",
+        "500 av. J.-C. est l'époque de Confucius."
+      ]
+    },
+    {
+      "q": "Le Néolithique commence-t-il partout au même moment ?",
+      "o": [
+        "En fonction des contextes",
+        "Partout à la même date",
+        "En 10000 av. J.-C. partout",
+        "Seulement en Europe"
+      ],
+      "a": 0,
+      "e": "Cette période commence plus ou moins tard en fonction des contextes.",
+      "kind": "concept",
+      "w": [
+        "Chaque région a son propre calendrier.",
+        "L'uniformité est fausse.",
+        "La date de 10000 av. J.-C. ne vaut que pour le Croissant fertile.",
+        "Le phénomène est mondial, pas européen."
+      ]
+    },
+    {
+      "q": "Comment le Néolithique est-il aussi décrit par les historiens ?",
+      "o": [
+        "Une longue phase de transition",
+        "Une rupture brève",
+        "Un recul culturel",
+        "Une période sans changement"
+      ],
+      "a": 0,
+      "e": "C'est donc une longue phase de transition, marquée par des changements fondamentaux",
+      "kind": "concept",
+      "w": [
+        "La transition dure des millénaires.",
+        "La rupture est étalée, non instantanée.",
+        "La période est au contraire un progrès technique majeur.",
+        "Les changements y sont nombreux et profonds."
+      ]
+    }
+  ]
+}

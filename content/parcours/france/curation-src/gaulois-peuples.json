@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Près de quelle ville vivait le peuple mentionné par Hécatée de Milet ?",
+      "o": [
+        "Massilia",
+        "Lutetia",
+        "Narbo",
+        "Burdigala"
+      ],
+      "a": 0,
+      "e": "qui parlait d'un peuple vivant près de Massilia (actuelle Marseille)",
+      "kind": "place",
+      "w": [
+        "Massilia, l'actuelle Marseille, est la cité grecque de référence.",
+        "Lutetia est l'actuelle Paris.",
+        "Narbo est Narbonne.",
+        "Burdigala est Bordeaux."
+      ]
+    },
+    {
+      "q": "Quel nom César donne-t-il à la Gaule septentrionale ?",
+      "o": [
+        "Gallia comata",
+        "Gallia togata",
+        "Gallia cisalpina",
+        "Gallia narbonensis"
+      ],
+      "a": 0,
+      "e": "La Gaule septentrionale (nommée Gallia comata, c'est-à-dire Gaule chevelue, par Jules César)",
+      "kind": "concept",
+      "w": [
+        "Gallia comata : la Gaule chevelue, celle du Nord.",
+        "Gallia togata désigne la Gaule déjà romanisée du Sud.",
+        "Gallia cisalpina est en Italie du Nord.",
+        "Gallia narbonensis est la province du Sud."
+      ]
+    },
+    {
+      "q": "Entre quelles années la Gaule septentrionale est-elle soumise ?",
+      "o": [
+        "-58 et -51",
+        "-52 et -46",
+        "-121 et -118",
+        "-58 et -52"
+      ],
+      "a": 0,
+      "e": "fut soumise entre -58 et -51 par les légions de ce dernier",
+      "kind": "event",
+      "w": [
+        "-58 à -51 : toute la durée de la guerre des Gaules.",
+        "-52 à -46 : après Alésia, jusqu'au triomphe.",
+        "-121 à -118 : conquête du Sud.",
+        "-58 à -52 : la guerre continue après Alésia."
+      ]
+    },
+    {
+      "q": "Où la coalition gauloise est-elle défaite en -52 ?",
+      "o": [
+        "Alésia",
+        "Gergovie",
+        "Bibracte",
+        "Avaricum"
+      ],
+      "a": 0,
+      "e": "la défaite d'une coalition gauloise menée par l'Arverne Vercingétorix, à Alésia, en -52",
+      "kind": "place",
+      "w": [
+        "Alésia voit la reddition de Vercingétorix.",
+        "Gergovie est sa victoire, la même année.",
+        "Bibracte est la capitale des Éduens.",
+        "Avaricum est prise par César avant Alésia."
+      ]
+    },
+    {
+      "q": "Quel chef gaulois résiste encore après Alésia ?",
+      "o": [
+        "Lucterios",
+        "Vercingétorix",
+        "Bituitos",
+        "Divico"
+      ],
+      "a": 0,
+      "e": "une ultime victoire sur les restes des coalisés rassemblés sous les ordres du chef Lucterios",
+      "kind": "person",
+      "w": [
+        "Lucterios mène les derniers combats en -51.",
+        "Vercingétorix s'est rendu en -52.",
+        "Bituitos est vaincu en -121.",
+        "Divico combat en -58."
+      ]
+    },
+    {
+      "q": "Quelle ville actuelle se trouvait en Gaule Belgique ?",
+      "o": [
+        "Trèves",
+        "Marseille",
+        "Lyon",
+        "Narbonne"
+      ],
+      "a": 0,
+      "e": "la ville de Trèves actuelle, allemande, est située sur le territoire de la Gaule Belgique",
+      "kind": "place",
+      "w": [
+        "Trèves, en Allemagne, était en Gaule Belgique.",
+        "Marseille est en Narbonnaise.",
+        "Lyon est en Gaule lyonnaise.",
+        "Narbonne est en Narbonnaise."
+      ]
+    },
+    {
+      "q": "Quelle langue parle la majeure partie des Gaulois ?",
+      "o": [
+        "La langue gauloise",
+        "Le latin",
+        "Le grec",
+        "Le germanique"
+      ],
+      "a": 0,
+      "e": "Sur le plan linguistique, la majeure partie parle la langue gauloise, documentée par de nombreuses inscriptions.",
+      "kind": "concept",
+      "w": [
+        "Le gaulois est une langue celtique continentale.",
+        "Le latin se diffuse avec la conquête.",
+        "Le grec est la langue de Marseille.",
+        "Le germanique est parlé au-delà du Rhin."
+      ]
+    },
+    {
+      "q": "Quelle langue parlent les Aquitains ?",
+      "o": [
+        "Le proto-basque",
+        "Le gaulois",
+        "Le latin",
+        "Le ligure"
+      ],
+      "a": 0,
+      "e": "Seul fait exception l'isolat linguistique constitué par les Aquitains, qui parlent le proto-basque.",
+      "kind": "concept",
+      "w": [
+        "Le proto-basque, ancêtre du basque, est un isolat.",
+        "Le gaulois est parlé ailleurs en Gaule.",
+        "Le latin arrive avec Rome.",
+        "Le ligure concerne la Provence."
+      ]
+    },
+    {
+      "q": "Quel peuple est cité dans le Languedoc ?",
+      "o": [
+        "Les Ibères",
+        "Les Belges",
+        "Les Vénètes",
+        "Les Trévires"
+      ],
+      "a": 0,
+      "e": "on peut mentionner ainsi les Ibères dans le Languedoc et les Ligures en Provence",
+      "kind": "person",
+      "w": [
+        "Les Ibères occupent le Languedoc.",
+        "Les Ligures sont en Provence.",
+        "Les Belges sont au nord de la Gaule.",
+        "Les Vénètes sont en Armorique."
+      ]
+    },
+    {
+      "q": "Quel peuple occupe la Provence avant la conquête romaine ?",
+      "o": [
+        "Les Ligures",
+        "Les Aquitains",
+        "Les Arvernes",
+        "Les Trévires"
+      ],
+      "a": 0,
+      "e": "les Ibères dans le Languedoc et les Ligures en Provence",
+      "kind": "person",
+      "w": [
+        "Les Ligures occupent la Provence.",
+        "Les Aquitains sont au sud-ouest.",
+        "Les Arvernes sont en Auvergne.",
+        "Les Trévires sont en Gaule Belgique."
+      ]
+    }
+  ]
+}

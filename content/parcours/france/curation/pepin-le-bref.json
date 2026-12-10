@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année Pépin le Bref devient-il roi des Francs ?",
+      "options": [
+        "751",
+        "768",
+        "754",
+        "714"
+      ],
+      "answer": 0,
+      "evidence": "est roi des Francs de 751 à sa mort, mettant fin à la dynastie mérovingienne issue de Clovis grâce au soutien du pape Zacharie.",
+      "kind": "date",
+      "why": {
+        "714": "714 : c'est son année de naissance.",
+        "751": "751 : il dépose Childéric III et se fait élire roi.",
+        "754": "754 : il est sacré une seconde fois par le pape.",
+        "768": "768 : c'est l'année de sa mort."
+      }
+    },
+    {
+      "question": "Quel pape soutient l'accession de Pépin le Bref au trône ?",
+      "options": [
+        "Zacharie",
+        "Étienne II",
+        "Grégoire III",
+        "Léon III"
+      ],
+      "answer": 0,
+      "evidence": "Pépin le Bref, en latin Pipinus Brevis, ou Pépin III, né en 714 dans le royaume franc d'Austrasie et mort le 24 septembre 768 à Saint-Denis, près de Paris, fils de Charles Martel, maire du palais des royaumes francs d'Austrasie et de Neustrie, est roi des Francs de 751 à sa mort, mettant fin à la dynastie mérovingienne issue de Clovis grâce au soutien du pape Zacharie.",
+      "kind": "person",
+      "why": {
+        "Zacharie": "Zacharie répond favorablement à la consultation de 751.",
+        "Étienne II": "Étienne II le sacre en 754, après son accession.",
+        "Grégoire III": "Grégoire III est mort en 741.",
+        "Léon III": "Léon III sacre Charlemagne en 800."
+      }
+    },
+    {
+      "question": "En quelle année Charlemagne est-il couronné empereur à Rome ?",
+      "options": [
+        "800",
+        "768",
+        "774",
+        "814"
+      ],
+      "answer": 0,
+      "evidence": "Il est ainsi à l'origine de la dynastie des Carolingiens, dont le membre le plus connu est son fils Charlemagne, couronné empereur le 25 décembre 800 à Rome.",
+      "kind": "date",
+      "why": {
+        "768": "768 : c'est la mort de Pépin et l'avènement de Charlemagne.",
+        "774": "774 : il conquiert le royaume lombard.",
+        "800": "800 : Charlemagne est couronné empereur par Léon III.",
+        "814": "814 : c'est la mort de Charlemagne."
+      }
+    },
+    {
+      "question": "En quelle année Pépin le Bref meurt-il ?",
+      "options": [
+        "768",
+        "751",
+        "754",
+        "800"
+      ],
+      "answer": 0,
+      "evidence": "Il meurt d'hydropisie peu de temps après, le 24 septembre 768 à l'abbaye de Saint-Denis, après avoir partagé le royaume entre ses deux fils, Charles (futur Charlemagne) et Carloman Ier.",
+      "kind": "date",
+      "why": {
+        "751": "751 : c'est son élection comme roi.",
+        "754": "754 : c'est son sacre par Étienne II.",
+        "768": "768 : il meurt à Saint-Denis après avoir partagé le royaume.",
+        "800": "800 : c'est le couronnement de son fils."
+      }
+    },
+    {
+      "question": "Devant quelle menace le pape Étienne II demande-t-il l'aide de Pépin en 754 ?",
+      "options": [
+        "Les Lombards",
+        "Les Sarrasins",
+        "Les Saxons",
+        "Les Byzantins"
+      ],
+      "answer": 0,
+      "evidence": "754 : le nouveau pape Étienne II vient lui demander son aide militaire contre les Lombards qui menacent Rome, et le sacre roi à Saint-Denis le 28 juillet.",
+      "kind": "event",
+      "why": {
+        "Les Lombards": "Les Lombards menacent Rome depuis leur royaume d'Italie du Nord.",
+        "Les Sarrasins": "Les Sarrasins sont au sud, en Septimanie.",
+        "Les Saxons": "Les Saxons sont au nord-est, au-delà du Rhin.",
+        "Les Byzantins": "Byzance est alors sans moyens en Italie."
+      }
+    },
+    {
+      "question": "Comment Pépin le Bref est-il inhumé à Saint-Denis ?",
+      "options": [
+        "Face contre terre",
+        "Assis sur son trône",
+        "Dans un sarcophage antique",
+        "Dans le chœur de l'abbatiale"
+      ],
+      "answer": 0,
+      "evidence": "Pépin est inhumé, face contre terre, sous le porche de l'abbatiale.",
+      "kind": "concept",
+      "why": {
+        "Face contre terre": "Le visage contre terre : geste d'humilité et de pénitence.",
+        "Assis sur son trône": "Aucune inhumation assise n'est attestée pour lui.",
+        "Dans un sarcophage antique": "Il ne repose pas dans un sarcophage antique.",
+        "Dans le chœur de l'abbatiale": "Il est enterré sous le porche, pas dans le chœur."
+      }
+    },
+    {
+      "question": "Qui mentionne pour la première fois le surnom « le Bref » ?",
+      "options": [
+        "Notker le Bègue",
+        "Éginhard",
+        "Alcuin",
+        "Frédegaire"
+      ],
+      "answer": 0,
+      "evidence": "Son surnom apparait assez tard dans l'historiographie : il est mentionné en premier lieu par un moine de l'abbaye bénédictine de Saint-Gall, Notker le Bègue, seulement vers la fin du IXe siècle et ne devient d'usage général chez tous les auteurs qu'à partir du XIe siècle.",
+      "kind": "person",
+      "why": {
+        "Notker le Bègue": "Notker le Bègue, moine de Saint-Gall, l'emploie vers 885.",
+        "Éginhard": "Éginhard écrit la vie de Charlemagne, pas celle de Pépin.",
+        "Alcuin": "Alcuin est son contemporain, mais ne crée pas ce surnom.",
+        "Frédegaire": "Frédegaire écrit au VIIe siècle, avant Pépin."
+      }
+    },
+    {
+      "question": "Qui est le grand-père de Pépin le Bref ?",
+      "options": [
+        "Pépin de Herstal",
+        "Pépin de Landen",
+        "Carloman",
+        "Grimoald"
+      ],
+      "answer": 0,
+      "evidence": "Peut-être né à Jupille (actuelle commune de Liège en Belgique ), possible lieu d'une résidence des Pépinides, dans laquelle serait mort son grand-père Pépin de Herstal, Pépin le Bref est le fils de Charles Martel (vers 688-741) et de Rotrude de Hesbaye (vers 690-724).",
+      "kind": "person",
+      "why": {
+        "Pépin de Herstal": "Pépin de Herstal, mort en 714 à Jupille, est son grand-père.",
+        "Pépin de Landen": "Pépin de Landen est l'ancêtre du lignage, plus haut encore.",
+        "Carloman": "Charles Martel est son père.",
+        "Grimoald": "Carloman est son frère aîné."
+      }
+    },
+    {
+      "question": "Quelle ville Pépin le Bref ravage-t-il en 761 ?",
+      "options": [
+        "Arvernis",
+        "Bordeaux",
+        "Narbonne",
+        "Toulouse"
+      ],
+      "answer": 0,
+      "evidence": "Au cours de sa campagne de 761, Pepin le Bref ravage l'Auvergne et brûle une partie de sa capitale Arvernis (aujourd'hui Clermont-Ferrand).",
+      "kind": "place",
+      "why": {
+        "Arvernis": "Arvernis, future Clermont-Ferrand, est brûlée en 761.",
+        "Bordeaux": "Bordeaux est en Aquitaine, hors de cette campagne.",
+        "Narbonne": "Narbonne est encore sarrasine.",
+        "Toulouse": "Toulouse appartient au duc d'Aquitaine."
+      }
+    },
+    {
+      "question": "Quel frère aîné de Pépin le Bref accompagne leur père à la guerre ?",
+      "options": [
+        "Carloman",
+        "Grimoald",
+        "Drogon",
+        "Bernard"
+      ],
+      "answer": 0,
+      "evidence": "Alcuin (vers 735-804), dans sa Vita Willibrordi, indique cependant que Pépin est confié pour son éducation aux moines de Saint-Denis, alors que son frère aîné Carloman accompagne Charles Martel pour participer à ses campagnes militaires.",
+      "kind": "person",
+      "why": {
+        "Carloman": "Carloman, frère aîné, suit leur père dans ses campagnes.",
+        "Grimoald": "Grimoald est un demi-frère de Charles Martel.",
+        "Drogon": "Drogon est un autre demi-frère de Charles Martel.",
+        "Bernard": "Bernard est un nom porté plus tard, chez les Carolingiens."
+      }
+    }
+  ]
+}

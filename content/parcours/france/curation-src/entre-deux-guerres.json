@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quand la Seconde Guerre mondiale commence-t-elle ?",
+      "o": [
+        "En septembre 1939",
+        "En 1940",
+        "En 1929",
+        "En 1945"
+      ],
+      "a": 0,
+      "e": "est la période comprise entre la fin de la Première Guerre mondiale, en novembre 1918, et le début de la Seconde Guerre mondiale, en septembre 1939",
+      "kind": "event",
+      "w": [
+        "Vingt et une années, de 1918 à 1939.",
+        "1914-1918 est la Grande Guerre.",
+        "1919-1929 ne couvre que les années folles.",
+        "1939-1945 est la Seconde Guerre mondiale."
+      ]
+    },
+    {
+      "q": "Quand l'expression « entre-deux-guerres » est-elle utilisée ?",
+      "o": [
+        "Dès la défaite de 1940",
+        "Dès 1918",
+        "En 1939",
+        "Après 1945"
+      ],
+      "a": 0,
+      "e": "L'expression est utilisée dès la défaite de 1940.",
+      "kind": "event",
+      "w": [
+        "1940 : l'expression prend son sens.",
+        "En 1918 on ne sait pas qu'une seconde guerre vient.",
+        "En 1939 la période s'achève.",
+        "1945 vient après la période."
+      ]
+    },
+    {
+      "q": "Quelle crise économique frappe le monde à partir de 1929 ?",
+      "o": [
+        "La Grande Dépression",
+        "La crise de 1873",
+        "La crise des tulipes",
+        "La crise de 2008"
+      ],
+      "a": 0,
+      "e": "À partir de 1929, la Grande Dépression et la montée des nationalismes étatiques agressifs",
+      "kind": "event",
+      "w": [
+        "La Grande Dépression suit le krach de 1929.",
+        "1873 est la Grande Dépression du XIXe siècle.",
+        "Les tulipes concernent 1637.",
+        "2008 est la crise financière récente."
+      ]
+    },
+    {
+      "q": "Quels empires s'effondrent après 1918 ?",
+      "o": [
+        "Allemand, autrichien, russe et ottoman",
+        "Britannique et français",
+        "Chinois et japonais",
+        "Espagnol et portugais"
+      ],
+      "a": 0,
+      "e": "après l'effondrement des anciens empires allemand, autrichien, russe et ottoman",
+      "kind": "place",
+      "w": [
+        "Quatre empires disparaissent.",
+        "Les empires britannique et français atteignent leur apogée.",
+        "La Chine et le Japon ne s'effondrent pas.",
+        "Les empires ibériques ont décliné bien avant."
+      ]
+    },
+    {
+      "q": "Quel pays devient la première puissance économique mondiale ?",
+      "o": [
+        "Les États-Unis",
+        "La France",
+        "L'Allemagne",
+        "Le Royaume-Uni"
+      ],
+      "a": 0,
+      "e": "l'acquisition du statut de première puissance économique mondiale par les États-Unis",
+      "kind": "place",
+      "w": [
+        "Les États-Unis dominent l'économie après 1918.",
+        "La France est endettée.",
+        "L'Allemagne est ruinée.",
+        "Le Royaume-Uni perd sa prééminence."
+      ]
+    },
+    {
+      "q": "Quel État naît après la guerre civile russe ?",
+      "o": [
+        "L'URSS",
+        "La Russie impériale",
+        "La Pologne",
+        "La Tchécoslovaquie"
+      ],
+      "a": 0,
+      "e": "et la création de l'URSS (après la guerre civile russe)",
+      "kind": "place",
+      "w": [
+        "L'URSS est proclamée en 1922.",
+        "L'Empire russe s'effondre en 1917.",
+        "La Pologne renaît aussi, mais autrement.",
+        "La Tchécoslovaquie naît en 1918."
+      ]
+    },
+    {
+      "q": "Quelles idéologies se cristallisent en blocs ?",
+      "o": [
+        "Communisme, nationalisme, fascisme, nazisme",
+        "Libéralisme et socialisme",
+        "Anarchisme et syndicalisme",
+        "Républicanisme et monarchisme"
+      ],
+      "a": 0,
+      "e": "la cristallisation d'idéologies (communisme, nationalisme, fascisme, nazisme) en blocs géopolitiques",
+      "kind": "concept",
+      "w": [
+        "Quatre idéologies structurent les blocs.",
+        "Le libéralisme n'est pas cité ainsi.",
+        "L'anarchisme reste minoritaire.",
+        "Républicanisme et monarchisme relèvent du XIXe siècle."
+      ]
+    },
+    {
+      "q": "Quels empires coloniaux sont à leur apogée ?",
+      "o": [
+        "Français et britannique",
+        "Allemand et italien",
+        "Espagnol et portugais",
+        "Belge et néerlandais"
+      ],
+      "a": 0,
+      "e": "l'apogée des empires coloniaux, notamment français et britannique",
+      "kind": "place",
+      "w": [
+        "Les empires français et britannique sont à leur maximum.",
+        "L'Allemagne perd ses colonies en 1919.",
+        "Les empires ibériques ont décliné.",
+        "La Belgique et les Pays-Bas ont des empires plus petits."
+      ]
+    },
+    {
+      "q": "Comment l'entre-deux-guerres est-il qualifié ?",
+      "o": [
+        "brève et relative accalmie",
+        "Une paix définitive",
+        "Une guerre continue",
+        "Une renaissance économique stable"
+      ],
+      "a": 0,
+      "e": "L'entre-deux-guerres apparaît ainsi comme une période de brève et relative accalmie.",
+      "kind": "concept",
+      "w": [
+        "La paix tient vingt ans, puis rompt.",
+        "La paix n'est pas définitive.",
+        "Aucune guerre mondiale n'a lieu avant 1939.",
+        "La crise de 1929 brise la stabilité."
+      ]
+    },
+    {
+      "q": "Quel concept d'historien décrit la période 1900-1945 ?",
+      "o": [
+        "guerre civile européenne",
+        "La longue paix",
+        "La Belle Époque",
+        "La révolution mondiale"
+      ],
+      "a": 0,
+      "e": "a donné lieu à l'idée d'une guerre civile européenne qui aurait duré sous diverses formes du début du siècle à 1945",
+      "kind": "concept",
+      "w": [
+        "L'idée d'une guerre civile européenne court jusqu'en 1945.",
+        "La longue paix désigne le XIXe siècle.",
+        "La Belle Époque s'achève en 1914.",
+        "La révolution mondiale est un projet bolchevik."
+      ]
+    }
+  ]
+}

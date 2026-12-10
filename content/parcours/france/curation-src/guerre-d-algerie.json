@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelles années dure la guerre d'Algérie ?",
+      "o": [
+        "De 1954 à 1962",
+        "De 1945 à 1954",
+        "De 1958 à 1968",
+        "De 1962 à 1968"
+      ],
+      "a": 0,
+      "e": "est un conflit armé qui se déroule de 1954 à 1962 en Algérie française",
+      "kind": "event",
+      "w": [
+        "Huit ans de guerre, de 1954 à 1962.",
+        "1945 est la répression de Sétif.",
+        "1958 est le retour de de Gaulle.",
+        "1962 est l'indépendance."
+      ]
+    },
+    {
+      "q": "Depuis quand l'Algérie est-elle une colonie française ?",
+      "o": [
+        "Depuis 1830",
+        "Depuis 1848",
+        "Depuis 1871",
+        "Depuis 1914"
+      ],
+      "a": 0,
+      "e": "en Algérie française, colonie française depuis 1830",
+      "kind": "event",
+      "w": [
+        "1830 : prise d'Alger.",
+        "1848 : création des départements.",
+        "1871 : insurrection de Kabylie.",
+        "1914 : début de la Grande Guerre."
+      ]
+    },
+    {
+      "q": "Quels accords précèdent l'indépendance ?",
+      "o": [
+        "Les accords d'Évian",
+        "Les accords de Matignon",
+        "Les accords de Grenelle",
+        "Les accords de Munich"
+      ],
+      "a": 0,
+      "e": "après les accords d'Évian du 18 mars 1962, sur l'indépendance de l'Algérie",
+      "kind": "event",
+      "w": [
+        "Évian, mars 1962, ouvre l'indépendance.",
+        "Matignon date de 1936.",
+        "Grenelle date de 1968.",
+        "Munich date de 1938."
+      ]
+    },
+    {
+      "q": "Quand l'Algérie devient-elle indépendante ?",
+      "o": [
+        "Le 3 juillet 1962",
+        "Le 18 mars 1962",
+        "Le 1er novembre 1954",
+        "Le 13 mai 1958"
+      ],
+      "a": 0,
+      "e": "sur l'indépendance de l'Algérie le 3 juillet 1962",
+      "kind": "event",
+      "w": [
+        "3 juillet 1962 : indépendance.",
+        "18 mars 1962 : signature des accords.",
+        "1er novembre 1954 : début de l'insurrection.",
+        "13 mai 1958 : crise d'Alger."
+      ]
+    },
+    {
+      "q": "Quand l'expression « guerre d'Algérie » est-elle officiellement adoptée en France ?",
+      "o": [
+        "Le 18 octobre 1999",
+        "En 1962",
+        "En 1954",
+        "En 1970"
+      ],
+      "a": 0,
+      "e": "L'expression « guerre d'Algérie » n'a été officiellement adoptée en France que le 18 octobre 1999.",
+      "kind": "event",
+      "w": [
+        "1999 : l'Assemblée adopte l'expression.",
+        "1962 : fin du conflit, autre vocabulaire.",
+        "1954 : début de l'insurrection.",
+        "1970 : aucune décision officielle."
+      ]
+    },
+    {
+      "q": "Quel mouvement dirige l'insurrection algérienne ?",
+      "o": [
+        "Le Front de libération nationale",
+        "L'OAS",
+        "Le FLN et l'OAS ensemble",
+        "Le RPF"
+      ],
+      "a": 0,
+      "e": "Elle oppose principalement le Front de libération nationale (FLN), à l'origine de l'insurrection",
+      "kind": "person",
+      "w": [
+        "Le FLN mène l'insurrection.",
+        "L'OAS défend l'Algérie française.",
+        "Les deux camps s'opposent.",
+        "Le RPF est un parti gaulliste."
+      ]
+    },
+    {
+      "q": "Quelle branche armée le FLN constitue-t-il ?",
+      "o": [
+        "L'Armée de libération nationale",
+        "Les FFI",
+        "La Légion étrangère",
+        "Les CRS"
+      ],
+      "a": 0,
+      "e": "et sa branche armée l'Armée de libération nationale (ALN",
+      "kind": "concept",
+      "w": [
+        "L'ALN est la branche militaire du FLN.",
+        "Les FFI relèvent de 1944.",
+        "La Légion sert la France.",
+        "Les CRS maintiennent l'ordre."
+      ]
+    },
+    {
+      "q": "Quels attentats frappent la métropole pendant la guerre ?",
+      "o": [
+        "OAS",
+        "FLN",
+        "Action française",
+        "Cagoule"
+      ],
+      "a": 0,
+      "e": "où les attentats notamment de l'OAS causent plus d'un millier de morts",
+      "kind": "event",
+      "w": [
+        "L'OAS multiplie les attentats en métropole.",
+        "Le FLN agit aussi, mais l'article cite l'OAS.",
+        "L'Action française est un mouvement royaliste ancien.",
+        "La Cagoule date des années 1930."
+      ]
+    },
+    {
+      "q": "Quelle double nature le conflit présente-t-il ?",
+      "o": [
+        "Militaire et diplomatique",
+        "Religieux et civil",
+        "Colonial et religieux",
+        "Économique et culturel"
+      ],
+      "a": 0,
+      "e": "Elle est à la fois un double conflit, militaire et diplomatique, et une double guerre civile",
+      "kind": "concept",
+      "w": [
+        "Les combats s'accompagnent d'une guerre diplomatique.",
+        "La religion n'est pas le clivage principal.",
+        "Le cadre est colonial, mais la nature est double.",
+        "L'économie n'est pas le cœur du conflit."
+      ]
+    },
+    {
+      "q": "Comment l'indépendance est-elle validée ?",
+      "o": [
+        "Référendum organisé par l’Exécutif provisoire",
+        "Traité signé à Paris",
+        "Décision de l’ONU",
+        "Vote du Parlement français"
+      ],
+      "a": 0,
+      "e": "validée à une large majorité lors d’un référendum organisé par l'Exécutif provisoire",
+      "kind": "concept",
+      "w": [
+        "Le référendum d'autodétermination approuve l'indépendance.",
+        "Aucun traité de Paris n'est signé.",
+        "L'ONU ne vote pas cette indépendance.",
+        "Le Parlement français ne décide pas seul."
+      ]
+    }
+  ]
+}

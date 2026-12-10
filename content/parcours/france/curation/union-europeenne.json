@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Combien d'États membres l'Union européenne compte-t-elle depuis 2020 ?",
+      "options": [
+        "Vingt-sept",
+        "Vingt-huit",
+        "Vingt-cinq",
+        "Trente"
+      ],
+      "answer": 0,
+      "evidence": "États européens (au nombre de vingt-sept depuis 2020)",
+      "kind": "number",
+      "why": {
+        "Vingt-sept": "Vingt-sept après le départ du Royaume-Uni.",
+        "Vingt-huit": "Vingt-huit jusqu'en 2020.",
+        "Vingt-cinq": "Vingt-cinq en 2004-2006.",
+        "Trente": "Trente n'a jamais été atteint."
+      }
+    },
+    {
+      "question": "Quelle est la population de l'Union européenne ?",
+      "options": [
+        "Plus de 449 millions",
+        "Plus de 100 millions",
+        "Plus d'un milliard",
+        "Plus de 50 millions"
+      ],
+      "answer": 0,
+      "evidence": "est peuplée de plus de 449 millions d'habitants",
+      "kind": "number",
+      "why": {
+        "Plus de 449 millions": "449 millions d'habitants, deuxième puissance économique.",
+        "Plus de 100 millions": "100 millions sous-estime fortement.",
+        "Plus d'un milliard": "Un milliard dépasse la réalité.",
+        "Plus de 50 millions": "50 millions correspondraient à un seul grand pays."
+      }
+    },
+    {
+      "question": "Quel rang économique l'Union européenne occupe-t-elle ?",
+      "options": [
+        "Deuxième puissance économique mondiale",
+        "Première puissance mondiale",
+        "Troisième puissance mondiale",
+        "Dixième puissance mondiale"
+      ],
+      "answer": 0,
+      "evidence": "est la deuxième puissance économique mondiale par son PIB nominal derrière les États-Unis",
+      "kind": "concept",
+      "why": {
+        "Deuxième puissance économique mondiale": "L'UE est deuxième derrière les États-Unis.",
+        "Première puissance mondiale": "Les États-Unis sont premiers.",
+        "Troisième puissance mondiale": "La Chine devance parfois l'UE selon les mesures.",
+        "Dixième puissance mondiale": "Le dixième rang est très en dessous."
+      }
+    },
+    {
+      "question": "Quel traité fonde l'Union européenne ?",
+      "options": [
+        "Le traité de Maastricht",
+        "Le traité de Rome",
+        "Le traité de Paris",
+        "Le traité de Lisbonne"
+      ],
+      "answer": 0,
+      "evidence": "L'Union européenne est régie par le traité de Maastricht (TUE)",
+      "kind": "concept",
+      "why": {
+        "Le traité de Maastricht": "Maastricht crée l'Union en 1992.",
+        "Le traité de Rome": "Rome crée la CEE en 1957.",
+        "Le traité de Paris": "Paris crée la CECA en 1951.",
+        "Le traité de Lisbonne": "Lisbonne modifie les traités existants."
+      }
+    },
+    {
+      "question": "Quel traité entre en vigueur le 1 décembre 2009 ?",
+      "options": [
+        "Traité de Lisbonne",
+        "Traité de Maastricht",
+        "Traité de Rome",
+        "Traité de Paris"
+      ],
+      "answer": 0,
+      "evidence": "depuis le 1 décembre 2009 et l'entrée en vigueur du traité de Lisbonne",
+      "kind": "event",
+      "why": {
+        "Traité de Lisbonne": "1er décembre 2009 : Lisbonne s'applique.",
+        "Traité de Maastricht": "1992 : Maastricht.",
+        "Traité de Rome": "1957 : Rome.",
+        "Traité de Paris": "2020 : départ du Royaume-Uni."
+      }
+    },
+    {
+      "question": "Quelle superficie couvre l'Union européenne ?",
+      "options": [
+        "4,2 millions de kilomètres carrés",
+        "500 000 km²",
+        "10 millions de km²",
+        "1 million de km²"
+      ],
+      "answer": 0,
+      "evidence": "Elle s'étend sur un territoire de 4,2 millions de kilomètres carrés",
+      "kind": "number",
+      "why": {
+        "4,2 millions de kilomètres carrés": "4,2 millions de km², après le Brexit.",
+        "500 000 km²": "500 000 km² correspondraient à la France.",
+        "10 millions de km²": "10 millions dépassent la réalité.",
+        "1 million de km²": "1 million est bien trop faible."
+      }
+    },
+    {
+      "question": "Comment le Parlement européen est-il élu ?",
+      "options": [
+        "Au suffrage universel direct",
+        "Par les parlements nationaux",
+        "Par le Conseil européen",
+        "Par la Commission"
+      ],
+      "answer": 0,
+      "evidence": "le Parlement européen est élu au suffrage universel direct",
+      "kind": "concept",
+      "why": {
+        "Au suffrage universel direct": "Les citoyens élisent leurs députés depuis 1979.",
+        "Par les parlements nationaux": "Les parlements nationaux ne l'élisent pas.",
+        "Par le Conseil européen": "Le Conseil européen réunit les chefs d'État.",
+        "Par la Commission": "La Commission est nommée, non élue."
+      }
+    },
+    {
+      "question": "Qui compose le Conseil européen ?",
+      "options": [
+        "chefs d'État et de gouvernement",
+        "Les ministres sectoriels",
+        "Les députés européens",
+        "Les juges de la Cour"
+      ],
+      "answer": 0,
+      "evidence": "le Conseil européen est composé des chefs d'État et de gouvernement démocratiquement élus des pays membres",
+      "kind": "concept",
+      "why": {
+        "chefs d'État et de gouvernement": "Il réunit les dirigeants nationaux.",
+        "Les ministres sectoriels": "Les ministres siègent au Conseil de l'UE.",
+        "Les députés européens": "Les députés siègent au Parlement.",
+        "Les juges de la Cour": "Les juges siègent à la Cour de justice."
+      }
+    },
+    {
+      "question": "Qui élit le président de la Commission européenne ?",
+      "options": [
+        "Le Parlement",
+        "Les citoyens directement",
+        "Les parlements nationaux",
+        "La Cour de justice"
+      ],
+      "answer": 0,
+      "evidence": "Le président de la Commission européenne est pour sa part élu par le Parlement sur proposition du Conseil européen.",
+      "kind": "concept",
+      "why": {
+        "Le Parlement": "Le Parlement investit le président proposé.",
+        "Les citoyens directement": "Les citoyens n'élisent pas la Commission.",
+        "Les parlements nationaux": "Les parlements nationaux n'ont pas ce rôle.",
+        "La Cour de justice": "La Cour ne nomme personne."
+      }
+    },
+    {
+      "question": "Quelle institution veille à l'application du droit de l'Union ?",
+      "options": [
+        "La Cour de justice",
+        "La Commission",
+        "Le Conseil",
+        "Le Parlement"
+      ],
+      "answer": 0,
+      "evidence": "La Cour de justice de l'Union européenne est chargée de veiller à l'application du droit de l'Union européenne.",
+      "kind": "concept",
+      "why": {
+        "La Cour de justice": "La Cour contrôle l'application du droit.",
+        "La Commission": "La Commission propose et exécute.",
+        "Le Conseil": "Le Conseil décide avec le Parlement.",
+        "Le Parlement": "Le Parlement vote les textes."
+      }
+    }
+  ]
+}

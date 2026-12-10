@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Louis-Napoléon est-il élu président de la République ?",
+      "o": [
+        "1848",
+        "1852",
+        "1851",
+        "1840"
+      ],
+      "a": 0,
+      "e": "élu au suffrage universel masculin le 10 décembre 1848",
+      "kind": "date",
+      "w": [
+        "1848 : il est élu en décembre.",
+        "1852 : il devient empereur.",
+        "1851 : il fait son coup d'État.",
+        "1840 : il échoue à Boulogne."
+      ]
+    },
+    {
+      "q": "Sous quel nom règne-t-il comme empereur ?",
+      "o": [
+        "Napoléon III",
+        "Louis-Napoléon Ier",
+        "Napoléon le Grand",
+        "L’Empereur des Français"
+      ],
+      "a": 0,
+      "e": "sous le nom de Napoléon III",
+      "kind": "person",
+      "w": [
+        "Il prend le nom de Napoléon III.",
+        "Napoléon II est le duc de Reichstadt, mort en 1832.",
+        "Napoléon Ier est son oncle.",
+        "Le titre de Louis-Napoléon Ier n'existe pas."
+      ]
+    },
+    {
+      "q": "Quel préfet transforme Paris sous le Second Empire ?",
+      "o": [
+        "Georges Eugène Haussmann",
+        "Jean-Baptiste Colbert",
+        "Eugène Viollet-le-Duc",
+        "Charles Garnier"
+      ],
+      "a": 0,
+      "e": "qu'illustre la transformation de Paris sous l'autorité du préfet Georges Eugène Haussmann",
+      "kind": "person",
+      "w": [
+        "Haussmann perce les grands boulevards.",
+        "Colbert agit au XVIIe siècle.",
+        "Viollet-le-Duc restaure des monuments.",
+        "Garnier construit l'Opéra."
+      ]
+    },
+    {
+      "q": "En quelle année Napoléon III échoue-t-il à Strasbourg ?",
+      "o": [
+        "1836",
+        "1832",
+        "1848",
+        "1852"
+      ],
+      "a": 0,
+      "e": "Ses premières tentatives de coup d'État, mal préparées (Strasbourg en 1836, Boulogne-sur-Mer en 1840), échouent.",
+      "kind": "date",
+      "w": [
+        "1836 : première tentative à Strasbourg.",
+        "1840 : tentative à Boulogne.",
+        "1848 : il est élu président.",
+        "1832 : mort du duc de Reichstadt."
+      ]
+    },
+    {
+      "q": "Dans quel fort est-il emprisonné ?",
+      "o": [
+        "fort de Ham",
+        "Le fort de Vincennes",
+        "Le fort de Joux",
+        "Le fort de Brescou"
+      ],
+      "a": 0,
+      "e": "Condamné à l'emprisonnement au fort de Ham, dont il s'évade",
+      "kind": "place",
+      "w": [
+        "Ham, dans la Somme, où il écrit ses idées.",
+        "Vincennes abrite une prison politique, sans ce séjour.",
+        "Joux détient Mirabeau.",
+        "Brescou est une citadelle maritime."
+      ]
+    },
+    {
+      "q": "De qui Louis-Napoléon est-il le neveu ?",
+      "o": [
+        "L’Empereur",
+        "Louis XVIII",
+        "Charles X",
+        "Louis-Philippe"
+      ],
+      "a": 0,
+      "e": "neveu de l'Empereur, il est à la fois neveu et petit-fils de l'Impératrice Joséphine",
+      "kind": "person",
+      "w": [
+        "Napoléon Ier est son oncle.",
+        "Louis XVIII appartient aux Bourbons.",
+        "Charles X appartient aux Bourbons.",
+        "Louis-Philippe appartient aux Orléans."
+      ]
+    },
+    {
+      "q": "Quel essor caractérise son règne ?",
+      "o": [
+        "Développement industriel, économique et financier",
+        "Déclin économique",
+        "Réforme agraire",
+        "Décolonisation"
+      ],
+      "a": 0,
+      "e": "marqué par un développement industriel, économique et financier sensible",
+      "kind": "concept",
+      "w": [
+        "Le Second Empire favorise banques et chemins de fer.",
+        "L'économie connaît au contraire une forte croissance.",
+        "Aucune réforme agraire majeure n'a lieu.",
+        "La colonisation s'étend au contraire."
+      ]
+    },
+    {
+      "q": "Quelle politique extérieure Napoléon III mène-t-il ?",
+      "o": [
+        "Restaurer la puissance française",
+        "Se retirer d'Europe",
+        "S'allier à la Prusse",
+        "Abandonner les colonies"
+      ],
+      "a": 0,
+      "e": "Sa politique extérieure vise à restaurer la puissance française en Europe et dans le monde.",
+      "kind": "concept",
+      "w": [
+        "Il intervient en Crimée, en Italie et au Mexique.",
+        "La France reste très active en Europe.",
+        "La guerre de 1870 l'oppose à la Prusse.",
+        "L'Empire étend au contraire les colonies."
+      ]
+    },
+    {
+      "q": "Quel titre Louis-Napoléon détient en 1848 ?",
+      "o": [
+        "Premier président de la République",
+        "Premier consul",
+        "Roi des Français",
+        "Empereur"
+      ],
+      "a": 0,
+      "e": "le premier président de la République française",
+      "kind": "concept",
+      "w": [
+        "Il est le premier président élu en France.",
+        "Le consulat s'achève en 1804.",
+        "Le titre de roi des Français est celui de Louis-Philippe.",
+        "Il devient empereur en 1852."
+      ]
+    },
+    {
+      "q": "Où Napoléon III meurt-il ?",
+      "o": [
+        "À Chislehurst",
+        "À Paris",
+        "À Ham",
+        "À Londres"
+      ],
+      "a": 0,
+      "e": "mort le à Chislehurst (Royaume-Uni)",
+      "kind": "place",
+      "w": [
+        "Chislehurst, en Angleterre, où il vit exilé.",
+        "Paris est sa capitale impériale.",
+        "Ham est sa prison.",
+        "Londres est proche, mais il réside à Chislehurst."
+      ]
+    }
+  ]
+}

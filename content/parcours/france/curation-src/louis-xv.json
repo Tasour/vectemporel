@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "À quel âge Louis XV succède-t-il à Louis XIV ?",
+      "o": [
+        "Cinq ans",
+        "Dix ans",
+        "Deux ans",
+        "Quinze ans"
+      ],
+      "a": 0,
+      "e": "il succède à son arrière-grand-père Louis XIV à l'âge de cinq ans",
+      "kind": "number",
+      "w": [
+        "Cinq ans : la Régence est nécessaire.",
+        "Dix ans est trop tardif.",
+        "Deux ans est l'âge auquel il devient orphelin.",
+        "Quinze ans correspond à sa majorité."
+      ]
+    },
+    {
+      "q": "Quand Louis XV règne-t-il sur la France ?",
+      "o": [
+        "Du 1er septembre 1715 à sa mort",
+        "De 1643 à 1715",
+        "De 1722 à 1774",
+        "De 1743 à 1774"
+      ],
+      "a": 0,
+      "e": "il règne sur le royaume de France du 1er septembre 1715 à sa mort",
+      "kind": "event",
+      "w": [
+        "1715-1774 : près de cinquante-neuf ans de règne.",
+        "1643-1715 est le règne de Louis XIV.",
+        "1722 est son sacre.",
+        "1743 est la mort de Fleury."
+      ]
+    },
+    {
+      "q": "Quel ministre gouverne de 1726 à 1743 ?",
+      "o": [
+        "Le cardinal de Fleury",
+        "Le duc de Bourbon",
+        "Le duc d'Orléans",
+        "Turgot"
+      ],
+      "a": 0,
+      "e": "puis c'est son ancien précepteur, le cardinal de Fleury de juin 1726 à janvier 1743",
+      "kind": "person",
+      "w": [
+        "Fleury, ancien précepteur du roi, gouverne dix-sept ans.",
+        "Le duc de Bourbon gouverne de 1723 à 1726.",
+        "Le duc d'Orléans assure la Régence jusqu'en 1723.",
+        "Turgot est ministre de Louis XVI."
+      ]
+    },
+    {
+      "q": "Quel duché la France acquiert-elle sous Fleury ?",
+      "o": [
+        "Lorraine",
+        "La Bourgogne",
+        "La Savoie",
+        "Le Roussillon"
+      ],
+      "a": 0,
+      "e": "s'assure l'héritage des duchés de Lorraine et de Bar",
+      "kind": "place",
+      "w": [
+        "Lorraine et Bar reviennent à la France en 1766.",
+        "La Bourgogne est française depuis 1477.",
+        "La Savoie n'est acquise qu'en 1860.",
+        "Le Roussillon est acquis en 1659."
+      ]
+    },
+    {
+      "q": "Quel roi de France naît et meurt à Versailles ?",
+      "o": [
+        "Il est le seul roi de France",
+        "Un autre roi de France",
+        "Louis XIV",
+        "Louis XVI"
+      ],
+      "a": 0,
+      "e": "Il est le seul roi de France à naître et mourir au château de Versailles.",
+      "kind": "person",
+      "w": [
+        "Louis XV naît en 1710 et meurt en 1774 à Versailles.",
+        "Louis XIV naît à Saint-Germain et meurt à Versailles.",
+        "Louis XVI naît à Versailles et meurt à Paris.",
+        "Louis XIII naît à Fontainebleau."
+      ]
+    },
+    {
+      "q": "Quel surnom Louis XV reçoit-il au début de son règne ?",
+      "o": [
+        "Bien-Aimé",
+        "Le Grand",
+        "Le Juste",
+        "Le Hardi"
+      ],
+      "a": 0,
+      "e": "S'il est surnommé le « Bien-Aimé » en début de règne",
+      "kind": "concept",
+      "w": [
+        "« Le Bien-Aimé » salue son avènement, enfant.",
+        "« Le Grand » désigne Louis XIV.",
+        "« Le Juste » n'est pas son surnom.",
+        "« Le Hardi » désigne Philippe III."
+      ]
+    },
+    {
+      "q": "Comment Paris réagit-il à la mort de Louis XV ?",
+      "o": [
+        "Des fêtes joyeuses",
+        "Un deuil national",
+        "Une émeute",
+        "Un silence total"
+      ],
+      "a": 0,
+      "e": "sa mort donne lieu à des fêtes joyeuses dans la capitale",
+      "kind": "event",
+      "w": [
+        "Le roi est très impopulaire à Paris à la fin du règne.",
+        "Le deuil national est décrété ailleurs.",
+        "Des émeutes ont lieu de son vivant, pas à sa mort.",
+        "Le silence n'est pas la réaction décrite."
+      ]
+    },
+    {
+      "q": "En quelle année Louis XV est-il sacré ?",
+      "o": [
+        "1722",
+        "1715",
+        "1723",
+        "1743"
+      ],
+      "a": 0,
+      "e": "Sacré en 1722, Louis XV maintient le duc d'Orléans comme premier ministre",
+      "kind": "date",
+      "w": [
+        "1722 : il est sacré à Reims.",
+        "1715 : il devient roi.",
+        "1723 : mort du duc d'Orléans.",
+        "1743 : mort du cardinal de Fleury."
+      ]
+    },
+    {
+      "q": "Qui gouverne de décembre 1723 à juin 1726 ?",
+      "o": [
+        "Le duc de Bourbon",
+        "Le cardinal de Fleury",
+        "Le duc d'Orléans",
+        "Colbert"
+      ],
+      "a": 0,
+      "e": "Le duc de Bourbon lui succède de décembre 1723 à juin 1726",
+      "kind": "person",
+      "w": [
+        "Le duc de Bourbon dirige le gouvernement trois ans.",
+        "Fleury lui succède en 1726.",
+        "Le duc d'Orléans meurt en 1723.",
+        "Colbert meurt en 1683."
+      ]
+    },
+    {
+      "q": "Pourquoi Louis XV est-il l'héritier du trône en 1715 ?",
+      "o": [
+        "Il est l'unique descendant mâle légitime",
+        "Il est désigné par testament",
+        "Il est élu par les pairs",
+        "Il est le fils aîné de Louis XIV"
+      ],
+      "a": 0,
+      "e": "Il est l'unique descendant mâle légitime de vivant en France",
+      "kind": "concept",
+      "w": [
+        "La branche espagnole est exclue par les traités.",
+        "Aucun testament ne le désigne.",
+        "La succession est héréditaire.",
+        "Il est arrière-petit-fils, pas fils, de Louis XIV."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Quelle part de la population française rejoint les mouvements de Résistance ?",
+      "options": [
+        "2 à 3 %",
+        "20 %",
+        "La moitié",
+        "Moins de 0,1 %"
+      ],
+      "answer": 0,
+      "evidence": "les mouvements organisés de Résistance ont rassemblé 2 à 3 % de la population française",
+      "kind": "number",
+      "why": {
+        "2 à 3 %": "2 à 3 %, appuyés par des complicités plus larges.",
+        "20 %": "20 % surestime les effectifs organisés.",
+        "La moitié": "La moitié est très au-dessus de la réalité.",
+        "Moins de 0,1 %": "Moins de 0,1 % sous-estime le mouvement."
+      }
+    },
+    {
+      "question": "Qui crée le Conseil national de la Résistance ?",
+      "options": [
+        "Jean Moulin",
+        "Jacques Bingen",
+        "Pierre Brossolette",
+        "Christian Pineau"
+      ],
+      "answer": 0,
+      "evidence": "La création du Conseil national de la Résistance (CNR) par Jean Moulin, le 27 mai 1943",
+      "kind": "person",
+      "why": {
+        "Jean Moulin": "Moulin fédère les mouvements en 1943.",
+        "Jacques Bingen": "Bingen crée les FFI en 1944.",
+        "Pierre Brossolette": "Brossolette est un agent de Londres.",
+        "Christian Pineau": "Pineau fonde Libération-Nord."
+      }
+    },
+    {
+      "question": "Quand le CNR est-il créé ?",
+      "options": [
+        "Le 27 mai 1943",
+        "Le 18 juin 1940",
+        "Le 1er février 1944",
+        "Le 8 mai 1945"
+      ],
+      "answer": 0,
+      "evidence": "le 27 mai 1943, puis celle des Forces françaises de l'intérieur",
+      "kind": "event",
+      "why": {
+        "Le 27 mai 1943": "27 mai 1943 : création du CNR.",
+        "Le 18 juin 1940": "18 juin 1940 : appel du 18 Juin.",
+        "Le 1er février 1944": "1er février 1944 : création des FFI.",
+        "Le 8 mai 1945": "8 mai 1945 : capitulation allemande."
+      }
+    },
+    {
+      "question": "Qui crée les Forces françaises de l'intérieur ?",
+      "options": [
+        "Jacques Bingen",
+        "Jean Moulin",
+        "Charles de Gaulle",
+        "Pierre Brossolette"
+      ],
+      "answer": 0,
+      "evidence": "puis celle des Forces françaises de l'intérieur (FFI) par Jacques Bingen, le 1 février 1944",
+      "kind": "person",
+      "why": {
+        "Jacques Bingen": "Bingen organise les FFI en 1944.",
+        "Jean Moulin": "Moulin meurt en 1943.",
+        "Charles de Gaulle": "De Gaulle dirige la France libre.",
+        "Pierre Brossolette": "Brossolette meurt en 1944."
+      }
+    },
+    {
+      "question": "Quand de Gaulle lance-t-il son appel à la radio ?",
+      "options": [
+        "Le 18 juin 1940",
+        "Le 8 mai 1945",
+        "Le 11 novembre 1942",
+        "Le 6 juin 1944"
+      ],
+      "answer": 0,
+      "evidence": "Le 18 juin 1940, sur les ondes de la BBC, le général de Gaulle a appelé à la radio",
+      "kind": "event",
+      "why": {
+        "Le 18 juin 1940": "18 juin 1940 : appel sur la BBC.",
+        "Le 8 mai 1945": "8 mai 1945 : fin de la guerre en Europe.",
+        "Le 11 novembre 1942": "11 novembre 1942 : occupation de la zone libre.",
+        "Le 6 juin 1944": "6 juin 1944 : débarquement."
+      }
+    },
+    {
+      "question": "Quelle radio diffuse l'appel du 18 Juin ?",
+      "options": [
+        "La BBC",
+        "Radio Paris",
+        "Radio Vichy",
+        "Radio Londres"
+      ],
+      "answer": 0,
+      "evidence": "sur les ondes de la BBC",
+      "kind": "place",
+      "why": {
+        "La BBC": "La BBC émet depuis Londres.",
+        "Radio Paris": "Radio Paris est aux mains de l'occupant.",
+        "Radio Vichy": "Radio Vichy sert le régime.",
+        "Radio Londres": "Radio Londres désigne l'ensemble des émissions de la BBC."
+      }
+    },
+    {
+      "question": "Combien de mineurs font grève en mai-juin 1941 ?",
+      "options": [
+        "Cent mille",
+        "Dix mille",
+        "Un million",
+        "Cinquante mille"
+      ],
+      "answer": 0,
+      "evidence": "cent mille mineurs du Nord-Pas-de-Calais font grève en mai-juin 1941",
+      "kind": "number",
+      "why": {
+        "Cent mille": "Cent mille mineurs cessent le travail.",
+        "Dix mille": "Mille serait très faible.",
+        "Un million": "Un million dépasse les effectifs.",
+        "Cinquante mille": "Dix mille sous-estime le mouvement."
+      }
+    },
+    {
+      "question": "Où partent les grèves patriotiques d'octobre 1942 ?",
+      "options": [
+        "D'un atelier SNCF à Oullins",
+        "D'une usine Renault à Boulogne",
+        "D'une mine du Nord",
+        "D'un chantier naval de Toulon"
+      ],
+      "answer": 0,
+      "evidence": "les grèves patriotiques d'octobre 1942 en France partent d'un atelier SNCF à Oullins, près de Lyon",
+      "kind": "place",
+      "why": {
+        "D'un atelier SNCF à Oullins": "Oullins, près de Lyon, déclenche le mouvement.",
+        "D'une usine Renault à Boulogne": "Boulogne-Billancourt est un bastion ouvrier, sans ce rôle ici.",
+        "D'une mine du Nord": "Le Nord connaît la grève de 1941.",
+        "D'un chantier naval de Toulon": "Toulon vit le sabordage de 1942."
+      }
+    },
+    {
+      "question": "Qu'ont préparé les maquis ?",
+      "options": [
+        "La libération de nombreuses petites villes",
+        "La capitulation allemande",
+        "La création de l'OTAN",
+        "La guerre d'Indochine"
+      ],
+      "answer": 0,
+      "evidence": "des maquis qui ont préparé la libération de nombreuses petites villes",
+      "kind": "concept",
+      "why": {
+        "La libération de nombreuses petites villes": "Les maquis préparent la Libération locale.",
+        "La capitulation allemande": "La capitulation vient des armées alliées.",
+        "La création de l'OTAN": "L'OTAN naît en 1949.",
+        "La guerre d'Indochine": "L'Indochine relève de l'après-guerre."
+      }
+    },
+    {
+      "question": "Quelles actions la Résistance mène-t-elle ?",
+      "options": [
+        "Actions de renseignement militaire et de sabotage",
+        "Batailles rangées contre la Wehrmacht",
+        "Bombardements aériens",
+        "Campagnes électorales"
+      ],
+      "answer": 0,
+      "evidence": "Les actions de renseignement militaire et de sabotage sont très nombreuses",
+      "kind": "concept",
+      "why": {
+        "Actions de renseignement militaire et de sabotage": "Renseignement et sabotage sont son quotidien.",
+        "Batailles rangées contre la Wehrmacht": "Aucune bataille rangée avant 1944.",
+        "Bombardements aériens": "La Résistance n'a pas d'aviation.",
+        "Campagnes électorales": "Aucune élection n'a lieu sous l'occupation."
+      }
+    }
+  ]
+}

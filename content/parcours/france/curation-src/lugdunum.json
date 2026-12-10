@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année les chrétiens de Lugdunum sont-ils persécutés ?",
+      "o": [
+        "177",
+        "197",
+        "64",
+        "78"
+      ],
+      "a": 0,
+      "e": "Lyon est également le siège d'une christianisation précoce, connue via un document exceptionnel, la lettre « des Églises de Lyon et de Vienne aux Églises d’Asie et de Phrygie » mentionnée par Eusèbe de Césarée qui relate leur persécution en 177.",
+      "kind": "date",
+      "w": [
+        "177 : la persécution des Églises de Lyon et de Vienne est racontée par Eusèbe de Césarée.",
+        "197 : c'est la bataille de Lyon entre Septime Sévère et Albinus.",
+        "64 : c'est l'incendie de Rome et la persécution des chrétiens sous Néron.",
+        "78 : c'est l'année où s'arrête l'atelier monétaire de Lugdunum."
+      ]
+    },
+    {
+      "q": "Jusqu'en quelle année fonctionne l'atelier monétaire de Lugdunum ?",
+      "o": [
+        "78",
+        "64",
+        "177",
+        "197"
+      ],
+      "a": 0,
+      "e": "L'atelier monétaire de Lugdunum fonctionne jusqu'en 78.",
+      "kind": "date",
+      "w": [
+        "78 : l'atelier cesse de frapper à cette date.",
+        "64 : c'est l'année de la réforme monétaire de Néron, pas la fermeture.",
+        "177 : c'est l'année de la persécution des chrétiens de Lyon.",
+        "197 : c'est la bataille de Lyon, un siècle plus tard."
+      ]
+    },
+    {
+      "q": "Quel sanctuaire fédéral les nations gauloises viennent-elles honorer à Lugdunum ?",
+      "o": [
+        "Le sanctuaire fédéral des Trois Gaules",
+        "Le temple de Jupiter Capitolin",
+        "Le temple de Mars Ultor",
+        "Le temple de la Concorde"
+      ],
+      "a": 0,
+      "e": "Elle est un nœud du réseau d'Agrippa et accueille à partir de le sanctuaire fédéral des Trois Gaules où l'ensemble des nations gauloises viennent manifester leur loyauté à l'Empire et à Rome chaque année devant l'autel des trois Gaules.",
+      "kind": "place",
+      "w": [
+        "Les soixante nations gauloises y célèbrent chaque année le culte de Rome et d'Auguste.",
+        "Le temple de Jupiter Capitolin se trouve à Rome, sur le Capitole.",
+        "Le temple de Mars Ultor est bâti par Auguste dans son forum, à Rome.",
+        "Le temple de la Concorde borde le Forum romain."
+      ]
+    },
+    {
+      "q": "Quel est le plus long des quatre aqueducs de Lugdunum ?",
+      "o": [
+        "L'aqueduc du Gier",
+        "L'aqueduc de l'Yzeron",
+        "L'aqueduc de la Brévenne",
+        "L'aqueduc des Monts d'Or"
+      ],
+      "a": 0,
+      "e": "L'aqueduc du Gier, qui mesure 85 km, est le plus long des quatre aqueducs : quelques arches subsistent au bout de la rue Radisson, Lyon.",
+      "kind": "place",
+      "w": [
+        "L'aqueduc du Gier mesure 85 km, le plus long des quatre.",
+        "L'Yzeron est le plus court des quatre aqueducs lyonnais.",
+        "La Brévenne alimente Fourvière mais reste plus courte que le Gier.",
+        "Les Monts d'Or fournissent un aqueduc secondaire, de faible longueur."
+      ]
+    },
+    {
+      "q": "Qu'est-ce qui étonne Pline le Jeune à Lugdunum ?",
+      "o": [
+        "La présence de nombreuses librairies",
+        "La taille de l’amphithéâtre",
+        "La richesse des thermes",
+        "Le nombre de temples"
+      ],
+      "a": 0,
+      "e": "Dans sa lettre à Géminus, Pline le Jeune (vers 100) s'étonne de la présence de nombreuses librairies à Lugdunum et de la vente de ses livres qui remportent le même succès à l'« étranger » qu'à Rome.",
+      "kind": "concept",
+      "w": [
+        "Il écrit : « Je ne pensais pas qu'il y eût des libraires à Lugdunum ! »",
+        "L'amphithéâtre n'est pas mentionné dans cette lettre.",
+        "Les thermes ne sont pas l'objet de son étonnement.",
+        "Les temples ne sont pas évoqués dans ce passage."
+      ]
+    },
+    {
+      "q": "Quel empereur ouvre aux Gaulois l'accès aux magistratures romaines ?",
+      "o": [
+        "Claude",
+        "Tibère",
+        "Néron",
+        "Vespasien"
+      ],
+      "a": 0,
+      "e": "En 48, les Gaulois obtinrent de l'empereur Claude la possibilité d'accès aux magistratures romaines et donc au Sénat Romain.",
+      "kind": "person",
+      "w": [
+        "Claude, né à Lugdunum, ouvre le Sénat aux notables gaulois en 48.",
+        "Tibère règne de 14 à 37 et n'ouvre pas le Sénat aux Gaulois.",
+        "Néron règne de 54 à 68, après cette décision.",
+        "Vespasien règne à partir de 69, après cette décision."
+      ]
+    },
+    {
+      "q": "Combien d'aqueducs alimentent Lugdunum ?",
+      "o": [
+        "Quatre",
+        "Deux",
+        "Six",
+        "Huit"
+      ],
+      "a": 0,
+      "e": "En un siècle environ, la cité construit un ensemble monumental parmi les plus complets des provinces romaines avec un théâtre, un odéon, un amphithéâtre, un cirque, une enceinte et quatre aqueducs, entre autres.",
+      "kind": "number",
+      "w": [
+        "Quatre aqueducs, dont celui du Gier, alimentent la cité.",
+        "Deux serait insuffisant pour une ville de cette taille.",
+        "Six est au-dessus de la réalité lyonnaise.",
+        "Huit correspondrait à Rome, pas à Lugdunum."
+      ]
+    },
+    {
+      "q": "Selon la légende rapportée par le pseudo-Plutarque, quand Lyon aurait-il été fondé ?",
+      "o": [
+        "1630 avant J.-C.",
+        "43 avant J.-C.",
+        "52 avant J.-C.",
+        "197 apr. J.-C."
+      ],
+      "a": 0,
+      "e": "Censé descendre de Noé et treizième roi de Gaule, ancêtre des grecs, des Romains et des Troyens, il aurait fondé Lyon en 1630 avant J.-C.",
+      "kind": "event",
+      "w": [
+        "Une fondation mythique, inventée bien après les faits par un pseudo-Plutarque.",
+        "43 avant J.-C. est la date de la fondation romaine par Munatius Plancus.",
+        "52 avant J.-C. est l'année d'Alésia.",
+        "197 apr. J.-C. est l'année de la bataille de Lyon."
+      ]
+    },
+    {
+      "q": "De quelle province Lugdunum devient-elle la capitale ?",
+      "o": [
+        "La Gaule lyonnaise",
+        "La Gaule aquitaine",
+        "La Gaule belgique",
+        "La Narbonnaise"
+      ],
+      "a": 0,
+      "e": "Le réseau routier romain rayonne à partir d'elle, et elle devient capitale d'une province, la Gaule lyonnaise.",
+      "kind": "place",
+      "w": [
+        "La Gaule lyonnaise est la province dont Lugdunum est la capitale.",
+        "La Gaule aquitaine a pour chef-lieu Saintes puis Bordeaux.",
+        "La Gaule belgique a pour capitale Reims, puis Trèves.",
+        "La Narbonnaise est une province sénatoriale du Sud, de rang différent."
+      ]
+    },
+    {
+      "q": "Que frappe seul l'atelier de Lugdunum sous Tibère, Claude et Néron ?",
+      "o": [
+        "L'or et l'argent",
+        "Le bronze seulement",
+        "Le cuivre et le plomb",
+        "Le billon et l'or"
+      ],
+      "a": 0,
+      "e": "Durant les règnes de Tibère, Claude et Néron, il est le seul à frapper l'or et l'argent jusqu'à la réforme monétaire de 64.",
+      "kind": "concept",
+      "w": [
+        "L'or et l'argent sortent de Lugdunum : c'est l'atelier monétaire impérial principal.",
+        "Le bronze n'est pas réservé à Lugdunum : d'autres ateliers en frappent.",
+        "Le plomb n'est pas un métal monétaire.",
+        "Ni le billon ni l'or ne résument son monopole."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Quelles périodes la culture de Hallstatt précède-t-elle ?",
+      "options": [
+        "La Tène",
+        "Le Néolithique",
+        "Le Bronze ancien",
+        "Le Paléolithique"
+      ],
+      "answer": 0,
+      "evidence": "Elle précède la période de La Tène ou second âge du fer.",
+      "kind": "event",
+      "why": {
+        "La Tène": "La Tène est le second âge du fer.",
+        "Le Néolithique": "Le Néolithique est bien antérieur.",
+        "Le Bronze ancien": "Le Bronze ancien précède Hallstatt.",
+        "Le Paléolithique": "Le Paléolithique est très antérieur."
+      }
+    },
+    {
+      "question": "Quel autre nom donne-t-on à la culture de Hallstatt ?",
+      "options": [
+        "Le premier âge du fer",
+        "Le second âge du fer",
+        "L'âge du bronze final",
+        "Le Chalcolithique"
+      ],
+      "answer": 0,
+      "evidence": "la culture hallstattienne, le premier âge du fer ou encore l'Hallstattien",
+      "kind": "concept",
+      "why": {
+        "Le premier âge du fer": "Hallstatt ouvre l'âge du fer en Europe.",
+        "Le second âge du fer": "Le second âge du fer est La Tène.",
+        "L'âge du bronze final": "Le bronze final précède Hallstatt.",
+        "Le Chalcolithique": "Le Chalcolithique est plus ancien encore."
+      }
+    },
+    {
+      "question": "Qui propose le nom de cette culture en 1874 ?",
+      "options": [
+        "Hans Hildebrand",
+        "Johann Ramsauer",
+        "Josef Szombathy",
+        "John Lubbock"
+      ],
+      "answer": 0,
+      "evidence": "Le nom de cette culture a été proposé par l'archéologue Hans Hildebrand en 1874.",
+      "kind": "person",
+      "why": {
+        "Hans Hildebrand": "Hildebrand nomme la culture d'après le site.",
+        "Johann Ramsauer": "Ramsauer fouille le site dès 1846.",
+        "Josef Szombathy": "Szombathy dirige une fouille en 1887.",
+        "John Lubbock": "Lubbock forge le mot Néolithique."
+      }
+    },
+    {
+      "question": "Qui conduit les premières fouilles de Hallstatt entre 1846 et 1863 ?",
+      "options": [
+        "Johann Georg Ramsauer",
+        "Hans Hildebrand",
+        "Josef Szombathy",
+        "Eduard von Sacken"
+      ],
+      "answer": 0,
+      "evidence": "Les premières investigations archéologiques sont conduites entre 1846 et 1863 par Johann Georg Ramsauer",
+      "kind": "person",
+      "why": {
+        "Johann Georg Ramsauer": "Ramsauer dirige la mine de Hallstatt et fouille le site.",
+        "Hans Hildebrand": "Hildebrand nomme la culture, en 1874.",
+        "Josef Szombathy": "Szombathy fouille plus tard, en 1887.",
+        "Eduard von Sacken": "Von Sacken participe, mais Ramsauer dirige."
+      }
+    },
+    {
+      "question": "Combien de sépultures Ramsauer met-il au jour ?",
+      "options": [
+        "980",
+        "100",
+        "5000",
+        "50"
+      ],
+      "answer": 0,
+      "evidence": "Près d'un millier de sépultures (980 au total) datées des sont mises au jour durant cette campagne.",
+      "kind": "date",
+      "why": {
+        "50": "50 ne correspond pas aux chiffres.",
+        "100": "100 serait bien en dessous.",
+        "980": "980 sépultures lors de la première campagne.",
+        "5000": "5000 dépasse largement le site."
+      }
+    },
+    {
+      "question": "Dans quelle région d'Autriche se trouve le site de Hallstatt ?",
+      "options": [
+        "Salzkammergut",
+        "Le Tyrol",
+        "La Carinthie",
+        "Le Vorarlberg"
+      ],
+      "answer": 0,
+      "evidence": "La culture de Hallstatt tire son nom d'un site archéologique qui se trouve à Hallstatt, dans la région du Salzkammergut, en Autriche.",
+      "kind": "place",
+      "why": {
+        "Salzkammergut": "Le Salzkammergut, région des lacs et du sel.",
+        "Le Tyrol": "Le Tyrol est plus à l'ouest.",
+        "La Carinthie": "La Carinthie est au sud.",
+        "Le Vorarlberg": "Le Vorarlberg est à l'extrême ouest."
+      }
+    },
+    {
+      "question": "Où la culture de Hallstatt prend-elle son origine ?",
+      "options": [
+        "Au nord des Alpes",
+        "En Espagne",
+        "En Italie du Sud",
+        "En Grèce"
+      ],
+      "answer": 0,
+      "evidence": "Elle prend son origine au nord des Alpes en Tchéquie, Bavière, et le nord de l'Autriche actuelles.",
+      "kind": "place",
+      "why": {
+        "Au nord des Alpes": "Au nord des Alpes, entre Tchéquie, Bavière et Autriche.",
+        "En Espagne": "L'Espagne est hors de ce foyer.",
+        "En Italie du Sud": "L'Italie du Sud relève d'autres cultures.",
+        "En Grèce": "La Grèce est le monde méditerranéen."
+      }
+    },
+    {
+      "question": "Quel peuple les historiens voient-ils dans cette culture ?",
+      "options": [
+        "Les Celtes",
+        "Les Germains",
+        "Les Ibères",
+        "Les Scythes"
+      ],
+      "answer": 0,
+      "evidence": "Cette culture est généralement considérée par les historiens comme le berceau des peuples celtes.",
+      "kind": "person",
+      "why": {
+        "Les Celtes": "Hallstatt est considérée comme le berceau des Celtes.",
+        "Les Germains": "Les Germains se développent plus au nord.",
+        "Les Ibères": "Les Ibères occupent la péninsule Ibérique.",
+        "Les Scythes": "Les Scythes sont des nomades des steppes."
+      }
+    },
+    {
+      "question": "Quelle abréviation les spécialistes emploient-ils pour Hallstatt ?",
+      "options": [
+        "Ha",
+        "HL",
+        "Hs",
+        "Ht"
+      ],
+      "answer": 0,
+      "evidence": "Le terme Hallstatt donne l'adjectif hallstattien(ne) et est abrégé en Ha",
+      "kind": "concept",
+      "why": {
+        "Ha": "Ha désigne Hallstatt dans les notices archéologiques.",
+        "HL": "HL n'est pas l'abréviation retenue.",
+        "Hs": "Hs n'est pas employé.",
+        "Ht": "Ht n'est pas employé."
+      }
+    },
+    {
+      "question": "Quand les fouilles du site de Hallstatt commencent-elles ?",
+      "options": [
+        "Vers le milieu du XIXe siècle",
+        "Au XVIIIe siècle",
+        "Au début du XXe siècle",
+        "Au XXIe siècle"
+      ],
+      "answer": 0,
+      "evidence": "Les fouilles entreprises sur le site de Hallstatt débutent vers le milieu du XIXe siècle.",
+      "kind": "event",
+      "why": {
+        "Vers le milieu du XIXe siècle": "Vers 1846, au milieu du XIXe siècle.",
+        "Au XVIIIe siècle": "Le XVIIIe siècle précède les fouilles.",
+        "Au début du XXe siècle": "Le XXe siècle voit d'autres campagnes.",
+        "Au XXIe siècle": "Le XXIe siècle n'est pas concerné."
+      }
+    }
+  ]
+}

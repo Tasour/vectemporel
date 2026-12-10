@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Combien de temps dure la Commune de Paris ?",
+      "o": [
+        "72 jours",
+        "Trois mois",
+        "Un an",
+        "Une semaine"
+      ],
+      "a": 0,
+      "e": "qui dura 72 jours, du 18 mars 1871 à la « Semaine sanglante »",
+      "kind": "number",
+      "w": [
+        "72 jours, du 18 mars au 28 mai 1871.",
+        "Trois mois serait plus long.",
+        "Un an dépasse largement.",
+        "Une semaine ne couvre que la Semaine sanglante."
+      ]
+    },
+    {
+      "q": "Quand la Commune de Paris commence-t-elle ?",
+      "o": [
+        "18 mars 1871",
+        "Le 21 mai 1871",
+        "Le 2 septembre 1870",
+        "Le 4 septembre 1870"
+      ],
+      "a": 0,
+      "e": "du 18 mars 1871 à la « Semaine sanglante » du 21 au 28 mai 1871",
+      "kind": "event",
+      "w": [
+        "18 mars 1871 : début de l'insurrection.",
+        "21 mai 1871 : début de la Semaine sanglante.",
+        "2 septembre 1870 : capitulation de Sedan.",
+        "4 septembre 1870 : proclamation de la République."
+      ]
+    },
+    {
+      "q": "Comment nomme-t-on la répression finale de la Commune ?",
+      "o": [
+        "Semaine sanglante",
+        "La Terreur blanche",
+        "Les journées de Juin",
+        "La Saint-Barthélemy"
+      ],
+      "a": 0,
+      "e": "la « Semaine sanglante » du 21 au 28 mai 1871",
+      "kind": "event",
+      "w": [
+        "La Semaine sanglante écrasa l'insurrection en mai 1871.",
+        "La Terreur blanche date de 1815.",
+        "Les journées de Juin datent de 1848.",
+        "La Saint-Barthélemy date de 1572."
+      ]
+    },
+    {
+      "q": "Contre quel adversaire la Commune refuse-t-elle l'armistice ?",
+      "o": [
+        "armées prussiennes",
+        "Les troupes britanniques",
+        "Les Autrichiens",
+        "Les Espagnols"
+      ],
+      "a": 0,
+      "e": "le rejet d'un armistice de la France face aux armées prussiennes menées par Otto von Bismarck",
+      "kind": "concept",
+      "w": [
+        "La Commune refuse la capitulation devant la Prusse.",
+        "Les Britanniques ne sont pas belligérants.",
+        "L'Autriche est hors du conflit.",
+        "L'Espagne reste neutre."
+      ]
+    },
+    {
+      "q": "Quelle opposition politique la Commune révèle-t-elle ?",
+      "o": [
+        "Un Paris républicain",
+        "Le Nord",
+        "Les villes",
+        "L’armée"
+      ],
+      "a": 0,
+      "e": "une manifestation de l'opposition entre un Paris républicain, favorable à la démocratie directe, et une Assemblée nationale à majorité acquise au régime représentatif",
+      "kind": "concept",
+      "w": [
+        "Paris veut la démocratie directe, l'Assemblée le régime représentatif.",
+        "L'opposition est politique, non régionale.",
+        "Le clivage est Paris-province, formulé autrement.",
+        "Armée et Église ne résument pas le conflit."
+      ]
+    },
+    {
+      "q": "Quel historien étudie les journées parisiennes depuis 1789 ?",
+      "o": [
+        "Michel Cordillot",
+        "Ernest Lavisse",
+        "Jules Michelet",
+        "Adolphe Thiers"
+      ],
+      "a": 0,
+      "e": "selon l'historien Michel Cordillot",
+      "kind": "person",
+      "w": [
+        "Cordillot travaille sur les insurrections parisiennes.",
+        "Lavisse écrit une histoire générale.",
+        "Michelet écrit sur la Révolution.",
+        "Thiers réprime la Commune."
+      ]
+    },
+    {
+      "q": "Quel écrivain forge l'expression décrivant Paris au XIXe siècle ?",
+      "o": [
+        "Jules Vallès",
+        "Victor Hugo",
+        "Émile Zola",
+        "George Sand"
+      ],
+      "a": 0,
+      "e": "selon l'expression forgée par l'écrivain Jules Vallès",
+      "kind": "person",
+      "w": [
+        "Vallès, communard, écrit sur Paris.",
+        "Hugo s'engage aussi, mais autrement.",
+        "Zola écrit sur le Second Empire.",
+        "Sand est une romancière romantique."
+      ]
+    },
+    {
+      "q": "Quelle place les femmes occupent-elles dans la Commune ?",
+      "o": [
+        "Implication de nombreuses femmes",
+        "Rôle inexistant",
+        "Rôle purement symbolique",
+        "Exclusion totale"
+      ],
+      "a": 0,
+      "e": "L'implication de nombreuses femmes est également un trait remarquable de cet épisode.",
+      "kind": "concept",
+      "w": [
+        "Les femmes participent aux clubs, aux barricades et aux soins.",
+        "Leur rôle est documenté.",
+        "Leur engagement dépasse le symbole.",
+        "Elles ne sont pas exclues."
+      ]
+    },
+    {
+      "q": "Quel retentissement la Commune a-t-elle ?",
+      "o": [
+        "International",
+        "Purement local",
+        "Aucun",
+        "Uniquement militaire"
+      ],
+      "a": 0,
+      "e": "Cette insurrection et la violente répression qu'elle subit ont un retentissement international important",
+      "kind": "concept",
+      "w": [
+        "Le mouvement ouvrier international s'en saisit.",
+        "Son écho dépasse Paris.",
+        "Sa postérité est considérable.",
+        "Son influence est aussi politique."
+      ]
+    },
+    {
+      "q": "Quelle pratique politique Paris défend-il ?",
+      "o": [
+        "La démocratie directe",
+        "La monarchie parlementaire",
+        "Le suffrage censitaire",
+        "Le bonapartisme"
+      ],
+      "a": 0,
+      "e": "un Paris républicain, favorable à la démocratie directe",
+      "kind": "concept",
+      "w": [
+        "La Commune veut un pouvoir exercé par les citoyens.",
+        "La monarchie est renversée depuis 1870.",
+        "Le cens est aboli depuis 1848.",
+        "Le bonapartisme vient de tomber."
+      ]
+    }
+  ]
+}

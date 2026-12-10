@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Hugues Capet est-il élu et sacré roi des Francs ?",
+      "o": [
+        "987",
+        "960",
+        "996",
+        "888"
+      ],
+      "a": 0,
+      "e": "il est enfin élu et sacré roi des Francs en 987",
+      "kind": "date",
+      "w": [
+        "987 : il est élu avec l'appui de l'Église.",
+        "960 : il devient duc des Francs.",
+        "996 : c'est sa mort.",
+        "888 : c'est l'élection d'Eudes, son ancêtre."
+      ]
+    },
+    {
+      "q": "Quel évêque soutient l'élection d'Hugues Capet en 987 ?",
+      "o": [
+        "Adalbéron de Reims",
+        "Hincmar",
+        "Adalbéron de Laon",
+        "Suger"
+      ],
+      "a": 0,
+      "e": "C'est avec le soutien de l'Église, et en particulier de l'évêque Adalbéron de Reims et de Gerbert d'Aurillac",
+      "kind": "person",
+      "w": [
+        "Adalbéron, archevêque de Reims, joue un rôle décisif.",
+        "Gerbert d'Aurillac est l'autre soutien, futur pape Sylvestre II.",
+        "Adalbéron de Laon soutient Charles de Lorraine.",
+        "Suger est abbé de Saint-Denis au XIIe siècle."
+      ]
+    },
+    {
+      "q": "Où Hugues Capet est-il probablement né ?",
+      "o": [
+        "Dourdan",
+        "Paris",
+        "Reims",
+        "Orléans"
+      ],
+      "a": 0,
+      "e": "probablement à Dourdan",
+      "kind": "place",
+      "w": [
+        "Dourdan, au sud de Paris, est le lieu probable de sa naissance.",
+        "Paris est sa capitale, pas son lieu de naissance.",
+        "Reims est la ville du sacre.",
+        "Orléans est une ville du domaine royal."
+      ]
+    },
+    {
+      "q": "En quelle année Hugues Capet meurt-il ?",
+      "o": [
+        "996",
+        "987",
+        "960",
+        "1000"
+      ],
+      "a": 0,
+      "e": "et mort le 24 octobre 996",
+      "kind": "date",
+      "w": [
+        "996 : il meurt après neuf ans de règne.",
+        "987 : c'est son élection.",
+        "960 : il devient duc des Francs.",
+        "1000 : c'est l'an mil, quatre ans après sa mort."
+      ]
+    },
+    {
+      "q": "De quelle famille Hugues Capet est-il l'héritier ?",
+      "o": [
+        "famille robertienne",
+        "famille carolingienne",
+        "famille ottonienne",
+        "famille plantagenêt"
+      ],
+      "a": 0,
+      "e": "Hugues Capet est un roi franc issu de la famille robertienne et fondateur de la dynastie capétienne.",
+      "kind": "person",
+      "w": [
+        "Les Robertiens, rivaux des Carolingiens, donnent les Capétiens.",
+        "Les Carolingiens règnent encore, mais perdent le trône en 987.",
+        "Les Ottoniens sont la dynastie germanique.",
+        "Les Plantagenêts apparaissent au XIIe siècle."
+      ]
+    },
+    {
+      "q": "Qui est le père d'Hugues Capet ?",
+      "o": [
+        "Hugues le Grand",
+        "Robert le Fort",
+        "Louis IV",
+        "Eudes"
+      ],
+      "a": 0,
+      "e": "Fils de Hugues le Grand et de son épouse Hedwige de Saxe",
+      "kind": "person",
+      "w": [
+        "Hugues le Grand, duc des Francs, est son père.",
+        "Robert le Fort est l'ancêtre fondateur, au IXe siècle.",
+        "Louis IV est un roi carolingien.",
+        "Eudes est un roi robertien de 888."
+      ]
+    },
+    {
+      "q": "Quelle langue Hugues Capet est-il le premier roi à utiliser ?",
+      "o": [
+        "Ancien français",
+        "Latin",
+        "Provençal",
+        "Francique"
+      ],
+      "a": 0,
+      "e": "Hugues Capet est le premier roi à abandonner le germanique au profit de l'ancien français.",
+      "kind": "concept",
+      "w": [
+        "Il abandonne le germanique pour l'ancien français.",
+        "Le germanique était la langue des premiers Carolingiens.",
+        "Le latin reste la langue de l'écrit et de l'Église.",
+        "Le provençal est la langue du sud."
+      ]
+    },
+    {
+      "q": "Quel titre Hugues Capet reçoit-il en 960 ?",
+      "o": [
+        "Duc des Francs",
+        "Roi des Francs",
+        "Comte de Paris",
+        "Marquis de Neustrie"
+      ],
+      "a": 0,
+      "e": "En 960, Hugues Capet hérite du titre de duc des Francs",
+      "kind": "concept",
+      "w": [
+        "Duc des Francs : le titre le plus puissant du royaume.",
+        "Roi des Francs, il ne le devient qu'en 987.",
+        "Comte de Paris est un titre porté par son père.",
+        "Marquis de Neustrie désigne Robert le Fort."
+      ]
+    },
+    {
+      "q": "Par quelle grand-mère Hugues Capet descend-il d'un Carolingien ?",
+      "o": [
+        "Béatrice de Vermandois",
+        "Hedwige de Saxe",
+        "Adèle de Champagne",
+        "Alix de Poitiers"
+      ],
+      "a": 0,
+      "e": "par sa grand-mère paternelle Béatrice de Vermandois, il descend également d'un Carolingien",
+      "kind": "person",
+      "w": [
+        "Béatrice de Vermandois descend de Bernard, roi d'Italie.",
+        "Hedwige de Saxe est sa mère.",
+        "Adèle de Champagne est la mère de Philippe Auguste.",
+        "Alix de Poitiers épouse un roi de France du XIIe siècle."
+      ]
+    },
+    {
+      "q": "Quelle monnaie les premiers Carolingiens introduisent-ils ?",
+      "o": [
+        "denier d'argent",
+        "L'aureus",
+        "Le sou d'or",
+        "Le franc"
+      ],
+      "a": 0,
+      "e": "l'augmentation des capacités d'échanges entraînée par l'introduction du denier d'argent par les premiers Carolingiens",
+      "kind": "concept",
+      "w": [
+        "Le denier d'argent relance les échanges à petite échelle.",
+        "L'aureus est la monnaie d'or romaine.",
+        "Le sou d'or est mérovingien, d'inspiration byzantine.",
+        "Le franc apparaît au XIVe siècle."
+      ]
+    }
+  ]
+}

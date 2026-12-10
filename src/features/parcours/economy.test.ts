@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import {
+  BOUTIQUE,
   ECONOMY,
+  buyCosmetic,
   canUnlockBlock,
   computeProgress,
   initialEconomy,
@@ -74,67 +76,56 @@ function ref(parcours: Parcours, id: string): BlockRef {
   return found;
 }
 
-describe('économie du parcours', () => {
-  it('démarre avec la dotation et un journal', () => {
+describe('économie du parcours : les écus sont un score, pas un péage', () => {
+  it('démarre à zéro, sans journal', () => {
     const state = initialEconomy();
-    expect(state.balance).toBe(ECONOMY.start);
-    expect(state.journal[0]?.kind).toBe('grant');
+    expect(state.balance).toBe(0);
+    expect(state.journal).toHaveLength(0);
   });
 
-  it('refuse un bloc tant que le module n’est pas ouvert', () => {
-    const parcours = parcoursFixture();
+  it('ouvre un module gratuitement', () => {
     const state = initialEconomy();
-    const verdict = canUnlockBlock(state, parcours, ref(parcours, 'b1'));
-    expect(verdict.ok).toBe(false);
-    expect(verdict.reason).toBe('module');
+    const result = unlockModule(state, 'm1');
+    expect(result.refused).toBeUndefined();
+    expect(result.state.balance).toBe(0);
+    expect(result.state.modules['m1']?.unlocked).toBe(true);
+    expect(result.earned).toHaveLength(0);
   });
 
-  it('paie le module puis le bloc, et refuse le solde insuffisant', () => {
+  it('ouvre un bloc gratuitement, même avec un solde nul', () => {
     const parcours = parcoursFixture();
-    let state = initialEconomy();
-    state = unlockModule(state, 'm1').state;
-    expect(state.balance).toBe(ECONOMY.start - ECONOMY.moduleCost);
-
-    state = unlockBlock(state, parcours, ref(parcours, 'b1')).state;
-    expect(state.balance).toBe(ECONOMY.start - ECONOMY.moduleCost - ECONOMY.blockCost);
-
-    // solde artificiellement vidé
-    const broke = { ...state, balance: 1 };
-    const verdict = canUnlockBlock(broke, parcours, ref(parcours, 'b2'));
-    expect(verdict.ok).toBe(false);
-    expect(verdict.reason).toBe('balance');
+    let state = unlockModule(initialEconomy(), 'm1').state;
+    const result = unlockBlock(state, parcours, ref(parcours, 'b1'));
+    expect(result.refused).toBeUndefined();
+    expect(result.state.balance).toBe(0);
+    expect(result.state.blocks['b1']?.unlocked).toBe(true);
+    state = result.state;
+    expect(state.balance).toBe(0);
   });
 
-  it('applique la séquence : b2 attend b1, l’axe 2 attend 70 % de l’axe 1', () => {
+  it('n’impose plus de séquence ni de plafond de blocs ouverts', () => {
     const parcours = parcoursFixture();
-    let state = initialEconomy();
-    state = unlockModule(state, 'm1').state;
+    let state = unlockModule(initialEconomy(), 'm1').state;
 
-    const beforeB1 = canUnlockBlock(state, parcours, ref(parcours, 'b2'));
-    expect(beforeB1.reason).toBe('prerequisite');
-
-    state = unlockBlock(state, parcours, ref(parcours, 'b1')).state;
-    state = submitAttempt(state, parcours, ref(parcours, 'b1'), 9).state;
-    const afterB1 = canUnlockBlock(state, parcours, ref(parcours, 'b2'));
-    expect(afterB1.ok).toBe(true);
-
-    // b3 ouvre l'axe 2 : 1 bloc validé sur 2 = 50 % < 70 %
-    const b3 = canUnlockBlock(state, parcours, ref(parcours, 'b3'));
-    expect(b3.ok).toBe(false);
-    expect(b3.reason).toBe('prerequisite');
+    // b2 et b3 s'ouvrent sans que b1 soit validé, et sans limite de blocs.
+    for (const id of ['b1', 'b2', 'b3']) {
+      const verdict = canUnlockBlock(state, parcours, ref(parcours, id));
+      expect(verdict.ok).toBe(true);
+      state = unlockBlock(state, parcours, ref(parcours, id)).state;
+    }
+    expect(Object.values(state.blocks).filter((record) => record.unlocked)).toHaveLength(3);
   });
 
-  it('verse la récompense du bloc et le bonus de série, une seule fois', () => {
+  it('verse la récompense du bloc une seule fois', () => {
     const parcours = parcoursFixture();
-    let state = initialEconomy();
-    state = unlockModule(state, 'm1').state;
+    let state = unlockModule(initialEconomy(), 'm1').state;
     state = unlockBlock(state, parcours, ref(parcours, 'b1')).state;
 
     const first = submitAttempt(state, parcours, ref(parcours, 'b1'), 9);
     expect(first.earned.map((t) => t.kind)).toEqual(['block']);
     expect(first.earned[0]?.amount).toBe(ECONOMY.blockReward);
+    expect(first.state.balance).toBe(ECONOMY.blockReward);
 
-    // Rejouer ne reverse pas le gain du bloc.
     const again = submitAttempt(first.state, parcours, ref(parcours, 'b1'), 9);
     expect(again.earned).toHaveLength(0);
     expect(again.state.balance).toBe(first.state.balance);
@@ -142,21 +133,28 @@ describe('économie du parcours', () => {
 
   it('ne coûte rien de rater : ni dépense, ni récompense', () => {
     const parcours = parcoursFixture();
-    let state = initialEconomy();
-    state = unlockModule(state, 'm1').state;
+    let state = unlockModule(initialEconomy(), 'm1').state;
     state = unlockBlock(state, parcours, ref(parcours, 'b1')).state;
-    const before = state.balance;
     const failed = submitAttempt(state, parcours, ref(parcours, 'b1'), 3);
     expect(failed.earned).toHaveLength(0);
-    expect(failed.state.balance).toBe(before);
+    expect(failed.state.balance).toBe(0);
     expect(failed.state.blocks['b1']?.attempts).toBe(1);
     expect(failed.state.streak).toBe(0);
   });
 
+  it('ouvre un bloc non ouvert au moment de la tentative, sans refus', () => {
+    const parcours = parcoursFixture();
+    const state = unlockModule(initialEconomy(), 'm1').state;
+    const result = submitAttempt(state, parcours, ref(parcours, 'b1'), 10);
+    expect(result.refused).toBeUndefined();
+    expect(result.state.blocks['b1']?.unlocked).toBe(true);
+    expect(result.state.blocks['b1']?.best).toBe(10);
+    expect(result.earned.map((t) => t.kind)).toContain('block');
+  });
+
   it('verse les bonus d’axe, de chapitre et de module une seule fois', () => {
     const parcours = parcoursFixture();
-    let state = initialEconomy();
-    state = unlockModule(state, 'm1').state;
+    let state = unlockModule(initialEconomy(), 'm1').state;
 
     for (const id of ['b1', 'b2', 'b3']) {
       state = unlockBlock(state, parcours, ref(parcours, id)).state;
@@ -170,54 +168,22 @@ describe('économie du parcours', () => {
 
     const balanceAfter = state.balance;
     state = submitAttempt(state, parcours, ref(parcours, 'b3'), 10).state;
-    // seul le sans-faute est nouveau
     expect(state.journal.filter((t) => t.kind === 'perfect')).toHaveLength(1);
     expect(state.balance).toBe(balanceAfter + ECONOMY.perfectBonus);
   });
 
-  it('le solde reste positif sur un parcours complet', () => {
+  it('garde un score positif sur un parcours complet', () => {
     const parcours = parcoursFixture();
     let state = initialEconomy();
     const refs = flattenBlocks(parcours);
     for (const module of parcours.modules) state = unlockModule(state, module.id).state;
     for (const r of refs) {
       state = unlockBlock(state, parcours, r).state;
-      state = submitAttempt(state, parcours, r.block.id === r.block.id ? r : r, 8).state;
+      state = submitAttempt(state, parcours, r, 8).state;
     }
     expect(state.balance).toBeGreaterThan(0);
     const progress = computeProgress(state, parcours);
     expect(progress.validated.size).toBe(refs.length);
-  });
-
-  it('borne le nombre de blocs ouverts non validés', () => {
-    const parcours = parcoursFixture();
-    let state = initialEconomy();
-    state = unlockModule(state, 'm1').state;
-    state = unlockBlock(state, parcours, ref(parcours, 'b1')).state;
-    // b2 exige b1 validé ; on force son ouverture pour tester le plafond
-    const forced = {
-      ...state,
-      blocks: { ...state.blocks, b2: { best: 0, attempts: 0, unlocked: true } },
-    };
-    const verdict = canUnlockBlock(forced, parcours, ref(parcours, 'b2'));
-    expect(verdict.ok).toBe(false);
-    expect(['already', 'open-blocks', 'prerequisite']).toContain(verdict.reason);
-  });
-
-  it('garantit un solde final positif pour tout parcours linéaire', () => {
-    expect(worstCaseBalance(parcoursFixture())).toBeGreaterThan(0);
-  });
-
-  it('refuse une tentative sur un bloc qui n’a pas été payé', () => {
-    const parcours = parcoursFixture();
-    let state = initialEconomy();
-    state = unlockModule(state, 'm1').state;
-    // bloc jamais ouvert : la tentative ne doit ni compter ni rapporter
-    const result = submitAttempt(state, parcours, ref(parcours, 'b1'), 10);
-    expect(result.refused).toBe('bloc non ouvert');
-    expect(result.earned).toHaveLength(0);
-    expect(result.state.blocks['b1']).toBeUndefined();
-    expect(result.state.balance).toBe(state.balance);
   });
 
   it('ignore les blocs sans quizz dans la progression', () => {
@@ -225,8 +191,7 @@ describe('économie du parcours', () => {
     // b2 n'a pas de quizz : l'axe ne compte plus qu'un bloc jouable
     const axis = parcours.modules[0]?.chapters[0]?.axes[0];
     if (axis?.blocks[1]) delete axis.blocks[1].quiz;
-    let state = initialEconomy();
-    state = unlockModule(state, 'm1').state;
+    let state = unlockModule(initialEconomy(), 'm1').state;
     state = unlockBlock(state, parcours, ref(parcours, 'b1')).state;
     state = submitAttempt(state, parcours, ref(parcours, 'b1'), 9).state;
     const progress = computeProgress(state, parcours);
@@ -238,9 +203,27 @@ describe('économie du parcours', () => {
     const parcours = parcoursFixture();
     const target = parcours.modules[0]?.chapters[0]?.axes[0]?.blocks[0];
     if (target) delete target.quiz;
-    let state = initialEconomy();
-    state = unlockModule(state, 'm1').state;
+    const state = unlockModule(initialEconomy(), 'm1').state;
     const verdict = canUnlockBlock(state, parcours, ref(parcours, 'b1'));
     expect(verdict.reason).toBe('quiz');
+  });
+
+  it('ne laisse acheter un cosmétique qu’avec un score suffisant', () => {
+    const item = BOUTIQUE[0];
+    const rich = { ...initialEconomy(), balance: item.cost };
+    const bought = buyCosmetic(rich, item.id);
+    expect(bought.refused).toBeUndefined();
+    expect(bought.state.balance).toBe(0);
+    expect(bought.state.purchases).toContain(item.id);
+
+    const again = buyCosmetic(bought.state, item.id);
+    expect(again.refused).toBe('déjà acheté');
+
+    const poor = buyCosmetic(initialEconomy(), item.id);
+    expect(poor.refused).toContain('il manque');
+  });
+
+  it('garantit un score final positif pour tout parcours linéaire', () => {
+    expect(worstCaseBalance(parcoursFixture())).toBeGreaterThan(0);
   });
 });

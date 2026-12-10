@@ -36,6 +36,25 @@ describe('quizz', () => {
     }
   });
 
+  it('conserve l’explication de chaque option après mélange', () => {
+    const quiz = quizFixture();
+    quiz.questions = quiz.questions.map((question) => ({
+      ...question,
+      why: {
+        bonne: 'La bonne réponse, expliquée.',
+        'faux 1': 'Un leurre, expliqué.',
+        'faux 2': 'Un autre leurre.',
+        'faux 3': 'Un dernier leurre.',
+      },
+    }));
+    const session = startSession(quiz, 'bloc', 7);
+    for (const question of session.questions) {
+      for (const option of question.options) {
+        expect(question.why?.[option]).toBeTruthy();
+      }
+    }
+  });
+
   it('note 10/10 quand tout est juste', () => {
     const session = startSession(quizFixture(), 'bloc', 1);
     const answers = session.questions.map((q) => q.correct);

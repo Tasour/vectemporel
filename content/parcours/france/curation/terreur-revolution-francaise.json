@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Quelles années couvre la Terreur ?",
+      "options": [
+        "1793 et 1794",
+        "1789 et 1791",
+        "1792 et 1793",
+        "1795 et 1799"
+      ],
+      "answer": 0,
+      "evidence": "La Terreur est une période de la Révolution française s'étendant entre 1793 et 1794.",
+      "kind": "event",
+      "why": {
+        "1793 et 1794": "1793-1794 : de la chute des Girondins à Thermidor.",
+        "1789 et 1791": "1789-1791 : c'est la monarchie constitutionnelle.",
+        "1792 et 1793": "1792-1793 : c'est la naissance de la République.",
+        "1795 et 1799": "1795-1799 : c'est le Directoire."
+      }
+    },
+    {
+      "question": "Quel organe dirige le gouvernement révolutionnaire ?",
+      "options": [
+        "Le Comité de salut public",
+        "Le Directoire",
+        "Le Conseil des Anciens",
+        "La Commune de Paris"
+      ],
+      "answer": 0,
+      "evidence": "caractérisée par la mise en place d'un gouvernement révolutionnaire centré sur le Comité de salut public",
+      "kind": "concept",
+      "why": {
+        "Le Comité de salut public": "Le Comité de salut public concentre l'exécutif.",
+        "Le Directoire": "Le Directoire gouverne à partir de 1795.",
+        "Le Conseil des Anciens": "Le Conseil des Anciens est une chambre du Directoire.",
+        "La Commune de Paris": "La Commune de Paris est une autorité locale."
+      }
+    },
+    {
+      "question": "Quel second comité encadre la police politique ?",
+      "options": [
+        "Le Comité de sûreté générale",
+        "Le Comité des finances",
+        "Le Comité de legislation",
+        "Le Comité des décrets"
+      ],
+      "answer": 0,
+      "evidence": "centré sur le Comité de salut public et le Comité de sûreté générale",
+      "kind": "concept",
+      "why": {
+        "Le Comité de sûreté générale": "Le Comité de sûreté générale gère les arrestations.",
+        "Le Comité des finances": "Aucun comité des finances ne partage ce rôle.",
+        "Le Comité de legislation": "Le comité de législation prépare les lois.",
+        "Le Comité des décrets": "Le comité des décrets expédie les textes."
+      }
+    },
+    {
+      "question": "Contre quelles puissances la France est-elle en guerre depuis avril 1792 ?",
+      "options": [
+        "monarchies européennes",
+        "Les États-Unis",
+        "L'Empire ottoman",
+        "Les républiques italiennes"
+      ],
+      "answer": 0,
+      "evidence": "la France est depuis avril 1792 en guerre extérieure face aux monarchies européennes",
+      "kind": "concept",
+      "why": {
+        "monarchies européennes": "L'Autriche et la Prusse menacent la Révolution.",
+        "Les États-Unis": "Les États-Unis restent neutres.",
+        "L'Empire ottoman": "L'Empire ottoman est hors du conflit.",
+        "Les républiques italiennes": "Les républiques italiennes n'existent pas encore toutes."
+      }
+    },
+    {
+      "question": "Quel événement de septembre 1792 sauve la Révolution ?",
+      "options": [
+        "La bataille de Valmy",
+        "La prise de la Bastille",
+        "La bataille de Jemmapes",
+        "Le coup d'État de Brumaire"
+      ],
+      "answer": 0,
+      "evidence": "et de la bataille de Valmy en septembre, la République est proclamée",
+      "kind": "event",
+      "why": {
+        "La bataille de Valmy": "Valmy arrête l'invasion prussienne.",
+        "La prise de la Bastille": "La Bastille tombe en juillet 1789.",
+        "La bataille de Jemmapes": "Jemmapes est une victoire de novembre 1792.",
+        "Le coup d'État de Brumaire": "Brumaire date de 1799."
+      }
+    },
+    {
+      "question": "Quelle constitution est suspendue pendant la Terreur ?",
+      "options": [
+        "Constitution de l’an I",
+        "Constitution de l’an III",
+        "Constitution de 1791",
+        "Constitution de 1795"
+      ],
+      "answer": 0,
+      "evidence": "la suspension temporaire de la Constitution de l'an I et donc de la légalité républicaine",
+      "kind": "concept",
+      "why": {
+        "Constitution de l’an I": "La Constitution de l'an I, jamais appliquée, est suspendue.",
+        "Constitution de l’an III": "L'an III est celle du Directoire.",
+        "Constitution de 1791": "La Constitution de 1791 instaure la monarchie constitutionnelle.",
+        "Constitution de 1795": "1795 correspond à l'an III."
+      }
+    },
+    {
+      "question": "Quels députés prennent le pouvoir à la Convention en juin 1793 ?",
+      "options": [
+        "montagnards",
+        "Les girondins",
+        "Les feuillants",
+        "Les royalistes"
+      ],
+      "answer": 0,
+      "evidence": "les députés montagnards prennent le pouvoir à la Convention",
+      "kind": "person",
+      "why": {
+        "montagnards": "Les montagnards, avec Robespierre, dominent alors.",
+        "Les girondins": "Les girondins sont arrêtés.",
+        "Les feuillants": "Les feuillants ont quitté la scène en 1792.",
+        "Les royalistes": "Les royalistes sont exclus de la Convention."
+      }
+    },
+    {
+      "question": "Quelle insurrection intérieure menace la République ?",
+      "options": [
+        "insurrection vendéenne",
+        "La révolte des Nu-pieds",
+        "La Fronde",
+        "La jacquerie"
+      ],
+      "answer": 0,
+      "evidence": "révolte fédéraliste, insurrection vendéenne, guerre extérieure",
+      "kind": "event",
+      "why": {
+        "insurrection vendéenne": "La Vendée se soulève en 1793.",
+        "La révolte des Nu-pieds": "Les Nu-pieds se révoltent en Normandie en 1639.",
+        "La Fronde": "La Fronde date de 1648.",
+        "La jacquerie": "La jacquerie date de 1358."
+      }
+    },
+    {
+      "question": "Quel type de régime la Terreur instaure-t-elle ?",
+      "options": [
+        "Un état d'exception",
+        "Une monarchie constitutionnelle",
+        "Une démocratie directe",
+        "Une dictature militaire"
+      ],
+      "answer": 0,
+      "evidence": "La Terreur se caractérise ainsi par un état d'exception destiné à endiguer militairement, politiquement, et économiquement la crise",
+      "kind": "concept",
+      "why": {
+        "Un état d'exception": "L'état d'exception suspend les garanties ordinaires.",
+        "Une monarchie constitutionnelle": "La monarchie est abolie depuis 1792.",
+        "Une démocratie directe": "La démocratie directe n'est pas instaurée.",
+        "Une dictature militaire": "Aucun général ne prend le pouvoir avant 1799."
+      }
+    },
+    {
+      "question": "Quelle révolte régionale éclate contre Paris en 1793 ?",
+      "options": [
+        "révolte fédéraliste",
+        "La révolte des Camisards",
+        "La révolte des Bonnets rouges",
+        "La révolte des Va-nu-pieds"
+      ],
+      "answer": 0,
+      "evidence": "révolte fédéraliste, insurrection vendéenne",
+      "kind": "event",
+      "why": {
+        "révolte fédéraliste": "Le fédéralisme provincial refuse la domination parisienne.",
+        "La révolte des Camisards": "Les Camisards se soulèvent en 1702.",
+        "La révolte des Bonnets rouges": "Les Bonnets rouges se révoltent en Bretagne en 1675.",
+        "La révolte des Va-nu-pieds": "Les Va-nu-pieds se révoltent en 1639."
+      }
+    }
+  ]
+}

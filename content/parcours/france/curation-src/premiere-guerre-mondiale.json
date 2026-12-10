@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelles années dure la Première Guerre mondiale ?",
+      "o": [
+        "1914 à 1918",
+        "1916 à 1918",
+        "1914 à 1919",
+        "1918 à 1939"
+      ],
+      "a": 0,
+      "e": "Cette guerre s'est déroulée de 1914 à 1918.",
+      "kind": "event",
+      "w": [
+        "Quatre ans de guerre, de 1914 à 1918.",
+        "1916 ne couvre que Verdun.",
+        "1919 est l'année des traités.",
+        "1918-1939 est l'entre-deux-guerres."
+      ]
+    },
+    {
+      "q": "Qui assassine l'archiduc François-Ferdinand à Sarajevo ?",
+      "o": [
+        "Gavrilo Princip",
+        "Nicolas II",
+        "Guillaume II",
+        "Lénine"
+      ],
+      "a": 0,
+      "e": "un jeune nationaliste serbe de Bosnie, Gavrilo Princip, assassine le couple héritier du trône austro-hongrois",
+      "kind": "person",
+      "w": [
+        "Princip tire sur le couple impérial le 28 juin 1914.",
+        "Nicolas II est tsar de Russie.",
+        "Guillaume II est empereur allemand.",
+        "Lénine dirige les bolcheviks."
+      ]
+    },
+    {
+      "q": "En quel mois et en quelle année l'archiduc est-il assassiné ?",
+      "o": [
+        "Le 28 juin 1914",
+        "Le 28 juillet 1914",
+        "Le 11 novembre 1918",
+        "Le 21 février 1916"
+      ],
+      "a": 0,
+      "e": "Le 28 juin 1914, à Sarajevo",
+      "kind": "event",
+      "w": [
+        "28 juin 1914 : attentat de Sarajevo.",
+        "28 juillet 1914 : déclaration de guerre autrichienne.",
+        "11 novembre 1918 : armistice.",
+        "21 février 1916 : début de Verdun."
+      ]
+    },
+    {
+      "q": "Quel pays entre en guerre en avril 1917 ?",
+      "o": [
+        "Les États-Unis",
+        "L'Italie",
+        "La Roumanie",
+        "Le Japon"
+      ],
+      "a": 0,
+      "e": "les États-Unis en avril 1917, ainsi que de nombreux autres pays moins puissants",
+      "kind": "place",
+      "w": [
+        "Les États-Unis entrent en avril 1917.",
+        "L'Italie entre en mai 1915.",
+        "La Roumanie entre en août 1916.",
+        "Le Japon entre en août 1914."
+      ]
+    },
+    {
+      "q": "Quand la Russie sort-elle du conflit ?",
+      "o": [
+        "En décembre 1917",
+        "En octobre 1917",
+        "En mars 1918",
+        "En novembre 1918"
+      ],
+      "a": 0,
+      "e": "la Russie sort du conflit en décembre 1917",
+      "kind": "event",
+      "w": [
+        "Décembre 1917 : cessez-le-feu bolchevik.",
+        "Octobre 1917 : révolution d'Octobre.",
+        "Mars 1918 : traité de Brest-Litovsk.",
+        "Novembre 1918 : armistice à l'Ouest."
+      ]
+    },
+    {
+      "q": "Sur quel pays l'Autriche-Hongrie lance-t-elle un ultimatum ?",
+      "o": [
+        "Serbie",
+        "La Russie",
+        "La France",
+        "La Belgique"
+      ],
+      "a": 0,
+      "e": "réagit à l'attentat en formulant un ultimatum à l'encontre du royaume de Serbie",
+      "kind": "place",
+      "w": [
+        "La Serbie est visée dès juillet 1914.",
+        "La Russie mobilise en soutien serbe.",
+        "La France est alliée de la Russie.",
+        "La Belgique est envahie en août 1914."
+      ]
+    },
+    {
+      "q": "Qui déclare la guerre à la Serbie ?",
+      "o": [
+        "L'Autriche-Hongrie",
+        "L'Allemagne",
+        "La Russie",
+        "L'Italie"
+      ],
+      "a": 0,
+      "e": "l'Autriche-Hongrie déclare la guerre à la Serbie",
+      "kind": "place",
+      "w": [
+        "L'Autriche-Hongrie déclare la guerre le 28 juillet 1914.",
+        "L'Allemagne déclare la guerre à la Russie puis à la France.",
+        "La Russie soutient la Serbie.",
+        "L'Italie reste neutre d'abord."
+      ]
+    },
+    {
+      "q": "Quelles puissances le conflit implique-t-il d'abord ?",
+      "o": [
+        "Les puissances européennes",
+        "Les États-Unis",
+        "L’Empire ottoman",
+        "Le Japon"
+      ],
+      "a": 0,
+      "e": "un conflit militaire impliquant dans un premier temps les puissances européennes et s'étendant ensuite à plusieurs continents",
+      "kind": "concept",
+      "w": [
+        "Les combats touchent l'Afrique et le Moyen-Orient.",
+        "1870 reste européen.",
+        "La Crimée reste régionale.",
+        "La guerre des Boers est coloniale et limitée."
+      ]
+    },
+    {
+      "q": "Quel pays entre en guerre en mai 1915 ?",
+      "o": [
+        "L'Italie",
+        "Les États-Unis",
+        "La Roumanie",
+        "La Bulgarie"
+      ],
+      "a": 0,
+      "e": "l'Italie en mai 1915",
+      "kind": "place",
+      "w": [
+        "L'Italie rejoint l'Entente en mai 1915.",
+        "Les États-Unis entrent en 1917.",
+        "La Roumanie entre en 1916.",
+        "La Bulgarie rejoint les Empires centraux en 1915."
+      ]
+    },
+    {
+      "q": "Que disent les dates de la guerre ?",
+      "o": [
+        "1914 à 1918",
+        "1916 à 1918",
+        "1914 à 1919",
+        "1918 à 1939"
+      ],
+      "a": 0,
+      "e": "Cette guerre s'est déroulée de 1914 à 1918.",
+      "kind": "event",
+      "w": [
+        "L'armistice est signé le 11 novembre 1918.",
+        "Versailles est signé en juin 1919.",
+        "Verdun est une bataille de 1916.",
+        "La révolution russe sort la Russie du conflit."
+      ]
+    }
+  ]
+}

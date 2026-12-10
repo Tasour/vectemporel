@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Combien de temps dure le règne personnel de Louis XIV ?",
+      "o": [
+        "72 ans",
+        "54 ans",
+        "20 ans",
+        "100 ans"
+      ],
+      "a": 0,
+      "e": "D’une durée de 72 ans, c'est l'un des plus longs règnes de l'histoire de l'Europe",
+      "kind": "number",
+      "w": [
+        "72 ans, le plus long règne de l'histoire de France.",
+        "54 ans correspond au règne effectif après 1661.",
+        "20 ans est très en dessous.",
+        "100 ans dépasse l'espérance de vie."
+      ]
+    },
+    {
+      "q": "Quand Louis XIV commence-t-il son règne ?",
+      "o": [
+        "14 mai 1643",
+        "Le 5 septembre 1638",
+        "En 1661",
+        "En 1715"
+      ],
+      "a": 0,
+      "e": "Son règne s'étend du 14 mai 1643 à sa mort.",
+      "kind": "event",
+      "w": [
+        "14 mai 1643 : mort de Louis XIII, avènement de Louis XIV.",
+        "5 septembre 1638 : c'est sa naissance.",
+        "1661 : début du gouvernement personnel.",
+        "1715 : c'est sa mort."
+      ]
+    },
+    {
+      "q": "Combien d'habitants compte la France sous Louis XIV ?",
+      "o": [
+        "Environ vingt millions",
+        "Environ cinq millions",
+        "Environ cinquante millions",
+        "Environ deux millions"
+      ],
+      "a": 0,
+      "e": "le pays le plus peuplé d'Europe avec environ vingt millions d'habitants",
+      "kind": "number",
+      "w": [
+        "Vingt millions : le royaume le plus peuplé d'Europe.",
+        "Cinq millions serait le niveau du XVe siècle.",
+        "Cinquante millions n'arrivera qu'au XIXe siècle.",
+        "Deux millions est très en dessous."
+      ]
+    },
+    {
+      "q": "Quel ministre tient les finances en bon ordre sous Louis XIV ?",
+      "o": [
+        "Colbert",
+        "Mazarin",
+        "Fouquet",
+        "Louvois"
+      ],
+      "a": 0,
+      "e": "à des finances publiques tenues en bon ordre par Colbert",
+      "kind": "person",
+      "w": [
+        "Colbert réorganise les finances et l'économie.",
+        "Mazarin gère les affaires avant 1661.",
+        "Fouquet est disgracié en 1661.",
+        "Louvois réforme l'armée."
+      ]
+    },
+    {
+      "q": "Quel édit Louis XIV révoque-t-il en 1685 ?",
+      "o": [
+        "L'édit de Nantes",
+        "L'édit de Fontainebleau",
+        "L'édit de Beaulieu",
+        "L'édit de Roussillon"
+      ],
+      "a": 0,
+      "e": "la révocation de l'édit de Nantes en 1685 a des conséquences économiques et démographiques lourdes",
+      "kind": "event",
+      "w": [
+        "La révocation de Nantes pousse les huguenots à l'exil.",
+        "Fontainebleau est l'édit qui acte la révocation.",
+        "Beaulieu date de 1576.",
+        "Roussillon date de 1564."
+      ]
+    },
+    {
+      "q": "Pourquoi Louis XIV est-il surnommé Dieudonné ?",
+      "o": [
+        "Surnommé Dieudonné",
+        "Baptisé par le pape",
+        "Né un 25 décembre",
+        "Élu par les évêques"
+      ],
+      "a": 0,
+      "e": "Né Louis, surnommé Dieudonné, il monte sur le trône de France au décès de son père, Louis XIII",
+      "kind": "concept",
+      "w": [
+        "Vingt-trois ans de mariage sans enfant vivant : sa naissance est vue comme un don de Dieu.",
+        "Le pape ne le baptise pas.",
+        "Il naît le 5 septembre 1638.",
+        "La royauté est héréditaire, non élective."
+      ]
+    },
+    {
+      "q": "Quel âge Louis XIV a-t-il à la mort de son père ?",
+      "o": [
+        "Quelques mois avant son cinquième anniversaire",
+        "Dix ans",
+        "Deux ans",
+        "Quinze ans"
+      ],
+      "a": 0,
+      "e": "quelques mois avant son cinquième anniversaire, ce qui fait de lui l'un des plus jeunes rois de France",
+      "kind": "number",
+      "w": [
+        "Il a quatre ans et huit mois environ.",
+        "Dix ans serait pour un autre avènement.",
+        "Deux ans est trop jeune.",
+        "Quinze ans correspond à sa majorité."
+      ]
+    },
+    {
+      "q": "Quel projet politique Louis XIV poursuit-il ?",
+      "o": [
+        "Un absolutisme de droit divin",
+        "Une monarchie parlementaire",
+        "Une république oligarchique",
+        "Un empire électif"
+      ],
+      "a": 0,
+      "e": "il s'inscrit néanmoins dans son projet de construction séculaire d'un absolutisme de droit divin",
+      "kind": "concept",
+      "w": [
+        "Le roi ne tient son pouvoir que de Dieu.",
+        "Le Parlement ne légifère pas contre le roi.",
+        "La république n'est pas envisagée.",
+        "L'Empire est électif, la France ne l'est pas."
+      ]
+    },
+    {
+      "q": "Quelle influence religieuse marque la fin du règne ?",
+      "o": [
+        "Madame de Maintenon",
+        "Madame de Montespan",
+        "Louise de La Vallière",
+        "Marie Mancini"
+      ],
+      "a": 0,
+      "e": "notamment sous l'influence de sa maîtresse puis seconde épouse, Madame de Maintenon",
+      "kind": "person",
+      "w": [
+        "Maintenon l'épouse secrètement et pousse à la dévotion.",
+        "Montespan est sa maîtresse des années 1670.",
+        "La Vallière se retire au couvent en 1674.",
+        "Marie Mancini est un amour de jeunesse."
+      ]
+    },
+    {
+      "q": "Quelles révoltes s'éteignent sous le règne de Louis XIV ?",
+      "o": [
+        "Fin des grandes révoltes",
+        "Guerres de Religion",
+        "Révoltes coloniales",
+        "Guerres civiles anglaises"
+      ],
+      "a": 0,
+      "e": "Son règne voit la fin des grandes révoltes nobiliaires, parlementaires, protestantes et paysannes",
+      "kind": "concept",
+      "w": [
+        "Après la Fronde, la noblesse est domestiquée.",
+        "Les guerres de Religion s'achèvent en 1598.",
+        "Les révoltes coloniales sont marginales.",
+        "La guerre civile anglaise est un événement étranger."
+      ]
+    }
+  ]
+}

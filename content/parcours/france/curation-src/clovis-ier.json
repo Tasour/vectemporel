@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quel roi des Francs saliens est le père de Clovis ?",
+      "o": [
+        "Childéric Ier",
+        "Clotaire Ier",
+        "Mérovée",
+        "Pharamond"
+      ],
+      "a": 0,
+      "e": "Issu de la dynastie des Mérovingiens, il est le fils de Childéric Ier, roi des Francs saliens de Tournai (aujourd'hui en Belgique), et de la reine Basine de Thuringe.",
+      "kind": "person",
+      "w": [
+        "Childéric Ier règne à Tournai, sa tombe est découverte en 1653.",
+        "Clotaire Ier est son plus jeune fils, qui réunifie le royaume.",
+        "Mérovée est un ancêtre semi-légendaire, grand-père présumé.",
+        "Pharamond appartient à la légende, pas à la généalogie attestée."
+      ]
+    },
+    {
+      "q": "De quelle dynastie Clovis est-il issu ?",
+      "o": [
+        "Mérovingiens",
+        "Carolingiens",
+        "Capétiens",
+        "Valois"
+      ],
+      "a": 0,
+      "e": "Issu de la dynastie des Mérovingiens, il est le fils de Childéric Ier, roi des Francs saliens de Tournai (aujourd'hui en Belgique), et de la reine Basine de Thuringe.",
+      "kind": "person",
+      "w": [
+        "Les Mérovingiens descendent de son grand-père Mérovée.",
+        "Les Carolingiens arrivent au pouvoir en 751, avec Pépin le Bref.",
+        "Les Capétiens montent sur le trône en 987, avec Hugues Capet.",
+        "Les Valois sont une branche capétienne, à partir de 1328."
+      ]
+    },
+    {
+      "q": "En quelle année Clovis hérite-t-il du royaume de son père ?",
+      "o": [
+        "481",
+        "451",
+        "457",
+        "496"
+      ],
+      "a": 0,
+      "e": "À la mort de son père, en 481 ou 482, Clovis hérite du royaume franc salien qui correspond à la Belgique seconde, province située entre la mer du Nord, l'Escaut et le Cambrésis, soit un territoire allant de Reims à Amiens et Boulogne, à l'exception de la région de Soissons, qui est contrôlée par Syagrius.",
+      "kind": "date",
+      "w": [
+        "481 : il devient roi des Francs saliens, à environ quinze ans.",
+        "451 : c'est l'année de la bataille des champs Catalauniques.",
+        "457 : Childéric apparaît dans le récit de Grégoire de Tours.",
+        "496 : c'est la date traditionnelle du baptême."
+      ]
+    },
+    {
+      "q": "Quel territoire Clovis hérite-t-il de son père ?",
+      "o": [
+        "La Belgique seconde",
+        "La Lyonnaise romaine",
+        "L'Aquitaine",
+        "La Septimanie"
+      ],
+      "a": 0,
+      "e": "À la mort de son père, en 481 ou 482, Clovis hérite du royaume franc salien qui correspond à la Belgique seconde, province située entre la mer du Nord, l'Escaut et le Cambrésis, soit un territoire allant de Reims à Amiens et Boulogne, à l'exception de la région de Soissons, qui est contrôlée par Syagrius.",
+      "kind": "place",
+      "w": [
+        "La Belgique seconde est un petit territoire du Nord, autour de Tournai.",
+        "La Lyonnaise romaine est justement le domaine de Syagrius, le reste du pouvoir romain.",
+        "L'Aquitaine appartient alors aux Wisigoths.",
+        "La Septimanie est la zone wisigothe de la Méditerranée."
+      ]
+    },
+    {
+      "q": "Qui contrôle la région de Soissons à l'avènement de Clovis ?",
+      "o": [
+        "Syagrius",
+        "Alaric II",
+        "Aetius",
+        "Childéric Ier"
+      ],
+      "a": 0,
+      "e": "À la mort de son père, en 481 ou 482, Clovis hérite du royaume franc salien qui correspond à la Belgique seconde, province située entre la mer du Nord, l'Escaut et le Cambrésis, soit un territoire allant de Reims à Amiens et Boulogne, à l'exception de la région de Soissons, qui est contrôlée par Syagrius.",
+      "kind": "person",
+      "w": [
+        "Syagrius, fils d'Aegidius, tient le dernier domaine « romain » de Gaule.",
+        "Alaric II est roi des Wisigoths, à Toulouse.",
+        "Aetius est le général romain vainqueur d'Attila, mort en 454.",
+        "Childéric Ier est le père de Clovis, roi à Tournai."
+      ]
+    },
+    {
+      "q": "Quel évêque raconte le règne de Clovis ?",
+      "o": [
+        "Grégoire de Tours",
+        "Remi de Reims",
+        "Avit de Vienne",
+        "Fortunat"
+      ],
+      "a": 0,
+      "e": "Le règne de Clovis est surtout connu par la description qu'en fit Grégoire de Tours, évêque gallo-romain dont lHistoire des Francs est riche d'enseignements.",
+      "kind": "person",
+      "w": [
+        "Grégoire de Tours écrit l'Histoire des Francs vers 590.",
+        "Remi de Reims baptise Clovis mais n'écrit pas son histoire.",
+        "Avit de Vienne écrit une lettre sur le baptême, pas une histoire.",
+        "Fortunat est un poète, auteur d'éloges, pas de chroniques."
+      ]
+    },
+    {
+      "q": "Quelle était la langue maternelle de Clovis ?",
+      "o": [
+        "Bas francique",
+        "Latin",
+        "Gallo-roman",
+        "Gotique"
+      ],
+      "a": 0,
+      "e": "La langue maternelle de Clovis était une langue germanique du sous-groupe bas francique.",
+      "kind": "concept",
+      "w": [
+        "Le bas francique est la langue germanique des Francs saliens.",
+        "Le latin est la langue de l'Église et de l'administration.",
+        "Le gallo-roman est la langue des populations de Gaule.",
+        "Le gotique est la langue des Wisigoths et des Ostrogoths."
+      ]
+    },
+    {
+      "q": "Quels peuples Clovis repousse-t-il au cours de son règne ?",
+      "o": [
+        "Les Alamans et les Burgondes",
+        "Les Huns et les Ostrogoths",
+        "Les Danois et les Saxons",
+        "Les Maures et les Vascons"
+      ],
+      "a": 0,
+      "e": "Chef militaire, il accroît considérablement le territoire du petit royaume des Francs saliens, dont il hérite à la mort de son père, pour unifier une grande partie des royaumes francs, repousser les Alamans et les Burgondes et annexer les territoires des Wisigoths dans le sud de la Gaule ainsi que le royaume de Soissons contrôlé par Syagrius et qui correspond à une partie de la Lyonnaise romaine.",
+      "kind": "event",
+      "w": [
+        "Il bat les Alamans vers 496 et soumet les Burgondes en 500-501.",
+        "Les Huns sont vaincus en 451, avant le règne de Clovis.",
+        "Les Danois et les Saxons ne sont pas ses adversaires.",
+        "Les Maures et les Vascons sont hors de sa zone d'action."
+      ]
+    },
+    {
+      "q": "De quel roi troyen la légende fait-elle descendre Clovis ?",
+      "o": [
+        "Priam",
+        "Énée",
+        "Hector",
+        "Agamemnon"
+      ],
+      "a": 0,
+      "e": "La légende de l'origine troyenne des Francs fait descendre Clovis du roi troyen Priam par l'intermédiaire de Pharamond († 428), chef plus ou moins mythique.",
+      "kind": "person",
+      "w": [
+        "Priam est le dernier roi de Troie dans la légende franque.",
+        "Énée fonde Rome selon la légende, pas la dynastie franque.",
+        "Hector est le héros troyen tué par Achille.",
+        "Agamemnon est le chef grec de l'expédition contre Troie."
+      ]
+    },
+    {
+      "q": "Quelle reine, mère de Clovis, est originaire de Thuringe ?",
+      "o": [
+        "Basine",
+        "Clotilde",
+        "Radegonde",
+        "Brunehaut"
+      ],
+      "a": 0,
+      "e": "Issu de la dynastie des Mérovingiens, il est le fils de Childéric Ier, roi des Francs saliens de Tournai (aujourd'hui en Belgique), et de la reine Basine de Thuringe.",
+      "kind": "person",
+      "w": [
+        "Basine de Thuringe est la femme de Childéric et la mère de Clovis.",
+        "Clotilde est la femme de Clovis, burgonde et catholique.",
+        "Radegonde est une reine du VIe siècle, épouse de Clotaire Ier.",
+        "Brunehaut est une reine wisigothe, épouse de Sigebert Ier."
+      ]
+    }
+  ]
+}

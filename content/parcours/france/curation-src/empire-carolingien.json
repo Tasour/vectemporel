@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quel pape couronne Charlemagne empereur en 800 ?",
+      "o": [
+        "Léon III",
+        "Adrien Ier",
+        "Étienne II",
+        "Benoît XIV"
+      ],
+      "a": 0,
+      "e": "il doit cependant son nom à son fils, Carolus Magnus ou Charlemagne, couronné empereur par le pape Léon III en 800",
+      "kind": "person",
+      "w": [
+        "Léon III place la couronne sur Charlemagne, à Rome, à Noël 800.",
+        "Adrien Ier est mort en 795.",
+        "Étienne II sacre Pépin le Bref en 754.",
+        "Benoît XIV tolère le culte de Charlemagne au XVIIIe siècle."
+      ]
+    },
+    {
+      "q": "Quel empereur marque la fin de l'Empire carolingien en 924 ?",
+      "o": [
+        "Bérenger Ier",
+        "Charles le Chauve",
+        "Otton Ier",
+        "Lothaire Ier"
+      ],
+      "a": 0,
+      "e": "de l'empereur Bérenger Ier de Frioul, petit-fils de Louis le Pieux",
+      "kind": "person",
+      "w": [
+        "Bérenger Ier de Frioul est assassiné en 924.",
+        "Charles le Gros meurt en 888, avant lui.",
+        "Otton Ier relance l'Empire en 962.",
+        "Louis le Pieux meurt en 840."
+      ]
+    },
+    {
+      "q": "Qui reçoit le titre impérial en 962, fondant le Saint-Empire romain germanique ?",
+      "o": [
+        "Otton Ier",
+        "Bérenger Ier",
+        "Charles III le Gros",
+        "Lothaire Ier"
+      ],
+      "a": 0,
+      "e": "le couronnement, le 2 février 962-, d'Otton Ier par le pape Jean XII",
+      "kind": "person",
+      "w": [
+        "Otton Ier, roi de Germanie, est couronné empereur à Rome.",
+        "Bérenger Ier est le dernier empereur carolingien.",
+        "Charles III le Gros réunit brièvement l'Empire en 885.",
+        "Lothaire Ier reçoit la Francie médiane en 843."
+      ]
+    },
+    {
+      "q": "Quelle part de l'Empire revient à l'ouest après le partage de 843 ?",
+      "o": [
+        "La Francie occidentale",
+        "La Francie orientale",
+        "La Francie médiane",
+        "La Lotharingie"
+      ],
+      "a": 0,
+      "e": "donne naissance à l'ouest à la Francie occidentale",
+      "kind": "place",
+      "w": [
+        "La Francie occidentale, autour de Charles le Chauve, deviendra la France.",
+        "La Francie orientale revient à Louis le Germanique.",
+        "La Francie médiane revient à Lothaire Ier.",
+        "La Lotharingie est la partie nord de la Francie médiane."
+      ]
+    },
+    {
+      "q": "Quelle région du partage de 843 se rattache ensuite à la Francie orientale ?",
+      "o": [
+        "La Lotharingie",
+        "La Septimanie",
+        "La Neustrie",
+        "L'Aquitaine"
+      ],
+      "a": 0,
+      "e": "sa moitié nord, la Lotharingie, se rattachant à la Francie orientale",
+      "kind": "place",
+      "w": [
+        "La Lotharingie, au nord, bascule vers l'est.",
+        "La Septimanie reste au sud, en Francie médiane.",
+        "La Neustrie est au cœur de la Francie occidentale.",
+        "L'Aquitaine est au sud-ouest, côté occidental."
+      ]
+    },
+    {
+      "q": "Jusqu'où s'étend l'Empire carolingien vers l'est ?",
+      "o": [
+        "Europe centrale",
+        "Asie mineure",
+        "Afrique du Nord",
+        "Scandinavie"
+      ],
+      "a": 0,
+      "e": "Il s'étend de l'Europe occidentale à l'Europe centrale.",
+      "kind": "place",
+      "w": [
+        "L'Empire atteint la Bavière, la Carinthie et la Pannonie.",
+        "L'Asie mineure appartient à Byzance.",
+        "L'Afrique du Nord est musulmane.",
+        "La Scandinavie reste hors de l'Empire."
+      ]
+    },
+    {
+      "q": "De quelle expansion l'Empire carolingien est-il le résultat ?",
+      "o": [
+        "L'expansion territoriale du royaume franc",
+        "La conquête de l'Italie byzantine",
+        "L'union avec l'émirat de Cordoue",
+        "La colonisation de la Bretagne"
+      ],
+      "a": 0,
+      "e": "L'Empire carolingien est le résultat de l'expansion territoriale du royaume franc",
+      "kind": "concept",
+      "w": [
+        "Le royaume franc s'étend jusqu'à former un empire.",
+        "Byzance garde l'Italie du Sud et la Sicile.",
+        "Cordoue est un adversaire, jamais un allié.",
+        "La Bretagne résiste et n'est pas colonisée."
+      ]
+    },
+    {
+      "q": "Quel roi amorce la dynastie carolingienne avant Charlemagne ?",
+      "o": [
+        "Pépin le Bref",
+        "Charles Martel",
+        "Childéric III",
+        "Clotaire IV"
+      ],
+      "a": 0,
+      "e": "Amorcé par Pépin le Bref, premier souverain de cette deuxième dynastie des rois de France",
+      "kind": "person",
+      "w": [
+        "Pépin le Bref prend le titre royal en 751.",
+        "Charles Martel gouverne sans être roi.",
+        "Childéric III est le dernier Mérovingien.",
+        "Clotaire IV est un roi mérovingien fictif ou obscur."
+      ]
+    },
+    {
+      "q": "Quel royaume renaît au sud de la Francie médiane ?",
+      "o": [
+        "Le royaume d'Italie",
+        "Le royaume de Bourgogne",
+        "Le royaume d'Aquitaine",
+        "Le royaume de Provence"
+      ],
+      "a": 0,
+      "e": "sa moitié sud ressuscitant le royaume d'Italie",
+      "kind": "place",
+      "w": [
+        "Le royaume d'Italie renaît au sud de la Francie médiane.",
+        "La Bourgogne est partagée entre les deux Francies.",
+        "L'Aquitaine est un duché de la Francie occidentale.",
+        "La Provence est intégrée au royaume d'Italie."
+      ]
+    },
+    {
+      "q": "Quel rôle joue l'Italie byzantine dans le haut Moyen Âge ?",
+      "o": [
+        "courroie de transmission",
+        "Un centre de production de blé",
+        "Une base militaire musulmane",
+        "Un royaume viking"
+      ],
+      "a": 0,
+      "e": "on connaît mieux désormais le rôle de l'Italie byzantine comme courroie de transmission ininterrompue entre l'Orient et l'Occident",
+      "kind": "concept",
+      "w": [
+        "Elle maintient un lien continu entre Byzance et l'Occident.",
+        "Le blé vient plutôt de Sicile et d'Afrique.",
+        "Les musulmans tiennent la Sicile à partir de 827.",
+        "Aucun royaume viking n'existe en Italie."
+      ]
+    }
+  ]
+}

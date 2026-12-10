@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quel évêque célèbre le baptême de Clovis ?",
+      "o": [
+        "Remi",
+        "Avit",
+        "Hincmar",
+        "Grégoire"
+      ],
+      "a": 0,
+      "e": "La cérémonie aurait été célébrée par l'évêque Remi la nuit de Noël, le 24 ou 25 décembre, dans le baptistère de l'église qui se trouvait à l'emplacement de la cathédrale de Reims selon une tradition presque unanime.",
+      "kind": "person",
+      "w": [
+        "Remi, évêque de Reims, baptise Clovis selon la tradition.",
+        "Avit de Vienne écrit une lettre sur le baptême, sans y assister.",
+        "Hincmar, archevêque de Reims, rédige la légende de la sainte ampoule au IXe siècle.",
+        "Grégoire de Tours raconte la cérémonie un siècle plus tard."
+      ]
+    },
+    {
+      "q": "Dans quelle ville le baptême de Clovis a-t-il lieu ?",
+      "o": [
+        "Reims",
+        "Paris",
+        "Tours",
+        "Soissons"
+      ],
+      "a": 0,
+      "e": "La cérémonie aurait été célébrée par l'évêque Remi la nuit de Noël, le 24 ou 25 décembre, dans le baptistère de l'église qui se trouvait à l'emplacement de la cathédrale de Reims selon une tradition presque unanime.",
+      "kind": "place",
+      "w": [
+        "Reims devient la ville du sacre, en souvenir de ce baptême.",
+        "Paris est la capitale de Clovis à partir de 508.",
+        "Tours abrite le tombeau de Martin, pas le baptême.",
+        "Soissons est sa victoire de 486 et sa capitale initiale."
+      ]
+    },
+    {
+      "q": "Quel jour de l'année la cérémonie est-elle située ?",
+      "o": [
+        "La nuit de Noël",
+        "La nuit de Pâques",
+        "La Pentecôte",
+        "L'Épiphanie"
+      ],
+      "a": 0,
+      "e": "La cérémonie aurait été célébrée par l'évêque Remi la nuit de Noël, le 24 ou 25 décembre, dans le baptistère de l'église qui se trouvait à l'emplacement de la cathédrale de Reims selon une tradition presque unanime.",
+      "kind": "event",
+      "w": [
+        "La tradition place le baptême la nuit de Noël.",
+        "Pâques est la fête baptismale par excellence, mais pas ici.",
+        "La Pentecôte commémore la descente de l'Esprit saint.",
+        "L'Épiphanie célèbre la visite des mages."
+      ]
+    },
+    {
+      "q": "Quelle date l'historiographie a-t-elle longtemps retenue pour le baptême ?",
+      "o": [
+        "496",
+        "486",
+        "507",
+        "511"
+      ],
+      "a": 0,
+      "e": "L'historiographie, se fondant sur l’Histoire des Francs de Grégoire de Tours, a longtemps fixé cette date à la Noël 496, après la bataille de Tolbiac, mais elle se situerait plutôt en 498 ou 499 selon la majorité des historiens, même si certains penchent pour une conversion plus tardive, en 505 voire 508.",
+      "kind": "date",
+      "w": [
+        "496 : la date traditionnelle, après la bataille de Tolbiac.",
+        "486 : c'est Soissons, dix ans plus tôt.",
+        "507 : c'est Vouillé, la victoire sur les Wisigoths.",
+        "511 : c'est la mort de Clovis."
+      ]
+    },
+    {
+      "q": "Quelle date la majorité des historiens retient-elle aujourd'hui ?",
+      "o": [
+        "498 ou 499",
+        "496",
+        "505",
+        "508"
+      ],
+      "a": 0,
+      "e": "mais elle se situerait plutôt en 498 ou 499 selon la majorité des historiens",
+      "kind": "date",
+      "w": [
+        "498 ou 499 : la fourchette la plus largement admise aujourd'hui.",
+        "496 : la date traditionnelle, désormais discutée.",
+        "505 : une hypothèse tardive, minoritaire.",
+        "508 : l'autre hypothèse tardive, minoritaire."
+      ]
+    },
+    {
+      "q": "Qui rédige la Vita sancti Remigii, source de la légende de la sainte ampoule ?",
+      "o": [
+        "Hincmar",
+        "Grégoire de Tours",
+        "Fortunat",
+        "Frédegaire"
+      ],
+      "a": 0,
+      "e": "Selon un épisode de mythologie chrétienne rapporté dans la Vita sancti Remigii rédigée vers 876-878 par Hincmar, archevêque de Reims (vers 802-882), une colombe aurait apporté la sainte ampoule remplie de saint chrême à l'évêque Rémi, pour oindre le front de Clovis.",
+      "kind": "person",
+      "w": [
+        "Hincmar, archevêque de Reims, écrit cette vie vers 876-878.",
+        "Grégoire de Tours écrit un siècle plus tôt, sans la sainte ampoule.",
+        "Remi est le baptiseur, pas l'auteur du récit.",
+        "Frédegaire écrit une chronique au VIIe siècle."
+      ]
+    },
+    {
+      "q": "Quel objet la colombe apporte-t-elle dans la légende du baptême ?",
+      "o": [
+        "La sainte ampoule",
+        "La couronne",
+        "La chape de Martin",
+        "Le sceptre"
+      ],
+      "a": 0,
+      "e": "Selon un épisode de mythologie chrétienne rapporté dans la Vita sancti Remigii rédigée vers 876-878 par Hincmar, archevêque de Reims (vers 802-882), une colombe aurait apporté la sainte ampoule remplie de saint chrême à l'évêque Rémi, pour oindre le front de Clovis.",
+      "kind": "concept",
+      "w": [
+        "La sainte ampoule servira ensuite au sacre des rois de France.",
+        "La couronne n'apparaît pas dans cet épisode.",
+        "La chape de Martin est une autre relique, liée à Tours.",
+        "Le sceptre relève du rituel du sacre, bien plus tard."
+      ]
+    },
+    {
+      "q": "Combien de guerriers francs Grégoire de Tours dit-il baptisés avec Clovis ?",
+      "o": [
+        "3000",
+        "1000",
+        "5000",
+        "10000"
+      ],
+      "a": 0,
+      "e": "Le récit de Grégoire de Tours sur le baptême de 3000 guerriers francs ( 6000 dans la Chronique de Frédégaire), concomitant à celui de leur chef, reste idéologique.",
+      "kind": "number",
+      "w": [
+        "3000 selon Grégoire de Tours.",
+        "1000 n'apparaît dans aucune source.",
+        "5000 n'est pas le chiffre de Grégoire.",
+        "10000 est un ordre de grandeur inventé."
+      ]
+    },
+    {
+      "q": "Quel titre les rois de France portent-ils en souvenir de ce baptême ?",
+      "o": [
+        "Fils aîné de l'Église",
+        "Roi très chrétien",
+        "Empereur des Francs",
+        "Défenseur de la Foi"
+      ],
+      "a": 0,
+      "e": "C'est en souvenir de ce baptême que les futurs rois de France portaient le titre de « fils aîné de l'Église » à partir de Charles VIII.",
+      "kind": "concept",
+      "w": [
+        "Le titre de fils aîné de l'Église apparaît avec Charles VIII.",
+        "Roi très chrétien est un titre accordé plus tard, par le pape.",
+        "Empereur des Francs renvoie à Charlemagne.",
+        "Défenseur de la Foi est un titre du roi d'Angleterre, puis d'Espagne."
+      ]
+    },
+    {
+      "q": "Quel évêque écrit la seule lettre contemporaine du baptême ?",
+      "o": [
+        "Avit de Vienne",
+        "Remi de Reims",
+        "Grégoire de Tours",
+        "Hincmar de Reims"
+      ],
+      "a": 0,
+      "e": "D’une part, parce que les sources manquent : le seul document contemporain des faits est la lettre que l'évêque Avit de Vienne écrit à propos du baptême de Clovis bien qu'il n'y assiste pas.",
+      "kind": "person",
+      "w": [
+        "Avit de Vienne écrit à propos du baptême sans y avoir assisté.",
+        "Remi baptise mais ne laisse pas de récit.",
+        "Grégoire de Tours écrit vers 590, un siècle plus tard.",
+        "Hincmar écrit au IXe siècle."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Quelles dates couvre la révolution de Février 1848 ?",
+      "options": [
+        "Du 22 au 25 février",
+        "Du 27 au 29 juillet",
+        "Du 24 au 28 juin",
+        "Du 1er au 5 mars"
+      ],
+      "answer": 0,
+      "evidence": "Elle se déroule à Paris du 22 au 25 février 1848.",
+      "kind": "event",
+      "why": {
+        "Du 22 au 25 février": "Quatre journées renversent la monarchie de Juillet.",
+        "Du 27 au 29 juillet": "Du 27 au 29 juillet est 1830.",
+        "Du 24 au 28 juin": "Du 24 au 28 juin sont les journées de Juin.",
+        "Du 1er au 5 mars": "Mars 1848 voit d'autres troubles."
+      }
+    },
+    {
+      "question": "Quel roi abdique en février 1848 ?",
+      "options": [
+        "Louis-Philippe",
+        "Charles X",
+        "Louis-Napoléon",
+        "Louis XVIII"
+      ],
+      "answer": 0,
+      "evidence": "Le roi Louis-Philippe est contraint d'abdiquer en faveur de son petit-fils",
+      "kind": "person",
+      "why": {
+        "Louis-Philippe": "Louis-Philippe abdique le 24 février 1848.",
+        "Charles X": "Charles X abdique en 1830.",
+        "Louis-Napoléon": "Louis-Napoléon devient président puis empereur.",
+        "Louis XVIII": "Louis XVIII meurt sur le trône en 1824."
+      }
+    },
+    {
+      "question": "Qui proclame la Deuxième République ?",
+      "options": [
+        "Alphonse de Lamartine",
+        "Adolphe Thiers",
+        "Victor Hugo",
+        "François Guizot"
+      ],
+      "answer": 0,
+      "evidence": "la Deuxième République est proclamée par Alphonse de Lamartine",
+      "kind": "person",
+      "why": {
+        "Alphonse de Lamartine": "Lamartine proclame la République à l'Hôtel de Ville.",
+        "Adolphe Thiers": "Thiers est un ministre orléaniste.",
+        "Victor Hugo": "Hugo est un écrivain engagé, sans ce rôle.",
+        "François Guizot": "Guizot est le ministre renversé."
+      }
+    },
+    {
+      "question": "À quelle heure la République est-elle proclamée ?",
+      "options": [
+        "À 15 heures",
+        "À midi",
+        "À 8 heures",
+        "À 20 heures"
+      ],
+      "answer": 0,
+      "evidence": "Le même jour, à 15 heures, la Deuxième République est proclamée",
+      "kind": "event",
+      "why": {
+        "À 15 heures": "15 heures, le 24 février 1848.",
+        "À midi": "Midi ne correspond pas.",
+        "À 8 heures": "8 heures serait très matinal.",
+        "À 20 heures": "20 heures serait le soir."
+      }
+    },
+    {
+      "question": "Quelle est la troisième révolution française ?",
+      "options": [
+        "La troisième",
+        "La première",
+        "La deuxième",
+        "La quatrième"
+      ],
+      "answer": 0,
+      "evidence": "est la troisième révolution française après la Révolution française de 1789 et celle de 1830",
+      "kind": "concept",
+      "why": {
+        "La troisième": "1848 est la troisième, après 1789 et 1830.",
+        "La première": "1830 est la deuxième.",
+        "La deuxième": "1789 est la première.",
+        "La quatrième": "1871 est la Commune."
+      }
+    },
+    {
+      "question": "En faveur de qui Louis-Philippe abdique-t-il ?",
+      "options": [
+        "Philippe d'Orléans",
+        "Henri V",
+        "Louis-Napoléon",
+        "Le duc de Nemours"
+      ],
+      "answer": 0,
+      "evidence": "en faveur de son petit-fils, Philippe d'Orléans",
+      "kind": "person",
+      "why": {
+        "Philippe d'Orléans": "Son petit-fils, comte de Paris, est trop jeune pour régner.",
+        "Henri V": "Henri V est le petit-fils de Charles X.",
+        "Louis-Napoléon": "Louis-Napoléon n'est pas de la famille d'Orléans.",
+        "Le duc de Nemours": "Le duc de Nemours est son second fils."
+      }
+    },
+    {
+      "question": "Quelle crise aggrave la situation sociale en 1848 ?",
+      "options": [
+        "crise politique et économique",
+        "Une invasion étrangère",
+        "Une famine générale",
+        "Une épidémie de peste"
+      ],
+      "answer": 0,
+      "evidence": "la crise politique et économique aggrave la situation sociale de la capitale",
+      "kind": "concept",
+      "why": {
+        "crise politique et économique": "Crise économique et blocage politique se conjuguent.",
+        "Une invasion étrangère": "Aucune invasion n'a lieu en 1848.",
+        "Une famine générale": "La famine n'est pas générale.",
+        "Une épidémie de peste": "La peste est absente."
+      }
+    },
+    {
+      "question": "Que parvient à faire une partie du peuple de Paris ?",
+      "options": [
+        "Prendre le contrôle de la capitale",
+        "Renverser le roi d’Angleterre",
+        "Proclamer l’Empire",
+        "Élire un président"
+      ],
+      "answer": 0,
+      "evidence": "une partie du peuple de Paris se soulève à nouveau et parvient à prendre le contrôle de la capitale",
+      "kind": "concept",
+      "why": {
+        "Prendre le contrôle de la capitale": "La Seconde Restauration s'achève en 1830.",
+        "Renverser le roi d’Angleterre": "Le Premier Empire finit en 1815.",
+        "Proclamer l’Empire": "La Deuxième République vient après 1848.",
+        "Élire un président": "Le Second Empire vient après 1852."
+      }
+    },
+    {
+      "question": "Où le rassemblement du 22 février doit-il avoir lieu ?",
+      "options": [
+        "Place de la Madeleine",
+        "Place de la Bastille",
+        "Place de la Concorde",
+        "Place du Panthéon"
+      ],
+      "answer": 0,
+      "evidence": "Le rassemblement doit s'effectuer place de la Madeleine.",
+      "kind": "place",
+      "why": {
+        "Place de la Madeleine": "La Madeleine est le point de départ prévu.",
+        "Place de la Bastille": "La Bastille est un lieu symbolique de 1789.",
+        "Place de la Concorde": "La Concorde accueille des événements officiels.",
+        "Place du Panthéon": "Le Panthéon est sur la montagne Sainte-Geneviève."
+      }
+    },
+    {
+      "question": "Quel clivage social marque Paris en 1848 ?",
+      "options": [
+        "Peuple parisien",
+        "Noblesse et clergé",
+        "Villes et campagnes",
+        "Paris et la province"
+      ],
+      "answer": 0,
+      "evidence": "la différenciation est très nette entre les classes « privilégiées » (ou supérieures) et le « peuple parisien »",
+      "kind": "concept",
+      "why": {
+        "Peuple parisien": "L'opposition est sociale et urbaine.",
+        "Noblesse et clergé": "Noblesse et clergé forment des ordres, pas ce clivage.",
+        "Villes et campagnes": "Le clivage décrit est interne à Paris.",
+        "Paris et la province": "La province n'est pas le sujet du passage."
+      }
+    }
+  ]
+}

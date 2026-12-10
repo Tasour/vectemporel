@@ -8,7 +8,7 @@ d'article en article) et la **mesure de complétion** (on sait ce qui reste).
 
 ```
 Parcours          « Histoire de France »
-└── Module        une période, achetée une fois (60 É)
+└── Module        une période (ouverture gratuite, comme tout le reste)
     └── Chapitre  un thème large (« Les Valois »)
         └── Axe   une question historique (« La guerre de Cent Ans »)
             └── Bloc  1 article + 1 quizz de 10 questions
@@ -20,8 +20,9 @@ temporel/géographique.
 
 ## Complétion
 
-Un bloc est validé quand son quizz est réussi à **8/10 minimum**. Le score
-retenu est le meilleur ; les tentatives sont illimitées et gratuites.
+Un bloc est validé quand son quizz est réussi à **80 % de ses questions**
+(8/10, ou 4/5 pour les articles trop courts pour fournir dix faits distincts).
+Le score retenu est le meilleur ; les tentatives sont illimitées et gratuites.
 
 Chaque niveau affiche son avancement : parcours, module, chapitre, axe. Les
 blocs sans quizz ne sont **pas** jouables et ne comptent pas dans la
@@ -29,62 +30,76 @@ progression — ils sont listés dans le manifeste.
 
 ## Économie
 
-| Poste | Coût | Récompense |
-|---|---:|---:|
-| Dotation initiale | — | **250 É** |
-| Module | 60 É | 45 É à la fin |
-| Bloc | 4 É | **5 É** |
-| Axe complet | — | 6 É |
-| Chapitre complet | — | 14 É |
-| Sans-faute (10/10) | — | 2 É (une fois) |
-| Série de 3 blocs validés | — | 5 É (une fois par série) |
+**Aucun péage.** Modules et blocs s'ouvrent gratuitement, dans l'ordre que
+l'on veut ; les tentatives sont illimitées et gratuites. Les écus sont un
+**score de progression**, jamais une condition d'accès.
 
-Règle d'or : **un bloc validé rapporte plus qu'il n'a coûté**, donc le solde
-croît le long de la progression. Trois garde-fous empêchent le blocage :
+| Poste | Récompense |
+|---|---:|
+| Bloc validé | **5 É** |
+| Axe complet | 6 É |
+| Chapitre complet | 14 É |
+| Module complet | 45 É |
+| Sans-faute (10/10) | 2 É (une fois par bloc) |
+| Série de 3 blocs validés | 5 É (une fois par série) |
 
-1. un paiement par bloc, tentatives illimitées gratuites ;
-2. au plus deux blocs ouverts non validés ;
-3. séquence imposée : dans un axe, chaque bloc attend le précédent, et un axe
-   attend 70 % de l'axe précédent du chapitre.
+Le score démarre à zéro. La boutique ne vend que du cosmétique (thème cuivre
+150 É, sceau 300 É) : elle ne débloque aucun contenu. Les bonus de niveau ne
+sont versés qu'une fois (`claimed`), et une tentative ratée ne coûte rien.
+Ces règles sont testées (`economy.test.ts`) ; `worstCaseBalance` vérifie que le
+score ne peut que croître.
 
-Ces règles sont testées (`economy.test.ts`) et la garantie de solde positif est
-calculée par `worstCaseBalance`.
+## Curation des quizz
 
-## Génération des quizz
+Les quizz ne sont plus générés à l'aveugle. Un curateur (agent) lit un extrait
+compact de l'article — introduction, infobox, sections utiles — et choisit
+**dix faits-clés alignés sur l'objectif du bloc**, en écartant strictement
+bibliographie, références, « Voir aussi », années de publication et noms
+d'auteurs. Chaque question porte quatre options **toutes significatives** et
+une explication par option (`why`), pour que les mauvaises réponses servent
+aussi à apprendre.
 
-`scripts/build-quiz.mjs` interroge l'API Wikipédia (français) et produit dix
-questions par bloc. Aucune question n'est inventée :
+Chaîne de production :
 
-- **date** : la phrase contient une année unique, l'énoncé la masque, les
-  distracteurs sont d'autres années du même article ;
-- **nom** : la phrase contient un lien wiki, l'énoncé masque ce nom, les
-  distracteurs sont d'autres entités du même article ;
-- **lieu** : tiré de l'infobox, distracteurs pris dans les autres blocs.
-
-Filtre bloquant par question : la réponse est dans la phrase-preuve, aucun
-distracteur n'y figure, quatre options distinctes, énoncé ≤ 150 caractères.
-Un bloc qui ne produit pas dix questions n'a **pas** de quizz : il est signalé
-dans le manifeste, jamais complété au hasard.
+1. `node scripts/fetch-quiz-sources.mjs content/parcours/france.json` met les
+   articles en cache (`.cache/parcours/`, hors dépôt) et écrit un extrait
+   lisible par bloc ;
+2. la curation de chaque bloc est déposée dans
+   `content/parcours/france/curation-src/<id>.json` (format compact : `q`,
+   `o` les quatre options, `a` l'index de la bonne, `e` la preuve, `w` les
+   explications dans l'ordre des options) ;
+3. `node scripts/curate.mjs --pending` vérifie chaque preuve **avant** de
+   publier et écrit `content/parcours/france/curation/<id>.json`, en refusant
+   toute réponse non littérale, tout leurre présent dans la preuve, toute
+   preuve absente de l'article ;
+4. `node scripts/validate-curation.mjs` refuse toute question non prouvée :
+   preuve littérale dans l'article, bonne réponse dans la preuve, aucun leurre
+   dans la preuve, pas de résidu de wikitext, pas de preuve bibliographique,
+   quatre options distinctes, explication pour chacune. Un bloc n'est publié
+   que si ses dix questions passent (ou ses cinq, pour les articles trop
+   courts) ; sinon il est signalé dans `docs/quiz-curation-report.md` et
+   l'ancien quizz reste en place.
 
 ## Assemblage et publication
 
 ```
-node scripts/build-quiz.mjs content/parcours/france.json      # quizz (réseau)
-node scripts/build-parcours.mjs content/parcours/france.json  # manifeste publié
+npm run quiz:sources   # articles → .cache/parcours (réseau, une fois)
+node scripts/curate.mjs --pending # curation-src → curation, preuves vérifiées
+npm run quiz:validate  # curation → quizz v3, avec refus des preuves non littérales
+npm run quiz:build     # manifeste public/parcours/france/index.json
 ```
 
 `build-parcours.mjs` refuse d'écrire un parcours incohérent (identifiants
 dupliqués, quizz mal formé) et écrit `public/parcours/<slug>/index.json`.
 
-## Défenses de l'économie
+## Défenses
 
-- **Un bloc non payé ne peut pas être joué** : `submitAttempt` refuse et
-  n'écrit rien, même si l'écran du bloc est atteint autrement ;
-- **« Bloc suivant » repasse par la confirmation d'achat** : il n'existe aucun
-  chemin qui ouvre gratuitement le bloc d'après ;
+- **Aucun verrou financier** : `canUnlockBlock` ne consulte jamais le score ;
+  `submitAttempt` ouvre gratuitement un bloc non ouvert au lieu de refuser ;
+- **« Bloc suivant » ouvre directement** le bloc suivant, sans passage en
+  caisse ;
 - **les blocs sans quizz ne comptent pas** dans les dénominateurs : un module
-  reste terminable, et sa récompense atteignable. Ils restent lisibles, sans
-  achat ni progression.
+  reste terminable, et sa récompense atteignable. Ils restent lisibles.
 
 ## Hors ligne
 
@@ -96,8 +111,8 @@ page de cours s'ouvre sans réseau, comme le reste de l'application.
 - **Le globe embarqué à côté du lecteur** : le module affiche un lien « Voir sur
   la carte » qui ouvre l'atlas à l'année et au lieu du bloc. L'encart de carte
   synchrone en deux colonnes reste à construire.
-- **Questions générées par un modèle** : non utilisées. La qualité des énoncés
-  est celle d'un générateur à règles ; une passe de reformulation améliorerait
-  la formulation sans changer la véracité, déjà garantie par la phrase-preuve.
+- **Questions générées par un modèle** : la curation est assistée par agents,
+  puis contrôlée par le validateur. Celui-ci garantit la véracité (preuve
+  littérale), pas la pertinence absolue : une relecture humaine reste utile.
 - **Classement et anti-triche serveur** : tout est local. Un utilisateur peut
-  modifier son solde ; les plafonds de récompense limitent l'intérêt de le faire.
+  modifier son score ; les plafonds de récompense limitent l'intérêt de le faire.

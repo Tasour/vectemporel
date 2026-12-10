@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année Philippe Auguste meurt-il ?",
+      "options": [
+        "1223",
+        "1180",
+        "1185",
+        "1204"
+      ],
+      "answer": 0,
+      "evidence": "mort à Mantes le 14 juillet 1223",
+      "kind": "date",
+      "why": {
+        "1180": "1180 : c'est le début de son règne.",
+        "1185": "1185 : c'est le traité de Boves.",
+        "1204": "1204 : c'est la prise de la Normandie.",
+        "1223": "1223 : fin de quarante-trois ans de règne."
+      }
+    },
+    {
+      "question": "Quel moine donne à Philippe II le surnom d'« Auguste » ?",
+      "options": [
+        "Rigord",
+        "Guillaume Le Breton",
+        "Suger",
+        "Villehardouin"
+      ],
+      "answer": 0,
+      "evidence": "Le surnom d'« Auguste » lui est donné par le moine Rigord",
+      "kind": "person",
+      "why": {
+        "Rigord": "Rigord écrit sa chronique et forge le surnom.",
+        "Guillaume Le Breton": "Guillaume Le Breton l'appelle « le Magnanime ».",
+        "Suger": "Suger écrit l'histoire de Louis VI, un siècle avant.",
+        "Villehardouin": "Villehardouin raconte la quatrième croisade."
+      }
+    },
+    {
+      "question": "Quel traité de 1185 agrandit le domaine royal ?",
+      "options": [
+        "traité de Boves",
+        "Le traité de Verdun",
+        "Le traité de Chinon",
+        "Le traité de Paris"
+      ],
+      "answer": 0,
+      "evidence": "en juillet 1185 (traité de Boves)",
+      "kind": "event",
+      "why": {
+        "traité de Boves": "Boves apporte l'Artois, le Valois, Amiens et le Vermandois.",
+        "Le traité de Verdun": "Verdun partage l'Empire en 843.",
+        "Le traité de Chinon": "Chinon est imposé à Jean sans Terre en 1214.",
+        "Le traité de Paris": "Paris est signé en 1229 avec Raymond VII."
+      }
+    },
+    {
+      "question": "Quel titre Philippe Auguste substitue-t-il à Rex Francorum ?",
+      "options": [
+        "Rex Franciæ",
+        "Imperator Romanorum",
+        "Dux Francorum",
+        "Rex Alemannorum"
+      ],
+      "answer": 0,
+      "evidence": "Rex Franciæ, « roi de France », au lieu de Rex Francorum, « roi des Francs »",
+      "kind": "concept",
+      "why": {
+        "Rex Franciæ": "Rex Franciæ : le roi règne sur un territoire, la France.",
+        "Imperator Romanorum": "Imperator est le titre impérial.",
+        "Dux Francorum": "Rex Francorum est justement le titre abandonné.",
+        "Rex Alemannorum": "Dux Francorum est un titre ducal."
+      }
+    },
+    {
+      "question": "Quel pape reconnaît le titre de roi de France en 1205 ?",
+      "options": [
+        "Innocent III",
+        "Honorius III",
+        "Grégoire IX",
+        "Boniface VIII"
+      ],
+      "answer": 0,
+      "evidence": "titre qui sera reconnu par le pape Innocent III en juillet 1205",
+      "kind": "person",
+      "why": {
+        "Innocent III": "Innocent III, pape puissant, reconnaît le nouveau titre.",
+        "Honorius III": "Honorius III lui succède en 1216.",
+        "Grégoire IX": "Grégoire IX règne à partir de 1227.",
+        "Boniface VIII": "Boniface VIII affronte Philippe le Bel."
+      }
+    },
+    {
+      "question": "Qui est la mère de Philippe Auguste ?",
+      "options": [
+        "Adèle de Champagne",
+        "Aliénor d'Aquitaine",
+        "Blanche de Castille",
+        "Isabelle de Hainaut"
+      ],
+      "answer": 0,
+      "evidence": "Il est le fils héritier de Louis VII le Jeune et d'Adèle de Champagne.",
+      "kind": "person",
+      "why": {
+        "Adèle de Champagne": "Adèle de Champagne, troisième épouse de Louis VII.",
+        "Aliénor d'Aquitaine": "Aliénor d'Aquitaine est la première épouse, répudiée.",
+        "Blanche de Castille": "Blanche de Castille est sa belle-fille.",
+        "Isabelle de Hainaut": "Isabelle de Hainaut est son épouse."
+      }
+    },
+    {
+      "question": "Quelle chronique Guillaume Le Breton consacre-t-il à Philippe Auguste ?",
+      "options": [
+        "La Philippide",
+        "La Gesta Karoli",
+        "Les Grandes Chroniques",
+        "La Vie de Louis VI"
+      ],
+      "answer": 0,
+      "evidence": "Guillaume Le Breton le nomme « Philippe le Magnanime », dans sa chronique La Philippide",
+      "kind": "concept",
+      "why": {
+        "La Philippide": "La Philippide est une épopée latine à sa gloire.",
+        "La Gesta Karoli": "La Gesta Karoli concerne Charlemagne.",
+        "Les Grandes Chroniques": "Les Grandes Chroniques sont une compilation royale.",
+        "La Vie de Louis VI": "La Vie de Louis VI est écrite par Suger."
+      }
+    },
+    {
+      "question": "En quelle année Philippe Auguste naît-il ?",
+      "options": [
+        "1165",
+        "1180",
+        "1123",
+        "1223"
+      ],
+      "answer": 0,
+      "evidence": "né le 21 août 1165 à Paris",
+      "kind": "date",
+      "why": {
+        "1123": "1123 : c'est la mort de Louis VI.",
+        "1165": "1165 : il naît à Paris, sous Louis VII.",
+        "1180": "1180 : il devient roi à quinze ans.",
+        "1223": "1223 : c'est sa mort."
+      }
+    },
+    {
+      "question": "Dans quelle ville Philippe Auguste meurt-il ?",
+      "options": [
+        "Mantes",
+        "Paris",
+        "Fontainebleau",
+        "Reims"
+      ],
+      "answer": 0,
+      "evidence": "mort à Mantes le 14 juillet 1223",
+      "kind": "place",
+      "why": {
+        "Mantes": "Mantes, où il meurt en revenant d'une expédition.",
+        "Paris": "Paris est sa capitale et son lieu de naissance.",
+        "Fontainebleau": "Fontainebleau devient résidence royale plus tard.",
+        "Reims": "Reims est la ville du sacre."
+      }
+    },
+    {
+      "question": "Que Philippe Auguste demande-t-il à Guillaume Le Breton de faire de la chronique de Rigord ?",
+      "options": [
+        "expurger",
+        "La brûler",
+        "La traduire",
+        "La compléter"
+      ],
+      "answer": 0,
+      "evidence": "que Philippe II lui a demandé d'expurger, la jugeant moins laudative qu'il le souhaitait",
+      "kind": "concept",
+      "why": {
+        "expurger": "Il la fait expurger, jugeant Rigord trop peu flatteur.",
+        "La brûler": "Elle n'est pas détruite mais remaniée.",
+        "La traduire": "La traduction en français vient plus tard.",
+        "La compléter": "La continuation se fait après l'expurgation."
+      }
+    }
+  ]
+}

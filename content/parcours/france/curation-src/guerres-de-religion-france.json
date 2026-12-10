@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année commencent les guerres de Religion en France ?",
+      "o": [
+        "1562",
+        "1618",
+        "1585",
+        "1540"
+      ],
+      "a": 0,
+      "e": "les huit guerres civiles d'origine qui se sont succédé dans le royaume de France de 1562 à 1598",
+      "kind": "date",
+      "w": [
+        "1562 : le massacre de Wassy déclenche la première guerre.",
+        "1598 : c'est l'édit de Nantes, qui les clôt.",
+        "1585 : c'est le début de la huitième guerre.",
+        "1540 : c'est l'essor du calvinisme."
+      ]
+    },
+    {
+      "q": "Combien de guerres civiles de Religion la France connaît-elle ?",
+      "o": [
+        "Huit",
+        "Trois",
+        "Douze",
+        "Vingt"
+      ],
+      "a": 0,
+      "e": "on appelle guerres de Religion les huit guerres civiles d'origine",
+      "kind": "number",
+      "w": [
+        "Huit guerres, entrecoupées de paix précaires.",
+        "Trois serait très en dessous de la réalité.",
+        "Douze dépasse le compte habituel.",
+        "Vingt n'a aucun fondement."
+      ]
+    },
+    {
+      "q": "Qui lance le calvinisme dont se réclament les protestants français ?",
+      "o": [
+        "Jean Calvin",
+        "Martin Luther",
+        "Théodore de Bèze",
+        "Ulrich Zwingli"
+      ],
+      "a": 0,
+      "e": "ne se développe que dans les années 1540 avec le calvinisme, lancé par le Français Jean Calvin",
+      "kind": "person",
+      "w": [
+        "Calvin, Français réfugié à Genève, organise les réformés.",
+        "Luther est l'initiateur de la Réforme allemande.",
+        "Bèze succède à Calvin à Genève.",
+        "Zwingli réforme Zurich."
+      ]
+    },
+    {
+      "q": "Quel parti catholique veut empêcher Henri de Navarre de régner ?",
+      "o": [
+        "Ligue catholique",
+        "Sainte Ligue de Cambrai",
+        "Concile de Trente",
+        "Parlement de Paris"
+      ],
+      "a": 0,
+      "e": "il s'agit pour la faction catholique devenue un parti (la Ligue catholique)",
+      "kind": "concept",
+      "w": [
+        "La Ligue catholique s'oppose à un roi protestant.",
+        "La Ligue de Cambrai est une alliance de 1508.",
+        "Trente est un concile, pas un parti.",
+        "Le Parlement enregistre les édits mais ne combat pas."
+      ]
+    },
+    {
+      "q": "Quel chef protestant doit devenir roi à la mort d'Henri III ?",
+      "o": [
+        "Henri de Navarre",
+        "Henri de Guise",
+        "Jacques Clément",
+        "Henri III"
+      ],
+      "a": 0,
+      "e": "d'empêcher Henri de Navarre, chef de la faction protestante, de devenir roi de France",
+      "kind": "person",
+      "w": [
+        "Henri de Navarre devient Henri IV en 1589.",
+        "Henri de Guise dirige la Ligue catholique.",
+        "Jacques Clément assassine Henri III.",
+        "Henri III est le roi assassiné."
+      ]
+    },
+    {
+      "q": "Qui assassine Henri III en 1589 ?",
+      "o": [
+        "Jacques Clément",
+        "Jean de Luxembourg",
+        "Ravaillac",
+        "Biron"
+      ],
+      "a": 0,
+      "e": "Après l'assassinat du roi en 1589 par Jacques Clément, un frère mendiant, catholique radical",
+      "kind": "person",
+      "w": [
+        "Jacques Clément, moine ligueur, poignarde Henri III.",
+        "Jean de Luxembourg est un seigneur du XVe siècle.",
+        "Ravaillac tue Henri IV en 1610.",
+        "Biron est un maréchal exécuté en 1602."
+      ]
+    },
+    {
+      "q": "En quelle année Henri IV se convertit-il au catholicisme ?",
+      "o": [
+        "1593",
+        "1589",
+        "1598",
+        "1572"
+      ],
+      "a": 0,
+      "e": "Ce n'est cependant qu'après sa conversion au catholicisme (1593)",
+      "kind": "date",
+      "w": [
+        "1593 : « Paris vaut bien une messe ».",
+        "1589 : il devient roi, encore protestant.",
+        "1598 : c'est l'édit de Nantes.",
+        "1572 : c'est la Saint-Barthélemy."
+      ]
+    },
+    {
+      "q": "Quel duc Henri IV vainc-il à Nantes en mars 1598 ?",
+      "o": [
+        "duc de Mercœur",
+        "Le duc de Guise",
+        "Le duc de Mayenne",
+        "Le duc de Sully"
+      ],
+      "a": 0,
+      "e": "vainqueur le 28 mars 1598 du duc de Mercœur retranché dans Nantes",
+      "kind": "person",
+      "w": [
+        "Mercœur, chef ligueur breton, capitule en 1598.",
+        "Guise est le fondateur de la Ligue.",
+        "Mayenne dirige la Ligue après 1588.",
+        "Sully est son ministre, pas un adversaire."
+      ]
+    },
+    {
+      "q": "Qui exerce la régence pendant les premières guerres de Religion ?",
+      "o": [
+        "Catherine de Médicis",
+        "Anne d'Autriche",
+        "Blanche de Castille",
+        "Marie de Médicis"
+      ],
+      "a": 0,
+      "e": "L'affaiblissement du pouvoir royal après la mort d'Henri II, sous la régence de Catherine de Médicis",
+      "kind": "person",
+      "w": [
+        "Catherine de Médicis gouverne au nom de Charles IX.",
+        "Anne d'Autriche est régente en 1643.",
+        "Blanche de Castille est régente en 1226.",
+        "Marie de Médicis est régente en 1610."
+      ]
+    },
+    {
+      "q": "Quelle famille dirige la faction catholique la plus extrême ?",
+      "o": [
+        "Guise",
+        "Montmorency",
+        "Condé",
+        "Coligny"
+      ],
+      "a": 0,
+      "e": "notamment la famille de Guise qui dirige la faction catholique",
+      "kind": "person",
+      "w": [
+        "Les Guise animent la Ligue catholique.",
+        "Les Montmorency comptent des catholiques modérés et des protestants.",
+        "Les Condé sont protestants.",
+        "Les Coligny sont protestants."
+      ]
+    }
+  ]
+}

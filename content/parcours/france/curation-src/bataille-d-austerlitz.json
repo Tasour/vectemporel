@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année se déroule la bataille d'Austerlitz ?",
+      "o": [
+        "1805",
+        "1804",
+        "1806",
+        "1812"
+      ],
+      "a": 0,
+      "e": "s'est déroulé le lundi 2 décembre 1805 entre Brünn et Austerlitz",
+      "kind": "date",
+      "w": [
+        "1805 : Austerlitz, un an après le sacre.",
+        "1804 : c'est le sacre de Napoléon.",
+        "1806 : c'est Iéna.",
+        "1812 : c'est la campagne de Russie."
+      ]
+    },
+    {
+      "q": "Dans quelle région se trouve le site d'Austerlitz ?",
+      "o": [
+        "La Moravie",
+        "La Bohême",
+        "La Saxe",
+        "La Bavière"
+      ],
+      "a": 0,
+      "e": "dans le sud de la Moravie (alors une possession autrichienne, aujourd'hui en Tchéquie)",
+      "kind": "place",
+      "w": [
+        "Le sud de la Moravie, aujourd'hui en Tchéquie.",
+        "La Bohême est plus à l'ouest.",
+        "La Saxe est au nord.",
+        "La Bavière est alliée de Napoléon."
+      ]
+    },
+    {
+      "q": "Quel empereur d'Autriche combat à Austerlitz ?",
+      "o": [
+        "François Ier",
+        "Léopold II",
+        "Joseph II",
+        "Charles Quint"
+      ],
+      "a": 0,
+      "e": "aux troupes de François Ier, empereur d'Autriche et du Saint-Empire romain germanique",
+      "kind": "person",
+      "w": [
+        "François Ier d'Autriche est présent au combat.",
+        "Léopold II meurt en 1792.",
+        "Joseph II meurt en 1790.",
+        "Charles Quint règne au XVIe siècle."
+      ]
+    },
+    {
+      "q": "Quel tsar commande les forces russes à Austerlitz ?",
+      "o": [
+        "Alexandre Ier",
+        "Nicolas Ier",
+        "Paul Ier",
+        "Alexandre II"
+      ],
+      "a": 0,
+      "e": "et aux forces russes d'Alexandre Ier, tsar de Russie",
+      "kind": "person",
+      "w": [
+        "Alexandre Ier est présent sur le champ de bataille.",
+        "Nicolas Ier règne à partir de 1825.",
+        "Paul Ier est assassiné en 1801.",
+        "Alexandre II règne à partir de 1855."
+      ]
+    },
+    {
+      "q": "Quel surnom donne-t-on à Austerlitz ?",
+      "o": [
+        "bataille des Trois Empereurs",
+        "La bataille des Nations",
+        "La bataille des Pyramides",
+        "La bataille du Soleil"
+      ],
+      "a": 0,
+      "e": "d'où son surnom de « bataille des Trois Empereurs »",
+      "kind": "concept",
+      "w": [
+        "Trois empereurs sont présents : Napoléon, François Ier et Alexandre Ier.",
+        "La bataille des Nations est Leipzig, en 1813.",
+        "Les Pyramides sont une victoire égyptienne de 1798.",
+        "Aucun surnom solaire n'est employé."
+      ]
+    },
+    {
+      "q": "Quelle paix l'Autriche doit-elle signer après Austerlitz ?",
+      "o": [
+        "La paix de Presbourg",
+        "La paix de Tilsit",
+        "La paix de Vienne",
+        "La paix de Schönbrunn"
+      ],
+      "a": 0,
+      "e": "obligeant l'Autriche à signer la paix de Presbourg",
+      "kind": "event",
+      "w": [
+        "Presbourg, en décembre 1805, sanctionne la défaite autrichienne.",
+        "Tilsit, en 1807, concerne la Russie et la Prusse.",
+        "La paix de Vienne date de 1809.",
+        "Schönbrunn date de 1809 également."
+      ]
+    },
+    {
+      "q": "Combien d'hommes compte la Grande Armée en novembre 1805 ?",
+      "o": [
+        "Environ 200 000",
+        "Environ 50 000",
+        "Environ 600 000",
+        "Environ 80 000"
+      ],
+      "a": 0,
+      "e": "la Grande Armée française, forte d'environ 200 000 hommes",
+      "kind": "number",
+      "w": [
+        "Environ 200 000 hommes au départ de la campagne.",
+        "50 000 serait trop peu pour cette offensive.",
+        "600 000 correspond à la campagne de Russie.",
+        "80 000 est l'effectif réellement engagé à Austerlitz."
+      ]
+    },
+    {
+      "q": "Quelle bataille navale laisse le Royaume-Uni maître des mers en 1805 ?",
+      "o": [
+        "Trafalgar",
+        "Aboukir",
+        "Copenhague",
+        "Sainte-Hélène"
+      ],
+      "a": 0,
+      "e": "Victorieux sur mer à la bataille de Trafalgar en octobre 1805",
+      "kind": "event",
+      "w": [
+        "Trafalgar consacre la supériorité navale britannique.",
+        "Aboukir a lieu en 1798.",
+        "Copenhague est bombardée en 1807.",
+        "Sainte-Hélène est le lieu d'exil de Napoléon."
+      ]
+    },
+    {
+      "q": "Que font les Français le 13 novembre 1805 ?",
+      "o": [
+        "Pénétrèrent dans la ville sans rencontrer de résistance",
+        "Assiègent Vienne",
+        "Signent un armistice",
+        "Se replient sur Brünn"
+      ],
+      "a": 0,
+      "e": "le 13 novembre 1805, les Français pénétrèrent dans la ville sans rencontrer de résistance",
+      "kind": "place",
+      "w": [
+        "Vienne est occupée sans combat avant Austerlitz.",
+        "Berlin est prise en 1806.",
+        "Munich est une alliée bavaroise.",
+        "Prague n'est pas occupée en 1805."
+      ]
+    },
+    {
+      "q": "Où la manœuvre d'Austerlitz est-elle enseignée ?",
+      "o": [
+        "les académies militaires",
+        "Dans les écoles primaires",
+        "Dans les séminaires",
+        "Dans les écoles de commerce"
+      ],
+      "a": 0,
+      "e": "sont considérées comme un chef-d'œuvre tactique de Napoléon Ier, enseignée dans toutes les académies militaires au monde",
+      "kind": "concept",
+      "w": [
+        "La manœuvre est étudiée comme modèle tactique.",
+        "L'école primaire n'enseigne pas la tactique.",
+        "Les séminaires forment des clercs.",
+        "Les écoles de commerce étudient d'autres matières."
+      ]
+    }
+  ]
+}

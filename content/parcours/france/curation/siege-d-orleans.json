@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année Jeanne d'Arc sauve-t-elle Orléans ?",
+      "options": [
+        "1429",
+        "1428",
+        "1430",
+        "1431"
+      ],
+      "answer": 0,
+      "evidence": "est sauvée dans les premiers jours de mai 1429 par l'intervention de Jeanne d'Arc",
+      "kind": "date",
+      "why": {
+        "1428": "1428 : c'est le début du siège.",
+        "1429": "1429 : Orléans est délivrée en mai.",
+        "1430": "1430 : Jeanne est capturée à Compiègne.",
+        "1431": "1431 : elle est brûlée à Rouen."
+      }
+    },
+    {
+      "question": "Qui défend Orléans pendant le siège ?",
+      "options": [
+        "Jean d'Orléans",
+        "Robert de Baudricourt",
+        "La Hire",
+        "Charles VII"
+      ],
+      "answer": 0,
+      "evidence": "La ville, défendue par Jean d'Orléans",
+      "kind": "person",
+      "why": {
+        "Jean d'Orléans": "Jean d'Orléans, dit le Bâtard, organise la défense.",
+        "Robert de Baudricourt": "Baudricourt envoie Jeanne vers le roi.",
+        "La Hire": "La Hire est un capitaine, arrivé avec les secours.",
+        "Charles VII": "Charles VII est le dauphin, à Chinon."
+      }
+    },
+    {
+      "question": "Quel fleuve Orléans protège-t-elle en tant que verrou ?",
+      "options": [
+        "La Loire",
+        "La Seine",
+        "La Garonne",
+        "Le Rhône"
+      ],
+      "answer": 0,
+      "evidence": "Les Anglais sont près de prendre Orléans, verrou sur la Loire protégeant le sud de la France.",
+      "kind": "place",
+      "why": {
+        "La Loire": "La Loire sert de frontière entre zones française et anglaise.",
+        "La Seine": "La Seine traverse Paris et la Normandie anglaises.",
+        "La Garonne": "La Garonne est au cœur de l'Aquitaine anglaise.",
+        "Le Rhône": "Le Rhône borde le royaume, au sud-est."
+      }
+    },
+    {
+      "question": "Combien d'habitants compte Orléans au moment du siège ?",
+      "options": [
+        "20000",
+        "5000",
+        "50000",
+        "100000"
+      ],
+      "answer": 0,
+      "evidence": "Orléans (comptant 20000 habitants et puissamment fortifiée)",
+      "kind": "date",
+      "why": {
+        "5000": "2000 serait une petite bourgade.",
+        "20000": "20000 habitants, une des plus grandes villes du royaume.",
+        "50000": "50000 dépasse la population réelle.",
+        "100000": "100000 correspondrait à Paris."
+      }
+    },
+    {
+      "question": "Quelle autre ville, avec Orléans, garde un pont sur la Loire ?",
+      "options": [
+        "Angers",
+        "Tours",
+        "Blois",
+        "Chinon"
+      ],
+      "answer": 0,
+      "evidence": "Angers (défendu par son château et appartenant à René d'Anjou",
+      "kind": "place",
+      "why": {
+        "Angers": "Angers, défendu par son château, appartient à René d'Anjou.",
+        "Tours": "Tours est une ville royale, sans pont fortifié comparable.",
+        "Blois": "Blois est une résidence royale.",
+        "Chinon": "Chinon est un château sur la Vienne."
+      }
+    },
+    {
+      "question": "Quel bourg beauceron est pris par les Anglais en juillet 1428 ?",
+      "options": [
+        "Patay",
+        "Baugé",
+        "Meung",
+        "Beaugency"
+      ],
+      "answer": 0,
+      "evidence": "de la prise par les Anglais de nombreux bourgs beaucerons entre Orléans et Paris, comme Angerville, Toury, Artenay ou Patay",
+      "kind": "place",
+      "why": {
+        "Patay": "Patay est pris en 1428, puis repris en 1429.",
+        "Baugé": "Baugé est une victoire française de 1421.",
+        "Meung": "Meung est sur la Loire, pris plus tard.",
+        "Beaugency": "Beaugency est assiégé en 1429."
+      }
+    },
+    {
+      "question": "Quel pont d'Orléans est partiellement détruit pour la défense ?",
+      "options": [
+        "pont des Tourelles",
+        "Le pont de pierre",
+        "Le pont Royal",
+        "Le pont George-V"
+      ],
+      "answer": 0,
+      "evidence": "par la démolition d'une arche du pont des Tourelles",
+      "kind": "place",
+      "why": {
+        "pont des Tourelles": "Une arche du pont des Tourelles est abattue en 1428.",
+        "Le pont de pierre": "Le pont de pierre est un nom générique.",
+        "Le pont Royal": "Le pont Royal date du XVIIe siècle.",
+        "Le pont George-V": "Le pont George-V date du XVIIIe siècle."
+      }
+    },
+    {
+      "question": "Où Jeanne d'Arc rencontre-t-elle le roi en février 1429 ?",
+      "options": [
+        "Chinon",
+        "Orléans",
+        "Vaucouleurs",
+        "Reims"
+      ],
+      "answer": 0,
+      "evidence": "Jeanne arrive à Chinon vraisemblablement le 23 février 1429 afin d'y rencontrer le roi",
+      "kind": "place",
+      "why": {
+        "Chinon": "Chinon, où le dauphin séjourne.",
+        "Orléans": "Orléans est encore assiégée.",
+        "Vaucouleurs": "Vaucouleurs est son point de départ.",
+        "Reims": "Reims est la ville du sacre, plus tard."
+      }
+    },
+    {
+      "question": "Quel effet l'intervention de Jeanne a-t-elle sur la guerre ?",
+      "options": [
+        "renverse le cours de la guerre",
+        "Elle suspend les combats",
+        "Elle met fin à la guerre",
+        "Elle déplace le front en Flandre"
+      ],
+      "answer": 0,
+      "evidence": "par l'intervention de Jeanne d'Arc, qui renverse le cours de la guerre",
+      "kind": "concept",
+      "why": {
+        "renverse le cours de la guerre": "La levée du siège relance le camp français.",
+        "Elle suspend les combats": "Les combats continuent après mai 1429.",
+        "Elle met fin à la guerre": "La guerre ne s'achève qu'en 1453.",
+        "Elle déplace le front en Flandre": "Le front reste sur la Loire puis en Normandie."
+      }
+    },
+    {
+      "question": "Quelle place le siège d'Orléans occupe-t-il dans la guerre de Cent Ans ?",
+      "options": [
+        "Un épisode majeur",
+        "Un incident secondaire",
+        "Le dernier combat",
+        "Une trêve"
+      ],
+      "answer": 0,
+      "evidence": "Le siège d’Orléans est un épisode majeur de la guerre de Cent Ans.",
+      "kind": "concept",
+      "why": {
+        "Un épisode majeur": "C'est le tournant de la seconde phase du conflit.",
+        "Un incident secondaire": "L'épisode engage le sort du royaume.",
+        "Le dernier combat": "La guerre dure encore vingt-quatre ans.",
+        "Une trêve": "Ce n'est pas une trêve mais un siège."
+      }
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Qui commande la coalition gauloise vaincue à Alésia ?",
+      "o": [
+        "Vercingétorix",
+        "Bituitos",
+        "Arioviste",
+        "Divico"
+      ],
+      "a": 0,
+      "e": "Le siège d'Alésia est une bataille décisive de la fin de la guerre des Gaules qui voit la défaite d'une coalition de peuples gaulois menée par Vercingétorix face à l'armée romaine de Jules César.",
+      "kind": "person",
+      "w": [
+        "Vercingétorix fédère les peuples gaulois révoltés contre César.",
+        "Bituitos est un roi arverne vaincu en -121, bien avant Alésia.",
+        "Arioviste est un chef suève germanique, adversaire de César en 58.",
+        "Divico est un chef helvète, actif en 58 av. J.-C."
+      ]
+    },
+    {
+      "q": "En quelle année av. J.-C. la révolte menée par Vercingétorix éclate-t-elle ?",
+      "o": [
+        "52",
+        "51",
+        "58",
+        "46"
+      ],
+      "a": 0,
+      "e": "Cependant, malgré la force logistique et militaire de Rome, les peuples celtiques, par le biais de diverses coalitions, se révoltent à plusieurs reprises et, en 52, le chef arverne Vercingétorix rassemble de nombreux peuples du centre de la Gaule.",
+      "kind": "date",
+      "w": [
+        "52 av. J.-C. : la révolte générale suit le massacre de commerçants romains à Cenabum.",
+        "51 av. J.-C. : dernière année de résistance, après Alésia.",
+        "58 av. J.-C. : début de la guerre, contre les Helvètes puis Arioviste.",
+        "46 av. J.-C. : année du triomphe de César et de la mort de Vercingétorix."
+      ]
+    },
+    {
+      "q": "À quoi sert la ligne de fortifications tournée vers l'extérieur ?",
+      "o": [
+        "Repousser une éventuelle armée de secours",
+        "Empêcher la sortie des assiégés",
+        "Abriter les quartiers d'hiver",
+        "Protéger les machines de siège"
+      ],
+      "a": 0,
+      "e": "Dès le début du siège, César entreprend d'ériger un large double réseau de fortifications autour de l'établissement fortifié, pour investir la place d'une part et pour repousser une éventuelle armée de secours ou une tentative de sortie des assiégés d'autre part.",
+      "kind": "concept",
+      "w": [
+        "C'est le rôle de la ligne extérieure, face à l'armée gauloise de secours.",
+        "C'est le rôle de la ligne intérieure, tournée vers l'oppidum.",
+        "Les légions ne sont pas là pour hiverner mais pour tenir le siège.",
+        "Les machines sont à l'intérieur du dispositif, pas protégées par lui."
+      ]
+    },
+    {
+      "q": "Comment nomme-t-on le siège passif par encerclement pratiqué à Alésia ?",
+      "o": [
+        "Investissement",
+        "Assaut frontal",
+        "Blocus naval",
+        "Guerre de tranchées"
+      ],
+      "a": 0,
+      "e": "Il met ainsi en place un dispositif de siège passif, fondé sur l'encerclement et non sur l'attaque directe des murs : on parle alors d'« investissement ».",
+      "kind": "concept",
+      "w": [
+        "L'investissement enserre la place sans attaquer les murs : on affame les assiégés.",
+        "L'assaut frontal est justement ce que César évite en construisant ses lignes.",
+        "Aucun blocus naval n'est possible : Alésia est un oppidum de hauteur.",
+        "La guerre de tranchées est une image moderne, pas le vocabulaire romain."
+      ]
+    },
+    {
+      "q": "Quelle est la longueur cumulée des fortifications élevées par César ?",
+      "o": [
+        "35 kilomètres",
+        "12 kilomètres",
+        "80 kilomètres",
+        "150 kilomètres"
+      ],
+      "a": 0,
+      "e": "Longues d'environ 35 kilomètres cumulés, ces défenses sont composées d'une série de talus en mottes de gazon, de fossés, de palissades et de tours, de pièges destinés à briser les charges de piétons et de cavalerie et témoignent des compétences du génie romain.",
+      "kind": "number",
+      "w": [
+        "Environ 35 kilomètres de talus, fossés, palissades et tours entourent l'oppidum.",
+        "12 kilomètres correspondent à la seule ligne intérieure, pas à l'ensemble.",
+        "80 kilomètres dépassent largement le périmètre du site.",
+        "150 kilomètres correspondent à un front d'armée, pas à ce siège."
+      ]
+    },
+    {
+      "q": "Dans quelle commune les historiens situent-ils Alésia ?",
+      "o": [
+        "Alise-Sainte-Reine",
+        "Chaux-des-Crotenay",
+        "Bibracte",
+        "Gergovie"
+      ],
+      "a": 0,
+      "e": "Alésia, « oppidum des Mandubiens » selon Jules César, est située par les historiens dans la commune d'Alise-Sainte-Reine (en Côte-d'Or).",
+      "kind": "place",
+      "w": [
+        "Alise-Sainte-Reine, en Côte-d'Or, fait consensus depuis les fouilles des années 1990.",
+        "Chaux-des-Crotenay, dans le Jura, est la thèse minoritaire défendue par André Berthier.",
+        "Bibracte est le site du Mont-Beuvray, capitale des Éduens.",
+        "Gergovie est le plateau auvergnat de la victoire de Vercingétorix."
+      ]
+    },
+    {
+      "q": "Quel site du Jura est l'alternative à Alise-Sainte-Reine dans la querelle sur Alésia ?",
+      "o": [
+        "Chaux-des-Crotenay",
+        "Bibracte",
+        "Gergovie",
+        "Avaricum"
+      ],
+      "a": 0,
+      "e": "Si plusieurs centaines de sites ont été proposés comme emplacement d'Alésia, au cours du dernier quart du XXe siècle la querelle a principalement porté, au niveau universitaire, scientifique et médiatique, sur deux sites : celui d'Alise-Sainte-Reine en Côte-d'Or et celui de Chaux-des-Crotenay/Syam dans le Jura.",
+      "kind": "place",
+      "w": [
+        "Chaux-des-Crotenay/Syam, dans le Jura, est la thèse défendue par André Berthier.",
+        "Bibracte est le site du Mont-Beuvray, capitale des Éduens.",
+        "Gergovie est le plateau auvergnat de la victoire de Vercingétorix.",
+        "Avaricum est Bourges, prise par César en 52 av. J.-C."
+      ]
+    },
+    {
+      "q": "Que décide Vercingétorix le lendemain de l'échec de l'armée de secours ?",
+      "o": [
+        "Se rendre",
+        "Fuir vers la Germanie",
+        "Attaquer de nuit",
+        "Négocier avec Pompée"
+      ],
+      "a": 0,
+      "e": "Le lendemain, Vercingétorix décide de se rendre.",
+      "kind": "event",
+      "w": [
+        "L'armée de secours dispersée, il se livre pour mettre fin au siège.",
+        "Aucune fuite n'a lieu : l'oppidum est bouclé par les lignes romaines.",
+        "Aucune sortie nocturne n'est décrite : la reddition est immédiate.",
+        "Pompée est à Rome : il ne prend aucune part au siège."
+      ]
+    },
+    {
+      "q": "Que marque la défaite d'Alésia dans l'histoire de la Gaule ?",
+      "o": [
+        "La fin de toute résistance organisée",
+        "Le début de la guerre civile romaine",
+        "La conquête de la Bretagne insulaire",
+        "La fin de la République romaine"
+      ],
+      "a": 0,
+      "e": "La défaite d'Alésia marque la fin de toute résistance organisée à la domination romaine en Gaule.",
+      "kind": "concept",
+      "w": [
+        "Après Alésia, aucune coalition gauloise d'ampleur ne se reforme.",
+        "La guerre civile commence en 49, après le passage du Rubicon.",
+        "La Bretagne insulaire n'est envahie qu'en 43 apr. J.-C.",
+        "La République s'achève en 27 av. J.-C., avec Auguste."
+      ]
+    },
+    {
+      "q": "Dans quelle prison Vercingétorix est-il détenu après Alésia ?",
+      "o": [
+        "La prison Mamertine",
+        "La roche Tarpéienne",
+        "Le Capitole",
+        "Le Circus Maximus"
+      ],
+      "a": 0,
+      "e": "De son côté, Vercingétorix, captif, est incarcéré durant six ans dans la prison Mamertine et probablement exécuté après le triomphe de son vainqueur qui se déroulera en 46 av.",
+      "kind": "place",
+      "w": [
+        "La prison Mamertine, au pied du Capitole, sert aux captifs illustres.",
+        "La roche Tarpéienne est une falaise d'où l'on précipitait les traîtres.",
+        "Le Capitole est le temple de Jupiter, pas une geôle.",
+        "Le Circus Maximus accueille les courses, pas les prisonniers."
+      ]
+    }
+  ]
+}

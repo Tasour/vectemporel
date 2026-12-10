@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelles dates encadrent la bataille de Verdun ?",
+      "o": [
+        "21 février 1916",
+        "1er juillet 1916",
+        "1914",
+        "4 juin 1916"
+      ],
+      "a": 0,
+      "e": "s'est déroulée du 21 février 1916- au 18 décembre 1916 dans la région de Verdun en Meuse",
+      "kind": "event",
+      "w": [
+        "Dix mois de bataille en 1916.",
+        "Juillet-novembre 1916 est la Somme.",
+        "1914-1918 est toute la guerre.",
+        "Juin-septembre 1916 est l'offensive Broussilov."
+      ]
+    },
+    {
+      "q": "Dans quel département se trouve Verdun ?",
+      "o": [
+        "Meuse",
+        "La Marne",
+        "La Somme",
+        "Le Pas-de-Calais"
+      ],
+      "a": 0,
+      "e": "dans la région de Verdun en Meuse",
+      "kind": "place",
+      "w": [
+        "Verdun est en Meuse.",
+        "La Marne voit les batailles de 1914 et 1918.",
+        "La Somme accueille l'offensive de 1916.",
+        "Le Pas-de-Calais relève du front nord."
+      ]
+    },
+    {
+      "q": "Quelle offensive russe soulage Verdun en 1916 ?",
+      "o": [
+        "L'offensive Broussilov",
+        "L'offensive Kerenski",
+        "La bataille du lac Narotch",
+        "L'offensive Galice"
+      ],
+      "a": 0,
+      "e": "l'armée russe est engagée dans l'offensive Broussilov, la plus grande offensive de toute la guerre de l'armée tsariste",
+      "kind": "event",
+      "w": [
+        "Broussilov contraint l'Allemagne à retirer des divisions.",
+        "Kerenski a lieu en 1917.",
+        "Narotch est un échec de 1916.",
+        "La Galice concerne 1914-1915."
+      ]
+    },
+    {
+      "q": "Quel général français commande à Verdun en 1916 ?",
+      "o": [
+        "Pétain",
+        "Nivelle",
+        "Foch",
+        "Joffre"
+      ],
+      "a": 0,
+      "e": "ce qui contribue à l'importance symbolique de cette bataille et à la renommée du général Pétain",
+      "kind": "person",
+      "w": [
+        "Pétain organise la défense et la rotation.",
+        "Nivelle lui succède en mai 1916.",
+        "Foch commande plus au nord.",
+        "Joffre est commandant en chef jusqu'en décembre 1916."
+      ]
+    },
+    {
+      "q": "Quel général reprend le fort de Douaumont ?",
+      "o": [
+        "Nivelle",
+        "Foch",
+        "Mangin",
+        "Castelnau"
+      ],
+      "a": 0,
+      "e": "C'est au général Nivelle, qui remplace Pétain à partir du 1 mai 1916-, que revient le mérite de l'enrayement définitif",
+      "kind": "person",
+      "w": [
+        "Nivelle conduit la reconquête d'octobre-novembre 1916.",
+        "Pétain part commander le groupe d'armées.",
+        "Mangin est son subordonné.",
+        "Castelnau est chef d'état-major."
+      ]
+    },
+    {
+      "q": "Quel fort est repris en 1916 avec Douaumont ?",
+      "o": [
+        "fort de Vaux",
+        "Le fort de Souville",
+        "Le fort de Douaumont",
+        "Le fort de Troyon"
+      ],
+      "a": 0,
+      "e": "avec la récupération du fort de Douaumont et du fort de Vaux",
+      "kind": "place",
+      "w": [
+        "Vaux est repris en novembre 1916.",
+        "Souville n'est pas repris à cette date.",
+        "Douaumont est cité avec Vaux.",
+        "Troyon reste français."
+      ]
+    },
+    {
+      "q": "Quel pourcentage des poilus passe par Verdun ?",
+      "o": [
+        "70 %",
+        "20 %",
+        "50 %",
+        "90 %"
+      ],
+      "a": 0,
+      "e": "l'armée française fait passer à Verdun, par rotation, 70 % de ses poilus",
+      "kind": "number",
+      "w": [
+        "70 % de l'armée française y passe.",
+        "20 % sous-estime la rotation.",
+        "50 % reste en dessous du chiffre.",
+        "90 % dépasse la réalité."
+      ]
+    },
+    {
+      "q": "Quelle autre bataille de 1916 est encore plus sanglante ?",
+      "o": [
+        "La bataille de la Somme",
+        "La bataille de la Marne",
+        "La bataille d'Ypres",
+        "La bataille de Champagne"
+      ],
+      "a": 0,
+      "e": "les armées britannique et française sont engagées dans la bataille de la Somme, encore plus sanglante",
+      "kind": "event",
+      "w": [
+        "La Somme coûte plus d'un million de pertes.",
+        "La Marne date de 1914 et 1918.",
+        "Ypres connaît plusieurs batailles.",
+        "La Champagne connaît des offensives en 1915."
+      ]
+    },
+    {
+      "q": "Quel objectif l'historiographie récente attribue-t-elle aux Allemands ?",
+      "o": [
+        "Prendre le saillant de Verdun",
+        "Détruire l'économie française",
+        "Couper Paris du front",
+        "Ouvrir la route de Lyon"
+      ],
+      "a": 0,
+      "e": "l'objectif allemand était plus simplement de prendre le saillant de Verdun",
+      "kind": "concept",
+      "w": [
+        "La thèse de l'attrition serait une justification après coup.",
+        "Aucun objectif économique n'est retenu.",
+        "Paris n'est pas visée directement.",
+        "Lyon est très loin du front."
+      ]
+    },
+    {
+      "q": "À quelle bataille les Allemands comparent-ils Verdun ?",
+      "o": [
+        "Stalingrad",
+        "Waterloo",
+        "Austerlitz",
+        "Sedan"
+      ],
+      "a": 0,
+      "e": "jugée a posteriori par les Allemands comme de même nature que la victoire de l'Armée rouge dans la bataille de Stalingrad",
+      "kind": "event",
+      "w": [
+        "Stalingrad sert de point de comparaison mémoriel.",
+        "Waterloo date de 1815.",
+        "Austerlitz date de 1805.",
+        "Sedan date de 1870."
+      ]
+    }
+  ]
+}

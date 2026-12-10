@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Quand a lieu la cérémonie du sacre de Napoléon ?",
+      "options": [
+        "2 décembre 1804",
+        "Le 18 mai 1804",
+        "Le 4 mai 1804",
+        "Le 2 décembre 1805"
+      ],
+      "answer": 0,
+      "evidence": "a lieu, le dimanche 2 décembre 1804, à Notre-Dame de Paris",
+      "kind": "event",
+      "why": {
+        "2 décembre 1804": "2 décembre 1804 : sacre à Notre-Dame.",
+        "Le 18 mai 1804": "18 mai 1804 : proclamation de l'Empire.",
+        "Le 4 mai 1804": "4 mai 1804 : sénatus-consulte promulgué.",
+        "Le 2 décembre 1805": "2 décembre 1805 : Austerlitz."
+      }
+    },
+    {
+      "question": "Où le sacre est-il célébré ?",
+      "options": [
+        "À Notre-Dame de Paris",
+        "À Reims",
+        "À Saint-Denis",
+        "Aux Invalides"
+      ],
+      "answer": 0,
+      "evidence": "à Notre-Dame de Paris",
+      "kind": "place",
+      "why": {
+        "À Notre-Dame de Paris": "Notre-Dame accueille la cérémonie, une première depuis Henri IV.",
+        "À Reims": "Reims est la ville traditionnelle des sacres.",
+        "À Saint-Denis": "Saint-Denis abrite les tombeaux royaux.",
+        "Aux Invalides": "Les Invalides accueillent le tombeau de Napoléon."
+      }
+    },
+    {
+      "question": "Quel pape officie au sacre ?",
+      "options": [
+        "Pie VII",
+        "Léon XII",
+        "Grégoire XVI",
+        "Pie IX"
+      ],
+      "answer": 0,
+      "evidence": "La cérémonie religieuse du sacre, officiée par le pape Pie VII",
+      "kind": "person",
+      "why": {
+        "Pie VII": "Pie VII vient à Paris pour la cérémonie.",
+        "Léon XII": "Pie VI meurt en 1799.",
+        "Grégoire XVI": "Léon XII est pape à partir de 1823.",
+        "Pie IX": "Grégoire XVI règne à partir de 1831."
+      }
+    },
+    {
+      "question": "Quand Napoléon est-il proclamé empereur des Français ?",
+      "options": [
+        "18 mai 1804",
+        "Le 2 décembre 1804",
+        "Le 4 mai 1804",
+        "En 1805"
+      ],
+      "answer": 0,
+      "evidence": "sous le titre de Napoléon du 18 mai 1804",
+      "kind": "event",
+      "why": {
+        "18 mai 1804": "18 mai 1804 : proclamation par le Sénat.",
+        "Le 2 décembre 1804": "2 décembre 1804 : c'est le sacre.",
+        "Le 4 mai 1804": "4 mai 1804 : sénatus-consulte adopté.",
+        "En 1805": "1805 : année d'Austerlitz."
+      }
+    },
+    {
+      "question": "Quel peintre immortalise la cérémonie ?",
+      "options": [
+        "Jacques-Louis David",
+        "Jean-Antoine Gros",
+        "François Gérard",
+        "Ingres"
+      ],
+      "answer": 0,
+      "evidence": "le peintre Jacques-Louis David en fait deux tableaux",
+      "kind": "person",
+      "why": {
+        "Jacques-Louis David": "David peint Le Sacre de Napoléon.",
+        "Jean-Antoine Gros": "Gros peint les batailles napoléoniennes.",
+        "François Gérard": "Gérard peint des portraits officiels.",
+        "Ingres": "Ingres peint Jupiter et Thétis, puis des portraits."
+      }
+    },
+    {
+      "question": "Combien de temps dure la cérémonie ?",
+      "options": [
+        "Près de cinq heures",
+        "Une heure",
+        "Douze heures",
+        "Trente minutes"
+      ],
+      "answer": 0,
+      "evidence": "Elle dure près de cinq heures",
+      "kind": "number",
+      "why": {
+        "Près de cinq heures": "Près de cinq heures de cérémonie.",
+        "Une heure": "Une heure serait très court.",
+        "Douze heures": "Douze heures est impossible.",
+        "Trente minutes": "Trente minutes n'est pas réaliste."
+      }
+    },
+    {
+      "question": "Quel texte proclame Napoléon empereur ?",
+      "options": [
+        "Le sénatus-consulte",
+        "La Constitution de l'an III",
+        "Le Concordat",
+        "Le décret de Brumaire"
+      ],
+      "answer": 0,
+      "evidence": "la délégation du Sénat lui présentant le sénatus-consulte promulgué le 4 mai",
+      "kind": "concept",
+      "why": {
+        "Le sénatus-consulte": "Le sénatus-consulte du 4 mai 1804 fonde l'Empire.",
+        "La Constitution de l'an III": "La Constitution de l'an III est celle du Directoire.",
+        "Le Concordat": "Le Concordat règle les relations avec l'Église.",
+        "Le décret de Brumaire": "Le décret de Brumaire organise le Consulat."
+      }
+    },
+    {
+      "question": "Quel pourcentage de oui obtient le plébiscite impérial ?",
+      "options": [
+        "Plus de 99,9 %",
+        "Environ 60 %",
+        "Environ 75 %",
+        "Environ 90 %"
+      ],
+      "answer": 0,
+      "evidence": "soit plus de 99,9 % d’approbation",
+      "kind": "number",
+      "why": {
+        "Plus de 99,9 %": "Plus de 99,9 % de oui, résultat d'un plébiscite encadré.",
+        "Environ 60 %": "60 % serait un résultat ordinaire.",
+        "Environ 75 %": "75 % ne correspond pas au chiffre.",
+        "Environ 90 %": "90 % reste en dessous du résultat officiel."
+      }
+    },
+    {
+      "question": "Où Pie VII séjourne-t-il avant la cérémonie ?",
+      "options": [
+        "Fontainebleau",
+        "À Versailles",
+        "À Saint-Cloud",
+        "À Compiègne"
+      ],
+      "answer": 0,
+      "evidence": "Accueilli au château de Fontainebleau avec les honneurs militaires dus aux chefs d'État, le pape y reste pendant quatre jours.",
+      "kind": "place",
+      "why": {
+        "Fontainebleau": "Fontainebleau accueille le pape quatre jours.",
+        "À Versailles": "Versailles n'abrite plus la cour.",
+        "À Saint-Cloud": "Saint-Cloud est une résidence de pouvoir, sans ce séjour.",
+        "À Compiègne": "Compiègne sert pour d'autres séjours."
+      }
+    },
+    {
+      "question": "Quelle condition Pie VII pose-t-il pour assister au sacre ?",
+      "options": [
+        "Un certificat de mariage catholique",
+        "Le retour de l'Alsace",
+        "La restitution des États pontificaux",
+        "Le couronnement à Rome"
+      ],
+      "answer": 0,
+      "evidence": "annonce qu'il n'assistera pas au sacre de l'empereur à moins que le couple ne produise un certificat de mariage catholique",
+      "kind": "concept",
+      "why": {
+        "Un certificat de mariage catholique": "Le mariage religieux de Napoléon et Joséphine est célébré la veille.",
+        "Le retour de l'Alsace": "L'Alsace n'est pas en cause.",
+        "La restitution des États pontificaux": "Les États pontificaux ne sont pas l'objet de cette exigence.",
+        "Le couronnement à Rome": "Le sacre a lieu à Paris, non à Rome."
+      }
+    }
+  ]
+}

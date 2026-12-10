@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "De quelle maison Henri IV est-il le premier roi en France ?",
+      "options": [
+        "Bourbon",
+        "Valois",
+        "Orléans",
+        "Guise"
+      ],
+      "answer": 0,
+      "evidence": "est le premier monarque français de la maison capétienne de Bourbon",
+      "kind": "person",
+      "why": {
+        "Bourbon": "Il ouvre la dynastie des Bourbons, qui règne jusqu'en 1792.",
+        "Valois": "Les Valois s'éteignent avec Henri III.",
+        "Orléans": "Les Orléans règnent au XIXe siècle.",
+        "Guise": "Les Guise ne montent jamais sur le trône."
+      }
+    },
+    {
+      "question": "Qui est le père d'Henri IV ?",
+      "options": [
+        "Antoine de Bourbon",
+        "Henri III",
+        "Charles Quint",
+        "François de Guise"
+      ],
+      "answer": 0,
+      "evidence": "Henri de Bourbon est le fils d'Antoine de Bourbon, duc de Vendôme chef de la maison de Bourbon",
+      "kind": "person",
+      "why": {
+        "Antoine de Bourbon": "Antoine de Bourbon est duc de Vendôme et roi consort de Navarre.",
+        "Henri III": "Henri III est son prédécesseur, sans lien de filiation.",
+        "Charles Quint": "Charles Quint est l'empereur, en Espagne.",
+        "François de Guise": "François de Guise dirige la Ligue catholique."
+      }
+    },
+    {
+      "question": "En quelle année Henri de Navarre devient-il héritier du trône de France ?",
+      "options": [
+        "1584",
+        "1589",
+        "1593",
+        "1572"
+      ],
+      "answer": 0,
+      "evidence": "En 1584, à la mort du duc François d'Anjou, frère cadet et héritier du roi Henri III, il devient l'héritier légitime du trône de France.",
+      "kind": "date",
+      "why": {
+        "1572": "1572 : c'est la Saint-Barthélemy.",
+        "1584": "1584 : la mort du duc d'Anjou en fait l'héritier.",
+        "1589": "1589 : il devient roi à la mort d'Henri III.",
+        "1593": "1593 : il abjure à Saint-Denis."
+      }
+    },
+    {
+      "question": "Devant quelle basilique Henri IV abjure-t-il en 1593 ?",
+      "options": [
+        "Saint-Denis",
+        "Reims",
+        "Chartres",
+        "Notre-Dame"
+      ],
+      "answer": 0,
+      "evidence": "se reconvertir solennellement au catholicisme, le 25 juillet 1593, lors d'une cérémonie en la basilique de Saint-Denis",
+      "kind": "place",
+      "why": {
+        "Saint-Denis": "Saint-Denis accueille son abjuration.",
+        "Reims": "Reims ne participe pas à cette cérémonie.",
+        "Chartres": "Chartres reçoit son sacre, l'année suivante.",
+        "Notre-Dame": "Notre-Dame n'est pas concernée ici."
+      }
+    },
+    {
+      "question": "Où Henri IV est-il sacré en 1594 ?",
+      "options": [
+        "Chartres",
+        "Bourges",
+        "Saint-Denis",
+        "Paris"
+      ],
+      "answer": 0,
+      "evidence": "ce qui lui permet d'être sacré en 1594, non pas à Reims mais à Chartres",
+      "kind": "place",
+      "why": {
+        "Chartres": "Chartres est choisie car Reims est aux mains de la Ligue.",
+        "Bourges": "Reims est la ville traditionnelle du sacre.",
+        "Saint-Denis": "Saint-Denis est le lieu de son abjuration.",
+        "Paris": "Paris n'accueille pas ce sacre."
+      }
+    },
+    {
+      "question": "En quelle année Henri IV signe-t-il l'édit de Nantes ?",
+      "options": [
+        "1598",
+        "1593",
+        "1589",
+        "1572"
+      ],
+      "answer": 0,
+      "evidence": "Une partie de la Ligue n'en poursuit pas moins le combat jusqu'en 1598",
+      "kind": "date",
+      "why": {
+        "1572": "1572 : c'est la Saint-Barthélemy.",
+        "1589": "1589 : il devient roi.",
+        "1593": "1593 : c'est son abjuration.",
+        "1598": "1598 : la paix religieuse est signée."
+      }
+    },
+    {
+      "question": "En quelle année Henri IV abjure-t-il pour la première fois le protestantisme ?",
+      "options": [
+        "1572",
+        "1576",
+        "1589",
+        "1593"
+      ],
+      "answer": 0,
+      "evidence": "Il abjure le protestantisme (calvinisme) en 1572, juste après son mariage avec Marguerite de Valois",
+      "kind": "date",
+      "why": {
+        "1572": "1572 : il abjure après la Saint-Barthélemy.",
+        "1576": "1576 : il revient au protestantisme.",
+        "1589": "1589 : il devient roi.",
+        "1593": "1593 : c'est son abjuration définitive."
+      }
+    },
+    {
+      "question": "De quelle reine de Navarre Henri IV est-il le fils ?",
+      "options": [
+        "Jeanne d'Albret",
+        "Marguerite de Valois",
+        "Catherine de Médicis",
+        "Louise de Savoie"
+      ],
+      "answer": 0,
+      "evidence": "et de Jeanne d'Albret, reine de Navarre",
+      "kind": "person",
+      "why": {
+        "Jeanne d'Albret": "Jeanne d'Albret, protestante, élève son fils dans la Réforme.",
+        "Marguerite de Valois": "Marguerite de Valois est son épouse.",
+        "Catherine de Médicis": "Catherine de Médicis est reine de France.",
+        "Louise de Savoie": "Louise de Savoie est la mère de François Ier."
+      }
+    },
+    {
+      "question": "Quel roi Henri IV descend-il à la dixième génération ?",
+      "options": [
+        "Saint Louis",
+        "Charlemagne",
+        "Hugues Capet",
+        "Philippe Auguste"
+      ],
+      "answer": 0,
+      "evidence": "Descendant en lignée masculine du roi Saint Louis à la dixième génération",
+      "kind": "person",
+      "why": {
+        "Saint Louis": "Il descend de Louis IX par les Bourbons.",
+        "Charlemagne": "Charlemagne est plus lointain et par les femmes.",
+        "Hugues Capet": "Hugues Capet est l'ancêtre de toute la dynastie.",
+        "Philippe Auguste": "Philippe Auguste appartient à la branche directe."
+      }
+    },
+    {
+      "question": "Quel duc livre sa reddition à Henri IV à Angers ?",
+      "options": [
+        "duc de Mercœur",
+        "Le duc de Guise",
+        "Le duc de Mayenne",
+        "Le duc de Sully"
+      ],
+      "answer": 0,
+      "evidence": "après avoir reçu à Angers la reddition du duc de Mercœur, gouverneur de Bretagne",
+      "kind": "person",
+      "why": {
+        "duc de Mercœur": "Mercœur, gouverneur de Bretagne, capitule en 1598.",
+        "Le duc de Guise": "Guise est mort en 1588.",
+        "Le duc de Mayenne": "Mayenne résiste jusqu'en 1596.",
+        "Le duc de Sully": "Sully est son ministre fidèle."
+      }
+    }
+  ]
+}

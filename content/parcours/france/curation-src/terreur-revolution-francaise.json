@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelles années couvre la Terreur ?",
+      "o": [
+        "1793 et 1794",
+        "1789 et 1791",
+        "1792 et 1793",
+        "1795 et 1799"
+      ],
+      "a": 0,
+      "e": "La Terreur est une période de la Révolution française s'étendant entre 1793 et 1794.",
+      "kind": "event",
+      "w": [
+        "1793-1794 : de la chute des Girondins à Thermidor.",
+        "1789-1791 : c'est la monarchie constitutionnelle.",
+        "1792-1793 : c'est la naissance de la République.",
+        "1795-1799 : c'est le Directoire."
+      ]
+    },
+    {
+      "q": "Quel organe dirige le gouvernement révolutionnaire ?",
+      "o": [
+        "Le Comité de salut public",
+        "Le Directoire",
+        "Le Conseil des Anciens",
+        "La Commune de Paris"
+      ],
+      "a": 0,
+      "e": "caractérisée par la mise en place d'un gouvernement révolutionnaire centré sur le Comité de salut public",
+      "kind": "concept",
+      "w": [
+        "Le Comité de salut public concentre l'exécutif.",
+        "Le Directoire gouverne à partir de 1795.",
+        "Le Conseil des Anciens est une chambre du Directoire.",
+        "La Commune de Paris est une autorité locale."
+      ]
+    },
+    {
+      "q": "Quel second comité encadre la police politique ?",
+      "o": [
+        "Le Comité de sûreté générale",
+        "Le Comité des finances",
+        "Le Comité de legislation",
+        "Le Comité des décrets"
+      ],
+      "a": 0,
+      "e": "centré sur le Comité de salut public et le Comité de sûreté générale",
+      "kind": "concept",
+      "w": [
+        "Le Comité de sûreté générale gère les arrestations.",
+        "Aucun comité des finances ne partage ce rôle.",
+        "Le comité de législation prépare les lois.",
+        "Le comité des décrets expédie les textes."
+      ]
+    },
+    {
+      "q": "Contre quelles puissances la France est-elle en guerre depuis avril 1792 ?",
+      "o": [
+        "monarchies européennes",
+        "Les États-Unis",
+        "L'Empire ottoman",
+        "Les républiques italiennes"
+      ],
+      "a": 0,
+      "e": "la France est depuis avril 1792 en guerre extérieure face aux monarchies européennes",
+      "kind": "concept",
+      "w": [
+        "L'Autriche et la Prusse menacent la Révolution.",
+        "Les États-Unis restent neutres.",
+        "L'Empire ottoman est hors du conflit.",
+        "Les républiques italiennes n'existent pas encore toutes."
+      ]
+    },
+    {
+      "q": "Quel événement de septembre 1792 sauve la Révolution ?",
+      "o": [
+        "La bataille de Valmy",
+        "La prise de la Bastille",
+        "La bataille de Jemmapes",
+        "Le coup d'État de Brumaire"
+      ],
+      "a": 0,
+      "e": "et de la bataille de Valmy en septembre, la République est proclamée",
+      "kind": "event",
+      "w": [
+        "Valmy arrête l'invasion prussienne.",
+        "La Bastille tombe en juillet 1789.",
+        "Jemmapes est une victoire de novembre 1792.",
+        "Brumaire date de 1799."
+      ]
+    },
+    {
+      "q": "Quelle constitution est suspendue pendant la Terreur ?",
+      "o": [
+        "Constitution de l’an I",
+        "Constitution de l’an III",
+        "Constitution de 1791",
+        "Constitution de 1795"
+      ],
+      "a": 0,
+      "e": "la suspension temporaire de la Constitution de l'an I et donc de la légalité républicaine",
+      "kind": "concept",
+      "w": [
+        "La Constitution de l'an I, jamais appliquée, est suspendue.",
+        "L'an III est celle du Directoire.",
+        "La Constitution de 1791 instaure la monarchie constitutionnelle.",
+        "1795 correspond à l'an III."
+      ]
+    },
+    {
+      "q": "Quels députés prennent le pouvoir à la Convention en juin 1793 ?",
+      "o": [
+        "montagnards",
+        "Les girondins",
+        "Les feuillants",
+        "Les royalistes"
+      ],
+      "a": 0,
+      "e": "les députés montagnards prennent le pouvoir à la Convention",
+      "kind": "person",
+      "w": [
+        "Les montagnards, avec Robespierre, dominent alors.",
+        "Les girondins sont arrêtés.",
+        "Les feuillants ont quitté la scène en 1792.",
+        "Les royalistes sont exclus de la Convention."
+      ]
+    },
+    {
+      "q": "Quelle insurrection intérieure menace la République ?",
+      "o": [
+        "insurrection vendéenne",
+        "La révolte des Nu-pieds",
+        "La Fronde",
+        "La jacquerie"
+      ],
+      "a": 0,
+      "e": "révolte fédéraliste, insurrection vendéenne, guerre extérieure",
+      "kind": "event",
+      "w": [
+        "La Vendée se soulève en 1793.",
+        "Les Nu-pieds se révoltent en Normandie en 1639.",
+        "La Fronde date de 1648.",
+        "La jacquerie date de 1358."
+      ]
+    },
+    {
+      "q": "Quel type de régime la Terreur instaure-t-elle ?",
+      "o": [
+        "Un état d'exception",
+        "Une monarchie constitutionnelle",
+        "Une démocratie directe",
+        "Une dictature militaire"
+      ],
+      "a": 0,
+      "e": "La Terreur se caractérise ainsi par un état d'exception destiné à endiguer militairement, politiquement, et économiquement la crise",
+      "kind": "concept",
+      "w": [
+        "L'état d'exception suspend les garanties ordinaires.",
+        "La monarchie est abolie depuis 1792.",
+        "La démocratie directe n'est pas instaurée.",
+        "Aucun général ne prend le pouvoir avant 1799."
+      ]
+    },
+    {
+      "q": "Quelle révolte régionale éclate contre Paris en 1793 ?",
+      "o": [
+        "révolte fédéraliste",
+        "La révolte des Camisards",
+        "La révolte des Bonnets rouges",
+        "La révolte des Va-nu-pieds"
+      ],
+      "a": 0,
+      "e": "révolte fédéraliste, insurrection vendéenne",
+      "kind": "event",
+      "w": [
+        "Le fédéralisme provincial refuse la domination parisienne.",
+        "Les Camisards se soulèvent en 1702.",
+        "Les Bonnets rouges se révoltent en Bretagne en 1675.",
+        "Les Va-nu-pieds se révoltent en 1639."
+      ]
+    }
+  ]
+}

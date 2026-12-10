@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année les Serments de Strasbourg sont-ils prononcés ?",
+      "o": [
+        "842",
+        "841",
+        "843",
+        "800"
+      ],
+      "a": 0,
+      "e": "Les Serments de Strasbourg (Sacramenta Argentariæ), datant du 14 février 842",
+      "kind": "date",
+      "w": [
+        "842 : Charles le Chauve et Louis le Germanique s'allient.",
+        "841 : c'est leur victoire de Fontenoy.",
+        "843 : c'est le traité de Verdun.",
+        "800 : c'est le couronnement de Charlemagne."
+      ]
+    },
+    {
+      "q": "Contre quel frère les Serments de Strasbourg sont-ils dirigés ?",
+      "o": [
+        "Lothaire",
+        "Pépin",
+        "Louis le Pieux",
+        "Charles le Gros"
+      ],
+      "a": 0,
+      "e": "signent l'alliance militaire entre Charles le Chauve et Louis le Germanique, contre leur frère aîné, Lothaire",
+      "kind": "person",
+      "w": [
+        "Lothaire, frère aîné, revendique tout l'héritage.",
+        "Pépin est mort en 838, avant les serments.",
+        "Louis le Pieux est leur père, mort en 840.",
+        "Charles le Gros est un neveu, bien plus tard."
+      ]
+    },
+    {
+      "q": "Dans quel quartier de Strasbourg les serments sont-ils échangés ?",
+      "o": [
+        "La Meinau",
+        "La Krutenau",
+        "Le Neudorf",
+        "La Robertsau"
+      ],
+      "a": 0,
+      "e": "sur le lieu actuel de la plaine des Bouchers dans le quartier de la Meinau à Strasbourg",
+      "kind": "place",
+      "w": [
+        "La Meinau, plaine des Bouchers, accueille la rencontre.",
+        "La Krutenau est un quartier ancien près de l'Ill.",
+        "Le Neudorf est un quartier plus au sud.",
+        "La Robertsau est au nord de la ville."
+      ]
+    },
+    {
+      "q": "Dans quelle langue Louis le Germanique prête-t-il serment ?",
+      "o": [
+        "langue romane",
+        "La langue tudesque",
+        "Le latin",
+        "Le gotique"
+      ],
+      "a": 0,
+      "e": "Louis le Germanique prononce son serment en langue romane pour être compris des soldats de Charles le Chauve",
+      "kind": "concept",
+      "w": [
+        "Il parle roman pour être compris des Francs de l'Ouest.",
+        "Le tudesque est la langue de Charles le Chauve, ici.",
+        "Le latin sert au récit qui encadre les serments.",
+        "Le gotique n'est plus parlé à cette date."
+      ]
+    },
+    {
+      "q": "Quel rôle linguistique les Serments de Strasbourg jouent-ils ?",
+      "o": [
+        "Acte de naissance de la langue française",
+        "Premier texte en latin médiéval",
+        "Dernier texte en gaulois",
+        "Premier texte imprimé en Europe"
+      ],
+      "a": 0,
+      "e": "il constitue, pour ainsi dire, « l'acte de naissance de la langue française »",
+      "kind": "concept",
+      "w": [
+        "Le texte roman est le plus ancien conservé en protofrançais.",
+        "Le latin est déjà écrit depuis des siècles.",
+        "Le gaulois a disparu depuis longtemps.",
+        "L'imprimerie n'apparaît qu'au XVe siècle."
+      ]
+    },
+    {
+      "q": "Où Lothaire est-il battu en juin 841 ?",
+      "o": [
+        "Fontenoy-en-Puisaye",
+        "Tertry",
+        "Vouillé",
+        "Soissons"
+      ],
+      "a": 0,
+      "e": "le battent à Fontenoy-en-Puisaye en juin 841",
+      "kind": "place",
+      "w": [
+        "Fontenoy-en-Puisaye est une bataille entre les trois frères.",
+        "Tertry oppose Austrasie et Neustrie en 687.",
+        "Vouillé est la victoire de Clovis en 507.",
+        "Soissons est la victoire de Clovis en 486."
+      ]
+    },
+    {
+      "q": "Quel traité, un an plus tard, découle de ces serments ?",
+      "o": [
+        "Le traité de Verdun",
+        "Le traité de Ribemont",
+        "Le traité de Meerssen",
+        "La paix de Aix-la-Chapelle"
+      ],
+      "a": 0,
+      "e": "Ces serments précèdent d'un an le traité de Verdun",
+      "kind": "event",
+      "w": [
+        "Verdun (843) partage l'Empire entre les trois frères.",
+        "Ribemont (880) redessine les frontières plus tard.",
+        "Meerssen (870) partage la Lotharingie.",
+        "La paix d'Aix-la-Chapelle date de 1748."
+      ]
+    },
+    {
+      "q": "De quel empereur Charles et Louis sont-ils les fils ?",
+      "o": [
+        "Louis le Pieux",
+        "Charlemagne",
+        "Pépin le Bref",
+        "Charles Martel"
+      ],
+      "a": 0,
+      "e": "Ils sont tous trois les fils de Louis le Pieux",
+      "kind": "person",
+      "w": [
+        "Louis le Pieux meurt en 840 et laisse trois fils.",
+        "Charlemagne est leur grand-père.",
+        "Pépin le Bref est leur arrière-grand-père.",
+        "Charles Martel est leur arrière-arrière-grand-père."
+      ]
+    },
+    {
+      "q": "Vers quelle année le plus ancien manuscrit des serments a-t-il été copié ?",
+      "o": [
+        "1000",
+        "842",
+        "1200",
+        "800"
+      ],
+      "a": 0,
+      "e": "Le plus ancien manuscrit a été copié vers l'an 1000",
+      "kind": "date",
+      "w": [
+        "Vers l'an 1000, sans doute à Saint-Médard de Soissons.",
+        "842 est la date de prononciation, non de copie.",
+        "1200 est trop tardif pour ce manuscrit.",
+        "800 correspond au couronnement de Charlemagne."
+      ]
+    },
+    {
+      "q": "Dans quelle langue est écrit le récit qui encadre les serments ?",
+      "o": [
+        "latin",
+        "Le roman",
+        "Le tudesque",
+        "L'ancien français"
+      ],
+      "a": 0,
+      "e": "L'ensemble de ces quatre serments est inclus dans un narratif en latin.",
+      "kind": "concept",
+      "w": [
+        "Le récit est en latin, seule langue savante de l'époque.",
+        "Le roman est la langue des serments eux-mêmes.",
+        "Le tudesque est l'autre langue des serments.",
+        "L'ancien français désigne l'état ultérieur du roman."
+      ]
+    }
+  ]
+}

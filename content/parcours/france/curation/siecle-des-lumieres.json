@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année commence conventionnellement le siècle des Lumières ?",
+      "options": [
+        "1715",
+        "1688",
+        "1789",
+        "1670"
+      ],
+      "answer": 0,
+      "evidence": "le siècle des Lumières commence conventionnellement, en 1715, à la mort de ce roi",
+      "kind": "date",
+      "why": {
+        "1670": "1670 correspond à une chronologie élargie.",
+        "1688": "1688 est la Glorieuse Révolution anglaise.",
+        "1715": "1715 : mort de Louis XIV et début de la Régence.",
+        "1789": "1789 clôt la période plutôt qu'elle ne l'ouvre."
+      }
+    },
+    {
+      "question": "Quel événement clôt le siècle des Lumières ?",
+      "options": [
+        "La Révolution française",
+        "La mort de Louis XV",
+        "La Glorieuse Révolution",
+        "La Régence"
+      ],
+      "answer": 0,
+      "evidence": "se termine avec la Révolution française",
+      "kind": "event",
+      "why": {
+        "La Révolution française": "La Révolution française ferme la période.",
+        "La mort de Louis XV": "Louis XV meurt en 1774, en pleine période.",
+        "La Glorieuse Révolution": "La Glorieuse Révolution ouvre la réflexion, en 1688.",
+        "La Régence": "La Régence marque le début."
+      }
+    },
+    {
+      "question": "Quel duc assure la Régence à la mort de Louis XIV ?",
+      "options": [
+        "Philippe, duc d’Orléans",
+        "Philippe V d’Espagne",
+        "Le duc de Bourbon",
+        "Le cardinal de Fleury"
+      ],
+      "answer": 0,
+      "evidence": "plus précisément avec la Régence de Philippe, duc d'Orléans",
+      "kind": "person",
+      "why": {
+        "Philippe, duc d’Orléans": "Philippe d'Orléans gouverne de 1715 à 1723.",
+        "Philippe V d’Espagne": "Philippe V règne en Espagne.",
+        "Le duc de Bourbon": "Le duc de Bourbon gouverne de 1723 à 1726.",
+        "Le cardinal de Fleury": "Fleury est ministre de 1726 à 1743."
+      }
+    },
+    {
+      "question": "Où les intellectuels des Lumières se réunissent-ils ?",
+      "options": [
+        "Dans des salons",
+        "Dans des monastères",
+        "Dans des guildes",
+        "Dans des académies militaires"
+      ],
+      "answer": 0,
+      "evidence": "Des intellectuels qui se réunissent dans des salons (comme celui du Baron d'Holbach)",
+      "kind": "place",
+      "why": {
+        "Dans des salons": "Les salons parisiens sont le lieu de la vie intellectuelle.",
+        "Dans des monastères": "Les monastères abritent l'érudition religieuse.",
+        "Dans des guildes": "Les guildes regroupent les métiers.",
+        "Dans des académies militaires": "Les académies militaires forment les officiers."
+      }
+    },
+    {
+      "question": "Quel salon est cité comme lieu de réunion des Lumières ?",
+      "options": [
+        "Celui du baron d'Holbach",
+        "Celui de Madame de Maintenon",
+        "Celui du duc de Saint-Simon",
+        "Celui de Colbert"
+      ],
+      "answer": 0,
+      "evidence": "dans des salons (comme celui du Baron d'Holbach)",
+      "kind": "person",
+      "why": {
+        "Celui du baron d'Holbach": "Le salon d'Holbach est un foyer de la pensée matérialiste.",
+        "Celui de Madame de Maintenon": "Maintenon tient une cour dévote, à la fin du règne précédent.",
+        "Celui du duc de Saint-Simon": "Saint-Simon écrit ses Mémoires, sans tenir de salon philosophique.",
+        "Celui de Colbert": "Colbert est mort en 1683."
+      }
+    },
+    {
+      "question": "Quelle loge maçonnique est citée pour les Lumières ?",
+      "options": [
+        "Neuf Sœurs",
+        "Les Trois Globes",
+        "La Grande Loge de France",
+        "Les Philalèthes"
+      ],
+      "answer": 0,
+      "evidence": "dans des loges (comme celle des Neuf Sœurs)",
+      "kind": "concept",
+      "why": {
+        "Neuf Sœurs": "La loge des Neuf Sœurs compte des savants et des artistes.",
+        "Les Trois Globes": "Les Trois Globes est une loge de La Haye.",
+        "La Grande Loge de France": "La Grande Loge de France naît en 1894.",
+        "Les Philalèthes": "Les Philalèthes sont un groupe d'illuminés du XVIIIe siècle."
+      }
+    },
+    {
+      "question": "Avec quelles cours les philosophes entretiennent-ils des correspondances ?",
+      "options": [
+        "Les cours protestantes d'Europe",
+        "Les cours ottomanes",
+        "Les cours russes uniquement",
+        "Les cours coloniales"
+      ],
+      "answer": 0,
+      "evidence": "Ils ont des correspondances avec les cours protestantes d'Europe pour former la République des Lettres.",
+      "kind": "concept",
+      "why": {
+        "Les cours protestantes d'Europe": "La République des Lettres relie les savants européens.",
+        "Les cours ottomanes": "Les cours ottomanes sont hors de ce réseau.",
+        "Les cours russes uniquement": "La Russie est loin d'être le seul interlocuteur.",
+        "Les cours coloniales": "Les cours coloniales n'existent pas comme telles."
+      }
+    },
+    {
+      "question": "Comment appelle-t-on les auteurs de l'Encyclopédie ?",
+      "options": [
+        "Les Encyclopédistes",
+        "Les Philosophes utilitaristes",
+        "Les Physiocrates",
+        "Les Jansénistes"
+      ],
+      "answer": 0,
+      "evidence": "ce qui les fera appeler les Encyclopédistes",
+      "kind": "person",
+      "why": {
+        "Les Encyclopédistes": "Diderot et d'Alembert dirigent les Encyclopédistes.",
+        "Les Philosophes utilitaristes": "L'utilitarisme naît au XIXe siècle anglais.",
+        "Les Physiocrates": "Les physiocrates forment une école économique.",
+        "Les Jansénistes": "Les jansénistes sont un courant catholique."
+      }
+    },
+    {
+      "question": "Quel projet de traduction rassemble ces intellectuels ?",
+      "options": [
+        "Encyclopédie d’Ephraïm Chambers",
+        "La Polyanthea",
+        "Le Dictionnaire de Bayle",
+        "L’Encyclopédie méthodique"
+      ],
+      "answer": 0,
+      "evidence": "autour du projet de traduction de lEncyclopédie d'Ephraïm Chambers",
+      "kind": "concept",
+      "why": {
+        "Encyclopédie d’Ephraïm Chambers": "La Cyclopaedia de Chambers sert de point de départ.",
+        "La Polyanthea": "L'Encyclopédie de Diderot en découle, elle n'est pas traduite.",
+        "Le Dictionnaire de Bayle": "Bayle écrit un dictionnaire critique en 1697.",
+        "L’Encyclopédie méthodique": "La Grande Encyclopédie date de 1886-1902."
+      }
+    },
+    {
+      "question": "Quelle période l'historiographie élargie retient-elle parfois ?",
+      "options": [
+        "1670-1820",
+        "1700-1750",
+        "1650-1700",
+        "1750-1900"
+      ],
+      "answer": 0,
+      "evidence": "privilégient une chronologie plus ou moins large (1670-1820)",
+      "kind": "event",
+      "why": {
+        "1670-1820": "Certains historiens élargissent aux années 1670-1820.",
+        "1700-1750": "1700-1750 est trop restreint.",
+        "1650-1700": "1650-1700 précède le mouvement.",
+        "1750-1900": "1750-1900 déborde largement."
+      }
+    }
+  ]
+}

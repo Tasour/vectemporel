@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année la grotte de Lascaux est-elle redécouverte ?",
+      "options": [
+        "1940",
+        "1930",
+        "1963",
+        "1972"
+      ],
+      "answer": 0,
+      "evidence": "Redécouverte en 1940 et ouverte au public en 1948",
+      "kind": "date",
+      "why": {
+        "1930": "1948 : elle ouvre au public.",
+        "1940": "1940 : des adolescents découvrent la grotte.",
+        "1963": "1963 : elle est fermée.",
+        "1972": "1972 : elle est cédée à l'État."
+      }
+    },
+    {
+      "question": "En quelle année la grotte de Lascaux est-elle fermée au public ?",
+      "options": [
+        "1963",
+        "1948",
+        "1940",
+        "1972"
+      ],
+      "answer": 0,
+      "evidence": "La grotte est fermée en 1963, seuls les scientifiques pouvant désormais y pénétrer.",
+      "kind": "date",
+      "why": {
+        "1940": "1940 : c'est la redécouverte.",
+        "1948": "1948 : c'est l'ouverture au public.",
+        "1963": "1963 : les champignons imposent la fermeture.",
+        "1972": "1972 : c'est la cession à l'État."
+      }
+    },
+    {
+      "question": "Dans quelle commune se trouve la grotte de Lascaux ?",
+      "options": [
+        "Montignac-Lascaux",
+        "Les Eyzies-de-Tayac",
+        "Vallon-Pont-d'Arc",
+        "Sarlat-la-Canéda"
+      ],
+      "answer": 0,
+      "evidence": "plus précisément dans la commune de Montignac-Lascaux (Dordogne)",
+      "kind": "place",
+      "why": {
+        "Montignac-Lascaux": "Montignac-Lascaux, en Dordogne, dans la vallée de la Vézère.",
+        "Les Eyzies-de-Tayac": "Les Eyzies abritent Cro-Magnon.",
+        "Vallon-Pont-d'Arc": "Vallon-Pont-d'Arc abrite Chauvet.",
+        "Sarlat-la-Canéda": "Sarlat est à 25 kilomètres."
+      }
+    },
+    {
+      "question": "Quelle dégradation frappe Lascaux après son ouverture ?",
+      "options": [
+        "L'apparition de champignons",
+        "Un effondrement",
+        "Une inondation",
+        "Un incendie"
+      ],
+      "answer": 0,
+      "evidence": "en particulier l'apparition de champignons due au changement des conditions climatiques",
+      "kind": "concept",
+      "why": {
+        "L'apparition de champignons": "Les champignons prolifèrent avec le changement de climat intérieur.",
+        "Un effondrement": "Aucun effondrement n'est signalé.",
+        "Une inondation": "La Vézère ne l'inonde pas.",
+        "Un incendie": "Aucun incendie n'est mentionné."
+      }
+    },
+    {
+      "question": "Quelle est la principale richesse artistique de Lascaux ?",
+      "options": [
+        "Des représentations d'animaux",
+        "Des scènes de guerre",
+        "Des cartes gravées",
+        "Des portraits humains"
+      ],
+      "answer": 0,
+      "evidence": "principalement des représentations d'animaux",
+      "kind": "concept",
+      "why": {
+        "Des représentations d'animaux": "Bisons, chevaux et aurochs dominent les parois.",
+        "Des scènes de guerre": "Aucune scène de guerre n'est peinte.",
+        "Des cartes gravées": "Les cartes n'existent pas dans l'art pariétal.",
+        "Des portraits humains": "Les figures humaines sont rares et schématiques."
+      }
+    },
+    {
+      "question": "Quel surnom Henri Breuil donne-t-il à Lascaux ?",
+      "options": [
+        "La chapelle Sixtine de l'art pariétal",
+        "Le Louvre de la préhistoire",
+        "La cathédrale des cavernes",
+        "Le temple des bisons"
+      ],
+      "answer": 0,
+      "evidence": "Elle est parfois surnommée « la chapelle Sixtine de l'art pariétal », selon une expression attribuée à Henri Breuil",
+      "kind": "concept",
+      "why": {
+        "La chapelle Sixtine de l'art pariétal": "« Chapelle Sixtine de l'art pariétal » : la comparaison est célèbre.",
+        "Le Louvre de la préhistoire": "« Louvre de la préhistoire » n'est pas de Breuil.",
+        "La cathédrale des cavernes": "« Cathédrale des cavernes » désigne plutôt Chauvet.",
+        "Le temple des bisons": "« Temple des bisons » n'existe pas."
+      }
+    },
+    {
+      "question": "À quelle période la plupart des préhistoriens attribuent-ils Lascaux ?",
+      "options": [
+        "Magdalénien ancien",
+        "Le Gravettien",
+        "Le Moustérien",
+        "L'Aurignacien"
+      ],
+      "answer": 0,
+      "evidence": "La plupart des préhistoriens les attribuent néanmoins à la période du Magdalénien ancien, autour de 21000 ans cal AP.",
+      "kind": "event",
+      "why": {
+        "Magdalénien ancien": "Le Magdalénien ancien, vers 21000 ans avant le présent.",
+        "Le Gravettien": "Le Gravettien est plus ancien, vers 27000 ans.",
+        "Le Moustérien": "Le Moustérien est néandertalien.",
+        "L'Aurignacien": "L'Aurignacien est encore plus ancien."
+      }
+    },
+    {
+      "question": "En quelle année Lascaux est-elle ouverte au public ?",
+      "options": [
+        "1948",
+        "1950",
+        "1963",
+        "1972"
+      ],
+      "answer": 0,
+      "evidence": "Redécouverte en 1940 et ouverte au public en 1948",
+      "kind": "date",
+      "why": {
+        "1948": "1948 : ouverture au public, huit ans après la découverte.",
+        "1950": "1940 : c'est la redécouverte.",
+        "1963": "1963 : c'est la fermeture.",
+        "1972": "1972 : c'est la cession à l'État."
+      }
+    },
+    {
+      "question": "Qui cède la grotte à l'État en 1972 ?",
+      "options": [
+        "Les La Rochefoucauld",
+        "Les Lartet",
+        "Les Breuil",
+        "Les Eyzies"
+      ],
+      "answer": 0,
+      "evidence": "En 1972, les La Rochefoucauld cèdent la grotte à l'État.",
+      "kind": "person",
+      "why": {
+        "Les La Rochefoucauld": "La famille de La Rochefoucauld possédait le site.",
+        "Les Lartet": "Les Lartet fouillent Cro-Magnon.",
+        "Les Breuil": "Breuil est un préhistorien, pas un propriétaire.",
+        "Les Eyzies": "Les Eyzies désignent une commune."
+      }
+    },
+    {
+      "question": "Que permettent de visiter les fac-similés de Lascaux ?",
+      "options": [
+        "Plus de cent mille visiteurs par an",
+        "Uniquement des chercheurs",
+        "Dix visiteurs par jour",
+        "Aucun public"
+      ],
+      "answer": 0,
+      "evidence": "la réalisation de fac-similés grandeur nature accueillant plus de cent mille visiteurs par an",
+      "kind": "number",
+      "why": {
+        "Plus de cent mille visiteurs par an": "Plus de cent mille visiteurs par an dans les fac-similés.",
+        "Uniquement des chercheurs": "Les chercheurs seuls accèdent à l'original.",
+        "Dix visiteurs par jour": "Dix visiteurs par jour serait très en dessous.",
+        "Aucun public": "Aucun public est faux : les fac-similés sont ouverts."
+      }
+    }
+  ]
+}

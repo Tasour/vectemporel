@@ -1,0 +1,94 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année la bataille de Soissons a-t-elle lieu ?",
+      "o": [
+        "486",
+        "451",
+        "481",
+        "496"
+      ],
+      "a": 0,
+      "e": "La bataille de Soissons oppose, en 486, Clovis, roi des Francs, à Syagrius, maître d'un domaine s'étendant de la Loire à la Somme.",
+      "kind": "date",
+      "w": [
+        "486 : Clovis bat le dernier représentant du pouvoir romain en Gaule.",
+        "451 : c'est la bataille des champs Catalauniques contre Attila.",
+        "481 : c'est l'avènement de Clovis, cinq ans plus tôt.",
+        "496 : c'est la date traditionnelle du baptême de Clovis."
+      ]
+    },
+    {
+      "q": "Qui Clovis affronte-t-il à Soissons en 486 ?",
+      "o": [
+        "Syagrius",
+        "Alaric II",
+        "Aetius",
+        "Childéric"
+      ],
+      "a": 0,
+      "e": "La bataille de Soissons oppose, en 486, Clovis, roi des Francs, à Syagrius, maître d'un domaine s'étendant de la Loire à la Somme.",
+      "kind": "person",
+      "w": [
+        "Syagrius est le maître du dernier domaine romain indépendant en Gaule.",
+        "Alaric II est roi des Wisigoths, vaincu à Vouillé en 507.",
+        "Aetius est mort en 454, avant la bataille.",
+        "Childéric est le père de Clovis, mort vers 481."
+      ]
+    },
+    {
+      "q": "Quel territoire Syagrius contrôle-t-il avant la bataille ?",
+      "o": [
+        "De la Loire à la Somme",
+        "De la Loire aux Pyrénées",
+        "De la Seine au Rhin",
+        "De la Somme à l'Escaut"
+      ],
+      "a": 0,
+      "e": "La bataille de Soissons oppose, en 486, Clovis, roi des Francs, à Syagrius, maître d'un domaine s'étendant de la Loire à la Somme.",
+      "kind": "place",
+      "w": [
+        "Son domaine va de la Loire à la Somme, autour de Soissons.",
+        "De la Loire aux Pyrénées, c'est le royaume wisigoth.",
+        "De la Seine au Rhin, c'est la zone des Francs rhénans.",
+        "De la Somme à l'Escaut, c'est le royaume salien hérité par Clovis."
+      ]
+    },
+    {
+      "q": "Chez quel peuple Syagrius s'enfuit-il après sa défaite ?",
+      "o": [
+        "Les Wisigoths",
+        "Les Burgondes",
+        "Les Ostrogoths",
+        "Les Alamans"
+      ],
+      "a": 0,
+      "e": "Ce dernier est vaincu et s'enfuit à Toulouse chez les Wisigoths ; leur roi Alaric II le livre enchaîné aux envoyés de Clovis venus le réclamer, et il est exécuté sur l'ordre de ce dernier.",
+      "kind": "person",
+      "w": [
+        "Il se réfugie à Toulouse, chez les Wisigoths d'Alaric II.",
+        "Les Burgondes sont installés dans la vallée du Rhône.",
+        "Les Ostrogoths tiennent l'Italie, sous Théodoric.",
+        "Les Alamans sont établis au-delà du Rhin."
+      ]
+    },
+    {
+      "q": "Que marque la bataille de Soissons dans l'histoire de la Gaule ?",
+      "o": [
+        "La fin du dernier vestige du pouvoir romain en Gaule",
+        "Le début de la dynastie carolingienne",
+        "La conversion de Clovis au christianisme",
+        "La fondation de Paris comme capitale"
+      ],
+      "a": 0,
+      "e": "Cette bataille marque la fin du dernier vestige du pouvoir romain en Gaule.",
+      "kind": "concept",
+      "w": [
+        "Après 486, plus aucun territoire de Gaule n'obéit à un pouvoir romain.",
+        "Les Carolingiens arrivent au pouvoir en 751, deux siècles et demi plus tard.",
+        "La conversion de Clovis est un autre événement, vers 496-500.",
+        "Paris ne devient capitale qu'au VIe siècle, sous Clotaire."
+      ]
+    }
+  ]
+}

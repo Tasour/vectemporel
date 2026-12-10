@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "D'où vient le nom de la dynastie mérovingienne ?",
+      "o": [
+        "Mérovée",
+        "Childéric",
+        "Clotaire",
+        "Thierry"
+      ],
+      "a": 0,
+      "e": "Le mot « Mérovingien » provient du nom du roi Mérovée, un ancêtre semi-mythique de Clovis.",
+      "kind": "person",
+      "w": [
+        "Mérovée, grand-père présumé de Clovis, donne son nom à la lignée.",
+        "Clovis est le petit-fils de Mérovée, pas l'éponyme.",
+        "Childéric Ier est le père de Clovis.",
+        "Clotaire Ier est un des fils de Clovis."
+      ]
+    },
+    {
+      "q": "De quels peuples les Mérovingiens sont-ils issus ?",
+      "o": [
+        "Francs saliens",
+        "Wisigoths",
+        "Burgondes",
+        "Alamans"
+      ],
+      "a": 0,
+      "e": "Cette lignée est issue des peuples de Francs saliens qui étaient établis au Ve siècle dans les régions de Cambrai et de Tournai, en Belgique, en la personne de Childéric Ier.",
+      "kind": "person",
+      "w": [
+        "Les Francs saliens sont établis autour de Cambrai et de Tournai.",
+        "Les Wisigoths occupent le sud-ouest de la Gaule.",
+        "Les Burgondes tiennent la vallée du Rhône.",
+        "Les Alamans sont établis au-delà du Rhin."
+      ]
+    },
+    {
+      "q": "Quel dernier roi mérovingien est déposé en 751 ?",
+      "o": [
+        "Childéric III",
+        "Dagobert III",
+        "Thierry IV",
+        "Chilpéric II"
+      ],
+      "a": 0,
+      "e": "La dynastie s'achève en 751 lorsque Childéric III, dernier roi mérovingien, est enfermé dans un monastère par Pépin le Bref.",
+      "kind": "person",
+      "w": [
+        "Childéric III termine la dynastie, enfermé dans un monastère.",
+        "Dagobert III règne de 711 à 715.",
+        "Thierry IV règne de 721 à 737.",
+        "Chilpéric II règne de 715 à 721."
+      ]
+    },
+    {
+      "q": "Qui dépose le dernier roi mérovingien en 751 ?",
+      "o": [
+        "Pépin le Bref",
+        "Charles Martel",
+        "Carloman",
+        "Charlemagne"
+      ],
+      "a": 0,
+      "e": "La dynastie s'achève en 751 lorsque Childéric III, dernier roi mérovingien, est enfermé dans un monastère par Pépin le Bref.",
+      "kind": "person",
+      "w": [
+        "Pépin le Bref met fin à la dynastie et fonde celle des Carolingiens.",
+        "Charles Martel, son père, gouverne sans prendre le titre de roi.",
+        "Carloman, frère de Pépin, se retire au monastère en 747.",
+        "Charlemagne succède à Pépin en 768."
+      ]
+    },
+    {
+      "q": "Qui nomme les rois mérovingiens des « rois fainéants » ?",
+      "o": [
+        "Éginhard",
+        "Grégoire de Tours",
+        "Frédegaire",
+        "Hincmar"
+      ],
+      "a": 0,
+      "e": "À partir de 639 (à la fin du règne de Dagobert Ier) commença l'époque des souverains que le biographe de Charlemagne, Éginhard, nomma les rois fainéants, au IXe siècle dans sa Vita Karoli (Vie de Charlemagne), cela pour légitimer la prise de pouvoir carolingienne.",
+      "kind": "person",
+      "w": [
+        "Éginhard, biographe de Charlemagne, forge l'expression au IXe siècle.",
+        "Grégoire de Tours écrit un siècle avant cette époque.",
+        "Frédegaire écrit une chronique au VIIe siècle, sans ce jugement.",
+        "Hincmar écrit au IXe siècle, mais sur le sacre, pas sur ce point."
+      ]
+    },
+    {
+      "q": "En quelle année Clovis réunit-il les églises des Gaules sous son autorité ?",
+      "o": [
+        "511",
+        "496",
+        "507",
+        "554"
+      ],
+      "a": 0,
+      "e": "De fait, à la suite de son baptême, il affirma son autorité sur les évêques lors du premier concile des Gaules en 511, rassemblant ainsi les églises sous son autorité.",
+      "kind": "date",
+      "w": [
+        "511 : premier concile des Gaules, la même année que sa mort.",
+        "496 : c'est la date traditionnelle du baptême.",
+        "507 : c'est la victoire de Vouillé.",
+        "554 : c'est un décret de Childebert contre les idoles."
+      ]
+    },
+    {
+      "q": "Quel historien parle d'un « empire » mérovingien malgré la guerre civile ?",
+      "o": [
+        "Bruno Dumézil",
+        "Éginhard",
+        "Ferdinand Lot",
+        "Camille Jullian"
+      ],
+      "a": 0,
+      "e": "Les rois mérovingiens, répartis en plusieurs royaumes, se sont livrés à une guerre civile fratricide à la fin du VIe siècle, mais l'historien Bruno Dumézil parle tout de même d'« empire » mérovingien.",
+      "kind": "person",
+      "w": [
+        "Bruno Dumézil réévalue la dynastie et parle d'empire mérovingien.",
+        "Éginhard est le biographe de Charlemagne, au IXe siècle.",
+        "Ferdinand Lot est un historien du XXe siècle, spécialiste du haut Moyen Âge.",
+        "Camille Jullian étudie la Gaule romaine."
+      ]
+    },
+    {
+      "q": "Quel roi interdit le culte des idoles dans son royaume en 554 ?",
+      "o": [
+        "Childebert",
+        "Clotaire",
+        "Caribert",
+        "Gontran"
+      ],
+      "a": 0,
+      "e": "Le roi Childebert, par un décret rendu en 554, interdira le culte des idoles dans son royaume.",
+      "kind": "person",
+      "w": [
+        "Childebert, fils de Clovis, règne à Paris.",
+        "Clotaire règne à Soissons puis réunifie le royaume.",
+        "Caribert règne à Paris avant Childebert.",
+        "Gontran règne à Orléans et en Burgondie."
+      ]
+    },
+    {
+      "q": "En quelle année Clovis devient-il roi des Francs saliens ?",
+      "o": [
+        "481",
+        "451",
+        "507",
+        "496"
+      ],
+      "a": 0,
+      "e": "Son fils Clovis (466-511), roi en 481, n'est lui-même à l'origine qu'un des nombreux rois sous le gouvernement desquels se répartissaient les Francs saliens.",
+      "kind": "date",
+      "w": [
+        "481 : avènement de Clovis, à la mort de son père.",
+        "466 : c'est l'année de sa naissance.",
+        "511 : c'est l'année de sa mort.",
+        "507 : c'est la bataille de Vouillé."
+      ]
+    },
+    {
+      "q": "Quel changement culturel marque l'histoire des Mérovingiens ?",
+      "o": [
+        "L'émergence d'une culture chrétienne",
+        "Le retour du paganisme romain",
+        "L'abandon de l'écriture",
+        "La fin des évêchés"
+      ],
+      "a": 0,
+      "e": "L'histoire des Mérovingiens est marquée par l'émergence d'une culture chrétienne parmi l'aristocratie, l'implantation progressive de l'Église dans leur territoire et une certaine reprise économique suivant la fin de l'Empire romain en Occident.",
+      "kind": "concept",
+      "w": [
+        "L'aristocratie franque se christianise et les évêchés se multiplient.",
+        "Le paganisme recule au contraire à cette époque.",
+        "L'écriture latine se maintient dans les monastères et les chancelleries.",
+        "Les évêchés se multiplient justement sous l'impulsion royale."
+      ]
+    }
+  ]
+}

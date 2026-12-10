@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année commence conventionnellement le siècle des Lumières ?",
+      "o": [
+        "1715",
+        "1688",
+        "1789",
+        "1670"
+      ],
+      "a": 0,
+      "e": "le siècle des Lumières commence conventionnellement, en 1715, à la mort de ce roi",
+      "kind": "date",
+      "w": [
+        "1715 : mort de Louis XIV et début de la Régence.",
+        "1688 est la Glorieuse Révolution anglaise.",
+        "1789 clôt la période plutôt qu'elle ne l'ouvre.",
+        "1670 correspond à une chronologie élargie."
+      ]
+    },
+    {
+      "q": "Quel événement clôt le siècle des Lumières ?",
+      "o": [
+        "La Révolution française",
+        "La mort de Louis XV",
+        "La Glorieuse Révolution",
+        "La Régence"
+      ],
+      "a": 0,
+      "e": "se termine avec la Révolution française",
+      "kind": "event",
+      "w": [
+        "La Révolution française ferme la période.",
+        "Louis XV meurt en 1774, en pleine période.",
+        "La Glorieuse Révolution ouvre la réflexion, en 1688.",
+        "La Régence marque le début."
+      ]
+    },
+    {
+      "q": "Quel duc assure la Régence à la mort de Louis XIV ?",
+      "o": [
+        "Philippe, duc d’Orléans",
+        "Philippe V d’Espagne",
+        "Le duc de Bourbon",
+        "Le cardinal de Fleury"
+      ],
+      "a": 0,
+      "e": "plus précisément avec la Régence de Philippe, duc d'Orléans",
+      "kind": "person",
+      "w": [
+        "Philippe d'Orléans gouverne de 1715 à 1723.",
+        "Philippe V règne en Espagne.",
+        "Le duc de Bourbon gouverne de 1723 à 1726.",
+        "Fleury est ministre de 1726 à 1743."
+      ]
+    },
+    {
+      "q": "Où les intellectuels des Lumières se réunissent-ils ?",
+      "o": [
+        "Dans des salons",
+        "Dans des monastères",
+        "Dans des guildes",
+        "Dans des académies militaires"
+      ],
+      "a": 0,
+      "e": "Des intellectuels qui se réunissent dans des salons (comme celui du Baron d'Holbach)",
+      "kind": "place",
+      "w": [
+        "Les salons parisiens sont le lieu de la vie intellectuelle.",
+        "Les monastères abritent l'érudition religieuse.",
+        "Les guildes regroupent les métiers.",
+        "Les académies militaires forment les officiers."
+      ]
+    },
+    {
+      "q": "Quel salon est cité comme lieu de réunion des Lumières ?",
+      "o": [
+        "Celui du baron d'Holbach",
+        "Celui de Madame de Maintenon",
+        "Celui du duc de Saint-Simon",
+        "Celui de Colbert"
+      ],
+      "a": 0,
+      "e": "dans des salons (comme celui du Baron d'Holbach)",
+      "kind": "person",
+      "w": [
+        "Le salon d'Holbach est un foyer de la pensée matérialiste.",
+        "Maintenon tient une cour dévote, à la fin du règne précédent.",
+        "Saint-Simon écrit ses Mémoires, sans tenir de salon philosophique.",
+        "Colbert est mort en 1683."
+      ]
+    },
+    {
+      "q": "Quelle loge maçonnique est citée pour les Lumières ?",
+      "o": [
+        "Neuf Sœurs",
+        "Les Trois Globes",
+        "La Grande Loge de France",
+        "Les Philalèthes"
+      ],
+      "a": 0,
+      "e": "dans des loges (comme celle des Neuf Sœurs)",
+      "kind": "concept",
+      "w": [
+        "La loge des Neuf Sœurs compte des savants et des artistes.",
+        "Les Trois Globes est une loge de La Haye.",
+        "La Grande Loge de France naît en 1894.",
+        "Les Philalèthes sont un groupe d'illuminés du XVIIIe siècle."
+      ]
+    },
+    {
+      "q": "Avec quelles cours les philosophes entretiennent-ils des correspondances ?",
+      "o": [
+        "Les cours protestantes d'Europe",
+        "Les cours ottomanes",
+        "Les cours russes uniquement",
+        "Les cours coloniales"
+      ],
+      "a": 0,
+      "e": "Ils ont des correspondances avec les cours protestantes d'Europe pour former la République des Lettres.",
+      "kind": "concept",
+      "w": [
+        "La République des Lettres relie les savants européens.",
+        "Les cours ottomanes sont hors de ce réseau.",
+        "La Russie est loin d'être le seul interlocuteur.",
+        "Les cours coloniales n'existent pas comme telles."
+      ]
+    },
+    {
+      "q": "Comment appelle-t-on les auteurs de l'Encyclopédie ?",
+      "o": [
+        "Les Encyclopédistes",
+        "Les Philosophes utilitaristes",
+        "Les Physiocrates",
+        "Les Jansénistes"
+      ],
+      "a": 0,
+      "e": "ce qui les fera appeler les Encyclopédistes",
+      "kind": "person",
+      "w": [
+        "Diderot et d'Alembert dirigent les Encyclopédistes.",
+        "L'utilitarisme naît au XIXe siècle anglais.",
+        "Les physiocrates forment une école économique.",
+        "Les jansénistes sont un courant catholique."
+      ]
+    },
+    {
+      "q": "Quel projet de traduction rassemble ces intellectuels ?",
+      "o": [
+        "Encyclopédie d’Ephraïm Chambers",
+        "La Polyanthea",
+        "Le Dictionnaire de Bayle",
+        "L’Encyclopédie méthodique"
+      ],
+      "a": 0,
+      "e": "autour du projet de traduction de lEncyclopédie d'Ephraïm Chambers",
+      "kind": "concept",
+      "w": [
+        "La Cyclopaedia de Chambers sert de point de départ.",
+        "L'Encyclopédie de Diderot en découle, elle n'est pas traduite.",
+        "Bayle écrit un dictionnaire critique en 1697.",
+        "La Grande Encyclopédie date de 1886-1902."
+      ]
+    },
+    {
+      "q": "Quelle période l'historiographie élargie retient-elle parfois ?",
+      "o": [
+        "1670-1820",
+        "1700-1750",
+        "1650-1700",
+        "1750-1900"
+      ],
+      "a": 0,
+      "e": "privilégient une chronologie plus ou moins large (1670-1820)",
+      "kind": "event",
+      "w": [
+        "Certains historiens élargissent aux années 1670-1820.",
+        "1700-1750 est trop restreint.",
+        "1650-1700 précède le mouvement.",
+        "1750-1900 déborde largement."
+      ]
+    }
+  ]
+}

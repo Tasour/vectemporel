@@ -31,8 +31,14 @@ export interface QuizQuestion {
   answer: 0 | 1 | 2 | 3;
   /** Phrase de l'article qui prouve la réponse. */
   evidence: string;
-  /** Comment la question a été produite : sert à l'audit, pas à l'affichage. */
-  kind: 'date' | 'person' | 'place' | 'concept';
+  /** Nature du fait interrogé : sert à l'audit, pas à l'affichage. */
+  kind: 'date' | 'person' | 'place' | 'concept' | 'process' | 'number' | 'event';
+  /**
+   * Explication de chaque option, indexée par le texte exact de l'option.
+   * La clé est le texte (et non l'index) pour survivre au mélange aléatoire.
+   * Les mauvaises réponses deviennent ainsi du savoir, pas des pièges.
+   */
+  why?: Record<string, string>;
 }
 
 /** Quizz d'un bloc : dix questions validées, ou rien du tout. */
@@ -79,7 +85,7 @@ export interface ParcoursChapter {
   axes: ParcoursAxis[];
 }
 
-/** Un module (une période) est l'unité que l'on achète. */
+/** Un module (une période) est l'unité de progression. */
 export interface ParcoursModule {
   id: string;
   title: string;

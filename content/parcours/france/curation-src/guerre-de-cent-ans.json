@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelle dynastie règne en France pendant la guerre de Cent Ans ?",
+      "o": [
+        "Valois",
+        "Plantagenêts",
+        "Bourbons",
+        "Carolingiens"
+      ],
+      "a": 0,
+      "e": "opposant le royaume d'Angleterre de la dynastie Plantagenêt et le royaume de France de la dynastie des Valois",
+      "kind": "person",
+      "w": [
+        "Les Valois règnent en France, les Plantagenêts en Angleterre.",
+        "Les Ottoniens sont la dynastie germanique.",
+        "Les Bourbons arrivent au pouvoir en 1589, et les Habsbourg règnent en Espagne et en Autriche.",
+        "Les Carolingiens ont disparu depuis 987."
+      ]
+    },
+    {
+      "q": "Quelle période couvre la guerre de Cent Ans ?",
+      "o": [
+        "1337",
+        "1214",
+        "1415",
+        "1360"
+      ],
+      "a": 0,
+      "e": "La guerre de Cent Ans (en ) est une série de conflits armés entrecoupés de trêves opposant le royaume d'Angleterre de la dynastie Plantagenêt et le royaume de France de la dynastie des Valois de 1337 à 1453.",
+      "kind": "date",
+      "w": [
+        "1337-1453 : un siècle et seize ans de conflits entrecoupés de trêves.",
+        "1337-1360 est la phase édouardienne.",
+        "1364-1389 est la phase caroline.",
+        "1415-1453 est la dernière phase."
+      ]
+    },
+    {
+      "q": "Quelle phase de la guerre est favorable à l'Angleterre ?",
+      "o": [
+        "La phase édouardienne",
+        "La phase caroline",
+        "La phase de reconquête",
+        "La phase de la Pucelle"
+      ],
+      "a": 0,
+      "e": "La phase édouardienne se déroule de 1337 à 1360 en faveur de l'Angleterre",
+      "kind": "event",
+      "w": [
+        "1337-1360 : Crécy, Calais et Poitiers sont des victoires anglaises.",
+        "La phase caroline est favorable à la France.",
+        "La reconquête suit du Guesclin, dans les années 1370.",
+        "L'arrivée de Jeanne d'Arc ouvre la dernière phase."
+      ]
+    },
+    {
+      "q": "Quel roi de France est capturé à Poitiers en 1356 ?",
+      "o": [
+        "Jean II",
+        "Philippe VI",
+        "Charles V",
+        "Charles VII"
+      ],
+      "a": 0,
+      "e": "capturant le roi de France Jean II le Bon Jean II",
+      "kind": "person",
+      "w": [
+        "Jean II le Bon est fait prisonnier et une rançon est négociée.",
+        "Philippe VI meurt en 1350, avant Poitiers.",
+        "Charles V est son fils, régent puis roi.",
+        "Charles VII règne à partir de 1422."
+      ]
+    },
+    {
+      "q": "Quel traité met fin à la phase édouardienne en 1360 ?",
+      "o": [
+        "traité de Brétigny",
+        "Le traité de Troyes",
+        "Le traité de Picquigny",
+        "Le traité de Calais"
+      ],
+      "a": 0,
+      "e": "Cette période s'achève avec la signature du traité de Brétigny (1360)",
+      "kind": "event",
+      "w": [
+        "Brétigny : Édouard III renonce au trône de France contre des territoires.",
+        "Troyes, en 1420, déshérite le dauphin.",
+        "Picquigny, en 1475, met fin à une expédition anglaise.",
+        "Calais, en 1360, est cédée à l'Angleterre."
+      ]
+    },
+    {
+      "q": "Pourquoi la guerre de Cent Ans est-elle un nom construit ?",
+      "o": [
+        "Une construction historiographique",
+        "Une expression médiévale",
+        "Un nom de traité",
+        "Un terme anglais"
+      ],
+      "a": 0,
+      "e": "Le terme de « guerre de Cent Ans » est une construction historiographique établie au XIXe siècle",
+      "kind": "concept",
+      "w": [
+        "Les historiens du XIXe siècle regroupent ces conflits sous ce nom.",
+        "Les contemporains parlaient de guerre, sans ce nom.",
+        "Brétigny est un traité, pas une dénomination.",
+        "Le terme s'est imposé en France puis en Europe."
+      ]
+    },
+    {
+      "q": "En quelle année Charles V est-il sacré après sa victoire de Cocherel ?",
+      "o": [
+        "1364",
+        "1337",
+        "1356",
+        "1380"
+      ],
+      "a": 0,
+      "e": "À la suite de sa victoire à la bataille de Cocherel (1364), Charles V le Sage est sacré roi de France",
+      "kind": "date",
+      "w": [
+        "1364 : Cocherel et le sacre de Charles V.",
+        "1337 : début de la guerre.",
+        "1356 : c'est Poitiers.",
+        "1380 : c'est sa mort."
+      ]
+    },
+    {
+      "q": "Quel roi de Navarre renonce à ses prétentions après Cocherel ?",
+      "o": [
+        "Charles II le Mauvais",
+        "Charles le Sage",
+        "Jean II le Bon",
+        "Philippe VI"
+      ],
+      "a": 0,
+      "e": "au détriment de Charles II le Mauvais, qui renonce à ses prétentions",
+      "kind": "person",
+      "w": [
+        "Charles II le Mauvais, roi de Navarre, intrigue contre les Valois.",
+        "Charles le Sage est le vainqueur de Cocherel.",
+        "Jean II le Bon est prisonnier à Londres.",
+        "Philippe VI est mort en 1350."
+      ]
+    },
+    {
+      "q": "Quel chef conduit la reconquête française dans les années 1370 ?",
+      "o": [
+        "Bertrand du Guesclin",
+        "Jean de Luxembourg",
+        "Édouard de Woodstock",
+        "Jean II le Bon"
+      ],
+      "a": 0,
+      "e": "Grâce à la stratégie de Bertrand du Guesclin, les armées françaises reprennent une grande partie des territoires cédés aux Anglais.",
+      "kind": "person",
+      "w": [
+        "Du Guesclin pratique la guerre d'usure et reprend les places.",
+        "Jean de Luxembourg est un seigneur bourguignon.",
+        "Édouard de Woodstock, le Prince Noir, est anglais.",
+        "Jean II est mort en captivité en 1364."
+      ]
+    },
+    {
+      "q": "Quelle épidémie interrompt brièvement les hostilités ?",
+      "o": [
+        "La peste noire",
+        "Le choléra",
+        "La variole",
+        "La dysenterie"
+      ],
+      "a": 0,
+      "e": "Cette période est marquée par un bref arrêt des hostilités à cause de l'épidémie de la peste noire",
+      "kind": "event",
+      "w": [
+        "La peste noire frappe la France à partir de 1348.",
+        "Le choléra apparaît au XIXe siècle.",
+        "La variole ne provoque pas d'arrêt des combats.",
+        "La dysenterie frappe les armées en campagne, sans trêve officielle."
+      ]
+    }
+  ]
+}

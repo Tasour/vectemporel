@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année la grotte Chauvet est-elle découverte ?",
+      "o": [
+        "1994",
+        "1985",
+        "1940",
+        "2008"
+      ],
+      "a": 0,
+      "e": "Découverte en 1994, elle a d'abord été nommée grotte ornée de la Combe d'Arc",
+      "kind": "date",
+      "w": [
+        "1994 : trois spéléologues découvrent la cavité.",
+        "1985 : aucune découverte de ce type.",
+        "1940 : c'est Lascaux.",
+        "2008 : c'est l'inscription à l'UNESCO."
+      ]
+    },
+    {
+      "q": "Qui donne son nom à la grotte Chauvet ?",
+      "o": [
+        "Jean-Marie Chauvet",
+        "Éliette Brunel",
+        "Christian Hillaire",
+        "Henri Breuil"
+      ],
+      "a": 0,
+      "e": "mais porte aujourd'hui le nom d'un de ses inventeurs, Jean-Marie Chauvet",
+      "kind": "person",
+      "w": [
+        "Jean-Marie Chauvet, agent du ministère de la Culture, est l'inventeur éponyme.",
+        "Éliette Brunel est co-découvreuse.",
+        "Christian Hillaire est co-découvreur.",
+        "Breuil est un préhistorien du XXe siècle."
+      ]
+    },
+    {
+      "q": "Combien de représentations animales compte la grotte Chauvet ?",
+      "o": [
+        "447",
+        "1200",
+        "100",
+        "2000"
+      ],
+      "a": 0,
+      "e": "Le site comporte un millier de peintures et de gravures, dont 447 représentations d'animaux de quatorze espèces différentes.",
+      "kind": "date",
+      "w": [
+        "447 animaux de quatorze espèces.",
+        "1200 dépasse le nombre de figures animales.",
+        "100 sous-estime fortement le corpus.",
+        "2000 correspondrait à l'ensemble des grottes de la vallée."
+      ]
+    },
+    {
+      "q": "Combien d'espèces animales sont représentées à Chauvet ?",
+      "o": [
+        "Quatorze",
+        "Trois",
+        "Trente",
+        "Cinquante"
+      ],
+      "a": 0,
+      "e": "dont 447 représentations d'animaux de quatorze espèces différentes",
+      "kind": "number",
+      "w": [
+        "Quatorze espèces, dont des félins et des rhinocéros.",
+        "Trois serait trop peu pour un tel bestiaire.",
+        "Trente dépasse les espèces identifiées.",
+        "Cinquante n'a aucun fondement."
+      ]
+    },
+    {
+      "q": "Dans quelle commune se trouve la grotte Chauvet ?",
+      "o": [
+        "Vallon-Pont-d'Arc",
+        "Montignac-Lascaux",
+        "Les Eyzies-de-Tayac",
+        "Niaux"
+      ],
+      "a": 0,
+      "e": "située sur le territoire de la commune de Vallon-Pont-d'Arc",
+      "kind": "place",
+      "w": [
+        "Vallon-Pont-d'Arc, en Ardèche, près des gorges.",
+        "Montignac-Lascaux est en Dordogne.",
+        "Les Eyzies abritent Cro-Magnon.",
+        "Niaux est en Ariège."
+      ]
+    },
+    {
+      "q": "Quel nom portait la grotte Chauvet à sa découverte ?",
+      "o": [
+        "Grotte ornée de la Combe d’Arc",
+        "Grotte du Pont d’Arc",
+        "Grotte des Deux-Ouvertures",
+        "Grotte de la Tête du Lion"
+      ],
+      "a": 0,
+      "e": "elle a d'abord été nommée grotte ornée de la Combe d'Arc",
+      "kind": "concept",
+      "w": [
+        "Combe d'Arc, du nom du lieu-dit.",
+        "Pont d'Arc est le nom actuel, associé à Chauvet.",
+        "Deux-Ouvertures est une autre grotte de la vallée.",
+        "Tête du Lion est une autre cavité ornée."
+      ]
+    },
+    {
+      "q": "Quelle profondeur la grotte Chauvet atteint-elle sous le plateau ?",
+      "o": [
+        "25 mètres",
+        "50 mètres",
+        "100 mètres",
+        "200 mètres"
+      ],
+      "a": 0,
+      "e": "est située 25 mètres sous terre sur le plateau calcaire",
+      "kind": "number",
+      "w": [
+        "25 mètres sous le plateau calcaire.",
+        "10 mètres est la hauteur du puits d'entrée.",
+        "100 mètres dépassent la réalité du site.",
+        "5 mètres serait presque affleurant."
+      ]
+    },
+    {
+      "q": "Quelle hauteur atteint le puits qui suit la chatière d'entrée ?",
+      "o": [
+        "10 m",
+        "2 m",
+        "20 m",
+        "50 m"
+      ],
+      "a": 0,
+      "e": "ouvre sur un puits de 10 m",
+      "kind": "number",
+      "w": [
+        "10 mètres de puits après la chatière.",
+        "25 mètres est la profondeur sous le plateau.",
+        "2 mètres serait trop court.",
+        "50 mètres dépassent la description."
+      ]
+    },
+    {
+      "q": "Quel statut international la grotte Chauvet obtient-elle ?",
+      "o": [
+        "Patrimoine mondial de l'UNESCO",
+        "Monument historique",
+        "Réserve de biosphère",
+        "Parc national"
+      ],
+      "a": 0,
+      "e": "La grotte est inscrite au patrimoine mondial de l'UNESCO",
+      "kind": "concept",
+      "w": [
+        "L'UNESCO l'inscrit au patrimoine mondial.",
+        "Le classement monument historique est national.",
+        "Une réserve de biosphère protège des milieux naturels.",
+        "Un parc national relève d'un autre régime."
+      ]
+    },
+    {
+      "q": "À quel ensemble de grottes ornées Chauvet appartient-elle ?",
+      "o": [
+        "gorges de l'Ardèche",
+        "La vallée de la Vézère",
+        "Les gorges du Tarn",
+        "La vallée de la Dordogne"
+      ],
+      "a": 0,
+      "e": "Elle fait partie d'un ensemble de grottes ornées attribuées au Paléolithique supérieur qui s'égrènent le long des gorges de l'Ardèche",
+      "kind": "place",
+      "w": [
+        "Les gorges de l'Ardèche concentrent plusieurs grottes ornées.",
+        "La Vézère est le foyer de Lascaux.",
+        "Les gorges du Tarn n'ont pas ce corpus.",
+        "La Dordogne compte d'autres sites, plus à l'ouest."
+      ]
+    }
+  ]
+}

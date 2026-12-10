@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Quelle ville est la capitale des Trois Gaules ?",
+      "options": [
+        "Lugdunum",
+        "Narbonne",
+        "Reims",
+        "Trèves"
+      ],
+      "answer": 0,
+      "evidence": "La principale ville était Lugdunum (aujourd'hui Lyon), capitale des Gaules (Gaule lyonnaise, Gaule aquitaine et Gaule belgique).",
+      "kind": "place",
+      "why": {
+        "Lugdunum": "Lugdunum, l'actuelle Lyon, est le centre du culte impérial des Trois Gaules.",
+        "Narbonne": "Narbonne est la capitale de la Narbonnaise, province du Sud.",
+        "Reims": "Reims est le chef-lieu de la Gaule belgique.",
+        "Trèves": "Trèves devient une résidence impériale, mais pas la capitale des Gaules."
+      }
+    },
+    {
+      "question": "Sous quel empereur la Gaule belgique est-elle divisée en trois provinces ?",
+      "options": [
+        "Domitien",
+        "Auguste",
+        "Claude",
+        "Dioclétien"
+      ],
+      "answer": 0,
+      "evidence": "Sous Domitien, la Gaule belgique est divisée en trois provinces : la Belgique, la Germanie supérieure et la Germanie inférieure.",
+      "kind": "person",
+      "why": {
+        "Domitien": "Domitien crée la Belgique, la Germanie supérieure et la Germanie inférieure.",
+        "Auguste": "Auguste organise les Trois Gaules mais pas ce découpage.",
+        "Claude": "Claude étend la citoyenneté, il ne découpe pas la Belgique.",
+        "Dioclétien": "Dioclétien réorganise l'Empire plus tard, vers 300."
+      }
+    },
+    {
+      "question": "Quels peuples se révoltent en 21 à cause de mesures fiscales ?",
+      "options": [
+        "Les Andécaves et les Turones",
+        "Les Éduens et les Séquanes",
+        "Les Trévires et les Bataves",
+        "Les Helvètes et les Arvernes"
+      ],
+      "answer": 0,
+      "evidence": "En 21, sous Tibère, des mesures fiscales poussent à la révolte plusieurs peuples gaulois du bassin inférieur de la Loire, dont les Andécaves et les Turones.",
+      "kind": "event",
+      "why": {
+        "Les Andécaves et les Turones": "Andécaves et Turones se soulèvent dans le bassin inférieur de la Loire.",
+        "Les Éduens et les Séquanes": "Éduens et Séquanes se révoltent en 21 apr. J.-C. sous Sacrovir, plus à l'est.",
+        "Les Trévires et les Bataves": "Trévires et Bataves sont au cœur de la crise de 69-70.",
+        "Les Helvètes et les Arvernes": "Helvètes et Arvernes ne sont pas concernés par cette révolte fiscale."
+      }
+    },
+    {
+      "question": "Quel détail prouve que le mode de vie romain gagne la Gaule ?",
+      "options": [
+        "Des libraires à Lugdunum",
+        "Des thermes à Narbonne",
+        "Des amphithéâtres à Lyon",
+        "Des routes pavées en Bretagne"
+      ],
+      "answer": 0,
+      "evidence": "S'étonnant que ses livres soient vendus dans la capitale des Trois Gaules, Pline le Jeune écrit : « Je ne pensais pas qu'il y eût des libraires à Lugdunum ! » Cette boutade donne la mesure de la romanisation : il ne suffit pas de reconstituer le cadre de la vie publique, ni de recenser les vestiges de l'architecture romaine, pour apprécier la diffusion de ce qu'on appellerait aujourd'hui « mode de vie romain ».",
+      "kind": "concept",
+      "why": {
+        "Des libraires à Lugdunum": "Un marché du livre latin en Gaule : la culture romaine est diffusée bien au-delà des monuments.",
+        "Des thermes à Narbonne": "Les thermes montrent un équipement, pas la diffusion d'un mode de vie lettré.",
+        "Des amphithéâtres à Lyon": "Les amphithéâtres sont des équipements publics, cités juste avant comme insuffisants.",
+        "Des routes pavées en Bretagne": "Les routes témoignent de la logistique militaire, pas de la culture de soi."
+      }
+    },
+    {
+      "question": "Comment nomme-t-on la grave crise que traverse l'Empire au IIIe siècle ?",
+      "options": [
+        "L'Anarchie militaire",
+        "La Pax romana",
+        "Le Bas-Empire",
+        "La Tétrarchie"
+      ],
+      "answer": 0,
+      "evidence": "Au IIIe siècle, l'Empire romain connaît une grave crise, que l'on appelle l'Anarchie militaire.",
+      "kind": "concept",
+      "why": {
+        "L'Anarchie militaire": "L'Anarchie militaire : usurpations, raids barbares et crise monétaire se succèdent.",
+        "La Pax romana": "La Pax romana désigne au contraire les deux siècles de paix relative.",
+        "Le Bas-Empire": "Le Bas-Empire est une période tardive, pas le nom de la crise.",
+        "La Tétrarchie": "La Tétrarchie est le système de gouvernement à quatre mis en place par Dioclétien."
+      }
+    },
+    {
+      "question": "Que font les généraux chargés de défendre le limes du Rhin ?",
+      "options": [
+        "Empereurs des Gaules",
+        "Gouverneurs sénatoriaux",
+        "Préfets du prétoire",
+        "Consuls ordinaires"
+      ],
+      "answer": 0,
+      "evidence": "Des généraux prennent le contrôle des Gaules pour assurer la défense du limes du Rhin et se proclament « empereurs des Gaules ».",
+      "kind": "concept",
+      "why": {
+        "Empereurs des Gaules": "Ils s'émancipent de Rome et forment l'empire des Gaules, de 260 à 274.",
+        "Gouverneurs sénatoriaux": "Un gouverneur sénatorial administre une province, il ne s'empare pas du pouvoir.",
+        "Préfets du prétoire": "Le préfet du prétoire commande la garde impériale, il ne se proclame pas empereur.",
+        "Consuls ordinaires": "Les consuls ordinaires sont les magistrats suprêmes de Rome."
+      }
+    },
+    {
+      "question": "Pourquoi les cités se dotent-elles de remparts dans les années 270-275 ?",
+      "options": [
+        "Guerres locales",
+        "Organisation des jeux",
+        "Levée de l’impôt",
+        "Tracé du limes"
+      ],
+      "answer": 0,
+      "evidence": "Dans les années 270-275, les cités qui prennent part à des guerres locales, ou qui les craignent, se transforment pour se doter de remparts efficaces.",
+      "kind": "concept",
+      "why": {
+        "Guerres locales": "La crainte des guerres locales pousse les cités à se murer.",
+        "Organisation des jeux": "Les jeux se tiennent dans des édifices dédiés, pas derrière des remparts.",
+        "Levée de l’impôt": "L'impôt ne justifie pas un mur d'enceinte.",
+        "Tracé du limes": "Le limes est la frontière militaire rhénane, pas l'enceinte d'une cité."
+      }
+    },
+    {
+      "question": "Quelle ville accueille la préfecture du prétoire des Gaules en 418 ?",
+      "options": [
+        "Arles",
+        "Marseille",
+        "Lyon",
+        "Bordeaux"
+      ],
+      "answer": 0,
+      "evidence": "En 418, un édit réorganise les assemblées provinciales, en leur donnant pour lieu de réunion Arles, siège depuis quelques années de la préfecture du prétoire des Gaules (à la place de Trèves, trop exposée aux raids barbares).",
+      "kind": "place",
+      "why": {
+        "Arles": "Arles remplace Trèves, jugée trop exposée aux raids barbares.",
+        "Marseille": "Trèves perd ce rôle à cause des raids germaniques.",
+        "Lyon": "Lyon reste la capitale religieuse des Gaules, pas la préfecture.",
+        "Bordeaux": "Bordeaux est une grande ville d'Aquitaine, sans ce rôle."
+      }
+    },
+    {
+      "question": "En quelle année la Gaule entre-t-elle dans l'Empire romain ?",
+      "options": [
+        "-51",
+        "-52",
+        "-50",
+        "-49"
+      ],
+      "answer": 0,
+      "evidence": "L'ensemble fait partie de l'Empire romain dès sa conquête par Jules César en -51.",
+      "kind": "date",
+      "why": {
+        "-51": "-51 : dernière année de la guerre des Gaules, la conquête est achevée.",
+        "-52": "-52 : c'est Alésia, mais la pacification continue ensuite.",
+        "-50": "-50 : la Gaule est déjà conquise depuis un an.",
+        "-49": "-49 : c'est le début de la guerre civile entre César et Pompée."
+      }
+    },
+    {
+      "question": "Sur quel territoire les cités gallo-romaines sont-elles calquées ?",
+      "options": [
+        "Anciennes tribus gauloises",
+        "Diocèses chrétiens",
+        "Colonies romaines",
+        "Domaines impériaux"
+      ],
+      "answer": 0,
+      "evidence": "Les civitates reprennent approximativement le territoire des anciennes tribus gauloises.",
+      "kind": "concept",
+      "why": {
+        "Anciennes tribus gauloises": "La cité romaine hérite du territoire du peuple gaulois qui l'occupait.",
+        "Diocèses chrétiens": "Les diocèses chrétiens se calquent plus tard sur les civitates, pas l'inverse.",
+        "Colonies romaines": "Les colonies romaines ne concernent que quelques villes.",
+        "Domaines impériaux": "Les domaines impériaux sont des propriétés de l'empereur, pas un cadre administratif."
+      }
+    }
+  ]
+}

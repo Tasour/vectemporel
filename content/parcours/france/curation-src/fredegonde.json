@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "De quel roi Frédégonde devient-elle l'épouse ?",
+      "o": [
+        "Chilpéric Ier",
+        "Sigebert",
+        "Gontran",
+        "Caribert"
+      ],
+      "a": 0,
+      "e": "Frédégonde, née vers 545 à Montdidier ou Angicourt et morte en 597 à Paris, est reine de Neustrie après son mariage avec le roi mérovingien Chilpéric Ier.",
+      "kind": "person",
+      "w": [
+        "Chilpéric Ier, roi de Neustrie, l'épouse après la mort de Galswinthe.",
+        "Sigebert est roi d'Austrasie et mari de Brunehaut.",
+        "Gontran est roi de Bourgogne et frère de Chilpéric.",
+        "Caribert est roi de Paris, mort en 567."
+      ]
+    },
+    {
+      "q": "En quelle année Frédégonde meurt-elle ?",
+      "o": [
+        "597",
+        "613",
+        "568",
+        "570"
+      ],
+      "a": 0,
+      "e": "Frédégonde, née vers 545 à Montdidier ou Angicourt et morte en 597 à Paris, est reine de Neustrie après son mariage avec le roi mérovingien Chilpéric Ier.",
+      "kind": "date",
+      "w": [
+        "597 : elle meurt à Paris, laissant Clotaire II enfant.",
+        "613 : c'est la mort de Brunehaut et la victoire de Clotaire II.",
+        "568 : c'est l'assassinat de Galswinthe.",
+        "570 : c'est le début des guerres entre rois francs."
+      ]
+    },
+    {
+      "q": "En quelle année la longue guerre entre rois francs s'achève-t-elle ?",
+      "o": [
+        "613",
+        "597",
+        "561",
+        "687"
+      ],
+      "a": 0,
+      "e": "Avec la reine Brunehaut, elle compte parmi les femmes ayant joué un rôle de premier plan dans la longue période de guerres entre rois francs, commencée en 570 et achevée en 613 par la victoire de son fils Clotaire II.",
+      "kind": "date",
+      "w": [
+        "613 : Clotaire II l'emporte et fait exécuter Brunehaut.",
+        "570 : c'est le début du conflit.",
+        "597 : c'est la mort de Frédégonde.",
+        "561 : c'est le partage du royaume entre les fils de Clotaire."
+      ]
+    },
+    {
+      "q": "Quel fils de Frédégonde achève la guerre entre rois francs ?",
+      "o": [
+        "Clotaire II",
+        "Chilpéric Ier",
+        "Mérovée",
+        "Dagobert"
+      ],
+      "a": 0,
+      "e": "Avec la reine Brunehaut, elle compte parmi les femmes ayant joué un rôle de premier plan dans la longue période de guerres entre rois francs, commencée en 570 et achevée en 613 par la victoire de son fils Clotaire II.",
+      "kind": "person",
+      "w": [
+        "Clotaire II, fils de Frédégonde, réunifie le royaume en 613.",
+        "Chilpéric Ier est son mari, assassiné en 584.",
+        "Mérovée est un prince neustrien, fils de Chilpéric.",
+        "Dagobert est son arrière-petit-fils, au VIIe siècle."
+      ]
+    },
+    {
+      "q": "Combien de royaumes sont créés à la mort de Clovis en 511 ?",
+      "o": [
+        "Quatre",
+        "Trois",
+        "Cinq",
+        "Deux"
+      ],
+      "a": 0,
+      "e": "À la mort de Clovis, en 511, quatre royaumes avaient été créés avec pour capitales Reims, Soissons, Paris et Orléans, l'Aquitaine étant répartie séparément.",
+      "kind": "place",
+      "w": [
+        "Soissons est la capitale de Chilpéric, le futur roi de Neustrie.",
+        "Reims revient à Sigebert, qui gagne ensuite Metz.",
+        "Paris revient à Caribert.",
+        "Orléans revient à Gontran."
+      ]
+    },
+    {
+      "q": "Quelle princesse Chilpéric épouse-t-il en 566 ?",
+      "o": [
+        "Galswinthe",
+        "Radegonde",
+        "Bertrude",
+        "Ingonde"
+      ],
+      "a": 0,
+      "e": "Mais, désirant une aussi noble alliance que celle de Sigebert, qui a épousé la princesse wisigothe Brunehaut, fille d'Athanagild, Chilpéric épouse, en 566, Galswinthe, sœur aînée de Brunehaut.",
+      "kind": "person",
+      "w": [
+        "Galswinthe, sœur de Brunehaut, est étranglée en 568.",
+        "Brunehaut épouse Sigebert, le frère de Chilpéric.",
+        "Radegonde est l'épouse de Clotaire Ier.",
+        "Bertrude est la mère de Dagobert, au siècle suivant."
+      ]
+    },
+    {
+      "q": "En quelle année Galswinthe est-elle trouvée étranglée ?",
+      "o": [
+        "568",
+        "566",
+        "570",
+        "575"
+      ],
+      "a": 0,
+      "e": "En 568, elle est trouvée étranglée dans son lit.",
+      "kind": "date",
+      "w": [
+        "568 : deux ans après son mariage, elle est assassinée.",
+        "566 : c'est l'année de son mariage avec Chilpéric.",
+        "570 : c'est le début de la guerre entre les deux reines.",
+        "575 : c'est l'assassinat de Sigebert."
+      ]
+    },
+    {
+      "q": "Dans quelle localité Frédégonde est-elle née, selon une tradition ?",
+      "o": [
+        "Angicourt",
+        "Montdidier",
+        "Chelles",
+        "Tournai"
+      ],
+      "a": 0,
+      "e": "Elle serait née à Angicourt (actuelle Oise), dans une famille de serfs.",
+      "kind": "place",
+      "w": [
+        "Angicourt, dans l'Oise, est la naissance retenue par la tradition.",
+        "Montdidier est l'autre lieu avancé par les sources.",
+        "Chelles est la villa où Chilpéric est assassiné.",
+        "Tournai est la capitale de Childéric, au Ve siècle."
+      ]
+    },
+    {
+      "q": "Quelle cité fait partie du douaire de Galswinthe ?",
+      "o": [
+        "Bordeaux",
+        "Toulouse",
+        "Orléans",
+        "Paris"
+      ],
+      "a": 0,
+      "e": "Celui-ci décide qu'à titre de compensation (wergeld), les cités reçues par Galswinthe à titre de douaire (Bordeaux, Limoges, Cahors, Béarn, Bigorre), deviendraient immédiatement la propriété de Brunehaut et de ses héritiers.",
+      "kind": "place",
+      "w": [
+        "Bordeaux fait partie des cités du douaire de Galswinthe.",
+        "Toulouse est la capitale wisigothe, hors du royaume franc.",
+        "Orléans est le royaume de Gontran.",
+        "Paris est la part de Caribert, puis de Childebert."
+      ]
+    },
+    {
+      "q": "Contre quel roi Chilpéric se lance-t-il après le jugement de 567 ?",
+      "o": [
+        "Sigebert",
+        "Gontran",
+        "Caribert",
+        "Chilpéric II"
+      ],
+      "a": 0,
+      "e": "Chilpéric semble se soumettre à la décision de ses frères pour gagner du temps, mais il ne tient pas son engagement et se lance au contraire dans une guerre contre Sigebert, d'abord en Aquitaine, puis dans le royaume de Metz.",
+      "kind": "person",
+      "w": [
+        "Sigebert, roi d'Austrasie, est l'époux de Brunehaut.",
+        "Gontran préside l'assemblée qui rend le jugement.",
+        "Caribert meurt dès 567.",
+        "Chilpéric II règne un siècle plus tard."
+      ]
+    }
+  ]
+}

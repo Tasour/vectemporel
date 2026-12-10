@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Jeanne d'Arc sauve-t-elle Orléans ?",
+      "o": [
+        "1429",
+        "1428",
+        "1430",
+        "1431"
+      ],
+      "a": 0,
+      "e": "est sauvée dans les premiers jours de mai 1429 par l'intervention de Jeanne d'Arc",
+      "kind": "date",
+      "w": [
+        "1429 : Orléans est délivrée en mai.",
+        "1428 : c'est le début du siège.",
+        "1430 : Jeanne est capturée à Compiègne.",
+        "1431 : elle est brûlée à Rouen."
+      ]
+    },
+    {
+      "q": "Qui défend Orléans pendant le siège ?",
+      "o": [
+        "Jean d'Orléans",
+        "Robert de Baudricourt",
+        "La Hire",
+        "Charles VII"
+      ],
+      "a": 0,
+      "e": "La ville, défendue par Jean d'Orléans",
+      "kind": "person",
+      "w": [
+        "Jean d'Orléans, dit le Bâtard, organise la défense.",
+        "Baudricourt envoie Jeanne vers le roi.",
+        "La Hire est un capitaine, arrivé avec les secours.",
+        "Charles VII est le dauphin, à Chinon."
+      ]
+    },
+    {
+      "q": "Quel fleuve Orléans protège-t-elle en tant que verrou ?",
+      "o": [
+        "La Loire",
+        "La Seine",
+        "La Garonne",
+        "Le Rhône"
+      ],
+      "a": 0,
+      "e": "Les Anglais sont près de prendre Orléans, verrou sur la Loire protégeant le sud de la France.",
+      "kind": "place",
+      "w": [
+        "La Loire sert de frontière entre zones française et anglaise.",
+        "La Seine traverse Paris et la Normandie anglaises.",
+        "La Garonne est au cœur de l'Aquitaine anglaise.",
+        "Le Rhône borde le royaume, au sud-est."
+      ]
+    },
+    {
+      "q": "Combien d'habitants compte Orléans au moment du siège ?",
+      "o": [
+        "20000",
+        "5000",
+        "50000",
+        "100000"
+      ],
+      "a": 0,
+      "e": "Orléans (comptant 20000 habitants et puissamment fortifiée)",
+      "kind": "date",
+      "w": [
+        "20000 habitants, une des plus grandes villes du royaume.",
+        "2000 serait une petite bourgade.",
+        "50000 dépasse la population réelle.",
+        "100000 correspondrait à Paris."
+      ]
+    },
+    {
+      "q": "Quelle autre ville, avec Orléans, garde un pont sur la Loire ?",
+      "o": [
+        "Angers",
+        "Tours",
+        "Blois",
+        "Chinon"
+      ],
+      "a": 0,
+      "e": "Angers (défendu par son château et appartenant à René d'Anjou",
+      "kind": "place",
+      "w": [
+        "Angers, défendu par son château, appartient à René d'Anjou.",
+        "Tours est une ville royale, sans pont fortifié comparable.",
+        "Blois est une résidence royale.",
+        "Chinon est un château sur la Vienne."
+      ]
+    },
+    {
+      "q": "Quel bourg beauceron est pris par les Anglais en juillet 1428 ?",
+      "o": [
+        "Patay",
+        "Baugé",
+        "Meung",
+        "Beaugency"
+      ],
+      "a": 0,
+      "e": "de la prise par les Anglais de nombreux bourgs beaucerons entre Orléans et Paris, comme Angerville, Toury, Artenay ou Patay",
+      "kind": "place",
+      "w": [
+        "Patay est pris en 1428, puis repris en 1429.",
+        "Baugé est une victoire française de 1421.",
+        "Meung est sur la Loire, pris plus tard.",
+        "Beaugency est assiégé en 1429."
+      ]
+    },
+    {
+      "q": "Quel pont d'Orléans est partiellement détruit pour la défense ?",
+      "o": [
+        "pont des Tourelles",
+        "Le pont de pierre",
+        "Le pont Royal",
+        "Le pont George-V"
+      ],
+      "a": 0,
+      "e": "par la démolition d'une arche du pont des Tourelles",
+      "kind": "place",
+      "w": [
+        "Une arche du pont des Tourelles est abattue en 1428.",
+        "Le pont de pierre est un nom générique.",
+        "Le pont Royal date du XVIIe siècle.",
+        "Le pont George-V date du XVIIIe siècle."
+      ]
+    },
+    {
+      "q": "Où Jeanne d'Arc rencontre-t-elle le roi en février 1429 ?",
+      "o": [
+        "Chinon",
+        "Orléans",
+        "Vaucouleurs",
+        "Reims"
+      ],
+      "a": 0,
+      "e": "Jeanne arrive à Chinon vraisemblablement le 23 février 1429 afin d'y rencontrer le roi",
+      "kind": "place",
+      "w": [
+        "Chinon, où le dauphin séjourne.",
+        "Orléans est encore assiégée.",
+        "Vaucouleurs est son point de départ.",
+        "Reims est la ville du sacre, plus tard."
+      ]
+    },
+    {
+      "q": "Quel effet l'intervention de Jeanne a-t-elle sur la guerre ?",
+      "o": [
+        "renverse le cours de la guerre",
+        "Elle suspend les combats",
+        "Elle met fin à la guerre",
+        "Elle déplace le front en Flandre"
+      ],
+      "a": 0,
+      "e": "par l'intervention de Jeanne d'Arc, qui renverse le cours de la guerre",
+      "kind": "concept",
+      "w": [
+        "La levée du siège relance le camp français.",
+        "Les combats continuent après mai 1429.",
+        "La guerre ne s'achève qu'en 1453.",
+        "Le front reste sur la Loire puis en Normandie."
+      ]
+    },
+    {
+      "q": "Quelle place le siège d'Orléans occupe-t-il dans la guerre de Cent Ans ?",
+      "o": [
+        "Un épisode majeur",
+        "Un incident secondaire",
+        "Le dernier combat",
+        "Une trêve"
+      ],
+      "a": 0,
+      "e": "Le siège d’Orléans est un épisode majeur de la guerre de Cent Ans.",
+      "kind": "concept",
+      "w": [
+        "C'est le tournant de la seconde phase du conflit.",
+        "L'épisode engage le sort du royaume.",
+        "La guerre dure encore vingt-quatre ans.",
+        "Ce n'est pas une trêve mais un siège."
+      ]
+    }
+  ]
+}

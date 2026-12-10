@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Louis XIV révoque-t-il l'édit de Nantes ?",
+      "o": [
+        "1685",
+        "1598",
+        "1629",
+        "1642"
+      ],
+      "a": 0,
+      "e": "actée par Louis XIV en signant l'édit de Fontainebleau le 18 octobre 1685",
+      "kind": "date",
+      "w": [
+        "1685 : l'édit de Fontainebleau interdit le culte protestant.",
+        "1598 : c'est la signature de l'édit de Nantes.",
+        "1629 : c'est la paix d'Alès.",
+        "1642 : c'est la mort de Richelieu."
+      ]
+    },
+    {
+      "q": "Quel édit acte la révocation ?",
+      "o": [
+        "L'édit de Fontainebleau",
+        "L'édit de Nantes",
+        "L'édit de Saint-Germain",
+        "L'édit d'Alès"
+      ],
+      "a": 0,
+      "e": "en signant l'édit de Fontainebleau le 18 octobre 1685",
+      "kind": "event",
+      "w": [
+        "Fontainebleau révoque l'édit de Nantes.",
+        "Nantes est l'édit révoqué.",
+        "Saint-Germain est l'édit de 1562.",
+        "Alès est une paix de 1629."
+      ]
+    },
+    {
+      "q": "Quel roi avait accordé la liberté de culte en 1598 ?",
+      "o": [
+        "Henri IV",
+        "Henri III",
+        "Louis XIII",
+        "Louis XIV"
+      ],
+      "a": 0,
+      "e": "En annulant l'édit par lequel Henri IV, en 1598, avait octroyé une certaine liberté de culte",
+      "kind": "person",
+      "w": [
+        "Henri IV signe l'édit de Nantes en 1598.",
+        "Henri III est assassiné en 1589.",
+        "Louis XIII restreint l'édit en 1629.",
+        "Louis XIV le révoque en 1685."
+      ]
+    },
+    {
+      "q": "Quelle paix de 1629 avait déjà annulé les clauses politiques de l'édit ?",
+      "o": [
+        "La paix d'Alès",
+        "La paix de Vervins",
+        "La paix de Westphalie",
+        "La paix d'Amboise"
+      ],
+      "a": 0,
+      "e": "En 1629, la paix d'Alès accordée par Louis XIII",
+      "kind": "event",
+      "w": [
+        "Alès supprime les places de sûreté protestantes.",
+        "Vervins conclut la paix avec l'Espagne.",
+        "Westphalie conclut la guerre de Trente Ans.",
+        "Amboise conclut la première guerre de Religion."
+      ]
+    },
+    {
+      "q": "Quel ministre respecte les clauses religieuses de l'édit par pragmatisme ?",
+      "o": [
+        "Richelieu",
+        "Colbert",
+        "Mazarin",
+        "Sully"
+      ],
+      "a": 0,
+      "e": "Le cardinal de Richelieu, Premier ministre de 1624 à 1642, respecta les clauses religieuses",
+      "kind": "person",
+      "w": [
+        "Richelieu ménage les huguenots pour sa politique étrangère.",
+        "Colbert applique la politique économique de Louis XIV.",
+        "Mazarin gouverne après Richelieu.",
+        "Sully est le ministre d'Henri IV."
+      ]
+    },
+    {
+      "q": "Quelle formule résume le programme de Louis XIV ?",
+      "o": [
+        "« Une foi, une loi, un roi »",
+        "« L'État, c'est moi »",
+        "« Divide ut regnes »",
+        "« Tout pour le peuple »"
+      ],
+      "a": 0,
+      "e": "ce qui se résume par la formule « une foi, une loi, un roi »",
+      "kind": "concept",
+      "w": [
+        "Unité de foi, de loi et de souverain : le programme absolutiste.",
+        "« L'État, c'est moi » lui est aussi attribué, mais autre formule.",
+        "« Divide ut regnes » signifie diviser pour régner.",
+        "« Tout pour le peuple » n'est pas une maxime royale."
+      ]
+    },
+    {
+      "q": "Comment l'administration royale désigne-t-elle le protestantisme ?",
+      "o": [
+        "Religion prétendue réformée",
+        "Église réformée de France",
+        "Nouvelle religion",
+        "Secte calviniste"
+      ],
+      "a": 0,
+      "e": "régulièrement désigné par les catholiques et les édits royaux comme religion prétendue réformée (R.P.R.)",
+      "kind": "concept",
+      "w": [
+        "« Religion prétendue réformée » : la formule officielle méprisante.",
+        "« Église réformée de France » est un nom ultérieur.",
+        "« Nouvelle religion » n'est pas la formule des édits.",
+        "« Secte calviniste » n'est pas la dénomination administrative."
+      ]
+    },
+    {
+      "q": "Quels lieux protestants sont détruits avant la révocation ?",
+      "o": [
+        "Temples",
+        "Cathédrales",
+        "Abbayes",
+        "Hôtels de ville"
+      ],
+      "a": 0,
+      "e": "voire les destructions d'écoles et de temples",
+      "kind": "place",
+      "w": [
+        "Temples et écoles protestantes sont détruits.",
+        "Les cathédrales appartiennent à l'Église catholique.",
+        "Les abbayes sont catholiques.",
+        "Les hôtels de ville ne sont pas visés."
+      ]
+    },
+    {
+      "q": "Avec quel royaume Richelieu s'allie-t-il pendant la guerre de Trente Ans ?",
+      "o": [
+        "La Suède",
+        "L'Espagne",
+        "L'Angleterre",
+        "L'Autriche"
+      ],
+      "a": 0,
+      "e": "Le cardinal de Richelieu, Premier ministre de 1624 à 1642, respecta les clauses religieuses de l’édit de Nantes pour affermir sa politique extérieure : allié avec les princes protestants allemands et la Suède pendant la guerre de Trente Ans",
+      "kind": "place",
+      "w": [
+        "La Suède, protestante, combat les Habsbourg.",
+        "L'Espagne est l'ennemie de la France.",
+        "L'Angleterre reste à l'écart du conflit.",
+        "L'Autriche est la maison des Habsbourg."
+      ]
+    },
+    {
+      "q": "En quelle année Louis XIII meurt-il, remettant en cause le statu quo ?",
+      "o": [
+        "1643",
+        "1629",
+        "1685",
+        "1715"
+      ],
+      "a": 0,
+      "e": "La mort du cardinal en 1642, puis celle de Louis XIII en 1643",
+      "kind": "date",
+      "w": [
+        "1643 : Louis XIII meurt, Anne d'Autriche devient régente.",
+        "1642 : c'est la mort de Richelieu.",
+        "1629 : c'est la paix d'Alès.",
+        "1685 : c'est la révocation."
+      ]
+    }
+  ]
+}

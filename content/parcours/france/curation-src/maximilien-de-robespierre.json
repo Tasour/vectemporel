@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Où Robespierre est-il né ?",
+      "o": [
+        "Arras",
+        "Paris",
+        "Lille",
+        "Amiens"
+      ],
+      "a": 0,
+      "e": "né le à Arras (Artois, aujourd'hui Pas-de-Calais)",
+      "kind": "place",
+      "w": [
+        "Arras, en Artois, est sa ville natale.",
+        "Paris est la ville de sa mort.",
+        "Lille est une ville voisine.",
+        "Amiens est en Picardie."
+      ]
+    },
+    {
+      "q": "En quelle année Robespierre est-il guillotiné ?",
+      "o": [
+        "1794",
+        "1793",
+        "1789",
+        "1799"
+      ],
+      "a": 0,
+      "e": "mort guillotiné le 28 juillet 1794 à Paris",
+      "kind": "date",
+      "w": [
+        "1794 : il tombe le 9 thermidor an II.",
+        "1793 : c'est la mort de Louis XVI et la Terreur.",
+        "1789 : il entre aux états généraux.",
+        "1799 : c'est le 18 Brumaire."
+      ]
+    },
+    {
+      "q": "Où Robespierre est-il guillotiné ?",
+      "o": [
+        "Place de la Révolution",
+        "Place de Grève",
+        "Place Vendôme",
+        "Place de la Bastille"
+      ],
+      "a": 0,
+      "e": "place de la Révolution (actuelle place de la Concorde)",
+      "kind": "place",
+      "w": [
+        "La place de la Révolution, devenue place de la Concorde.",
+        "La place de Grève accueille les exécutions avant 1789.",
+        "La place Vendôme porte une colonne impériale.",
+        "La place de la Bastille est un lieu de mémoire."
+      ]
+    },
+    {
+      "q": "Quelle profession Robespierre exerce-t-il avant la politique ?",
+      "o": [
+        "Avocat",
+        "Médecin",
+        "Prêtre",
+        "Officier"
+      ],
+      "a": 0,
+      "e": "licencié en droit, il devient avocat et s'inscrit en 1781 au Conseil provincial d'Artois",
+      "kind": "person",
+      "w": [
+        "Avocat au Conseil provincial d'Artois.",
+        "Il n'est pas médecin.",
+        "Il n'appartient pas au clergé.",
+        "Il n'est pas officier."
+      ]
+    },
+    {
+      "q": "Quel club Robespierre finit-il par dominer ?",
+      "o": [
+        "Jacobins",
+        "Les Girondins",
+        "Les Feuillants",
+        "Les Royalistes"
+      ],
+      "a": 0,
+      "e": "Membre du club des Jacobins dès ses origines, il en devient progressivement l'une des figures de proue.",
+      "kind": "person",
+      "w": [
+        "Le club des Jacobins devient son appui.",
+        "Les Girondins sont ses adversaires.",
+        "Les Feuillants sont les partisans d'une monarchie constitutionnelle.",
+        "Les royalistes combattent la Révolution."
+      ]
+    },
+    {
+      "q": "Quel décret de mai 1791 contribue à sa réputation d'Incorruptible ?",
+      "o": [
+        "La non-rééligibilité des Constituants",
+        "La levée en masse",
+        "L'abolition de la monarchie",
+        "La loi des suspects"
+      ],
+      "a": 0,
+      "e": "illustrée par le décret du 16 mai 1791 sur la non-rééligibilité des Constituants, auquel il se soumit lui-même",
+      "kind": "event",
+      "w": [
+        "Il refuse de se représenter, par cohérence.",
+        "La levée en masse date de 1793.",
+        "La monarchie est abolie en septembre 1792.",
+        "La loi des suspects date de septembre 1793."
+      ]
+    },
+    {
+      "q": "De quel ordre Robespierre est-il élu député en 1789 ?",
+      "o": [
+        "tiers état",
+        "La noblesse",
+        "Le clergé",
+        "L'armée"
+      ],
+      "a": 0,
+      "e": "Élu député du tiers état aux États généraux de 1789",
+      "kind": "concept",
+      "w": [
+        "Il représente Arras pour le tiers état.",
+        "Il n'est pas noble.",
+        "Il n'est pas clerc.",
+        "L'armée n'envoie pas de députés."
+      ]
+    },
+    {
+      "q": "Quelle peine Robespierre veut-il abolir ?",
+      "o": [
+        "La peine de mort",
+        "Les galères",
+        "Le bannissement",
+        "La prison perpétuelle"
+      ],
+      "a": 0,
+      "e": "défendant l'abolition de la peine de mort et de l'esclavage",
+      "kind": "concept",
+      "w": [
+        "Il plaide l'abolition avant la Terreur.",
+        "Les galères sont déjà en recul.",
+        "Le bannissement est une mesure révolutionnaire.",
+        "La prison perpétuelle est maintenue."
+      ]
+    },
+    {
+      "q": "Combien d'enfants compte la fratrie de Robespierre ?",
+      "o": [
+        "Cinq",
+        "Deux",
+        "Huit",
+        "Douze"
+      ],
+      "a": 0,
+      "e": "Maximilien de Robespierre est l'aîné d'une fratrie de cinq enfants.",
+      "kind": "number",
+      "w": [
+        "Cinq enfants, dont Maximilien l'aîné.",
+        "Deux seulement est faux.",
+        "Huit dépasse la réalité.",
+        "Douze n'a aucun fondement."
+      ]
+    },
+    {
+      "q": "Qui prend en charge Maximilien après l'abandon de son père ?",
+      "o": [
+        "Son grand-père maternel",
+        "Son oncle paternel",
+        "Un tuteur juré",
+        "Le collège d'Arras"
+      ],
+      "a": 0,
+      "e": "dès lors, Maximilien est pris en charge par son grand-père maternel",
+      "kind": "person",
+      "w": [
+        "Son grand-père maternel l'élève.",
+        "Aucun oncle paternel n'est cité.",
+        "Aucun tuteur juré n'est mentionné.",
+        "Le collège assure l'instruction, pas la charge familiale."
+      ]
+    }
+  ]
+}

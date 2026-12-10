@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelle est la première réunion des états généraux du royaume de France ?",
+      "o": [
+        "1302",
+        "1484",
+        "1614",
+        "1789"
+      ],
+      "a": 0,
+      "e": "Les États généraux de 1302-1303 se tiennent le 10 avril 1302",
+      "kind": "date",
+      "w": [
+        "1302 : première convocation des trois ordres par Philippe le Bel.",
+        "1484 : réunion sous Charles VIII, après la régence.",
+        "1614 : dernière réunion avant 1789.",
+        "1789 : celle de la Révolution."
+      ]
+    },
+    {
+      "q": "Quand les états généraux de 1302 s'ouvrent-ils à Notre-Dame ?",
+      "o": [
+        "10 avril 1302",
+        "13 juin 1303",
+        "30 avril 1296",
+        "25 juin 1302"
+      ],
+      "a": 0,
+      "e": "Les États généraux de 1302-1303 se tiennent le 10 avril 1302 à la cathédrale Notre-Dame de Paris",
+      "kind": "event",
+      "w": [
+        "10 avril 1302, à Notre-Dame de Paris.",
+        "13 juin 1303, c'est la seconde réunion, au Louvre.",
+        "1296 correspond à la bulle Clericis laicos.",
+        "25 juin 1302 n'est pas la date d'ouverture."
+      ]
+    },
+    {
+      "q": "Quel roi convoque les états généraux de 1302 ?",
+      "o": [
+        "Philippe IV le Bel",
+        "Louis IX",
+        "Philippe III le Hardi",
+        "Charles IV"
+      ],
+      "a": 0,
+      "e": "convoqués à la demande de Philippe IV le Bel pour asseoir sa légitimité",
+      "kind": "person",
+      "w": [
+        "Philippe le Bel veut justifier l'impôt sur le clergé.",
+        "Louis IX est mort en 1270.",
+        "Philippe III le Hardi est son père.",
+        "Charles IV est son fils, roi en 1322."
+      ]
+    },
+    {
+      "q": "Quelle bulle de 1296 interdit d'imposer le clergé sans accord pontifical ?",
+      "o": [
+        "Clericis laicos",
+        "Unam sanctam",
+        "Ausculta fili",
+        "Cum ex apostolatus"
+      ],
+      "a": 0,
+      "e": "répond par la bulle de 1296, Clericis laicos",
+      "kind": "concept",
+      "w": [
+        "Clericis laicos interdit toute levée sur les clercs sans l'accord de Rome.",
+        "Unam sanctam date de 1302.",
+        "Ausculta fili est une autre bulle de Boniface VIII.",
+        "Cum ex apostolatus date du XVIe siècle."
+      ]
+    },
+    {
+      "q": "Quel impôt exceptionnel Philippe le Bel lève-t-il sur le clergé en 1295 ?",
+      "o": [
+        "décime",
+        "La gabelle",
+        "La taille",
+        "L'aide"
+      ],
+      "a": 0,
+      "e": "Il décide de lever, en 1295, un impôt exceptionnel sur le clergé, la « décime ».",
+      "kind": "concept",
+      "w": [
+        "La décime prélève un dixième des revenus du clergé.",
+        "La gabelle frappe le sel.",
+        "La taille frappe les roturiers.",
+        "L'aide est un impôt féodal."
+      ]
+    },
+    {
+      "q": "Quel courant politique les états généraux de 1302 ouvrent-ils ?",
+      "o": [
+        "gallicanisme",
+        "Le jansénisme",
+        "Le protestantisme",
+        "La théocratie"
+      ],
+      "a": 0,
+      "e": "Cet événement peut-être considéré comme le point de départ du gallicanisme français",
+      "kind": "concept",
+      "w": [
+        "Le gallicanisme affirme l'indépendance du roi face à Rome.",
+        "Le jansénisme apparaît au XVIIe siècle.",
+        "Le protestantisme naît en 1517.",
+        "La théocratie est le pouvoir des clercs, l'inverse ici."
+      ]
+    },
+    {
+      "q": "Jusqu'à quel événement la papauté reste-t-elle sous contrôle français ?",
+      "o": [
+        "Grand Schisme de 1378",
+        "La Révolution de 1789",
+        "Le concile de Trente",
+        "La mort de Philippe le Bel"
+      ],
+      "a": 0,
+      "e": "jusqu'au Grand Schisme de 1378, tiendront la papauté sous contrôle permanent",
+      "kind": "event",
+      "w": [
+        "1378 : le Grand Schisme divise la papauté.",
+        "1789 est bien plus tardif.",
+        "Trente répond à la Réforme, au XVIe siècle.",
+        "1314 ne suffit pas : le contrôle continue après."
+      ]
+    },
+    {
+      "q": "Quelle autorité Boniface VIII invoque-t-il pour refuser l'impôt royal ?",
+      "o": [
+        "Saint-Siège",
+        "Le Parlement de Paris",
+        "Le concile de Trente",
+        "L'empereur"
+      ],
+      "a": 0,
+      "e": "que le clergé ne peut être soumis à aucun impôt sans l'accord du Saint-Siège",
+      "kind": "concept",
+      "w": [
+        "Seul le Saint-Siège peut autoriser une levée sur les clercs.",
+        "Le Parlement de Paris soutient le roi.",
+        "Trente est bien postérieur.",
+        "L'empereur n'a aucune autorité sur l'Église de France."
+      ]
+    },
+    {
+      "q": "Quel sentiment les états généraux de 1302 renforcent-ils ?",
+      "o": [
+        "Le sentiment national",
+        "Le sentiment féodal",
+        "Le sentiment impérial",
+        "Le sentiment communal"
+      ],
+      "a": 0,
+      "e": "sont aussi l'occasion de former un véritable sentiment national dans le soutien au Roi face au Pape",
+      "kind": "concept",
+      "w": [
+        "Le soutien au roi contre le pape soude le royaume.",
+        "La féodalité se définit par l'hommage, pas par ce sentiment.",
+        "L'Empire n'est pas en cause ici.",
+        "Les communes ont leur propre conscience, locale."
+      ]
+    },
+    {
+      "q": "Vers quelle ville la papauté se déplace-t-elle au XIVe siècle ?",
+      "o": [
+        "Avignon",
+        "Lyon",
+        "Bordeaux",
+        "Reims"
+      ],
+      "a": 0,
+      "e": "pour que la papauté se déplace de Rome à Avignon, plus proche de Paris",
+      "kind": "place",
+      "w": [
+        "Avignon accueille la papauté de 1309 à 1377.",
+        "Paris n'accueille jamais le pape en résidence.",
+        "Lyon accueille des conciles, pas la papauté.",
+        "Rome reste la ville du pape, quittée puis retrouvée."
+      ]
+    }
+  ]
+}

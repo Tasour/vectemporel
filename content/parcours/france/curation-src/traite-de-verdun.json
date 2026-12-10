@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le traité de Verdun est-il conclu ?",
+      "o": [
+        "843",
+        "840",
+        "842",
+        "817"
+      ],
+      "a": 0,
+      "e": "Le traité de Verdun est un traité conclu en août 843",
+      "kind": "date",
+      "w": [
+        "843 : les trois fils de Louis le Pieux se partagent l'Empire.",
+        "840 : c'est la mort de Louis le Pieux.",
+        "842 : ce sont les Serments de Strasbourg.",
+        "817 : c'est l'Ordinatio Imperii."
+      ]
+    },
+    {
+      "q": "De quel empereur les signataires du traité sont-ils les fils ?",
+      "o": [
+        "Louis le Pieux",
+        "Charles Martel",
+        "Pépin le Bref",
+        "Clotaire II"
+      ],
+      "a": 0,
+      "e": "par les trois fils survivants de Louis le Pieux, donc petits-fils de Charlemagne",
+      "kind": "person",
+      "w": [
+        "Louis le Pieux, mort en 840, laisse trois fils survivants.",
+        "Charlemagne est leur grand-père.",
+        "Pépin le Bref est leur arrière-grand-père.",
+        "Charles Martel est leur arrière-arrière-grand-père."
+      ]
+    },
+    {
+      "q": "Quelle part reçoit Charles II le Chauve à Verdun ?",
+      "o": [
+        "Francie occidentale",
+        "La Francie médiane",
+        "La Francie orientale",
+        "La Lotharingie"
+      ],
+      "a": 0,
+      "e": "Charles II le Chauve (Francie occidentale), Lothaire Ier (Francie médiane) et Louis II de Germanie (Francie orientale)",
+      "kind": "place",
+      "w": [
+        "La Francie occidentale, à l'ouest, deviendra la France.",
+        "La Francie médiane revient à Lothaire Ier.",
+        "La Francie orientale revient à Louis II de Germanie.",
+        "La Lotharingie est une partie de la Francie médiane."
+      ]
+    },
+    {
+      "q": "En quelle année Louis le Pieux meurt-il ?",
+      "o": [
+        "840",
+        "843",
+        "842",
+        "814"
+      ],
+      "a": 0,
+      "e": "À la mort de Louis le Pieux, le 29 juin 840",
+      "kind": "date",
+      "w": [
+        "840 : sa mort ouvre la guerre entre ses fils.",
+        "843 : c'est le traité de Verdun.",
+        "842 : ce sont les Serments de Strasbourg.",
+        "814 : c'est la mort de Charlemagne."
+      ]
+    },
+    {
+      "q": "Quel texte de 817 Lothaire invoque-t-il pour revendiquer tout l'Empire ?",
+      "o": [
+        "Ordinatio Imperii",
+        "Le capitulaire de Villis",
+        "L'Admonitio generalis",
+        "La Divisio regnorum"
+      ],
+      "a": 0,
+      "e": "s'arroge sa succession en vertu de lOrdinatio Imperii de juillet 817",
+      "kind": "concept",
+      "w": [
+        "L'Ordinatio Imperii réservait l'Empire au fils aîné.",
+        "Le capitulaire de Villis règle l'administration des domaines.",
+        "L'Admonitio generalis est une réforme religieuse de 789.",
+        "La Divisio regnorum est le projet de partage de 806."
+      ]
+    },
+    {
+      "q": "Que reste-t-il du texte même du traité de Verdun ?",
+      "o": [
+        "Perdu",
+        "Conservé à Rome",
+        "Gravé sur un mur",
+        "Recopié dans les annales"
+      ],
+      "a": 0,
+      "e": "Le texte du traité, perdu, ne nous est pas connu.",
+      "kind": "concept",
+      "w": [
+        "Aucun exemplaire du texte n'a survécu.",
+        "Rome ne conserve pas ce traité.",
+        "Aucune inscription murale ne le reproduit.",
+        "Les annales en parlent, mais ne le recopient pas."
+      ]
+    },
+    {
+      "q": "Quel nom prend la Gaule après le traité de Verdun ?",
+      "o": [
+        "Francie occidentale",
+        "La Neustrie",
+        "La Francia",
+        "La Gaule belgique"
+      ],
+      "a": 0,
+      "e": "la zone géographique appelée « Gaule » depuis plus de mille ans est désignée désormais sous le nom de « Francie occidentale »",
+      "kind": "place",
+      "w": [
+        "« Francie occidentale » donnera plus tard le mot France.",
+        "La Neustrie est une région du nord-ouest.",
+        "La Francia désigne le domaine franc en latin.",
+        "La Gaule belgique est une province romaine."
+      ]
+    },
+    {
+      "q": "Quelle coutume franque explique le partage de 843 ?",
+      "o": [
+        "Partage de l'héritage entre tous les fils",
+        "Élection par les grands",
+        "Testament impérial",
+        "Tirage au sort"
+      ],
+      "a": 0,
+      "e": "Ce traité est la conséquence de l'application de la coutume franque qui est fondée sur le partage de l'héritage entre tous les fils héritiers plutôt que son attribution seulement au fils aîné",
+      "kind": "concept",
+      "w": [
+        "La coutume franque partage l'héritage entre tous les fils.",
+        "La primogéniture est la règle romaine, écartée ici.",
+        "L'élection par les grands ne s'applique pas aux fils du roi.",
+        "Aucun testament impérial ne fonde ce partage."
+      ]
+    },
+    {
+      "q": "Quel empereur réunifie brièvement l'Empire après 843 ?",
+      "o": [
+        "Charles III le Gros",
+        "Charles le Chauve",
+        "Lothaire II",
+        "Louis le Germanique"
+      ],
+      "a": 0,
+      "e": "une éphémère réunification sous le règne de Charles III le Gros",
+      "kind": "person",
+      "w": [
+        "Charles III le Gros réunit l'Empire de 885 à 888.",
+        "Charles le Chauve devient empereur en 875, sans réunifier.",
+        "Lothaire II règne sur la Lotharingie.",
+        "Louis le Germanique règne sur l'est."
+      ]
+    },
+    {
+      "q": "Quelles annales racontent le traité de Verdun ?",
+      "o": [
+        "Annales de Saint-Bertin",
+        "Annales de Metz",
+        "Annales de Lorsch",
+        "Annales de Reims"
+      ],
+      "a": 0,
+      "e": "Les annales de Saint-Bertin et les annales de Fulda relatent cet événement",
+      "kind": "concept",
+      "w": [
+        "Saint-Bertin est la chronique du royaume de l'Ouest.",
+        "Fulda est l'autre grande chronique, côté oriental.",
+        "Metz a aussi des annales, mais moins détaillées ici.",
+        "Lorsch est une abbaye, sans grande chronique du partage."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Louis XVI monte-t-il sur le trône ?",
+      "o": [
+        "1774",
+        "1765",
+        "1770",
+        "1789"
+      ],
+      "a": 0,
+      "e": "Louis XVI monte sur le trône en 1774, à dix-neuf ans, à la mort de son grand-père le roi Louis XV.",
+      "kind": "date",
+      "w": [
+        "1774 : il succède à Louis XV.",
+        "1765 : c'est la mort de son père.",
+        "1770 : c'est son mariage.",
+        "1789 : c'est le début de la Révolution."
+      ]
+    },
+    {
+      "q": "À quel âge Louis XVI devient-il roi ?",
+      "o": [
+        "Dix-neuf ans",
+        "Seize ans",
+        "Vingt-cinq ans",
+        "Trente ans"
+      ],
+      "a": 0,
+      "e": "Louis XVI monte sur le trône en 1774, à dix-neuf ans",
+      "kind": "number",
+      "w": [
+        "Dix-neuf ans au moment de son avènement.",
+        "Seize ans est l'âge de son mariage.",
+        "Vingt-cinq ans serait plus tardif.",
+        "Trente ans ne correspond pas."
+      ]
+    },
+    {
+      "q": "En quelle année Louis XVI épouse-t-il Marie-Antoinette ?",
+      "o": [
+        "1770",
+        "1774",
+        "1765",
+        "1789"
+      ],
+      "a": 0,
+      "e": "le 16 mai 1770 à Versailles, en la paroisse Notre-Dame en la chapelle du roi",
+      "kind": "date",
+      "w": [
+        "1770 : le mariage est célébré à Versailles.",
+        "1774 : c'est son avènement.",
+        "1765 : c'est la mort de son père.",
+        "1789 : c'est le début de la Révolution."
+      ]
+    },
+    {
+      "q": "De quel roi Louis XVI est-il le petit-fils ?",
+      "o": [
+        "Louis XV",
+        "Louis XIV",
+        "Louis XIII",
+        "Louis XVIII"
+      ],
+      "a": 0,
+      "e": "à la mort de son grand-père le roi Louis XV",
+      "kind": "person",
+      "w": [
+        "Louis XV est son grand-père et prédécesseur.",
+        "Louis XIV est son arrière-arrière-grand-père.",
+        "Louis XIII est bien plus lointain.",
+        "Louis XVIII est son frère."
+      ]
+    },
+    {
+      "q": "Quel ministre des finances Louis XVI appelle-t-il ?",
+      "o": [
+        "Turgot",
+        "Colbert",
+        "Fleury",
+        "Mazarin"
+      ],
+      "a": 0,
+      "e": "notamment portées par les ministres Turgot, Calonne et Necker",
+      "kind": "person",
+      "w": [
+        "Turgot tente des réformes dès 1774.",
+        "Colbert meurt en 1683.",
+        "Fleury gouverne sous Louis XV.",
+        "Mazarin meurt en 1661."
+      ]
+    },
+    {
+      "q": "Pourquoi les réformes financières échouent-elles ?",
+      "o": [
+        "blocage des parlements",
+        "Le manque d’idées",
+        "Le refus du roi",
+        "Une guerre"
+      ],
+      "a": 0,
+      "e": "mais qui échouent toutes face au blocage des parlements, du clergé, de la noblesse et de la cour",
+      "kind": "concept",
+      "w": [
+        "Les privilégiés refusent l'impôt égalitaire.",
+        "Les projets existent, mais sont bloqués.",
+        "Le roi soutient d'abord ses ministres.",
+        "La guerre aggrave les finances sans être la cause du blocage."
+      ]
+    },
+    {
+      "q": "Quelle réforme sociale Louis XVI engage-t-il ?",
+      "o": [
+        "abolition de la torture",
+        "L'abolition de la monarchie",
+        "La fin des privilèges",
+        "Le suffrage universel"
+      ],
+      "a": 0,
+      "e": "Le roi de France fait évoluer le droit des personnes (abolition de la torture, du servage )",
+      "kind": "concept",
+      "w": [
+        "La torture judiciaire est abolie en 1780 et 1788.",
+        "La monarchie ne sera abolie qu'en 1792.",
+        "Les privilèges tombent en août 1789.",
+        "Le suffrage universel masculin date de 1848."
+      ]
+    },
+    {
+      "q": "Quel conflit Louis XVI soutient-il activement ?",
+      "o": [
+        "indépendantistes américains",
+        "Les insurgés vendéens",
+        "Les patriotes hollandais",
+        "Les colons canadiens"
+      ],
+      "a": 0,
+      "e": "il remporte une grande victoire militaire face à la Grande-Bretagne, à travers son soutien actif aux indépendantistes américains",
+      "kind": "event",
+      "w": [
+        "La France aide les insurgés américains dès 1778.",
+        "La guerre de Sept Ans s'achève en 1763.",
+        "La guerre de Succession d'Autriche date de 1740-1748.",
+        "La guerre de Crimée date de 1853-1856."
+      ]
+    },
+    {
+      "q": "Quel effet le soutien américain a-t-il sur les finances ?",
+      "o": [
+        "achève de ruiner le royaume",
+        "Il renfloue le trésor",
+        "Il est sans effet",
+        "Il réduit la dette"
+      ],
+      "a": 0,
+      "e": "Mais l'intervention française en faveur des insurgés des Treize Colonies, futurs fondateurs des États-Unis, achève de ruiner le royaume de France.",
+      "kind": "concept",
+      "w": [
+        "La guerre coûte cher et creuse la dette.",
+        "Le trésor n'est pas renfloué.",
+        "L'effet est considérable.",
+        "La dette augmente fortement."
+      ]
+    },
+    {
+      "q": "Quand la Révolution française commence-t-elle ?",
+      "o": [
+        "En 1789",
+        "En 1774",
+        "En 1792",
+        "En 1765"
+      ],
+      "a": 0,
+      "e": "Celle-ci commence en 1789 après la convocation des états généraux",
+      "kind": "event",
+      "w": [
+        "1789 : convocation des états généraux et prise de la Bastille.",
+        "1774 : avènement de Louis XVI.",
+        "1792 : chute de la monarchie.",
+        "1765 : mort de son père."
+      ]
+    }
+  ]
+}

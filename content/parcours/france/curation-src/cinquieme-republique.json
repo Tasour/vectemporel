@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Depuis quand la Cinquième République est-elle en vigueur ?",
+      "o": [
+        "Depuis le 4 octobre 1958",
+        "Depuis 1946",
+        "Depuis 1962",
+        "Depuis 1969"
+      ],
+      "a": 0,
+      "e": "est le régime politique républicain et démocratique en vigueur en France depuis le 4 Octobre 1958",
+      "kind": "event",
+      "w": [
+        "4 octobre 1958 : promulgation de la Constitution.",
+        "1946 est la IVe République.",
+        "1962 est l'élection au suffrage direct.",
+        "1969 est le départ de de Gaulle."
+      ]
+    },
+    {
+      "q": "Quelle constitution régit la Cinquième République ?",
+      "o": [
+        "Constitution du 4 octobre 1958",
+        "Constitution de 1946",
+        "Constitution de 1875",
+        "Constitution de l’an VIII"
+      ],
+      "a": 0,
+      "e": "Elle est régie par la Constitution du 4 octobre 1958",
+      "kind": "concept",
+      "w": [
+        "La Constitution de 1958 fonde le régime.",
+        "1946 est celle de la IVe.",
+        "1875 est celle de la IIIe.",
+        "L'an VIII est celle du Consulat."
+      ]
+    },
+    {
+      "q": "Quand la Constitution est-elle approuvée par référendum ?",
+      "o": [
+        "Le 28 septembre 1958",
+        "Le 4 octobre 1958",
+        "Le 21 décembre 1958",
+        "Le 28 octobre 1962"
+      ],
+      "a": 0,
+      "e": "approuvée à une très large majorité par voie référendaire le 28 septembre 1958",
+      "kind": "event",
+      "w": [
+        "28 septembre 1958 : référendum d'approbation.",
+        "4 octobre 1958 : promulgation.",
+        "21 décembre 1958 : élection de de Gaulle.",
+        "28 octobre 1962 : référendum sur l'élection directe."
+      ]
+    },
+    {
+      "q": "Quel régime la Cinquième République remplace-t-elle ?",
+      "o": [
+        "La Quatrième République",
+        "La Troisième République",
+        "Le régime de Vichy",
+        "Le Second Empire"
+      ],
+      "a": 0,
+      "e": "Elle succède à la Quatrième République, qui avait été instaurée en 1946.",
+      "kind": "concept",
+      "w": [
+        "La IVe s'effondre en 1958.",
+        "La IIIe s'achève en 1940.",
+        "Vichy disparaît en 1944.",
+        "Le Second Empire s'achève en 1870."
+      ]
+    },
+    {
+      "q": "Qui met en place la Cinquième République ?",
+      "o": [
+        "Charles de Gaulle",
+        "René Coty",
+        "Georges Pompidou",
+        "François Mitterrand"
+      ],
+      "a": 0,
+      "e": "Elle est mise en place par Charles de Gaulle, qui en est élu premier président.",
+      "kind": "person",
+      "w": [
+        "De Gaulle fonde le régime et le préside.",
+        "Coty transmet les pouvoirs.",
+        "Pompidou préside à partir de 1969.",
+        "Mitterrand préside à partir de 1981."
+      ]
+    },
+    {
+      "q": "En quelle année l'élection du président au suffrage universel direct est-elle instaurée ?",
+      "o": [
+        "1962",
+        "1958",
+        "2000",
+        "2002"
+      ],
+      "a": 0,
+      "e": "élection au suffrage universel direct, instaurée par référendum en 1962",
+      "kind": "date",
+      "w": [
+        "1962 : référendum sur l'élection directe.",
+        "1958 : fondation du régime.",
+        "2000 : quinquennat.",
+        "2002 : concordance des mandats."
+      ]
+    },
+    {
+      "q": "Quel référendum constitutionnel a lieu en 2000 ?",
+      "o": [
+        "Référendum constitutionnel de 2000",
+        "Référendum de 1962",
+        "Référendum de 1969",
+        "Référendum de 2005"
+      ],
+      "a": 0,
+      "e": "à la suite du référendum constitutionnel de 2000",
+      "kind": "event",
+      "w": [
+        "2000 : le mandat présidentiel passe à cinq ans.",
+        "Le septennat datait de 1873.",
+        "La proportionnelle date de 1986.",
+        "Les femmes votent depuis 1944."
+      ]
+    },
+    {
+      "q": "Quelle volonté anime les fondateurs du régime ?",
+      "o": [
+        "Renforcer le rôle du pouvoir exécutif",
+        "Retour au parlementarisme intégral",
+        "Fin du suffrage universel",
+        "Suppression du Sénat"
+      ],
+      "a": 0,
+      "e": "dans la volonté de renforcer le rôle du pouvoir exécutif",
+      "kind": "concept",
+      "w": [
+        "L'exécutif devient dominant.",
+        "Le parlementarisme intégral est écarté.",
+        "Le suffrage universel est conservé.",
+        "Le Sénat est maintenu."
+      ]
+    },
+    {
+      "q": "Comment qualifie-t-on le régime de la Cinquième République ?",
+      "o": [
+        "Semi-présidentiel",
+        "Monarchique",
+        "Fédéral",
+        "Assemblée unique"
+      ],
+      "a": 0,
+      "e": "Ce régime est qualifié de régime parlementaire à exécutif fort ou de régime semi-présidentiel.",
+      "kind": "concept",
+      "w": [
+        "Le terme semi-présidentiel décrit l'équilibre des pouvoirs.",
+        "Le régime est républicain.",
+        "La France reste unitaire.",
+        "Le Parlement est bicaméral."
+      ]
+    },
+    {
+      "q": "À quoi les putschistes de 1958 en appellent-ils ?",
+      "o": [
+        "Général Charles de Gaulle",
+        "Départ de de Gaulle",
+        "Indépendance de l’Algérie",
+        "Assemblée constituante"
+      ],
+      "a": 0,
+      "e": "Les putschistes en appellent au retour au pouvoir du général Charles de Gaulle.",
+      "kind": "event",
+      "w": [
+        "La crise du 13 mai 1958 ramène de Gaulle.",
+        "Mai 68 vient après.",
+        "Suez date de 1956.",
+        "1969 est son départ."
+      ]
+    }
+  ]
+}

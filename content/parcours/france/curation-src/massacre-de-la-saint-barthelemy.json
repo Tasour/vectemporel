@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année a lieu le massacre de la Saint-Barthélemy ?",
+      "o": [
+        "1572",
+        "1570",
+        "1598",
+        "1589"
+      ],
+      "a": 0,
+      "e": "ayant débuté le 24 août 1572, jour de la Saint-Barthélemy",
+      "kind": "date",
+      "w": [
+        "1572 : le massacre suit le mariage royal d'août.",
+        "1570 : c'est la paix de Saint-Germain-en-Laye.",
+        "1598 : c'est l'édit de Nantes.",
+        "1589 : c'est l'assassinat d'Henri III."
+      ]
+    },
+    {
+      "q": "Qui est massacré à Paris en août 1572 ?",
+      "o": [
+        "Plusieurs milliers de protestants",
+        "Les chefs de la Ligue",
+        "Les troupes espagnoles",
+        "Les princes allemands"
+      ],
+      "a": 0,
+      "e": "durant laquelle plusieurs milliers de protestants (huguenots) furent massacrés par des catholiques à Paris",
+      "kind": "number",
+      "w": [
+        "Plusieurs milliers de huguenots sont tués à Paris.",
+        "La Ligue catholique est l'instigatrice, pas la victime.",
+        "Aucune troupe espagnole n'est présente.",
+        "Les princes allemands sont hors de France."
+      ]
+    },
+    {
+      "q": "Quel roi ordonne l'arrêt des tueries dès le matin du 24 août ?",
+      "o": [
+        "Charles IX",
+        "Henri III",
+        "Henri IV",
+        "François II"
+      ],
+      "a": 0,
+      "e": "Dès le matin du 24 août 1572, Charles IX ordonne l'arrêt immédiat des tueries",
+      "kind": "person",
+      "w": [
+        "Charles IX tente d'arrêter le massacre, sans y parvenir.",
+        "Henri III règne à partir de 1574.",
+        "Henri IV est encore protestant en 1572.",
+        "François II meurt en 1560."
+      ]
+    },
+    {
+      "q": "Quelle paix de 1570 précède le massacre ?",
+      "o": [
+        "La paix de Saint-Germain-en-Laye",
+        "La paix d'Amboise",
+        "La paix d'Alès",
+        "La paix de Vervins"
+      ],
+      "a": 0,
+      "e": "En 1570, la paix de Saint-Germain-en-Laye met fin à trois années de terribles guerres civiles",
+      "kind": "event",
+      "w": [
+        "Saint-Germain-en-Laye accorde des garanties aux protestants.",
+        "Amboise conclut la première guerre, en 1563.",
+        "Alès conclut la paix de 1629.",
+        "Vervins conclut la guerre avec l'Espagne en 1598."
+      ]
+    },
+    {
+      "q": "À quelle date est célébré le mariage royal qui précède le massacre ?",
+      "o": [
+        "Le 18 août 1572",
+        "Le 24 août 1572",
+        "Le 22 août 1572",
+        "Le 1er mars 1572"
+      ],
+      "a": 0,
+      "e": "Le mariage, célébré le 18 août 1572, est l'occasion de festivités grandioses",
+      "kind": "event",
+      "w": [
+        "18 août 1572 : mariage d'Henri de Navarre et de Marguerite.",
+        "24 août 1572 : c'est le massacre.",
+        "22 août 1572 : c'est l'attentat contre Coligny.",
+        "1er mars 1572 : aucune date marquante ici."
+      ]
+    },
+    {
+      "q": "Quel amiral protestant est visé par un attentat le 22 août 1572 ?",
+      "o": [
+        "Gaspard de Coligny",
+        "Henri de Navarre",
+        "Condé",
+        "La Noue"
+      ],
+      "a": 0,
+      "e": "un attentat à l'arquebuse, attribué à un certain Maurevert, est perpétré contre Gaspard de Coligny",
+      "kind": "person",
+      "w": [
+        "Coligny est blessé, puis tué lors du massacre.",
+        "Henri de Navarre échappe au massacre en se convertissant.",
+        "Condé est prisonnier ou mort à cette date.",
+        "La Noue est un chef protestant, absent de Paris."
+      ]
+    },
+    {
+      "q": "Dans quelle rue l'attentat contre Coligny a-t-il lieu ?",
+      "o": [
+        "Rue Béthizy",
+        "Rue Saint-Honoré",
+        "Rue de Rivoli",
+        "Rue du Louvre"
+      ],
+      "a": 0,
+      "e": "alors qu'il se dirige vers son hôtel, rue Béthizy",
+      "kind": "place",
+      "w": [
+        "La rue Béthizy longe le Louvre.",
+        "La rue Saint-Honoré est plus au nord.",
+        "La rue de Rivoli n'existe qu'au XIXe siècle.",
+        "Aucune rue du Louvre n'est citée."
+      ]
+    },
+    {
+      "q": "Quelle fonction Coligny occupe-t-il dans le parti protestant ?",
+      "o": [
+        "Chef du parti protestant",
+        "Chancelier du royaume",
+        "Gouverneur de Paris",
+        "Maréchal catholique"
+      ],
+      "a": 0,
+      "e": "alors que l'amiral de Coligny, chef du parti protestant, venait de réintégrer le conseil royal",
+      "kind": "person",
+      "w": [
+        "Coligny est amiral et chef du parti protestant.",
+        "Le chancelier de l'Hôpital est catholique modéré.",
+        "Paris est tenue par les catholiques.",
+        "Coligny n'est pas catholique."
+      ]
+    },
+    {
+      "q": "Quel clan s'oppose à la maison de Guise ?",
+      "o": [
+        "Châtillon-Montmorency",
+        "Les Bourbons",
+        "Les Valois",
+        "Les Lorraine"
+      ],
+      "a": 0,
+      "e": "notamment de la vendetta entre la maison de Guise, catholique, et le clan des Châtillon-Montmorency",
+      "kind": "person",
+      "w": [
+        "Les Châtillon-Montmorency, catholiques modérés et protestants.",
+        "Les Bourbons règnent à partir de 1589.",
+        "Les Valois sont la dynastie régnante.",
+        "Les Lorraine sont la maison des Guise."
+      ]
+    },
+    {
+      "q": "À combien d'autres villes le massacre s'étend-il ?",
+      "o": [
+        "Plus d'une vingtaine",
+        "Deux ou trois",
+        "Une seule",
+        "Une centaine"
+      ],
+      "a": 0,
+      "e": "puis s'étendit à plus d'une vingtaine d'autres villes de France",
+      "kind": "number",
+      "w": [
+        "Plus d'une vingtaine de villes, dont Lyon et Rouen.",
+        "Deux ou trois villes sous-estiment l'ampleur.",
+        "Une seule ville est faux : le massacre se diffuse.",
+        "Une centaine dépasse les estimations."
+      ]
+    }
+  ]
+}

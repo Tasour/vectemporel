@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "De quel maire du palais Charles Martel est-il le fils ?",
+      "o": [
+        "Pépin de Herstal",
+        "Pépin de Landen",
+        "Charles le Chauve",
+        "Ébroïn"
+      ],
+      "a": 0,
+      "e": "Fils de l'homme d'État franc Pépin de Herstal et d'une noble nommée Alpaïde, Charles Martel affirme avec succès ses prétentions au pouvoir en successeur de son père, et en tant que maire du palais, dans la politique franque.",
+      "kind": "person",
+      "w": [
+        "Pépin de Herstal, maire du palais, meurt en 714.",
+        "Pépin de Landen est l'ancêtre fondateur, deux générations avant.",
+        "Charles le Chauve est un petit-fils, empereur au IXe siècle.",
+        "Ébroïn est un maire du palais de Neustrie, rival de la famille."
+      ]
+    },
+    {
+      "q": "Qui est la mère de Charles Martel ?",
+      "o": [
+        "Alpaïde",
+        "Rotrude",
+        "Berthe",
+        "Plectrude"
+      ],
+      "a": 0,
+      "e": "Fils de l'homme d'État franc Pépin de Herstal et d'une noble nommée Alpaïde, Charles Martel affirme avec succès ses prétentions au pouvoir en successeur de son père, et en tant que maire du palais, dans la politique franque.",
+      "kind": "person",
+      "w": [
+        "Alpaïde est la seconde épouse de Pépin de Herstal.",
+        "Rotrude est la mère de Pépin le Bref, au siècle suivant.",
+        "Berthe est l'épouse de Pépin le Bref, mère de Charlemagne.",
+        "Plectrude est la première épouse de Pépin de Herstal."
+      ]
+    },
+    {
+      "q": "En quelle année Charles Martel affronte-t-il les Omeyyades à Poitiers ?",
+      "o": [
+        "732",
+        "719",
+        "737",
+        "711"
+      ],
+      "a": 0,
+      "e": "En 732, lors de la bataille de Poitiers, il affronta les armées omeyyades du gouverneur d'al-Andalus, l'émir Abd el-Rahman.",
+      "kind": "date",
+      "w": [
+        "732 : la bataille de Poitiers arrête la progression omeyyade.",
+        "719 : c'est sa victoire de Néry contre la Neustrie.",
+        "737 : c'est sa campagne en Narbonnaise.",
+        "711 : c'est le début de la conquête musulmane de l'Hispanie."
+      ]
+    },
+    {
+      "q": "Quel émir omeyyade commande l'armée vaincue à Poitiers ?",
+      "o": [
+        "Abd el-Rahman",
+        "Abd al-Malik",
+        "Tariq",
+        "Musa ibn Nusayr"
+      ],
+      "a": 0,
+      "e": "En 732, lors de la bataille de Poitiers, il affronta les armées omeyyades du gouverneur d'al-Andalus, l'émir Abd el-Rahman.",
+      "kind": "person",
+      "w": [
+        "Abd el-Rahman, gouverneur d'al-Andalus, meurt dans la bataille.",
+        "Abd al-Malik est un calife omeyyade, à Damas.",
+        "Tariq ibn Ziyad conduit la conquête de 711.",
+        "Musa ibn Nusayr est le gouverneur de 711, un vingt ans plus tôt."
+      ]
+    },
+    {
+      "q": "Où Charles Martel remporte-t-il sa victoire sur la Neustrie en 719 ?",
+      "o": [
+        "Néry",
+        "Tertry",
+        "Vouillé",
+        "Poitiers"
+      ],
+      "a": 0,
+      "e": "il remporta sur eux une première victoire à Néry",
+      "kind": "place",
+      "w": [
+        "Néry, entre Senlis et Soissons, est sa victoire de 719.",
+        "Tertry est la victoire de son père, en 687.",
+        "Soissons est une ville voisine, pas le champ de bataille.",
+        "Orléans est la seconde victoire de la même campagne."
+      ]
+    },
+    {
+      "q": "Quelle ville Charles Martel ne parvient-il pas à reprendre en 737 ?",
+      "o": [
+        "Narbonne",
+        "Bordeaux",
+        "Toulouse",
+        "Arles"
+      ],
+      "a": 0,
+      "e": "mais ne parvenant pas à récupérer Narbonne (737) ni l'intégralité de la Narbonnaise wisigothe.",
+      "kind": "place",
+      "w": [
+        "Narbonne reste aux mains des Sarrasins après 737.",
+        "Agde est détruite par Charles.",
+        "Béziers est détruite par Charles.",
+        "Maguelone est détruite par Charles."
+      ]
+    },
+    {
+      "q": "Sur quel territoire Charles Martel établit-il un contrôle franc ?",
+      "o": [
+        "Bavière",
+        "Bretagne",
+        "Aquitaine",
+        "Septimanie"
+      ],
+      "a": 0,
+      "e": "Par la suite, il réalise d'importants gains externes contre d'autres royaumes chrétiens, établissant un contrôle franc sur la Bavière, l'Alémanie et la Frise, et contraignant certaines des tribus saxonnes à s'acquitter d'un tribut (738).",
+      "kind": "place",
+      "w": [
+        "La Bavière passe sous contrôle franc, comme l'Alémanie et la Frise.",
+        "La Bretagne reste hors de son autorité.",
+        "L'Aquitaine est un duché autonome, jamais soumis durablement.",
+        "La Septimanie reste wisigothe puis sarrasine."
+      ]
+    },
+    {
+      "q": "Entre quels fils Charles Martel partage-t-il la Francie ?",
+      "o": [
+        "Carloman et Pépin",
+        "Pépin et Drogon",
+        "Grimoald et Thierry",
+        "Charles et Louis"
+      ],
+      "a": 0,
+      "e": "Il divise la Francie entre ses fils, Carloman et Pépin.",
+      "kind": "person",
+      "w": [
+        "Carloman reçoit l'Austrasie, Pépin la Neustrie.",
+        "Drogon est un demi-frère de Charles, mort avant lui.",
+        "Grimoald est un autre demi-frère, mort avant 714.",
+        "Charles et Louis sont des noms carolingiens postérieurs."
+      ]
+    },
+    {
+      "q": "Quel pape offre à Charles Martel le consulat romain, qu'il refuse ?",
+      "o": [
+        "Grégoire III",
+        "Zacharie",
+        "Étienne II",
+        "Léon III"
+      ],
+      "a": 0,
+      "e": "Le pape Grégoire III, dont le royaume était menacé par les Lombards, et qui ne pouvait plus compter sur l'aide de Constantinople, demanda à Charles de défendre le Saint-Siège, et lui offrit le consulat romain, bien que Charles refusât.",
+      "kind": "person",
+      "w": [
+        "Grégoire III cherche l'appui franc contre les Lombards.",
+        "Zacharie autorise la déposition de Childéric III, en 751.",
+        "Étienne II sacre Pépin le Bref en 754.",
+        "Léon III sacre Charlemagne empereur en 800."
+      ]
+    },
+    {
+      "q": "En quelle année les Arabes et Berbères franchissent-ils les Pyrénées ?",
+      "o": [
+        "720",
+        "732",
+        "737",
+        "750"
+      ],
+      "a": 0,
+      "e": "Les forces arabes et berbères ont conquis la péninsule ibérique (711-726), franchi les Pyrénées (720) et saisi la Gaule narbonnaise, qui était une importante dépendance des Wisigoths (721-725).",
+      "kind": "date",
+      "w": [
+        "720 : ils franchissent les Pyrénées et entrent en Gaule.",
+        "711 : c'est le début de la conquête de l'Hispanie.",
+        "732 : c'est la bataille de Poitiers.",
+        "737 : c'est la campagne de Charles en Narbonnaise."
+      ]
+    }
+  ]
+}

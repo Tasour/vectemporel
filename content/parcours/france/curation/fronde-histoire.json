@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Quelles années couvre la Fronde ?",
+      "options": [
+        "1648-1653",
+        "1635-1659",
+        "1643-1651",
+        "1642-1648"
+      ],
+      "answer": 0,
+      "evidence": "La Fronde (1648-1653) est une période de troubles graves",
+      "kind": "event",
+      "why": {
+        "1648-1653": "1648-1653 : cinq ans de troubles.",
+        "1635-1659": "1635-1659 est la guerre contre l'Espagne.",
+        "1643-1651": "1643-1651 est la régence d'Anne d'Autriche.",
+        "1642-1648": "1642-1648 précède la Fronde."
+      }
+    },
+    {
+      "question": "Pendant la minorité de quel roi la Fronde éclate-t-elle ?",
+      "options": [
+        "Louis XIV",
+        "Louis XIII",
+        "Louis XV",
+        "Louis XVI"
+      ],
+      "answer": 0,
+      "evidence": "pendant la minorité du roi Louis XIV (1643-1651)",
+      "kind": "person",
+      "why": {
+        "Louis XIV": "Louis XIV est enfant, sous la régence de sa mère.",
+        "Louis XIII": "Louis XIII meurt en 1643, avant la Fronde.",
+        "Louis XV": "Louis XV naît en 1710.",
+        "Louis XVI": "Louis XVI naît en 1754."
+      }
+    },
+    {
+      "question": "Quel événement de 1648 marque le début de la Fronde parlementaire ?",
+      "options": [
+        "La déclaration des vingt-sept articles",
+        "La paix des Pyrénées",
+        "La mort de Mazarin",
+        "Le siège de La Rochelle"
+      ],
+      "answer": 0,
+      "evidence": "la date du 15 juin 1648 qui est marquée par la déclaration des vingt-sept articles",
+      "kind": "event",
+      "why": {
+        "La déclaration des vingt-sept articles": "Les vingt-sept articles limitent le pouvoir royal.",
+        "La paix des Pyrénées": "La paix des Pyrénées date de 1659.",
+        "La mort de Mazarin": "Mazarin meurt en 1661.",
+        "Le siège de La Rochelle": "La Rochelle tombe en 1628."
+      }
+    },
+    {
+      "question": "Quelle ville se soumet le 3 août 1653, closant la Fronde ?",
+      "options": [
+        "Bordeaux",
+        "Paris",
+        "Marseille",
+        "Rouen"
+      ],
+      "answer": 0,
+      "evidence": "La soumission de la ville de Bordeaux, le 3 août 1653, est considérée comme l'événement qui clôt les troubles de la Fronde.",
+      "kind": "place",
+      "why": {
+        "Bordeaux": "Bordeaux, dernier foyer de la Fronde des princes.",
+        "Paris": "Paris est rentrée dans l'ordre dès 1652.",
+        "Marseille": "Marseille connaît d'autres troubles.",
+        "Rouen": "Rouen n'est pas le dernier foyer."
+      }
+    },
+    {
+      "question": "Comment appelle-t-on la première phase de la Fronde ?",
+      "options": [
+        "fronde parlementaire",
+        "La fronde des princes",
+        "La fronde populaire",
+        "La fronde des curés"
+      ],
+      "answer": 0,
+      "evidence": "la première correspond à l’opposition des cours souveraines (fronde parlementaire, 1648-1649)",
+      "kind": "concept",
+      "why": {
+        "fronde parlementaire": "Les cours souveraines, dont le Parlement de Paris, se révoltent d'abord.",
+        "La fronde des princes": "La fronde des princes vient ensuite, en 1651-1653.",
+        "La fronde populaire": "La fronde populaire est une composante, pas la première phase.",
+        "La fronde des curés": "La fronde des curés n'existe pas."
+      }
+    },
+    {
+      "question": "Qui meurt en 1642, affaiblissant le pouvoir royal ?",
+      "options": [
+        "Richelieu",
+        "Mazarin",
+        "Colbert",
+        "Louvois"
+      ],
+      "answer": 0,
+      "evidence": "Après la mort de Richelieu en 1642, puis celle de Louis XIII en 1643, le pouvoir royal est affaibli",
+      "kind": "person",
+      "why": {
+        "Richelieu": "Richelieu meurt en décembre 1642.",
+        "Mazarin": "Mazarin gouverne après lui.",
+        "Colbert": "Louis XIII meurt en 1643.",
+        "Louvois": "Colbert sert à partir de 1661."
+      }
+    },
+    {
+      "question": "Contre quel pays la France est-elle en guerre pendant la Fronde ?",
+      "options": [
+        "L'Espagne",
+        "L'Angleterre",
+        "L'Autriche",
+        "Les Provinces-Unies"
+      ],
+      "answer": 0,
+      "evidence": "alors en pleine guerre contre l’Espagne (1635-1659)",
+      "kind": "place",
+      "why": {
+        "L'Espagne": "La guerre contre l'Espagne dure de 1635 à 1659.",
+        "L'Angleterre": "L'Angleterre est en guerre civile.",
+        "L'Autriche": "L'Autriche est alliée de l'Espagne.",
+        "Les Provinces-Unies": "Les Provinces-Unies sont alliées de la France."
+      }
+    },
+    {
+      "question": "Que réclame la déclaration des vingt-sept articles ?",
+      "options": [
+        "La limitation des pouvoirs du souverain",
+        "L'abolition de la monarchie",
+        "La convocation des états généraux",
+        "La paix avec l'Espagne"
+      ],
+      "answer": 0,
+      "evidence": "Cette déclaration faite au Parlement de Paris énonce la limitation des pouvoirs du souverain.",
+      "kind": "concept",
+      "why": {
+        "La limitation des pouvoirs du souverain": "Le Parlement veut encadrer l'absolutisme naissant.",
+        "L'abolition de la monarchie": "L'abolition de la monarchie n'est pas demandée.",
+        "La convocation des états généraux": "Les états généraux ne sont pas convoqués.",
+        "La paix avec l'Espagne": "La paix relève du roi, pas du Parlement."
+      }
+    },
+    {
+      "question": "Quelle phase correspond à l'opposition des Grands ?",
+      "options": [
+        "fronde des princes",
+        "La fronde parlementaire",
+        "La fronde paysanne",
+        "La fronde des cours"
+      ],
+      "answer": 0,
+      "evidence": "la seconde à l’opposition des Grands (fronde des princes, 1651-1653)",
+      "kind": "concept",
+      "why": {
+        "fronde des princes": "Les grands nobles entrent en révolte après les parlementaires.",
+        "La fronde parlementaire": "La fronde parlementaire précède, en 1648-1649.",
+        "La fronde paysanne": "La fronde paysanne relève d'autres troubles.",
+        "La fronde des cours": "« Fronde des cours » n'est pas l'expression employée."
+      }
+    },
+    {
+      "question": "À quelle montée la Fronde réagit-elle ?",
+      "options": [
+        "L'autorité monarchique",
+        "La puissance espagnole",
+        "Le pouvoir du pape",
+        "La noblesse provinciale"
+      ],
+      "answer": 0,
+      "evidence": "marque une brutale réaction face à la montée de l’autorité monarchique en France",
+      "kind": "concept",
+      "why": {
+        "L'autorité monarchique": "Les frondeurs refusent le renforcement de l'État royal.",
+        "La puissance espagnole": "L'Espagne est l'ennemi extérieur.",
+        "Le pouvoir du pape": "Le pape n'est pas en cause.",
+        "La noblesse provinciale": "La noblesse est justement parmi les frondeurs."
+      }
+    }
+  ]
+}

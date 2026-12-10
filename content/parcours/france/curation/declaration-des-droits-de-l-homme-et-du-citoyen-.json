@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Quand les derniers articles de la Déclaration sont-ils adoptés ?",
+      "options": [
+        "Le 26 août 1789",
+        "Le 4 octobre 1958",
+        "Le 14 juillet 1789",
+        "En 1971"
+      ],
+      "answer": 0,
+      "evidence": "Ses derniers articles sont adoptés le 26 août 1789.",
+      "kind": "event",
+      "why": {
+        "Le 26 août 1789": "26 août 1789 : adoption par l'Assemblée constituante.",
+        "Le 4 octobre 1958": "4 octobre 1958 : constitution de la Ve République.",
+        "Le 14 juillet 1789": "14 juillet 1789 : prise de la Bastille.",
+        "En 1971": "1971 : reconnaissance de sa valeur constitutionnelle."
+      }
+    },
+    {
+      "question": "Depuis quand le Conseil constitutionnel reconnaît-il sa valeur constitutionnelle ?",
+      "options": [
+        "Depuis 1971",
+        "Depuis 1789",
+        "Depuis 1958",
+        "Depuis 2000"
+      ],
+      "answer": 0,
+      "evidence": "Sa valeur constitutionnelle est reconnue par le Conseil constitutionnel depuis 1971.",
+      "kind": "event",
+      "why": {
+        "Depuis 1971": "1971 : décision Liberté d'association.",
+        "Depuis 1789": "1789 : c'est son adoption.",
+        "Depuis 1958": "1958 : c'est la Constitution de la Ve République.",
+        "Depuis 2000": "2000 : aucune décision fondatrice cette année-là."
+      }
+    },
+    {
+      "question": "Par quel préambule de Constitution la Déclaration est-elle visée ?",
+      "options": [
+        "4 octobre 1958",
+        "1946",
+        "l’an III",
+        "1793"
+      ],
+      "answer": 0,
+      "evidence": "La Déclaration est un des trois textes visés par le préambule de la Constitution française du 4 octobre 1958.",
+      "kind": "concept",
+      "why": {
+        "1793": "La Constitution de 1793 ne fut jamais appliquée.",
+        "1946": "La Constitution de 1946 est un autre texte.",
+        "4 octobre 1958": "La Constitution de 1958 renvoie à la Déclaration de 1789.",
+        "l’an III": "La Constitution de l'an III date de 1795."
+      }
+    },
+    {
+      "question": "Qui rédige le premier projet de déclaration ?",
+      "options": [
+        "La Fayette",
+        "Mirabeau",
+        "Sieyès",
+        "Mounier"
+      ],
+      "answer": 0,
+      "evidence": "le premier est de La Fayette",
+      "kind": "person",
+      "why": {
+        "La Fayette": "La Fayette présente le premier projet, dès juillet 1789.",
+        "Mirabeau": "Mirabeau participe au préambule.",
+        "Sieyès": "Sieyès rédige un autre projet.",
+        "Mounier": "Mounier travaille aussi au préambule."
+      }
+    },
+    {
+      "question": "Qui rédige le Préambule de la Déclaration ?",
+      "options": [
+        "Mirabeau et Jean-Joseph Mounier",
+        "La Fayette et Sieyès",
+        "Target et Gouges-Cartou",
+        "Champion de Cicé seul"
+      ],
+      "answer": 0,
+      "evidence": "Le Préambule, ajouté au projet de Champion de Cicé, a été rédigé par Mirabeau et Jean-Joseph Mounier.",
+      "kind": "person",
+      "why": {
+        "Mirabeau et Jean-Joseph Mounier": "Mirabeau et Mounier rédigent le préambule.",
+        "La Fayette et Sieyès": "La Fayette et Sieyès ont d'autres projets.",
+        "Target et Gouges-Cartou": "Target et Gouges-Cartou proposent des projets de déclaration.",
+        "Champion de Cicé seul": "Champion de Cicé fournit le projet auquel le préambule est ajouté."
+      }
+    },
+    {
+      "question": "Quelle place la Déclaration occupe-t-elle dans la hiérarchie des normes ?",
+      "options": [
+        "Au plus haut niveau de la hiérarchie",
+        "Au niveau des lois ordinaires",
+        "Au niveau des règlements",
+        "En dessous des traités"
+      ],
+      "answer": 0,
+      "evidence": "se placent avec la constitution au plus haut niveau de la hiérarchie des normes en France",
+      "kind": "concept",
+      "why": {
+        "Au plus haut niveau de la hiérarchie": "Elle a valeur constitutionnelle depuis 1971.",
+        "Au niveau des lois ordinaires": "Une loi ordinaire peut être censurée si elle la viole.",
+        "Au niveau des règlements": "Les règlements lui sont inférieurs.",
+        "En dessous des traités": "Les traités s'inscrivent sous la Constitution."
+      }
+    },
+    {
+      "question": "Quel texte fondamental la Déclaration incarne-t-elle ?",
+      "options": [
+        "La Révolution française",
+        "Le Premier Empire",
+        "La Restauration",
+        "La Commune"
+      ],
+      "answer": 0,
+      "evidence": "est un texte fondamental de la Révolution française qui énonce un ensemble de droits naturels individuels et communs",
+      "kind": "concept",
+      "why": {
+        "La Révolution française": "C'est le texte fondateur des droits de 1789.",
+        "Le Premier Empire": "L'Empire vient après, en 1804.",
+        "La Restauration": "La Restauration nie une partie de cet héritage.",
+        "La Commune": "La Commune s'appuie sur d'autres principes."
+      }
+    },
+    {
+      "question": "Quelle valeur juridique la Déclaration partage-t-elle ?",
+      "options": [
+        "La Constitution",
+        "Un décret",
+        "Une loi ordinaire",
+        "Un règlement"
+      ],
+      "answer": 0,
+      "evidence": "Elle a la même valeur juridique que la Constitution",
+      "kind": "concept",
+      "why": {
+        "La Constitution": "Elle appartient au bloc de constitutionnalité.",
+        "Un décret": "Un décret lui est inférieur.",
+        "Une loi ordinaire": "Une loi ordinaire ne peut la contredire.",
+        "Un règlement": "Un règlement d'application lui est soumis."
+      }
+    },
+    {
+      "question": "Que garantit le texte pour les droits des personnes ?",
+      "options": [
+        "droits naturels individuels et communs",
+        "Des privilèges par ordre",
+        "Des droits réservés aux propriétaires",
+        "Une charte des corporations"
+      ],
+      "answer": 0,
+      "evidence": "qui énonce un ensemble de droits naturels individuels et communs",
+      "kind": "concept",
+      "why": {
+        "droits naturels individuels et communs": "Les droits sont déclarés naturels et communs à tous.",
+        "Des privilèges par ordre": "Les privilèges d'ordres sont précisément abolis.",
+        "Des droits réservés aux propriétaires": "Le cens écarte les plus pauvres du vote, mais les droits sont déclarés communs.",
+        "Une charte des corporations": "Les corporations sont supprimées en 1791."
+      }
+    },
+    {
+      "question": "Combien de textes le préambule de 1958 vise-t-il ?",
+      "options": [
+        "Trois textes",
+        "Un texte",
+        "Cinq textes",
+        "Sept textes"
+      ],
+      "answer": 0,
+      "evidence": "La Déclaration est un des trois textes visés par le préambule de la Constitution française du 4 octobre 1958.",
+      "kind": "number",
+      "why": {
+        "Trois textes": "Trois textes : Déclaration de 1789, préambule de 1946, charte de l'environnement.",
+        "Un texte": "Un seul serait incomplet.",
+        "Cinq textes": "Cinq dépasse le nombre prévu.",
+        "Sept textes": "Sept n'a aucun fondement."
+      }
+    }
+  ]
+}

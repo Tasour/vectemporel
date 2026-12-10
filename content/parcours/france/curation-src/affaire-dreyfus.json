@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année commence l'affaire Dreyfus ?",
+      "o": [
+        "1894",
+        "1898",
+        "1905",
+        "1871"
+      ],
+      "a": 0,
+      "e": "Elle bouleverse la société française pendant douze ans, de 1894 à 1906",
+      "kind": "date",
+      "w": [
+        "1894 : condamnation du capitaine Dreyfus.",
+        "1898 : « J'accuse… ! » de Zola.",
+        "1906 : réhabilitation.",
+        "1871 : annexion de l'Alsace-Moselle."
+      ]
+    },
+    {
+      "q": "En quelle année Dreyfus est-il définitivement réhabilité ?",
+      "o": [
+        "1906",
+        "1894",
+        "1898",
+        "1899"
+      ],
+      "a": 0,
+      "e": "elle s'achève en 1906 par un arrêt de la cour de cassation qui innocente et réhabilite définitivement Dreyfus",
+      "kind": "date",
+      "w": [
+        "1906 : arrêt de la Cour de cassation.",
+        "1894 : condamnation.",
+        "1898 : crise après « J'accuse… ! ».",
+        "1899 : grâce, non réhabilitation."
+      ]
+    },
+    {
+      "q": "Quel écrivain publie « J'accuse… ! » en 1898 ?",
+      "o": [
+        "Émile Zola",
+        "Victor Hugo",
+        "Anatole France",
+        "Bernard Lazare"
+      ],
+      "a": 0,
+      "e": "la publication d'un pamphlet dreyfusard par Émile Zola, « J'accuse…! »",
+      "kind": "person",
+      "w": [
+        "Zola publie sa lettre ouverte dans L'Aurore.",
+        "Hugo meurt en 1885.",
+        "Anatole France soutient Dreyfus, sans ce texte.",
+        "Lazare enquête dès 1896, avant Zola."
+      ]
+    },
+    {
+      "q": "Quel capitaine est accusé de trahison ?",
+      "o": [
+        "Alfred Dreyfus",
+        "Georges Picquart",
+        "Ferdinand Esterhazy",
+        "Mathieu Dreyfus"
+      ],
+      "a": 0,
+      "e": "autour de l'accusation de trahison faite au capitaine Alfred Dreyfus",
+      "kind": "person",
+      "w": [
+        "Dreyfus est condamné en 1894.",
+        "Picquart découvre la vérité.",
+        "Esterhazy est le vrai coupable.",
+        "Mathieu est le frère qui se bat pour l'innocence."
+      ]
+    },
+    {
+      "q": "Quel officier est affecté en Tunisie pour l'écarter ?",
+      "o": [
+        "Picquart",
+        "Dreyfus",
+        "Esterhazy",
+        "Maurras"
+      ],
+      "a": 0,
+      "e": "L'état-major refuse pourtant de revenir sur son jugement et affecte Picquart en Tunisie.",
+      "kind": "person",
+      "w": [
+        "Picquart identifie Esterhazy comme coupable.",
+        "Dreyfus est la victime.",
+        "Esterhazy est le traître.",
+        "Maurras est un antidreyfusard."
+      ]
+    },
+    {
+      "q": "De quelle origine est la famille de Dreyfus ?",
+      "o": [
+        "Alsacienne",
+        "Bretonne",
+        "Provençale",
+        "Corse"
+      ],
+      "a": 0,
+      "e": "juif d'origine alsacienne",
+      "kind": "place",
+      "w": [
+        "Il naît à Mulhouse, en Alsace.",
+        "La Bretagne n'est pas son origine.",
+        "La Provence n'est pas son origine.",
+        "La Corse n'est pas son origine."
+      ]
+    },
+    {
+      "q": "Quel contexte attise l'antisémitisme de l'affaire ?",
+      "o": [
+        "Contexte social revanchiste",
+        "Crise de 1929",
+        "Commune de 1871",
+        "Guerre de Crimée"
+      ],
+      "a": 0,
+      "e": "dans un contexte social revanchiste, particulièrement propice à l'antisémitisme et à la haine de l'Allemagne",
+      "kind": "concept",
+      "w": [
+        "La défaite de 1870 nourrit revanche et xénophobie.",
+        "1929 est postérieur à l'affaire.",
+        "La Commune relève d'un autre conflit.",
+        "La Crimée date de 1853."
+      ]
+    },
+    {
+      "q": "Qui engage le journaliste Bernard Lazare pour prouver l'innocence ?",
+      "o": [
+        "Mathieu",
+        "Émile Zola",
+        "Picquart",
+        "Jean Jaurès"
+      ],
+      "a": 0,
+      "e": "la famille du capitaine, derrière son frère Mathieu, tente de prouver son innocence, engageant à cette fin le journaliste Bernard Lazare",
+      "kind": "person",
+      "w": [
+        "Mathieu, frère d'Alfred, mène le combat familial.",
+        "Zola intervient en 1898.",
+        "Picquart est un officier, pas le commanditaire.",
+        "Jaurès soutient les dreyfusards au Parlement."
+      ]
+    },
+    {
+      "q": "Quels camps l'affaire divise-t-elle ?",
+      "o": [
+        "Dreyfusards",
+        "Girondins",
+        "Orléanistes",
+        "Jacobins"
+      ],
+      "a": 0,
+      "e": "les « dreyfusards », partisans de l'innocence de Dreyfus, et les « antidreyfusards », partisans de sa culpabilité",
+      "kind": "concept",
+      "w": [
+        "Deux camps s'affrontent pendant douze ans.",
+        "Le clivage girondin date de 1793.",
+        "Le clivage orléaniste date du XIXe siècle monarchique.",
+        "Jacobins et feuillants datent de 1791."
+      ]
+    },
+    {
+      "q": "Quel gouvernement contribue à calmer les tensions ?",
+      "o": [
+        "Waldeck-Rousseau",
+        "Combes",
+        "Clemenceau",
+        "Méline"
+      ],
+      "a": 0,
+      "e": "Après le gouvernement Waldeck-Rousseau, qui contribue à calmer les tensions",
+      "kind": "person",
+      "w": [
+        "Waldeck-Rousseau forme un cabinet d'apaisement en 1899.",
+        "Combes accentue l'anticléricalisme.",
+        "Clemenceau gouverne à partir de 1906.",
+        "Méline gouverne de 1896 à 1898."
+      ]
+    }
+  ]
+}

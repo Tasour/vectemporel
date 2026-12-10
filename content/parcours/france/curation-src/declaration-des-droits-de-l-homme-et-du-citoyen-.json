@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quand les derniers articles de la Déclaration sont-ils adoptés ?",
+      "o": [
+        "Le 26 août 1789",
+        "Le 4 octobre 1958",
+        "Le 14 juillet 1789",
+        "En 1971"
+      ],
+      "a": 0,
+      "e": "Ses derniers articles sont adoptés le 26 août 1789.",
+      "kind": "event",
+      "w": [
+        "26 août 1789 : adoption par l'Assemblée constituante.",
+        "4 octobre 1958 : constitution de la Ve République.",
+        "14 juillet 1789 : prise de la Bastille.",
+        "1971 : reconnaissance de sa valeur constitutionnelle."
+      ]
+    },
+    {
+      "q": "Depuis quand le Conseil constitutionnel reconnaît-il sa valeur constitutionnelle ?",
+      "o": [
+        "Depuis 1971",
+        "Depuis 1789",
+        "Depuis 1958",
+        "Depuis 2000"
+      ],
+      "a": 0,
+      "e": "Sa valeur constitutionnelle est reconnue par le Conseil constitutionnel depuis 1971.",
+      "kind": "event",
+      "w": [
+        "1971 : décision Liberté d'association.",
+        "1789 : c'est son adoption.",
+        "1958 : c'est la Constitution de la Ve République.",
+        "2000 : aucune décision fondatrice cette année-là."
+      ]
+    },
+    {
+      "q": "Par quel préambule de Constitution la Déclaration est-elle visée ?",
+      "o": [
+        "4 octobre 1958",
+        "1946",
+        "l’an III",
+        "1793"
+      ],
+      "a": 0,
+      "e": "La Déclaration est un des trois textes visés par le préambule de la Constitution française du 4 octobre 1958.",
+      "kind": "concept",
+      "w": [
+        "La Constitution de 1958 renvoie à la Déclaration de 1789.",
+        "La Constitution de 1946 est un autre texte.",
+        "La Constitution de l'an III date de 1795.",
+        "La Constitution de 1793 ne fut jamais appliquée."
+      ]
+    },
+    {
+      "q": "Qui rédige le premier projet de déclaration ?",
+      "o": [
+        "La Fayette",
+        "Mirabeau",
+        "Sieyès",
+        "Mounier"
+      ],
+      "a": 0,
+      "e": "le premier est de La Fayette",
+      "kind": "person",
+      "w": [
+        "La Fayette présente le premier projet, dès juillet 1789.",
+        "Mirabeau participe au préambule.",
+        "Sieyès rédige un autre projet.",
+        "Mounier travaille aussi au préambule."
+      ]
+    },
+    {
+      "q": "Qui rédige le Préambule de la Déclaration ?",
+      "o": [
+        "Mirabeau et Jean-Joseph Mounier",
+        "La Fayette et Sieyès",
+        "Target et Gouges-Cartou",
+        "Champion de Cicé seul"
+      ],
+      "a": 0,
+      "e": "Le Préambule, ajouté au projet de Champion de Cicé, a été rédigé par Mirabeau et Jean-Joseph Mounier.",
+      "kind": "person",
+      "w": [
+        "Mirabeau et Mounier rédigent le préambule.",
+        "La Fayette et Sieyès ont d'autres projets.",
+        "Target et Gouges-Cartou proposent des projets de déclaration.",
+        "Champion de Cicé fournit le projet auquel le préambule est ajouté."
+      ]
+    },
+    {
+      "q": "Quelle place la Déclaration occupe-t-elle dans la hiérarchie des normes ?",
+      "o": [
+        "Au plus haut niveau de la hiérarchie",
+        "Au niveau des lois ordinaires",
+        "Au niveau des règlements",
+        "En dessous des traités"
+      ],
+      "a": 0,
+      "e": "se placent avec la constitution au plus haut niveau de la hiérarchie des normes en France",
+      "kind": "concept",
+      "w": [
+        "Elle a valeur constitutionnelle depuis 1971.",
+        "Une loi ordinaire peut être censurée si elle la viole.",
+        "Les règlements lui sont inférieurs.",
+        "Les traités s'inscrivent sous la Constitution."
+      ]
+    },
+    {
+      "q": "Quel texte fondamental la Déclaration incarne-t-elle ?",
+      "o": [
+        "La Révolution française",
+        "Le Premier Empire",
+        "La Restauration",
+        "La Commune"
+      ],
+      "a": 0,
+      "e": "est un texte fondamental de la Révolution française qui énonce un ensemble de droits naturels individuels et communs",
+      "kind": "concept",
+      "w": [
+        "C'est le texte fondateur des droits de 1789.",
+        "L'Empire vient après, en 1804.",
+        "La Restauration nie une partie de cet héritage.",
+        "La Commune s'appuie sur d'autres principes."
+      ]
+    },
+    {
+      "q": "Quelle valeur juridique la Déclaration partage-t-elle ?",
+      "o": [
+        "La Constitution",
+        "Un décret",
+        "Une loi ordinaire",
+        "Un règlement"
+      ],
+      "a": 0,
+      "e": "Elle a la même valeur juridique que la Constitution",
+      "kind": "concept",
+      "w": [
+        "Elle appartient au bloc de constitutionnalité.",
+        "Un décret lui est inférieur.",
+        "Une loi ordinaire ne peut la contredire.",
+        "Un règlement d'application lui est soumis."
+      ]
+    },
+    {
+      "q": "Que garantit le texte pour les droits des personnes ?",
+      "o": [
+        "droits naturels individuels et communs",
+        "Des privilèges par ordre",
+        "Des droits réservés aux propriétaires",
+        "Une charte des corporations"
+      ],
+      "a": 0,
+      "e": "qui énonce un ensemble de droits naturels individuels et communs",
+      "kind": "concept",
+      "w": [
+        "Les droits sont déclarés naturels et communs à tous.",
+        "Les privilèges d'ordres sont précisément abolis.",
+        "Le cens écarte les plus pauvres du vote, mais les droits sont déclarés communs.",
+        "Les corporations sont supprimées en 1791."
+      ]
+    },
+    {
+      "q": "Combien de textes le préambule de 1958 vise-t-il ?",
+      "o": [
+        "Trois textes",
+        "Un texte",
+        "Cinq textes",
+        "Sept textes"
+      ],
+      "a": 0,
+      "e": "La Déclaration est un des trois textes visés par le préambule de la Constitution française du 4 octobre 1958.",
+      "kind": "number",
+      "w": [
+        "Trois textes : Déclaration de 1789, préambule de 1946, charte de l'environnement.",
+        "Un seul serait incomplet.",
+        "Cinq dépasse le nombre prévu.",
+        "Sept n'a aucun fondement."
+      ]
+    }
+  ]
+}

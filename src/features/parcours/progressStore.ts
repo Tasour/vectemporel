@@ -29,7 +29,7 @@ function storageKey(slug: string): string {
   return `${STORAGE_PREFIX}${slug}`;
 }
 
-/** Lit l'état sauvegardé, ou la dotation initiale s'il est absent/illisible. */
+/** Lit l'état sauvegardé, ou l'état initial s'il est absent/illisible. */
 export function loadEconomy(slug: string, version: number): EconomyState {
   if (typeof globalThis.localStorage === 'undefined') return initialEconomy();
   try {

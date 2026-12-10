@@ -1,26 +1,20 @@
 /**
- * Économie du parcours : une seule monnaie, des règles vérifiables.
+ * Économie du parcours : les écus sont un **score**, jamais un péage.
  *
- * Règle d'or : **valider un bloc rapporte toujours plus que le débloquer**.
- * Le solde ne peut donc pas se coincer tant que la progression pédagogique
- * avance. Trois garde-fous rendent la preuve possible :
- *
- * 1. on ne paie qu'une fois par bloc, les tentatives sont illimitées et gratuites ;
- * 2. au plus deux blocs peuvent être « ouverts sans être validés » à la fois ;
- * 3. un bloc ne s'ouvre qu'après le précédent de son axe, et un axe qu'après
- *    les 70 % de l'axe précédent du même chapitre.
+ * Tout module et tout bloc s'ouvre gratuitement. Les écus récompensent la
+ * progression (bloc validé, axe, chapitre, module, sans-faute, série) et
+ * servent uniquement à la boutique cosmétique. Aucun chemin ne peut être
+ * bloqué par un solde insuffisant, une limite de blocs ouverts ou un
+ * prérequis de séquence : l'ordre pédagogique reste affiché, mais il
+ * n'interdit rien.
  */
 import type { BlockRef, Parcours } from './types';
 import { blockPassScore, flattenBlocks, isPlayable } from './types';
 
-/** Barème. Toute modification ici doit être répercutée dans la simulation. */
+/** Barème des gains. Toute modification ici doit être répercutée dans les tests. */
 export const ECONOMY = {
-  /** Dotation de départ : un module moyen et tous ses blocs. */
-  start: 250,
-  /** Prix d'ouverture d'un module (une période). */
-  moduleCost: 60,
-  /** Prix d'ouverture d'un bloc. */
-  blockCost: 4,
+  /** Solde de départ : zéro, pour que les écus mesurent les acquis. */
+  start: 0,
   /** Gain d'un bloc validé (score ≥ seuil). */
   blockReward: 5,
   /** Gain d'un axe entièrement validé. */
@@ -33,12 +27,8 @@ export const ECONOMY = {
   perfectBonus: 2,
   /** Gain par série de trois blocs validés d'affilée. */
   streakBonus: 5,
-  /** Score minimal (sur 10) pour valider un bloc. */
+  /** Score minimal (sur 10) utilisé comme seuil par défaut. */
   passScore: 8,
-  /** Blocs ouverts non validés simultanément. */
-  maxOpenBlocks: 2,
-  /** Part d'un axe requise pour ouvrir le suivant (0–1). */
-  axisGate: 0.7,
 } as const;
 
 export type TransactionKind =
@@ -55,7 +45,7 @@ export type TransactionKind =
 
 export interface Transaction {
   kind: TransactionKind;
-  /** Montant signé : négatif pour une dépense. */
+  /** Montant signé : positif pour un gain. */
   amount: number;
   /** Sujet concerné (module, bloc, axe…). */
   ref: string;
@@ -68,13 +58,14 @@ export interface BlockRecord {
   best: number;
   /** Nombre de tentatives. */
   attempts: number;
-  /** Bloc payé. */
+  /** Bloc ouvert (toujours vrai après la première ouverture gratuite). */
   unlocked: boolean;
   /** Date de la dernière validation (ms). */
   at?: number;
 }
 
 export interface EconomyState {
+  /** Score courant, en écus. */
   balance: number;
   blocks: Record<string, BlockRecord>;
   modules: Record<string, { unlocked: boolean }>;
@@ -91,7 +82,7 @@ export interface EconomyState {
   journal: Transaction[];
 }
 
-/** Boutique : les écus servent enfin à quelque chose. */
+/** Boutique : les écus servent à des objets cosmétiques, jamais à débloquer. */
 export const BOUTIQUE = [
   { id: 'theme-cuivre', label: 'Thème cuivre', cost: 150, detail: 'Accent cuivré sur le parcours' },
   { id: 'sceau', label: 'Sceau du parcours', cost: 300, detail: 'Marque de complétion près du titre' },
@@ -120,7 +111,7 @@ export function initialEconomy(): EconomyState {
     modules: {},
     claimed: {},
     streak: 0,
-    journal: [{ kind: 'grant', amount: ECONOMY.start, ref: 'dotation', at: Date.now() }],
+    journal: [],
   };
 }
 
@@ -166,103 +157,29 @@ export function computeProgress(state: EconomyState, parcours: Parcours): Progre
 export interface UnlockVerdict {
   ok: boolean;
   /** Raison lisible quand c'est refusé — jamais un refus muet. */
-  reason?: 'module' | 'prerequisite' | 'balance' | 'open-blocks' | 'quiz' | 'already';
+  reason?: 'module' | 'quiz' | 'already';
   detail?: string;
 }
 
-/** Le bloc a-t-il des voisins validés qui autorisent son ouverture ? */
-export function prerequisitesMet(
-  state: EconomyState,
-  parcours: Parcours,
-  ref: BlockRef,
-): UnlockVerdict {
-  const progress = computeProgress(state, parcours);
-  const module = parcours.modules.find((m) => m.id === ref.moduleId);
-  if (!module) return { ok: false, reason: 'module', detail: 'module inconnu' };
-
-  // Séquence interne à l'axe : chaque bloc attend le précédent.
-  if (ref.index > 0) {
-    const axis = module.chapters
-      .flatMap((c) => c.axes)
-      .find((a) => a.id === ref.axisId);
-    const prevBlock = axis?.blocks[ref.index - 1];
-    if (!prevBlock) return { ok: false, reason: 'prerequisite', detail: 'axe introuvable' };
-    if (!progress.validated.has(prevBlock.id)) {
-      return { ok: false, reason: 'prerequisite', detail: `valider « ${prevBlock.title} » d’abord` };
-    }
-    return { ok: true };
-  }
-
-  // Premier bloc d'un axe : l'axe précédent du chapitre doit être avancé.
-  let previousAxisId: string | null = null;
-  for (const chapter of module.chapters) {
-    for (let i = 0; i < chapter.axes.length; i += 1) {
-      const axis = chapter.axes[i];
-      if (!axis) continue;
-      if (axis.id === ref.axisId) {
-        if (i > 0) previousAxisId = chapter.axes[i - 1]?.id ?? null;
-        break;
-      }
-    }
-    if (previousAxisId) break;
-  }
-  if (previousAxisId) {
-    const counter = progress.perAxis.get(previousAxisId);
-    if (counter && counter.total > 0 && counter.done / counter.total < ECONOMY.axisGate) {
-      return {
-        ok: false,
-        reason: 'prerequisite',
-        detail: `terminer l’axe précédent à ${String(Math.round(ECONOMY.axisGate * 100))} %`,
-      };
-    }
-  }
-  return { ok: true };
-}
-
-/** Peut-on payer l'ouverture de ce module ? */
+/** Peut-on ouvrir ce module ? (toujours gratuit) */
 export function canUnlockModule(state: EconomyState, moduleId: string): UnlockVerdict {
   if (state.modules[moduleId]?.unlocked) return { ok: false, reason: 'already' };
-  if (state.balance < ECONOMY.moduleCost) {
-    return { ok: false, reason: 'balance', detail: `il manque ${String(ECONOMY.moduleCost - state.balance)} É` };
-  }
   return { ok: true };
 }
 
-/** Peut-on ouvrir ce bloc (module payé, séquence, solde, deux blocs max) ? */
+/** Peut-on ouvrir ce bloc ? (gratuit, sans séquence ni plafond) */
 export function canUnlockBlock(
   state: EconomyState,
-  parcours: Parcours,
+  _parcours: Parcours,
   ref: BlockRef,
 ): UnlockVerdict {
-  const record = state.blocks[ref.block.id];
-  if (record?.unlocked) return { ok: false, reason: 'already' };
+  if (state.blocks[ref.block.id]?.unlocked) return { ok: false, reason: 'already' };
   if (!state.modules[ref.moduleId]?.unlocked) {
     return { ok: false, reason: 'module', detail: 'module non ouvert' };
   }
   if (!isPlayable(ref.block)) {
     return { ok: false, reason: 'quiz', detail: 'quizz indisponible pour ce bloc' };
   }
-
-  const open = Object.entries(state.blocks)
-    .filter(([id, rec]) => rec.unlocked && rec.best < ECONOMY.passScore && !progressHas(state, id))
-    .length;
-  if (open >= ECONOMY.maxOpenBlocks) {
-    return {
-      ok: false,
-      reason: 'open-blocks',
-      detail: `terminez d’abord ${String(ECONOMY.maxOpenBlocks)} blocs déjà ouverts`,
-    };
-  }
-
-  // Le solde est vérifié avant la séquence : « il te manque 3 É » est plus
-  // utile que « valide le bloc précédent » quand les deux manquent.
-  if (state.balance < ECONOMY.blockCost) {
-    return { ok: false, reason: 'balance', detail: `il manque ${String(ECONOMY.blockCost - state.balance)} É` };
-  }
-
-  const prereq = prerequisitesMet(state, parcours, ref);
-  if (!prereq.ok) return prereq;
-
   return { ok: true };
 }
 
@@ -283,10 +200,6 @@ export function dueForRevision(
     .sort((a, b) => (state.blocks[a.block.id]?.at ?? 0) - (state.blocks[b.block.id]?.at ?? 0));
 }
 
-function progressHas(state: EconomyState, blockId: string): boolean {
-  return (state.blocks[blockId]?.best ?? 0) >= ECONOMY.passScore;
-}
-
 export interface ApplyResult {
   state: EconomyState;
   /** Transactions de l'opération, dans l'ordre. */
@@ -295,50 +208,50 @@ export interface ApplyResult {
   refused?: string;
 }
 
-/** Ouvre un module : paie le prix, marque comme débloqué. */
+/** Ouvre un module : gratuit, sans transaction. */
 export function unlockModule(state: EconomyState, moduleId: string): ApplyResult {
   const verdict = canUnlockModule(state, moduleId);
-  if (!verdict.ok) return { state, earned: [], refused: verdict.detail ?? 'impossible' };
-  const tx: Transaction = { kind: 'module', amount: -ECONOMY.moduleCost, ref: moduleId, at: Date.now() };
+  if (!verdict.ok) return { state, earned: [], refused: verdict.detail ?? 'déjà ouvert' };
   return {
     state: {
       ...state,
-      balance: state.balance + tx.amount,
       modules: { ...state.modules, [moduleId]: { unlocked: true } },
-      journal: [...state.journal, tx],
     },
-    earned: [tx],
+    earned: [],
   };
 }
 
-/** Ouvre un bloc : paie, marque ouvert. Les tentatives restent gratuites. */
+/** Ouvre un bloc : gratuit, sans transaction. Les tentatives restent gratuites. */
 export function unlockBlock(
   state: EconomyState,
   parcours: Parcours,
   ref: BlockRef,
 ): ApplyResult {
   const verdict = canUnlockBlock(state, parcours, ref);
-  if (!verdict.ok) return { state, earned: [], refused: verdict.detail ?? 'impossible' };
-  const tx: Transaction = { kind: 'unlock', amount: -ECONOMY.blockCost, ref: ref.block.id, at: Date.now() };
+  if (!verdict.ok) return { state, earned: [], refused: verdict.detail ?? 'déjà ouvert' };
   return {
     state: {
       ...state,
-      balance: state.balance + tx.amount,
       blocks: {
         ...state.blocks,
-        [ref.block.id]: { best: state.blocks[ref.block.id]?.best ?? 0, attempts: state.blocks[ref.block.id]?.attempts ?? 0, unlocked: true },
+        [ref.block.id]: {
+          best: state.blocks[ref.block.id]?.best ?? 0,
+          attempts: state.blocks[ref.block.id]?.attempts ?? 0,
+          unlocked: true,
+        },
       },
-      journal: [...state.journal, tx],
     },
-    earned: [tx],
+    earned: [],
   };
 }
 
 /**
  * Enregistre une tentative et verse les récompenses.
  *
- * Les bonus de niveau ne sont versés qu'une fois : `claimed` les mémorise.
- * Une tentative ratée ne coûte rien et ne verse rien.
+ * Un bloc non ouvert est ouvert gratuitement au passage : plus aucun chemin ne
+ * peut refuser une tentative pour une raison d'argent. Les bonus de niveau ne
+ * sont versés qu'une fois : `claimed` les mémorise. Une tentative ratée ne
+ * coûte rien et ne verse rien.
  */
 export function submitAttempt(
   state: EconomyState,
@@ -346,12 +259,8 @@ export function submitAttempt(
   ref: BlockRef,
   score: number,
 ): ApplyResult {
-  const record = state.blocks[ref.block.id] ?? { best: 0, attempts: 0, unlocked: false };
-  // Le paiement est la seule porte d'entrée : sans cette garde, atteindre
-  // l'écran d'un bloc (par « Bloc suivant », par exemple) suffirait à jouer.
-  if (!record.unlocked) {
-    return { state, earned: [], refused: 'bloc non ouvert' };
-  }
+  const record = state.blocks[ref.block.id] ?? { best: 0, attempts: 0, unlocked: true };
+  const passScore = blockPassScore(ref.block);
   const best = Math.max(record.best, score);
   const next: EconomyState = {
     ...state,
@@ -360,14 +269,14 @@ export function submitAttempt(
       [ref.block.id]: {
         best,
         attempts: record.attempts + 1,
-        unlocked: record.unlocked,
-        ...(best >= blockPassScore(ref.block) ? { at: Date.now() } : {}),
+        unlocked: true,
+        ...(best >= passScore ? { at: Date.now() } : {}),
       },
     },
   };
 
-  const passed = best >= blockPassScore(ref.block);
-  const wasPassed = record.best >= ECONOMY.passScore;
+  const passed = best >= passScore;
+  const wasPassed = record.best >= passScore;
   if (!passed) {
     return { state: { ...next, streak: 0 }, earned: [] };
   }
@@ -412,11 +321,11 @@ export function submitAttempt(
   return { state: next, earned };
 }
 
-/** Solde minimal garanti après une validation : la preuve du non-blocage. */
+/**
+ * Score minimal atteignable après avoir validé tous les blocs : sans coût, le
+ * solde ne peut que croître. Conservé pour les tests de non-régression.
+ */
 export function worstCaseBalance(parcours: Parcours): number {
-  const blocks = flattenBlocks(parcours).length;
-  // Coûts : tous les modules + tous les blocs. Recettes : tous les blocs.
-  const costs = parcours.modules.length * ECONOMY.moduleCost + blocks * ECONOMY.blockCost;
-  const rewards = blocks * ECONOMY.blockReward;
-  return ECONOMY.start - costs + rewards;
+  const blocks = flattenBlocks(parcours).filter((ref) => isPlayable(ref.block)).length;
+  return ECONOMY.start + blocks * ECONOMY.blockReward;
 }

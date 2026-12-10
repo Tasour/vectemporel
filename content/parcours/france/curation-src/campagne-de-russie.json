@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Napoléon envahit-il l'Empire russe ?",
+      "o": [
+        "1812",
+        "1807",
+        "1805",
+        "1815"
+      ],
+      "a": 0,
+      "e": "est une campagne militaire menée par l’empereur en 1812",
+      "kind": "date",
+      "w": [
+        "1812 : la Grande Armée entre en Russie.",
+        "1807 : c'est le traité de Tilsit.",
+        "1805 : c'est Austerlitz.",
+        "1815 : c'est Waterloo."
+      ]
+    },
+    {
+      "q": "Quelle est la cause principale de la campagne de Russie ?",
+      "o": [
+        "blocus continental",
+        "Une querelle dynastique",
+        "La conquête de la Pologne",
+        "Le contrôle des détroits"
+      ],
+      "a": 0,
+      "e": "Elle a pour principale cause la levée par Alexandre Ier de Russie du blocus continental",
+      "kind": "concept",
+      "w": [
+        "La Russie rompt le blocus imposé au Royaume-Uni.",
+        "Aucune querelle dynastique n'est en cause.",
+        "La Pologne est un enjeu secondaire.",
+        "Les détroits concernent l'Empire ottoman."
+      ]
+    },
+    {
+      "q": "Contre quel pays le blocus continental est-il dirigé ?",
+      "o": [
+        "Le Royaume-Uni",
+        "L'Autriche",
+        "La Prusse",
+        "L'Espagne"
+      ],
+      "a": 0,
+      "e": "Elle a pour principale cause la levée par Alexandre Ier de Russie du blocus continental imposé par Napoléon à toute l'Europe depuis 1806, contre le Royaume-Uni.",
+      "kind": "place",
+      "w": [
+        "Le blocus vise à ruiner le commerce britannique.",
+        "L'Autriche est vaincue en 1809.",
+        "La Prusse est écrasée en 1806.",
+        "L'Espagne est en guerre depuis 1808."
+      ]
+    },
+    {
+      "q": "Quel roman de Tolstoï raconte la campagne de Russie ?",
+      "o": [
+        "Guerre et Paix",
+        "Les Misérables",
+        "La Chartreuse de Parme",
+        "Le Rouge et le Noir"
+      ],
+      "a": 0,
+      "e": "La campagne de Russie a été relatée par Léon Tolstoï dans son célèbre roman historique Guerre et Paix",
+      "kind": "concept",
+      "w": [
+        "Guerre et Paix suit les familles russes pendant l'invasion.",
+        "Les Misérables de Hugo traitent de la France du XIXe siècle.",
+        "La Chartreuse de Parme évoque Waterloo.",
+        "Le Rouge et le Noir est un roman de Stendhal."
+      ]
+    },
+    {
+      "q": "Quel compositeur évoque 1812 dans une ouverture ?",
+      "o": [
+        "Tchaïkovski",
+        "Moussorgski",
+        "Rimski-Korsakov",
+        "Prokofiev"
+      ],
+      "a": 0,
+      "e": "évoquée par Piotr Ilitch Tchaïkovski dans son Ouverture 1812",
+      "kind": "person",
+      "w": [
+        "Tchaïkovski compose l'Ouverture 1812.",
+        "Moussorgski écrit Boris Godounov.",
+        "Rimski-Korsakov compose Schéhérazade.",
+        "Prokofiev écrit Pierre et le loup."
+      ]
+    },
+    {
+      "q": "Quel traité de 1807 règle la paix avec la Russie ?",
+      "o": [
+        "Le traité de Tilsit",
+        "Le traité de Presbourg",
+        "Le traité de Vienne",
+        "Le traité de Paris"
+      ],
+      "a": 0,
+      "e": "En 1807, le traité de Tilsit règle la paix entre l’Empire et la Russie.",
+      "kind": "event",
+      "w": [
+        "Tilsit scelle l'alliance franco-russe de 1807.",
+        "Presbourg date de 1805.",
+        "Le traité de Vienne date de 1809.",
+        "Paris est signé en 1814 et 1815."
+      ]
+    },
+    {
+      "q": "Quel général russe organise le harcèlement de la retraite ?",
+      "o": [
+        "Koutouzov",
+        "Bagration",
+        "Barclay de Tolly",
+        "Bennigsen"
+      ],
+      "a": 0,
+      "e": "Mais le prince russe Mikhaïl Koutouzov, général en chef, relève le moral de son armée",
+      "kind": "person",
+      "w": [
+        "Koutouzov conduit la contre-offensive après Borodino.",
+        "Bagration meurt à Borodino.",
+        "Barclay de Tolly commande avant Koutouzov.",
+        "Bennigsen est un général russe, moins déterminant ici."
+      ]
+    },
+    {
+      "q": "Quels facteurs causent la défaite de Napoléon en Russie ?",
+      "o": [
+        "Les maladies, l’hiver",
+        "La supériorité numérique initiale russe",
+        "Un soulèvement polonais",
+        "L’intervention autrichienne"
+      ],
+      "a": 0,
+      "e": "C'est ainsi que les maladies, l’hiver, mais aussi les soldats et la population russes, sont responsables de la défaite de Napoléon en Russie.",
+      "kind": "concept",
+      "w": [
+        "Le froid et les épidémies détruisent la Grande Armée.",
+        "L'armée russe est d'abord inférieure en nombre.",
+        "La Pologne est alliée de Napoléon.",
+        "L'Autriche est alors alliée de la France."
+      ]
+    },
+    {
+      "q": "Quel nom les Russes donnent-ils à cette guerre ?",
+      "o": [
+        "La guerre patriotique",
+        "La grande guerre",
+        "La guerre du Nord",
+        "La guerre de 1812"
+      ],
+      "a": 0,
+      "e": "également connue en Russie comme la guerre patriotique de 1812",
+      "kind": "concept",
+      "w": [
+        "« Guerre patriotique » est le nom russe du conflit.",
+        "« Grande guerre » désigne 1914-1918.",
+        "« Guerre du Nord » désigne le conflit de 1700-1721.",
+        "« Guerre de 1812 » est l'usage occidental."
+      ]
+    },
+    {
+      "q": "Quelle ville Napoléon atteint-il avant la retraite ?",
+      "o": [
+        "Moscou",
+        "Saint-Pétersbourg",
+        "Kiev",
+        "Smolensk"
+      ],
+      "a": 0,
+      "e": "Jusqu’à la prise de Moscou, face à une armée impériale russe inférieure en nombre au début de l’invasion",
+      "kind": "place",
+      "w": [
+        "Moscou est prise en septembre 1812, puis incendiée.",
+        "Saint-Pétersbourg n'est jamais atteinte.",
+        "Kiev est au sud, hors de l'axe principal.",
+        "Smolensk est une étape, pas le terme de l'avance."
+      ]
+    }
+  ]
+}

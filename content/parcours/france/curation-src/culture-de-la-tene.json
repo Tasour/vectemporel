@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quel autre nom porte la culture de La Tène ?",
+      "o": [
+        "second âge du fer",
+        "Le premier âge du fer",
+        "Le Chalcolithique",
+        "Le Bronze final"
+      ],
+      "a": 0,
+      "e": "La culture de La Tène, ou second âge du fer",
+      "kind": "concept",
+      "w": [
+        "La Tène correspond au second âge du fer.",
+        "Le premier âge du fer est Hallstatt.",
+        "Le Chalcolithique précède l'âge du bronze.",
+        "Le Bronze final précède les deux âges du fer."
+      ]
+    },
+    {
+      "q": "À quelle culture la Tène succède-t-elle ?",
+      "o": [
+        "Hallstatt",
+        "Le Campaniforme",
+        "Le Néolithique",
+        "La culture rubanée"
+      ],
+      "a": 0,
+      "e": "elle succède à la culture de Hallstatt",
+      "kind": "event",
+      "w": [
+        "Hallstatt précède La Tène d'environ huit siècles.",
+        "Le Campaniforme est bien plus ancien.",
+        "Le Néolithique précède l'âge du bronze.",
+        "La culture rubanée est néolithique."
+      ]
+    },
+    {
+      "q": "Où le site de La Tène est-il découvert en 1857 ?",
+      "o": [
+        "Marin-Epagnier",
+        "Hallstatt",
+        "Alésia",
+        "Bibracte"
+      ],
+      "a": 0,
+      "e": "découvert en 1857 à Marin-Epagnier, sur les bords du lac de Neuchâtel en Suisse",
+      "kind": "place",
+      "w": [
+        "Marin-Epagnier, sur le lac de Neuchâtel.",
+        "Hallstatt est le site autrichien du premier âge du fer.",
+        "Alésia est le site de la défaite de Vercingétorix.",
+        "Bibracte est la capitale des Éduens."
+      ]
+    },
+    {
+      "q": "Sur les bords de quel lac se trouve La Tène ?",
+      "o": [
+        "lac de Neuchâtel",
+        "Le lac de Constance",
+        "Le lac Léman",
+        "Le lac de Zurich"
+      ],
+      "a": 0,
+      "e": "sur les bords du lac de Neuchâtel en Suisse",
+      "kind": "place",
+      "w": [
+        "Le lac de Neuchâtel, en Suisse romande.",
+        "Constance borde l'Allemagne et la Suisse.",
+        "Le Léman est plus au sud.",
+        "Le lac de Zurich est à l'est."
+      ]
+    },
+    {
+      "q": "De combien la correction des eaux du Jura abaisse-t-elle le lac ?",
+      "o": [
+        "Près de 3 m",
+        "Près de 30 m",
+        "Près de 30 cm",
+        "Près de 300 m"
+      ],
+      "a": 0,
+      "e": "la correction des eaux du Jura qui a abaissé le niveau du lac de Neuchâtel de près de 3 m",
+      "kind": "number",
+      "w": [
+        "Près de 3 mètres, ce qui découvre les vestiges.",
+        "30 mètres est impossible pour ce lac.",
+        "30 centimètres n'auraient pas découvert le site.",
+        "300 mètres dépassent la profondeur du lac."
+      ]
+    },
+    {
+      "q": "Quel archéologue suisse interprète le site en 1863 ?",
+      "o": [
+        "Ferdinand Keller",
+        "Hans Hildebrand",
+        "Johann Ramsauer",
+        "Joseph Déchelette"
+      ],
+      "a": 0,
+      "e": "En 1863, l'archéologue suisse Ferdinand Keller interprète les vestiges comme ceux d'un village celtique sur pilotis",
+      "kind": "person",
+      "w": [
+        "Keller publie ses conclusions en 1868.",
+        "Hildebrand nomme Hallstatt en 1874.",
+        "Ramsauer fouille Hallstatt.",
+        "Déchelette travaille plus tard, au début du XXe siècle."
+      ]
+    },
+    {
+      "q": "Comment Keller interprète-t-il d'abord les vestiges de La Tène ?",
+      "o": [
+        "Un village celtique sur pilotis",
+        "Un sanctuaire",
+        "Une nécropole",
+        "Une forteresse"
+      ],
+      "a": 0,
+      "e": "interprète les vestiges comme ceux d'un village celtique sur pilotis",
+      "kind": "concept",
+      "w": [
+        "L'image des cités lacustres inspire cette lecture.",
+        "Aucun sanctuaire n'est d'abord évoqué.",
+        "La nécropole est reconnue plus tard.",
+        "Aucune forteresse n'est décrite."
+      ]
+    },
+    {
+      "q": "Quel géologue voit d'abord à La Tène une manufacture d'armes ?",
+      "o": [
+        "Desor",
+        "Keller",
+        "Déchelette",
+        "Hildebrand"
+      ],
+      "a": 0,
+      "e": "Pierre Jean Édouard Desor, un géologue de Neuchâtel, considère le site comme une manufacture d'armes construite sur pilotis",
+      "kind": "person",
+      "w": [
+        "Desor propose une fabrique d'armes détruite par un ennemi.",
+        "Keller propose un village sur pilotis.",
+        "Déchelette établit la chronologie du site.",
+        "Hildebrand nomme Hallstatt."
+      ]
+    },
+    {
+      "q": "Quel adjectif la Tène donne-t-elle ?",
+      "o": [
+        "Laténien",
+        "Hallstattien",
+        "Celto-ligure",
+        "Gallo-romain"
+      ],
+      "a": 0,
+      "e": "La Tène donne l'adjectif « laténien(ne) ».",
+      "kind": "concept",
+      "w": [
+        "« Laténien » désigne ce qui relève de La Tène.",
+        "« Hallstattien » relève de Hallstatt.",
+        "« Celto-ligure » désigne un autre ensemble.",
+        "« Gallo-romain » relève de la période romaine."
+      ]
+    },
+    {
+      "q": "Quelle place la Tène occupe-t-elle dans la culture celtique ?",
+      "o": [
+        "L’apogée de la culture celtique",
+        "Le début de la culture celtique",
+        "Sa disparition",
+        "Une marginalisation"
+      ],
+      "a": 0,
+      "e": "Considérée comme l'apogée de la culture celtique",
+      "kind": "concept",
+      "w": [
+        "La Tène marque l'apogée artistique et technique celtique.",
+        "Son début se situe à Hallstatt.",
+        "La disparition suit la conquête romaine.",
+        "La marginalisation n'est pas le terme employé."
+      ]
+    }
+  ]
+}

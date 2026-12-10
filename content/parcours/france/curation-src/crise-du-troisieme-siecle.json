@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelle période couvre la crise du IIIe siècle ?",
+      "o": [
+        "De 235 à 284",
+        "De 193 à 235",
+        "De 260 à 274",
+        "De 284 à 337"
+      ],
+      "a": 0,
+      "e": "La crise du IIIe siècle de l’Empire romain couvre la période de 235 à 284 et se caractérise par une série de crises qui ébranle les fondements mêmes de l'empire.",
+      "kind": "event",
+      "w": [
+        "De 235 (mort de Sévère Alexandre) à 284 (avènement de Dioclétien).",
+        "193 est l'année des cinq empereurs, avant la crise.",
+        "260 à 274 est la durée de l'empire des Gaules.",
+        "284 à 337 correspond au règne de Dioclétien puis Constantin."
+      ]
+    },
+    {
+      "q": "Combien d'empereurs se succèdent entre 193 et 284 ?",
+      "o": [
+        "Près de 70",
+        "Une dizaine",
+        "Une trentaine",
+        "Près de 200"
+      ],
+      "a": 0,
+      "e": "Sous la pression des légions, en particulier de celles du Rhin et du Danube, se succèdent de 193 à 284 près de 70 empereurs, légitimes ou non, dont le tiers est éliminé par la force.",
+      "kind": "number",
+      "w": [
+        "Près de 70 empereurs, dont un tiers tué par la force.",
+        "Une dizaine serait le rythme normal d'un siècle stable.",
+        "Une trentaine sous-estime l'instabilité du siècle.",
+        "Près de 200 n'a aucun fondement dans les sources."
+      ]
+    },
+    {
+      "q": "Combien de personnages revendiquent le trône en 193 ?",
+      "o": [
+        "Cinq",
+        "Quatre",
+        "Trois",
+        "Six"
+      ],
+      "a": 0,
+      "e": "Commence alors l’« année des cinq empereurs » (193) au cours de laquelle cinq personnages revendiquent le trône : Pertinax, Didius Julianus, Pescennius Niger, Clodius Albinus et Septime Sévère.",
+      "kind": "event",
+      "w": [
+        "Cinq : Pertinax, Julianus, Niger, Albinus et Septime Sévère.",
+        "Quatre est l’année des quatre empereurs, en 69 apr. J.-C.",
+        "Trois ne correspond à aucune crise de succession connue.",
+        "Six n’est pas le chiffre retenu pour 193."
+      ]
+    },
+    {
+      "q": "Quand les Alamans sont-ils mentionnés pour la première fois ?",
+      "o": [
+        "213",
+        "235",
+        "260",
+        "284"
+      ],
+      "a": 0,
+      "e": "Encore simples peuplades au IIe siècle, ces tribus tendent à se coaliser et à former des confédérations ethniques au IIIe siècle comme les Alamans mentionnés pour la première fois en 213.",
+      "kind": "date",
+      "w": [
+        "213 : première mention des Alamans, sous Caracalla.",
+        "235 : début de la crise du IIIe siècle.",
+        "260 : début de l'empire des Gaules.",
+        "284 : avènement de Dioclétien."
+      ]
+    },
+    {
+      "q": "Quel empire remplace les Parthes comme adversaire de Rome à l'est ?",
+      "o": [
+        "Sassanides",
+        "Kouchans",
+        "Palmyréniens",
+        "Arméniens"
+      ],
+      "a": 0,
+      "e": "Sur le plan extérieur, de nombreuses tribus germaniques menacent l'Imperium Romanum, pendant que, remplaçant les Parthes, le nouvel empire perse des Sassanides cherche à s'étendre aux dépens de l'Empire romain.",
+      "kind": "concept",
+      "w": [
+        "Les Sassanides renversent les Parthes et attaquent Rome dès 230.",
+        "Les Kouchans sont un peuple d’Asie centrale, hors du front romain.",
+        "Palmyre est une cité de Syrie qui fait sécession, pas une dynastie perse.",
+        "L’Arménie est un royaume tampon disputé entre les deux empires."
+      ]
+    },
+    {
+      "q": "Quel nom ancien donnait-on à la crise du IIIe siècle ?",
+      "o": [
+        "Anarchie militaire",
+        "Pax romana",
+        "Tétrarchie",
+        "Bas-Empire"
+      ],
+      "a": 0,
+      "e": "Anciennement appelée « Anarchie militaire », cette période débute alors que s’éteint la dynastie des Sévères, laquelle, après les troubles de l’année des cinq empereurs (193), avait réussi à donner une certaine stabilité à l’empire.",
+      "kind": "concept",
+      "w": [
+        "L'Anarchie militaire : les armées font et défont les empereurs.",
+        "La Pax romana désigne les deux siècles de paix précédents.",
+        "La Tétrarchie est la solution de Dioclétien, à partir de 293.",
+        "Le Bas-Empire est la période tardive, après la crise."
+      ]
+    },
+    {
+      "q": "Comment appelle-t-on les empereurs de cette période, issus de l'armée ?",
+      "o": [
+        "Empereurs-soldats",
+        "Empereurs-prêtres",
+        "Empereurs-sénateurs",
+        "Empereurs-fédérés"
+      ],
+      "a": 0,
+      "e": "Gouverné par les « empereurs-soldats », l'empire doit faire face sur le plan intérieur à une série de crises politiques, économiques, sociales et religieuses.",
+      "kind": "concept",
+      "w": [
+        "Les empereurs-soldats sont portés au pouvoir par leurs légions.",
+        "Les empereurs-prêtres n'existent pas comme catégorie historique.",
+        "Le Sénat ne choisit plus les empereurs à cette époque.",
+        "Les fédérés sont des peuples barbares alliés, pas des empereurs."
+      ]
+    },
+    {
+      "q": "Quel empire sécessionniste se forme en Orient de 260 à 273 ?",
+      "o": [
+        "L'empire de Palmyre",
+        "L'empire des Gaules",
+        "L'empire d'Orient",
+        "Le royaume ostrogoth"
+      ],
+      "a": 0,
+      "e": "De plus, de nombreux coups d’État, la sécession temporaire de certains territoires (l’« empire des Gaules » de 260 à 274 et l'empire de Palmyre de 260 à 273), la paralysie des moyens de transport, la pression fiscale et la crise de la production affectant les provinces amènent l’empire au bord du gouffre.",
+      "kind": "place",
+      "w": [
+        "Palmyre, cité de Syrie, contrôle l'Orient romain sous Zénobie.",
+        "L'empire des Gaules est la sécession occidentale, de 260 à 274.",
+        "L'empire d'Orient est une division administrative bien plus tardive.",
+        "Le royaume ostrogoth naît en Italie après 476."
+      ]
+    },
+    {
+      "q": "Comment l'Empire romain survit-il à la crise du IIIe siècle ?",
+      "o": [
+        "Des réformes en profondeur",
+        "La conquête de la Perse",
+        "L’abandon des frontières",
+        "Le retour à la République"
+      ],
+      "a": 0,
+      "e": "Grâce à des réformes en profondeur de l'armée et de l'économie d'une part, au relâchement de la pression des barbares sur les frontières d'autre part, l'État romain se stabilise et l'empire survit.",
+      "kind": "concept",
+      "w": [
+        "Réformes militaires et monétaires, plus une accalmie sur le Rhin.",
+        "Rome ne conquiert jamais la Perse sassanide.",
+        "Les frontières sont défendues, pas abandonnées.",
+        "La République n'est pas restaurée : l'Empire se renforce."
+      ]
+    },
+    {
+      "q": "Quel avènement clôt la crise du IIIe siècle ?",
+      "o": [
+        "Dioclétien",
+        "Aurélien",
+        "Probus",
+        "Constantin"
+      ],
+      "a": 0,
+      "e": "Se basant sur ce jugement, la majorité des historiens de l'Antiquité firent coïncider la période des empereurs-soldats, dite « période d'anarchie militaire» avec celle de la « Crise du Troisième siècle », la faisant commencer avec l'an 235 (mort de Sévère Alexandre et avènement de Maximin) et terminer en 284 (avènement de Dioclétien).",
+      "kind": "person",
+      "w": [
+        "Dioclétien arrive en 284 et réorganise l'Empire.",
+        "Aurélien réunifie l'Empire en 274 mais meurt en 275.",
+        "Probus règne de 276 à 282 et est assassiné.",
+        "Constantin règne à partir de 306, après la Tétrarchie."
+      ]
+    }
+  ]
+}

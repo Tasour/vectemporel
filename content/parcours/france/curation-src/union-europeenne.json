@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Combien d'États membres l'Union européenne compte-t-elle depuis 2020 ?",
+      "o": [
+        "Vingt-sept",
+        "Vingt-huit",
+        "Vingt-cinq",
+        "Trente"
+      ],
+      "a": 0,
+      "e": "États européens (au nombre de vingt-sept depuis 2020)",
+      "kind": "number",
+      "w": [
+        "Vingt-sept après le départ du Royaume-Uni.",
+        "Vingt-huit jusqu'en 2020.",
+        "Vingt-cinq en 2004-2006.",
+        "Trente n'a jamais été atteint."
+      ]
+    },
+    {
+      "q": "Quelle est la population de l'Union européenne ?",
+      "o": [
+        "Plus de 449 millions",
+        "Plus de 100 millions",
+        "Plus d'un milliard",
+        "Plus de 50 millions"
+      ],
+      "a": 0,
+      "e": "est peuplée de plus de 449 millions d'habitants",
+      "kind": "number",
+      "w": [
+        "449 millions d'habitants, deuxième puissance économique.",
+        "100 millions sous-estime fortement.",
+        "Un milliard dépasse la réalité.",
+        "50 millions correspondraient à un seul grand pays."
+      ]
+    },
+    {
+      "q": "Quel rang économique l'Union européenne occupe-t-elle ?",
+      "o": [
+        "Deuxième puissance économique mondiale",
+        "Première puissance mondiale",
+        "Troisième puissance mondiale",
+        "Dixième puissance mondiale"
+      ],
+      "a": 0,
+      "e": "est la deuxième puissance économique mondiale par son PIB nominal derrière les États-Unis",
+      "kind": "concept",
+      "w": [
+        "L'UE est deuxième derrière les États-Unis.",
+        "Les États-Unis sont premiers.",
+        "La Chine devance parfois l'UE selon les mesures.",
+        "Le dixième rang est très en dessous."
+      ]
+    },
+    {
+      "q": "Quel traité fonde l'Union européenne ?",
+      "o": [
+        "Le traité de Maastricht",
+        "Le traité de Rome",
+        "Le traité de Paris",
+        "Le traité de Lisbonne"
+      ],
+      "a": 0,
+      "e": "L'Union européenne est régie par le traité de Maastricht (TUE)",
+      "kind": "concept",
+      "w": [
+        "Maastricht crée l'Union en 1992.",
+        "Rome crée la CEE en 1957.",
+        "Paris crée la CECA en 1951.",
+        "Lisbonne modifie les traités existants."
+      ]
+    },
+    {
+      "q": "Quel traité entre en vigueur le 1 décembre 2009 ?",
+      "o": [
+        "Traité de Lisbonne",
+        "Traité de Maastricht",
+        "Traité de Rome",
+        "Traité de Paris"
+      ],
+      "a": 0,
+      "e": "depuis le 1 décembre 2009 et l'entrée en vigueur du traité de Lisbonne",
+      "kind": "event",
+      "w": [
+        "1er décembre 2009 : Lisbonne s'applique.",
+        "1992 : Maastricht.",
+        "1957 : Rome.",
+        "2020 : départ du Royaume-Uni."
+      ]
+    },
+    {
+      "q": "Quelle superficie couvre l'Union européenne ?",
+      "o": [
+        "4,2 millions de kilomètres carrés",
+        "500 000 km²",
+        "10 millions de km²",
+        "1 million de km²"
+      ],
+      "a": 0,
+      "e": "Elle s'étend sur un territoire de 4,2 millions de kilomètres carrés",
+      "kind": "number",
+      "w": [
+        "4,2 millions de km², après le Brexit.",
+        "500 000 km² correspondraient à la France.",
+        "10 millions dépassent la réalité.",
+        "1 million est bien trop faible."
+      ]
+    },
+    {
+      "q": "Comment le Parlement européen est-il élu ?",
+      "o": [
+        "Au suffrage universel direct",
+        "Par les parlements nationaux",
+        "Par le Conseil européen",
+        "Par la Commission"
+      ],
+      "a": 0,
+      "e": "le Parlement européen est élu au suffrage universel direct",
+      "kind": "concept",
+      "w": [
+        "Les citoyens élisent leurs députés depuis 1979.",
+        "Les parlements nationaux ne l'élisent pas.",
+        "Le Conseil européen réunit les chefs d'État.",
+        "La Commission est nommée, non élue."
+      ]
+    },
+    {
+      "q": "Qui compose le Conseil européen ?",
+      "o": [
+        "chefs d'État et de gouvernement",
+        "Les ministres sectoriels",
+        "Les députés européens",
+        "Les juges de la Cour"
+      ],
+      "a": 0,
+      "e": "le Conseil européen est composé des chefs d'État et de gouvernement démocratiquement élus des pays membres",
+      "kind": "concept",
+      "w": [
+        "Il réunit les dirigeants nationaux.",
+        "Les ministres siègent au Conseil de l'UE.",
+        "Les députés siègent au Parlement.",
+        "Les juges siègent à la Cour de justice."
+      ]
+    },
+    {
+      "q": "Qui élit le président de la Commission européenne ?",
+      "o": [
+        "Le Parlement",
+        "Les citoyens directement",
+        "Les parlements nationaux",
+        "La Cour de justice"
+      ],
+      "a": 0,
+      "e": "Le président de la Commission européenne est pour sa part élu par le Parlement sur proposition du Conseil européen.",
+      "kind": "concept",
+      "w": [
+        "Le Parlement investit le président proposé.",
+        "Les citoyens n'élisent pas la Commission.",
+        "Les parlements nationaux n'ont pas ce rôle.",
+        "La Cour ne nomme personne."
+      ]
+    },
+    {
+      "q": "Quelle institution veille à l'application du droit de l'Union ?",
+      "o": [
+        "La Cour de justice",
+        "La Commission",
+        "Le Conseil",
+        "Le Parlement"
+      ],
+      "a": 0,
+      "e": "La Cour de justice de l'Union européenne est chargée de veiller à l'application du droit de l'Union européenne.",
+      "kind": "concept",
+      "w": [
+        "La Cour contrôle l'application du droit.",
+        "La Commission propose et exécute.",
+        "Le Conseil décide avec le Parlement.",
+        "Le Parlement vote les textes."
+      ]
+    }
+  ]
+}

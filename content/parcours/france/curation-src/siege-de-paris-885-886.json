@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Entre quelles années se déroule le siège de Paris par les Vikings ?",
+      "o": [
+        "885 et 887",
+        "870 et 880",
+        "879 et 881",
+        "799 et 800"
+      ],
+      "a": 0,
+      "e": "Le siège de Paris par les Vikings a lieu entre 885 et 887.",
+      "kind": "event",
+      "w": [
+        "885-887 : le siège dure plus d'un an.",
+        "870-880 : c'est la pause des raids.",
+        "879-881 : c'est la période des raids sur la Somme.",
+        "799 : c'est la première attaque viking sur l'Empire."
+      ]
+    },
+    {
+      "q": "Quel empereur interrompt le siège en arrivant à Paris ?",
+      "o": [
+        "Charles le Gros",
+        "Charles le Chauve",
+        "Louis III",
+        "Eudes"
+      ],
+      "a": 0,
+      "e": "il est interrompu au début de novembre 886 par l'arrivée de l'empereur Charles le Gros",
+      "kind": "person",
+      "w": [
+        "Charles le Gros vient lever le siège, puis traite avec les Vikings.",
+        "Charles le Chauve est mort en 877.",
+        "Louis III a battu les Vikings à Saucourt en 881.",
+        "Eudes défend Paris, il n'est pas empereur."
+      ]
+    },
+    {
+      "q": "Quel tribut Charles le Gros promet-il aux Normands ?",
+      "o": [
+        "Sept cents livres d'argent",
+        "Mille livres d'or",
+        "Cinquante livres d'argent",
+        "Deux mille livres d'or"
+      ],
+      "a": 0,
+      "e": "après avoir promis de verser aux Normands un tribut de sept cents livres d'argent",
+      "kind": "number",
+      "w": [
+        "Sept cents livres d'argent, payées pour obtenir leur départ.",
+        "Mille livres d'or serait hors de proportion pour l'époque.",
+        "Cinquante livres seraient dérisoires.",
+        "Deux mille livres d'or dépassent les capacités du trésor."
+      ]
+    },
+    {
+      "q": "Quelle région Charles le Gros autorise-t-il les Normands à piller ?",
+      "o": [
+        "La Bourgogne",
+        "La Neustrie",
+        "La Lotharingie",
+        "L'Aquitaine"
+      ],
+      "a": 0,
+      "e": "les autorise à aller piller la Bourgogne",
+      "kind": "place",
+      "w": [
+        "La Bourgogne est livrée au pillage pour éloigner la flotte.",
+        "La Neustrie est la région de Paris, déjà ravagée.",
+        "La Lotharingie est attaquée l'année suivante.",
+        "L'Aquitaine est éloignée du théâtre des opérations."
+      ]
+    },
+    {
+      "q": "Quelle dynastie tire profit du discrédit carolingien après le siège ?",
+      "o": [
+        "Robertiens",
+        "Les Carolingiens",
+        "Les Ottoniens",
+        "Les Plantagenêts"
+      ],
+      "a": 0,
+      "e": "Cet acte contribua à discréditer la dynastie carolingienne et à l'éclosion de la dynastie des robertiens",
+      "kind": "person",
+      "w": [
+        "Les Robertiens, avec Eudes, deviendront les Capétiens.",
+        "Les Carolingiens sortent discrédités de l'épisode.",
+        "Les Ottoniens sont la dynastie germanique, après 962.",
+        "Les Plantagenêts apparaissent au XIIe siècle."
+      ]
+    },
+    {
+      "q": "Quel moine raconte le siège de Paris en vers ?",
+      "o": [
+        "Abbon",
+        "Éginhard",
+        "Notker",
+        "Richer"
+      ],
+      "a": 0,
+      "e": "Le siège de Paris est relaté par les poèmes du moine Abbon de Saint-Germain-des-Prés.",
+      "kind": "person",
+      "w": [
+        "Abbon écrit un poème épique sur le siège, en latin.",
+        "Éginhard écrit la vie de Charlemagne.",
+        "Notker écrit la Gesta Karoli, en Saint-Gall.",
+        "Richer écrit des Histoires au Xe siècle, après le siège."
+      ]
+    },
+    {
+      "q": "En quelle année les Vikings attaquent-ils l'Empire carolingien pour la première fois ?",
+      "o": [
+        "799",
+        "885",
+        "879",
+        "881"
+      ],
+      "a": 0,
+      "e": "Depuis 799, date de leur première attaque sur l'Empire carolingien",
+      "kind": "date",
+      "w": [
+        "799 : première attaque viking sur les côtes de l'Empire.",
+        "885 : début du siège de Paris.",
+        "879 : raids sur la Somme.",
+        "881 : défaite viking à Saucourt."
+      ]
+    },
+    {
+      "q": "Quel rang ce siège occupe-t-il parmi les sièges de Paris ?",
+      "o": [
+        "Le quatrième",
+        "Le premier",
+        "Le deuxième",
+        "Le dixième"
+      ],
+      "a": 0,
+      "e": "C'est le quatrième siège de l'actuelle capitale.",
+      "kind": "concept",
+      "w": [
+        "Le quatrième siège de Paris, après trois épisodes antérieurs.",
+        "Le premier siège viking est plus ancien.",
+        "Le deuxième est une attaque plus limitée.",
+        "Le dixième n'existe pas dans les sources."
+      ]
+    },
+    {
+      "q": "Où Louis III bat-il les Vikings en 881 ?",
+      "o": [
+        "Saucourt-en-Vimeu",
+        "Fontenoy",
+        "Tertry",
+        "Bouvines"
+      ],
+      "a": 0,
+      "e": "sont rejetés à la bataille de Saucourt-en-Vimeu par Louis III en 881",
+      "kind": "place",
+      "w": [
+        "Saucourt-en-Vimeu est une victoire franque de 881.",
+        "Fontenoy est une bataille entre fils de Louis le Pieux.",
+        "Tertry oppose Austrasie et Neustrie en 687.",
+        "Bouvines est la victoire de Philippe Auguste en 1214."
+      ]
+    },
+    {
+      "q": "Quand le siège de Paris se termine-t-il ?",
+      "o": [
+        "En mai 887",
+        "En novembre 886",
+        "En 885",
+        "En 888"
+      ],
+      "a": 0,
+      "e": "Le siège de Paris se termine en mai 887 par le paiement de la somme promise.",
+      "kind": "event",
+      "w": [
+        "Mai 887 : le tribut promis est versé et les Vikings repartent.",
+        "Novembre 886 voit l'arrivée de Charles le Gros.",
+        "885 est le début du siège.",
+        "888 est l'élection d'Eudes comme roi."
+      ]
+    }
+  ]
+}

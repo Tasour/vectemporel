@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Où Pépin le Bref est-il sacré une première fois en 752 ?",
+      "o": [
+        "Soissons",
+        "Reims",
+        "Saint-Denis",
+        "Metz"
+      ],
+      "a": 0,
+      "e": "Il est sacré une première fois en mars 752 par une assemblée d'évêques du royaume des Francs réunie à Soissons et sans doute conduite par l'archevêque de Mayence, Boniface.",
+      "kind": "place",
+      "w": [
+        "Soissons accueille le premier sacre, par des évêques francs.",
+        "Reims devient la ville du sacre à partir de 816.",
+        "Saint-Denis accueille le second sacre, en 754.",
+        "Metz est la capitale de l'Austrasie."
+      ]
+    },
+    {
+      "q": "Quel évêque conduit le premier sacre de Pépin le Bref ?",
+      "o": [
+        "Boniface",
+        "Étienne II",
+        "Hincmar",
+        "Léon III"
+      ],
+      "a": 0,
+      "e": "Il est sacré une première fois en mars 752 par une assemblée d'évêques du royaume des Francs réunie à Soissons et sans doute conduite par l'archevêque de Mayence, Boniface.",
+      "kind": "person",
+      "w": [
+        "Boniface, archevêque de Mayence, évangélise la Germanie.",
+        "Remi baptise Clovis, deux siècles et demi plus tôt.",
+        "Étienne II préside le second sacre, en 754.",
+        "Hincmar écrit au IXe siècle."
+      ]
+    },
+    {
+      "q": "Quel pape sacre Pépin le Bref à Saint-Denis en 754 ?",
+      "o": [
+        "Étienne II",
+        "Zacharie",
+        "Grégoire III",
+        "Léon III"
+      ],
+      "a": 0,
+      "e": "Le dimanche 28 janvier 754, il est sacré une deuxième fois à Saint-Denis par le pape Étienne II qui donne aussi l'onction à ses deux fils, et bénit son épouse Bertrade ou Berthe de Laon.",
+      "kind": "person",
+      "w": [
+        "Étienne II vient en Gaule demander aide contre les Lombards.",
+        "Zacharie est mort en 752, avant ce sacre.",
+        "Grégoire III est mort en 741.",
+        "Léon III sacre Charlemagne en 800."
+      ]
+    },
+    {
+      "q": "Quel roi est le premier sacré dans la cathédrale de Reims en 816 ?",
+      "o": [
+        "Louis le Pieux",
+        "Charlemagne",
+        "Pépin le Bref",
+        "Charles le Chauve"
+      ],
+      "a": 0,
+      "e": "Le premier monarque français à être couronné et sacré dans la cathédrale de Reims est Louis le Pieux en octobre 816.",
+      "kind": "person",
+      "w": [
+        "Louis le Pieux, fils de Charlemagne, inaugure le sacre à Reims.",
+        "Charlemagne est couronné à Rome en 800.",
+        "Pépin le Bref est sacré à Soissons puis Saint-Denis.",
+        "Charles le Chauve est sacré plus tard, en 848."
+      ]
+    },
+    {
+      "q": "Quel roi des Francs est baptisé à Reims par saint Remi ?",
+      "o": [
+        "Clovis Ier",
+        "Clotaire",
+        "Childéric III",
+        "Dagobert"
+      ],
+      "a": 0,
+      "e": "Cela fut lié au premier roi de tous les Francs, Clovis Ier, baptisé en 496 (ou 499) par l'archevêque saint Remi à Reims.",
+      "kind": "person",
+      "w": [
+        "Clovis Ier est baptisé à Reims, modèle des sacres futurs.",
+        "Clotaire est son fils, mort en 561.",
+        "Childéric III est le dernier Mérovingien, déposé en 751.",
+        "Dagobert est enterré à Saint-Denis, au VIIe siècle."
+      ]
+    },
+    {
+      "q": "En quelle année la Sainte Ampoule est-elle redécouverte ?",
+      "o": [
+        "869",
+        "816",
+        "754",
+        "1825"
+      ],
+      "a": 0,
+      "e": "En 869 fut redécouverte dans la tombe du saint la Sainte Ampoule, plus tard ajoutée au rituel du sacre.",
+      "kind": "date",
+      "w": [
+        "869 : la Sainte Ampoule est retrouvée et entre dans le rituel.",
+        "816 : premier sacre à Reims.",
+        "754 : sacre de Pépin par Étienne II.",
+        "1825 : dernier sacre, celui de Charles X."
+      ]
+    },
+    {
+      "q": "Quel est le dernier roi de France sacré, en 1825 ?",
+      "o": [
+        "Charles X",
+        "Louis XVIII",
+        "Louis-Philippe",
+        "Napoléon III"
+      ],
+      "a": 0,
+      "e": "Le dernier sacre d'un roi de France fut celui de Charles X de France le 29 mai 1825 dans la cathédrale de Reims, où trente-trois souverains ont été sacrés en un peu plus de 1000 ans.",
+      "kind": "person",
+      "w": [
+        "Charles X est sacré à Reims en 1825, dernier de la série.",
+        "Louis XVIII n'a jamais été sacré.",
+        "Louis-Philippe est un roi des Français, non sacré.",
+        "Napoléon III est empereur, non sacré à Reims."
+      ]
+    },
+    {
+      "q": "Combien de souverains ont été sacrés à Reims en plus de mille ans ?",
+      "o": [
+        "Trente-trois",
+        "Douze",
+        "Vingt",
+        "Cinquante"
+      ],
+      "a": 0,
+      "e": "Le dernier sacre d'un roi de France fut celui de Charles X de France le 29 mai 1825 dans la cathédrale de Reims, où trente-trois souverains ont été sacrés en un peu plus de 1000 ans.",
+      "kind": "number",
+      "w": [
+        "Trente-trois souverains, de Louis le Pieux à Charles X.",
+        "Douze correspondrait seulement aux rois de la dynastie capétienne directe.",
+        "Vingt sous-estime la série rémoise.",
+        "Cinquante dépasse le nombre réel."
+      ]
+    },
+    {
+      "q": "Quel canon du concile de 633 assimile les rois aux « oints du Seigneur » ?",
+      "o": [
+        "Canon 75",
+        "Canon 12",
+        "Canon 3",
+        "Canon 28"
+      ],
+      "a": 0,
+      "e": "le canon 75 du Concile de de 633, qui assimile les rois aux « oints du Seigneur »",
+      "kind": "event",
+      "w": [
+        "Le concile de Tolède, en 633, donne un fondement au sacre wisigothique.",
+        "Nicée (325) traite de la foi, pas du sacre royal.",
+        "Trente (1545-1563) répond à la Réforme.",
+        "Aucun concile de Reims ne porte ce canon."
+      ]
+    },
+    {
+      "q": "Quel roi wisigoth est le premier sacre attesté, en 672 ?",
+      "o": [
+        "Wamba",
+        "Récarède",
+        "Euric",
+        "Alaric II"
+      ],
+      "a": 0,
+      "e": "Le premier sacre attesté est celui du roi Wamba en 672, mentionné par Julien de Tolède.",
+      "kind": "person",
+      "w": [
+        "Wamba est sacré en 672, plus ancien sacre documenté.",
+        "Récarède se convertit au catholicisme en 587.",
+        "Euric règne au Ve siècle.",
+        "Alaric II meurt à Vouillé en 507."
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "slug": "france",
   "title": "Histoire de France",
   "subtitle": "Des premières occupations humaines au XXIe siècle",
-  "version": 1,
+  "version": 2,
   "modules": [
     {
       "id": "prehistoire",
@@ -504,7 +504,7 @@
                 },
                 {
                   "id": "brunehaut",
-                  "title": "Brunehaut",
+                  "title": "Brunehaut (reine)",
                   "lang": "fr",
                   "minutes": 7,
                   "objective": "Situer la rivalité des deux cours",
@@ -666,7 +666,7 @@
                 },
                 {
                   "id": "sacre-de-charlemagne",
-                  "title": "Sacre de Charlemagne",
+                  "title": "Léon III (pape)",
                   "lang": "fr",
                   "minutes": 8,
                   "objective": "Interpréter le sacre de l'an 800",

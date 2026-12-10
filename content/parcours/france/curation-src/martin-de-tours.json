@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Dans quelle ville Martin de Tours est-il né ?",
+      "o": [
+        "Savaria",
+        "Pavie",
+        "Amiens",
+        "Poitiers"
+      ],
+      "a": 0,
+      "e": "Martin de Tours, aussi nommé Martin le Miséricordieux, né vers 316 dans l'Empire romain, plus précisément à Savaria, dans la province romaine de Pannonie (actuelle Hongrie), et mort à Candes, en Gaule celtique, le 8 novembre 397, est l'un des principaux saints de la chrétienté et le plus célèbre des évêques de Tours avec Grégoire de Tours.",
+      "kind": "place",
+      "w": [
+        "Savaria, en Pannonie, correspond à l'actuelle Szombathely, en Hongrie.",
+        "Pavie est la ville où son père est muté, en Italie du Nord.",
+        "Amiens est la ville du partage du manteau.",
+        "Poitiers est la ville où il rejoint l'évêque Hilaire."
+      ]
+    },
+    {
+      "q": "En quelle année Martin de Tours meurt-il ?",
+      "o": [
+        "397",
+        "336",
+        "334",
+        "356"
+      ],
+      "a": 0,
+      "e": "Martin de Tours, aussi nommé Martin le Miséricordieux, né vers 316 dans l'Empire romain, plus précisément à Savaria, dans la province romaine de Pannonie (actuelle Hongrie), et mort à Candes, en Gaule celtique, le 8 novembre 397, est l'un des principaux saints de la chrétienté et le plus célèbre des évêques de Tours avec Grégoire de Tours.",
+      "kind": "date",
+      "w": [
+        "397 : il meurt à Candes, le 8 novembre.",
+        "336 : c'est la date de naissance donnée par Sulpice-Sévère.",
+        "334 est l’année du partage du manteau à Amiens.",
+        "356 : c'est l'année où il quitte l'armée."
+      ]
+    },
+    {
+      "q": "Dans quelle ville Martin partage-t-il son manteau avec un déshérité ?",
+      "o": [
+        "Amiens",
+        "Tours",
+        "Poitiers",
+        "Trèves"
+      ],
+      "a": 0,
+      "e": "Affecté en Gaule, à Amiens, un soir de l’hiver 334 le légionnaire Martin partage son manteau militaire (la chlamyde, faite d'une pièce de laine rectangulaire) avec un déshérité transi de froid, car il n’a déjà plus de solde après avoir généreusement distribué son argent.",
+      "kind": "place",
+      "w": [
+        "À Amiens, en 334, il coupe son manteau en deux pour un pauvre.",
+        "Tours est sa ville épiscopale, bien plus tard.",
+        "Poitiers est la ville d'Hilaire, qu'il rejoint en 356.",
+        "Trèves est une résidence impériale, sans lien avec cet épisode."
+      ]
+    },
+    {
+      "q": "Quel vêtement Martin partage-t-il avec le déshérité d'Amiens ?",
+      "o": [
+        "La chlamyde",
+        "La toge",
+        "La tunique",
+        "Le pallium"
+      ],
+      "a": 0,
+      "e": "Affecté en Gaule, à Amiens, un soir de l’hiver 334 le légionnaire Martin partage son manteau militaire (la chlamyde, faite d'une pièce de laine rectangulaire) avec un déshérité transi de froid, car il n’a déjà plus de solde après avoir généreusement distribué son argent.",
+      "kind": "concept",
+      "w": [
+        "La chlamyde est le manteau militaire, pièce de laine rectangulaire.",
+        "La toge est le vêtement du citoyen romain, pas du légionnaire.",
+        "La tunique se porte sous le manteau.",
+        "Le pallium est le manteau des philosophes et des clercs."
+      ]
+    },
+    {
+      "q": "Quel évêque Martin rejoint-il à Poitiers en 356 ?",
+      "o": [
+        "Hilaire",
+        "Perpetuus",
+        "Brice",
+        "Grégoire"
+      ],
+      "a": 0,
+      "e": "En 356, ayant pu quitter l’armée il se rend à Poitiers pour rejoindre Hilaire, évêque de la ville depuis 350.",
+      "kind": "person",
+      "w": [
+        "Hilaire de Poitiers, docteur de l'Église, devient son maître.",
+        "Perpetuus est un évêque de Tours, bien plus tard.",
+        "Brice est le successeur de Martin à l'évêché de Tours.",
+        "Grégoire de Tours écrit son histoire deux siècles plus tard."
+      ]
+    },
+    {
+      "q": "Qui écrit la Vie de saint Martin ?",
+      "o": [
+        "Sulpice-Sévère",
+        "Grégoire de Tours",
+        "Paulin de Nole",
+        "Venance Fortunat"
+      ],
+      "a": 0,
+      "e": "Sa vie est essentiellement connue par la Vita sancti Martini (Vie de saint Martin) écrite en 396-397 par Sulpice-Sévère, qui fut l'un de ses disciples.",
+      "kind": "person",
+      "w": [
+        "Sulpice-Sévère, son disciple, écrit la Vita sancti Martini en 396-397.",
+        "Grégoire de Tours écrit son Histoire des Francs vers 590.",
+        "Paulin de Nole est un ami et correspondant, pas le biographe.",
+        "Venance Fortunat met des miracles en vers un siècle plus tard."
+      ]
+    },
+    {
+      "q": "Quel est le principal apport historique de Martin de Tours ?",
+      "o": [
+        "Il a créé les premiers monastères en Gaule",
+        "Il a fondé l'évêché de Paris",
+        "Il a converti Clovis au christianisme",
+        "Il a écrit la première règle monastique"
+      ],
+      "a": 0,
+      "e": "L'importance historique de Martin de Tours, admiré par ses proches (Sulpice Sévère, Paulin de Nole) qui l'ont pris pour modèle, tient surtout au fait qu'il a créé les premiers monastères en Gaule.",
+      "kind": "concept",
+      "w": [
+        "Marmoutier, près de Tours, passe pour le premier monastère de Gaule.",
+        "Paris n'est pas fondée par Martin : il est évêque de Tours.",
+        "Clovis se convertit en 500, un siècle après la mort de Martin.",
+        "La première règle monastique d'Occident est celle de saint Benoît, vers 530."
+      ]
+    },
+    {
+      "q": "Quel mot courant vient du manteau de saint Martin ?",
+      "o": [
+        "Chapelle",
+        "Chapeau",
+        "Capote",
+        "Capeline"
+      ],
+      "a": 0,
+      "e": "Le reste de son manteau, appelé « cape » sera placé plus tard, à la vénération des fidèles, dans une pièce dont le nom est à l'origine du mot chapelle (cappella en italien, chapel en anglais, Kapelle en allemand).",
+      "kind": "concept",
+      "w": [
+        "La cappella désignait la pièce où l'on gardait la cape du saint.",
+        "Chapeau désigne un couvre-chef, sans lien avec la relique.",
+        "Capote est un manteau militaire, formé sur cape.",
+        "Capeline vient de cape, mais c’est bien chapelle qui naît de la relique."
+      ]
+    },
+    {
+      "q": "Quel grade Martin obtient-il en entrant dans l'armée romaine ?",
+      "o": [
+        "Circitor",
+        "Tribun militaire",
+        "Légat",
+        "Centurion"
+      ],
+      "a": 0,
+      "e": "Il n’en reste pas moins vrai que ce n’est pas comme simple soldat que Martin entre dans l’armée romaine : en tant que fils de vétéran, il a le grade de circitor avec une double solde.",
+      "kind": "concept",
+      "w": [
+        "Comme fils de vétéran, il entre circitor, avec double solde.",
+        "Tribun militaire est le grade de son père.",
+        "Le légat commande une légion entière.",
+        "Le centurion commande une centurie, obtenue après des années de service."
+      ]
+    },
+    {
+      "q": "Quel roi fait de Martin le saint patron du royaume des Francs ?",
+      "o": [
+        "Clovis",
+        "Charlemagne",
+        "Dagobert",
+        "Louis IX"
+      ],
+      "a": 0,
+      "e": "Le choix de Martin de Tours comme saint patron du royaume des Francs et de la dynastie des Mérovingiens date de Clovis.",
+      "kind": "person",
+      "w": [
+        "Clovis prend Martin pour patron du royaume franc.",
+        "Charlemagne fait transporter sa cape à Aix-la-Chapelle, deux siècles plus tard.",
+        "Dagobert fonde Saint-Denis, sur le culte de saint Denis.",
+        "Louis IX est le roi de la Sainte-Chapelle, au XIIIe siècle."
+      ]
+    }
+  ]
+}

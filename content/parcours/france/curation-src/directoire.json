@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Combien de directeurs gouvernent sous le Directoire ?",
+      "o": [
+        "Cinq",
+        "Trois",
+        "Sept",
+        "Deux"
+      ],
+      "a": 0,
+      "e": "l'ensemble des cinq directeurs, chefs du gouvernement entre lesquels le pouvoir exécutif et les ministres sont répartis",
+      "kind": "number",
+      "w": [
+        "Cinq directeurs, pour éviter la tyrannie d'un seul.",
+        "Trois correspondrait à la période du Consulat.",
+        "Sept dépasse le nombre prévu.",
+        "Deux est insuffisant pour cet équilibre."
+      ]
+    },
+    {
+      "q": "Où siège le Directoire ?",
+      "o": [
+        "Au palais du Luxembourg",
+        "Aux Tuileries",
+        "Au Louvre",
+        "À Versailles"
+      ],
+      "a": 0,
+      "e": "dont le siège est au palais du Luxembourg",
+      "kind": "place",
+      "w": [
+        "Le Luxembourg accueille le Directoire.",
+        "Les Tuileries abritent le Consulat puis l'Empire.",
+        "Le Louvre est un musée à partir de 1793.",
+        "Versailles est abandonné depuis 1789."
+      ]
+    },
+    {
+      "q": "Quand le Directoire est-il mis en place ?",
+      "o": [
+        "À la fin de la Terreur",
+        "En 1799",
+        "En 1792",
+        "En 1796"
+      ],
+      "a": 0,
+      "e": "Mis en place à la fin de la Terreur par les républicains modérés de la Convention thermidorienne",
+      "kind": "event",
+      "w": [
+        "Il succède à la Terreur, en 1795.",
+        "1799 : c'est sa fin, avec Brumaire.",
+        "1792 : c'est la proclamation de la République.",
+        "1796 : c'est la Conjuration des Égaux."
+      ]
+    },
+    {
+      "q": "Quel coup d'État met fin au Directoire ?",
+      "o": [
+        "18 Brumaire",
+        "Le 18 fructidor",
+        "Le 9 thermidor",
+        "Le 13 vendémiaire"
+      ],
+      "a": 0,
+      "e": "il fomente le coup d'État du 18 Brumaire, qui met fin au directoire",
+      "kind": "event",
+      "w": [
+        "18 Brumaire an VIII : Bonaparte prend le pouvoir.",
+        "18 fructidor an V : coup d'État contre les royalistes.",
+        "9 thermidor an II : chute de Robespierre.",
+        "13 vendémiaire an IV : répression des royalistes par Bonaparte."
+      ]
+    },
+    {
+      "q": "Quel régime succède au Directoire ?",
+      "o": [
+        "Consulat",
+        "L'Empire",
+        "La Restauration",
+        "La Convention"
+      ],
+      "a": 0,
+      "e": "entraîne la formation du Consulat, dont la personnalité principale est Napoléon Bonaparte",
+      "kind": "concept",
+      "w": [
+        "Le Consulat dure de 1799 à 1804.",
+        "L'Empire commence en 1804.",
+        "La Restauration arrive en 1814.",
+        "La Convention précède le Directoire."
+      ]
+    },
+    {
+      "q": "Quel directeur fomente le coup d'État de Brumaire ?",
+      "o": [
+        "Sieyès",
+        "Barras",
+        "Carnot",
+        "Talleyrand"
+      ],
+      "a": 0,
+      "e": "un révisionniste, Sieyès, devient directeur, puis il fomente le coup d'État du 18 Brumaire",
+      "kind": "person",
+      "w": [
+        "Sieyès prépare le coup avec Bonaparte.",
+        "Barras est écarté à cette occasion.",
+        "Carnot quitte le Directoire en 1797.",
+        "Talleyrand est ministre, pas directeur."
+      ]
+    },
+    {
+      "q": "Quelles élections provoquent des coups d'État du Directoire ?",
+      "o": [
+        "Les élections annuelles",
+        "Les élections municipales",
+        "Les plébiscites",
+        "Les élections épiscopales"
+      ],
+      "a": 0,
+      "e": "Les élections annuelles sont autant de désaveux pour l'exécutif, qui organise à plusieurs reprises des coups d'État pour se maintenir",
+      "kind": "concept",
+      "w": [
+        "Chaque scrutin annuel menace la majorité sortante.",
+        "Les municipales ne sont pas le cadre de ces crises.",
+        "Aucun plébiscite n'a lieu sous le Directoire.",
+        "Les évêques ne sont pas élus ainsi."
+      ]
+    },
+    {
+      "q": "Quel complot jacobin éclate en 1796 ?",
+      "o": [
+        "La Conjuration des Égaux",
+        "La conjuration de Catilina",
+        "Le complot de Batz",
+        "L'affaire du collier"
+      ],
+      "a": 0,
+      "e": "telle la Conjuration des Égaux, qui survient en 1796",
+      "kind": "event",
+      "w": [
+        "Babeuf dirige la Conjuration des Égaux.",
+        "Catilina est un complot romain antique.",
+        "Le complot de Batz date de 1794.",
+        "L'affaire du collier date de 1785."
+      ]
+    },
+    {
+      "q": "Où le Directoire déporte-t-il ses opposants ?",
+      "o": [
+        "En Guyane",
+        "En Algérie",
+        "En Nouvelle-Calédonie",
+        "À Saint-Domingue"
+      ],
+      "a": 0,
+      "e": "recourt à la déportation des opposants en Guyane française",
+      "kind": "place",
+      "w": [
+        "La Guyane sert de lieu de déportation.",
+        "L'Algérie est conquise à partir de 1830.",
+        "La Nouvelle-Calédonie devient colonie en 1853.",
+        "Saint-Domingue est en pleine révolte."
+      ]
+    },
+    {
+      "q": "Quel suffrage le Directoire rétablit-il ?",
+      "o": [
+        "Le suffrage censitaire",
+        "Le suffrage universel",
+        "Le suffrage féminin",
+        "Le suffrage indirect à deux degrés identique à 1793"
+      ],
+      "a": 0,
+      "e": "rétablit le suffrage censitaire, qui sert à élire les deux chambres législatives",
+      "kind": "concept",
+      "w": [
+        "Seuls les contribuables aisés votent.",
+        "Le suffrage universel masculin de 1793 est abandonné.",
+        "Les femmes ne votent pas avant 1944.",
+        "Le système censitaire remplace les assemblées primaires."
+      ]
+    }
+  ]
+}

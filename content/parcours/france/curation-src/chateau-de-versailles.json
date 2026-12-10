@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quand la cour s'installe-t-elle définitivement à Versailles ?",
+      "o": [
+        "6 mai 1682",
+        "Le 6 octobre 1789",
+        "En 1715",
+        "En 1685"
+      ],
+      "a": 0,
+      "e": "Le roi, la cour et le gouvernement y résidèrent de façon permanente du 6 mai 1682 au 6 octobre 1789",
+      "kind": "event",
+      "w": [
+        "6 mai 1682 : installation permanente de la cour.",
+        "6 octobre 1789 : départ de la cour pour Paris.",
+        "1715 : interruption pendant la Régence.",
+        "1685 : c'est la révocation de l'édit de Nantes."
+      ]
+    },
+    {
+      "q": "Quand la cour quitte-t-elle Versailles pour Paris ?",
+      "o": [
+        "6 octobre 1789",
+        "Le 6 mai 1682",
+        "En 1715",
+        "En 1792"
+      ],
+      "a": 0,
+      "e": "du 6 mai 1682 au 6 octobre 1789, à l'exception des années de la Régence de 1715 à 1723",
+      "kind": "event",
+      "w": [
+        "6 octobre 1789 : les journées d'octobre ramènent la cour à Paris.",
+        "6 mai 1682 : c'est l'installation.",
+        "1715 : c'est la mort de Louis XIV.",
+        "1792 : c'est la chute de la monarchie."
+      ]
+    },
+    {
+      "q": "Quel roi fait construire Versailles pour glorifier la monarchie ?",
+      "o": [
+        "Louis XIV",
+        "Louis XIII",
+        "Louis XV",
+        "Louis XVI"
+      ],
+      "a": 0,
+      "e": "Voulu par Louis XIV afin de glorifier la monarchie française",
+      "kind": "person",
+      "w": [
+        "Louis XIV en fait le plus grand chantier de son règne.",
+        "Louis XIII n'y avait qu'un pavillon de chasse.",
+        "Louis XV ajoute des appartements.",
+        "Louis XVI y vit jusqu'en 1789."
+      ]
+    },
+    {
+      "q": "Sur quelle surface s'étend le château de Versailles ?",
+      "o": [
+        "63154 m 2",
+        "815 ha",
+        "93 ha",
+        "8000 ha"
+      ],
+      "a": 0,
+      "e": "Il s'étend sur 63154 m 2",
+      "kind": "number",
+      "w": [
+        "63154 mètres carrés bâtis.",
+        "815 hectares, c'est le parc actuel.",
+        "93 hectares correspondent aux jardins.",
+        "8000 hectares étaient la surface avant la Révolution."
+      ]
+    },
+    {
+      "q": "Combien de pièces compte le château de Versailles ?",
+      "o": [
+        "2300",
+        "700",
+        "5000",
+        "1200"
+      ],
+      "a": 0,
+      "e": "répartis en 2300 pièces dont 1000 sont affectées au musée national des châteaux de Versailles et de Trianon",
+      "kind": "date",
+      "w": [
+        "2300 pièces, dont 1000 pour le musée.",
+        "700 serait trop peu.",
+        "1000 est le nombre de pièces du musée.",
+        "5000 dépasse la réalité."
+      ]
+    },
+    {
+      "q": "Sur quelle surface s'étend le parc de Versailles aujourd'hui ?",
+      "o": [
+        "815 ha",
+        "93 ha",
+        "63154 m²",
+        "16 km"
+      ],
+      "a": 0,
+      "e": "Le parc du château de Versailles s'étend sur 815 ha",
+      "kind": "number",
+      "w": [
+        "815 hectares de parc actuel.",
+        "93 hectares de jardins seulement.",
+        "63154 mètres carrés, c'est le bâti.",
+        "16 kilomètres est la distance à Paris."
+      ]
+    },
+    {
+      "q": "À quelle distance de Paris se trouve Versailles ?",
+      "o": [
+        "16 kilomètres",
+        "5 kilomètres",
+        "60 kilomètres",
+        "100 kilomètres"
+      ],
+      "a": 0,
+      "e": "à 16 kilomètres au sud-ouest de Paris",
+      "kind": "number",
+      "w": [
+        "16 kilomètres au sud-ouest de Paris.",
+        "5 kilomètres est trop proche.",
+        "60 kilomètres est trop loin.",
+        "100 kilomètres correspondent à une autre ville."
+      ]
+    },
+    {
+      "q": "Quelle surface le parc atteignait-il avant la Révolution ?",
+      "o": [
+        "Plus de 8000 ha",
+        "815 ha",
+        "93 ha",
+        "63154 m²"
+      ],
+      "a": 0,
+      "e": "contre plus de 8000 ha avant la Révolution française",
+      "kind": "number",
+      "w": [
+        "Plus de 8000 hectares avant la Révolution.",
+        "815 hectares, c'est aujourd'hui.",
+        "93 hectares sont les jardins.",
+        "63154 mètres carrés, c'est le château."
+      ]
+    },
+    {
+      "q": "Quel chef-d'œuvre architectural Versailles représente-t-il ?",
+      "o": [
+        "L'architecture classique",
+        "L'art baroque italien",
+        "Le style gothique",
+        "L'Art nouveau"
+      ],
+      "a": 0,
+      "e": "l'un des chefs-d'œuvre de l'architecture classique",
+      "kind": "concept",
+      "w": [
+        "L'ordre classique français s'y déploie.",
+        "Le baroque italien inspire, mais le résultat est classique.",
+        "Le gothique s'achève au XVIe siècle.",
+        "L'Art nouveau naît vers 1900."
+      ]
+    },
+    {
+      "q": "Quelle fête est commémorée par une procession à Versailles ?",
+      "o": [
+        "L'Assomption",
+        "La Saint-Louis",
+        "Pâques",
+        "La Pentecôte"
+      ],
+      "a": 0,
+      "e": "Le 15 août, fête de l'Assomption, est commémoré par une grande procession",
+      "kind": "event",
+      "w": [
+        "Le 15 août, l'Assomption, donne lieu à une procession.",
+        "La Saint-Louis est le 25 août.",
+        "Pâques ne suit pas ce cérémonial.",
+        "La Pentecôte n'est pas mentionnée."
+      ]
+    }
+  ]
+}

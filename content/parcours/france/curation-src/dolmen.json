@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Qui emploie pour la première fois le mot « dolmen » en 1805 ?",
+      "o": [
+        "Jacques Cambry",
+        "John Lubbock",
+        "Hans Hildebrand",
+        "Gabriel Camps"
+      ],
+      "a": 0,
+      "e": "En 1805, Jacques Cambry utilise pour la première fois le mot « dolmen »",
+      "kind": "person",
+      "w": [
+        "Cambry introduit le mot dans la langue savante.",
+        "Lubbock forge « Néolithique » en 1865.",
+        "Hildebrand nomme Hallstatt en 1874.",
+        "Camps est un archéologue du XXe siècle."
+      ]
+    },
+    {
+      "q": "Que signifie « dolmen » en breton ?",
+      "o": [
+        "Table de pierre",
+        "Pierre levée",
+        "Tombe du chef",
+        "Rocher sacré"
+      ],
+      "a": 0,
+      "e": "« Dolmin, ou mieux dolmen, signifie en breton la table de pierre »",
+      "kind": "concept",
+      "w": [
+        "« Table de pierre » décrit la dalle posée sur des supports.",
+        "« Pierre levée » désigne le menhir.",
+        "Aucun sens de tombe de chef n'est attesté.",
+        "« Rocher sacré » n'est pas la traduction bretonne."
+      ]
+    },
+    {
+      "q": "Qu'est-ce qu'un dolmen à l'origine ?",
+      "o": [
+        "Tombe généralement mégalithique",
+        "Menhir gravé",
+        "Habitat permanent",
+        "Autel de sacrifice"
+      ],
+      "a": 0,
+      "e": "Un dolmen est une tombe généralement mégalithique, incluse à l'origine dans un tumulus",
+      "kind": "concept",
+      "w": [
+        "Une chambre sépulcrale sous un tumulus.",
+        "Le menhir est une pierre dressée isolée.",
+        "Aucun dolmen n'est un habitat.",
+        "L'hypothèse de l'autel est abandonnée."
+      ]
+    },
+    {
+      "q": "Combien d'inhumations une chambre de dolmen reçoit-elle ?",
+      "o": [
+        "Plusieurs",
+        "Une seule",
+        "Aucune",
+        "Une centaine par an"
+      ],
+      "a": 0,
+      "e": "comportant une chambre sépulcrale destinée à recevoir plusieurs inhumations",
+      "kind": "concept",
+      "w": [
+        "La chambre est collective, réutilisée sur des siècles.",
+        "L'inhumation individuelle est rare dans ces monuments.",
+        "Un dolmen a bien une fonction funéraire.",
+        "Une centaine par an est absurde."
+      ]
+    },
+    {
+      "q": "Quel mot remplace peu à peu « dolmen » chez les spécialistes ?",
+      "o": [
+        "Tombe mégalithique",
+        "Cromlech",
+        "Tumulus",
+        "Cairn"
+      ],
+      "a": 0,
+      "e": "tendent désormais à lui substituer les expressions « tombe mégalithique » ou « sépulture mégalithique »",
+      "kind": "concept",
+      "w": [
+        "« Tombe mégalithique » est plus précise.",
+        "Le cromlech désigne un cercle de pierres.",
+        "Le tumulus est le tertre qui recouvre la tombe.",
+        "Le cairn est un amas de pierres."
+      ]
+    },
+    {
+      "q": "Quels sont les deux mégalithes les plus emblématiques ?",
+      "o": [
+        "Dolmens et menhirs",
+        "Dolmens et cromlechs",
+        "Menhirs et cairns",
+        "Tumulus et allées couvertes"
+      ],
+      "a": 0,
+      "e": "Dolmens et menhirs sont les deux types de mégalithes les plus fréquents et les plus emblématiques",
+      "kind": "concept",
+      "w": [
+        "Dolmens et menhirs symbolisent le mégalithisme.",
+        "Le cromlech est plus rare.",
+        "Le cairn est une structure de pierres sèches.",
+        "Le tumulus est un tertre, pas un mégalithe dressé."
+      ]
+    },
+    {
+      "q": "De quelle longueur sont les grands coffres mégalithiques ?",
+      "o": [
+        "3 m de longueur",
+        "10 m de longueur",
+        "50 cm de longueur",
+        "20 m de longueur"
+      ],
+      "a": 0,
+      "e": "de grands coffres mégalithiques dépassant rarement 3 m de longueur",
+      "kind": "number",
+      "w": [
+        "Ils dépassent rarement 3 mètres.",
+        "10 mètres concernerait les allées couvertes.",
+        "50 centimètres est trop petit pour un coffre.",
+        "20 mètres correspondrait à un monument exceptionnel."
+      ]
+    },
+    {
+      "q": "Dans quel pays le mot « dolmen » s'est-il diffusé ?",
+      "o": [
+        "Plusieurs langues européennes",
+        "Uniquement en France",
+        "Uniquement en Bretagne",
+        "Aucun autre pays"
+      ],
+      "a": 0,
+      "e": "Ce mot, probablement d'origine bretonne, a été adopté dans plusieurs langues européennes.",
+      "kind": "concept",
+      "w": [
+        "Le terme est utilisé bien au-delà du breton.",
+        "La France n'est pas le seul pays à l'employer.",
+        "La Bretagne est son origine, pas sa limite.",
+        "Il est adopté dans plusieurs langues."
+      ]
+    },
+    {
+      "q": "Quel type de dolmen possède plusieurs chambres latérales ?",
+      "o": [
+        "Les dolmens à chambres latérales",
+        "Les allées couvertes",
+        "Les dolmens simples",
+        "Les cromlechs"
+      ],
+      "a": 0,
+      "e": "les dolmens à chambres latérales, plusieurs chambres sont placées de chaque côté du couloir",
+      "kind": "concept",
+      "w": [
+        "Les chambres se répartissent de part et d'autre du couloir.",
+        "L'allée couverte a une chambre unique très allongée.",
+        "Le dolmen simple n'a qu'une chambre.",
+        "Le cromlech est un cercle de pierres."
+      ]
+    },
+    {
+      "q": "Quel monument breton est cité comme exemple de dolmen ?",
+      "o": [
+        "La Roche-aux-Fées",
+        "Carnac",
+        "Le Grand Menhir",
+        "Gavrinis"
+      ],
+      "a": 0,
+      "e": "La Roche-aux-Fées, Bretagne, France.",
+      "kind": "place",
+      "w": [
+        "La Roche-aux-Fées est une allée couverte célèbre.",
+        "Carnac est surtout connue pour ses alignements de menhirs.",
+        "Le Grand Menhir est un menhir brisé.",
+        "Gavrinis est un cairn à couloir orné."
+      ]
+    }
+  ]
+}

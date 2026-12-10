@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quand l'histoire du christianisme en France débute-t-elle probablement ?",
+      "o": [
+        "Au cours du IIe siècle",
+        "Au Ier siècle",
+        "Au IVe siècle",
+        "Au VIIe siècle"
+      ],
+      "a": 0,
+      "e": "L'histoire du christianisme en France débute probablement au cours du IIe siècle.",
+      "kind": "event",
+      "w": [
+        "Les premières communautés attestées apparaissent au IIe siècle.",
+        "Le Ier siècle est celui des apôtres, en Orient et à Rome.",
+        "Le IVe siècle est celui de la conversion de l'Empire, pas des débuts.",
+        "Le VIIe siècle correspond à l'expansion en Gaule franque."
+      ]
+    },
+    {
+      "q": "Quelle ville de la vallée du Rhône a, avec Vienne, la plus ancienne communauté chrétienne connue ?",
+      "o": [
+        "Lyon",
+        "Arles",
+        "Marseille",
+        "Trèves"
+      ],
+      "a": 0,
+      "e": "Le christianisme a dû suivre le courant commercial méditerranéen en remontant la vallée du Rhône dans laquelle sont attestées par Eusèbe de Césarée les premières communautés chrétiennes connues en 177, celles de Vienne et de Lyon.",
+      "kind": "place",
+      "w": [
+        "Lyon et Vienne sont les deux communautés attestées en 177.",
+        "Arles devient un grand siège chrétien plus tard.",
+        "Marseille est un port actif, sans communauté attestée si tôt.",
+        "Trèves est une ville du Rhin, christianisée plus tard."
+      ]
+    },
+    {
+      "q": "En quelle année les martyrs de Lyon et de Vienne sont-ils mis à mort ?",
+      "o": [
+        "177",
+        "157",
+        "250",
+        "313"
+      ],
+      "a": 0,
+      "e": "Seules des dénonciations nombreuses et concentrées dans une région ou une communauté aboutissent à une mise à mort d'apparence collective (martyrs de Lyon et de Vienne en 177).",
+      "kind": "date",
+      "w": [
+        "177 : la persécution de Lyon est le premier grand épisode documenté en Gaule.",
+        "157 : aucune persécution n'est attestée cette année-là.",
+        "250 : c'est la persécution générale de Dèce, bien plus tard.",
+        "313 : c'est l'édit de Milan, qui tolère le christianisme."
+      ]
+    },
+    {
+      "q": "Par quel vecteur le christianisme pénètre-t-il en Gaule ?",
+      "o": [
+        "Des marchands venus d'Orient",
+        "Les légions romaines",
+        "Les moines irlandais",
+        "Les rois francs"
+      ],
+      "a": 0,
+      "e": "Le christianisme en Gaule pénètre probablement par des marchands venus d'Orient mais il est alors une religion non reconnue des autorités (religio illicita) dont peu de sources littéraires et de traces archéologiques témoignent.",
+      "kind": "concept",
+      "w": [
+        "Il remonte la vallée du Rhône avec le commerce méditerranéen.",
+        "L'armée diffuse des cultes orientaux, mais pas la première évangélisation.",
+        "Les moines irlandais interviennent bien plus tard, à partir du VIe siècle.",
+        "Les rois francs trouvent déjà une Gaule largement chrétienne."
+      ]
+    },
+    {
+      "q": "Quel terme latin désigne le statut non reconnu du christianisme ?",
+      "o": [
+        "Religio illicita",
+        "Religio licita",
+        "Cultus imperii",
+        "Superstitio"
+      ],
+      "a": 0,
+      "e": "Le christianisme en Gaule pénètre probablement par des marchands venus d'Orient mais il est alors une religion non reconnue des autorités (religio illicita) dont peu de sources littéraires et de traces archéologiques témoignent.",
+      "kind": "concept",
+      "w": [
+        "Religio illicita : non reconnue par l’État romain.",
+        "Religio licita désigne au contraire un culte autorisé, comme le judaïsme.",
+        "Le culte impérial est la religion officielle de Rome.",
+        "Superstitio est le mépris des lettrés, pas un statut juridique."
+      ]
+    },
+    {
+      "q": "Quel roi franc reçoit le baptême vers l'an 500 ?",
+      "o": [
+        "Clovis",
+        "Clotaire",
+        "Dagobert",
+        "Chilpéric"
+      ],
+      "a": 0,
+      "e": "À la fin du Ve siècle, l'occupation des Francs affecte un temps l'implantation chrétienne dans les régions où ils s'installent, mais le baptême de leur roi Clovis vers l'an 500 favorise la fusion de ce peuple germanique avec le peuple gallo-romain sous le couvert du christianisme nicéen de la Gaule.",
+      "kind": "person",
+      "w": [
+        "Clovis, roi des Francs, se fait baptiser vers 500, peut-être à Reims.",
+        "Clotaire succède à Clovis et règne de 511 à 561.",
+        "Dagobert règne au VIIe siècle, longtemps après le baptême.",
+        "Chilpéric règne au VIe siècle, après Clovis."
+      ]
+    },
+    {
+      "q": "Que font les conciles mérovingiens de 511 à 673 ?",
+      "o": [
+        "Codifier les rapports entre le roi et l'Église",
+        "Élire les évêques par le peuple",
+        "Abolir le culte impérial",
+        "Traduire la Bible en français"
+      ],
+      "a": 0,
+      "e": "De 511 à 673, les conciles mérovingiens tendent à codifier les rapports entre le roi et l'église nicéenne.",
+      "kind": "concept",
+      "w": [
+        "Les conciles fixent peu à peu le cadre des relations entre le roi et l'Église.",
+        "L'élection des évêques par le peuple est une pratique ancienne, que ces conciles encadrent plutôt.",
+        "Le culte impérial a disparu avec la christianisation de l'Empire.",
+        "La traduction en français date de bien plus tard, à l'époque moderne."
+      ]
+    },
+    {
+      "q": "Comment l’évangélisation des Gaules est-elle qualifiée face aux provinces orientales ?",
+      "o": [
+        "Plus lente",
+        "Plus rapide",
+        "Aussi rapide",
+        "Plus précoce"
+      ],
+      "a": 0,
+      "e": "L'évangélisation des Gaules, plus lente que celle des provinces orientales de l'Empire romain, débute sans doute au cours du mais reste difficile à appréhender.",
+      "kind": "concept",
+      "w": [
+        "La Gaule est christianisée plus tard et plus lentement que l’Orient.",
+        "L’Orient, où naît le christianisme, est évangélisé bien avant.",
+        "Les deux mouvements ne sont pas simultanés.",
+        "La Gaule n’est pas plus précoce : elle est en retard."
+      ]
+    },
+    {
+      "q": "Quel siècle marque une forte expansion chrétienne en Gaule franque ?",
+      "o": [
+        "Le VIIe siècle",
+        "Le IIe siècle",
+        "Le IVe siècle",
+        "Le Xe siècle"
+      ],
+      "a": 0,
+      "e": "Le VIIe siècle est une période importante, pour l'Europe comme pour la Gaule franque, de pénétration et d'expansion chrétienne.",
+      "kind": "event",
+      "w": [
+        "Le VIIe siècle voit se développer les paroisses rurales.",
+        "Le IIe siècle est celui des premières communautés urbaines.",
+        "Le IVe siècle est celui de la conversion de l'Empire.",
+        "Le Xe siècle est celui de la réforme monastique clunisienne."
+      ]
+    },
+    {
+      "q": "Quel édit met fin aux guerres de Religion en 1598 ?",
+      "o": [
+        "L'édit de Nantes",
+        "L'édit de Fontainebleau",
+        "Le concordat de Bologne",
+        "L'édit de Milan"
+      ],
+      "a": 0,
+      "e": "Implanté en France dès les débuts de la Réforme grâce aux succès du luthéranisme, le protestantisme coexiste pacifiquement avec le catholicisme pendant une trentaine d'années, puis des guerres de Religion se déclenchent, marquées notamment par la création de la Sainte Ligue en 1568, par le massacre de la Saint-Barthélemy en 1572 et par l'édit de Nantes en 1598.",
+      "kind": "event",
+      "w": [
+        "L'édit de Nantes accorde la liberté de culte aux protestants.",
+        "L'édit de Fontainebleau révoque celui de Nantes, en 1685.",
+        "Le concordat de Bologne (1516) règle les relations avec le pape.",
+        "L'édit de Milan (313) tolère le christianisme dans l'Empire."
+      ]
+    }
+  ]
+}

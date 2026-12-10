@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Entre quelles dates se déroule la guerre franco-allemande de 1870 ?",
+      "o": [
+        "Du 19 juillet 1870 au 29 janvier 1871",
+        "Du 2 septembre 1870 au 4 septembre 1871",
+        "De 1866 à 1870",
+        "De 1871 à 1875"
+      ],
+      "a": 0,
+      "e": "du 19 juillet 1870 au 29 janvier 1871, la France à une coalition d'États allemands dirigée par la Prusse",
+      "kind": "event",
+      "w": [
+        "Six mois de guerre, du 19 juillet 1870 au 29 janvier 1871.",
+        "2 septembre 1870 est la capitulation de Sedan.",
+        "1866 est la guerre austro-prussienne.",
+        "1871-1875 est la reconstruction."
+      ]
+    },
+    {
+      "q": "Quel État dirige la coalition allemande ?",
+      "o": [
+        "La Prusse",
+        "L'Autriche",
+        "La Bavière",
+        "La Saxe"
+      ],
+      "a": 0,
+      "e": "une coalition d'États allemands dirigée par la Prusse",
+      "kind": "place",
+      "w": [
+        "La Prusse de Bismarck fédère les États allemands.",
+        "L'Autriche est vaincue en 1866.",
+        "La Bavière est membre de la coalition.",
+        "La Saxe est membre de la Confédération du Nord."
+      ]
+    },
+    {
+      "q": "Qui capitule à Sedan le 2 septembre 1870 ?",
+      "o": [
+        "L’empereur",
+        "Le général Trochu",
+        "Mac Mahon",
+        "Jules Favre"
+      ],
+      "a": 0,
+      "e": "Encerclé à Sedan, l'empereur capitule le 2 septembre 1870",
+      "kind": "person",
+      "w": [
+        "La candidature Hohenzollern en Espagne provoque la crise.",
+        "La Pologne n'a pas de trône vacant en 1870.",
+        "Le Mexique concerne l'expédition de 1862-1867.",
+        "L'Italie est unifiée en 1861."
+      ]
+    },
+    {
+      "q": "Quel empereur français pousse à la confrontation en 1870 ?",
+      "o": [
+        "Napoléon III",
+        "Napoléon Ier",
+        "Louis-Philippe",
+        "Charles X"
+      ],
+      "a": 0,
+      "e": "Des maladresses politiques de l'empereur Napoléon III vis-à-vis d'autres pays européens isolent la France",
+      "kind": "person",
+      "w": [
+        "Napoléon III espère consolider son régime par la guerre.",
+        "Napoléon Ier est mort en 1821.",
+        "Louis-Philippe abdique en 1848.",
+        "Charles X abdique en 1830."
+      ]
+    },
+    {
+      "q": "Quelle bataille de 1866 la Prusse venge-t-elle selon Bismarck ?",
+      "o": [
+        "Iéna",
+        "Waterloo",
+        "Austerlitz",
+        "Sedan"
+      ],
+      "a": 0,
+      "e": "comme une réponse à la défaite prussienne lors de la bataille d'Iéna de 1806",
+      "kind": "event",
+      "w": [
+        "Iéna, en 1806, est la défaite prussienne face à Napoléon.",
+        "Waterloo est une victoire prussienne de 1815.",
+        "Austerlitz est une victoire française de 1805.",
+        "Sedan est la défaite française de 1870."
+      ]
+    },
+    {
+      "q": "Où l'Empire allemand est-il proclamé en 1871 ?",
+      "o": [
+        "À Versailles",
+        "À Berlin",
+        "À Paris",
+        "À Francfort"
+      ],
+      "a": 0,
+      "e": "après la proclamation de l'Empire allemand à Versailles en 1871",
+      "kind": "place",
+      "w": [
+        "La galerie des Glaces sert de cadre à la proclamation.",
+        "Berlin devient la capitale de l'Empire.",
+        "Paris est assiégée puis insurgée.",
+        "Francfort accueille la paix de 1871."
+      ]
+    },
+    {
+      "q": "Quelle union la Prusse cherche-t-elle à réaliser ?",
+      "o": [
+        "Cette union autour d’elle",
+        "L’union douanière avec la France",
+        "L’union avec l’Autriche-Hongrie",
+        "L’union scandinave"
+      ],
+      "a": 0,
+      "e": "La Prusse souhaite réaliser cette union autour d'elle",
+      "kind": "concept",
+      "w": [
+        "Bismarck réalise l'unité allemande autour de la Prusse.",
+        "La France est l'adversaire, pas l'alliée.",
+        "L'Autriche est écartée en 1866.",
+        "La Scandinavie est hors du projet."
+      ]
+    },
+    {
+      "q": "Quelle arme domine les combats de 1870 ?",
+      "o": [
+        "Innovations techniques concernant le feu",
+        "La cavalerie",
+        "L’épée",
+        "L’arc"
+      ],
+      "a": 0,
+      "e": "Marqué par les innovations techniques concernant le feu, qui permet un tir plus rapide",
+      "kind": "concept",
+      "w": [
+        "Le tir rapide de l'infanterie et de l'artillerie décide.",
+        "La cavalerie décline fortement.",
+        "L'épée ne joue qu'un rôle d'apparat.",
+        "L'arc a disparu des champs de bataille."
+      ]
+    },
+    {
+      "q": "Où Napoléon III est-il encerclé le 2 septembre 1870 ?",
+      "o": [
+        "Sedan",
+        "Metz",
+        "Paris",
+        "Strasbourg"
+      ],
+      "a": 0,
+      "e": "Encerclé à Sedan, l'empereur capitule le 2 septembre 1870",
+      "kind": "place",
+      "w": [
+        "Sedan, le 2 septembre 1870 : Napoléon III capitule.",
+        "Iéna date de 1806.",
+        "Valmy date de 1792.",
+        "Austerlitz date de 1805."
+      ]
+    },
+    {
+      "q": "Quelle conséquence la capitulation de Sedan entraîne-t-elle ?",
+      "o": [
+        "L’empereur capitule",
+        "Le retour de la monarchie",
+        "La fin de la République",
+        "L’annexion de la Belgique"
+      ],
+      "a": 0,
+      "e": "Encerclé à Sedan, l'empereur capitule le 2 septembre 1870",
+      "kind": "concept",
+      "w": [
+        "L'Empire tombe et la République est proclamée.",
+        "La monarchie ne revient pas durablement.",
+        "La République s'installe au contraire.",
+        "La Belgique reste neutre."
+      ]
+    }
+  ]
+}

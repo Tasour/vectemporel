@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelle période couvre exactement la Troisième République ?",
+      "o": [
+        "De septembre 1870 à juillet 1940",
+        "De 1871 à 1914",
+        "De 1848 à 1870",
+        "De 1940 à 1958"
+      ],
+      "a": 0,
+      "e": "est le régime républicain en vigueur en France de septembre 1870 à juillet 1940",
+      "kind": "event",
+      "w": [
+        "Soixante-dix ans, de 1870 à 1940.",
+        "1914 n'est pas la fin du régime.",
+        "1848-1870 est la IIe République et le Second Empire.",
+        "1940-1958 couvre Vichy et la IVe République."
+      ]
+    },
+    {
+      "q": "Combien de régimes la France connaît-elle en quatre-vingts ans ?",
+      "o": [
+        "Sept",
+        "Trois",
+        "Cinq",
+        "Douze"
+      ],
+      "a": 0,
+      "e": "la France vient de connaître, en 80 ans, sept régimes politiques",
+      "kind": "number",
+      "w": [
+        "Sept régimes de 1789 à 1870.",
+        "Trois serait trop peu.",
+        "Cinq sous-estime l'instabilité.",
+        "Douze dépasse la réalité."
+      ]
+    },
+    {
+      "q": "Combien de temps l'Assemblée met-elle à renoncer à la royauté ?",
+      "o": [
+        "Neuf ans",
+        "Un an",
+        "Trois ans",
+        "Vingt ans"
+      ],
+      "a": 0,
+      "e": "qui met neuf ans, de 1870 à 1879, pour renoncer à la royauté",
+      "kind": "number",
+      "w": [
+        "Neuf ans, de 1870 à 1879.",
+        "Un an serait très rapide.",
+        "Trois ans ne suffisent pas.",
+        "Vingt ans dépasse la période."
+      ]
+    },
+    {
+      "q": "Quelles lois forment la constitution de 1875 ?",
+      "o": [
+        "Les lois constitutionnelles de 1875",
+        "La Charte de 1814",
+        "La Constitution de 1848",
+        "Les lois de 1905"
+      ],
+      "a": 0,
+      "e": "les lois constitutionnelles de 1875 établissent une république parlementaire de type bicaméral",
+      "kind": "concept",
+      "w": [
+        "Trois lois de 1875 organisent les pouvoirs.",
+        "La Charte de 1814 est monarchique.",
+        "La Constitution de 1848 fonde la IIe République.",
+        "Les lois de 1905 concernent la laïcité."
+      ]
+    },
+    {
+      "q": "Quel type de république les lois de 1875 établissent-elles ?",
+      "o": [
+        "République parlementaire de type bicaméral",
+        "République présidentielle",
+        "Monarchie censitaire",
+        "État fédéral"
+      ],
+      "a": 0,
+      "e": "établissent une république parlementaire de type bicaméral",
+      "kind": "concept",
+      "w": [
+        "Chambre des députés et Sénat, avec un gouvernement responsable.",
+        "Le président n'a pas le rôle central.",
+        "La monarchie est écartée.",
+        "La France reste unitaire."
+      ]
+    },
+    {
+      "q": "Quelles grandes lois illustrent l'identité démocratique du régime ?",
+      "o": [
+        "Lois sur l’instruction, la laïcité",
+        "Codes napoléoniens",
+        "Lois coloniales",
+        "Lois militaires"
+      ],
+      "a": 0,
+      "e": "que les grandes lois sur l'instruction, la laïcité, les droits de grève, d'association et de réunion illustrent",
+      "kind": "concept",
+      "w": [
+        "École, laïcité et libertés syndicales fondent le régime.",
+        "Les codes napoléoniens sont antérieurs.",
+        "Les lois coloniales ne définissent pas cet idéal.",
+        "Les lois militaires relèvent de la défense."
+      ]
+    },
+    {
+      "q": "Quel historien parle d'une forte identité démocratique ?",
+      "o": [
+        "Philip Nord",
+        "Ernest Lavisse",
+        "Michel Cordillot",
+        "Vincent Duclert"
+      ],
+      "a": 0,
+      "e": "La constitue ce que Philip Nord a appelé",
+      "kind": "person",
+      "w": [
+        "Nord analyse le modèle républicain français.",
+        "Lavisse écrit une histoire générale.",
+        "Cordillot étudie les insurrections.",
+        "Duclert travaille sur l'affaire Dreyfus."
+      ]
+    },
+    {
+      "q": "Quelle réforme sociale naît sous le Front populaire ?",
+      "o": [
+        "Législation plus favorable pour les salariés",
+        "Retraite à 60 ans",
+        "Salaire minimum interprofessionnel",
+        "Sécurité sociale"
+      ],
+      "a": 0,
+      "e": "notamment par l'adoption d'une législation plus favorable pour les salariés lors de la brève expérience du Front populaire",
+      "kind": "concept",
+      "w": [
+        "Congés payés et conventions collectives datent de 1936.",
+        "La retraite à 60 ans date de 1983.",
+        "Le SMIG est créé en 1950.",
+        "La Sécurité sociale date de 1945."
+      ]
+    },
+    {
+      "q": "Combien de régimes la France a-t-elle connus en quatre-vingts ans ?",
+      "o": [
+        "Sept",
+        "Trois",
+        "Cinq",
+        "Douze"
+      ],
+      "a": 0,
+      "e": "la France vient de connaître, en 80 ans, sept régimes politiques",
+      "kind": "number",
+      "w": [
+        "Sept régimes de 1789 à 1870.",
+        "Trois serait trop peu.",
+        "Cinq sous-estime l'instabilité.",
+        "Douze dépasse la réalité."
+      ]
+    },
+    {
+      "q": "Combien de régimes de type monarchique la France a-t-elle connus en quatre-vingts ans ?",
+      "o": [
+        "Trois",
+        "Une",
+        "Cinq",
+        "Sept"
+      ],
+      "a": 0,
+      "e": "trois monarchies constitutionnelles, deux républiques, deux empires",
+      "kind": "number",
+      "w": [
+        "Trois monarchies constitutionnelles.",
+        "Une seule est faux.",
+        "Cinq dépasse le compte.",
+        "Sept est le total des régimes."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année Louis IX est-il canonisé ?",
+      "options": [
+        "1297",
+        "1270",
+        "1226",
+        "1242"
+      ],
+      "answer": 0,
+      "evidence": "il est canonisé par l'Église catholique dès 1297",
+      "kind": "date",
+      "why": {
+        "1226": "1226 : c'est son sacre.",
+        "1242": "1242 : c'est la construction de la Sainte-Chapelle.",
+        "1270": "1270 : c'est sa mort à Carthage.",
+        "1297": "1297 : il est canonisé vingt-sept ans après sa mort."
+      }
+    },
+    {
+      "question": "En quelle année Louis IX est-il sacré à Reims ?",
+      "options": [
+        "1226",
+        "1214",
+        "1223",
+        "1242"
+      ],
+      "answer": 0,
+      "evidence": "Il est sacré le 29 novembre 1226 en la cathédrale de Reims",
+      "kind": "date",
+      "why": {
+        "1214": "1214 : c'est son année de naissance.",
+        "1223": "1223 : c'est la mort de Philippe Auguste.",
+        "1226": "1226 : il est sacré à douze ans.",
+        "1242": "1242 : c'est la Sainte-Chapelle."
+      }
+    },
+    {
+      "question": "Où Louis IX est-il né en 1214 ?",
+      "options": [
+        "Poissy",
+        "Fontainebleau",
+        "Paris",
+        "Reims"
+      ],
+      "answer": 0,
+      "evidence": "Né le 25 avril 1214 sous le règne de son grand-père Philippe Auguste, au château de Poissy",
+      "kind": "place",
+      "why": {
+        "Poissy": "Poissy, au château, sous le règne de Philippe Auguste.",
+        "Fontainebleau": "Fontainebleau est le lieu de naissance de Philippe le Bel.",
+        "Paris": "Paris est sa capitale, pas son lieu de naissance.",
+        "Reims": "Reims est la ville de son sacre."
+      }
+    },
+    {
+      "question": "Qui est la mère de Louis IX ?",
+      "options": [
+        "Blanche de Castille",
+        "Adèle de Champagne",
+        "Isabelle d'Aragon",
+        "Aliénor d'Aquitaine"
+      ],
+      "answer": 0,
+      "evidence": "et de la reine Blanche de Castille, de laquelle il reçoit une éducation très stricte et très pieuse",
+      "kind": "person",
+      "why": {
+        "Blanche de Castille": "Blanche de Castille assure la régence et l'éducation du roi.",
+        "Adèle de Champagne": "Adèle de Champagne est la mère de Philippe Auguste.",
+        "Isabelle d'Aragon": "Isabelle d'Aragon est la mère de Philippe le Bel.",
+        "Aliénor d'Aquitaine": "Aliénor d'Aquitaine est la mère de Richard et Jean."
+      }
+    },
+    {
+      "question": "En quelle année la Sainte-Chapelle est-elle construite ?",
+      "options": [
+        "1242",
+        "1239",
+        "1270",
+        "1297"
+      ],
+      "answer": 0,
+      "evidence": "se procure des reliques de la Passion pour lesquelles il fait construire la Sainte-Chapelle en 1242",
+      "kind": "date",
+      "why": {
+        "1239": "1239 : c'est l'acquisition des reliques.",
+        "1242": "1242 : début de la construction du reliquaire de pierre.",
+        "1270": "1270 : c'est sa mort.",
+        "1297": "1297 : c'est sa canonisation."
+      }
+    },
+    {
+      "question": "Quelles reliques Louis IX installe-t-il à la Sainte-Chapelle ?",
+      "options": [
+        "reliques de la Passion",
+        "Les reliques de saint Martin",
+        "Les reliques de saint Denis",
+        "Les reliques de la Vierge"
+      ],
+      "answer": 0,
+      "evidence": "se procure des reliques de la Passion",
+      "kind": "concept",
+      "why": {
+        "reliques de la Passion": "La Couronne d'épines et un morceau de la Vraie Croix.",
+        "Les reliques de saint Martin": "Saint Martin repose à Tours.",
+        "Les reliques de saint Denis": "Saint Denis repose à Saint-Denis.",
+        "Les reliques de la Vierge": "Les reliques mariales sont nombreuses ailleurs."
+      }
+    },
+    {
+      "question": "Où Louis IX meurt-il en 1270 ?",
+      "options": [
+        "Carthage",
+        "Paris",
+        "Aigues-Mortes",
+        "Reims"
+      ],
+      "answer": 0,
+      "evidence": "mort le à Carthage, près de Tunis",
+      "kind": "place",
+      "why": {
+        "Carthage": "Carthage, près de Tunis, lors de la huitième croisade.",
+        "Paris": "Paris est sa capitale.",
+        "Aigues-Mortes": "Tunis est la ville voisine, assiégée par les croisés.",
+        "Reims": "Aigues-Mortes est son port de départ."
+      }
+    },
+    {
+      "question": "À quel âge Louis IX hérite-t-il de la couronne ?",
+      "options": [
+        "Douze ans",
+        "Neuf ans",
+        "Vingt ans",
+        "Cinq ans"
+      ],
+      "answer": 0,
+      "evidence": "il hérite de la couronne à la mort de son père, alors qu'il n'est âgé que de douze ans",
+      "kind": "number",
+      "why": {
+        "Douze ans": "Douze ans : la régence de sa mère commence.",
+        "Neuf ans": "Neuf ans est l'âge qu'il a à la mort de Philippe Auguste.",
+        "Vingt ans": "Vingt ans correspond à sa majorité.",
+        "Cinq ans": "Cinq ans serait trop jeune pour hériter."
+      }
+    },
+    {
+      "question": "Quelle dynastie Louis IX affronte-t-il avant de faire la paix ?",
+      "options": [
+        "Plantagenêts",
+        "Les Capétiens",
+        "Les Ottoniens",
+        "Les Habsbourg"
+      ],
+      "answer": 0,
+      "evidence": "Louis IX met fin au conflit entre Capétiens et Plantagenêts",
+      "kind": "person",
+      "why": {
+        "Plantagenêts": "Il signe la paix avec l'Angleterre en 1259.",
+        "Les Capétiens": "Les Capétiens sont sa propre dynastie.",
+        "Les Ottoniens": "Les Ottoniens sont en Germanie.",
+        "Les Habsbourg": "Les Habsbourg montent au pouvoir plus tard."
+      }
+    },
+    {
+      "question": "Combien de temps Louis IX règne-t-il ?",
+      "options": [
+        "Plus de 43 ans",
+        "Dix ans",
+        "Vingt ans",
+        "Soixante ans"
+      ],
+      "answer": 0,
+      "evidence": "Il régna pendant plus de 43 ans, de 1226 jusqu'à sa mort.",
+      "kind": "number",
+      "why": {
+        "Plus de 43 ans": "Plus de 43 ans, de 1226 à 1270.",
+        "Dix ans": "Dix ans serait très court.",
+        "Vingt ans": "Vingt ans sous-estime son règne.",
+        "Soixante ans": "Soixante ans dépasserait sa vie."
+      }
+    }
+  ]
+}

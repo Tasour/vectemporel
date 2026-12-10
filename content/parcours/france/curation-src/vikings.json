@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année l'âge des Vikings commence-t-il ?",
+      "o": [
+        "793",
+        "750",
+        "986",
+        "900"
+      ],
+      "a": 0,
+      "e": "la période qui va de 793 à 1066 de notre ère",
+      "kind": "date",
+      "w": [
+        "793 : sac de Lindisfarne, début conventionnel de l'ère viking.",
+        "750 : début du phénomène viking au sens large.",
+        "986 : Bjarni aperçoit des terres à l'ouest.",
+        "1066 : fin conventionnelle de l'ère viking."
+      ]
+    },
+    {
+      "q": "Que désigne le mot Viking au sens large ?",
+      "o": [
+        "Scandinaves",
+        "Les Germains",
+        "Les Slaves",
+        "Les Finnois"
+      ],
+      "a": 0,
+      "e": "le terme Viking désigne l’ensemble des Scandinaves de la période caractérisée par le phénomène viking",
+      "kind": "concept",
+      "w": [
+        "Le mot couvre l'ensemble des Scandinaves de cette période.",
+        "Les Germains occupent plus au sud, au-delà du Rhin.",
+        "Les Slaves peuplent l'est de l'Europe.",
+        "Les Finnois sont au nord-est, hors du monde viking."
+      ]
+    },
+    {
+      "q": "Quel autre nom donnait-on aux Vikings dans l'historiographie ancienne ?",
+      "o": [
+        "Normands",
+        "Sarrasins",
+        "Hongrois",
+        "Danois du Sud"
+      ],
+      "a": 0,
+      "e": "Ils sont souvent appelés Normands, étymologiquement « hommes du Nord »",
+      "kind": "person",
+      "w": [
+        "« Normands » signifie « hommes du Nord ».",
+        "Les Sarrasins désignent les musulmans.",
+        "Les Hongrois ravagent l'Europe au Xe siècle.",
+        "« Danois du Sud » n'est pas une appellation historique."
+      ]
+    },
+    {
+      "q": "De quelle région de Suède viennent une partie des Vikings ?",
+      "o": [
+        "Götaland",
+        "La Laponie",
+        "Le Jämtland",
+        "Le Gotland"
+      ],
+      "a": 0,
+      "e": "originaires des actuels Danemark et Norvège, et du Götaland (Suède du sud-ouest : Dalie, Bohuslän, Halland, Scanie)",
+      "kind": "place",
+      "w": [
+        "Le Götaland, dans le sud-ouest de la Suède, fournit des équipages.",
+        "La Laponie est au nord, hors du foyer viking.",
+        "Le Jämtland est une région intérieure du nord.",
+        "Gotland est une grande île de la Baltique."
+      ]
+    },
+    {
+      "q": "Quand le mot « viking » réapparaît-il dans l'usage ?",
+      "o": [
+        "Renaissance",
+        "XIXe siècle",
+        "XIIe siècle",
+        "XVIIe siècle"
+      ],
+      "a": 0,
+      "e": "son emploi réapparait durant la Renaissance avec les traductions des sagas",
+      "kind": "event",
+      "w": [
+        "Les traductions des sagas le remettent en circulation.",
+        "Le XIXe siècle le réhabilite, mais il réapparaît avant.",
+        "Le XIIe siècle est l'époque des sagas, pas des traductions.",
+        "Le XVIIe siècle n'est pas le point de réapparition."
+      ]
+    },
+    {
+      "q": "À quel siècle le mot « Viking » est-il réhabilité ?",
+      "o": [
+        "XIXe siècle",
+        "Le XVIe siècle",
+        "Le XIIe siècle",
+        "Le XXe siècle"
+      ],
+      "a": 0,
+      "e": "Il est clairement réhabilité au XIXe siècle",
+      "kind": "event",
+      "w": [
+        "Le romantisme scandinave en fait des héros.",
+        "Le XVIe siècle correspond plutôt aux débuts des traductions.",
+        "Le XIIe siècle est celui de la rédaction des sagas.",
+        "Le XXe siècle hérite de cette image, sans la créer."
+      ]
+    },
+    {
+      "q": "En quelle année le bateau d'Oseberg est-il mis au jour ?",
+      "o": [
+        "1904",
+        "1880",
+        "1935",
+        "1066"
+      ],
+      "a": 0,
+      "e": "Le bateau d'Oseberg mis au jour en 1904",
+      "kind": "date",
+      "w": [
+        "1904 : le navire d'Oseberg est dégagé en Norvège.",
+        "1880 : c'est la découverte de Gokstad.",
+        "1935 : aucune découverte majeure cette année-là.",
+        "1066 : c'est la fin de l'ère viking."
+      ]
+    },
+    {
+      "q": "Quel navigateur groenlandais aperçoit des terres inconnues vers 986 ?",
+      "o": [
+        "Bjarni Herjólfsson",
+        "Erik le Rouge",
+        "Leif Erikson",
+        "Pythéas"
+      ],
+      "a": 0,
+      "e": "Vers 986, un navigateur groenlandais Bjarni Herjólfsson, dérouté par une tempête, aperçoit des terres et des forêts inconnues.",
+      "kind": "person",
+      "w": [
+        "Bjarni Herjólfsson est dérouté et aperçoit des côtes à l'ouest.",
+        "Erik le Rouge colonise le Groenland vers 985.",
+        "Leif Erikson explore ensuite, d'après le récit de Bjarni.",
+        "Pythéas est un navigateur grec de l'Antiquité."
+      ]
+    },
+    {
+      "q": "Quel navigateur grec décrit la Scandinavie dans l'Antiquité ?",
+      "o": [
+        "Pythéas",
+        "Strabon",
+        "Ptolémée",
+        "Hérodote"
+      ],
+      "a": 0,
+      "e": "Le navigateur grec Pythéas a effectué vers 340--325 un voyage dans les mers d'Europe du Nord",
+      "kind": "person",
+      "w": [
+        "Pythéas, de Marseille, atteint le nord vers 325 av. J.-C.",
+        "Strabon est un géographe, qui critique Pythéas.",
+        "Ptolémée compile des cartes au IIe siècle.",
+        "Hérodote écrit sur les Scythes, pas sur la Scandinavie."
+      ]
+    },
+    {
+      "q": "Combien de guerriers compte une hird royale ?",
+      "o": [
+        "Entre 60 et 150",
+        "Entre 5 et 10",
+        "Entre 500 et 1000",
+        "Plus de 5000"
+      ],
+      "a": 0,
+      "e": "les conflits de maison royale engagent la hird comptant entre 60 et 150 guerriers",
+      "kind": "number",
+      "w": [
+        "La hird d'une maison royale réunit 60 à 150 hommes.",
+        "5 à 10 hommes correspondent à une simple escorte.",
+        "500 à 1000 dépassent l'échelle d'une hird.",
+        "Plus de 5000 correspondrait à une armée de campagne."
+      ]
+    }
+  ]
+}

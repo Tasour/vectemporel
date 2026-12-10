@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Qui proclame les empereurs de l'empire des Gaules ?",
+      "o": [
+        "L'armée du Rhin",
+        "Le Sénat de Rome",
+        "La garde prétorienne",
+        "Les cités gauloises"
+      ],
+      "a": 0,
+      "e": "L'empire des Gaules est une partie de l'Empire romain dirigée par une série d'usurpateurs, proclamés par l'armée du Rhin entre 260 et 274, pendant la crise du troisième siècle.",
+      "kind": "person",
+      "w": [
+        "Les légions du Rhin proclament leurs chefs, loin du contrôle de Rome.",
+        "Le Sénat ne reconnaît pas ces usurpateurs : il soutient l'empereur légitime.",
+        "La garde prétorienne fait et défait les empereurs à Rome, pas à Trèves.",
+        "Les cités gauloises ne disposent d'aucun pouvoir militaire."
+      ]
+    },
+    {
+      "q": "Quel empereur romain met fin à l'empire des Gaules en 274 ?",
+      "o": [
+        "Aurélien",
+        "Gallien",
+        "Claude le Gothique",
+        "Dioclétien"
+      ],
+      "a": 0,
+      "e": "En 274, Aurélien obtient la capitulation de Tetricus, dernier empereur des Gaules, et réunifie l'Empire.",
+      "kind": "person",
+      "w": [
+        "Aurélien réunifie l'Empire en obtenant la capitulation de Tetricus.",
+        "Gallien a tenté de reprendre les Gaules, sans y parvenir.",
+        "Claude le Gothique combat les Goths, pas les empereurs gaulois.",
+        "Dioclétien arrive en 284, dix ans après la réunification."
+      ]
+    },
+    {
+      "q": "Qui fonde l'empire des Gaules en 260 ?",
+      "o": [
+        "Postumus",
+        "Tetricus",
+        "Victorinus",
+        "Lélien"
+      ],
+      "a": 0,
+      "e": "Cette usurpation commence lorsque Postumus en 260, commandant des légions du Rhin, est proclamé Auguste par ses troupes.",
+      "kind": "person",
+      "w": [
+        "Postumus, commandant des légions du Rhin, est le fondateur.",
+        "Tetricus est le dernier empereur des Gaules, vaincu en 274.",
+        "Victorinus succède à Postumus.",
+        "Lélien ne tient la frontière rhénane que six mois."
+      ]
+    },
+    {
+      "q": "Que montre la titulature prise par les empereurs des Gaules ?",
+      "o": [
+        "Authentiquement romains",
+        "Des rois gaulois indépendants",
+        "Des adversaires des dieux de Rome",
+        "Des abolitionnistes du Sénat"
+      ],
+      "a": 0,
+      "e": "Postume et ses successeurs sont authentiquement romains, ou plutôt gallo-romains (Tetricus est même sénateur), et agissent comme l'empereur légitime qui règne à Rome : ils nomment des consuls, ils frappent des monnaies romaines sur lesquelles ils prennent les mêmes titres que l'empereur à Rome (Pontifex maximus, pater patriæ) et décomptent leurs années de puissance tribunicienne.",
+      "kind": "concept",
+      "w": [
+        "Ils copient les institutions et les titres impériaux : rien d'un royaume gaulois.",
+        "L'idée d'une résurgence nationaliste gauloise est réfutée par les historiens.",
+        "Ils restent pontifes et honorent les cultes romains.",
+        "Ils nomment des consuls et s'appuient sur les notables, sans abolir le Sénat."
+      ]
+    },
+    {
+      "q": "Sur quels territoires s'étend la domination des empereurs des Gaules ?",
+      "o": [
+        "La Gaule, la Bretagne et une partie de l'Espagne",
+        "La Gaule et l'Italie du Nord",
+        "L'Afrique du Nord et l'Hispanie",
+        "L'Orient et l'Égypte"
+      ],
+      "a": 0,
+      "e": "Ils étendent leur domination sur la Gaule, la Bretagne et une partie de l'Espagne, qu'ils défendent contre les incursions barbares.",
+      "kind": "place",
+      "w": [
+        "Gaule, Bretagne insulaire et nord de l'Hispanie forment leur domaine.",
+        "L'Italie du Nord reste aux mains de l'empereur légitime.",
+        "L'Afrique du Nord reste fidèle à Rome, fournisseur de blé.",
+        "L'Orient est le domaine de Palmyre, puis de Rome."
+      ]
+    },
+    {
+      "q": "Quelle fonction Tetricus exerce-t-il avant d'être proclamé empereur ?",
+      "o": [
+        "Gouverneur d'Aquitaine",
+        "Préfet de la Ville",
+        "Consul ordinaire",
+        "Légat de Bretagne"
+      ],
+      "a": 0,
+      "e": "Caius Pius Esuvius Tetricus, ou Tetricus, est un sénateur gallo-romain, gouverneur d'Aquitaine.",
+      "kind": "person",
+      "w": [
+        "Sénateur gallo-romain, il gouverne l'Aquitaine avant son usurpation.",
+        "Le préfet de la Ville administre Rome, pas une province gauloise.",
+        "Il n'est pas consul avant son règne.",
+        "La Bretagne insulaire échappe à son commandement."
+      ]
+    },
+    {
+      "q": "Quel gouvernement Aurélien confie-t-il à Tetricus après son triomphe ?",
+      "o": [
+        "Un gouvernement en Italie",
+        "Un commandement en Gaule",
+        "Une préfecture de la Ville",
+        "Une légation en Bretagne"
+      ],
+      "a": 0,
+      "e": "Après l'avoir fait marcher comme vaincu lors de son triomphe à Rome, Aurélien le traite bien, le réintègre dans le Sénat romain et lui confie un gouvernement en Italie.",
+      "kind": "concept",
+      "w": [
+        "Il lui donne un gouvernement en Italie, preuve de clémence intéressée.",
+        "Les Gaules repassent sous administration romaine directe.",
+        "La préfecture de la Ville est une charge romaine, non provinciale.",
+        "La Bretagne insulaire n’est pas concernée."
+      ]
+    },
+    {
+      "q": "Pourquoi l'empire des Gaules se maintient-il face à Rome ?",
+      "o": [
+        "Une tolérance mutuelle",
+        "Une supériorité militaire écrasante",
+        "Un traité signé avec les Perses",
+        "La neutralité du Sénat"
+      ],
+      "a": 0,
+      "e": "L'empire des Gaules persista ensuite grâce à une tolérance mutuelle plus ou moins convenue tacitement et imposée par la pression des barbares, à l'avantage de l'Empire romain : chacun, empereur en Gaule ou empereur en Italie, défendait un secteur de l'Empire contre les invasions, et s'abstenait de mener une offensive contre l'autre (ou ne pouvait le faire).",
+      "kind": "concept",
+      "w": [
+        "Chacun défend sa frontière : s'attaquer serait perdre face aux barbares.",
+        "Aucun camp n'a la force d'écraser l'autre.",
+        "Les Perses sont sur le front oriental, sans lien avec cette sécession.",
+        "Le Sénat ne pèse plus sur les armées du Rhin."
+      ]
+    },
+    {
+      "q": "Pourquoi Gallien ne peut-il pas écraser l'usurpation de Postumus ?",
+      "o": [
+        "La lutte contre les raids barbares",
+        "La conquête de l’Orient",
+        "Une abdication volontaire",
+        "Un accord avec le Sénat"
+      ],
+      "a": 0,
+      "e": "Dans la crise du IIIe siècle, la création improvisée de cet empire des Gaules est initialement due à l'impossibilité pour Gallien de mater l'usurpation de Postume, qui lui-même ne put venir l'affronter en Italie, chacun étant engagé dans la lutte contre les raids barbares.",
+      "kind": "concept",
+      "w": [
+        "Les invasions mobilisent les deux camps : aucun ne peut attaquer l'autre.",
+        "Gallien n'est pas capturé par les Perses ; son père Valérien l'a été.",
+        "Il ne renonce pas au pouvoir : il règne jusqu'en 268.",
+        "Il réside en Italie et sur le Danube, pas en Orient."
+      ]
+    },
+    {
+      "q": "Quelle monnaie dévaluée les empereurs frappent-ils massivement au IIIe siècle ?",
+      "o": [
+        "Le double denier",
+        "Le denier d'or",
+        "Le sesterce de bronze",
+        "L'aureus"
+      ],
+      "a": 0,
+      "e": "Dès Caracalla, au tout début du IIIe siècle, puis à partir de Gordien III, les empereurs avaient réagi en frappant massivement une monnaie d'argent dévaluée, le double denier ou antoninien.",
+      "kind": "concept",
+      "w": [
+        "L'antoninien, ou double denier, est une monnaie d'argent dévaluée.",
+        "Le denier d'or n'existe pas : l'or se frappe en aurei.",
+        "Le sesterce est une monnaie de bronze, pas la réponse à la crise.",
+        "L'aureus reste la monnaie d'or de référence."
+      ]
+    }
+  ]
+}

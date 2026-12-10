@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelles dates encadrent la Quatrième République ?",
+      "o": [
+        "Du 27 octobre 1946 au 4 octobre 1958",
+        "De 1944 à 1946",
+        "De 1946 à 1969",
+        "De 1940 à 1944"
+      ],
+      "a": 0,
+      "e": "est le régime républicain en vigueur en France du 27 octobre 1946 au 4 octobre 1958",
+      "kind": "event",
+      "w": [
+        "Douze ans, jusqu'au retour de de Gaulle.",
+        "1944-1946 est le GPRF.",
+        "1969 est après la Ve République.",
+        "1940-1944 est l'occupation."
+      ]
+    },
+    {
+      "q": "À quel modèle la Quatrième République reste-t-elle fidèle ?",
+      "o": [
+        "La république parlementaire",
+        "La monarchie constitutionnelle",
+        "Le régime présidentiel",
+        "Le césarisme"
+      ],
+      "a": 0,
+      "e": "elle reste globalement fidèle au modèle de la république parlementaire",
+      "kind": "concept",
+      "w": [
+        "Le gouvernement dépend de l'Assemblée.",
+        "La monarchie est écartée depuis 1870.",
+        "Le régime présidentiel n'est pas choisi.",
+        "Le césarisme relève du Second Empire."
+      ]
+    },
+    {
+      "q": "Quelle communauté de défense la France refuse-t-elle de ratifier en 1954 ?",
+      "o": [
+        "Communauté européenne de défense",
+        "Communauté économique européenne",
+        "Communauté européenne du charbon et de l’acier",
+        "Union de l’Europe occidentale"
+      ],
+      "a": 0,
+      "e": "Affaibli par le refus de ratifier le traité créant la communauté européenne de défense (CED) en 1954",
+      "kind": "event",
+      "w": [
+        "La CED est rejetée par l'Assemblée.",
+        "Rome est ratifié en 1957.",
+        "L'OTAN est rejointe en 1949.",
+        "Évian conclut la guerre d'Algérie."
+      ]
+    },
+    {
+      "q": "En quel pays l'armée française échoue-t-elle en 1954 ?",
+      "o": [
+        "En Indochine",
+        "En Corée",
+        "En Égypte",
+        "En Algérie"
+      ],
+      "a": 0,
+      "e": "ébranlé par l’échec de l'armée française en Indochine en 1954",
+      "kind": "event",
+      "w": [
+        "Dien Bien Phu tombe en 1954.",
+        "La Corée concerne l'ONU.",
+        "Suez date de 1956.",
+        "L'Algérie commence en 1954 et dure."
+      ]
+    },
+    {
+      "q": "Qui instaure la Cinquième République en 1958 ?",
+      "o": [
+        "Charles de Gaulle",
+        "René Coty",
+        "Pierre Mendès France",
+        "Vincent Auriol"
+      ],
+      "a": 0,
+      "e": "Charles de Gaulle instaure par voie référendaire la Cinquième République en 1958",
+      "kind": "person",
+      "w": [
+        "De Gaulle revient au pouvoir en juin 1958.",
+        "Coty est le dernier président de la IVe.",
+        "Mendès France gouverne en 1954-1955.",
+        "Auriol préside de 1947 à 1954."
+      ]
+    },
+    {
+      "q": "Quel régime précède la Quatrième République ?",
+      "o": [
+        "Gouvernement provisoire de la République",
+        "Le régime de Vichy",
+        "La Troisième République",
+        "Le Second Empire"
+      ],
+      "a": 0,
+      "e": "Elle est instituée après la période du GPRF (Gouvernement Provisoire de la République Française)",
+      "kind": "concept",
+      "w": [
+        "Le GPRF prépare la nouvelle constitution.",
+        "Vichy s'effondre en 1944.",
+        "La IIIe République s'achève en 1940.",
+        "Le Second Empire s'achève en 1870."
+      ]
+    },
+    {
+      "q": "Quel parti monte en puissance sous la Quatrième République ?",
+      "o": [
+        "Parti communiste français",
+        "Le Rassemblement national",
+        "Les Républicains",
+        "La SFIO seule"
+      ],
+      "a": 0,
+      "e": "faisant face à la montée en puissance du Parti communiste français (PCF)",
+      "kind": "person",
+      "w": [
+        "Le PCF obtient un quart des voix.",
+        "Le RN n'existe pas encore.",
+        "Les Républicains n'existent pas sous ce nom.",
+        "La SFIO est déjà au pouvoir."
+      ]
+    },
+    {
+      "q": "Quel mouvement conteste les institutions ?",
+      "o": [
+        "Le Rassemblement du peuple français",
+        "La CGT",
+        "Le Mouvement républicain populaire",
+        "L'OAS"
+      ],
+      "a": 0,
+      "e": "ainsi qu'à la remise en cause des institutions par le Rassemblement du peuple français (RPF) du général de Gaulle",
+      "kind": "person",
+      "w": [
+        "Le RPF est fondé par de Gaulle en 1947.",
+        "La CGT est un syndicat.",
+        "Le MRP soutient le régime.",
+        "L'OAS naît en 1961."
+      ]
+    },
+    {
+      "q": "Quelle institution sociale est maintenue par le régime ?",
+      "o": [
+        "La Sécurité sociale",
+        "Les retraites à 60 ans",
+        "Le SMIC",
+        "Les 35 heures"
+      ],
+      "a": 0,
+      "e": "l’existence de la Sécurité sociale créée sous le GPRF",
+      "kind": "concept",
+      "w": [
+        "La Sécurité sociale est créée en 1945 et maintenue.",
+        "La retraite à 60 ans date de 1983.",
+        "Le SMIC est créé en 1970.",
+        "Les 35 heures datent de 2000."
+      ]
+    },
+    {
+      "q": "Dans quelles alliances la France s'engage-t-elle ?",
+      "o": [
+        "Les alliances occidentales",
+        "Le bloc soviétique",
+        "Le mouvement des non-alignés",
+        "L'Axe"
+      ],
+      "a": 0,
+      "e": "Elle engage la France dans les alliances occidentales",
+      "kind": "place",
+      "w": [
+        "OECE, OTAN et communautés européennes.",
+        "Le PCF est dans l'opposition.",
+        "La France reste alignée à l'Ouest.",
+        "L'Axe est vaincu en 1945."
+      ]
+    }
+  ]
+}

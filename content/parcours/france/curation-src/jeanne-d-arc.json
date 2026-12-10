@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Dans quel village Jeanne d'Arc est-elle née vers 1412 ?",
+      "o": [
+        "Domrémy",
+        "Chinon",
+        "Compiègne",
+        "Rouen"
+      ],
+      "a": 0,
+      "e": "née vers 1412 à Domrémy, village partagé entre le duché de Bar au sud et la châtellenie de Vaucouleurs au nord",
+      "kind": "place",
+      "w": [
+        "Domrémy, sur la Meuse, est son village natal.",
+        "Vaucouleurs est la ville où elle rencontre Robert de Baudricourt.",
+        "Compiègne est le lieu de sa capture.",
+        "Rouen est le lieu de son supplice."
+      ]
+    },
+    {
+      "q": "En quelle année Jeanne d'Arc est-elle brûlée à Rouen ?",
+      "o": [
+        "1431",
+        "1429",
+        "1430",
+        "1455"
+      ],
+      "a": 0,
+      "e": "morte sur le bûcher le 30 mai 1431 à Rouen",
+      "kind": "date",
+      "w": [
+        "1431 : elle est condamnée et brûlée à Rouen.",
+        "1429 : elle délivre Orléans et mène le roi à Reims.",
+        "1430 : elle est capturée à Compiègne.",
+        "1455 : son procès est révisé."
+      ]
+    },
+    {
+      "q": "Quel saint lui confie sa mission selon son récit ?",
+      "o": [
+        "Michel",
+        "Martin",
+        "Denis",
+        "Rémi"
+      ],
+      "a": 0,
+      "e": "elle a reçu de la part des saints Michel, Marguerite d'Antioche et Catherine d'Alexandrie la mission",
+      "kind": "person",
+      "w": [
+        "Saint Michel, avec Marguerite et Catherine, lui parle.",
+        "Saint Martin est le patron des Francs.",
+        "Saint Denis est le patron du royaume.",
+        "Saint Rémi baptise Clovis."
+      ]
+    },
+    {
+      "q": "Où Jeanne d'Arc est-elle capturée en 1430 ?",
+      "o": [
+        "Compiègne",
+        "Orléans",
+        "Reims",
+        "Chinon"
+      ],
+      "a": 0,
+      "e": "Capturée par les Bourguignons à Compiègne en 1430",
+      "kind": "place",
+      "w": [
+        "Compiègne : elle est prise lors d'une sortie.",
+        "Orléans est la ville qu'elle a délivrée.",
+        "Reims est la ville du sacre.",
+        "Chinon est la ville où elle rencontre le dauphin."
+      ]
+    },
+    {
+      "q": "Pour quelle somme Jeanne d'Arc est-elle vendue aux Anglais ?",
+      "o": [
+        "Dix mille livres",
+        "Cent livres",
+        "Deux mille livres",
+        "Cent mille livres"
+      ],
+      "a": 0,
+      "e": "elle est vendue aux Anglais par Jean de Luxembourg, comte de Ligny, pour la somme de dix mille livres",
+      "kind": "number",
+      "w": [
+        "Dix mille livres, une somme considérable pour l'époque.",
+        "Cent livres seraient dérisoires.",
+        "Mille livres reste très en dessous du prix réel.",
+        "Cent mille livres dépassent les capacités de l'opération."
+      ]
+    },
+    {
+      "q": "Quel évêque conduit le procès en hérésie de Jeanne d'Arc ?",
+      "o": [
+        "Pierre Cauchon",
+        "Jean de Luxembourg",
+        "Robert de Baudricourt",
+        "Regnault de Chartres"
+      ],
+      "a": 0,
+      "e": "après un procès en hérésie conduit par Pierre Cauchon",
+      "kind": "person",
+      "w": [
+        "Pierre Cauchon, évêque de Beauvais, instruit le procès.",
+        "Jean de Luxembourg la vend aux Anglais.",
+        "Baudricourt l'envoie vers le dauphin.",
+        "Regnault de Chartres est chancelier du roi."
+      ]
+    },
+    {
+      "q": "Quel pape ordonne la révision du procès en 1455 ?",
+      "o": [
+        "Calixte III",
+        "Nicolas V",
+        "Pie II",
+        "Eugène IV"
+      ],
+      "a": 0,
+      "e": "ce procès fait l'objet d'une révision ordonnée par le pape Calixte III en 1455",
+      "kind": "person",
+      "w": [
+        "Calixte III ordonne la révision en 1455.",
+        "Nicolas V meurt en 1455.",
+        "Pie II est pape à partir de 1458.",
+        "Eugène IV meurt en 1447."
+      ]
+    },
+    {
+      "q": "Quel siège Jeanne d'Arc fait-elle lever en 1429 ?",
+      "o": [
+        "Orléans",
+        "Rouen",
+        "Paris",
+        "Troyes"
+      ],
+      "a": 0,
+      "e": "à lever le siège d'Orléans et à conduire le roi au sacre, à Reims",
+      "kind": "event",
+      "w": [
+        "Orléans est délivrée en mai 1429.",
+        "Rouen reste anglaise jusqu'en 1449.",
+        "Paris n'est reprise qu'en 1436.",
+        "Reims est la ville du sacre, non un siège."
+      ]
+    },
+    {
+      "q": "Dans quelle ville Jeanne d'Arc conduit-elle Charles VII au sacre ?",
+      "o": [
+        "Reims",
+        "Orléans",
+        "Chinon",
+        "Troyes"
+      ],
+      "a": 0,
+      "e": "et à conduire le roi au sacre, à Reims",
+      "kind": "place",
+      "w": [
+        "Reims, ville du sacre des rois de France.",
+        "Orléans est la ville délivrée.",
+        "Chinon abrite le dauphin avant le sacre.",
+        "Troyes est traversée pendant la chevauchée."
+      ]
+    },
+    {
+      "q": "Quel surnom posthume Jeanne d'Arc reçoit-elle ?",
+      "o": [
+        "La Pucelle d'Orléans",
+        "La Bergère de Reims",
+        "La Dame de Compiègne",
+        "La Sainte de Rouen"
+      ],
+      "a": 0,
+      "e": "surnommée posthumément « la Pucelle d’Orléans »",
+      "kind": "concept",
+      "w": [
+        "« La Pucelle d'Orléans » reste son surnom le plus connu.",
+        "Aucune tradition ne l'appelle bergère de Reims.",
+        "Compiègne est le lieu de sa capture.",
+        "Rouen est le lieu de sa mort."
+      ]
+    }
+  ]
+}

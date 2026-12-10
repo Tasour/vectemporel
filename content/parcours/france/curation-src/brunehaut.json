@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Dans quel royaume Brunehaut est-elle née ?",
+      "o": [
+        "Le royaume wisigoth d'Espagne",
+        "Le royaume franc d'Austrasie",
+        "Le royaume burgonde",
+        "Le royaume ostrogoth d'Italie"
+      ],
+      "a": 0,
+      "e": "La reine Brunehaut ou Brunehilde (en latin médiéval Brunichildis ), née vers 547 dans le royaume wisigoth d'Espagne et morte exécutée en 613 à Renève (actuelle Côte-d'Or), est une princesse wisigothe devenue reine des Francs par son mariage en 566 à Metz avec Sigebert, roi d'Austrasie à partir de 561.",
+      "kind": "person",
+      "w": [
+        "Elle naît dans le royaume wisigoth d'Espagne, vers 547.",
+        "Elle devient franque par son mariage, mais n'est pas née franque.",
+        "Les Burgondes forment un autre royaume, dans la vallée du Rhône.",
+        "Les Ostrogoths règnent en Italie, sous Théodoric."
+      ]
+    },
+    {
+      "q": "Quel roi d'Austrasie Brunehaut épouse-t-elle en 566 ?",
+      "o": [
+        "Sigebert",
+        "Chilpéric Ier",
+        "Gontran",
+        "Childebert II"
+      ],
+      "a": 0,
+      "e": "La reine Brunehaut ou Brunehilde (en latin médiéval Brunichildis ), née vers 547 dans le royaume wisigoth d'Espagne et morte exécutée en 613 à Renève (actuelle Côte-d'Or), est une princesse wisigothe devenue reine des Francs par son mariage en 566 à Metz avec Sigebert, roi d'Austrasie à partir de 561.",
+      "kind": "person",
+      "w": [
+        "Sigebert, roi d'Austrasie, est assassiné en 575.",
+        "Chilpéric Ier est roi de Neustrie et épouse sa sœur Galswinthe.",
+        "Gontran est roi de Bourgogne, frère de Sigebert.",
+        "Childebert II est son fils, né en 570."
+      ]
+    },
+    {
+      "q": "Qui est le père de Brunehaut ?",
+      "o": [
+        "Athanagilde Ier",
+        "Théodoric",
+        "Euric",
+        "Léovigild"
+      ],
+      "a": 0,
+      "e": "Brunehaut est la fille d’Athanagilde Ier, roi des Wisigoths, et de Goswinthe.",
+      "kind": "person",
+      "w": [
+        "Athanagilde Ier est roi des Wisigoths, en Espagne.",
+        "Théodoric est roi des Ostrogoths, en Italie.",
+        "Euric est un roi wisigoth du Ve siècle.",
+        "Léovigild règne plus tard, à partir de 568."
+      ]
+    },
+    {
+      "q": "Dans quelle religion Brunehaut est-elle élevée avant son mariage ?",
+      "o": [
+        "Christianisme arien",
+        "Catholicisme romain",
+        "Paganisme germanique",
+        "Judaïsme"
+      ],
+      "a": 0,
+      "e": "Élevée dans le christianisme arien, elle se convertit au christianisme nicéen (dirigé par le pape) lors de son mariage.",
+      "kind": "concept",
+      "w": [
+        "Les Wisigoths sont ariens, une forme du christianisme rejetée par les papes.",
+        "Elle se convertit au nicéen, la foi des Francs, à son mariage.",
+        "Elle est chrétienne, pas païenne.",
+        "Rien n'indique une éducation juive."
+      ]
+    },
+    {
+      "q": "Jusqu'en quelle année Brunehaut assure-t-elle la régence ?",
+      "o": [
+        "613",
+        "596",
+        "601",
+        "687"
+      ],
+      "a": 0,
+      "e": "D'une longévité exceptionnelle pour l'époque, elle assure la régence du royaume d'Austrasie ou du royaume de Bourgogne de 575 à sa mort en 613, en dernier lieu au nom de son arrière-petit-fils Sigebert II.",
+      "kind": "date",
+      "w": [
+        "613 : elle meurt exécutée, après cinquante-huit ans de pouvoir.",
+        "575 : c'est le début de sa régence, après l'assassinat de Sigebert.",
+        "596 : c'est la mort de son fils Childebert II.",
+        "601 : c'est l'année où les grands l'évincent d'Austrasie."
+      ]
+    },
+    {
+      "q": "Quelle sœur de Brunehaut est assassinée en 570 ?",
+      "o": [
+        "Galswinthe",
+        "Radegonde",
+        "Bertrude",
+        "Ingonde"
+      ],
+      "a": 0,
+      "e": "Le début de la vie de Brunehaut comme reine d'Austrasie est marquée par deux assassinats : en 570, celui de sa sœur Galswinthe, épouse du roi de Neustrie Chilpéric et rivale de Frédégonde (qui devient alors reine de Neustrie), puis en 575 celui de Sigebert.",
+      "kind": "person",
+      "w": [
+        "Galswinthe, épouse de Chilpéric, est étranglée : Frédégonde prend sa place.",
+        "Radegonde est l'épouse de Clotaire Ier, retirée à Poitiers.",
+        "Bertrude est la mère de Dagobert, au VIIe siècle.",
+        "Ingonde est l'épouse de Clotaire Ier, mère de Chilpéric."
+      ]
+    },
+    {
+      "q": "En quelle année Sigebert est-il assassiné ?",
+      "o": [
+        "575",
+        "613",
+        "596",
+        "601"
+      ],
+      "a": 0,
+      "e": "Le début de la vie de Brunehaut comme reine d'Austrasie est marquée par deux assassinats : en 570, celui de sa sœur Galswinthe, épouse du roi de Neustrie Chilpéric et rivale de Frédégonde (qui devient alors reine de Neustrie), puis en 575 celui de Sigebert.",
+      "kind": "date",
+      "w": [
+        "575 : Sigebert est tué, Brunehaut devient régente.",
+        "570 : c'est l'assassinat de Galswinthe, sa sœur.",
+        "613 : c'est sa propre mort et celle de sa fin de règne.",
+        "596 : c'est la mort de son fils Childebert II."
+      ]
+    },
+    {
+      "q": "À quel roi Brunehaut est-elle livrée avant son exécution ?",
+      "o": [
+        "Clotaire II",
+        "Chilpéric Ier",
+        "Thierry II",
+        "Thibert II"
+      ],
+      "a": 0,
+      "e": "Mais la noblesse austrasienne entrée en rébellion la capture et la livre à Clotaire II, roi de Neustrie et fils de Frédégonde (morte en 597), qui assure à Brunehaut une mort atroce après trois jours de supplices.",
+      "kind": "person",
+      "w": [
+        "Clotaire II, fils de Frédégonde, la fait supplicier trois jours.",
+        "Chilpéric Ier est mort en 584, avant ces événements.",
+        "Thierry II est son petit-fils, mort en 613.",
+        "Thibert II est son autre petit-fils, assassiné en 612."
+      ]
+    },
+    {
+      "q": "Où Brunehaut est-elle exécutée en 613 ?",
+      "o": [
+        "Renève",
+        "Toulouse",
+        "Autun",
+        "Arles"
+      ],
+      "a": 0,
+      "e": "La reine Brunehaut ou Brunehilde (en latin médiéval Brunichildis ), née vers 547 dans le royaume wisigoth d'Espagne et morte exécutée en 613 à Renève (actuelle Côte-d'Or), est une princesse wisigothe devenue reine des Francs par son mariage en 566 à Metz avec Sigebert, roi d'Austrasie à partir de 561.",
+      "kind": "place",
+      "w": [
+        "Renève, en Côte-d'Or, est le lieu de son supplice.",
+        "Metz est la capitale de l'Austrasie et sa ville de mariage.",
+        "Autun est une ville de Bourgogne, où elle séjourne.",
+        "Paris est la capitale de Clotaire II."
+      ]
+    },
+    {
+      "q": "Quel texte du VIIe siècle donne déjà une image défavorable de Brunehaut ?",
+      "o": [
+        "Vie de saint Colomban",
+        "Histoire des Francs",
+        "Chronique de Frédegaire",
+        "Gesta Dagoberti"
+      ],
+      "a": 0,
+      "e": "Reine et régente qui a probablement voulu maintenir un pouvoir royal fort, elle a suscité de son vivant l'hostilité de la noblesse franque, ce qui s'est ensuite traduit par une historiographie très défavorable, qui apparait dès le milieu du VIIe siècle (Vie de saint Colomban de Jonas de Bobbio).",
+      "kind": "concept",
+      "w": [
+        "Jonas de Bobbio écrit cette vie au milieu du VIIe siècle, contre elle.",
+        "L'Histoire des Francs de Grégoire de Tours s'arrête avant sa mort.",
+        "La Chronique de Frédégaire est plus neutre sur son compte.",
+        "Les Gesta Dagoberti concernent Dagobert, pas Brunehaut."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "En quelle année la Bastille est-elle prise d'assaut par les émeutiers parisiens ?",
+      "options": [
+        "1789",
+        "1787",
+        "1788",
+        "1790"
+      ],
+      "answer": 0,
+      "evidence": "La prise de la Bastille, survenue le mardi 14 juillet 1789 à Paris, est l'un des événements inauguraux et emblématiques de la Révolution française.",
+      "kind": "date",
+      "why": {
+        "1789": "L'assaut a lieu le mardi 14 juillet 1789, au cœur du premier été de la Révolution.",
+        "1787": "Cette année-là, seules les assemblées de notables et l'agitation parlementaire agitent le royaume.",
+        "1788": "C'est l'année de la convocation des états généraux, avant la chute de la forteresse.",
+        "1790": "On y célèbre déjà le premier anniversaire, à la Fête de la Fédération."
+      }
+    },
+    {
+      "question": "Qui commande la Bastille le 14 juillet 1789 ?",
+      "options": [
+        "Bernard-René Jourdan de Launay",
+        "Pierre-Victor de Besenval",
+        "Jacques de Flesselles",
+        "Le maréchal de Broglie"
+      ],
+      "answer": 0,
+      "evidence": "Pressés par la foule des émeutiers, notamment ceux du faubourg populaire de Saint-Antoine où l'affaire Réveillon a été un épisode marquant de la pré-révolution, les électeurs envoient une délégation au gouverneur de la Bastille, Bernard-René Jourdan de Launay.",
+      "kind": "person",
+      "why": {
+        "Bernard-René Jourdan de Launay": "Il est le gouverneur de la forteresse, désavoué par ses supérieurs et mal pourvu en hommes.",
+        "Pierre-Victor de Besenval": "Il commande les troupes installées à Paris et fait stocker la poudre dans la forteresse.",
+        "Jacques de Flesselles": "Il est le prévôt des marchands de Paris, à la tête de la municipalité.",
+        "Le maréchal de Broglie": "Il demande seulement le renfort de trente soldats suisses pour la garnison."
+      }
+    },
+    {
+      "question": "Quel journaliste harangue la foule au Palais-Royal le 12 juillet 1789 ?",
+      "options": [
+        "Camille Desmoulins",
+        "Jacques de Flesselles",
+        "Pierre-Victor de Besenval",
+        "Bernard-René Jourdan de Launay"
+      ],
+      "answer": 0,
+      "evidence": "À midi, au Palais-Royal, un avocat et journaliste alors peu connu, Camille Desmoulins, monte sur une chaise du café de Foy et harangue la foule des promeneurs et l’appelle.",
+      "kind": "person",
+      "why": {
+        "Camille Desmoulins": "Cet avocat et journaliste appelle les Parisiens à prendre les armes après le renvoi de Necker.",
+        "Jacques de Flesselles": "Le prévôt des marchands siège à l'hôtel de ville, il ne harangue pas le Palais-Royal.",
+        "Pierre-Victor de Besenval": "Il commande au contraire les troupes royales massées à Paris.",
+        "Bernard-René Jourdan de Launay": "Le gouverneur est enfermé dans sa forteresse, non dans un café parisien."
+      }
+    },
+    {
+      "question": "Quelle nouvelle se répand dans Paris le matin du 12 juillet 1789 ?",
+      "options": [
+        "Renvoi de Necker",
+        "Fuite du roi à Varennes",
+        "Levée en masse",
+        "Exécution de Louis XVI"
+      ],
+      "answer": 0,
+      "evidence": "Le matin du dimanche 12 juillet 1789, les Parisiens sont informés du renvoi de Necker, la nouvelle se répand dans Paris.",
+      "kind": "event",
+      "why": {
+        "Renvoi de Necker": "Le renvoi du ministre populaire fait craindre un coup de force contre la capitale.",
+        "Fuite du roi à Varennes": "Elle n'a lieu qu'en juin 1791, deux ans plus tard.",
+        "Levée en masse": "Elle est décrétée en août 1793, pendant la Terreur.",
+        "Exécution de Louis XVI": "Elle survient en janvier 1793, après la chute de la royauté."
+      }
+    },
+    {
+      "question": "Depuis quand le prix du pain n'avait-il pas été aussi élevé à Paris ?",
+      "options": [
+        "Depuis le règne de Louis XIV",
+        "Depuis le règne de Louis XV",
+        "Depuis le règne de Louis XVI",
+        "Depuis la Fronde"
+      ],
+      "answer": 0,
+      "evidence": "Au 14 juillet, le prix du pain atteint son maximum depuis le règne de Louis XIV.",
+      "kind": "concept",
+      "why": {
+        "Depuis le règne de Louis XIV": "Le prix atteint ce jour-là un maximum inégalé depuis ce règne lointain.",
+        "Depuis le règne de Louis XV": "Ce règne est plus proche : le record est plus ancien encore.",
+        "Depuis le règne de Louis XVI": "Le règne en cours est justement celui du maximum atteint.",
+        "Depuis la Fronde": "La référence chronologique donnée par l'article est le règne de Louis XIV."
+      }
+    },
+    {
+      "question": "Combien de captifs les émeutiers libèrent-ils dans la forteresse ?",
+      "options": [
+        "Sept captifs",
+        "Trois captifs",
+        "Douze captifs",
+        "Vingt captifs"
+      ],
+      "answer": 0,
+      "evidence": "Les émeutiers, parmi lesquels on dénombre une centaine de tués et soixante-treize blessés envahissent la forteresse, s’emparent de la poudre et des balles, puis libèrent les sept captifs qui y étaient emprisonnés.",
+      "kind": "number",
+      "why": {
+        "Sept captifs": "La forteresse ne détenait que sept personnes, ce qui dément la légende des geôles pleines.",
+        "Trois captifs": "Trois seulement de ces prisonniers sont portés en triomphe dans les rues.",
+        "Douze captifs": "Le registre de la forteresse n'en signale que sept ce jour-là.",
+        "Vingt captifs": "Chiffre très supérieur à la population carcérale réelle de la Bastille."
+      }
+    },
+    {
+      "question": "De combien de soldats suisses la garnison de la Bastille dispose-t-elle ?",
+      "options": [
+        "32 soldats",
+        "12 soldats",
+        "50 soldats",
+        "300 soldats"
+      ],
+      "answer": 0,
+      "evidence": "La Bastille en 1789 est défendue par une garnison de seulement 32 soldats suisses détachés du régiment de Salis-Samade et 82 vétérans invalides de guerre.",
+      "kind": "number",
+      "why": {
+        "32 soldats": "À peine une trentaine de Suisses, renforcés par des invalides de guerre, tiennent la place.",
+        "12 soldats": "Effectif trop faible pour un détachement du régiment de Salis-Samade.",
+        "50 soldats": "Broglie ne demande que trente hommes supplémentaires, signe du sous-effectif réel.",
+        "300 soldats": "Un tel effectif aurait rendu la reddition beaucoup plus difficile."
+      }
+    },
+    {
+      "question": "Que font les Gardes françaises le jour de la prise de la Bastille ?",
+      "options": [
+        "Cinq de six bataillons",
+        "Un seul bataillon",
+        "Trois bataillons",
+        "Aucun bataillon"
+      ],
+      "answer": 0,
+      "evidence": "Le 14 juillet, cinq de six bataillons des Gardes françaises s'étaient mutinés et certains avaient rejoint les émeutiers.",
+      "kind": "event",
+      "why": {
+        "Cinq de six bataillons": "La quasi-totalité du corps fait défection et une partie gagne les rangs des insurgés.",
+        "Un seul bataillon": "La défection est bien plus large que cela.",
+        "Trois bataillons": "Le mouvement gagne cinq bataillons sur six, pas la moitié.",
+        "Aucun bataillon": "Le fossé entre officiers et soldats s'est au contraire creusé après les événements."
+      }
+    },
+    {
+      "question": "Pourquoi la Fête de la Fédération est-elle fixée au 14 juillet 1790 ?",
+      "options": [
+        "Coïncider avec le premier anniversaire de l'évènement",
+        "Célébrer la victoire de Valmy",
+        "Fêter la fin de la Terreur",
+        "Commémorer l'abolition de la monarchie"
+      ],
+      "answer": 0,
+      "evidence": "La Fête de la Fédération fut organisée à la même date l’année suivante, pour coïncider avec le premier anniversaire de l’évènement.",
+      "kind": "concept",
+      "why": {
+        "Coïncider avec le premier anniversaire de l'évènement": "La fête reprend la date du 14 juillet pour célébrer l'unité nationale un an après l'assaut.",
+        "Célébrer la victoire de Valmy": "Valmy n'a lieu qu'en septembre 1792, après la chute de la royauté.",
+        "Fêter la fin de la Terreur": "La Terreur ne s'achève qu'en juillet 1794.",
+        "Commémorer l'abolition de la monarchie": "La monarchie est abolie en septembre 1792, bien après cette fête."
+      }
+    },
+    {
+      "question": "Que marque la prise de la Bastille dans l'administration du royaume ?",
+      "options": [
+        "L'effondrement de l'administration royale",
+        "La fin de la monarchie absolue",
+        "Le début de la guerre contre l'Autriche",
+        "L'abolition de l'esclavage"
+      ],
+      "answer": 0,
+      "evidence": "Il marque l'effondrement de l'administration royale et provoque une révolution municipale.",
+      "kind": "concept",
+      "why": {
+        "L'effondrement de l'administration royale": "L'événement fait basculer la capitale, puis le pays, derrière les constituants.",
+        "La fin de la monarchie absolue": "La royauté survit jusqu'au 10 août 1792, même affaiblie.",
+        "Le début de la guerre contre l'Autriche": "La guerre ne commence qu'en avril 1792.",
+        "L'abolition de l'esclavage": "La première abolition est décrétée en 1794, pendant la Terreur."
+      }
+    }
+  ]
+}

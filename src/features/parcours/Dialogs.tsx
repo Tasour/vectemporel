@@ -57,7 +57,8 @@ function DialogShell({ title, children, onClose, labelledBy }: DialogShellProps)
 }
 
 export interface PurchaseRequest {
-  kind: 'module' | 'block';
+  /** Seuls les objets cosmétiques s'achètent : modules et blocs sont gratuits. */
+  kind: 'cosmetic' | 'module' | 'block';
   title: string;
   cost: number;
   balance: number;
@@ -77,15 +78,20 @@ export function PurchaseDialog({ request, onCancel, onConfirm }: PurchaseDialogP
   const after = request.balance - request.cost;
   const missing = after < 0 ? -after : 0;
 
+  const cosmetic = request.kind === 'cosmetic';
   return (
-    <DialogShell title={`Ouvrir « ${request.title} »`} onClose={onCancel} labelledBy="purchase-title">
+    <DialogShell
+      title={`${cosmetic ? 'Acheter' : 'Ouvrir'} « ${request.title} »`}
+      onClose={onCancel}
+      labelledBy="purchase-title"
+    >
       <dl className={styles['figures']}>
         <div>
-          <dt>Coût</dt>
+          <dt>{cosmetic ? 'Prix' : 'Coût'}</dt>
           <dd><CoinIcon /> {request.cost} É</dd>
         </div>
         <div>
-          <dt>Solde actuel</dt>
+          <dt>Score actuel</dt>
           <dd>{request.balance} É</dd>
         </div>
         <div>
@@ -96,7 +102,7 @@ export function PurchaseDialog({ request, onCancel, onConfirm }: PurchaseDialogP
 
       {request.detail && <p className={styles['detail']}>{request.detail}</p>}
       <p className={styles['hint']}>
-        {request.hint ?? 'Dix questions pour valider. Les tentatives sont illimitées et gratuites : un échec ne coûte rien.'}
+        {request.hint ?? 'Objet cosmétique : il ne débloque aucun contenu, tout le parcours reste accessible gratuitement.'}
       </p>
 
       <div className={styles['actions']}>

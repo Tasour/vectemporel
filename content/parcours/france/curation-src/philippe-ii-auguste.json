@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Philippe Auguste meurt-il ?",
+      "o": [
+        "1223",
+        "1180",
+        "1185",
+        "1204"
+      ],
+      "a": 0,
+      "e": "mort à Mantes le 14 juillet 1223",
+      "kind": "date",
+      "w": [
+        "1223 : fin de quarante-trois ans de règne.",
+        "1180 : c'est le début de son règne.",
+        "1185 : c'est le traité de Boves.",
+        "1204 : c'est la prise de la Normandie."
+      ]
+    },
+    {
+      "q": "Quel moine donne à Philippe II le surnom d'« Auguste » ?",
+      "o": [
+        "Rigord",
+        "Guillaume Le Breton",
+        "Suger",
+        "Villehardouin"
+      ],
+      "a": 0,
+      "e": "Le surnom d'« Auguste » lui est donné par le moine Rigord",
+      "kind": "person",
+      "w": [
+        "Rigord écrit sa chronique et forge le surnom.",
+        "Guillaume Le Breton l'appelle « le Magnanime ».",
+        "Suger écrit l'histoire de Louis VI, un siècle avant.",
+        "Villehardouin raconte la quatrième croisade."
+      ]
+    },
+    {
+      "q": "Quel traité de 1185 agrandit le domaine royal ?",
+      "o": [
+        "traité de Boves",
+        "Le traité de Verdun",
+        "Le traité de Chinon",
+        "Le traité de Paris"
+      ],
+      "a": 0,
+      "e": "en juillet 1185 (traité de Boves)",
+      "kind": "event",
+      "w": [
+        "Boves apporte l'Artois, le Valois, Amiens et le Vermandois.",
+        "Verdun partage l'Empire en 843.",
+        "Chinon est imposé à Jean sans Terre en 1214.",
+        "Paris est signé en 1229 avec Raymond VII."
+      ]
+    },
+    {
+      "q": "Quel titre Philippe Auguste substitue-t-il à Rex Francorum ?",
+      "o": [
+        "Rex Franciæ",
+        "Imperator Romanorum",
+        "Dux Francorum",
+        "Rex Alemannorum"
+      ],
+      "a": 0,
+      "e": "Rex Franciæ, « roi de France », au lieu de Rex Francorum, « roi des Francs »",
+      "kind": "concept",
+      "w": [
+        "Rex Franciæ : le roi règne sur un territoire, la France.",
+        "Imperator est le titre impérial.",
+        "Rex Francorum est justement le titre abandonné.",
+        "Dux Francorum est un titre ducal."
+      ]
+    },
+    {
+      "q": "Quel pape reconnaît le titre de roi de France en 1205 ?",
+      "o": [
+        "Innocent III",
+        "Honorius III",
+        "Grégoire IX",
+        "Boniface VIII"
+      ],
+      "a": 0,
+      "e": "titre qui sera reconnu par le pape Innocent III en juillet 1205",
+      "kind": "person",
+      "w": [
+        "Innocent III, pape puissant, reconnaît le nouveau titre.",
+        "Honorius III lui succède en 1216.",
+        "Grégoire IX règne à partir de 1227.",
+        "Boniface VIII affronte Philippe le Bel."
+      ]
+    },
+    {
+      "q": "Qui est la mère de Philippe Auguste ?",
+      "o": [
+        "Adèle de Champagne",
+        "Aliénor d'Aquitaine",
+        "Blanche de Castille",
+        "Isabelle de Hainaut"
+      ],
+      "a": 0,
+      "e": "Il est le fils héritier de Louis VII le Jeune et d'Adèle de Champagne.",
+      "kind": "person",
+      "w": [
+        "Adèle de Champagne, troisième épouse de Louis VII.",
+        "Aliénor d'Aquitaine est la première épouse, répudiée.",
+        "Blanche de Castille est sa belle-fille.",
+        "Isabelle de Hainaut est son épouse."
+      ]
+    },
+    {
+      "q": "Quelle chronique Guillaume Le Breton consacre-t-il à Philippe Auguste ?",
+      "o": [
+        "La Philippide",
+        "La Gesta Karoli",
+        "Les Grandes Chroniques",
+        "La Vie de Louis VI"
+      ],
+      "a": 0,
+      "e": "Guillaume Le Breton le nomme « Philippe le Magnanime », dans sa chronique La Philippide",
+      "kind": "concept",
+      "w": [
+        "La Philippide est une épopée latine à sa gloire.",
+        "La Gesta Karoli concerne Charlemagne.",
+        "Les Grandes Chroniques sont une compilation royale.",
+        "La Vie de Louis VI est écrite par Suger."
+      ]
+    },
+    {
+      "q": "En quelle année Philippe Auguste naît-il ?",
+      "o": [
+        "1165",
+        "1180",
+        "1123",
+        "1223"
+      ],
+      "a": 0,
+      "e": "né le 21 août 1165 à Paris",
+      "kind": "date",
+      "w": [
+        "1165 : il naît à Paris, sous Louis VII.",
+        "1180 : il devient roi à quinze ans.",
+        "1123 : c'est la mort de Louis VI.",
+        "1223 : c'est sa mort."
+      ]
+    },
+    {
+      "q": "Dans quelle ville Philippe Auguste meurt-il ?",
+      "o": [
+        "Mantes",
+        "Paris",
+        "Fontainebleau",
+        "Reims"
+      ],
+      "a": 0,
+      "e": "mort à Mantes le 14 juillet 1223",
+      "kind": "place",
+      "w": [
+        "Mantes, où il meurt en revenant d'une expédition.",
+        "Paris est sa capitale et son lieu de naissance.",
+        "Fontainebleau devient résidence royale plus tard.",
+        "Reims est la ville du sacre."
+      ]
+    },
+    {
+      "q": "Que Philippe Auguste demande-t-il à Guillaume Le Breton de faire de la chronique de Rigord ?",
+      "o": [
+        "expurger",
+        "La brûler",
+        "La traduire",
+        "La compléter"
+      ],
+      "a": 0,
+      "e": "que Philippe II lui a demandé d'expurger, la jugeant moins laudative qu'il le souhaitait",
+      "kind": "concept",
+      "w": [
+        "Il la fait expurger, jugeant Rigord trop peu flatteur.",
+        "Elle n'est pas détruite mais remaniée.",
+        "La traduction en français vient plus tard.",
+        "La continuation se fait après l'expurgation."
+      ]
+    }
+  ]
+}

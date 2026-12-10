@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "De quelle branche de la dynastie capétienne François Ier est-il issu ?",
+      "options": [
+        "Valois-Angoulême",
+        "Valois directs",
+        "Bourbon",
+        "Orléans"
+      ],
+      "answer": 0,
+      "evidence": "il appartient à la branche de Valois-Angoulême de la dynastie capétienne",
+      "kind": "person",
+      "why": {
+        "Valois-Angoulême": "La branche d'Angoulême monte sur le trône avec lui en 1515.",
+        "Valois directs": "Les Valois directs s'éteignent avec Charles VIII.",
+        "Bourbon": "Les Bourbons arrivent en 1589.",
+        "Orléans": "Les Orléans règnent au XIXe siècle."
+      }
+    },
+    {
+      "question": "En quelle année François Ier devient-il roi de France ?",
+      "options": [
+        "1515",
+        "1494",
+        "1547",
+        "1525"
+      ],
+      "answer": 0,
+      "evidence": "est roi de France de 1515 jusqu’à sa mort",
+      "kind": "date",
+      "why": {
+        "1494": "1494 : c'est son année de naissance.",
+        "1515": "1515 : il succède à Louis XII et gagne Marignan.",
+        "1525": "1525 : c'est la défaite de Pavie.",
+        "1547": "1547 : c'est sa mort."
+      }
+    },
+    {
+      "question": "Où François Ier naît-il en 1494 ?",
+      "options": [
+        "Cognac",
+        "Rambouillet",
+        "Amboise",
+        "Blois"
+      ],
+      "answer": 0,
+      "evidence": "né sous le nom de François d’Angoulême le 12 septembre 1494 en France à Cognac",
+      "kind": "place",
+      "why": {
+        "Cognac": "Cognac, en Angoumois, est son lieu de naissance.",
+        "Rambouillet": "Rambouillet est le lieu de sa mort.",
+        "Amboise": "Amboise est une résidence royale.",
+        "Blois": "Blois est une résidence de Louis XII."
+      }
+    },
+    {
+      "question": "Où François Ier meurt-il en 1547 ?",
+      "options": [
+        "Rambouillet",
+        "Cognac",
+        "Saint-Germain",
+        "Fontainebleau"
+      ],
+      "answer": 0,
+      "evidence": "et mort le 31 mars 1547 en France à Rambouillet",
+      "kind": "place",
+      "why": {
+        "Rambouillet": "Rambouillet, où il meurt en mars 1547.",
+        "Cognac": "Cognac est son lieu de naissance.",
+        "Saint-Germain": "Saint-Germain est une résidence, sans lien avec sa mort.",
+        "Fontainebleau": "Fontainebleau est son grand chantier."
+      }
+    },
+    {
+      "question": "Quel empereur est le grand rival de François Ier ?",
+      "options": [
+        "Charles Quint",
+        "Henri VIII",
+        "Soliman",
+        "Philippe II"
+      ],
+      "answer": 0,
+      "evidence": "Il possède un puissant rival en la personne de l'empereur Charles Quint",
+      "kind": "person",
+      "why": {
+        "Charles Quint": "Charles Quint cumule l'Empire et l'Espagne.",
+        "Henri VIII": "Henri VIII est un allié versatile.",
+        "Soliman": "Soliman est un allié de François Ier.",
+        "Philippe II": "Philippe II règne après Charles Quint."
+      }
+    },
+    {
+      "question": "Quelle période François Ier incarne-t-il ?",
+      "options": [
+        "La Renaissance française",
+        "La Réforme protestante",
+        "Le Grand Siècle",
+        "Les Lumières"
+      ],
+      "answer": 0,
+      "evidence": "François Ier est considéré comme le roi emblématique de la période de la Renaissance française.",
+      "kind": "concept",
+      "why": {
+        "La Renaissance française": "Il fait venir des artistes italiens, dont Léonard de Vinci.",
+        "La Réforme protestante": "La Réforme se développe sous son règne, mais il la réprime.",
+        "Le Grand Siècle": "Le Grand Siècle est celui de Louis XIV.",
+        "Les Lumières": "Les Lumières sont au XVIIIe siècle."
+      }
+    },
+    {
+      "question": "Qui est la mère de François Ier ?",
+      "options": [
+        "Louise de Savoie",
+        "Anne de Bretagne",
+        "Marguerite de Navarre",
+        "Catherine de Médicis"
+      ],
+      "answer": 0,
+      "evidence": "Fils de Charles d'Orléans et de Louise de Savoie",
+      "kind": "person",
+      "why": {
+        "Louise de Savoie": "Louise de Savoie assure la régence en 1515 et 1525.",
+        "Anne de Bretagne": "Anne de Bretagne est l'épouse de Louis XII.",
+        "Marguerite de Navarre": "Marguerite de Navarre est sa sœur.",
+        "Catherine de Médicis": "Catherine de Médicis épouse son fils Henri II."
+      }
+    },
+    {
+      "question": "En quelle année François devient-il comte d'Angoulême ?",
+      "options": [
+        "1496",
+        "1494",
+        "1507",
+        "1515"
+      ],
+      "answer": 0,
+      "evidence": "En 1496, son père meurt et François, âgé de deux ans, devient comte d'Angoulême.",
+      "kind": "date",
+      "why": {
+        "1494": "1494 : c'est sa naissance.",
+        "1496": "1496 : la mort de son père lui donne le comté.",
+        "1507": "1507 : il devient premier prince du sang.",
+        "1515": "1515 : il devient roi."
+      }
+    },
+    {
+      "question": "Quel titre Louis XII donne-t-il à François en 1507 ?",
+      "options": [
+        "Seconde personne de France",
+        "Dauphin",
+        "Connétable",
+        "Lieutenant général"
+      ],
+      "answer": 0,
+      "evidence": "le premier prince du sang (titré « seconde personne de France » par Louis XII en 1507)",
+      "kind": "concept",
+      "why": {
+        "Seconde personne de France": "« Seconde personne de France » marque son rang d'héritier.",
+        "Dauphin": "Le titre de dauphin est réservé au fils du roi.",
+        "Connétable": "Le connétable commande les armées.",
+        "Lieutenant général": "Lieutenant général est une charge de commandement."
+      }
+    },
+    {
+      "question": "Selon quelle loi François Ier est-il héritier présomptif ?",
+      "options": [
+        "La loi salique",
+        "La loi de primogéniture",
+        "Le testament de Louis XII",
+        "La coutume d'Anjou"
+      ],
+      "answer": 0,
+      "evidence": "Il est, en vertu de la loi salique, l'héritier présomptif de la couronne",
+      "kind": "concept",
+      "why": {
+        "La loi salique": "La loi salique écarte les femmes du trône.",
+        "La loi de primogéniture": "La primogéniture s'applique dans la même lignée.",
+        "Le testament de Louis XII": "Aucun testament ne fonde sa position.",
+        "La coutume d'Anjou": "La coutume d'Anjou n'a pas ce rôle."
+      }
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "À quelle dynastie Charlemagne appartient-il ?",
+      "o": [
+        "Carolingiens",
+        "Mérovingiens",
+        "Capétiens",
+        "Ottoniens"
+      ],
+      "a": 0,
+      "e": "Il appartient à la dynastie des Carolingiens.",
+      "kind": "person",
+      "w": [
+        "Les Carolingiens règnent de 751 à la fin du Xe siècle.",
+        "Les Mérovingiens l'ont précédé, déposés en 751.",
+        "Les Capétiens arrivent au pouvoir en 987.",
+        "Les Ottoniens sont la dynastie germanique, à partir de 962."
+      ]
+    },
+    {
+      "q": "Où Charlemagne meurt-il en 814 ?",
+      "o": [
+        "Aix-la-Chapelle",
+        "Rome",
+        "Saint-Denis",
+        "Ingelheim"
+      ],
+      "a": 0,
+      "e": "mort le 28 janvier 814 à Aix-la-Chapelle",
+      "kind": "place",
+      "w": [
+        "Aix-la-Chapelle est sa résidence principale et son lieu de sépulture.",
+        "Rome est la ville du couronnement impérial.",
+        "Saint-Denis abrite la nécropole des rois de France.",
+        "Ingelheim est une autre résidence, moins importante."
+      ]
+    },
+    {
+      "q": "Contre quel peuple païen Charlemagne mène-t-il une longue guerre de 772 à 804 ?",
+      "o": [
+        "Saxons",
+        "Lombards",
+        "Avars",
+        "Danois"
+      ],
+      "a": 0,
+      "e": "en particulier contre les Saxons païens dont la soumission fut difficile et violente (772-804)",
+      "kind": "event",
+      "w": [
+        "Les Saxons résistent trente ans avant d'être soumis et convertis.",
+        "Les Lombards sont vaincus en 774, en une campagne rapide.",
+        "Les Avars sont écrasés en 796, au terme d'une campagne.",
+        "Les Danois ne sont pas soumis par Charlemagne."
+      ]
+    },
+    {
+      "q": "Quel peuple Charlemagne soumet-il en Italie en 774 ?",
+      "o": [
+        "Lombards",
+        "Wisigoths",
+        "Byzantins",
+        "Sarrasins"
+      ],
+      "a": 0,
+      "e": "mais aussi contre les Lombards en Italie et les musulmans d'al-Andalus",
+      "kind": "person",
+      "w": [
+        "Les Lombards perdent leur royaume et Charlemagne prend leur couronne.",
+        "Les Wisigoths ont disparu en 711.",
+        "Les Byzantins restent en Italie du Sud.",
+        "Les Sarrasins sont en Espagne et en Septimanie."
+      ]
+    },
+    {
+      "q": "En quelle année l'Empire de Charlemagne est-il partagé entre ses petits-fils ?",
+      "o": [
+        "843",
+        "806",
+        "814",
+        "800"
+      ],
+      "a": 0,
+      "e": "l'Empire ne sera finalement partagé qu'en 843 entre trois de ses petits-fils, lors du traité de Verdun",
+      "kind": "date",
+      "w": [
+        "843 : le traité de Verdun consacre la division définitive.",
+        "806 : Charlemagne prévoit lui-même un partage entre ses fils.",
+        "814 : c'est la mort de Charlemagne.",
+        "800 : c'est son couronnement impérial."
+      ]
+    },
+    {
+      "q": "Quel mouvement culturel Charlemagne soutient-il ?",
+      "o": [
+        "renaissance carolingienne",
+        "La Réforme grégorienne",
+        "L'humanisme",
+        "La scolastique"
+      ],
+      "a": 0,
+      "e": "il protège les arts et lettres et est à l'origine de la « renaissance carolingienne »",
+      "kind": "concept",
+      "w": [
+        "La renaissance carolingienne ouvre les écoles et copie les textes anciens.",
+        "La Réforme grégorienne date du XIe siècle.",
+        "L'humanisme naît à la Renaissance italienne.",
+        "La scolastique se développe au XIIe siècle."
+      ]
+    },
+    {
+      "q": "Qui écrit la Vita Caroli, biographie de Charlemagne ?",
+      "o": [
+        "Éginhard",
+        "Alcuin",
+        "Thégan",
+        "Hilduin"
+      ],
+      "a": 0,
+      "e": "la Vita Caroli d'Éginhard et la Gesta Karoli Magni attribuée à Notker le Bègue",
+      "kind": "person",
+      "w": [
+        "Éginhard, son proche, écrit la Vita Caroli vers 830.",
+        "Notker le Bègue écrit une autre vie, plus tardive et légendaire.",
+        "Alcuin est son conseiller, auteur de traités et de poèmes.",
+        "Thégan rédige la vie de Louis le Pieux."
+      ]
+    },
+    {
+      "q": "En quelle année Otton Ier fonde-t-il le Saint-Empire romain germanique ?",
+      "o": [
+        "962",
+        "843",
+        "924",
+        "800"
+      ],
+      "a": 0,
+      "e": "d'Otton Ier en 962 à Charles Quint",
+      "kind": "date",
+      "w": [
+        "962 : Otton Ier est couronné empereur à Rome.",
+        "843 : c’est le traité de Verdun.",
+        "924 : c’est la fin de l’Empire carolingien.",
+        "800 : c’est le couronnement de Charlemagne."
+      ]
+    },
+    {
+      "q": "Quel surnom résume le rôle européen attribué à Charlemagne ?",
+      "o": [
+        "Père de l'Europe",
+        "Défenseur de la Foi",
+        "Roi très chrétien",
+        "Empereur des Gaules"
+      ],
+      "a": 0,
+      "e": "Charlemagne est parfois considéré comme le « Père de l'Europe »",
+      "kind": "concept",
+      "w": [
+        "« Père de l'Europe » : il regroupe une large part de l'Europe occidentale.",
+        "Défenseur de la Foi est un titre royal anglais puis espagnol.",
+        "Roi très chrétien est le titre des rois de France.",
+        "Empereur des Gaules n'existe pas comme titre impérial."
+      ]
+    },
+    {
+      "q": "Quel pape autorise le culte local de Charlemagne comme bienheureux ?",
+      "o": [
+        "Benoît XIV",
+        "Léon III",
+        "Adrien Ier",
+        "Grégoire VII"
+      ],
+      "a": 0,
+      "e": "par tolérance du pape Benoît XIV, un bienheureux catholique fêté localement le 28 janvier",
+      "kind": "person",
+      "w": [
+        "Benoît XIV tolère au XVIIIe siècle ce culte local.",
+        "Léon III le couronne empereur en 800.",
+        "Adrien Ier est pape avant Léon III.",
+        "Grégoire VII réforme l'Église au XIe siècle."
+      ]
+    }
+  ]
+}

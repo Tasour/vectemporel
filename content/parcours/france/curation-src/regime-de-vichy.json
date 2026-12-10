@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Qui dirige le régime de Vichy ?",
+      "o": [
+        "Philippe Pétain",
+        "Charles de Gaulle",
+        "Pierre Laval",
+        "François Darlan"
+      ],
+      "a": 0,
+      "e": "Ce régime a à sa tête le maréchal Philippe Pétain",
+      "kind": "person",
+      "w": [
+        "Pétain prend le titre de chef de l'État français.",
+        "De Gaulle dirige la France libre.",
+        "Laval est chef du gouvernement.",
+        "Darlan est son adjoint de 1940 à 1942."
+      ]
+    },
+    {
+      "q": "Quel armistice précède l'instauration du régime ?",
+      "o": [
+        "L'armistice du 22 juin 1940",
+        "L'armistice du 11 novembre 1918",
+        "L'armistice du 8 mai 1945",
+        "L'armistice de 1871"
+      ],
+      "a": 0,
+      "e": "instaurée en France à la suite de la défaite française et de l'armistice du 22 juin 1940",
+      "kind": "event",
+      "w": [
+        "22 juin 1940 : armistice avec l'Allemagne.",
+        "11 novembre 1918 : fin de la Grande Guerre.",
+        "8 mai 1945 : capitulation allemande.",
+        "1871 : fin de la guerre franco-prussienne."
+      ]
+    },
+    {
+      "q": "Quand le régime de Vichy exerce-t-il le pouvoir ?",
+      "o": [
+        "Du 10 juillet 1940 au 19 août 1944",
+        "De 1939 à 1945",
+        "Du 22 juin 1940 au 8 mai 1945",
+        "De 1940 à 1942"
+      ],
+      "a": 0,
+      "e": "exerce le gouvernement de la France métropolitaine du 10 juillet 1940 au 19 août 1944",
+      "kind": "event",
+      "w": [
+        "De juillet 1940 à la Libération de Paris.",
+        "1939 est avant la défaite.",
+        "Mai 1945 est après la fin du régime.",
+        "1942 est avant son effondrement."
+      ]
+    },
+    {
+      "q": "Quelle ville abrite le gouvernement du régime ?",
+      "o": [
+        "Vichy",
+        "Paris",
+        "Lyon",
+        "Alger"
+      ],
+      "a": 0,
+      "e": "Le régime est ainsi dénommé car le gouvernement siégeait à Vichy, dans l'Allier",
+      "kind": "place",
+      "w": [
+        "Vichy, dans l'Allier, en zone libre.",
+        "Paris reste la capitale de jure.",
+        "Lyon est en zone libre, sans être le siège.",
+        "Alger accueille le gouvernement provisoire en 1943."
+      ]
+    },
+    {
+      "q": "Quelle politique Pétain met-il en œuvre ?",
+      "o": [
+        "Une politique de collaboration",
+        "Une politique de résistance",
+        "Une politique de neutralité stricte",
+        "Une politique d'alliance avec le Royaume-Uni"
+      ],
+      "a": 0,
+      "e": "met en œuvre une politique de collaboration avec les nazis et instaure des lois antisémites",
+      "kind": "concept",
+      "w": [
+        "Collaboration et lois antisémites caractérisent le régime.",
+        "La Résistance s'organise contre lui.",
+        "La neutralité est démentie par la collaboration.",
+        "Le Royaume-Uni est l'adversaire."
+      ]
+    },
+    {
+      "q": "Quel chef de gouvernement sert Vichy de 1942 à 1944 ?",
+      "o": [
+        "Pierre Laval",
+        "Paul Reynaud",
+        "Édouard Daladier",
+        "Georges Mandel"
+      ],
+      "a": 0,
+      "e": "secondé par le chef du gouvernement Pierre Laval en 1940 et de 1942 à 1944, ainsi que par l'amiral François Darlan de 1940 à 1942",
+      "kind": "person",
+      "w": [
+        "Laval revient au pouvoir en 1942.",
+        "Darlan le précède.",
+        "Reynaud est président du Conseil en 1940.",
+        "Daladier gouverne avant la guerre."
+      ]
+    },
+    {
+      "q": "Quel statut le régime donne-t-il dans l'histoire de France ?",
+      "o": [
+        "régime illégitime",
+        "Un régime légitime",
+        "Un régime provisoire reconnu",
+        "Un régime de transition neutre"
+      ],
+      "a": 0,
+      "e": "ce régime illégitime est le plus souvent désigné sous les appellations « régime de Vichy »",
+      "kind": "concept",
+      "w": [
+        "Sa légitimité est contestée depuis 1944.",
+        "La légitimité est niée par la République.",
+        "Le régime n'est pas reconnu comme provisoire.",
+        "Sa neutralité est démentie."
+      ]
+    },
+    {
+      "q": "Quel territoire passe sous tutelle japonaise en 1945 ?",
+      "o": [
+        "L'Indochine française",
+        "L'Algérie",
+        "Le Maroc",
+        "La Syrie"
+      ],
+      "a": 0,
+      "e": "L'Indochine française passe progressivement sous la tutelle de l'empire du Japon",
+      "kind": "place",
+      "w": [
+        "Le Japon occupe l'Indochine en 1945.",
+        "L'Algérie reste sous contrôle français.",
+        "Le Maroc est sous protectorat français.",
+        "La Syrie est sous mandat français, pris par les Alliés."
+      ]
+    },
+    {
+      "q": "Quel titre Pétain se donne-t-il ?",
+      "o": [
+        "Chef de l'État français",
+        "Président de la République",
+        "Roi de France",
+        "Président du Conseil"
+      ],
+      "a": 0,
+      "e": "Pétain se nomme lui-même « chef de l'État français »",
+      "kind": "concept",
+      "w": [
+        "Il refuse le titre de président.",
+        "La présidence de la République disparaît en 1940.",
+        "Aucun titre royal n'est revendiqué.",
+        "Le président du Conseil est Laval."
+      ]
+    },
+    {
+      "q": "Quel organisme collaborationniste le régime reconnaît-il ?",
+      "o": [
+        "La Légion des volontaires français",
+        "La France libre",
+        "Le Conseil national de la Résistance",
+        "Les Forces françaises de l'intérieur"
+      ],
+      "a": 0,
+      "e": "le gouvernement Laval reconnaît la Légion des volontaires français contre le bolchevisme (LVF) comme une association d'utilité publique",
+      "kind": "concept",
+      "w": [
+        "La LVF combat aux côtés de l'Allemagne.",
+        "La France libre est à Londres.",
+        "Le CNR fédère la Résistance.",
+        "Les FFI sont créées en 1944."
+      ]
+    }
+  ]
+}

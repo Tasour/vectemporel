@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "Quel roi d'Angleterre commande à Crécy en 1346 ?",
+      "options": [
+        "Édouard III",
+        "Henri V",
+        "Richard II",
+        "Édouard le Prince Noir"
+      ],
+      "answer": 0,
+      "evidence": "Édouard III d'Angleterre, revendique le trône de France",
+      "kind": "person",
+      "why": {
+        "Édouard III": "Édouard III mène la chevauchée de 1346.",
+        "Henri V": "Henri V combat à Azincourt, en 1415.",
+        "Richard II": "Richard II règne à partir de 1377.",
+        "Édouard le Prince Noir": "Le Prince Noir est son fils, présent à Crécy mais pas commandant en chef."
+      }
+    },
+    {
+      "question": "En quelle année se déroule la bataille de Crécy ?",
+      "options": [
+        "1346",
+        "1337",
+        "1356",
+        "1415"
+      ],
+      "answer": 0,
+      "evidence": "En 1346, Édouard III entreprend une troisième chevauchée",
+      "kind": "date",
+      "why": {
+        "1337": "1337 : début de la guerre.",
+        "1346": "1346 : Crécy et Calais suivent la chevauchée.",
+        "1356": "1356 : c'est Poitiers.",
+        "1415": "1415 : c'est Azincourt."
+      }
+    },
+    {
+      "question": "Quel était le but initial de la campagne de 1346 ?",
+      "options": [
+        "Prendre Paris",
+        "Prendre Calais",
+        "Piller la Bourgogne",
+        "Débarquer en Bretagne"
+      ],
+      "answer": 0,
+      "evidence": "En 1346, Édouard III entreprend une campagne ayant pour but initial de prendre Paris.",
+      "kind": "concept",
+      "why": {
+        "Prendre Paris": "Il vise Paris, puis se replie vers le nord.",
+        "Prendre Calais": "Calais est assiégée après Crécy.",
+        "Piller la Bourgogne": "La Bourgogne soutient le roi de France.",
+        "Débarquer en Bretagne": "La Bretagne est un théâtre secondaire."
+      }
+    },
+    {
+      "question": "Où Édouard III débarque-t-il en juillet 1346 ?",
+      "options": [
+        "Saint-Vaast-la-Hougue",
+        "Harfleur",
+        "Calais",
+        "Boulogne"
+      ],
+      "answer": 0,
+      "evidence": "il débarque avec 14 000 hommes à Saint-Vaast-la-Hougue, dans le Cotentin",
+      "kind": "place",
+      "why": {
+        "Saint-Vaast-la-Hougue": "Saint-Vaast-la-Hougue, dans le Cotentin, en Normandie.",
+        "Harfleur": "Harfleur est le débarquement d'Henri V en 1415.",
+        "Calais": "Calais est prise en 1347.",
+        "Boulogne": "Boulogne est attaquée en 1346-1347."
+      }
+    },
+    {
+      "question": "Combien de navires Édouard III réunit-il pour embarquer ?",
+      "options": [
+        "1200",
+        "900",
+        "5000",
+        "300"
+      ],
+      "answer": 0,
+      "evidence": "le roi d'Angleterre réunit 1200 navires",
+      "kind": "date",
+      "why": {
+        "300": "300 correspondrait à un simple raid.",
+        "900": "200 serait insuffisant pour une armée de 14000 hommes.",
+        "1200": "1200 navires, un effort logistique considérable.",
+        "5000": "5000 dépasse les capacités anglaises."
+      }
+    },
+    {
+      "question": "Quel effet la bataille de Crécy produit-elle sur la guerre ?",
+      "options": [
+        "Marque le début de la guerre de Cent Ans",
+        "Met fin à la guerre",
+        "Suspend les combats",
+        "Étend la guerre à l’Écosse"
+      ],
+      "answer": 0,
+      "evidence": "Cette grande bataille marque le début de la guerre de Cent Ans",
+      "kind": "concept",
+      "why": {
+        "Marque le début de la guerre de Cent Ans": "Crécy ouvre la série des grandes défaites françaises.",
+        "Met fin à la guerre": "La guerre continue jusqu'en 1453.",
+        "Suspend les combats": "Aucune trêve durable ne suit Crécy.",
+        "Étend la guerre à l’Écosse": "L'Écosse est un allié français, hors du champ de bataille."
+      }
+    },
+    {
+      "question": "Comment se conclut la bataille de Crécy ?",
+      "options": [
+        "Victoire écrasante de l’armée anglaise",
+        "Victoire française",
+        "Match nul",
+        "Retraite anglaise"
+      ],
+      "answer": 0,
+      "evidence": "se conclut dans la nuit par une victoire écrasante de l'armée anglaise, pourtant en infériorité numérique",
+      "kind": "event",
+      "why": {
+        "Victoire écrasante de l’armée anglaise": "Les archers anglais brisent la chevalerie française.",
+        "Victoire française": "La défaite française vient de l'indiscipline et du commandement.",
+        "Match nul": "Aucun match nul n'est possible : les Français se débandent.",
+        "Retraite anglaise": "Les Anglais restent maîtres du terrain."
+      }
+    },
+    {
+      "question": "Quelle technique de guerre les Anglais remettent-ils en usage à Crécy ?",
+      "options": [
+        "Archerie",
+        "Cavalerie lourde",
+        "Poliorcétique",
+        "Navigation"
+      ],
+      "answer": 0,
+      "evidence": "le retour d'une technique traditionnelle d'archerie",
+      "kind": "concept",
+      "why": {
+        "Archerie": "L'arc long gallois tire vite et loin.",
+        "Cavalerie lourde": "L'arbalète est l'arme des mercenaires génois, côté français.",
+        "Poliorcétique": "Le canon apparaît timidement, sans décider la bataille.",
+        "Navigation": "Les armes à feu portatives n'existent pas encore."
+      }
+    },
+    {
+      "question": "Quelle possession anglaise est au cœur du conflit avec la France ?",
+      "options": [
+        "La Guyenne",
+        "La Normandie",
+        "La Bretagne",
+        "La Bourgogne"
+      ],
+      "answer": 0,
+      "evidence": "L'enjeu sous-jacent du conflit est sa revendication de possession en pleine souveraineté de la Guyenne.",
+      "kind": "place",
+      "why": {
+        "La Guyenne": "La Guyenne, tenue en fief, est l'enjeu juridique du conflit.",
+        "La Normandie": "La Normandie est conquise en 1417-1419.",
+        "La Bretagne": "La Bretagne reste un duché autonome.",
+        "La Bourgogne": "La Bourgogne s'allie aux Anglais en 1419."
+      }
+    },
+    {
+      "question": "Quel est le but de la troisième chevauchée d'Édouard III en 1346 ?",
+      "options": [
+        "Piller les provinces françaises",
+        "Prendre l’Aquitaine",
+        "Débarquer en Bretagne",
+        "Soutenir la Bourgogne"
+      ],
+      "answer": 0,
+      "evidence": "En 1346, Édouard III entreprend une troisième chevauchée ayant pour but de piller les provinces françaises proches de la Manche.",
+      "kind": "person",
+      "why": {
+        "Piller les provinces françaises": "Il descend de Philippe le Bel par sa mère, ce qui fonde sa revendication.",
+        "Prendre l’Aquitaine": "Philippe VI est son cousin, roi de France.",
+        "Débarquer en Bretagne": "Charles V est son adversaire, plus tard.",
+        "Soutenir la Bourgogne": "Louis IX est son arrière-arrière-grand-père."
+      }
+    }
+  ]
+}

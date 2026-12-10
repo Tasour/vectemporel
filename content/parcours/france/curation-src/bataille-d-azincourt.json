@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année se déroule la bataille d'Azincourt ?",
+      "o": [
+        "1415",
+        "1346",
+        "1431",
+        "1429"
+      ],
+      "a": 0,
+      "e": "se déroule le 25 octobre 1415 près du village d'Azincourt",
+      "kind": "date",
+      "w": [
+        "1415 : défaite française au cœur de la guerre de Cent Ans.",
+        "1346 : c'est Crécy.",
+        "1431 : c'est la mort de Jeanne d'Arc.",
+        "1429 : c'est la délivrance d'Orléans."
+      ]
+    },
+    {
+      "q": "Quel roi d'Angleterre commande à Azincourt ?",
+      "o": [
+        "Henri V",
+        "Édouard III",
+        "Richard II",
+        "Henri VI"
+      ],
+      "a": 0,
+      "e": "à l'armée du roi d'Angleterre Henri V",
+      "kind": "person",
+      "w": [
+        "Henri V, vainqueur d'Azincourt, meurt en 1422.",
+        "Édouard III combat à Crécy, en 1346.",
+        "Richard II règne jusqu'en 1399.",
+        "Henri VI est son fils, enfant à sa mort."
+      ]
+    },
+    {
+      "q": "Combien d'hommes compte l'armée française à Azincourt ?",
+      "o": [
+        "Environ 10000",
+        "Environ 5000",
+        "Environ 20000",
+        "Environ 30000"
+      ],
+      "a": 0,
+      "e": "Les troupes françaises, fortes d'environ 10000 hommes",
+      "kind": "number",
+      "w": [
+        "Environ 10000 Français, supérieurs en nombre.",
+        "Environ 5000 serait inférieur à l'armée anglaise.",
+        "Environ 20000 double l'effectif réel.",
+        "Environ 30000 est très au-dessus des estimations."
+      ]
+    },
+    {
+      "q": "Où l'armée anglaise débarque-t-elle en 1415 ?",
+      "o": [
+        "Chef-de-Caux",
+        "Saint-Vaast-la-Hougue",
+        "Calais",
+        "Boulogne"
+      ],
+      "a": 0,
+      "e": "L'armée anglaise débarque le 13 au lieu-dit « Chef-de-Caux », près de la ville d'Harfleur",
+      "kind": "place",
+      "w": [
+        "Chef-de-Caux, près d'Harfleur, en Normandie.",
+        "Saint-Vaast-la-Hougue est le débarquement de 1346.",
+        "Calais est déjà anglaise depuis 1347.",
+        "Boulogne est attaquée sans succès en 1346-1347."
+      ]
+    },
+    {
+      "q": "Quelle ville Henri V prend-il après un mois de siège ?",
+      "o": [
+        "Harfleur",
+        "Rouen",
+        "Caen",
+        "Cherbourg"
+      ],
+      "a": 0,
+      "e": "près de la ville d'Harfleur qu'elle parvient à prendre au bout d'un mois de siège",
+      "kind": "place",
+      "w": [
+        "Harfleur donne aux Anglais une tête de pont en Normandie.",
+        "Rouen tombe en 1419, après un long siège.",
+        "Caen est prise en 1417.",
+        "Cherbourg résiste plus longtemps."
+      ]
+    },
+    {
+      "q": "Quel roi de France est absent d'Azincourt pour cause de maladie mentale ?",
+      "o": [
+        "Charles VI",
+        "Charles VII",
+        "Jean II",
+        "Philippe VI"
+      ],
+      "a": 0,
+      "e": "Charles VI, absent car alors atteint d'une maladie mentale",
+      "kind": "person",
+      "w": [
+        "Charles VI, sujet à des crises, ne commande pas.",
+        "Charles VII est son fils, encore dauphin.",
+        "Jean II est prisonnier depuis Poitiers, en 1356.",
+        "Philippe VI est mort en 1350."
+      ]
+    },
+    {
+      "q": "Comment se conclut la bataille d'Azincourt ?",
+      "o": [
+        "Victoire inattendue et écrasante",
+        "Victoire française",
+        "Retraite anglaise",
+        "Trêve négociée"
+      ],
+      "a": 0,
+      "e": "se conclut par la victoire inattendue et écrasante des armées anglaises d'Henri V",
+      "kind": "event",
+      "w": [
+        "Les Anglais, inférieurs en nombre, écrasent la chevalerie française.",
+        "La France perd l'essentiel de son armée.",
+        "Les Anglais restent maîtres du terrain.",
+        "Aucune trêve n'est conclue sur le champ de bataille."
+      ]
+    },
+    {
+      "q": "Qui brise la cavalerie lourde française à Azincourt ?",
+      "o": [
+        "Les archers anglais et gallois",
+        "Les chevaliers bourguignons",
+        "Les mercenaires génois",
+        "L'artillerie française"
+      ],
+      "a": 0,
+      "e": "est transpercée par les archers anglais et gallois, équipés de grands arcs à très longue portée",
+      "kind": "person",
+      "w": [
+        "Les archers à grand arc tirent à longue portée.",
+        "Les Bourguignons sont alliés des Anglais, mais absents ici.",
+        "Les Génois servent plutôt le roi de France.",
+        "L'artillerie française est encore marginale."
+      ]
+    },
+    {
+      "q": "Quelle figure française est rendue possible par la défaite d'Azincourt ?",
+      "o": [
+        "Jeanne d'Arc",
+        "Bertrand du Guesclin",
+        "Charles V",
+        "La Hire"
+      ],
+      "a": 0,
+      "e": "La défaite est, en réaction, une cause majeure de l'épopée de Jeanne d'Arc",
+      "kind": "person",
+      "w": [
+        "Jeanne d'Arc relance la résistance à partir de 1429.",
+        "Du Guesclin meurt en 1380, avant Azincourt.",
+        "Charles V règne de 1364 à 1380.",
+        "La Hire combat avec Jeanne, mais la relance vient d'elle."
+      ]
+    },
+    {
+      "q": "Quel dramaturge célèbre la victoire anglaise d'Azincourt ?",
+      "o": [
+        "Shakespeare",
+        "Racine",
+        "Corneille",
+        "Marlowe"
+      ],
+      "a": 0,
+      "e": "cette bataille reste l'une des victoires les plus célébrées, notamment par William Shakespeare dans Henri V",
+      "kind": "person",
+      "w": [
+        "Shakespeare écrit Henri V vers 1599.",
+        "Racine écrit des tragédies au XVIIe siècle.",
+        "Corneille écrit Le Cid en 1637.",
+        "Marlowe est contemporain de Shakespeare, sans pièce sur Azincourt."
+      ]
+    }
+  ]
+}

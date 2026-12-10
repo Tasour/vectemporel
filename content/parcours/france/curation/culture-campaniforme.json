@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "question": "D'où vient le nom de la culture campaniforme ?",
+      "options": [
+        "En forme typique de cloche",
+        "Village éponyme",
+        "Peuple antique",
+        "Type de hache"
+      ],
+      "answer": 0,
+      "evidence": "Elle doit son nom aux gobelets céramiques en forme typique de cloche retrouvés dans les sépultures.",
+      "kind": "concept",
+      "why": {
+        "En forme typique de cloche": "Les vases en cloche renversée donnent le nom à la culture.",
+        "Village éponyme": "Aucun village ne porte ce nom.",
+        "Peuple antique": "Aucun peuple antique n'est appelé campaniforme.",
+        "Type de hache": "La hache n'est pas en cause."
+      }
+    },
+    {
+      "question": "Quelle période couvre la culture campaniforme ?",
+      "options": [
+        "Chalcolithique et une partie du Bronze ancien",
+        "Paléolithique",
+        "Hallstatt",
+        "Moyen Âge"
+      ],
+      "answer": 0,
+      "evidence": "couvrant le Chalcolithique et une partie du Bronze ancien européen",
+      "kind": "event",
+      "why": {
+        "Chalcolithique et une partie du Bronze ancien": "Chalcolithique et début du Bronze ancien.",
+        "Paléolithique": "Le Paléolithique est bien antérieur.",
+        "Hallstatt": "Hallstatt est le premier âge du fer.",
+        "Moyen Âge": "Le Moyen Âge commence en 476."
+      }
+    },
+    {
+      "question": "Où les analyses génétiques situent-elles l'origine de la culture campaniforme ?",
+      "options": [
+        "À l'est de l'Europe centrale",
+        "Au Portugal",
+        "En Bretagne",
+        "En Italie du Sud"
+      ],
+      "answer": 0,
+      "evidence": "semblent montrer une origine unique de la culture campaniforme à l'est de l'Europe centrale dans une population issue des migrations de la culture Yamna",
+      "kind": "place",
+      "why": {
+        "À l'est de l'Europe centrale": "L'est de l'Europe centrale, lié aux migrations Yamna.",
+        "Au Portugal": "Le Portugal est l'ancienne hypothèse des vases les plus anciens.",
+        "En Bretagne": "La Bretagne est une zone de diffusion.",
+        "En Italie du Sud": "L'Italie du Sud est hors de cette origine."
+      }
+    },
+    {
+      "question": "De quelle culture sont issues les populations à l'origine du Campaniforme ?",
+      "options": [
+        "La culture Yamna",
+        "La culture de Hallstatt",
+        "La culture de La Tène",
+        "La culture rubanée"
+      ],
+      "answer": 0,
+      "evidence": "dans une population issue des migrations de la culture Yamna",
+      "kind": "person",
+      "why": {
+        "La culture Yamna": "Les migrations Yamna viennent des steppes pontiques.",
+        "La culture de Hallstatt": "Hallstatt est une culture du fer.",
+        "La culture de La Tène": "La Tène est la seconde période celtique.",
+        "La culture rubanée": "La culture rubanée est néolithique ancien."
+      }
+    },
+    {
+      "question": "Combien de tombes campaniformes sont connues dans l'Ouest de la France ?",
+      "options": [
+        "Près de 300",
+        "Une dizaine",
+        "Mille",
+        "Trois"
+      ],
+      "answer": 0,
+      "evidence": "Dans l'Ouest de la France où plus de 100 sites domestiques et près de 300 tombes campaniformes sont connus",
+      "kind": "number",
+      "why": {
+        "Près de 300": "Près de 300 tombes identifiées.",
+        "Une dizaine": "Une dizaine serait très en dessous.",
+        "Mille": "Mille dépasse les inventaires.",
+        "Trois": "Trois n'a aucun fondement."
+      }
+    },
+    {
+      "question": "Quelle innovation alimentaire révèle l'ADN campaniforme ?",
+      "options": [
+        "La persistance de la lactase",
+        "La consommation de blé",
+        "L'usage du sel",
+        "La conservation du poisson"
+      ],
+      "answer": 0,
+      "evidence": "est identifiée la première apparition en Europe centrale de l'allèle de la persistance de la lactase",
+      "kind": "concept",
+      "why": {
+        "La persistance de la lactase": "Digérer le lait à l'âge adulte devient un avantage.",
+        "La consommation de blé": "Le blé est cultivé dès le Néolithique.",
+        "L'usage du sel": "Le sel est utilisé bien avant.",
+        "La conservation du poisson": "La conservation du poisson n'est pas en cause."
+      }
+    },
+    {
+      "question": "Où les plus anciens vases campaniformes ont-ils longtemps été datés ?",
+      "options": [
+        "Au Portugal",
+        "En Autriche",
+        "En Bretagne",
+        "En Hongrie"
+      ],
+      "answer": 0,
+      "evidence": "les vases campaniformes les plus anciens, datés au radiocarbone de -2800 à -2500, avaient été retrouvés au Portugal",
+      "kind": "place",
+      "why": {
+        "Au Portugal": "Le Portugal a longtemps fourni les plus anciens vases.",
+        "En Autriche": "L'Autriche relève de Hallstatt.",
+        "En Bretagne": "La Bretagne est une zone de diffusion.",
+        "En Hongrie": "La Hongrie est au cœur de la plaine danubienne."
+      }
+    },
+    {
+      "question": "Comment la culture campaniforme se diffuse-t-elle en Europe ?",
+      "options": [
+        "Par migration importante de populations",
+        "Par le commerce seul",
+        "Par conquête militaire unique",
+        "Par diffusion religieuse"
+      ],
+      "answer": 0,
+      "evidence": "Cette culture se diffuse ensuite dans toute l'Europe centrale et occidentale par migration importante de populations.",
+      "kind": "concept",
+      "why": {
+        "Par migration importante de populations": "Des populations entières se déplacent.",
+        "Par le commerce seul": "Le commerce seul n'explique pas l'ADN.",
+        "Par conquête militaire unique": "Aucune conquête unique n'est attestée.",
+        "Par diffusion religieuse": "La diffusion religieuse n'est pas l'explication retenue."
+      }
+    },
+    {
+      "question": "Quel autre nom désigne les vases campaniformes ?",
+      "options": [
+        "Caliciformes",
+        "Céramiques rubanées",
+        "Vases cordés",
+        "Tessons"
+      ],
+      "answer": 0,
+      "evidence": "qui furent ainsi baptisés « campaniformes » ou « caliciformes »",
+      "kind": "concept",
+      "why": {
+        "Caliciformes": "« Caliciformes » vient du calice, forme de coupe.",
+        "Céramiques rubanées": "La céramique rubanée est néolithique.",
+        "Vases cordés": "Les vases cordés sont une autre culture.",
+        "Tessons": "Un tesson est un fragment de poterie."
+      }
+    },
+    {
+      "question": "Pourquoi l'étude du Campaniforme est-elle complexe ?",
+      "options": [
+        "Son développement dans l’espace et dans le temps",
+        "Le manque de sépultures",
+        "Le manque de céramiques",
+        "Des textes contradictoires"
+      ],
+      "answer": 0,
+      "evidence": "L'origine et la diffusion de la culture campaniforme demeurent un phénomène fort complexe en raison de son développement dans l'espace et dans le temps.",
+      "kind": "concept",
+      "why": {
+        "Son développement dans l’espace et dans le temps": "Le phénomène couvre un vaste espace sur plusieurs siècles.",
+        "Le manque de sépultures": "Les sépultures sont nombreuses au contraire.",
+        "Le manque de céramiques": "Les céramiques sont abondantes.",
+        "Des textes contradictoires": "Aucun texte n'existe pour cette période."
+      }
+    }
+  ]
+}

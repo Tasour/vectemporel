@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelle charte fonde la monarchie constitutionnelle en 1814 ?",
+      "o": [
+        "La Charte de 1814",
+        "La Charte de 1830",
+        "La Constitution de l'an VIII",
+        "La Constitution de 1848"
+      ],
+      "a": 0,
+      "e": "dans le cadre d'une monarchie constitutionnelle énoncée dans la Charte de 1814",
+      "kind": "concept",
+      "w": [
+        "La Charte de 1814 organise la Restauration.",
+        "La Charte de 1830 adapte la précédente.",
+        "La Constitution de l'an VIII fonde le Consulat.",
+        "La Constitution de 1848 fonde la IIe République."
+      ]
+    },
+    {
+      "q": "Quel roi octroie la Charte de 1814 ?",
+      "o": [
+        "Louis XVIII",
+        "Charles X",
+        "Louis-Philippe",
+        "Napoléon Ier"
+      ],
+      "a": 0,
+      "e": "octroyée par le nouveau roi de France Louis XVIII au peuple français",
+      "kind": "person",
+      "w": [
+        "Louis XVIII règne de 1814 à 1824.",
+        "Charles X lui succède en 1824.",
+        "Louis-Philippe règne à partir de 1830.",
+        "Napoléon est vaincu en 1815."
+      ]
+    },
+    {
+      "q": "Quelle période interrompt la Première Restauration ?",
+      "o": [
+        "Les Cent-Jours",
+        "La Fronde",
+        "La Terreur",
+        "La Commune"
+      ],
+      "a": 0,
+      "e": "Cette période est interrompue par les Cent-Jours du 20 mars au 8 juillet 1815",
+      "kind": "event",
+      "w": [
+        "Les Cent-Jours ramènent Napoléon au pouvoir.",
+        "La Fronde date du XVIIe siècle.",
+        "La Terreur date de 1793.",
+        "La Commune date de 1871."
+      ]
+    },
+    {
+      "q": "Quelle monarchie succède à la Restauration en 1830 ?",
+      "o": [
+        "La monarchie de Juillet",
+        "La Deuxième République",
+        "Le Second Empire",
+        "La Troisième République"
+      ],
+      "a": 0,
+      "e": "Cette dernière sera suivie par la monarchie de Juillet de 1830 à 1848",
+      "kind": "event",
+      "w": [
+        "La monarchie de Juillet porte Louis-Philippe au trône.",
+        "La Deuxième République arrive en 1848.",
+        "Le Second Empire commence en 1852.",
+        "La Troisième République naît en 1870."
+      ]
+    },
+    {
+      "q": "De quelle branche Louis-Philippe est-il issu ?",
+      "o": [
+        "Les Orléans",
+        "Les Bourbons directs",
+        "Les Bonaparte",
+        "Les Valois"
+      ],
+      "a": 0,
+      "e": "issu pour sa part d'une branche cadette de la maison de Bourbon, les Orléans",
+      "kind": "person",
+      "w": [
+        "Les Orléans forment la branche cadette des Bourbons.",
+        "Les Bourbons directs règnent de 1814 à 1830.",
+        "Les Bonaparte arrivent en 1852.",
+        "Les Valois s'éteignent en 1589."
+      ]
+    },
+    {
+      "q": "Quelle charte limite le pouvoir royal en 1830 ?",
+      "o": [
+        "Charte de 1830",
+        "La Charte de 1814",
+        "Le sénatus-consulte de 1804",
+        "La Constitution de 1791"
+      ],
+      "a": 0,
+      "e": "également limitée par la nouvelle Charte de 1830",
+      "kind": "concept",
+      "w": [
+        "La Charte de 1830 élargit les libertés.",
+        "La Charte de 1814 est celle que Louis XVIII octroie.",
+        "Le sénatus-consulte instaure l'Empire.",
+        "La Constitution de 1791 est la première monarchie constitutionnelle."
+      ]
+    },
+    {
+      "q": "Quels équilibres la Restauration expérimente-t-elle ?",
+      "o": [
+        "Monarchie et du parlementarisme",
+        "République et Empire",
+        "Fédéralisme et jacobinisme",
+        "État laïc et Église d’État"
+      ],
+      "a": 0,
+      "e": "une époque d'expérimentation des équilibres possibles entre les régimes politiques de la monarchie et du parlementarisme",
+      "kind": "concept",
+      "w": [
+        "Le roi gouverne avec des assemblées.",
+        "La République n'est pas en cause.",
+        "Le fédéralisme relève de 1793.",
+        "La laïcité n'est pas le sujet."
+      ]
+    },
+    {
+      "q": "Quel régime politique revient en France en 1814 ?",
+      "o": [
+        "La monarchie",
+        "La république",
+        "Le consulat",
+        "Le directoire"
+      ],
+      "a": 0,
+      "e": "correspondant à la restauration de la monarchie en tant que régime politique en France",
+      "kind": "concept",
+      "w": [
+        "Les Bourbons retrouvent le trône.",
+        "La république n'existe plus depuis 1804.",
+        "Le consulat s'achève en 1804.",
+        "Le directoire s'achève en 1799."
+      ]
+    },
+    {
+      "q": "Quel contexte international accompagne la Restauration ?",
+      "o": [
+        "paix à peine retrouvée",
+        "Une guerre mondiale",
+        "Une révolution européenne",
+        "Une famine générale"
+      ],
+      "a": 0,
+      "e": "dans un contexte international de paix à peine retrouvée",
+      "kind": "concept",
+      "w": [
+        "La paix sort de vingt ans de guerres.",
+        "Aucune guerre mondiale n'a lieu.",
+        "Aucune révolution européenne ne suit 1815.",
+        "Aucune famine générale n'est signalée."
+      ]
+    },
+    {
+      "q": "Quels bouleversements marquent l'époque de la Restauration ?",
+      "o": [
+        "Révolution industrielle",
+        "Réforme",
+        "Fronde",
+        "Renaissance"
+      ],
+      "a": 0,
+      "e": "La révolution industrielle provoque des bouleversements économiques et sociaux profonds",
+      "kind": "concept",
+      "w": [
+        "L'industrialisation transforme les villes.",
+        "La Réforme date du XVIe siècle.",
+        "La Fronde date de 1648.",
+        "La Renaissance date du XVIe siècle."
+      ]
+    }
+  ]
+}

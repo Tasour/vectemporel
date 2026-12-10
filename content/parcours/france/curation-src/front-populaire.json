@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année le Front populaire se forme-t-il ?",
+      "o": [
+        "1936",
+        "1934",
+        "1938",
+        "1940"
+      ],
+      "a": 0,
+      "e": "une coalition politique de gauche qui a été formée en vue des élections législatives de 1936",
+      "kind": "date",
+      "w": [
+        "1936 : victoire aux législatives.",
+        "1934 : émeutes du 6 février.",
+        "1938 : fin du Front populaire.",
+        "1940 : défaite et armistice."
+      ]
+    },
+    {
+      "q": "Quel parti est au centre de la coalition du Front populaire ?",
+      "o": [
+        "Parti radical",
+        "Croix-de-Feu",
+        "Action française",
+        "Fédération républicaine"
+      ],
+      "a": 0,
+      "e": "autour du Parti radical, de la Section française de l'Internationale ouvrière (SFIO) et du Parti communiste",
+      "kind": "person",
+      "w": [
+        "Trois partis de gauche s'unissent.",
+        "La droite n'y participe pas.",
+        "Les Croix-de-Feu sont une ligue d'extrême droite.",
+        "Les communistes soutiennent sans participer au gouvernement."
+      ]
+    },
+    {
+      "q": "Qui dirige le premier gouvernement du Front populaire ?",
+      "o": [
+        "Léon Blum",
+        "Camille Chautemps",
+        "Édouard Daladier",
+        "Maurice Thorez"
+      ],
+      "a": 0,
+      "e": "Le premier est dirigé par le socialiste Léon Blum",
+      "kind": "person",
+      "w": [
+        "Blum gouverne de juin 1936 à juin 1937.",
+        "Chautemps dirige deux gouvernements ensuite.",
+        "Daladier gouverne après 1938.",
+        "Thorez dirige le Parti communiste."
+      ]
+    },
+    {
+      "q": "Combien de gouvernements le Front populaire donne-t-il ?",
+      "o": [
+        "Quatre",
+        "Un",
+        "Deux",
+        "Six"
+      ],
+      "a": 0,
+      "e": "elle donne naissance à quatre gouvernements entre juin 1936 et avril 1938",
+      "kind": "number",
+      "w": [
+        "Quatre gouvernements en vingt-deux mois.",
+        "Un seul serait trop peu.",
+        "Deux sous-estime la succession.",
+        "Six dépasse la réalité."
+      ]
+    },
+    {
+      "q": "Quel mouvement accompagne la victoire de 1936 ?",
+      "o": [
+        "Un large mouvement de grève",
+        "Une insurrection armée",
+        "Un coup d'État",
+        "Une campagne électorale"
+      ],
+      "a": 0,
+      "e": "elle suscite en soutien un large mouvement de grève dans les usines en mai 1936",
+      "kind": "event",
+      "w": [
+        "Les grèves avec occupation soutiennent le nouveau gouvernement.",
+        "Aucune insurrection armée n'a lieu.",
+        "Aucun coup d'État n'est tenté.",
+        "La campagne électorale est terminée."
+      ]
+    },
+    {
+      "q": "Quels accords accompagnent les réformes sociales ?",
+      "o": [
+        "accords de Matignon",
+        "Les accords de Munich",
+        "Les accords de Grenelle",
+        "Les accords de Bretton Woods"
+      ],
+      "a": 0,
+      "e": "le gouvernement nouvellement formé appuie alors, par la négociation des accords de Matignon",
+      "kind": "event",
+      "w": [
+        "Matignon, en juin 1936, lie patronat et syndicats.",
+        "Munich date de 1938.",
+        "Grenelle date de 1968.",
+        "Bretton Woods date de 1944."
+      ]
+    },
+    {
+      "q": "Quelle durée du travail les accords instaurent-ils ?",
+      "o": [
+        "40 heures par semaine",
+        "48 heures par semaine",
+        "35 heures par semaine",
+        "60 heures par semaine"
+      ],
+      "a": 0,
+      "e": "comme la réduction du temps de travail à 40 heures par semaine",
+      "kind": "number",
+      "w": [
+        "40 heures, une conquête de 1936.",
+        "48 heures était la durée précédente.",
+        "35 heures date de 2000.",
+        "60 heures correspond au XIXe siècle."
+      ]
+    },
+    {
+      "q": "Combien de semaines de congés payés sont créées ?",
+      "o": [
+        "Deux",
+        "Une",
+        "Quatre",
+        "Six"
+      ],
+      "a": 0,
+      "e": "ou la création de deux semaines de congés payés",
+      "kind": "number",
+      "w": [
+        "Deux semaines en 1936.",
+        "Une seule est insuffisant.",
+        "Quatre viendra plus tard.",
+        "Six n'existe pas à cette date."
+      ]
+    },
+    {
+      "q": "Quel effet la victoire du Front populaire produit-elle sur la bourgeoisie ?",
+      "o": [
+        "Un choc",
+        "Une indifférence",
+        "Un ralliement massif",
+        "Une joie"
+      ],
+      "a": 0,
+      "e": "La victoire du Front populaire aux élections est un choc pour une grande partie de la bourgeoisie.",
+      "kind": "concept",
+      "w": [
+        "Une partie de la bourgeoisie s'inquiète.",
+        "L'indifférence est démentie par les faits.",
+        "Le ralliement est minoritaire.",
+        "La joie est du côté des grévistes."
+      ]
+    },
+    {
+      "q": "Les communistes participent-ils au gouvernement ?",
+      "o": [
+        "les soutiennent",
+        "Ils y participent",
+        "Ils les dirigent",
+        "Ils s’y opposent"
+      ],
+      "a": 0,
+      "e": "Les communistes les soutiennent mais n'y participent pas.",
+      "kind": "concept",
+      "w": [
+        "Ils soutiennent sans entrer au gouvernement.",
+        "Aucun ministre communiste n'y siège.",
+        "Blum, socialiste, dirige.",
+        "Ils ne s'y opposent pas."
+      ]
+    }
+  ]
+}

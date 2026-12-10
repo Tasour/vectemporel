@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "D'où vient le nom de la culture campaniforme ?",
+      "o": [
+        "En forme typique de cloche",
+        "Village éponyme",
+        "Peuple antique",
+        "Type de hache"
+      ],
+      "a": 0,
+      "e": "Elle doit son nom aux gobelets céramiques en forme typique de cloche retrouvés dans les sépultures.",
+      "kind": "concept",
+      "w": [
+        "Les vases en cloche renversée donnent le nom à la culture.",
+        "Aucun village ne porte ce nom.",
+        "Aucun peuple antique n'est appelé campaniforme.",
+        "La hache n'est pas en cause."
+      ]
+    },
+    {
+      "q": "Quelle période couvre la culture campaniforme ?",
+      "o": [
+        "Chalcolithique et une partie du Bronze ancien",
+        "Paléolithique",
+        "Hallstatt",
+        "Moyen Âge"
+      ],
+      "a": 0,
+      "e": "couvrant le Chalcolithique et une partie du Bronze ancien européen",
+      "kind": "event",
+      "w": [
+        "Chalcolithique et début du Bronze ancien.",
+        "Le Paléolithique est bien antérieur.",
+        "Hallstatt est le premier âge du fer.",
+        "Le Moyen Âge commence en 476."
+      ]
+    },
+    {
+      "q": "Où les analyses génétiques situent-elles l'origine de la culture campaniforme ?",
+      "o": [
+        "À l'est de l'Europe centrale",
+        "Au Portugal",
+        "En Bretagne",
+        "En Italie du Sud"
+      ],
+      "a": 0,
+      "e": "semblent montrer une origine unique de la culture campaniforme à l'est de l'Europe centrale dans une population issue des migrations de la culture Yamna",
+      "kind": "place",
+      "w": [
+        "L'est de l'Europe centrale, lié aux migrations Yamna.",
+        "Le Portugal est l'ancienne hypothèse des vases les plus anciens.",
+        "La Bretagne est une zone de diffusion.",
+        "L'Italie du Sud est hors de cette origine."
+      ]
+    },
+    {
+      "q": "De quelle culture sont issues les populations à l'origine du Campaniforme ?",
+      "o": [
+        "La culture Yamna",
+        "La culture de Hallstatt",
+        "La culture de La Tène",
+        "La culture rubanée"
+      ],
+      "a": 0,
+      "e": "dans une population issue des migrations de la culture Yamna",
+      "kind": "person",
+      "w": [
+        "Les migrations Yamna viennent des steppes pontiques.",
+        "Hallstatt est une culture du fer.",
+        "La Tène est la seconde période celtique.",
+        "La culture rubanée est néolithique ancien."
+      ]
+    },
+    {
+      "q": "Combien de tombes campaniformes sont connues dans l'Ouest de la France ?",
+      "o": [
+        "Près de 300",
+        "Une dizaine",
+        "Mille",
+        "Trois"
+      ],
+      "a": 0,
+      "e": "Dans l'Ouest de la France où plus de 100 sites domestiques et près de 300 tombes campaniformes sont connus",
+      "kind": "number",
+      "w": [
+        "Près de 300 tombes identifiées.",
+        "Une dizaine serait très en dessous.",
+        "Mille dépasse les inventaires.",
+        "Trois n'a aucun fondement."
+      ]
+    },
+    {
+      "q": "Quelle innovation alimentaire révèle l'ADN campaniforme ?",
+      "o": [
+        "La persistance de la lactase",
+        "La consommation de blé",
+        "L'usage du sel",
+        "La conservation du poisson"
+      ],
+      "a": 0,
+      "e": "est identifiée la première apparition en Europe centrale de l'allèle de la persistance de la lactase",
+      "kind": "concept",
+      "w": [
+        "Digérer le lait à l'âge adulte devient un avantage.",
+        "Le blé est cultivé dès le Néolithique.",
+        "Le sel est utilisé bien avant.",
+        "La conservation du poisson n'est pas en cause."
+      ]
+    },
+    {
+      "q": "Où les plus anciens vases campaniformes ont-ils longtemps été datés ?",
+      "o": [
+        "Au Portugal",
+        "En Autriche",
+        "En Bretagne",
+        "En Hongrie"
+      ],
+      "a": 0,
+      "e": "les vases campaniformes les plus anciens, datés au radiocarbone de -2800 à -2500, avaient été retrouvés au Portugal",
+      "kind": "place",
+      "w": [
+        "Le Portugal a longtemps fourni les plus anciens vases.",
+        "L'Autriche relève de Hallstatt.",
+        "La Bretagne est une zone de diffusion.",
+        "La Hongrie est au cœur de la plaine danubienne."
+      ]
+    },
+    {
+      "q": "Comment la culture campaniforme se diffuse-t-elle en Europe ?",
+      "o": [
+        "Par migration importante de populations",
+        "Par le commerce seul",
+        "Par conquête militaire unique",
+        "Par diffusion religieuse"
+      ],
+      "a": 0,
+      "e": "Cette culture se diffuse ensuite dans toute l'Europe centrale et occidentale par migration importante de populations.",
+      "kind": "concept",
+      "w": [
+        "Des populations entières se déplacent.",
+        "Le commerce seul n'explique pas l'ADN.",
+        "Aucune conquête unique n'est attestée.",
+        "La diffusion religieuse n'est pas l'explication retenue."
+      ]
+    },
+    {
+      "q": "Quel autre nom désigne les vases campaniformes ?",
+      "o": [
+        "Caliciformes",
+        "Céramiques rubanées",
+        "Vases cordés",
+        "Tessons"
+      ],
+      "a": 0,
+      "e": "qui furent ainsi baptisés « campaniformes » ou « caliciformes »",
+      "kind": "concept",
+      "w": [
+        "« Caliciformes » vient du calice, forme de coupe.",
+        "La céramique rubanée est néolithique.",
+        "Les vases cordés sont une autre culture.",
+        "Un tesson est un fragment de poterie."
+      ]
+    },
+    {
+      "q": "Pourquoi l'étude du Campaniforme est-elle complexe ?",
+      "o": [
+        "Son développement dans l’espace et dans le temps",
+        "Le manque de sépultures",
+        "Le manque de céramiques",
+        "Des textes contradictoires"
+      ],
+      "a": 0,
+      "e": "L'origine et la diffusion de la culture campaniforme demeurent un phénomène fort complexe en raison de son développement dans l'espace et dans le temps.",
+      "kind": "concept",
+      "w": [
+        "Le phénomène couvre un vaste espace sur plusieurs siècles.",
+        "Les sépultures sont nombreuses au contraire.",
+        "Les céramiques sont abondantes.",
+        "Aucun texte n'existe pour cette période."
+      ]
+    }
+  ]
+}

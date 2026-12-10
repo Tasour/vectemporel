@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année Léon III sacre-t-il Charlemagne empereur d'Occident ?",
+      "o": [
+        "800",
+        "795",
+        "799",
+        "816"
+      ],
+      "a": 0,
+      "e": "Il sacre l'empereur d'Occident Charlemagne en l'an 800.",
+      "kind": "date",
+      "w": [
+        "800 : le couronnement a lieu à Rome, à Noël.",
+        "795 : c'est son élection comme pape.",
+        "799 : c'est l'attaque dont il est victime.",
+        "816 : c'est sa mort."
+      ]
+    },
+    {
+      "q": "Quel titre reçoit Charlemagne lors du couronnement de l'an 800 ?",
+      "o": [
+        "Imperator Romanorum",
+        "Rex Francorum",
+        "Patricius",
+        "Augustus Caesar"
+      ],
+      "a": 0,
+      "e": "Léon III couronne Charlemagne Empereur des Romains (Imperator Romanorum) à Rome",
+      "kind": "concept",
+      "w": [
+        "Imperator Romanorum : empereur des Romains, titre impérial romain.",
+        "Rex Francorum est son titre de roi des Francs.",
+        "Patricius est un titre honorifique byzantin.",
+        "Augustus Caesar désigne les empereurs romains antiques."
+      ]
+    },
+    {
+      "q": "En quelle année Léon III devient-il pape ?",
+      "o": [
+        "795",
+        "800",
+        "799",
+        "781"
+      ],
+      "a": 0,
+      "e": "Léon III, né vers 750 et mort le à Rome, est le 96 pape de l'Église catholique, de 795 à 816",
+      "kind": "date",
+      "w": [
+        "795 : il est élu le 26 décembre, le jour de l'enterrement d'Adrien Ier.",
+        "800 : c'est le couronnement de Charlemagne.",
+        "799 : c'est l'agression dont il réchappe.",
+        "816 : c'est sa mort."
+      ]
+    },
+    {
+      "q": "Quel pape Léon III remplace-t-il en 795 ?",
+      "o": [
+        "Adrien Ier",
+        "Étienne III",
+        "Paul Ier",
+        "Serge II"
+      ],
+      "a": 0,
+      "e": "Il est élu pape le 26 décembre 795, le jour même de l'enterrement de son prédécesseur, Adrien Ier.",
+      "kind": "person",
+      "w": [
+        "Adrien Ier meurt en 795 et Léon III est élu le jour de ses funérailles.",
+        "Étienne III est pape au VIIIe siècle, avant Adrien Ier.",
+        "Paul Ier est pape de 757 à 767.",
+        "Serge II est pape au IXe siècle, après Léon III."
+      ]
+    },
+    {
+      "q": "Qui dirige l'agression contre Léon III le 25 avril 799 ?",
+      "o": [
+        "Paschalis",
+        "Campulus",
+        "Adrien Ier",
+        "Charlemagne"
+      ],
+      "a": 0,
+      "e": "Léon III subit une attaque dirigée par Paschalis, neveu d'Adrien",
+      "kind": "person",
+      "w": [
+        "Paschalis, neveu d'Adrien Ier, mène la conjuration.",
+        "Campulus est son complice, primicier de la chancellerie.",
+        "Adrien Ier est mort depuis 795.",
+        "Charlemagne est alors absent de Rome."
+      ]
+    },
+    {
+      "q": "Quels objets Léon III envoie-t-il à Charlemagne après son élection ?",
+      "o": [
+        "Clefs de la confession de saint Pierre",
+        "La couronne impériale",
+        "Le sceptre de Constantin",
+        "L'anneau du pêcheur"
+      ],
+      "a": 0,
+      "e": "il envoie à Charlemagne une lettre l'informant de son élection, les clefs de la confession de saint Pierre et le drapeau de Rome",
+      "kind": "concept",
+      "w": [
+        "Les clefs confirment la mission de gardien de la foi confiée au roi franc.",
+        "La couronne est remise à Rome, au moment du couronnement.",
+        "Le sceptre de Constantin n'existe pas comme relique envoyée.",
+        "L'anneau du pêcheur sert aux sceaux pontificaux, plus tard."
+      ]
+    },
+    {
+      "q": "Quel trésor Charlemagne partage-t-il avec le pape en réponse ?",
+      "o": [
+        "Avars",
+        "Lombards",
+        "Saxons",
+        "Byzantins"
+      ],
+      "a": 0,
+      "e": "Charlemagne rappelle qu'il est le défenseur de l'Église et joint à son message une partie du trésor pris récemment aux Avars.",
+      "kind": "concept",
+      "w": [
+        "Le butin pris aux Avars finance l'Église et le pape.",
+        "Les Lombards ont été vaincus en 774, plus tôt.",
+        "Ravenne est byzantine puis franque.",
+        "La Saxe est en cours de conquête, sans trésor comparable."
+      ]
+    },
+    {
+      "q": "Où Léon III naît-il vers 750 ?",
+      "o": [
+        "Rome",
+        "Ravenne",
+        "Naples",
+        "Milan"
+      ],
+      "a": 0,
+      "e": "Léon naît vers 750 à Rome",
+      "kind": "place",
+      "w": [
+        "Rome, dans une famille de l'aristocratie locale.",
+        "Ravenne est une ancienne capitale byzantine.",
+        "Naples reste un duché autonome.",
+        "Milan est la capitale du royaume lombard."
+      ]
+    },
+    {
+      "q": "Quelle opposition Léon III rencontre-t-il à Rome ?",
+      "o": [
+        "L'aristocratie romaine",
+        "Les moines bénédictins",
+        "Les évêques francs",
+        "Les Lombards"
+      ],
+      "a": 0,
+      "e": "il se heurte à une certaine hostilité de la part de l'aristocratie romaine",
+      "kind": "concept",
+      "w": [
+        "L'aristocratie romaine conteste son élection et son autorité.",
+        "Les moines bénédictins l'accueillent au contraire.",
+        "Les évêques francs soutiennent le pape.",
+        "Les Lombards sont vaincus depuis 774."
+      ]
+    },
+    {
+      "q": "Quelle charge Léon III exerce-t-il avant d'être élu pape ?",
+      "o": [
+        "Trésorier pontifical",
+        "Préfet de Rome",
+        "Archevêque de Ravenne",
+        "Abbé du Latran"
+      ],
+      "a": 0,
+      "e": "il est créé cardinal-prêtre au titre cardinalice de Sainte-Suzanne de Rome, et est nommé trésorier pontifical par Adrien Ier",
+      "kind": "person",
+      "w": [
+        "Il gère les finances de l'Église comme trésorier pontifical.",
+        "Le préfet de Rome est un officier civil, distinct.",
+        "Ravenne relève d'un archevêque, non de sa carrière.",
+        "Il est élevé au Latran, mais n'en est pas abbé."
+      ]
+    }
+  ]
+}

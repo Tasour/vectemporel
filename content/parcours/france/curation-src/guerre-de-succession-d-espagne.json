@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quelles années couvre la guerre de Succession d'Espagne ?",
+      "o": [
+        "1701 à 1714",
+        "1665 à 1700",
+        "1740 à 1748",
+        "1756 à 1763"
+      ],
+      "a": 0,
+      "e": "un conflit ayant opposé plusieurs puissances européennes de 1701 à 1714",
+      "kind": "event",
+      "w": [
+        "1701-1714 : treize ans de guerre européenne.",
+        "1665-1700 est la période où la question se pose.",
+        "1740-1748 est la guerre de Succession d'Autriche.",
+        "1756-1763 est la guerre de Sept Ans."
+      ]
+    },
+    {
+      "q": "Quel roi d'Espagne meurt sans descendance en 1700 ?",
+      "o": [
+        "Charles II",
+        "Philippe IV",
+        "Charles III",
+        "Ferdinand VI"
+      ],
+      "a": 0,
+      "e": "Charles II de Habsbourg (épileptique, hérédosyphilitique, stérile)",
+      "kind": "person",
+      "w": [
+        "Charles II, dernier Habsbourg d'Espagne, meurt en 1700.",
+        "Philippe IV règne au XVIIe siècle, avant lui.",
+        "Charles III règne au XVIIIe siècle, après la guerre.",
+        "Ferdinand VI règne au XVIIIe siècle."
+      ]
+    },
+    {
+      "q": "En quelle année Charles II meurt-il ?",
+      "o": [
+        "1700",
+        "1665",
+        "1697",
+        "1714"
+      ],
+      "a": 0,
+      "e": "Le 1 novembre 1700, Charles II meurt sans descendance.",
+      "kind": "date",
+      "w": [
+        "1700 : sa mort ouvre la succession.",
+        "1665 : la question se pose dès son avènement.",
+        "1697 : c'est son premier testament.",
+        "1714 : c'est la fin de la guerre."
+      ]
+    },
+    {
+      "q": "Quel prince français monte sur le trône d'Espagne ?",
+      "o": [
+        "Philippe V",
+        "Louis XIV",
+        "Philippe d'Orléans",
+        "Charles de Bourbon"
+      ],
+      "a": 0,
+      "e": "elle permit à la France d'installer un monarque français à Madrid : Philippe V",
+      "kind": "person",
+      "w": [
+        "Philippe V, petit-fils de Louis XIV, fonde les Bourbons d'Espagne.",
+        "Louis XIV reste roi de France.",
+        "Philippe d'Orléans est régent après 1715.",
+        "Charles de Bourbon est un prince autrichien, l'autre candidat."
+      ]
+    },
+    {
+      "q": "De quel roi la guerre de Succession d'Espagne est-elle la dernière grande guerre ?",
+      "o": [
+        "Louis XIV",
+        "Louis XV",
+        "Louis XIII",
+        "Louis XVI"
+      ],
+      "a": 0,
+      "e": "Dernière grande guerre de Louis XIV",
+      "kind": "person",
+      "w": [
+        "Louis XIV meurt en 1715, un an après la paix.",
+        "Louis XV est encore enfant pendant le conflit.",
+        "Louis XIII meurt en 1643.",
+        "Louis XVI règne à partir de 1774."
+      ]
+    },
+    {
+      "q": "Quelle dynastie règne encore en Espagne trois siècles plus tard ?",
+      "o": [
+        "Bourbons d'Espagne",
+        "Les Habsbourg",
+        "Les Bragance",
+        "Les Savoie"
+      ],
+      "a": 0,
+      "e": "donnèrent néanmoins naissance à la dynastie des Bourbons d'Espagne, qui règne toujours sur ce pays trois siècles plus tard",
+      "kind": "person",
+      "w": [
+        "Les Bourbons d'Espagne descendent de Philippe V.",
+        "Les Habsbourg quittent l'Espagne en 1700.",
+        "Les Bragance règnent au Portugal.",
+        "Les Savoie règnent en Italie."
+      ]
+    },
+    {
+      "q": "Quel traité de 1698 prévoit un partage de la succession ?",
+      "o": [
+        "Le traité de La Haye",
+        "Le traité d’Utrecht",
+        "Le traité de Rastatt",
+        "Le traité de Vienne"
+      ],
+      "a": 0,
+      "e": "le traité de La Haye (1698) puis le traité de Londres (1700)",
+      "kind": "event",
+      "w": [
+        "La Haye (1698) répartit la succession entre plusieurs héritiers.",
+        "Londres (1700) remplace Joseph-Ferdinand par Charles.",
+        "Utrecht (1713) conclut la guerre.",
+        "Rastatt (1714) complète la paix."
+      ]
+    },
+    {
+      "q": "Quelle famille revendique aussi le trône d'Espagne ?",
+      "o": [
+        "Habsbourg",
+        "Les Bourbons",
+        "Les Tudor",
+        "Les Médicis"
+      ],
+      "a": 0,
+      "e": "celle de France (Bourbon) et celle d'Autriche (Habsbourg)",
+      "kind": "person",
+      "w": [
+        "Les Habsbourg d'Autriche revendiquent l'héritage espagnol.",
+        "Les Bourbons sont la famille du candidat français.",
+        "Les Tudor s'éteignent en 1603.",
+        "Les Médicis ne revendiquent aucune couronne espagnole."
+      ]
+    },
+    {
+      "q": "Depuis quelle année la question de la succession d'Espagne se pose-t-elle ?",
+      "o": [
+        "1665",
+        "1700",
+        "1697",
+        "1714"
+      ],
+      "a": 0,
+      "e": "La question de la succession d'Espagne se pose depuis 1665",
+      "kind": "date",
+      "w": [
+        "1665 : avènement de Charles II, malade et sans espoir d'héritier.",
+        "1700 : c'est sa mort.",
+        "1697 : c'est son premier testament.",
+        "1714 : c'est la fin de la guerre."
+      ]
+    },
+    {
+      "q": "Quel empereur est l'oncle du roi d'Espagne Charles II ?",
+      "o": [
+        "Léopold Ier",
+        "Joseph Ier",
+        "Charles VI",
+        "Ferdinand III"
+      ],
+      "a": 0,
+      "e": "l'empereur Léopold Ier était l'oncle du roi d'Espagne",
+      "kind": "person",
+      "w": [
+        "Léopold Ier, empereur, est l'oncle de Charles II.",
+        "Joseph Ier est son fils, empereur de 1705 à 1711.",
+        "Charles VI est son second fils, candidat au trône d'Espagne.",
+        "Ferdinand III est le père de Léopold Ier."
+      ]
+    }
+  ]
+}

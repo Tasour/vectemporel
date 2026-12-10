@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "Quand la loi de séparation des Églises et de l'État est-elle adoptée ?",
+      "o": [
+        "Le 9 décembre 1905",
+        "Le 9 décembre 1801",
+        "Le 9 décembre 1901",
+        "Le 9 décembre 1919"
+      ],
+      "a": 0,
+      "e": "Adoptée le 9 décembre 1905 à l'initiative du député républicain-socialiste Aristide Briand",
+      "kind": "event",
+      "w": [
+        "9 décembre 1905 : adoption de la loi.",
+        "1801 est le Concordat.",
+        "1901 est la loi sur les associations.",
+        "1919 concerne l'Alsace-Moselle."
+      ]
+    },
+    {
+      "q": "Quel député porte la loi de séparation ?",
+      "o": [
+        "Aristide Briand",
+        "Jean Jaurès",
+        "Georges Clemenceau",
+        "Waldeck-Rousseau"
+      ],
+      "a": 0,
+      "e": "à l'initiative du député républicain-socialiste Aristide Briand",
+      "kind": "person",
+      "w": [
+        "Briand rapporte la loi et négocie son application.",
+        "Jaurès est un socialiste, non rapporteur du texte.",
+        "Clemenceau préside le Conseil en 1906.",
+        "Waldeck-Rousseau gouverne jusqu'en 1902."
+      ]
+    },
+    {
+      "q": "Quel régime la loi de 1905 abroge-t-elle ?",
+      "o": [
+        "Le régime concordataire de 1802",
+        "Le régime de 1901",
+        "Le Concordat de Bologne",
+        "La Constitution civile du clergé"
+      ],
+      "a": 0,
+      "e": "Elle abroge le régime concordataire de 1802",
+      "kind": "concept",
+      "w": [
+        "Le Concordat de 1801-1802 réglait les cultes reconnus.",
+        "La loi de 1901 régit les associations.",
+        "Bologne date de 1516.",
+        "La Constitution civile du clergé date de 1790."
+      ]
+    },
+    {
+      "q": "Quel département échappe encore à la loi de 1905 ?",
+      "o": [
+        "Alsace-Moselle",
+        "La Bretagne",
+        "La Corse",
+        "Le Pays basque"
+      ],
+      "a": 0,
+      "e": "qui est cependant resté en vigueur en Alsace-Moselle pour des raisons historiques",
+      "kind": "place",
+      "w": [
+        "L'Alsace-Moselle garde le régime concordataire.",
+        "La Bretagne est soumise à la loi.",
+        "La Corse est soumise à la loi.",
+        "Le Pays basque est soumis à la loi."
+      ]
+    },
+    {
+      "q": "Quel principe la loi de 1905 codifie-t-elle ?",
+      "o": [
+        "La laïcité",
+        "La liberté de la presse",
+        "Le droit de grève",
+        "La liberté d'association"
+      ],
+      "a": 0,
+      "e": "est une loi française codifiant la laïcité",
+      "kind": "concept",
+      "w": [
+        "La séparation définit la laïcité française.",
+        "La presse relève de la loi de 1881.",
+        "Le droit de grève date de 1864.",
+        "L'association relève de 1901."
+      ]
+    },
+    {
+      "q": "Combien de temps dure l'affrontement sur la place des Églises ?",
+      "o": [
+        "Presque vingt-cinq ans",
+        "Dix ans",
+        "Cinquante ans",
+        "Cent ans"
+      ],
+      "a": 0,
+      "e": "concluant un affrontement violent qui a opposé deux conceptions sur la place des Églises dans la société française pendant presque vingt-cinq ans",
+      "kind": "number",
+      "w": [
+        "Près de vingt-cinq ans de conflit, des années 1880 à 1905.",
+        "Cinq ans sous-estime la durée.",
+        "Cinquante ans dépasse la période.",
+        "Cent ans correspondrait à tout le XIXe siècle."
+      ]
+    },
+    {
+      "q": "Quels décrets de 1939 confirment les exceptions à la loi ?",
+      "o": [
+        "Les décrets Mandel",
+        "Les décrets Crémieux",
+        "Les décrets de 1905",
+        "Les décrets Marchandeau"
+      ],
+      "a": 0,
+      "e": "Les décrets Mandel de 1939 entérinent également l'absence de séparation dans les autres territoires",
+      "kind": "concept",
+      "w": [
+        "Mandel organise le régime des cultes dans les colonies.",
+        "Crémieux concerne les Juifs d'Algérie en 1870.",
+        "Aucun décret de 1905 n'organise ces exceptions.",
+        "Marchandeau concerne la presse, en 1939."
+      ]
+    },
+    {
+      "q": "Quel philosophe des Lumières relance la question de la séparation ?",
+      "o": [
+        "John Locke",
+        "Rousseau",
+        "Voltaire",
+        "Montesquieu"
+      ],
+      "a": 0,
+      "e": "À la suite de John Locke, les philosophes des Lumières relancent à travers l'Europe du XVIIIe siècle la question",
+      "kind": "person",
+      "w": [
+        "Locke écrit sur la tolérance religieuse.",
+        "Rousseau traite du contrat social.",
+        "Voltaire combat le fanatisme.",
+        "Montesquieu analyse les lois et les pouvoirs."
+      ]
+    },
+    {
+      "q": "Quel homme politique libéral se réconcilie avec les catholiques conservateurs ?",
+      "o": [
+        "Adolphe Thiers",
+        "Jules Ferry",
+        "Léon Gambetta",
+        "Émile Combes"
+      ],
+      "a": 0,
+      "e": "la bourgeoisie libérale incarnée par Adolphe Thiers se réconcilie avec les conservateurs catholiques",
+      "kind": "person",
+      "w": [
+        "Thiers recherche l'ordre contre la peur sociale.",
+        "Ferry organise l'école laïque.",
+        "Gambetta défend la République opportuniste.",
+        "Combes applique la loi avec fermeté."
+      ]
+    },
+    {
+      "q": "Quel effet la polarisation de la société produit-elle ?",
+      "o": [
+        "Un regain d’anticléricalisme",
+        "Une guerre civile",
+        "Une réforme électorale",
+        "Une alliance avec l’Église"
+      ],
+      "a": 0,
+      "e": "L'affaire, qui a vu l'explosion de l'antisémitisme et la polarisation de la société, conduit à un regain d'anticléricalisme à gauche.",
+      "kind": "event",
+      "w": [
+        "L'affaire Dreyfus polarise la France autour de l'armée et de l'Église.",
+        "L'affaire du collier date de 1785.",
+        "Panama éclabousse des républicains en 1892.",
+        "Les fiches concernent la franc-maçonnerie, en 1904."
+      ]
+    }
+  ]
+}

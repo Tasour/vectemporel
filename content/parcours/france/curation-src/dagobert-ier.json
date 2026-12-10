@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "De quand à quand Dagobert Ier règne-t-il sur les Francs ?",
+      "o": [
+        "De 629 à 639",
+        "De 623 à 629",
+        "De 613 à 629",
+        "De 639 à 657"
+      ],
+      "a": 0,
+      "e": "Membre de la dynastie des Mérovingiens, arrière-arrière-petit-fils de Clovis Ier, il règne sur le royaume des Francs de 629 à 639.",
+      "kind": "date",
+      "w": [
+        "De 629 à 639 : dix ans de règne sur un royaume réunifié.",
+        "De 623 à 629, il n'est que roi d'Austrasie.",
+        "613 est l'année de la réunification par Clotaire II.",
+        "De 639 à 657, c'est le règne de Clovis II, son fils."
+      ]
+    },
+    {
+      "q": "Quel roi nomme son fils roi d'Austrasie en 623 ?",
+      "o": [
+        "Clotaire II",
+        "Chilpéric Ier",
+        "Sigebert",
+        "Caribert"
+      ],
+      "a": 0,
+      "e": "Fils de Clotaire II et de son épouse Bertrude, il est nommé par son père roi d'Austrasie en 623 pour satisfaire la noblesse locale, menée par le maire du palais Pépin de Landen et l'évêque Arnoul de Metz.",
+      "kind": "person",
+      "w": [
+        "Dagobert est d'abord roi d'Austrasie, avant de régner sur tout le royaume.",
+        "Sigebert III est son fils, nommé roi d'Austrasie en 634.",
+        "Clovis II est son second fils, roi de Neustrie et Bourgogne.",
+        "Chilpéric est un roi de Neustrie du VIe siècle."
+      ]
+    },
+    {
+      "q": "Qui mène la noblesse austrasienne qui impose Dagobert en 623 ?",
+      "o": [
+        "Pépin de Landen",
+        "Charles Martel",
+        "Ébroïn",
+        "Pépin de Herstal"
+      ],
+      "a": 0,
+      "e": "Fils de Clotaire II et de son épouse Bertrude, il est nommé par son père roi d'Austrasie en 623 pour satisfaire la noblesse locale, menée par le maire du palais Pépin de Landen et l'évêque Arnoul de Metz.",
+      "kind": "person",
+      "w": [
+        "Pépin de Landen, dit l'Ancien, est maire du palais d'Austrasie.",
+        "Charles Martel est son arrière-petit-fils, au siècle suivant.",
+        "Ébroïn est maire du palais de Neustrie, après 660.",
+        "Pépin de Herstal est son descendant, maire du palais en 687."
+      ]
+    },
+    {
+      "q": "Quels territoires Dagobert acquiert-il à la mort de son père en 629 ?",
+      "o": [
+        "La Neustrie et la Bourgogne",
+        "L'Austrasie et l'Aquitaine",
+        "La Septimanie",
+        "La Provence"
+      ],
+      "a": 0,
+      "e": "À la mort de Clotaire, en 629, il acquiert la Neustrie et la Bourgogne.",
+      "kind": "place",
+      "w": [
+        "Neustrie et Bourgogne s'ajoutent à l'Austrasie qu'il gouverne déjà.",
+        "L'Austrasie est déjà sienne depuis 623.",
+        "L'Aquitaine est un duché disputé, pas un héritage direct.",
+        "La Septimanie reste wisigothe jusqu'au VIIIe siècle."
+      ]
+    },
+    {
+      "q": "Quel peuple de l'Ouest Dagobert tente-t-il de soumettre ?",
+      "o": [
+        "Bretons",
+        "Saxons",
+        "Danois",
+        "Lombards"
+      ],
+      "a": 0,
+      "e": "Devenu seul souverain à la mort de son frère Caribert II en 632, il entreprend la soumission de peuples frontaliers comme les Bretons à l'Ouest et les Gascons au Sud, et rend tributaire les Thuringiens, les Alamans et les Bavarois.",
+      "kind": "event",
+      "w": [
+        "Les Bretons, à l'ouest, résistent à son autorité.",
+        "Les Saxons sont au nord-est, au-delà du Rhin.",
+        "Les Danois sont hors de portée.",
+        "Les Lombards tiennent l'Italie."
+      ]
+    },
+    {
+      "q": "Avec quel empereur byzantin Dagobert signe-t-il un traité en 631 ?",
+      "o": [
+        "Héraclius",
+        "Justinien",
+        "Anastase",
+        "Maurice"
+      ],
+      "a": 0,
+      "e": "Il s'entoure de fonctionnaires expérimentés, tels que Éloi de Noyon et Ouen de Rouen, et développe les relations diplomatiques avec les royaumes étrangers, en signant notamment un traité de paix avec l'empereur byzantin Héraclius en 631.",
+      "kind": "person",
+      "w": [
+        "Héraclius règne à Byzance de 610 à 641.",
+        "Justinien meurt en 565, bien avant.",
+        "Anastase règne de 491 à 518.",
+        "Maurice règne de 582 à 602."
+      ]
+    },
+    {
+      "q": "Où Dagobert est-il le premier roi inhumé ?",
+      "o": [
+        "Saint-Denis",
+        "Reims",
+        "Tours",
+        "Saint-Germain-des-Prés"
+      ],
+      "a": 0,
+      "e": "Deux ans plus tard, à l'approche de la mort, il est transporté à l'abbaye de Saint-Denis, qu'il a richement doté, et s'y fait inhumer.",
+      "kind": "place",
+      "w": [
+        "Saint-Denis devient ainsi la nécropole royale.",
+        "Reims est la ville du sacre, pas une nécropole.",
+        "Tours abrite le tombeau de Martin.",
+        "Saint-Germain-des-Prés est fondé plus tard, au VIe siècle."
+      ]
+    },
+    {
+      "q": "Quel saint conseiller accompagne Dagobert dans la chanson populaire ?",
+      "o": [
+        "Éloi",
+        "Ouen",
+        "Arnoul",
+        "Remi"
+      ],
+      "a": 0,
+      "e": "Il passe à la postérité par la chanson populaire Le Bon Roi Dagobert, écrite à la fin du XVIIIe siècle, qui le met en scène aux côtés de son contemporain et proche conseiller, saint Éloi.",
+      "kind": "person",
+      "w": [
+        "Saint Éloi est orfèvre, monétaire et conseiller du roi.",
+        "Ouen est aussi un conseiller, mais la chanson ne le cite pas.",
+        "Arnoul est évêque de Metz, mort en 640.",
+        "Remi est l'évêque qui baptise Clovis."
+      ]
+    },
+    {
+      "q": "Quel fils Dagobert nomme-t-il roi d'Austrasie en 634 ?",
+      "o": [
+        "Sigebert",
+        "Clovis",
+        "Chilpéric",
+        "Clotaire"
+      ],
+      "a": 0,
+      "e": "Contraint comme son père par les exigences de l'aristocratie austrasienne, il nomme roi son fils Sigebert, alors en bas âge, en 634.",
+      "kind": "person",
+      "w": [
+        "Sigebert III reçoit l'Austrasie, encore enfant.",
+        "Clovis II reçoit la Bourgogne et la Neustrie en 636.",
+        "Chilpéric est un nom porté par d'autres rois, pas par ses fils.",
+        "Clotaire est son père, Clotaire II."
+      ]
+    },
+    {
+      "q": "Que devient le pouvoir royal après la mort de Dagobert en 639 ?",
+      "o": [
+        "Entre les mains des maires du palais",
+        "Au renforcement du roi",
+        "Au pape",
+        "À Byzance"
+      ],
+      "a": 0,
+      "e": "Déjà affaibli durant son règne, le pouvoir monarchique passe entre les mains des maires du palais à partir de sa mort, tandis que le royaume est divisé entre ses fils Sigebert III et Clovis II.",
+      "kind": "concept",
+      "w": [
+        "Les maires du palais gouvernent désormais à la place des rois.",
+        "Le pouvoir royal s'affaiblit au contraire durablement.",
+        "Le pape n'exerce aucune autorité temporelle sur les Francs.",
+        "Byzance est loin et sans prise sur le royaume franc."
+      ]
+    }
+  ]
+}

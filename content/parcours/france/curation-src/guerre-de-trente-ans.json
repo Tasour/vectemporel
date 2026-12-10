@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "q": "En quelle année débute la guerre de Trente Ans ?",
+      "o": [
+        "1618",
+        "1648",
+        "1620",
+        "1606"
+      ],
+      "a": 0,
+      "e": "La guerre de Trente Ans est une série de conflits armés qui ont déchiré l’Europe du 23 05 1618",
+      "kind": "date",
+      "w": [
+        "1618 : la défenestration de Prague déclenche le conflit.",
+        "1648 : ce sont les traités de Westphalie.",
+        "1620 : c'est la bataille de la Montagne Blanche.",
+        "1606 : c'est l'épisode de Donauwörth."
+      ]
+    },
+    {
+      "q": "Quel épisode déclenche la guerre de Trente Ans ?",
+      "o": [
+        "La défenestration de Prague",
+        "La bataille de Lützen",
+        "La paix d'Augsbourg",
+        "Le siège de Vienne"
+      ],
+      "a": 0,
+      "e": "La défenestration de Prague de 1618, épisode relativement anodin, est l'événement déclencheur du conflit",
+      "kind": "event",
+      "w": [
+        "Des émissaires sont jetés par une fenêtre du château de Prague.",
+        "Lützen est une bataille de 1632, en pleine guerre.",
+        "Augsbourg est la paix de 1555.",
+        "Vienne est assiégée par les Ottomans en 1683."
+      ]
+    },
+    {
+      "q": "Quel jour la défenestration de Prague a-t-elle lieu ?",
+      "o": [
+        "Le 23 mai 1618",
+        "Le 24 octobre 1648",
+        "Le 1er novembre 1618",
+        "Le 23 mai 1648"
+      ],
+      "a": 0,
+      "e": "Le 23 mai 1618, dans du Château de Prague",
+      "kind": "event",
+      "w": [
+        "23 mai 1618 : début conventionnel de la guerre.",
+        "24 octobre 1648 : signature des traités de Westphalie.",
+        "1er novembre 1618 : aucune date marquante.",
+        "23 mai 1648 : la guerre dure encore."
+      ]
+    },
+    {
+      "q": "Sur quoi les émissaires catholiques tombent-ils après leur chute ?",
+      "o": [
+        "Un tas d'ordures",
+        "Un tas de foin",
+        "Un fossé d'eau",
+        "Un charriot"
+      ],
+      "a": 0,
+      "e": "sans être sérieusement blessés car ils tombent sur un tas d’ordures",
+      "kind": "concept",
+      "w": [
+        "Le tas d'ordures leur sauve la vie.",
+        "Le foin n'est pas mentionné.",
+        "Un fossé d'eau n'existe pas à cet endroit.",
+        "Aucun charriot n'apparaît dans le récit."
+      ]
+    },
+    {
+      "q": "Quelle révolte constitue le cœur du déclenchement ?",
+      "o": [
+        "La révolte de Bohême",
+        "La révolte de Catalogne",
+        "La révolte des Pays-Bas",
+        "La révolte de Hongrie"
+      ],
+      "a": 0,
+      "e": "ses éléments déclencheurs sont la révolte de Bohême menée par la noblesse et l'aristocratie tchèque hussite",
+      "kind": "event",
+      "w": [
+        "La Bohême hussite se révolte contre les Habsbourg.",
+        "La Catalogne se révolte en 1640, plus tard.",
+        "Les Pays-Bas se révoltent dès 1568.",
+        "La Hongrie connaît des troubles, mais pas déclencheurs ici."
+      ]
+    },
+    {
+      "q": "Quel autre nom la guerre de Trente Ans reçoit-elle dès 1648 ?",
+      "o": [
+        "guerre allemande",
+        "La guerre de religion",
+        "La guerre de Succession",
+        "La guerre de Hollande"
+      ],
+      "a": 0,
+      "e": "elle a également été qualifiée de « guerre allemande » dès 1648",
+      "kind": "concept",
+      "w": [
+        "« Guerre allemande » : le Saint-Empire en est le théâtre central.",
+        "Les guerres de Religion françaises sont antérieures.",
+        "Une guerre de Succession suppose un héritage contesté.",
+        "La guerre de Hollande date de 1672."
+      ]
+    },
+    {
+      "q": "Quel pays ne participe pas directement à la guerre de Trente Ans ?",
+      "o": [
+        "La Russie",
+        "La France",
+        "La Suède",
+        "L'Espagne"
+      ],
+      "a": 0,
+      "e": "à l'exception de l'Angleterre et de la Russie",
+      "kind": "place",
+      "w": [
+        "La Russie reste à l'écart du conflit.",
+        "La France intervient ouvertement à partir de 1635.",
+        "La Suède intervient en 1630.",
+        "L'Espagne soutient les Habsbourg."
+      ]
+    },
+    {
+      "q": "Combien de morts la guerre provoque-t-elle ?",
+      "o": [
+        "Plusieurs millions",
+        "Quelques milliers",
+        "Une centaine de milliers",
+        "Dix millions"
+      ],
+      "a": 0,
+      "e": "Les batailles, les famines, les massacres et les maladies ont provoqué plusieurs millions de morts",
+      "kind": "number",
+      "w": [
+        "Plusieurs millions de morts, civils et militaires.",
+        "Quelques milliers sous-estiment massivement le bilan.",
+        "Une centaine de milliers correspondrait à une seule bataille.",
+        "Dix millions dépasse les estimations habituelles."
+      ]
+    },
+    {
+      "q": "Quelle puissance sort renforcée de la guerre de Trente Ans ?",
+      "o": [
+        "La France",
+        "L'Espagne",
+        "Le Saint-Empire",
+        "La Pologne"
+      ],
+      "a": 0,
+      "e": "et assis l'hégémonie de la France",
+      "kind": "concept",
+      "w": [
+        "La France devient la première puissance du continent.",
+        "L'Espagne sort durablement affaiblie.",
+        "Le Saint-Empire sort morcelé et affaibli.",
+        "La Pologne est hors du règlement principal."
+      ]
+    },
+    {
+      "q": "Dans quelle ville bavaroise des violences éclatent-elles en 1606 ?",
+      "o": [
+        "Donauwörth",
+        "Munich",
+        "Nuremberg",
+        "Augsbourg"
+      ],
+      "a": 0,
+      "e": "dégénère en violence ouverte en 1606 dans la petite ville bavaroise de Donauwörth",
+      "kind": "place",
+      "w": [
+        "Donauwörth connaît une émeute confessionnelle en 1606.",
+        "Munich est la capitale de la Bavière.",
+        "Nuremberg est une ville libre impériale.",
+        "Augsbourg est liée à la paix de 1555."
+      ]
+    }
+  ]
+}
