@@ -1,16 +1,16 @@
 # Cartographie des tests — application entière
 
 Généré par `node scripts/test-audit.mjs` le 2026-12-10.
-245 fichiers source, 357 fichiers de test.
+245 fichiers source, 362 fichiers de test.
 
 | Risque | Fichiers | Sans test | Lignes non couvertes |
 |---|---|---|---|
 | P0 | 19 | 2 | 6 |
-| P1 | 46 | 25 | 2265 |
+| P1 | 46 | 19 | 1623 |
 | P2 | 173 | 112 | 7484 |
 | P3 | 7 | 5 | 372 |
 
-Total sans test : **144** fichiers, 10127 lignes.
+Total sans test : **138** fichiers, 9485 lignes.
 
 ## Fichiers sans test, par risque
 
@@ -19,18 +19,12 @@ Total sans test : **144** fichiers, 10127 lignes.
 | P0 | `src/features/atlasPack/markersPackVersion.ts` | 3 | 1 |
 | P0 | `src/features/atlasPack/packVersion.ts` | 3 | 1 |
 | P1 | `src/features/placeTimeline/liveArticle.ts` | 270 | 2 |
-| P1 | `src/features/placeTimeline/translationCache.ts` | 262 | 12 |
 | P1 | `src/features/placeTimeline/openPlaceTimeline.ts` | 236 | 4 |
 | P1 | `src/features/placeTimeline/useArticleTranslation.ts` | 232 | 4 |
 | P1 | `src/App.tsx` | 199 | 0 |
 | P1 | `src/features/library/useLibrary.ts` | 119 | 4 |
-| P1 | `src/features/library/types.ts` | 108 | 10 |
 | P1 | `src/routes/index.tsx` | 83 | 0 |
 | P1 | `src/features/placeTimeline/offlineImages.ts` | 77 | 6 |
-| P1 | `src/features/library/downloadBundle.ts` | 72 | 4 |
-| P1 | `src/features/library/libraryApi.ts` | 71 | 5 |
-| P1 | `src/features/placeTimeline/entityAreas.ts` | 66 | 3 |
-| P1 | `src/features/placeTimeline/openReaders.ts` | 63 | 3 |
 | P1 | `src/features/placeTimeline/mapProjection.ts` | 57 | 3 |
 | P1 | `src/features/library/selection.ts` | 56 | 6 |
 | P1 | `src/main.tsx` | 55 | 0 |

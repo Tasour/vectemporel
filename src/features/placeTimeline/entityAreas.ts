@@ -31,6 +31,15 @@ async function decompress(buffer: ArrayBuffer): Promise<string> {
   return new Response(stream).text();
 }
 
+/**
+ * Vide le cache mémoire. Réservé aux tests : sans cela, un premier chargement
+ * réussi masque les scénarios d'échec suivants.
+ */
+export function resetEntityAreasCache(): void {
+  cache = null;
+  pending = null;
+}
+
 /** Charge (une fois) le fichier des aires. `null` si indisponible. */
 export async function ensureEntityAreas(): Promise<EntityAreasFile | null> {
   if (cache) return cache;
