@@ -1,0 +1,233 @@
+{
+ "moduleId": "la-royaumes",
+ "module": "Les royaumes divisés",
+ "periode": [
+  1707,
+  1893
+ ],
+ "releve": "2026-12-10",
+ "films": [],
+ "livres": [
+  {
+   "titre": "Voyage dans les royaumes de Siam, de Cambodge, de Laos et autres parties centrales de l'Indo-Chine",
+   "auteur": "Henri Mouhot",
+   "annee": 1872,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL17991769W",
+   "demande": "Voyages dans les royaumes de Siam, de Cambodge, de Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL17991769W"
+    }
+   ]
+  },
+  {
+   "titre": "A short history of Laos",
+   "auteur": "Grant Evans",
+   "annee": 2002,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1662187W",
+   "demande": "A short history of Laos",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1662187W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Laos francais",
+   "auteur": "Paul Le Boulanger, Paul Boulanger",
+   "annee": 1955,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7319260W",
+   "demande": "Histoire du Laos français",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7319260W"
+    }
+   ]
+  },
+  {
+   "titre": "Laos, et le Protectorat Français",
+   "auteur": "Charles Gosselin",
+   "annee": 2022,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL34203069W",
+   "demande": "Le Laos et le protectorat français",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL34203069W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Laos",
+   "auteur": "Levy, Paul.",
+   "annee": 1974,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3001785W",
+   "demande": "Histoire du Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3001785W"
+    }
+   ]
+  },
+  {
+   "titre": "Contribution à l'histoire du royaume de Luang Prabang =",
+   "auteur": "Saveng Phinith.",
+   "annee": 1987,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2301823W",
+   "demande": "Contribution à l'histoire du royaume de Luang Prabang",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2301823W"
+    }
+   ]
+  },
+  {
+   "titre": "Deux villes du Mékhong",
+   "auteur": "Charles Robequain",
+   "annee": 1925,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL44772770W",
+   "demande": "Deux villes du Mékhong",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL44772770W"
+    }
+   ]
+  },
+  {
+   "titre": "Les jungles moï",
+   "auteur": "Henri Maître",
+   "annee": 1912,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5204831W",
+   "demande": "Les jungles moï",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5204831W"
+    }
+   ]
+  },
+  {
+   "titre": "Au Laos et au Siam",
+   "auteur": "Marthe Bassenne",
+   "annee": 2015,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL17227635W",
+   "demande": "Au Laos et au Siam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL17227635W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Pays Lao, de la préhistoire à la République",
+   "auteur": "Saveng Phinith.",
+   "annee": 1998,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2301824W",
+   "demande": "Histoire du Pays lao, de la préhistoire à la République",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2301824W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

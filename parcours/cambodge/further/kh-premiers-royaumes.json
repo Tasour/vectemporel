@@ -1,0 +1,233 @@
+{
+ "moduleId": "kh-premiers-royaumes",
+ "module": "Les premiers royaumes",
+ "periode": [
+  50,
+  802
+ ],
+ "releve": "2026-12-10",
+ "films": [],
+ "livres": [
+  {
+   "titre": "Histoire du Cambodge depuis le 1er siècle de notre ère, d'après les inscriptions lapidaires",
+   "auteur": "Adhémard Leclère",
+   "annee": 1914,
+   "editions": 2,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL1197953W",
+   "demande": "Histoire du Cambodge depuis le 1er siècle de notre ère",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": 5
+   },
+   "score": 2.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1197953W"
+    }
+   ]
+  },
+  {
+   "titre": "Une brève histoire du Cambodge",
+   "auteur": "François Ponchaud",
+   "annee": 2007,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3784813W",
+   "demande": "Une brève histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3784813W"
+    }
+   ]
+  },
+  {
+   "titre": "Les états hindouisés d'Indochine et d'Indonésie",
+   "auteur": "George Cœdès",
+   "annee": 1948,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL4428623W",
+   "demande": "Les États hindouisés d'Indochine et d'Indonésie",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428623W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Cambodge",
+   "auteur": "Dauphin-Meunier, Achille",
+   "annee": 1961,
+   "editions": 2,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL5885730W",
+   "demande": "Histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5885730W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Cambodge",
+   "auteur": "Madeleine Giteau",
+   "annee": 1957,
+   "editions": 2,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL2554632W",
+   "demande": "Histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2554632W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire sommaire du royaume de Cambodge des origines à nos jours",
+   "auteur": "Henri Russier",
+   "annee": 1914,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7749795W",
+   "demande": "Histoire sommaire du royaume de Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7749795W"
+    }
+   ]
+  },
+  {
+   "titre": "Un aperçu de l'histoire du Cambodge",
+   "auteur": "E. Aymonier",
+   "annee": 1918,
+   "editions": 1,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL45936959W",
+   "demande": "Un aperçu de l'histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL45936959W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge",
+   "auteur": "Aymonier, Etienne Francois",
+   "annee": 1900,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5885739W",
+   "demande": "Le Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5885739W"
+    }
+   ]
+  },
+  {
+   "titre": "L'art khmer",
+   "auteur": "Jeannine Auboyer",
+   "annee": 1965,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL45227444W",
+   "demande": "L'art khmer",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL45227444W"
+    }
+   ]
+  },
+  {
+   "titre": "Hommes et histoire du Cambodge",
+   "auteur": "Samoth Sakou",
+   "annee": 2012,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL22647149W",
+   "demande": "Hommes et histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL22647149W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

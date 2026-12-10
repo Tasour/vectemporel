@@ -1,0 +1,556 @@
+{
+ "moduleId": "kh-royaume",
+ "module": "Le royaume restauré",
+ "periode": [
+  1993,
+  2026
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Les Pépites",
+   "article": "Les Pépites",
+   "annee": 2016,
+   "realisateur": "Xavier de Lauzanne",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": 4.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.4,
+   "publicDetail": {
+    "note": 4.6,
+    "votes": 1274,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=246461.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Pépites",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q27038254"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=246461.html"
+    }
+   ]
+  },
+  {
+   "titre": "Retour à Séoul",
+   "article": "Retour à Séoul",
+   "annee": 2023,
+   "realisateur": "Davy Chou",
+   "pays": "France, Belgique, Allemagne, Cambodge, Qatar, Corée du Sud, Roumanie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.1,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.2,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 1316,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=279458.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Retour à Séoul",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q112762598"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=279458.html"
+    }
+   ]
+  },
+  {
+   "titre": "Diamond Island",
+   "article": "Diamond Island",
+   "annee": 2016,
+   "realisateur": "Davy Chou",
+   "pays": "Allemagne, France, Cambodge, Thaïlande, Qatar",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.1,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 361,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=243227.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Diamond Island",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q25218457"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=243227.html"
+    }
+   ]
+  },
+  {
+   "titre": "Wish You Were Here",
+   "article": "Wish You Were Here (film, 2012)",
+   "annee": 2012,
+   "realisateur": "Kieran Darcy-Smith",
+   "pays": "Australie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.7,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.1,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 13,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=200611.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Wish You Were Here (film, 2012)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q15706385"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=200611.html"
+    }
+   ]
+  },
+  {
+   "titre": "Holy Lola",
+   "article": "Holy Lola",
+   "annee": 2004,
+   "realisateur": "Bertrand Tavernier",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 3.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 3.2,
+    "votes": 918,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=55456.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Holy Lola",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2297246"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=55456.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Artistes du théâtre brûlé",
+   "article": "Les Artistes du théâtre brûlé",
+   "annee": 2005,
+   "realisateur": "Rithy Panh",
+   "pays": "Cambodge, France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 9,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=60591.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Artistes du théâtre brûlé",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3230697"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=60591.html"
+    }
+   ]
+  },
+  {
+   "titre": "White Building",
+   "article": "White Building",
+   "annee": 2021,
+   "realisateur": "Kavich Neang",
+   "pays": "Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": 2.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.7,
+   "publicDetail": {
+    "note": 2.8,
+    "votes": 65,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=280867.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "White Building",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q108649382"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=280867.html"
+    }
+   ]
+  },
+  {
+   "titre": "City of Ghosts",
+   "article": "City of Ghosts",
+   "annee": 2002,
+   "realisateur": "Matt Dillon",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.9,
+    "public": 2.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.6,
+   "publicDetail": {
+    "note": 2.3,
+    "votes": 46,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=28790.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "City of Ghosts",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1094118"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=28790.html"
+    }
+   ]
+  },
+  {
+   "titre": "Same Same but Different",
+   "article": "Same Same but Different",
+   "annee": 2009,
+   "realisateur": "Detlev Buck",
+   "pays": "Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.8,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Same Same but Different",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q327573"
+    }
+   ]
+  },
+  {
+   "titre": "Everything Will Be OK",
+   "article": "Everything Will Be OK",
+   "annee": 2022,
+   "realisateur": "Rithy Panh",
+   "pays": "Cambodge, France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.5,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Everything Will Be OK",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q110621295"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Une brève histoire du Cambodge",
+   "auteur": "François Ponchaud",
+   "annee": 2007,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3784813W",
+   "demande": "Une brève histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3784813W"
+    }
+   ]
+  },
+  {
+   "titre": "Le procès des Khmers rouges",
+   "auteur": "Francis Deron",
+   "annee": 2009,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL13842343W",
+   "demande": "Le procès des Khmers rouges",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL13842343W"
+    }
+   ]
+  },
+  {
+   "titre": "Cambodge, drames et reconstruction",
+   "auteur": "Christophe Réveillard",
+   "annee": 2007,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL27969811W",
+   "demande": "Cambodge, drames et reconstruction",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL27969811W"
+    }
+   ]
+  },
+  {
+   "titre": "Cambodge, soigner dans les fracas de l'histoire",
+   "auteur": "Anne Yvonne Guillou",
+   "annee": 2009,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL33310767W",
+   "demande": "Cambodge, soigner dans les fracas de l'histoire",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL33310767W"
+    }
+   ]
+  },
+  {
+   "titre": "Khieu Samphan & les Khmers rouges",
+   "auteur": "Raoul Marc Jennar",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL22577638W",
+   "demande": "Khieu Samphan & les Khmers rouges",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL22577638W"
+    }
+   ]
+  },
+  {
+   "titre": "Dictionnaire des Khmers rouges",
+   "auteur": "Solomon Kane",
+   "annee": 2007,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2329865W",
+   "demande": "Dictionnaire des Khmers rouges",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2329865W"
+    }
+   ]
+  },
+  {
+   "titre": "Une histoire du Cambodge",
+   "auteur": "David Chandler",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL19067362W",
+   "demande": "Une histoire du Cambodge",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL19067362W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge de 1945 à nos jours",
+   "auteur": "Philippe Richer",
+   "annee": 2009,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL33078965W",
+   "demande": "Le Cambodge de 1945 à nos jours",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL33078965W"
+    }
+   ]
+  },
+  {
+   "titre": "Cambodge",
+   "auteur": "Christian Lechervy",
+   "annee": 1993,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL11463399W",
+   "demande": "Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL11463399W"
+    }
+   ]
+  },
+  {
+   "titre": "Le silence du bourreau",
+   "auteur": "François Bizot",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL16453992W",
+   "demande": "Le Silence du bourreau",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL16453992W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

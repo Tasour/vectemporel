@@ -1,0 +1,239 @@
+{
+ "moduleId": "th-origines",
+ "module": "Les origines",
+ "periode": [
+  -1000,
+  1238
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Pirates de Langkasuka",
+   "article": "Pirates de Langkasuka",
+   "annee": 2008,
+   "realisateur": "Nonzee Nimibutr",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": 2.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.5,
+   "publicDetail": {
+    "note": 2.4,
+    "votes": 47,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=182725.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Pirates de Langkasuka",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3122116"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=182725.html"
+    }
+   ]
+  },
+  {
+   "titre": "Legend of Sudsakorn",
+   "article": "Legend of Sudsakorn",
+   "annee": 2006,
+   "realisateur": "Krisorn Buramasing",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 2.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.4,
+   "publicDetail": {
+    "note": 2.5,
+    "votes": 19,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135074.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Legend of Sudsakorn",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q6640351"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135074.html"
+    }
+   ]
+  },
+  {
+   "titre": "Sudsakorn",
+   "article": "Sudsakorn",
+   "annee": 1979,
+   "realisateur": "Payut Ngaokrachang",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Sudsakorn",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3502948"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "A History of Thailand",
+   "auteur": "Chris Baker",
+   "annee": 2005,
+   "editions": 2,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL15102534W",
+   "demande": "A History of Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": 5
+   },
+   "score": 2.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15102534W"
+    }
+   ]
+  },
+  {
+   "titre": "The art of Sukhothai",
+   "auteur": "Carol Stratton, Miriam Scott",
+   "annee": 1981,
+   "editions": 7,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL6206709W",
+   "demande": "The art of Sukhothai",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.4,
+    "note": null
+   },
+   "score": 0.4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL6206709W"
+    }
+   ]
+  },
+  {
+   "titre": "Thailand",
+   "auteur": "David K. Wyatt",
+   "annee": 1984,
+   "editions": 6,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3438701W",
+   "demande": "Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3438701W"
+    }
+   ]
+  },
+  {
+   "titre": "Dvāravatī",
+   "auteur": "Pierre Baptiste, Thierry Zéphir",
+   "annee": 2009,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL18563793W",
+   "demande": "Dvāravatī",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL18563793W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire de l'Asie du sud-est",
+   "auteur": "Le Thanh Khoi",
+   "annee": 1967,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL13083870W",
+   "demande": "Histoire de l'Asie du Sud-Est",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL13083870W"
+    }
+   ]
+  },
+  {
+   "titre": "Contes et légendes de Thaïlande",
+   "auteur": "Jit-Kasem Sibunruang.",
+   "annee": 1969,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5244494W",
+   "demande": "Contes et légendes de Thaïlande",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5244494W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

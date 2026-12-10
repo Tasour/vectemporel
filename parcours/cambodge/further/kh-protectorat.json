@@ -1,0 +1,436 @@
+{
+ "moduleId": "kh-protectorat",
+ "module": "Le protectorat français",
+ "periode": [
+  1863,
+  1953
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Indochine",
+   "article": "Indochine (film)",
+   "annee": 1992,
+   "realisateur": "Régis Wargnier",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.1,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.8,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 1774,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=7309.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Indochine (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1130644"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=7309.html"
+    }
+   ]
+  },
+  {
+   "titre": "La 317e Section",
+   "article": "La 317e Section (film)",
+   "annee": 1964,
+   "realisateur": "Pierre Schœndœrffer",
+   "pays": "France, Espagne",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.4,
+    "notoriete": 1.3,
+    "public": 4.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 4.2,
+    "votes": 657,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5354.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La 317e Section (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1984591"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5354.html"
+    }
+   ]
+  },
+  {
+   "titre": "Diên Biên Phu",
+   "article": "Diên Biên Phu (film)",
+   "annee": 1992,
+   "realisateur": "Pierre Schœndœrffer",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.4,
+    "notoriete": 1.3,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.1,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 348,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39448.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "Tourné au Viêt Nam avec la participation de l'armée vietnamienne, qui a fourni de nombreux figurants, le film ne comporte pas d'anachronismes sérieux comme on peut souvent en voir dans certains films de guerre.",
+    "url": "https://fr.wikipedia.org/wiki/Di%C3%AAn%20Bi%C3%AAn%20Phu%20(film)"
+   },
+   "provenance": "Diên Biên Phu (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q711928"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39448.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Di%C3%AAn%20Bi%C3%AAn%20Phu%20(film)"
+    }
+   ]
+  },
+  {
+   "titre": "Deux Frères",
+   "article": "Deux Frères (film, 2004)",
+   "annee": 2004,
+   "realisateur": "Jean-Jacques Annaud",
+   "pays": "France, Royaume-Uni",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.4,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 10412,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=48229.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Deux Frères (film, 2004)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q231998"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=48229.html"
+    }
+   ]
+  },
+  {
+   "titre": "Un barrage contre le Pacifique",
+   "article": "Un barrage contre le Pacifique (film, 2008)",
+   "annee": 2008,
+   "realisateur": "Rithy Panh",
+   "pays": "France, Belgique, Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": 2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.3,
+   "publicDetail": {
+    "note": 2,
+    "votes": 445,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=125109.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Un barrage contre le Pacifique (film, 2008)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1774388"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=125109.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Voyage cinématographique de Gaston Méliès dans les Mers du Sud et en Extrême-Orient",
+   "article": "Le Voyage cinématographique de Gaston Méliès dans les Mers du Sud et en Extrême-Orient",
+   "annee": 2015,
+   "realisateur": "Raphaël Millet",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.1,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.1,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Le Voyage cinématographique de Gaston Méliès dans les Mers du Sud et en Extrême-Orient",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q22000664"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Voyage au Cambodge",
+   "auteur": "Delaporte, Louis",
+   "annee": 1880,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5885687W",
+   "demande": "Voyage au Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5885687W"
+    }
+   ]
+  },
+  {
+   "titre": "Une brève histoire du Cambodge",
+   "auteur": "François Ponchaud",
+   "annee": 2007,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3784813W",
+   "demande": "Une brève histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3784813W"
+    }
+   ]
+  },
+  {
+   "titre": "Pèlerin d'Angkor",
+   "auteur": "Pierre Loti",
+   "annee": 1996,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL136577W",
+   "demande": "Pèlerin d'Angkor",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL136577W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Cambodge",
+   "auteur": "Madeleine Giteau",
+   "annee": 1957,
+   "editions": 2,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL2554632W",
+   "demande": "Histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2554632W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Cambodge",
+   "auteur": "Dauphin-Meunier, Achille",
+   "annee": 1961,
+   "editions": 2,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL5885730W",
+   "demande": "Histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5885730W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge et la colonisation française",
+   "auteur": "Alain Forest",
+   "annee": 1980,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL733115W",
+   "demande": "Le Cambodge et la colonisation française",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL733115W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire religieuse du Cambodge",
+   "auteur": "Alain Forest",
+   "annee": 2012,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL23118246W",
+   "demande": "Histoire religieuse du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL23118246W"
+    }
+   ]
+  },
+  {
+   "titre": "Une histoire du Cambodge",
+   "auteur": "David Chandler",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL19067362W",
+   "demande": "Une histoire du Cambodge",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL19067362W"
+    }
+   ]
+  },
+  {
+   "titre": "Les jungles moï",
+   "auteur": "Henri Maître",
+   "annee": 1912,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5204831W",
+   "demande": "Les jungles moï",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5204831W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge de 1945 à nos jours",
+   "auteur": "Philippe Richer",
+   "annee": 2009,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL33078965W",
+   "demande": "Le Cambodge de 1945 à nos jours",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL33078965W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

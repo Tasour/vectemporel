@@ -1,0 +1,379 @@
+{
+ "moduleId": "th-ayutthaya",
+ "module": "Ayutthaya",
+ "periode": [
+  1351,
+  1767
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Bang Rajan",
+   "article": "Bang Rajan",
+   "annee": 2000,
+   "realisateur": "Tanit Jitnukul",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3,
+    "votes": 66,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=59900.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Bang Rajan",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q806450"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=59900.html"
+    }
+   ]
+  },
+  {
+   "titre": "Khan Kluay",
+   "article": "Khan Kluay",
+   "annee": 2006,
+   "realisateur": "Kompin Kemgumnird",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3,
+    "votes": 1,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=128910.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Khan Kluay",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3196060"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=128910.html"
+    }
+   ]
+  },
+  {
+   "titre": "Suriyothai",
+   "article": "Suriyothai",
+   "annee": 2001,
+   "realisateur": "Chatrichalerm Yukol",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 2.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.7,
+   "publicDetail": {
+    "note": 2.8,
+    "votes": 19,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=53238.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Suriyothai",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3085861"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=53238.html"
+    }
+   ]
+  },
+  {
+   "titre": "The King Maker",
+   "article": "The King Maker",
+   "annee": 2005,
+   "realisateur": "Lek Kitaparaporn",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.3,
+   "publicDetail": {
+    "note": 2,
+    "votes": 24,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=142933.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "The King Maker",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q717206"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=142933.html"
+    }
+   ]
+  },
+  {
+   "titre": "King Naresuan, le souverain du Siam",
+   "article": "King Naresuan, le souverain du Siam",
+   "annee": 2007,
+   "realisateur": "Chatrichalerm Yukol",
+   "pays": "Thaïlande",
+   "type": "série",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.6,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "King Naresuan, le souverain du Siam",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1492931"
+    }
+   ]
+  },
+  {
+   "titre": "The King of the White Elephant",
+   "article": "The King of the White Elephant",
+   "annee": 1940,
+   "realisateur": "Pridi Banomyong, Sunh Vasudhara",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.6,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "The King of the White Elephant",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q6412399"
+    }
+   ]
+  },
+  {
+   "titre": "Kunpan: Legend of the Warlord",
+   "article": "Kunpan: Legend of the Warlord",
+   "annee": 2002,
+   "realisateur": "Tanit Jitnukul",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.3,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Kunpan: Legend of the Warlord",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1424898"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "A History of Thailand",
+   "auteur": "Chris Baker",
+   "annee": 2005,
+   "editions": 2,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL15102534W",
+   "demande": "A History of Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": 5
+   },
+   "score": 2.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15102534W"
+    }
+   ]
+  },
+  {
+   "titre": "Du royaume de Siam",
+   "auteur": "Simon de La Loubère",
+   "annee": 1691,
+   "editions": 8,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL4714141W",
+   "demande": "Du royaume de Siam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.4,
+    "note": null
+   },
+   "score": 0.4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4714141W"
+    }
+   ]
+  },
+  {
+   "titre": "Ayutthaya",
+   "auteur": "Victor Kennedy, Santi Leksukhum",
+   "annee": 2000,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL18578922W",
+   "demande": "Ayutthaya",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL18578922W"
+    }
+   ]
+  },
+  {
+   "titre": "La France et le Siam",
+   "auteur": "Ch Lemire",
+   "annee": 1903,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3420110W",
+   "demande": "La France et le Siam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3420110W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire naturelle et politique du royaume de Siam",
+   "auteur": "Nicolas Gervaise",
+   "annee": 1689,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL42667328W",
+   "demande": "Histoire naturelle et politique du royaume de Siam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL42667328W"
+    }
+   ]
+  },
+  {
+   "titre": "L' Europe et le Siam du XVIe au XVIIe siècle",
+   "auteur": "Michel Jacq-Hergoualc'h",
+   "annee": 1993,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3786230W",
+   "demande": "L'Europe et le Siam du XVIe au XVIIe siècle",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3786230W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire de la Thaïlande",
+   "auteur": "Xavier Galland",
+   "annee": 1998,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2154237W",
+   "demande": "Histoire de la Thaïlande",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2154237W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

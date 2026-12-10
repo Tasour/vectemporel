@@ -1,0 +1,472 @@
+{
+ "moduleId": "th-guerre-froide",
+ "module": "La guerre froide et le développement",
+ "periode": [
+  1945,
+  1997
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Taxi Driver (film, 1977)",
+   "article": "Taxi Driver",
+   "annee": 1976,
+   "realisateur": "Martin Scorsese",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 5,
+    "public": 4.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.8,
+   "publicDetail": {
+    "note": 4.3,
+    "votes": 40470,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=308.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Taxi Driver (film, 1977)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q47221"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=308.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Larmes du tigre noir",
+   "article": "Les Larmes du tigre noir",
+   "annee": 2000,
+   "realisateur": "Wisit Sasanatieng",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 3.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.2,
+   "publicDetail": {
+    "note": 3.8,
+    "votes": 55,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33443.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Larmes du tigre noir",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3063172"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33443.html"
+    }
+   ]
+  },
+  {
+   "titre": "Monrak Transistor",
+   "article": "Monrak Transistor",
+   "annee": 2001,
+   "realisateur": "Pen-ek Ratanaruang",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.7,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.1,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 19,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=45311.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Monrak Transistor",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1540586"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=45311.html"
+    }
+   ]
+  },
+  {
+   "titre": "Dang Bireley's and Young Gangsters",
+   "article": "Dang Bireley's and Young Gangsters",
+   "annee": 1997,
+   "realisateur": "Nonzee Nimibutr",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.7,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 2,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=47474.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Dang Bireley's and Young Gangsters",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3013472"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=47474.html"
+    }
+   ]
+  },
+  {
+   "titre": "Santi-Vina",
+   "article": "Santi-Vina",
+   "annee": 1954,
+   "realisateur": "Rattana Pestonji",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.7,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 2,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=247004.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Santi-Vina",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q23641316"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=247004.html"
+    }
+   ]
+  },
+  {
+   "titre": "Siamese Outlaws",
+   "article": "Siamese Outlaws",
+   "annee": 2004,
+   "realisateur": null,
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.1,
+    "public": 2.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.5,
+   "publicDetail": {
+    "note": 2.8,
+    "votes": 2,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=175900.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Siamese Outlaws",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q13012292"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=175900.html"
+    }
+   ]
+  },
+  {
+   "titre": "Duel aux poings",
+   "article": "Duel aux poings",
+   "annee": 1971,
+   "realisateur": "Chang Cheh",
+   "pays": "Hong Kong britannique",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.6,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Duel aux poings",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q5312192"
+    }
+   ]
+  },
+  {
+   "titre": "Fun Bar Karaoke",
+   "article": "Fun Bar Karaoke",
+   "annee": 1997,
+   "realisateur": "Pen-ek Ratanaruang",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Fun Bar Karaoke",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3090853"
+    }
+   ]
+  },
+  {
+   "titre": "Le Gardien d'éléphants",
+   "article": "Le Gardien d'éléphants",
+   "annee": 1987,
+   "realisateur": "Chatrichalerm Yukol",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Le Gardien d'éléphants",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q21646376"
+    }
+   ]
+  },
+  {
+   "titre": "Angel of Bar 21",
+   "article": "Angel of Bar 21",
+   "annee": 1978,
+   "realisateur": "Euthana Mukdasanit",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.3,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Angel of Bar 21",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q13025135"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "A History of Thailand",
+   "auteur": "Chris Baker",
+   "annee": 2005,
+   "editions": 2,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL15102534W",
+   "demande": "A History of Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": 5
+   },
+   "score": 2.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15102534W"
+    }
+   ]
+  },
+  {
+   "titre": "Thailand",
+   "auteur": "David K. Wyatt",
+   "annee": 1984,
+   "editions": 6,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3438701W",
+   "demande": "Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3438701W"
+    }
+   ]
+  },
+  {
+   "titre": "L' Évolution de la Thaïlande contemporaine",
+   "auteur": "Pierre Fistié",
+   "annee": 1967,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL11271239W",
+   "demande": "L'Évolution de la Thaïlande contemporaine",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL11271239W"
+    }
+   ]
+  },
+  {
+   "titre": "Siam Mapped",
+   "auteur": "Thongchai Winichakul",
+   "annee": 2021,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL26754461W",
+   "demande": "Siam Mapped",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL26754461W"
+    }
+   ]
+  },
+  {
+   "titre": "Thaksin",
+   "auteur": "Pasuk Phongpaichit.",
+   "annee": 2004,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1023759W",
+   "demande": "Thaksin",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1023759W"
+    }
+   ]
+  },
+  {
+   "titre": "Le monde paysan thaï vu par la littérature thaïlandaise",
+   "auteur": "Prayat Nichalanont",
+   "annee": 1991,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL37123560W",
+   "demande": "Le monde paysan thaï vu par la littérature thaïlandaise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL37123560W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Musulmans de Thaïlande",
+   "auteur": "Stéphane Dovert",
+   "annee": 2002,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL9994293W",
+   "demande": "Les Musulmans de Thaïlande",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL9994293W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

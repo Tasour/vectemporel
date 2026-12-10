@@ -1,0 +1,370 @@
+{
+ "moduleId": "kh-republique-khmere",
+ "module": "La République khmère",
+ "periode": [
+  1970,
+  1975
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Apocalypse Now",
+   "article": "Apocalypse Now",
+   "annee": 1979,
+   "realisateur": "Francis Ford Coppola",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 5,
+    "public": 4.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.7,
+   "publicDetail": {
+    "note": 4.4,
+    "votes": 37759,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27061.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Apocalypse Now",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q182692"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27061.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Déchirure",
+   "article": "La Déchirure (film)",
+   "annee": 1984,
+   "realisateur": "Roland Joffé",
+   "pays": "Royaume-Uni",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.5,
+    "public": 3.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.1,
+   "publicDetail": {
+    "note": 3.9,
+    "votes": 4588,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=164.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Déchirure (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q494582"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=164.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Sommeil d'or",
+   "article": "Le Sommeil d'or",
+   "annee": 2012,
+   "realisateur": "Davy Chou",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.1,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 94,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=198666.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Sommeil d'or",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3227284"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=198666.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Temps des aveux",
+   "article": "Le Temps des aveux",
+   "annee": 2014,
+   "realisateur": "Régis Wargnier",
+   "pays": "Cambodge, France, Belgique",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": 3.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3.2,
+    "votes": 497,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=223880.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Temps des aveux",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q18170029"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=223880.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Cambodge année zéro",
+   "auteur": "François Ponchaud",
+   "annee": 1977,
+   "editions": 7,
+   "note": 4,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL3784814W",
+   "demande": "Cambodge année zéro",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.4,
+    "note": 4
+   },
+   "score": 2.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3784814W"
+    }
+   ]
+  },
+  {
+   "titre": "L' Indochine vue de Pékin",
+   "auteur": "Norodom Sihanouk Prince",
+   "annee": 1972,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL312717W",
+   "demande": "L'Indochine vue de Pékin",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL312717W"
+    }
+   ]
+  },
+  {
+   "titre": "Sihanouk, la fin des illusions",
+   "auteur": "André Tong",
+   "annee": 1972,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5885988W",
+   "demande": "Sihanouk, la fin des illusions",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5885988W"
+    }
+   ]
+  },
+  {
+   "titre": "Cambodge, an I",
+   "auteur": "Alain Ruscio",
+   "annee": 2008,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL18643380W",
+   "demande": "Cambodge, an I",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL18643380W"
+    }
+   ]
+  },
+  {
+   "titre": "La cathédrale de la rizière",
+   "auteur": "François Ponchaud",
+   "annee": 1990,
+   "editions": 2,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL3784811W",
+   "demande": "La cathédrale de la rizière",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3784811W"
+    }
+   ]
+  },
+  {
+   "titre": "UN PEUPLE ASSASSINÉ",
+   "auteur": "Barron, John",
+   "annee": 1978,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2939454W",
+   "demande": "Un peuple assassiné",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2939454W"
+    }
+   ]
+  },
+  {
+   "titre": "Prisonnier des Khmers rouges",
+   "auteur": "Norodom Sihanouk Prince",
+   "annee": 1986,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL312701W",
+   "demande": "Prisonnier des Khmers rouges",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL312701W"
+    }
+   ]
+  },
+  {
+   "titre": "Pourquoi les Khmers rouges",
+   "auteur": "Henri Locard",
+   "annee": 2013,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL23132258W",
+   "demande": "Pourquoi les Khmers rouges",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL23132258W"
+    }
+   ]
+  },
+  {
+   "titre": "Une histoire du Cambodge",
+   "auteur": "David Chandler",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL19067362W",
+   "demande": "Une histoire du Cambodge",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL19067362W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge de 1945 à nos jours",
+   "auteur": "Philippe Richer",
+   "annee": 2009,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL33078965W",
+   "demande": "Le Cambodge de 1945 à nos jours",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL33078965W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

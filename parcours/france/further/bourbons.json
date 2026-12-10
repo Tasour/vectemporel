@@ -1,0 +1,595 @@
+{
+ "moduleId": "bourbons",
+ "module": "Les Bourbons",
+ "periode": [
+  1589,
+  1789
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Les Trois Mousquetaires : D'Artagnan",
+   "article": "Les Trois Mousquetaires : D'Artagnan",
+   "annee": 2023,
+   "realisateur": "Martin Bourboulon",
+   "pays": "France, Allemagne, Espagne, Belgique",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2,
+    "public": 3.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.6,
+   "publicDetail": {
+    "note": 3.9,
+    "votes": 17654,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=288402.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "== Références historiques ==\nLes auteurs du film suivent les pas de Dumas et s'arrangent donc comme lui avec la vérité historique en parsemant leur film de quelques anachronismes par goût esthétique ou narratif.",
+    "url": "https://fr.wikipedia.org/wiki/Les%20Trois%20Mousquetaires%20%3A%20D'Artagnan"
+   },
+   "provenance": "Les Trois Mousquetaires : D'Artagnan",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q105998710"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=288402.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Les%20Trois%20Mousquetaires%20%3A%20D'Artagnan"
+    }
+   ]
+  },
+  {
+   "titre": "Ridicule",
+   "article": "Ridicule",
+   "annee": 1996,
+   "realisateur": "Patrice Leconte",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.4,
+    "notoriete": 2.4,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.5,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 3303,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=14661.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Ridicule (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q661142"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=14661.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Pacte des loups",
+   "article": "Le Pacte des loups",
+   "annee": 2001,
+   "realisateur": "Christophe Gans",
+   "pays": "France, Venezuela",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.4,
+    "notoriete": 2.9,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.5,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 27226,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27764.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "Cet anachronisme peut également être une référence.",
+    "url": "https://fr.wikipedia.org/wiki/Le%20Pacte%20des%20loups"
+   },
+   "provenance": "Le Pacte des loups",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1123891"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27764.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Le%20Pacte%20des%20loups"
+    }
+   ]
+  },
+  {
+   "titre": "Vatel",
+   "article": "Vatel (film)",
+   "annee": 2000,
+   "realisateur": "Roland Joffé",
+   "pays": "France, Belgique, Royaume-Uni",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.1,
+    "public": 2.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 2.8,
+    "votes": 510,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=24340.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Vatel (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1516553"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=24340.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Bossu",
+   "article": "Le Bossu (film, 1997)",
+   "annee": 1997,
+   "realisateur": "Philippe de Broca",
+   "pays": "France, Italie, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.4,
+    "notoriete": 1.1,
+    "public": 3.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.9,
+   "publicDetail": {
+    "note": 3.2,
+    "votes": 3005,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=8506.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Bossu (film, 1997)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2414388"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=8506.html"
+    }
+   ]
+  },
+  {
+   "titre": "Beaumarchais, l'insolent",
+   "article": "Beaumarchais, l'insolent",
+   "annee": 1996,
+   "realisateur": "Édouard Molinaro",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.4,
+    "notoriete": 0.8,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.7,
+   "publicDetail": {
+    "note": 3,
+    "votes": 855,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=14175.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Beaumarchais, l'insolent",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2293410"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=14175.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Capitaine Fracasse",
+   "article": "Le Capitaine Fracasse (film, 1961)",
+   "annee": 1961,
+   "realisateur": "Pierre Gaspard-Huit",
+   "pays": "France, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.3,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.4,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 261,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=37306.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "== Anachronisme==\nUn plan représente la cathédrale Notre-Dame de Paris.",
+    "url": "https://fr.wikipedia.org/wiki/Le%20Capitaine%20Fracasse%20(film%2C%201961)"
+   },
+   "provenance": "Le Capitaine Fracasse (film, 1961)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1527478"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=37306.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Le%20Capitaine%20Fracasse%20(film%2C%201961)"
+    }
+   ]
+  },
+  {
+   "titre": "Le roi danse",
+   "article": "Le roi danse",
+   "annee": 2000,
+   "realisateur": "Gérard Corbiau",
+   "pays": "France, Belgique, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.3,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.2,
+   "publicDetail": {
+    "note": 3,
+    "votes": 498,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=26799.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le roi danse",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q669232"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=26799.html"
+    }
+   ]
+  },
+  {
+   "titre": "Saint-Cyr",
+   "article": "Saint-Cyr (film)",
+   "annee": 2000,
+   "realisateur": "Patricia Mazuy",
+   "pays": "France, Allemagne, Belgique",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.9,
+    "public": 2.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 2.9,
+    "votes": 198,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=24536.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Saint-Cyr (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1407454"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=24536.html"
+    }
+   ]
+  },
+  {
+   "titre": "Louis, enfant roi",
+   "article": "Louis, enfant roi",
+   "annee": 1993,
+   "realisateur": "Roger Planchon",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 2.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.6,
+   "publicDetail": {
+    "note": 2.9,
+    "votes": 110,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1669.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Louis, enfant roi",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q690525"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1669.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Le bourgeois gentilhomme",
+   "auteur": "Molière",
+   "annee": 1674,
+   "editions": 63,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL83253W",
+   "demande": "Le Bourgeois gentilhomme",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 3.2,
+    "note": 5
+   },
+   "score": 4.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL83253W"
+    }
+   ]
+  },
+  {
+   "titre": "Candide",
+   "auteur": "Voltaire",
+   "annee": 1746,
+   "editions": 1080,
+   "note": 4,
+   "votes": 91,
+   "url": "https://openlibrary.org/works/OL100672W",
+   "demande": "Candide",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 4
+   },
+   "score": 4.5,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL100672W"
+    }
+   ]
+  },
+  {
+   "titre": "Manon Lescaut",
+   "auteur": "Abbé Prévost",
+   "annee": 1734,
+   "editions": 289,
+   "note": 4,
+   "votes": 4,
+   "url": "https://openlibrary.org/works/OL1132652W",
+   "demande": "Manon Lescaut",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 4
+   },
+   "score": 4.5,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1132652W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Liaisons dangereuses",
+   "auteur": "Pierre Choderlos de Laclos",
+   "annee": 1782,
+   "editions": 243,
+   "note": 3.9,
+   "votes": 17,
+   "url": "https://openlibrary.org/works/OL1157252W",
+   "demande": "Les Liaisons dangereuses",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 3.9
+   },
+   "score": 4.5,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1157252W"
+    }
+   ]
+  },
+  {
+   "titre": "L'ancien régime et la Révolution",
+   "auteur": "Alexis de Tocqueville",
+   "annee": 1856,
+   "editions": 66,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL487147W",
+   "demande": "L'Ancien Régime et la Révolution",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 3.3,
+    "note": null
+   },
+   "score": 3.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL487147W"
+    }
+   ]
+  },
+  {
+   "titre": "Mémoires",
+   "auteur": "Saint-Simon, Louis de Rouvroy duc de",
+   "annee": 1818,
+   "editions": 28,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2337816W",
+   "demande": "Mémoires",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.4,
+    "note": null
+   },
+   "score": 1.4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2337816W"
+    }
+   ]
+  },
+  {
+   "titre": "Le siècle de Louis XIV",
+   "auteur": "Voltaire",
+   "annee": 1779,
+   "editions": 15,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL100660W",
+   "demande": "Le Siècle de Louis XIV",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.8,
+    "note": null
+   },
+   "score": 0.8,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL100660W"
+    }
+   ]
+  },
+  {
+   "titre": "Louis XIV et vingt millions de Français",
+   "auteur": "Pierre Goubert",
+   "annee": 1966,
+   "editions": 13,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL702010W",
+   "demande": "Louis XIV et vingt millions de Français",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.7,
+    "note": null
+   },
+   "score": 0.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL702010W"
+    }
+   ]
+  },
+  {
+   "titre": "La princesse de Clèves",
+   "auteur": "Madame de La Fayette",
+   "annee": 1719,
+   "editions": 5,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL18417234W",
+   "demande": "La Princesse de Clèves",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL18417234W"
+    }
+   ]
+  },
+  {
+   "titre": "Louis XIV",
+   "auteur": "Jean-Christian Petitfils",
+   "annee": 1995,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL914975W",
+   "demande": "Louis XIV",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL914975W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

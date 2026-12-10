@@ -1,0 +1,233 @@
+{
+ "moduleId": "kh-declin",
+ "module": "Entre Siam et Viêt Nam",
+ "periode": [
+  1431,
+  1863
+ ],
+ "releve": "2026-12-10",
+ "films": [],
+ "livres": [
+  {
+   "titre": "Voyage au Cambodge",
+   "auteur": "Delaporte, Louis",
+   "annee": 1880,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5885687W",
+   "demande": "Voyage au Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5885687W"
+    }
+   ]
+  },
+  {
+   "titre": "Voyage dans les royaumes de Siam, de Cambodge, de Laos et autres parties centrales de l'Indo-Chine",
+   "auteur": "Henri Mouhot",
+   "annee": 1872,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL17991769W",
+   "demande": "Voyages dans les royaumes de Siam, de Cambodge, de Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL17991769W"
+    }
+   ]
+  },
+  {
+   "titre": "Angkor et le Cambodge au XVIe siècle d'après les sources portugaises et espagnoles",
+   "auteur": "Bernard Philippe Groslier",
+   "annee": 1958,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7258887W",
+   "demande": "Angkor et le Cambodge au XVIe siècle",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7258887W"
+    }
+   ]
+  },
+  {
+   "titre": "Pèlerin d'Angkor",
+   "auteur": "Pierre Loti",
+   "annee": 1996,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL136577W",
+   "demande": "Pèlerin d'Angkor",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL136577W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Cambodge",
+   "auteur": "Madeleine Giteau",
+   "annee": 1957,
+   "editions": 2,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL2554632W",
+   "demande": "Histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2554632W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire sommaire du royaume de Cambodge des origines à nos jours",
+   "auteur": "Henri Russier",
+   "annee": 1914,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7749795W",
+   "demande": "Histoire sommaire du royaume de Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7749795W"
+    }
+   ]
+  },
+  {
+   "titre": "Une histoire du Cambodge",
+   "auteur": "David Chandler",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL19067362W",
+   "demande": "Une histoire du Cambodge",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL19067362W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge et la colonisation française",
+   "auteur": "Alain Forest",
+   "annee": 1980,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL733115W",
+   "demande": "Le Cambodge et la colonisation française",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL733115W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Cambodge",
+   "auteur": "Mak Phoeun.",
+   "annee": 1995,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2890378W",
+   "demande": "Histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2890378W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge",
+   "auteur": "Aymonier, Etienne Francois",
+   "annee": 1900,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5885739W",
+   "demande": "Le Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5885739W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

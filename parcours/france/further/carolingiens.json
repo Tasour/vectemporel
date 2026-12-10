@@ -1,0 +1,518 @@
+{
+ "moduleId": "carolingiens",
+ "module": "Les Carolingiens",
+ "periode": [
+  751,
+  987
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Vikings (série télévisée)",
+   "article": "Vikings (série télévisée)",
+   "annee": 2013,
+   "realisateur": "Johan Renck, Ciaran Donnelly, Ken Girotti, Jeff Woolnough, Kari Skogland, Kelly Makin, Helen Shaver, Podz",
+   "pays": "Canada, Irlande",
+   "type": "série",
+   "scores": {
+    "pertinence": 4.1,
+    "notoriete": 4.5,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.3,
+   "publicDetail": null,
+   "exactitude": {
+    "citation": "=== Exactitude historique ===\nPlusieurs critiques se sont élevées quant aux nombreuses inexactitudes sur les personnages et sur la représentation de la société viking.",
+    "url": "https://fr.wikipedia.org/wiki/Vikings%20(s%C3%A9rie%20t%C3%A9l%C3%A9vis%C3%A9e)"
+   },
+   "provenance": "Vikings (série télévisée)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2579463"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Vikings%20(s%C3%A9rie%20t%C3%A9l%C3%A9vis%C3%A9e)"
+    }
+   ]
+  },
+  {
+   "titre": "Les Vikings",
+   "article": "Les Vikings (film, 1958)",
+   "annee": 1958,
+   "realisateur": "Richard Fleischer",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.5,
+    "public": 3.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.8,
+   "publicDetail": {
+    "note": 3.9,
+    "votes": 1278,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=8883.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "C'est un anachronisme car elle relate essentiellement la bataille d'Hastings () et la victoire de Guillaume le Conquérant.",
+    "url": "https://fr.wikipedia.org/wiki/Les%20Vikings%20(film%2C%201958)"
+   },
+   "provenance": "Les Vikings (film, 1958)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1146960"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=8883.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Les%20Vikings%20(film%2C%201958)"
+    }
+   ]
+  },
+  {
+   "titre": "Le 13e Guerrier",
+   "article": "Le 13e Guerrier",
+   "annee": 1999,
+   "realisateur": "Michael Crichton",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.3,
+    "notoriete": 4.1,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.8,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 4935,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=20357.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le 13e Guerrier",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q748030"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=20357.html"
+    }
+   ]
+  },
+  {
+   "titre": "The Last Kingdom (série télévisée)",
+   "article": "The Last Kingdom",
+   "annee": null,
+   "realisateur": "Nick Murphy, Jamie Donoughue, Peter Hoar, Erik Leijonborg, Andy De Emmony, Jan Matthys, Edward Bazalgette",
+   "pays": "Royaume-Uni",
+   "type": "série",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.7,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "The Last Kingdom (série télévisée)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q18085820"
+    }
+   ]
+  },
+  {
+   "titre": "Les Drakkars",
+   "article": "Les Drakkars",
+   "annee": 1964,
+   "realisateur": "Jack Cardiff",
+   "pays": "Royaume-Uni, Yougoslavie, États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.3,
+    "notoriete": 1.7,
+    "public": 2.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.9,
+   "publicDetail": {
+    "note": 2.6,
+    "votes": 75,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=12657.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Drakkars",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1753829"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=12657.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Chanson de Roland",
+   "article": "La Chanson de Roland (film)",
+   "annee": 1978,
+   "realisateur": "Frank Cassenti",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": 2.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 2.8,
+    "votes": 17,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=16879.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Chanson de Roland (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1257219"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=16879.html"
+    }
+   ]
+  },
+  {
+   "titre": "Charlemagne",
+   "article": "Charlemagne (film, 1933)",
+   "annee": 1933,
+   "realisateur": "Pierre Colombier",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 2.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.5,
+   "publicDetail": {
+    "note": 2.8,
+    "votes": 1,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=214422.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Charlemagne (film, 1933)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2957869"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=214422.html"
+    }
+   ]
+  },
+  {
+   "titre": "Charlemagne, le prince à cheval",
+   "article": "Charlemagne, le prince à cheval",
+   "annee": 1993,
+   "realisateur": "Clive Donner",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.5,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Charlemagne, le prince à cheval",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2359110"
+    }
+   ]
+  },
+  {
+   "titre": "Erik, le Viking",
+   "article": "Erik, le Viking (film, 1965)",
+   "annee": 1965,
+   "realisateur": "Mario Caiano",
+   "pays": "Italie, Espagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Erik, le Viking (film, 1965)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1215881"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Charlemagne et l'empire carolingien",
+   "auteur": "Louis Halphen",
+   "annee": 1968,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1139172W",
+   "demande": "Charlemagne et l'empire carolingien",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1139172W"
+    }
+   ]
+  },
+  {
+   "titre": "Mahomet et Charlemagne",
+   "auteur": "Henri Pirenne",
+   "annee": 1937,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1433138W",
+   "demande": "Mahomet et Charlemagne",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1433138W"
+    }
+   ]
+  },
+  {
+   "titre": "Vie quotidienne dans l'Empire carolingien",
+   "auteur": "Pierre Riché, Jo Ann McNamara",
+   "annee": 1978,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL849511W",
+   "demande": "Vie quotidienne dans l'Empire carolingien",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL849511W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Carolingiens",
+   "auteur": "Pierre Riché",
+   "annee": 1983,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL849509W",
+   "demande": "Les Carolingiens",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL849509W"
+    }
+   ]
+  },
+  {
+   "titre": "Vie de Charlemagne",
+   "auteur": "Eginhard, Benjamin Van Blancke",
+   "annee": 2016,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL28056266W",
+   "demande": "Vie de Charlemagne",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL28056266W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire des fils de Louis le Pieux",
+   "auteur": "Nithard",
+   "annee": 1926,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL10013333W",
+   "demande": "Histoire des fils de Louis le Pieux",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL10013333W"
+    }
+   ]
+  },
+  {
+   "titre": "Charlemagne",
+   "auteur": "Georges Minois",
+   "annee": 2010,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL19063315W",
+   "demande": "Charlemagne",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL19063315W"
+    }
+   ]
+  },
+  {
+   "titre": "Le couronnement impérial de Charlemagne",
+   "auteur": "Robert Folz",
+   "annee": 1964,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1306290W",
+   "demande": "Le Couronnement impérial de Charlemagne",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1306290W"
+    }
+   ]
+  },
+  {
+   "titre": "L'Europe carolingienne",
+   "auteur": "Geneviève Bührer-Thierry",
+   "annee": 2010,
+   "editions": 1,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL33395994W",
+   "demande": "L'Europe carolingienne",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL33395994W"
+    }
+   ]
+  },
+  {
+   "titre": "Des Gaulois aux Carolingiens",
+   "auteur": "Bruno Dumézil",
+   "annee": 2013,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL23243359W",
+   "demande": "Des Gaulois aux Carolingiens",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL23243359W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

@@ -1,0 +1,477 @@
+{
+ "moduleId": "la-rdp",
+ "module": "La République démocratique populaire",
+ "periode": [
+  1975,
+  2026
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "The Rocket",
+   "article": "The Rocket (film)",
+   "annee": 2013,
+   "realisateur": "Kim Mordaunt",
+   "pays": "Australie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.7,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 3,
+    "votes": 3,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=218987.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "The Rocket (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q13016302"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=218987.html"
+    }
+   ]
+  },
+  {
+   "titre": "Pluie du diable",
+   "article": "Pluie du diable",
+   "annee": 2009,
+   "realisateur": "Philippe Cosson",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.7,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 4,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=145182.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Pluie du diable",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3392612"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=145182.html"
+    }
+   ]
+  },
+  {
+   "titre": "Sabaidee Luang Prabang",
+   "article": "Sabaidee Luang Prabang",
+   "annee": 2008,
+   "realisateur": "Anousone Sirisackda, Sakchai Deenan",
+   "pays": "Laos",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.8,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Sabaidee Luang Prabang",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3110141"
+    }
+   ]
+  },
+  {
+   "titre": "La Longue Marche",
+   "article": "La Longue Marche (film, 2019)",
+   "annee": 2019,
+   "realisateur": "Mattie Do",
+   "pays": "Laos",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.7,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.7,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "La Longue Marche (film, 2019)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q66003950"
+    }
+   ]
+  },
+  {
+   "titre": "Nong Hak",
+   "article": "Nong Hak",
+   "annee": 2012,
+   "realisateur": "Mattie Do",
+   "pays": "Laos",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Nong Hak",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q20926293"
+    }
+   ]
+  },
+  {
+   "titre": "Chanthaly",
+   "article": "Chanthaly",
+   "annee": 2012,
+   "realisateur": "Mattie Do",
+   "pays": "Laos",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.3,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Chanthaly",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q16858958"
+    }
+   ]
+  },
+  {
+   "titre": "Rider",
+   "article": "Rider (film, 2015)",
+   "annee": 2015,
+   "realisateur": "Jamie M. Dagg",
+   "pays": "Canada",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.3,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Rider (film, 2015)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q20814721"
+    }
+   ]
+  },
+  {
+   "titre": "Phipop",
+   "article": "Phipop",
+   "annee": 2005,
+   "realisateur": "Alain Mazars",
+   "pays": null,
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.2,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Phipop",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q60847732"
+    }
+   ]
+  },
+  {
+   "titre": "Banana Pancakes and the Children of Sticky Rice",
+   "article": "Banana Pancakes and the Children of Sticky Rice",
+   "annee": 2017,
+   "realisateur": "Daan Veldhuizen",
+   "pays": "Pays-Bas, Laos",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.1,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.1,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Banana Pancakes and the Children of Sticky Rice",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q38218525"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "A short history of Laos",
+   "auteur": "Grant Evans",
+   "annee": 2002,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1662187W",
+   "demande": "A short history of Laos",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1662187W"
+    }
+   ]
+  },
+  {
+   "titre": "Luang Prabang",
+   "auteur": "Francis Engelmann",
+   "annee": 1997,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL10012486W",
+   "demande": "Luang Prabang",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL10012486W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Laos moderne, 1930-2000",
+   "auteur": "Phou Ngeuan Souk Aloun.",
+   "annee": 2002,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL6063834W",
+   "demande": "Histoire du Laos moderne, 1930-2000",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL6063834W"
+    }
+   ]
+  },
+  {
+   "titre": "Lao peasants under socialism and post-socialism",
+   "auteur": "Grant Evans",
+   "annee": 1995,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL28172618W",
+   "demande": "Lao peasants under socialism and post-socialism",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL28172618W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Pays Lao, de la préhistoire à la République",
+   "auteur": "Saveng Phinith.",
+   "annee": 1998,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2301824W",
+   "demande": "Histoire du Pays lao, de la préhistoire à la République",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2301824W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Laos",
+   "auteur": "Levy, Paul.",
+   "annee": 1974,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3001785W",
+   "demande": "Histoire du Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3001785W"
+    }
+   ]
+  },
+  {
+   "titre": "Laos",
+   "auteur": "École française d'Extrême-Orient, Laos. Kasūang Thalǣng Khāo læ Vatthanatham",
+   "annee": 1999,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL45507968W",
+   "demande": "Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL45507968W"
+    }
+   ]
+  },
+  {
+   "titre": "The Pathet Lao",
+   "auteur": "Joseph Jermiah Zasloff",
+   "annee": 1973,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5485761W",
+   "demande": "The Pathet Lao",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5485761W"
+    }
+   ]
+  },
+  {
+   "titre": "Vientiane, architectures d'une capitale",
+   "auteur": "Sophie Clément, Clément, Pierre (Architect)",
+   "annee": 2010,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL22352627W",
+   "demande": "Vientiane, architectures d'une capitale",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL22352627W"
+    }
+   ]
+  },
+  {
+   "titre": "Laos: buffer state or battleground",
+   "auteur": "Hugh Toye",
+   "annee": 1968,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7288971W",
+   "demande": "Laos: buffer state or battleground",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7288971W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

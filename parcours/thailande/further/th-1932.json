@@ -1,0 +1,301 @@
+{
+ "moduleId": "th-1932",
+ "module": "1932 et la guerre",
+ "periode": [
+  1932,
+  1945
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Le Pont de la rivière Kwaï (film)",
+   "article": "Le Pont de la rivière Kwaï (film)",
+   "annee": 1957,
+   "realisateur": "David Lean",
+   "pays": "Royaume-Uni, États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 5,
+    "public": 4.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.7,
+   "publicDetail": {
+    "note": 4.1,
+    "votes": 11527,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1602.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Pont de la rivière Kwaï (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q188718"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1602.html"
+    }
+   ]
+  },
+  {
+   "titre": "Chungkai, le camp des survivants",
+   "article": "Chungkai, le camp des survivants",
+   "annee": 2001,
+   "realisateur": "David L. Cunningham",
+   "pays": "États-Unis, Royaume-Uni",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1,
+    "public": 3.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.1,
+   "publicDetail": {
+    "note": 3.2,
+    "votes": 72,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29108.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "Anachronisme, puisque la scène se situe en 1942, alors que les attaques kamikazes ne sont apparues qu'en 1944.",
+    "url": "https://fr.wikipedia.org/wiki/Chungkai%2C%20le%20camp%20des%20survivants"
+   },
+   "provenance": "Chungkai, le camp des survivants",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q927456"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29108.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Chungkai%2C%20le%20camp%20des%20survivants"
+    }
+   ]
+  },
+  {
+   "titre": "Les Larmes du tigre noir",
+   "article": "Les Larmes du tigre noir",
+   "annee": 2000,
+   "realisateur": "Wisit Sasanatieng",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 3.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.2,
+   "publicDetail": {
+    "note": 3.8,
+    "votes": 55,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33443.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Larmes du tigre noir",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3063172"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33443.html"
+    }
+   ]
+  },
+  {
+   "titre": "Jan Dara",
+   "article": "Jan Dara",
+   "annee": 2001,
+   "realisateur": "Nonzee Nimibutr",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3,
+    "votes": 1,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=45566.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Jan Dara",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1000825"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=45566.html"
+    }
+   ]
+  },
+  {
+   "titre": "The Unseeable",
+   "article": "The Unseeable",
+   "annee": 2006,
+   "realisateur": "Wisit Sasanatieng",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 5,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=129943.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "The Unseeable",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q6664969"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=129943.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Le pont de la rivière kwaï",
+   "auteur": "Pierre Boulle",
+   "annee": 1952,
+   "editions": 95,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL1319413W",
+   "demande": "Le Pont de la rivière Kwaï",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 4.8,
+    "note": 5
+   },
+   "score": 4.9,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1319413W"
+    }
+   ]
+  },
+  {
+   "titre": "A History of Thailand",
+   "auteur": "Chris Baker",
+   "annee": 2005,
+   "editions": 2,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL15102534W",
+   "demande": "A History of Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": 5
+   },
+   "score": 2.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15102534W"
+    }
+   ]
+  },
+  {
+   "titre": "Thailand",
+   "auteur": "David K. Wyatt",
+   "annee": 1984,
+   "editions": 6,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3438701W",
+   "demande": "Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3438701W"
+    }
+   ]
+  },
+  {
+   "titre": "L' Évolution de la Thaïlande contemporaine",
+   "auteur": "Pierre Fistié",
+   "annee": 1967,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL11271239W",
+   "demande": "L'Évolution de la Thaïlande contemporaine",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL11271239W"
+    }
+   ]
+  },
+  {
+   "titre": "Siam Mapped",
+   "auteur": "Thongchai Winichakul",
+   "annee": 2021,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL26754461W",
+   "demande": "Siam Mapped",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL26754461W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

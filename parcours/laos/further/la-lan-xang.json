@@ -1,0 +1,233 @@
+{
+ "moduleId": "la-lan-xang",
+ "module": "Lan Xang",
+ "periode": [
+  1353,
+  1707
+ ],
+ "releve": "2026-12-10",
+ "films": [],
+ "livres": [
+  {
+   "titre": "A short history of Laos",
+   "auteur": "Grant Evans",
+   "annee": 2002,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1662187W",
+   "demande": "A short history of Laos",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1662187W"
+    }
+   ]
+  },
+  {
+   "titre": "Ancient Luang Prabang",
+   "auteur": "Denise Heywood",
+   "annee": 2006,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL9141915W",
+   "demande": "Ancient Luang Prabang",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL9141915W"
+    }
+   ]
+  },
+  {
+   "titre": "Luang Prabang",
+   "auteur": "Francis Engelmann",
+   "annee": 1997,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL10012486W",
+   "demande": "Luang Prabang",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL10012486W"
+    }
+   ]
+  },
+  {
+   "titre": "The Lao Kingdom of Lan Xang",
+   "auteur": "Martin Stuart-Fox",
+   "annee": 1998,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2331165W",
+   "demande": "The Lao Kingdom of Lan Xang",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2331165W"
+    }
+   ]
+  },
+  {
+   "titre": "Contribution à l'histoire du royaume de Luang Prabang =",
+   "auteur": "Saveng Phinith.",
+   "annee": 1987,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2301823W",
+   "demande": "Contribution à l'histoire du royaume de Luang Prabang",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2301823W"
+    }
+   ]
+  },
+  {
+   "titre": "Documents sur l'histoire politique et religieuse du Laos occidental",
+   "auteur": "George Cœdès",
+   "annee": 1925,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL37447560W",
+   "demande": "Documents sur l'histoire politique et religieuse du Laos occidental",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL37447560W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Laos",
+   "auteur": "Levy, Paul.",
+   "annee": 1974,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3001785W",
+   "demande": "Histoire du Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3001785W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Pays Lao, de la préhistoire à la République",
+   "auteur": "Saveng Phinith.",
+   "annee": 1998,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2301824W",
+   "demande": "Histoire du Pays lao, de la préhistoire à la République",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2301824W"
+    }
+   ]
+  },
+  {
+   "titre": "Luang Prabang et son art",
+   "auteur": "Bounthieng Siripaphanh",
+   "annee": 1994,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL35475750W",
+   "demande": "Luang Prabang et son art",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL35475750W"
+    }
+   ]
+  },
+  {
+   "titre": "Recherches sur l'histoire du Cambodge, du Laos et du Siam",
+   "auteur": "Auguste Pavie",
+   "annee": 1898,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1025830W",
+   "demande": "Recherches sur l'histoire du Cambodge, du Laos et du Siam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1025830W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

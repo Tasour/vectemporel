@@ -1,0 +1,442 @@
+{
+ "moduleId": "revolution-empire",
+ "module": "Révolution et Empire",
+ "periode": [
+  1789,
+  1815
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Guerre et Paix",
+   "article": "Guerre et Paix (série de films)",
+   "annee": 1965,
+   "realisateur": "Sergueï Bondartchouk",
+   "pays": "Union soviétique",
+   "type": "série",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 4.2,
+    "public": 4.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.3,
+   "publicDetail": {
+    "note": 4.4,
+    "votes": 414,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2606.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Guerre et Paix (film, 1966)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q845176"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2606.html"
+    }
+   ]
+  },
+  {
+   "titre": "Danton",
+   "article": "Danton (film, 1983)",
+   "annee": 1983,
+   "realisateur": "Andrzej Wajda",
+   "pays": "Pologne, France, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.3,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.7,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 546,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2539.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "La dramaturge a su avec aisance et sans anachronisme allier une documentation précise et soutenue à un langage qui appartient indéniablement au début du .",
+    "url": "https://fr.wikipedia.org/wiki/Danton%20(film%2C%201983)"
+   },
+   "provenance": "Danton (film, 1983)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1165071"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2539.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/Danton%20(film%2C%201983)"
+    }
+   ]
+  },
+  {
+   "titre": "Napoléon",
+   "article": "Napoléon vu par Abel Gance",
+   "annee": 1927,
+   "realisateur": "Abel Gance",
+   "pays": "France, Allemagne, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.4,
+    "public": 4.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.4,
+   "publicDetail": {
+    "note": 4.3,
+    "votes": 267,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=645.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Napoléon (film, 1927)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1632158"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=645.html"
+    }
+   ]
+  },
+  {
+   "titre": "Austerlitz",
+   "article": "Austerlitz (film)",
+   "annee": 1960,
+   "realisateur": "Abel Gance",
+   "pays": "France, Yougoslavie, Italie, Liechtenstein",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.3,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 193,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=116.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Austerlitz (film, 1960)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2567849"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=116.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Nuit de Varennes",
+   "article": "La Nuit de Varennes",
+   "annee": 1982,
+   "realisateur": "Ettore Scola",
+   "pays": "France, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.5,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 150,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=609.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Nuit de Varennes",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q598994"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=609.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Révolution française",
+   "article": "La Révolution française (film)",
+   "annee": 1989,
+   "realisateur": "Robert Enrico, Richard T. Heffron",
+   "pays": "France, Italie, Canada, Allemagne de l'Ouest",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.3,
+    "public": 4.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.7,
+   "publicDetail": {
+    "note": 4.1,
+    "votes": 832,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=31357.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "== Notes sur l'exactitude historique ==\n\nLe film se termine sur une citation apocryphe de Danton, nullement tirée de ses discours ou des comptes rendus de son procès, totalement imaginée par les scénaristes du film<ref name=\"DossierAllociné\"/>.",
+    "url": "https://fr.wikipedia.org/wiki/La%20R%C3%A9volution%20fran%C3%A7aise%20(film)"
+   },
+   "provenance": "La Révolution française (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q912557"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=31357.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/La%20R%C3%A9volution%20fran%C3%A7aise%20(film)"
+    }
+   ]
+  },
+  {
+   "titre": "Le Souffle de la tempête",
+   "article": "Le Souffle de la tempête",
+   "annee": 1978,
+   "realisateur": "Alan J. Pakula, Paul Helmick",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.5,
+    "public": 2.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.2,
+   "publicDetail": {
+    "note": 2.9,
+    "votes": 107,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=59436.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Souffle de la tempête",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1306308"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=59436.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Précis de l’histoire de la révolution française",
+   "auteur": "Albert Soboul",
+   "annee": 1962,
+   "editions": 13,
+   "note": 4,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL1318984W",
+   "demande": "La Révolution française",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.7,
+    "note": 4
+   },
+   "score": 2.4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1318984W"
+    }
+   ]
+  },
+  {
+   "titre": "Quatrevingt-treize",
+   "auteur": "Victor Hugo",
+   "annee": 1800,
+   "editions": 141,
+   "note": 3.3,
+   "votes": 11,
+   "url": "https://openlibrary.org/works/OL15202029W",
+   "demande": "Quatrevingt-treize",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 3.3
+   },
+   "score": 4.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15202029W"
+    }
+   ]
+  },
+  {
+   "titre": "Les rois maudits",
+   "auteur": "Maurice Druon",
+   "annee": 1955,
+   "editions": 15,
+   "note": 3,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL1310394W",
+   "demande": "Les Rois maudits",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.8,
+    "note": 3
+   },
+   "score": 1.9,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1310394W"
+    }
+   ]
+  },
+  {
+   "titre": "Les Dieux Ont Soif",
+   "auteur": "Anatole France",
+   "annee": 1900,
+   "editions": 86,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL989065W",
+   "demande": "Les Dieux ont soif",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 4.3,
+    "note": null
+   },
+   "score": 4.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL989065W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire de la Révolution Française",
+   "auteur": "Jules Michelet",
+   "annee": 1868,
+   "editions": 17,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1262832W",
+   "demande": "Histoire de la Révolution française",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.9,
+    "note": null
+   },
+   "score": 0.9,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1262832W"
+    }
+   ]
+  },
+  {
+   "titre": "Memoirs of the Prince de Talleyrand",
+   "auteur": "Charles Maurice de Talleyrand-Périgord",
+   "annee": 1891,
+   "editions": 8,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1117494W",
+   "demande": "Mémoires",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.4,
+    "note": null
+   },
+   "score": 0.4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1117494W"
+    }
+   ]
+  },
+  {
+   "titre": "Napoléon",
+   "auteur": "Jean Tulard",
+   "annee": 1977,
+   "editions": 7,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL2105092W",
+   "demande": "Napoléon",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.4,
+    "note": null
+   },
+   "score": 0.4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2105092W"
+    }
+   ]
+  },
+  {
+   "titre": "La Révolution française",
+   "auteur": "François Furet",
+   "annee": 1973,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL780284W",
+   "demande": "La Révolution",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL780284W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

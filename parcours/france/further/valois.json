@@ -1,0 +1,581 @@
+{
+ "moduleId": "valois",
+ "module": "Les Valois",
+ "periode": [
+  1328,
+  1589
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "La Passion de Jeanne d'Arc",
+   "article": "La Passion de Jeanne d'Arc",
+   "annee": 1928,
+   "realisateur": "Carl Theodor Dreyer",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.3,
+    "public": 4.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.2,
+   "publicDetail": {
+    "note": 4.3,
+    "votes": 809,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=264.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Passion de Jeanne d'Arc",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q51520"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=264.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Dernier Duel",
+   "article": "Le Dernier Duel",
+   "annee": 2021,
+   "realisateur": "Ridley Scott",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.1,
+    "public": 4.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.1,
+   "publicDetail": {
+    "note": 4.1,
+    "votes": 9103,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=233330.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Dernier Duel",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q85000980"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=233330.html"
+    }
+   ]
+  },
+  {
+   "titre": "Henry V",
+   "article": "Henry V (film, 1989)",
+   "annee": 1989,
+   "realisateur": "Kenneth Branagh",
+   "pays": "Royaume-Uni",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.6,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.7,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 190,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6350.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Henry V (film, 1989)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q114115"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6350.html"
+    }
+   ]
+  },
+  {
+   "titre": "Henry V",
+   "article": "Henry V (film, 1944)",
+   "annee": 1944,
+   "realisateur": "Laurence Olivier",
+   "pays": "Royaume-Uni",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 2.7,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.7,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 36,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1823.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Henry V (film, 1944)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q268055"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1823.html"
+    }
+   ]
+  },
+  {
+   "titre": "Procès de Jeanne d'Arc",
+   "article": "Procès de Jeanne d'Arc (film)",
+   "annee": 1962,
+   "realisateur": "Robert Bresson",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.7,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.5,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 219,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29725.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Procès de Jeanne d'Arc (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2657806"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29725.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Reine Margot",
+   "article": "La Reine Margot (film, 1994)",
+   "annee": 1994,
+   "realisateur": "Patrice Chéreau",
+   "pays": "France, Italie, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.4,
+    "notoriete": 2.5,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.5,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 8744,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=10054.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": {
+    "citation": "Les accessoires contiennent un anachronisme volontaire pour ce qui est des bijoux portés par la reine au moment de son mariage, qui sont des bijoux à la mode des années 1990.",
+    "url": "https://fr.wikipedia.org/wiki/La%20Reine%20Margot%20(film%2C%201994)"
+   },
+   "provenance": "La Reine Margot (film, 1994)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q508766"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=10054.html"
+    },
+    {
+     "champ": "véracité historique",
+     "url": "https://fr.wikipedia.org/wiki/La%20Reine%20Margot%20(film%2C%201994)"
+    }
+   ]
+  },
+  {
+   "titre": "Le Retour de Martin Guerre",
+   "article": "Le Retour de Martin Guerre",
+   "annee": 1983,
+   "realisateur": "Daniel Vigne",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.4,
+    "notoriete": 1.4,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.2,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 897,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1958.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Retour de Martin Guerre",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1217549"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1958.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Métier des armes",
+   "article": "Le Métier des armes (film, 2001)",
+   "annee": 2001,
+   "realisateur": "Ermanno Olmi",
+   "pays": "Italie, France",
+   "type": "film",
+   "scores": {
+    "pertinence": 4.4,
+    "notoriete": 1.3,
+    "public": 3.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3,
+   "publicDetail": {
+    "note": 3.2,
+    "votes": 40,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=34485.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Métier des armes (film, 2001)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q113428"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=34485.html"
+    }
+   ]
+  },
+  {
+   "titre": "Michael Kohlhaas",
+   "article": "Michael Kohlhaas (film, 2013)",
+   "annee": 2013,
+   "realisateur": "Arnaud des Pallières",
+   "pays": "France, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.5,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.3,
+   "publicDetail": {
+    "note": 3,
+    "votes": 1497,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=197189.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Michael Kohlhaas (film, 2013)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q11648545"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=197189.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Miracle des loups",
+   "article": "Le Miracle des loups (film, 1961)",
+   "annee": 1961,
+   "realisateur": "André Hunebelle",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2,
+   "publicDetail": {
+    "note": 3,
+    "votes": 151,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=52683.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Miracle des loups (film, 1961)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2558836"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=52683.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Gargantua et Pantagruel",
+   "auteur": "François Rabelais",
+   "annee": 1929,
+   "editions": 28,
+   "note": 4,
+   "votes": 5,
+   "url": "https://openlibrary.org/works/OL11458282W",
+   "demande": "Gargantua",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.4,
+    "note": 4
+   },
+   "score": 2.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL11458282W"
+    }
+   ]
+  },
+  {
+   "titre": "Livre de la cité des dames",
+   "auteur": "Christine de Pisan",
+   "annee": 1982,
+   "editions": 10,
+   "note": 4,
+   "votes": 2,
+   "url": "https://openlibrary.org/works/OL979088W",
+   "demande": "La Cité des dames",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.5,
+    "note": 4
+   },
+   "score": 2.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL979088W"
+    }
+   ]
+  },
+  {
+   "titre": "L'Heptaméron",
+   "auteur": "Marguerite Queen, consort of Henry II, King of Navarre",
+   "annee": 1740,
+   "editions": 129,
+   "note": 3.5,
+   "votes": 2,
+   "url": "https://openlibrary.org/works/OL1147931W",
+   "demande": "L'Heptaméron",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 3.5
+   },
+   "score": 4.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1147931W"
+    }
+   ]
+  },
+  {
+   "titre": "La reine Margot",
+   "auteur": "Alexandre Dumas",
+   "annee": 1844,
+   "editions": 173,
+   "note": 3,
+   "votes": 4,
+   "url": "https://openlibrary.org/works/OL36827W",
+   "demande": "La Reine Margot",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 5,
+    "note": 3
+   },
+   "score": 4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL36827W"
+    }
+   ]
+  },
+  {
+   "titre": "Les rois maudits",
+   "auteur": "Maurice Druon",
+   "annee": 1955,
+   "editions": 15,
+   "note": 3,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL1310394W",
+   "demande": "Les Rois maudits",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.8,
+    "note": 3
+   },
+   "score": 1.9,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1310394W"
+    }
+   ]
+  },
+  {
+   "titre": "Chroniques",
+   "auteur": "Jean Froissart",
+   "annee": 1542,
+   "editions": 53,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL2089326W",
+   "demande": "Chroniques",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 2.7,
+    "note": null
+   },
+   "score": 2.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2089326W"
+    }
+   ]
+  },
+  {
+   "titre": "Les essais",
+   "auteur": "Montaigne, Michel de, Claude Pinganaud",
+   "annee": 1595,
+   "editions": 21,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1086527W",
+   "demande": "Les Essais",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 1.1,
+    "note": null
+   },
+   "score": 1.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1086527W"
+    }
+   ]
+  },
+  {
+   "titre": "Jeanne d'Arc par elle-même et par ses témoins",
+   "auteur": "Régine Pernoud",
+   "annee": 1962,
+   "editions": 10,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL540715W",
+   "demande": "Jeanne d'Arc",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.5,
+    "note": null
+   },
+   "score": 0.5,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL540715W"
+    }
+   ]
+  },
+  {
+   "titre": "La Guerre de Cent Ans",
+   "auteur": "Philippe Contamine",
+   "annee": 1968,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2083602W",
+   "demande": "La Guerre de Cent Ans",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2083602W"
+    }
+   ]
+  },
+  {
+   "titre": "Le testament",
+   "auteur": "François Villon",
+   "annee": 1900,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7591774W",
+   "demande": "Le Testament",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7591774W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

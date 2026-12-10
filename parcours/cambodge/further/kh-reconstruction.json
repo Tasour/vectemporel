@@ -1,0 +1,395 @@
+{
+ "moduleId": "kh-reconstruction",
+ "module": "La reconstruction",
+ "periode": [
+  1979,
+  1993
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Un soir après la guerre",
+   "article": "Un soir après la guerre",
+   "annee": 1998,
+   "realisateur": "Rithy Panh",
+   "pays": "Cambodge, France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.7,
+    "public": 3.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.3,
+   "publicDetail": {
+    "note": 3.9,
+    "votes": 15,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=17754.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Un soir après la guerre",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q966098"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=17754.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Gens de la rizière",
+   "article": "Les Gens de la rizière",
+   "annee": 1994,
+   "realisateur": "Rithy Panh",
+   "pays": "France, Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": 2.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 2.8,
+    "votes": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=200921.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Gens de la rizière",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2746382"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=200921.html"
+    }
+   ]
+  },
+  {
+   "titre": "Que la barque se brise, que la jonque s'entrouvre",
+   "article": "Que la barque se brise, que la jonque s'entrouvre",
+   "annee": 2001,
+   "realisateur": "Rithy Panh",
+   "pays": "Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.6,
+   "publicDetail": {
+    "note": 3,
+    "votes": 1,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=37394.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Que la barque se brise, que la jonque s'entrouvre",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3413923"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=37394.html"
+    }
+   ]
+  },
+  {
+   "titre": "La Terre des âmes errantes",
+   "article": "La Terre des âmes errantes",
+   "annee": 2000,
+   "realisateur": "Rithy Panh",
+   "pays": "France, Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 2.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.5,
+   "publicDetail": {
+    "note": 2.8,
+    "votes": 2,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=23206.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Terre des âmes errantes",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3213120"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=23206.html"
+    }
+   ]
+  },
+  {
+   "titre": "Site 2",
+   "article": "Site 2",
+   "annee": 1989,
+   "realisateur": "Rithy Panh",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.1,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.1,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Site 2",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q78093741"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Une brève histoire du Cambodge",
+   "auteur": "François Ponchaud",
+   "annee": 2007,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3784813W",
+   "demande": "Une brève histoire du Cambodge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3784813W"
+    }
+   ]
+  },
+  {
+   "titre": "La cathédrale de la rizière",
+   "auteur": "François Ponchaud",
+   "annee": 1990,
+   "editions": 2,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL3784811W",
+   "demande": "La cathédrale de la rizière",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3784811W"
+    }
+   ]
+  },
+  {
+   "titre": "Cambodge, laboratoire d'une crise",
+   "auteur": "Jacques Népote",
+   "annee": 1993,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2386984W",
+   "demande": "Cambodge, laboratoire d'une crise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2386984W"
+    }
+   ]
+  },
+  {
+   "titre": "Cambodge, 1991-1993",
+   "auteur": "Sandrine Barbier",
+   "annee": 1999,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7818459W",
+   "demande": "Cambodge, 1991-1993",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7818459W"
+    }
+   ]
+  },
+  {
+   "titre": "Cambodge, drames et reconstruction",
+   "auteur": "Christophe Réveillard",
+   "annee": 2007,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL27969811W",
+   "demande": "Cambodge, drames et reconstruction",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL27969811W"
+    }
+   ]
+  },
+  {
+   "titre": "Le Cambodge de 1945 à nos jours",
+   "auteur": "Philippe Richer",
+   "annee": 2009,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL33078965W",
+   "demande": "Le Cambodge de 1945 à nos jours",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL33078965W"
+    }
+   ]
+  },
+  {
+   "titre": "Une histoire du Cambodge",
+   "auteur": "David Chandler",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL19067362W",
+   "demande": "Une histoire du Cambodge",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL19067362W"
+    }
+   ]
+  },
+  {
+   "titre": "Cambodge, soigner dans les fracas de l'histoire",
+   "auteur": "Anne Yvonne Guillou",
+   "annee": 2009,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL33310767W",
+   "demande": "Cambodge, soigner dans les fracas de l'histoire",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL33310767W"
+    }
+   ]
+  },
+  {
+   "titre": "L'élimination",
+   "auteur": "Rithy Panh",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL23265517W",
+   "demande": "L'Élimination",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL23265517W"
+    }
+   ]
+  },
+  {
+   "titre": "Dictionnaire des Khmers rouges",
+   "auteur": "Solomon Kane",
+   "annee": 2007,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2329865W",
+   "demande": "Dictionnaire des Khmers rouges",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2329865W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

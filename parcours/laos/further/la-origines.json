@@ -1,0 +1,233 @@
+{
+ "moduleId": "la-origines",
+ "module": "Les origines",
+ "periode": [
+  -1000,
+  1353
+ ],
+ "releve": "2026-12-10",
+ "films": [],
+ "livres": [
+  {
+   "titre": "Voyage dans les royaumes de Siam, de Cambodge, de Laos et autres parties centrales de l'Indo-Chine",
+   "auteur": "Henri Mouhot",
+   "annee": 1872,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL17991769W",
+   "demande": "Voyages dans les royaumes de Siam, de Cambodge, de Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL17991769W"
+    }
+   ]
+  },
+  {
+   "titre": "Laos, et le Protectorat Français",
+   "auteur": "Charles Gosselin",
+   "annee": 2022,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL34203069W",
+   "demande": "Le Laos et le protectorat français",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL34203069W"
+    }
+   ]
+  },
+  {
+   "titre": "Mégalithes du Haut-Laos (Hua Pan, Tran Ninh)",
+   "auteur": "Madeleine Colani",
+   "annee": 1935,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5811945W",
+   "demande": "Mégalithes du Haut-Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5811945W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Pays Lao, de la préhistoire à la République",
+   "auteur": "Saveng Phinith.",
+   "annee": 1998,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2301824W",
+   "demande": "Histoire du Pays lao, de la préhistoire à la République",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2301824W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire du Laos",
+   "auteur": "Levy, Paul.",
+   "annee": 1974,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3001785W",
+   "demande": "Histoire du Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3001785W"
+    }
+   ]
+  },
+  {
+   "titre": "Documents sur l'histoire politique et religieuse du Laos occidental",
+   "auteur": "George Cœdès",
+   "annee": 1925,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL37447560W",
+   "demande": "Documents sur l'histoire politique et religieuse du Laos occidental",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL37447560W"
+    }
+   ]
+  },
+  {
+   "titre": "Contribution à l'histoire du royaume de Luang Prabang =",
+   "auteur": "Saveng Phinith.",
+   "annee": 1987,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2301823W",
+   "demande": "Contribution à l'histoire du royaume de Luang Prabang",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2301823W"
+    }
+   ]
+  },
+  {
+   "titre": "Recherches sur l'histoire du Cambodge, du Laos et du Siam",
+   "auteur": "Auguste Pavie",
+   "annee": 1898,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1025830W",
+   "demande": "Recherches sur l'histoire du Cambodge, du Laos et du Siam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1025830W"
+    }
+   ]
+  },
+  {
+   "titre": "Les jungles moï",
+   "auteur": "Henri Maître",
+   "annee": 1912,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5204831W",
+   "demande": "Les jungles moï",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5204831W"
+    }
+   ]
+  },
+  {
+   "titre": "Les recherches en sciences humaines sur le Laos",
+   "auteur": "Pierre-Bernard Lafont",
+   "annee": 1994,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL18973722W",
+   "demande": "Les recherches en sciences humaines sur le Laos",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL18973722W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

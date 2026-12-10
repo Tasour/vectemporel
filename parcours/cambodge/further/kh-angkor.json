@@ -1,0 +1,395 @@
+{
+ "moduleId": "kh-angkor",
+ "module": "L'empire d'Angkor",
+ "periode": [
+  802,
+  1431
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Baraka",
+   "article": "Baraka (film)",
+   "annee": 1992,
+   "realisateur": "Ron Fricke",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.1,
+    "public": 4.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 4.4,
+    "votes": 512,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=9089.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Baraka (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q514170"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=9089.html"
+    }
+   ]
+  },
+  {
+   "titre": "Lara Croft: Tomb Raider",
+   "article": "Lara Croft: Tomb Raider",
+   "annee": 2001,
+   "realisateur": "Simon West",
+   "pays": "Royaume-Uni, Japon, États-Unis, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 4.2,
+    "public": 2.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 2.3,
+    "votes": 27261,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27429.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Lara Croft: Tomb Raider",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q464014"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27429.html"
+    }
+   ]
+  },
+  {
+   "titre": "Lord Jim",
+   "article": "Lord Jim (film, 1965)",
+   "annee": 1965,
+   "realisateur": "Richard Brooks",
+   "pays": "Royaume-Uni, États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.8,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.6,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 122,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=51244.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Lord Jim (film, 1965)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1691958"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=51244.html"
+    }
+   ]
+  },
+  {
+   "titre": "Dogora : Ouvrons les yeux",
+   "article": "Dogora : Ouvrons les yeux",
+   "annee": 2004,
+   "realisateur": "Patrice Leconte",
+   "pays": "France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 3.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3.2,
+    "votes": 61,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=108101.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Dogora : Ouvrons les yeux",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3033763"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=108101.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Gens d'Angkor",
+   "article": "Les Gens d'Angkor",
+   "annee": 2003,
+   "realisateur": "Rithy Panh",
+   "pays": "Cambodge, France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.2,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Les Gens d'Angkor",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3232954"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Angkor",
+   "auteur": "George Cœdès, George Coedes",
+   "annee": 1986,
+   "editions": 2,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL4428612W",
+   "demande": "Angkor",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": 5
+   },
+   "score": 2.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428612W"
+    }
+   ]
+  },
+  {
+   "titre": "Les monuments du groupe d'Angkor",
+   "auteur": "Maurice Glaize",
+   "annee": 1944,
+   "editions": 5,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL11875238W",
+   "demande": "Les monuments du groupe d'Angkor",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL11875238W"
+    }
+   ]
+  },
+  {
+   "titre": "Angkor",
+   "auteur": "Claude Jacques, Michael Freeman",
+   "annee": 1997,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5872416W",
+   "demande": "Angkor",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5872416W"
+    }
+   ]
+  },
+  {
+   "titre": "Angkor",
+   "auteur": "Bernard Philippe Groslier",
+   "annee": 1956,
+   "editions": 4,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7258892W",
+   "demande": "Angkor",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7258892W"
+    }
+   ]
+  },
+  {
+   "titre": "Histoire d'Angkor",
+   "auteur": "Madeleine Giteau",
+   "annee": 1974,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2554635W",
+   "demande": "Histoire d'Angkor",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2554635W"
+    }
+   ]
+  },
+  {
+   "titre": "Angkor et le Cambodge au XVIe siècle d'après les sources portugaises et espagnoles",
+   "auteur": "Bernard Philippe Groslier",
+   "annee": 1958,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL7258887W",
+   "demande": "Angkor et le Cambodge au XVIe siècle",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL7258887W"
+    }
+   ]
+  },
+  {
+   "titre": "Pèlerin d'Angkor",
+   "auteur": "Pierre Loti",
+   "annee": 1996,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL136577W",
+   "demande": "Pèlerin d'Angkor",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL136577W"
+    }
+   ]
+  },
+  {
+   "titre": "Les états hindouisés d'Indochine et d'Indonésie",
+   "auteur": "George Cœdès",
+   "annee": 1948,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL4428623W",
+   "demande": "Les États hindouisés d'Indochine et d'Indonésie",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428623W"
+    }
+   ]
+  },
+  {
+   "titre": "L'art khmer",
+   "auteur": "Jeannine Auboyer",
+   "annee": 1965,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL45227444W",
+   "demande": "L'art khmer",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL45227444W"
+    }
+   ]
+  },
+  {
+   "titre": "Angkor, heart of an Asian Empire",
+   "auteur": "Bruno Dagens",
+   "annee": 1995,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3543617W",
+   "demande": "Angkor",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3543617W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

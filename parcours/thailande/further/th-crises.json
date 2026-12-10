@@ -1,0 +1,530 @@
+{
+ "moduleId": "th-crises",
+ "module": "Crises et coups d’État",
+ "periode": [
+  1973,
+  2026
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Le Pensionnat",
+   "article": "Les Choristes (film)",
+   "annee": 2004,
+   "realisateur": "Christophe Barratier",
+   "pays": "France, Suisse, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.3,
+    "public": 3.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4,
+   "publicDetail": {
+    "note": 3.7,
+    "votes": 59299,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=50325.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Pensionnat",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q721158"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=50325.html"
+    }
+   ]
+  },
+  {
+   "titre": "Comment devenir riche (grâce à sa grand-mère)",
+   "article": "Comment devenir riche (grâce à sa grand-mère)",
+   "annee": 2024,
+   "realisateur": "Pat Boonnitipat",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2,
+    "public": 4.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.1,
+   "publicDetail": {
+    "note": 4.1,
+    "votes": 1032,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=328520.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Comment devenir riche (grâce à sa grand-mère)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q125294821"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=328520.html"
+    }
+   ]
+  },
+  {
+   "titre": "Oncle Boonmee, celui qui se souvient de ses vies antérieures",
+   "article": "Oncle Boonmee, celui qui se souvient de ses vies antérieures",
+   "annee": 2010,
+   "realisateur": "Apichatpong Weerasethakul",
+   "pays": "Thaïlande, France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.5,
+    "public": 2.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.5,
+   "publicDetail": {
+    "note": 2.4,
+    "votes": 1024,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=180417.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Oncle Boonmee, celui qui se souvient de ses vies antérieures",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q553901"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=180417.html"
+    }
+   ]
+  },
+  {
+   "titre": "Chocolate (film, 2008)",
+   "article": "Chocolate (film, 2008)",
+   "annee": 2008,
+   "realisateur": "Prachya Pinkaew",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.4,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.5,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 104,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=139627.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Chocolate (film, 2008)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q466354"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=139627.html"
+    }
+   ]
+  },
+  {
+   "titre": "Ong-bak",
+   "article": "Ong-bak",
+   "annee": 2003,
+   "realisateur": "Prachya Pinkaew",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.3,
+    "public": 2.7,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.5,
+   "publicDetail": {
+    "note": 2.7,
+    "votes": 5083,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=54106.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Ong-bak",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q831437"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=54106.html"
+    }
+   ]
+  },
+  {
+   "titre": "Last Life in the Universe",
+   "article": "Last Life in the Universe",
+   "annee": 2003,
+   "realisateur": "Pen-ek Ratanaruang",
+   "pays": "Japon, Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1,
+    "public": 3.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.4,
+   "publicDetail": {
+    "note": 3.8,
+    "votes": 140,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=53811.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Last Life in the Universe",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2706213"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=53811.html"
+    }
+   ]
+  },
+  {
+   "titre": "Tropical Malady",
+   "article": "Tropical Malady",
+   "annee": 2004,
+   "realisateur": "Apichatpong Weerasethakul",
+   "pays": "Thaïlande, Italie, Allemagne, France",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.4,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.4,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 314,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=56874.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Tropical Malady",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q594131"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=56874.html"
+    }
+   ]
+  },
+  {
+   "titre": "L'Honneur du dragon",
+   "article": "L'Honneur du dragon",
+   "annee": 2005,
+   "realisateur": "Prachya Pinkaew",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.8,
+    "public": 2.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.2,
+   "publicDetail": {
+    "note": 2.5,
+    "votes": 1433,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=61653.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "L'Honneur du dragon",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q471911"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=61653.html"
+    }
+   ]
+  },
+  {
+   "titre": "Fantôme utile",
+   "article": "Fantôme utile",
+   "annee": 2025,
+   "realisateur": "Ratchapoom Boonbunchachoke",
+   "pays": "Thaïlande, Singapour, France, Allemagne",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1,
+    "public": 3.4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.2,
+   "publicDetail": {
+    "note": 3.4,
+    "votes": 352,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022226.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Fantôme utile",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q134285377"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022226.html"
+    }
+   ]
+  },
+  {
+   "titre": "Bangkok Dangerous (film, 1999)",
+   "article": "Bangkok Dangerous (film, 1999)",
+   "annee": 1999,
+   "realisateur": "Danny Pang, Oxide Pang Chun",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.1,
+    "public": 2.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2,
+   "publicDetail": {
+    "note": 2.9,
+    "votes": 202,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33884.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Bangkok Dangerous (film, 1999)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q2130037"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33884.html"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "A History of Thailand",
+   "auteur": "Chris Baker",
+   "annee": 2005,
+   "editions": 2,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL15102534W",
+   "demande": "A History of Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": 5
+   },
+   "score": 2.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15102534W"
+    }
+   ]
+  },
+  {
+   "titre": "Sightseeing",
+   "auteur": "Rattawut Lapcharoensap",
+   "annee": 2005,
+   "editions": 8,
+   "note": 3,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL5732616W",
+   "demande": "Sightseeing",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.4,
+    "note": 3
+   },
+   "score": 1.7,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5732616W"
+    }
+   ]
+  },
+  {
+   "titre": "Bangkok 8",
+   "auteur": "John Burdett",
+   "annee": 2003,
+   "editions": 4,
+   "note": 2.8,
+   "votes": 5,
+   "url": "https://openlibrary.org/works/OL2958327W",
+   "demande": "Bangkok 8",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.2,
+    "note": 2.8
+   },
+   "score": 1.5,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2958327W"
+    }
+   ]
+  },
+  {
+   "titre": "Thailand",
+   "auteur": "David K. Wyatt",
+   "annee": 1984,
+   "editions": 6,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3438701W",
+   "demande": "Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3438701W"
+    }
+   ]
+  },
+  {
+   "titre": "La Plage",
+   "auteur": "Alex Garland",
+   "annee": 1998,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL45027879W",
+   "demande": "La Plage",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL45027879W"
+    }
+   ]
+  },
+  {
+   "titre": "L' Évolution de la Thaïlande contemporaine",
+   "auteur": "Pierre Fistié",
+   "annee": 1967,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL11271239W",
+   "demande": "L'Évolution de la Thaïlande contemporaine",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL11271239W"
+    }
+   ]
+  },
+  {
+   "titre": "Thaksin",
+   "auteur": "Pasuk Phongpaichit.",
+   "annee": 2004,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL1023759W",
+   "demande": "Thaksin",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL1023759W"
+    }
+   ]
+  },
+  {
+   "titre": "Le monde paysan thaï vu par la littérature thaïlandaise",
+   "auteur": "Prayat Nichalanont",
+   "annee": 1991,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL37123560W",
+   "demande": "Le monde paysan thaï vu par la littérature thaïlandaise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL37123560W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

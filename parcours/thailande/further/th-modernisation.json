@@ -1,0 +1,397 @@
+{
+ "moduleId": "th-modernisation",
+ "module": "La modernisation",
+ "periode": [
+  1851,
+  1932
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "Anna et le Roi (film, 1999)",
+   "article": "Anna et le Roi (film, 1999)",
+   "annee": 1999,
+   "realisateur": "Andy Tennant",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": 3.9,
+    "notoriete": 3.8,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.6,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 1290,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=22354.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Anna et le Roi (film, 1999)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q563743"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=22354.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Roi et moi (film, 1956)",
+   "article": "Le Roi et moi (film, 1956)",
+   "annee": 1956,
+   "realisateur": "Walter Lang",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 3,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.3,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 186,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=51938.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Roi et moi (film, 1956)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q27149"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=51938.html"
+    }
+   ]
+  },
+  {
+   "titre": "Anna et le Roi de Siam (film, 1946)",
+   "article": "Anna et le Roi de Siam (film, 1946)",
+   "annee": 1946,
+   "realisateur": "John Cromwell",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2,
+    "public": 2.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.3,
+   "publicDetail": {
+    "note": 2.6,
+    "votes": 15,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=88613.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Anna et le Roi de Siam (film, 1946)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q563731"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=88613.html"
+    }
+   ]
+  },
+  {
+   "titre": "Chang (film)",
+   "article": "Changer l'eau des fleurs (film)",
+   "annee": 2026,
+   "realisateur": "Jean-Pierre Jeunet",
+   "pays": "France, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.5,
+    "public": 4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.3,
+   "publicDetail": {
+    "note": 4,
+    "votes": 229,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Chang (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q134499778"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html"
+    }
+   ]
+  },
+  {
+   "titre": "Le Roi et moi (film, 1999)",
+   "article": "Le Roi et moi (film, 1999)",
+   "annee": 1999,
+   "realisateur": "Richard Rich",
+   "pays": "États-Unis",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.4,
+    "public": 2.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2,
+   "publicDetail": {
+    "note": 2.6,
+    "votes": 91,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=19993.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Le Roi et moi (film, 1999)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q467516"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=19993.html"
+    }
+   ]
+  },
+  {
+   "titre": "Nang Nak",
+   "article": "Nang Nak",
+   "annee": 1999,
+   "realisateur": "Nonzee Nimibutr",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": 1.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.2,
+   "publicDetail": {
+    "note": 1.5,
+    "votes": 33,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39256.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Nang Nak",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3091253"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=39256.html"
+    }
+   ]
+  },
+  {
+   "titre": "Pee Mak",
+   "article": "Pee Mak",
+   "annee": 2013,
+   "realisateur": "Banjong Pisanthanakul",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Pee Mak",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q10858783"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "A History of Thailand",
+   "auteur": "Chris Baker",
+   "annee": 2005,
+   "editions": 2,
+   "note": 5,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL15102534W",
+   "demande": "A History of Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": 5
+   },
+   "score": 2.6,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL15102534W"
+    }
+   ]
+  },
+  {
+   "titre": "Anna and the King of Siam",
+   "auteur": "Margaret Landon",
+   "annee": 1944,
+   "editions": 28,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL496770W",
+   "demande": "Anna and the King of Siam",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 1.4,
+    "note": null
+   },
+   "score": 1.4,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL496770W"
+    }
+   ]
+  },
+  {
+   "titre": "Thailand",
+   "auteur": "David K. Wyatt",
+   "annee": 1984,
+   "editions": 6,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3438701W",
+   "demande": "Thailand",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.3,
+    "note": null
+   },
+   "score": 0.3,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3438701W"
+    }
+   ]
+  },
+  {
+   "titre": "La France et le Siam",
+   "auteur": "Ch Lemire",
+   "annee": 1903,
+   "editions": 3,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3420110W",
+   "demande": "La France et le Siam",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.2,
+    "note": null
+   },
+   "score": 0.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3420110W"
+    }
+   ]
+  },
+  {
+   "titre": "Anna et le roi",
+   "auteur": "Margaret Landon",
+   "annee": 2010,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL27693576W",
+   "demande": "Anna et le Roi",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL27693576W"
+    }
+   ]
+  },
+  {
+   "titre": "L' Évolution de la Thaïlande contemporaine",
+   "auteur": "Pierre Fistié",
+   "annee": 1967,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL11271239W",
+   "demande": "L'Évolution de la Thaïlande contemporaine",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL11271239W"
+    }
+   ]
+  },
+  {
+   "titre": "Contes et légendes de Thaïlande",
+   "auteur": "Jit-Kasem Sibunruang.",
+   "annee": 1969,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5244494W",
+   "demande": "Contes et légendes de Thaïlande",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5244494W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}

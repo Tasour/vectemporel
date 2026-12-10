@@ -1,0 +1,565 @@
+{
+ "moduleId": "kh-kampuchea",
+ "module": "Le Kampuchéa démocratique",
+ "periode": [
+  1975,
+  1979
+ ],
+ "releve": "2026-12-10",
+ "films": [
+  {
+   "titre": "La Déchirure",
+   "article": "La Déchirure (film)",
+   "annee": 1984,
+   "realisateur": "Roland Joffé",
+   "pays": "Royaume-Uni",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 3.5,
+    "public": 3.9,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.1,
+   "publicDetail": {
+    "note": 3.9,
+    "votes": 4588,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=164.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Déchirure (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q494582"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=164.html"
+    }
+   ]
+  },
+  {
+   "titre": "D'abord, ils ont tué mon père",
+   "article": "D'abord, ils ont tué mon père (film)",
+   "annee": 2017,
+   "realisateur": null,
+   "pays": "États-Unis, Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 1.9,
+    "public": 4,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.6,
+   "publicDetail": {
+    "note": 4,
+    "votes": 946,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=239708.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "D'abord, ils ont tué mon père (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q22908422"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=239708.html"
+    }
+   ]
+  },
+  {
+   "titre": "L'Image manquante",
+   "article": "L'Image manquante",
+   "annee": 2013,
+   "realisateur": "Rithy Panh",
+   "pays": "France, Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 2.3,
+    "public": 4.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.2,
+   "publicDetail": {
+    "note": 4.1,
+    "votes": 163,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=220804.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "L'Image manquante",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q13370821"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=220804.html"
+    }
+   ]
+  },
+  {
+   "titre": "S21, la machine de mort khmère rouge",
+   "article": "S21, la machine de mort khmère rouge",
+   "annee": 2003,
+   "realisateur": "Rithy Panh",
+   "pays": "France, Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 0.6,
+    "public": 3.8,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 3.1,
+   "publicDetail": {
+    "note": 3.8,
+    "votes": 235,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=52636.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "S21, la machine de mort khmère rouge",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q1141615"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=52636.html"
+    }
+   ]
+  },
+  {
+   "titre": "Noces rouges",
+   "article": "Les Noces rouges",
+   "annee": 1973,
+   "realisateur": "Claude Chabrol",
+   "pays": "France, Italie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 1.4,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2.5,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 500,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=13981.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Noces rouges (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q886633"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=13981.html"
+    }
+   ]
+  },
+  {
+   "titre": "Rendez-vous avec Pol Pot",
+   "article": "Rendez-vous avec Pol Pot",
+   "annee": 2024,
+   "realisateur": "Rithy Panh",
+   "pays": "France, Cambodge, Qatar, Taïwan, Turquie",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.7,
+    "public": 3.3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 2,
+   "publicDetail": {
+    "note": 3.3,
+    "votes": 651,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=326729.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Rendez-vous avec Pol Pot",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q126101118"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=326729.html"
+    }
+   ]
+  },
+  {
+   "titre": "Duch, le maître des forges de l'enfer",
+   "article": "Duch, le maître des forges de l'enfer",
+   "annee": 2011,
+   "realisateur": "Rithy Panh",
+   "pays": "France, Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.2,
+    "public": 3.6,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 3.6,
+    "votes": 86,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=191173.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Duch, le maître des forges de l'enfer",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3415680"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=191173.html"
+    }
+   ]
+  },
+  {
+   "titre": "Les Tombeaux sans noms",
+   "article": "Les Tombeaux sans noms",
+   "annee": 2018,
+   "realisateur": "Rithy Panh",
+   "pays": "Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": 3.1,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.8,
+   "publicDetail": {
+    "note": 3.1,
+    "votes": 5,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=267424.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Les Tombeaux sans noms",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q56604162"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=267424.html"
+    }
+   ]
+  },
+  {
+   "titre": "Irradiés",
+   "article": "Irradiés",
+   "annee": 2020,
+   "realisateur": "Rithy Panh",
+   "pays": "France, Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 3,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.7,
+   "publicDetail": {
+    "note": 3,
+    "votes": 19,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=280800.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Irradiés",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q84271770"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=280800.html"
+    }
+   ]
+  },
+  {
+   "titre": "The Last Reel",
+   "article": "The Last Reel",
+   "annee": 2014,
+   "realisateur": "Kulikar Sotho",
+   "pays": "Cambodge",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.8,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.8,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "The Last Reel",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q20993878"
+    }
+   ]
+  }
+ ],
+ "livres": [
+  {
+   "titre": "Cambodge année zéro",
+   "auteur": "François Ponchaud",
+   "annee": 1977,
+   "editions": 7,
+   "note": 4,
+   "votes": 1,
+   "url": "https://openlibrary.org/works/OL3784814W",
+   "demande": "Cambodge année zéro",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.4,
+    "note": 4
+   },
+   "score": 2.2,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3784814W"
+    }
+   ]
+  },
+  {
+   "titre": "Le portail",
+   "auteur": "François Bizot",
+   "annee": 2002,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL9248035W",
+   "demande": "Le Portail",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL9248035W"
+    }
+   ]
+  },
+  {
+   "titre": "Comment j'ai menti aux Khmers rouges",
+   "auteur": "Khay Chuth",
+   "annee": 2004,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL13337085W",
+   "demande": "Comment j'ai menti aux Khmers rouges",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL13337085W"
+    }
+   ]
+  },
+  {
+   "titre": "La machine khmère rouge",
+   "auteur": "Rithy Panh.",
+   "annee": 2009,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL13807053W",
+   "demande": "La Machine khmère rouge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL13807053W"
+    }
+   ]
+  },
+  {
+   "titre": "L'élimination",
+   "auteur": "Rithy Panh",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL23265517W",
+   "demande": "L'Élimination",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL23265517W"
+    }
+   ]
+  },
+  {
+   "titre": "Le silence du bourreau",
+   "auteur": "François Bizot",
+   "annee": 2011,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL16453992W",
+   "demande": "Le Silence du bourreau",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL16453992W"
+    }
+   ]
+  },
+  {
+   "titre": "Le génocide au Cambodge, 1975-1979",
+   "auteur": "Ben Kiernan",
+   "annee": 1998,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2922774W",
+   "demande": "Le génocide au Cambodge",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2922774W"
+    }
+   ]
+  },
+  {
+   "titre": "D'abord ils ont tué mon père",
+   "auteur": "Ung Loung",
+   "annee": 2002,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL9962553W",
+   "demande": "D'abord, ils ont tué mon père",
+   "traductionFr": null,
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL9962553W"
+    }
+   ]
+  },
+  {
+   "titre": "Le génocide khmer rouge",
+   "auteur": "Marek Śliwinski",
+   "annee": 1995,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL3380403W",
+   "demande": "Le génocide khmer rouge",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL3380403W"
+    }
+   ]
+  },
+  {
+   "titre": "Dictionnaire des Khmers rouges",
+   "auteur": "Solomon Kane",
+   "annee": 2007,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL2329865W",
+   "demande": "Dictionnaire des Khmers rouges",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "notoriete": 0.1,
+    "note": null
+   },
+   "score": 0.1,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL2329865W"
+    }
+   ]
+  }
+ ],
+ "methode": "Pertinence = recouvrement entre l’action et la période. Notoriété = nombre de Wikipédias (film) ou d’éditions (livre). Public = note spectateurs AlloCiné. Note = Open Library. Moyenne des seules valeurs mesurées."
+}
