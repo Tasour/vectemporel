@@ -156,10 +156,9 @@
    "demande": "Cambodge année zéro",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.4,
     "note": 4
    },
-   "score": 2.2,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -178,10 +177,9 @@
    "demande": "L'Indochine vue de Pékin",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -200,10 +198,9 @@
    "demande": "Sihanouk, la fin des illusions",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -222,10 +219,9 @@
    "demande": "Cambodge, an I",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -244,10 +240,9 @@
    "demande": "La cathédrale de la rizière",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -266,10 +261,9 @@
    "demande": "Un peuple assassiné",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -288,10 +282,9 @@
    "demande": "Prisonnier des Khmers rouges",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -310,10 +303,9 @@
    "demande": "Pourquoi les Khmers rouges",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -332,10 +324,9 @@
    "demande": "Une histoire du Cambodge",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -354,10 +345,9 @@
    "demande": "Le Cambodge de 1945 à nos jours",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

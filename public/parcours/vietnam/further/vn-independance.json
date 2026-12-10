@@ -306,10 +306,9 @@
    "demande": "Street without joy",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.5,
     "note": null
    },
-   "score": 0.5,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -328,10 +327,9 @@
    "demande": "La bataille de Dien Bien Phu",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -350,10 +348,9 @@
    "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -372,10 +369,9 @@
    "demande": "La guerre d'Indochine",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -394,10 +390,9 @@
    "demande": "Indochine, la colonisation ambiguë",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -416,10 +411,9 @@
    "demande": "Un Américain bien tranquille",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -438,10 +432,9 @@
    "demande": "La nuit indochinoise",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -460,10 +453,9 @@
    "demande": "Journal de prison",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -482,10 +474,9 @@
    "demande": "Le Viêt Nam au XXe siècle",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

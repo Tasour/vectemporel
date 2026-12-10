@@ -206,10 +206,9 @@
    "demande": "L'Amant",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 1.8,
     "note": 4
    },
-   "score": 2.9,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -228,10 +227,9 @@
    "demande": "Un barrage contre le Pacifique",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -250,10 +248,9 @@
    "demande": "L'Amant de la Chine du Nord",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -272,10 +269,9 @@
    "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -294,10 +290,9 @@
    "demande": "Indochine, la colonisation ambiguë",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -316,10 +311,9 @@
    "demande": "La nuit indochinoise",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -338,10 +332,9 @@
    "demande": "Le Viêt Nam au XXe siècle",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -360,10 +353,9 @@
    "demande": "Les peuples de la péninsule indochinoise",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

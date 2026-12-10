@@ -304,10 +304,9 @@
    "demande": "Charlemagne et l'empire carolingien",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -326,10 +325,9 @@
    "demande": "Mahomet et Charlemagne",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -348,10 +346,9 @@
    "demande": "Vie quotidienne dans l'Empire carolingien",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -370,10 +367,9 @@
    "demande": "Les Carolingiens",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -392,10 +388,9 @@
    "demande": "Vie de Charlemagne",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -414,10 +409,9 @@
    "demande": "Histoire des fils de Louis le Pieux",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -436,10 +430,9 @@
    "demande": "Charlemagne",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -458,10 +451,9 @@
    "demande": "Le Couronnement impérial de Charlemagne",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -480,10 +472,9 @@
    "demande": "L'Europe carolingienne",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -502,10 +493,9 @@
    "demande": "Des Gaulois aux Carolingiens",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

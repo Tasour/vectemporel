@@ -272,10 +272,9 @@
    "demande": "La Révolution française",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.7,
     "note": 4
    },
-   "score": 2.4,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -294,10 +293,9 @@
    "demande": "Quatrevingt-treize",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 3.3
    },
-   "score": 4.2,
+   "score": 3.3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -316,10 +314,9 @@
    "demande": "Les Rois maudits",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.8,
     "note": 3
    },
-   "score": 1.9,
+   "score": 3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -338,10 +335,9 @@
    "demande": "Les Dieux ont soif",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 4.3,
     "note": null
    },
-   "score": 4.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -360,10 +356,9 @@
    "demande": "Histoire de la Révolution française",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.9,
     "note": null
    },
-   "score": 0.9,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -382,10 +377,9 @@
    "demande": "Mémoires",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.4,
     "note": null
    },
-   "score": 0.4,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -404,10 +398,9 @@
    "demande": "Napoléon",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.4,
     "note": null
    },
-   "score": 0.4,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -426,10 +419,9 @@
    "demande": "La Révolution",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

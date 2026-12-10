@@ -319,19 +319,15 @@ export function ParcoursPage(): React.ReactElement {
 
         {view.kind === 'list' && (
         <section className={styles['side']}>
-          <p className={styles['meta']}>
-            <span>{String(stats.modules)} modules</span>
-            <span>{String(stats.chapters)} chapitres</span>
-            <span>{String(stats.playable)} blocs</span>
-            <span>{String(Math.round(stats.minutes / 60))} h</span>
-          </p>
-          <div className={styles['bar']} aria-hidden="true">
-            <div className={styles['barFill']} style={{ width: `${String(percent)}%` }} />
-          </div>
+          {/* Les totaux (modules, chapitres, heures) vivent déjà dans l'en-tête :
+              le rail ne répète que la progression validée. */}
           <p className={styles['meta']}>
             <span>{totalDone} / {stats.playable} blocs validés</span>
             <span>{percent} %</span>
           </p>
+          <div className={styles['bar']} aria-hidden="true">
+            <div className={styles['barFill']} style={{ width: `${String(percent)}%` }} />
+          </div>
           <p className={styles['notice']}>
             Tout se lit gratuitement : modules et blocs s’ouvrent sans condition. Chaque bloc validé
             rapporte {ECONOMY.blockReward} É — les écus sont un score, pas un péage. Un échec ne
@@ -478,29 +474,43 @@ export function ParcoursPage(): React.ReactElement {
   );
 }
 
-/** « Pour aller plus loin » : films, séries et livres, avec leurs sources. */
-function FurtherSection({ slug, modules }: { slug: string; modules: { id: string; title: string }[] }): ReactElement {
-  const [openId, setOpenId] = useState<string | null>(null);
-  const [data, setData] = useState<FurtherModule | null>(null);
+/**
+ * « Repères & œuvres » : une seule section, pilotée par la période.
+ *
+ * Les figures et les recommandations parlent de la même période : les séparer
+ * en deux longues listes obligeait à faire défiler tout le parcours deux fois.
+ */
+function ReperesSection({ slug, modules, figures, onOpenFigure }: {
+  slug: string;
+  modules: { id: string; title: string }[];
+  figures: ParcoursFigure[];
+  onOpenFigure: (blockId: string) => void;
+}): ReactElement {
+  const [moduleId, setModuleId] = useState<string | null>(modules[0]?.id ?? null);
+  // Douze visages suffisent à saisir une période ; le reste à la demande.
+  const [allFigures, setAllFigures] = useState(false);
+  const [works, setWorks] = useState<FurtherModule | null>(null);
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    if (!openId) return;
+    if (!moduleId) return;
     const guard = { cancelled: false };
     void (async () => {
       try {
-        const url = new URL(`parcours/${slug}/further/${openId}.json`, document.baseURI).toString();
+        const url = new URL(`parcours/${slug}/further/${moduleId}.json`, document.baseURI).toString();
         const response = await fetch(url);
         if (!response.ok) throw new Error(String(response.status));
         const json = (await response.json()) as FurtherModule;
-        if (!guard.cancelled) setData(json);
-        if (!guard.cancelled) setFailed(false);
+        if (!guard.cancelled) { setWorks(json); setFailed(false); }
       } catch {
-        if (!guard.cancelled) { setData(null); setFailed(true); }
+        if (!guard.cancelled) { setWorks(null); setFailed(true); }
       }
     })();
     return () => { guard.cancelled = true; };
-  }, [openId, slug]);
+  }, [moduleId, slug]);
+
+  const current = modules.find((module) => module.id === moduleId) ?? null;
+  const moduleFigures = figures.filter((figure) => figure.moduleId === moduleId);
 
   const renderWork = (work: FurtherWork, book: boolean): ReactElement => (
     <li key={`${work.titre}-${String(work.annee ?? '')}`} className={styles['furtherWork']}>
@@ -510,57 +520,94 @@ function FurtherSection({ slug, modules }: { slug: string; modules: { id: string
       </span>
       <span className={styles['furtherMeta']}>
         {book ? (work.auteur ?? '') : [work.realisateur, work.pays].filter(Boolean).join(' · ')}
-        {work.score !== null ? ` — indice ${String(work.score)}/5` : ''}
+        {work.score !== null ? ` — ${String(work.score)}/5` : ''}
         {work.publicDetail ? ` · public ${String(work.publicDetail.note)}/5` : ''}
         {book && work.traductionFr ? ' · traduction française' : ''}
       </span>
       {work.exactitude && (
-        <span className={styles['furtherQuote']}>
-          « {work.exactitude.citation} » <a href={work.exactitude.url} target="_blank" rel="noopener noreferrer">source</a>
-        </span>
+        <details className={styles['furtherQuote']}>
+          <summary>Véracité historique</summary>
+          <p>
+            « {work.exactitude.citation} »{' '}
+            <a href={work.exactitude.url} target="_blank" rel="noopener noreferrer">source</a>
+          </p>
+        </details>
       )}
     </li>
   );
 
+  if (modules.length === 0) return <></>;
+
   return (
-    <section className={styles['figuresSection']} aria-label="Pour aller plus loin">
-      <h2 className={styles['figuresTitle']}>Pour aller plus loin</h2>
-      <p className={styles['figuresHint']}>
-        Dix films et dix livres par période quand ils existent. Notes mesurées dans des sources ouvertes, jamais inventées.
+    <section className={styles['reperes']} aria-label="Repères et œuvres de la période">
+      <h2 className={styles['sectionTitle']}>Repères &amp; œuvres</h2>
+      <p className={styles['sectionHint']}>
+        Choisissez une période : ses visages, ses films et ses livres.
       </p>
-      <ul className={styles['furtherList']}>
+
+      <div className={styles['chips']} role="tablist" aria-label="Périodes">
         {modules.map((module) => (
-          <li key={module.id}>
-            <button
-              type="button"
-              className={styles['furtherModule']}
-              aria-expanded={openId === module.id}
-              onClick={() => { setOpenId(openId === module.id ? null : module.id); }}
-            >
-              {module.title}
-            </button>
-            {openId === module.id && (
-              <div className={styles['furtherPanel']}>
-                {failed && <p className={styles['figureRole']}>Pas encore de sélection pour cette période.</p>}
-                {!failed && !data && <p className={styles['figureRole']}>Chargement…</p>}
-                {data && (
-                  <div className={styles['furtherCols']}>
-                    <div>
-                      <h3 className={styles['furtherHead']}>Films et séries ({data.films.length})</h3>
-                      <ul className={styles['furtherWorks']}>{data.films.map((work) => renderWork(work, false))}</ul>
-                    </div>
-                    <div>
-                      <h3 className={styles['furtherHead']}>Livres ({data.livres.length})</h3>
-                      <ul className={styles['furtherWorks']}>{data.livres.map((work) => renderWork(work, true))}</ul>
-                    </div>
-                  </div>
-                )}
-                {data && <p className={styles['furtherMethode']}>{data.methode}</p>}
-              </div>
-            )}
-          </li>
+          <button
+            key={module.id}
+            type="button"
+            role="tab"
+            aria-selected={module.id === moduleId}
+            className={[styles['chip'], module.id === moduleId ? styles['chipActive'] : ''].filter(Boolean).join(' ')}
+            onClick={() => { setModuleId(module.id); }}
+          >
+            {module.title}
+          </button>
         ))}
-      </ul>
+      </div>
+
+      <div className={styles['reperesBody']}>
+        <div className={styles['reperesCol']}>
+          <h3 className={styles['colTitle']}>
+            Figures {current ? `· ${current.title}` : ''} ({moduleFigures.length})
+          </h3>
+          {moduleFigures.length === 0 ? (
+            <p className={styles['empty']}>Aucune figure nommée dans les articles de cette période.</p>
+          ) : (
+            <ul className={styles['figureList']}>
+              {(allFigures ? moduleFigures : moduleFigures.slice(0, 12)).map((figure) => (
+                <li key={`${figure.blockId}::${figure.name}`}>
+                  <button
+                    type="button"
+                    className={styles['figureRow']}
+                    onClick={() => { onOpenFigure(figure.blockId); }}
+                  >
+                    <span className={styles['figureName']}>{figure.name}</span>
+                    <span className={styles['figureRole']}>{figure.role}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+          {moduleFigures.length > 12 && !allFigures && (
+            <button type="button" className={styles['chip']} onClick={() => { setAllFigures(true); }}>
+              Voir les {moduleFigures.length} figures
+            </button>
+          )}
+        </div>
+
+        <div className={styles['reperesCol']}>
+          {failed && <p className={styles['empty']}>Pas encore de sélection pour cette période.</p>}
+          {!failed && !works && <p className={styles['empty']}>Chargement…</p>}
+          {works && (
+            <>
+              <h3 className={styles['colTitle']}>Films et séries ({works.films.length})</h3>
+              {works.films.length === 0 ? (
+                <p className={styles['empty']}>Aucun film vérifiable sur cette période.</p>
+              ) : (
+                <ul className={styles['furtherWorks']}>{works.films.map((work) => renderWork(work, false))}</ul>
+              )}
+              <h3 className={styles['colTitle']}>Livres ({works.livres.length})</h3>
+              <ul className={styles['furtherWorks']}>{works.livres.map((work) => renderWork(work, true))}</ul>
+              <p className={styles['methode']}>{works.methode}</p>
+            </>
+          )}
+        </div>
+      </div>
     </section>
   );
 }
@@ -583,9 +630,6 @@ interface ModuleListProps {
 }
 
 function ModuleList({ parcours, openModules, last, onResume, done, total, percent, minutes, progress, balance, onOpen, figures, onOpenFigure }: ModuleListProps): React.ReactElement {
-  // 340 figures sur la France : on en montre un échantillon, le reste à la demande.
-  const [showAll, setShowAll] = useState(false);
-  const visible = showAll ? figures : figures.slice(0, 24);
   return (
     <>
       <p className={styles['subtitle']}>{parcours.subtitle}</p>
@@ -607,43 +651,6 @@ function ModuleList({ parcours, openModules, last, onResume, done, total, percen
           <span className={styles['resumeTitle']}>{last.block.title}</span>
         </button>
       )}
-      {figures.length > 0 && (
-        <section className={styles['figuresSection']} aria-label="Figures emblématiques du parcours">
-          <h2 className={styles['figuresTitle']}>Figures emblématiques</h2>
-          <p className={styles['figuresHint']}>
-            Les visages du parcours, module par module. Cliquez pour ouvrir le bloc où ils apparaissent.
-          </p>
-          <ul className={styles['figuresGrid']}>
-            {visible.map((figure) => (
-              <li key={`${figure.blockId}::${figure.name}`}>
-                <button
-                  type="button"
-                  className={styles['figureCard']}
-                  onClick={() => { onOpenFigure(figure.blockId); }}
-                >
-                  <span className={styles['figureName']}>{figure.name}</span>
-                  {figure.role ? <span className={styles['figureRole']}>{figure.role}</span> : null}
-                  <span className={styles['figureModule']}>{figure.moduleTitle}</span>
-                </button>
-              </li>
-            ))}
-          </ul>
-          {figures.length > visible.length && (
-            <button
-              type="button"
-              className={styles['figuresMore']}
-              onClick={() => { setShowAll(true); }}
-            >
-              Voir les {figures.length} figures
-            </button>
-          )}
-        </section>
-      )}
-
-      <FurtherSection
-        slug={parcours.slug}
-        modules={parcours.modules.map((module) => ({ id: module.id, title: module.title }))}
-      />
       <div style={{ marginTop: 16 }}>
         {parcours.modules.map((module) => {
           const counter = progress.perModule.get(module.id) ?? { done: 0, total: 0 };
@@ -677,6 +684,12 @@ function ModuleList({ parcours, openModules, last, onResume, done, total, percen
         })}
       </div>
 
+      <ReperesSection
+        slug={parcours.slug}
+        modules={parcours.modules.map((module) => ({ id: module.id, title: module.title }))}
+        figures={figures}
+        onOpenFigure={onOpenFigure}
+      />
     </>
   );
 }

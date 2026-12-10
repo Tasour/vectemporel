@@ -8,40 +8,6 @@
  "releve": "2026-12-10",
  "films": [
   {
-   "titre": "Le Pensionnat",
-   "article": "Les Choristes (film)",
-   "annee": 2004,
-   "realisateur": "Christophe Barratier",
-   "pays": "France, Suisse, Allemagne",
-   "type": "film",
-   "scores": {
-    "pertinence": 5,
-    "notoriete": 3.3,
-    "public": 3.7,
-    "qualite": null,
-    "exactitude": null
-   },
-   "score": 4,
-   "publicDetail": {
-    "note": 3.7,
-    "votes": 59299,
-    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=50325.html",
-    "source": "AlloCiné"
-   },
-   "exactitude": null,
-   "provenance": "Le Pensionnat",
-   "sources": [
-    {
-     "champ": "œuvre, date, réalisation",
-     "url": "https://www.wikidata.org/wiki/Q721158"
-    },
-    {
-     "champ": "note spectateurs",
-     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=50325.html"
-    }
-   ]
-  },
-  {
    "titre": "Comment devenir riche (grâce à sa grand-mère)",
    "article": "Comment devenir riche (grâce à sa grand-mère)",
    "annee": 2024,
@@ -110,7 +76,7 @@
    ]
   },
   {
-   "titre": "Chocolate (film, 2008)",
+   "titre": "Chocolate",
    "article": "Chocolate (film, 2008)",
    "annee": 2008,
    "realisateur": "Prachya Pinkaew",
@@ -314,7 +280,7 @@
    ]
   },
   {
-   "titre": "Bangkok Dangerous (film, 1999)",
+   "titre": "Bangkok Dangerous",
    "article": "Bangkok Dangerous (film, 1999)",
    "annee": 1999,
    "realisateur": "Danny Pang, Oxide Pang Chun",
@@ -346,6 +312,40 @@
      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=33884.html"
     }
    ]
+  },
+  {
+   "titre": "La Nymphe",
+   "article": "La Nymphe (film)",
+   "annee": 2009,
+   "realisateur": "Pen-ek Ratanaruang",
+   "pays": "Thaïlande",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.3,
+    "public": 3.5,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 1.9,
+   "publicDetail": {
+    "note": 3.5,
+    "votes": 4,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=145147.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "La Nymphe (film)",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q3335647"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=145147.html"
+    }
+   ]
   }
  ],
  "livres": [
@@ -360,10 +360,9 @@
    "demande": "A History of Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": 5
    },
-   "score": 2.6,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -382,10 +381,9 @@
    "demande": "Sightseeing",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.4,
     "note": 3
    },
-   "score": 1.7,
+   "score": 3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -404,10 +402,9 @@
    "demande": "Bangkok 8",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.2,
     "note": 2.8
    },
-   "score": 1.5,
+   "score": 2.8,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -426,10 +423,9 @@
    "demande": "Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -448,10 +444,9 @@
    "demande": "La Plage",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -470,10 +465,9 @@
    "demande": "L'Évolution de la Thaïlande contemporaine",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -492,10 +486,9 @@
    "demande": "Thaksin",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -514,10 +507,9 @@
    "demande": "Le monde paysan thaï vu par la littérature thaïlandaise",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

@@ -8,7 +8,7 @@
  "releve": "2026-12-10",
  "films": [
   {
-   "titre": "Anna et le Roi (film, 1999)",
+   "titre": "Anna et le Roi",
    "article": "Anna et le Roi (film, 1999)",
    "annee": 1999,
    "realisateur": "Andy Tennant",
@@ -42,7 +42,7 @@
    ]
   },
   {
-   "titre": "Le Roi et moi (film, 1956)",
+   "titre": "Le Roi et moi",
    "article": "Le Roi et moi (film, 1956)",
    "annee": 1956,
    "realisateur": "Walter Lang",
@@ -76,7 +76,7 @@
    ]
   },
   {
-   "titre": "Anna et le Roi de Siam (film, 1946)",
+   "titre": "Anna et le Roi de Siam",
    "article": "Anna et le Roi de Siam (film, 1946)",
    "annee": 1946,
    "realisateur": "John Cromwell",
@@ -110,41 +110,7 @@
    ]
   },
   {
-   "titre": "Chang (film)",
-   "article": "Changer l'eau des fleurs (film)",
-   "annee": 2026,
-   "realisateur": "Jean-Pierre Jeunet",
-   "pays": "France, Italie",
-   "type": "film",
-   "scores": {
-    "pertinence": null,
-    "notoriete": 0.5,
-    "public": 4,
-    "qualite": null,
-    "exactitude": null
-   },
-   "score": 2.3,
-   "publicDetail": {
-    "note": 4,
-    "votes": 229,
-    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html",
-    "source": "AlloCiné"
-   },
-   "exactitude": null,
-   "provenance": "Chang (film)",
-   "sources": [
-    {
-     "champ": "œuvre, date, réalisation",
-     "url": "https://www.wikidata.org/wiki/Q134499778"
-    },
-    {
-     "champ": "note spectateurs",
-     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html"
-    }
-   ]
-  },
-  {
-   "titre": "Le Roi et moi (film, 1999)",
+   "titre": "Le Roi et moi",
    "article": "Le Roi et moi (film, 1999)",
    "annee": 1999,
    "realisateur": "Richard Rich",
@@ -249,10 +215,9 @@
    "demande": "A History of Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": 5
    },
-   "score": 2.6,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -271,10 +236,9 @@
    "demande": "Anna and the King of Siam",
    "traductionFr": null,
    "scores": {
-    "notoriete": 1.4,
     "note": null
    },
-   "score": 1.4,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -293,10 +257,9 @@
    "demande": "Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -315,10 +278,9 @@
    "demande": "La France et le Siam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -337,10 +299,9 @@
    "demande": "Anna et le Roi",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -359,10 +320,9 @@
    "demande": "L'Évolution de la Thaïlande contemporaine",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -381,10 +341,9 @@
    "demande": "Contes et légendes de Thaïlande",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

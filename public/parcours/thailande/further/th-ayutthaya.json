@@ -231,10 +231,9 @@
    "demande": "A History of Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": 5
    },
-   "score": 2.6,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -253,10 +252,9 @@
    "demande": "Du royaume de Siam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.4,
     "note": null
    },
-   "score": 0.4,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -275,10 +273,9 @@
    "demande": "Ayutthaya",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -297,10 +294,9 @@
    "demande": "La France et le Siam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -319,10 +315,9 @@
    "demande": "Histoire naturelle et politique du royaume de Siam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -341,10 +336,9 @@
    "demande": "L'Europe et le Siam du XVIe au XVIIe siècle",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -363,14 +357,34 @@
    "demande": "Histoire de la Thaïlande",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
      "url": "https://openlibrary.org/works/OL2154237W"
+    }
+   ]
+  },
+  {
+   "titre": "Les peuples de la péninsule indochinoise",
+   "auteur": "George Cœdès",
+   "annee": 1962,
+   "editions": 1,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL4428620W",
+   "demande": "Les peuples de la péninsule indochinoise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "note": null
+   },
+   "score": null,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428620W"
     }
    ]
   }

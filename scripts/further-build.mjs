@@ -298,8 +298,10 @@ async function books(module) {
     .slice(0, 10)
     .map((row) => ({
       ...row,
-      scores: { notoriete: Math.min(5, Math.round(((row.editions ?? 0) / 20) * 10) / 10), note: row.note },
-      score: average([Math.min(5, Math.round(((row.editions ?? 0) / 20) * 10) / 10), row.note]),
+      // Un livre n'a pas de note de spectateurs : le nombre d'éditions mesure sa
+      // diffusion, pas sa qualité. On ne fabrique donc pas d'indice sans note.
+      scores: { note: row.note },
+      score: row.note,
       sources: [{ champ: 'édition, auteur, notoriété', url: row.url }],
     }));
   return rows;

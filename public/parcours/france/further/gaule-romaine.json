@@ -365,10 +365,9 @@
    "demande": "La Civilisation romaine",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": 3
    },
-   "score": 1.7,
+   "score": 3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -387,10 +386,9 @@
    "demande": "L'Empire romain",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": 3
    },
-   "score": 1.6,
+   "score": 3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -409,10 +407,9 @@
    "demande": "Histoire de la Gaule",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.7,
     "note": null
    },
-   "score": 0.7,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -431,10 +428,9 @@
    "demande": "La Guerre des Gaules",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -453,10 +449,9 @@
    "demande": "Les Gaulois",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -475,10 +470,9 @@
    "demande": "Le Dossier Vercingétorix",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -497,10 +491,9 @@
    "demande": "Les Douze Césars",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -519,10 +512,9 @@
    "demande": "À la recherche d'Alésia",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -541,10 +533,9 @@
    "demande": "Annales de Tacite",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -563,10 +554,9 @@
    "demande": "Histoire de la décadence et de la chute de l'Empire romain",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

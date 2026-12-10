@@ -895,3 +895,201 @@
   font-size: 11px;
   opacity: 0.65;
 }
+
+/* ---------- Repères & œuvres : une section, pilotée par la période ---------- */
+
+.reperes {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
+}
+
+.sectionTitle {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary, #a6adb8);
+  margin: 0 0 4px;
+}
+
+.sectionHint {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--text-secondary, #a6adb8);
+}
+
+/* Puces de période : une seule rangée, défilante au doigt sur mobile. */
+.chips {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+  scrollbar-width: none;
+}
+
+.chips::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.14));
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.chip:hover {
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+
+.chipActive {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  border-color: color-mix(in srgb, currentColor 30%, transparent);
+}
+
+.reperesBody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.reperesCol {
+  min-width: 0;
+}
+
+.colTitle {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-secondary, #a6adb8);
+  margin: 16px 0 8px;
+}
+
+.figureList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.figureRow {
+  width: 100%;
+  min-height: 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1px;
+  text-align: left;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.figureRow:hover {
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+
+.empty {
+  margin: 6px 0 12px;
+  font-size: 13px;
+  color: var(--text-secondary, #a6adb8);
+}
+
+.methode {
+  margin: 16px 0 0;
+  font-size: 11px;
+  line-height: 1.5;
+  opacity: 0.7;
+}
+
+/* ---------- Paliers : PC, tablette, mobile ---------- */
+
+/* Tablette et petit portable : deux colonnes de contenu. */
+@media (min-width: 900px) {
+  .chips {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+}
+
+@media (min-width: 720px) {
+  .reperesBody {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 28px;
+  }
+
+  .figureList {
+    gap: 4px;
+  }
+}
+
+/* Mobile : tout en une colonne, cibles de 44 px, pas de débordement. */
+@media (max-width: 639px) {
+  .chip {
+    min-height: 44px;
+    padding: 10px 16px;
+  }
+
+  .figureRow {
+    min-height: 52px;
+  }
+
+  .furtherWorks {
+    gap: 12px;
+  }
+
+  .furtherWork {
+    font-size: 14px;
+  }
+
+  .resume {
+    position: sticky;
+    bottom: 12px;
+    z-index: 5;
+    backdrop-filter: blur(6px);
+  }
+}
+
+/* Grand écran : lecture bornée, grilles plus larges. */
+@media (min-width: 1280px) {
+  .reperesBody {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    gap: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chip,
+  .figureRow {
+    transition: none;
+  }
+}
+
+/* Mobile : la période passe sous le titre, elle ne comprime plus le nom. */
+@media (max-width: 639px) {
+  .moduleHead {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .moduleDates {
+    font-size: 12px;
+  }
+
+  .moduleName {
+    font-size: 15px;
+  }
+}

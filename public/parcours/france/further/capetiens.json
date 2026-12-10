@@ -340,7 +340,6 @@
    "demande": "La Société féodale",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 3.9,
     "note": 4
    },
    "score": 4,
@@ -362,10 +361,9 @@
    "demande": "Guillaume le Maréchal",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.4,
     "note": 4
    },
-   "score": 2.2,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -384,10 +382,9 @@
    "demande": "L'An Mil",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -406,10 +403,9 @@
    "demande": "La Civilisation de l'Occident médiéval",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -428,10 +424,9 @@
    "demande": "Les Bâtisseurs de cathédrales",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -450,10 +445,9 @@
    "demande": "Saint Louis",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -472,10 +466,9 @@
    "demande": "Le Dimanche de Bouvines",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -494,10 +487,9 @@
    "demande": "Le Temps des cathédrales",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -516,10 +508,9 @@
    "demande": "Montaillou, village occitan de 1294 à 1324",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -538,10 +529,9 @@
    "demande": "Les Trois Ordres ou l'imaginaire du féodalisme",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

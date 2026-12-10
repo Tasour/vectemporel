@@ -104,10 +104,9 @@
    "demande": "Kim Vân Kiều",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 1.2,
     "note": null
    },
-   "score": 1.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -126,10 +125,9 @@
    "demande": "Nguyễn Trãi",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -148,10 +146,9 @@
    "demande": "Les États hindouisés d Indochine et d Indonésie",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -170,10 +167,9 @@
    "demande": "Truyện Kiều",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -192,10 +188,9 @@
    "demande": "Les peuples de la péninsule indochinoise",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -214,10 +209,9 @@
    "demande": "Histoire de l'Asie du Sud-Est",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -236,10 +230,9 @@
    "demande": "Contes et légendes du Vietnam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
