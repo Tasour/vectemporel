@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Un soir après la guerre",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un soir après la guerre"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q966098",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Les Gens de la rizière",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Gens de la rizière"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2746382",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Que la barque se brise, que la jonque s'entrouvre",
+   "wiki": {
+    "lang": "fr",
+    "title": "Que la barque se brise, que la jonque s'entrouvre"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3413923",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "La Terre des âmes errantes",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Terre des âmes errantes"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3213120",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -161,6 +181,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Site 2",
+   "wiki": {
+    "lang": "fr",
+    "title": "Site 2"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q78093741",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -180,6 +205,10 @@
    "url": "https://openlibrary.org/works/OL3784813W",
    "demande": "Une brève histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Ponchaud"
+   },
    "scores": {
     "note": null
    },
@@ -201,6 +230,10 @@
    "url": "https://openlibrary.org/works/OL3784811W",
    "demande": "La cathédrale de la rizière",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Ponchaud"
+   },
    "scores": {
     "note": null
    },
@@ -222,6 +255,10 @@
    "url": "https://openlibrary.org/works/OL2386984W",
    "demande": "Cambodge, laboratoire d'une crise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Autorité provisoire des Nations unies au Cambodge"
+   },
    "scores": {
     "note": null
    },
@@ -243,6 +280,10 @@
    "url": "https://openlibrary.org/works/OL7818459W",
    "demande": "Cambodge, 1991-1993",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Accords de Paris sur le Cambodge de 1991"
+   },
    "scores": {
     "note": null
    },
@@ -264,6 +305,7 @@
    "url": "https://openlibrary.org/works/OL27969811W",
    "demande": "Cambodge, drames et reconstruction",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -285,6 +327,10 @@
    "url": "https://openlibrary.org/works/OL33078965W",
    "demande": "Le Cambodge de 1945 à nos jours",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Philippe Leclerc de Hauteclocque"
+   },
    "scores": {
     "note": null
    },
@@ -306,6 +352,10 @@
    "url": "https://openlibrary.org/works/OL19067362W",
    "demande": "Une histoire du Cambodge",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "David P. Chandler"
+   },
    "scores": {
     "note": null
    },
@@ -327,6 +377,7 @@
    "url": "https://openlibrary.org/works/OL33310767W",
    "demande": "Cambodge, soigner dans les fracas de l'histoire",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -348,6 +399,10 @@
    "url": "https://openlibrary.org/works/OL23265517W",
    "demande": "L'Élimination",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Rithy Panh"
+   },
    "scores": {
     "note": null
    },
@@ -369,6 +424,10 @@
    "url": "https://openlibrary.org/works/OL2329865W",
    "demande": "Dictionnaire des Khmers rouges",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Khmers rouges"
+   },
    "scores": {
     "note": null
    },

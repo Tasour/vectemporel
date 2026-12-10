@@ -11,7 +11,7 @@
  *
  * Usage : node scripts/build-parcours.mjs content/parcours/france.json
  */
-import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir, access } from 'node:fs/promises';
 import path from 'node:path';
 
 const [, , contentPath] = process.argv;
@@ -152,12 +152,20 @@ for (const module of parcours.modules) {
     }
   }
 }
-await writeFile(path.join('public', 'parcours', parcours.slug, 'figures.json'), JSON.stringify({ count: figures.length, figures }));
+// Les liens Wikipédia viennent de `enrich-figures.mjs` : on les conserve d'un
+// build à l'autre, sinon chaque reconstruction les efface.
+const previousPath = path.join('public', 'parcours', parcours.slug, 'figures.json');
+const previous = (await access(previousPath).then(() => true, () => false))
+  ? JSON.parse(await readFile(previousPath, 'utf8'))
+  : { figures: [] };
+const wikiOf = new Map((previous.figures ?? []).filter((f) => f.wiki).map((f) => [f.name, f.wiki]));
+const withWiki = figures.map((figure) => (wikiOf.has(figure.name) ? { ...figure, wiki: wikiOf.get(figure.name) } : figure));
+await writeFile(previousPath, JSON.stringify({ count: withWiki.length, figures: withWiki }));
 
 const outPath = path.join('public', 'parcours', parcours.slug, 'index.json');
 await mkdir(path.dirname(outPath), { recursive: true });
 await writeFile(outPath, JSON.stringify(out));
 
 console.log(`${parcours.slug} : ${String(out.stats.modules)} modules · ${String(out.stats.chapters)} chapitres · ${String(out.stats.axes)} axes`);
-console.log(`${String(blocks)} blocs · ${String(playable)} jouables · ${String(withoutQuiz.length)} sans quizz · ${String(figures.length)} figures · ${String(Math.round(minutes / 60))} h de lecture`);
+console.log(`${String(blocks)} blocs · ${String(playable)} jouables · ${String(withoutQuiz.length)} sans quizz · ${String(withWiki.length)} figures · ${String(Math.round(minutes / 60))} h de lecture`);
 if (withoutQuiz.length > 0) console.log(`sans quizz : ${withoutQuiz.slice(0, 8).join(', ')}${withoutQuiz.length > 8 ? '…' : ''}`);

@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Comment devenir riche (grâce à sa grand-mère)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Comment devenir riche (grâce à sa grand-mère)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q125294821",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Oncle Boonmee, celui qui se souvient de ses vies antérieures",
+   "wiki": {
+    "lang": "fr",
+    "title": "Oncle Boonmee, celui qui se souvient de ses vies antérieures"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q553901",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Chocolate (film, 2008)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Chocolate (film, 2008)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q466354",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "Ong-bak",
+   "wiki": {
+    "lang": "fr",
+    "title": "Ong-bak"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q831437",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -166,6 +186,11 @@
    },
    "exactitude": null,
    "provenance": "Last Life in the Universe",
+   "wiki": {
+    "lang": "fr",
+    "title": "Last Life in the Universe"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2706213",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -200,6 +225,11 @@
    },
    "exactitude": null,
    "provenance": "Tropical Malady",
+   "wiki": {
+    "lang": "fr",
+    "title": "Tropical Malady"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q594131",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -234,6 +264,11 @@
    },
    "exactitude": null,
    "provenance": "L'Honneur du dragon",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Honneur du dragon"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q471911",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -268,6 +303,11 @@
    },
    "exactitude": null,
    "provenance": "Fantôme utile",
+   "wiki": {
+    "lang": "fr",
+    "title": "Fantôme utile"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q134285377",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -302,6 +342,11 @@
    },
    "exactitude": null,
    "provenance": "Bangkok Dangerous (film, 1999)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bangkok Dangerous (film, 1999)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q2130037",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -336,6 +381,11 @@
    },
    "exactitude": null,
    "provenance": "La Nymphe (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Nymphe (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3335647",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -359,6 +409,10 @@
    "url": "https://openlibrary.org/works/OL15102534W",
    "demande": "A History of Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Thaïlande"
+   },
    "scores": {
     "note": 5
    },
@@ -380,6 +434,10 @@
    "url": "https://openlibrary.org/works/OL5732616W",
    "demande": "Sightseeing",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Rattawut Lapcharoensap"
+   },
    "scores": {
     "note": 3
    },
@@ -401,6 +459,10 @@
    "url": "https://openlibrary.org/works/OL2958327W",
    "demande": "Bangkok 8",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "John Burdett"
+   },
    "scores": {
     "note": 2.8
    },
@@ -422,6 +484,10 @@
    "url": "https://openlibrary.org/works/OL3438701W",
    "demande": "Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Wat Phumin"
+   },
    "scores": {
     "note": null
    },
@@ -443,6 +509,10 @@
    "url": "https://openlibrary.org/works/OL45027879W",
    "demande": "La Plage",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Alex Garland"
+   },
    "scores": {
     "note": null
    },
@@ -464,6 +534,10 @@
    "url": "https://openlibrary.org/works/OL11271239W",
    "demande": "L'Évolution de la Thaïlande contemporaine",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dieudonné"
+   },
    "scores": {
     "note": null
    },
@@ -485,6 +559,10 @@
    "url": "https://openlibrary.org/works/OL1023759W",
    "demande": "Thaksin",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Pheu Thai"
+   },
    "scores": {
     "note": null
    },
@@ -506,6 +584,7 @@
    "url": "https://openlibrary.org/works/OL37123560W",
    "demande": "Le monde paysan thaï vu par la littérature thaïlandaise",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },

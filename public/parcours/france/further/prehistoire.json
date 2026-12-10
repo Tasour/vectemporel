@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Les Croods",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Croods"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q495850",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "La Guerre du feu",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Guerre du feu (film, 1981)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q451196",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "La Grotte des rêves perdus",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Grotte des rêves perdus"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q582979",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "L'Odyssée de l'espèce",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Odyssée de l'espèce (téléfilm)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3204430",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -166,6 +186,11 @@
    },
    "exactitude": null,
    "provenance": "Ao, le dernier Néandertal",
+   "wiki": {
+    "lang": "fr",
+    "title": "Ao, le dernier Néandertal"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q773070",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -200,6 +225,11 @@
    },
    "exactitude": null,
    "provenance": "Le Premier Cri",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Premier Cri (film, 2007)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3225866",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -223,6 +253,10 @@
    "url": "https://openlibrary.org/works/OL17075811W",
    "demande": "Sapiens",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Yuval Noah Harari"
+   },
    "scores": {
     "note": 4.2
    },
@@ -244,6 +278,10 @@
    "url": "https://openlibrary.org/works/OL3030050W",
    "demande": "La Guerre du feu",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "J.-H. Rosny aîné"
+   },
    "scores": {
     "note": null
    },
@@ -265,6 +303,10 @@
    "url": "https://openlibrary.org/works/OL1441328W",
    "demande": "Le Geste et la Parole",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "André Leroi-Gourhan"
+   },
    "scores": {
     "note": null
    },
@@ -286,6 +328,10 @@
    "url": "https://openlibrary.org/works/OL4817879W",
    "demande": "Lascaux",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Norbert Aujoulat"
+   },
    "scores": {
     "note": null
    },
@@ -307,6 +353,10 @@
    "url": "https://openlibrary.org/works/OL2746410W",
    "demande": "Les Enfants de la Terre",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jean M. Auel"
+   },
    "scores": {
     "note": null
    },
@@ -328,6 +378,10 @@
    "url": "https://openlibrary.org/works/OL6960145W",
    "demande": "La Femme des origines",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Claudine Cohen"
+   },
    "scores": {
     "note": null
    },

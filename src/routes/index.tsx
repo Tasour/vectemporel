@@ -3,6 +3,7 @@ import { lazy, Suspense, useState } from 'react';
 import { ROUTES } from './routes';
 import { ParcoursPage } from '../features/parcours/ParcoursPage';
 import { ParcoursIndexPage } from '../features/parcours/ParcoursIndexPage';
+import { WikiPage } from '../features/wiki/WikiPage';
 import { AppShell, DiscoverPage, FeaturePlaceholder, HomePage as HomePageComponent } from '../components';
 import { useAnalytics } from '../hooks/useAnalytics';
 
@@ -68,6 +69,7 @@ export default function AppRoutes() {
         <Route path={ROUTES.PARCOURS} element={<ParcoursPage />} />
         <Route path={ROUTES.PARCOURS_MODULE} element={<ParcoursPage />} />
         <Route path={ROUTES.PARCOURS_BLOCK} element={<ParcoursPage />} />
+        <Route path={ROUTES.WIKI} element={<WikiPage />} />
       <Route path={ROUTES.HOME} element={<HomePage />} />
       <Route path={ROUTES.CONFIGURATION} element={<ConfigurationPage />} />
       <Route path={ROUTES.DISCOVER} element={<AppShell><DiscoverPage /></AppShell>} />

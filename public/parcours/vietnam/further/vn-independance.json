@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "La 317e Section (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La 317e Section (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1984591",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -67,6 +72,11 @@
     "url": "https://fr.wikipedia.org/wiki/Di%C3%AAn%20Bi%C3%AAn%20Phu%20(film)"
    },
    "provenance": "Diên Biên Phu (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Diên Biên Phu (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q711928",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -105,6 +115,11 @@
    },
    "exactitude": null,
    "provenance": "Un Américain bien tranquille (film, 1958)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un Américain bien tranquille (film, 1958)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q431531",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -139,6 +154,11 @@
    },
    "exactitude": null,
    "provenance": "Les Confins du monde",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Confins du monde"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q52002467",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -173,6 +193,11 @@
    },
    "exactitude": null,
    "provenance": "Porte de Chine (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Porte de Chine (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3399024",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -207,6 +232,11 @@
    },
    "exactitude": null,
    "provenance": "Ciel rouge (film, 2017)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Ciel rouge (film, 2017)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q39074397",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -236,6 +266,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "La Robe de soie blanche",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Robe de soie blanche"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q7774579",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -261,6 +296,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Le Bataillon noir",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Bataillon noir"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q18199080",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -286,6 +326,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Đào, phở và piano",
+   "wiki": {
+    "lang": "fr",
+    "title": "Đào, phở và piano"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q124620657",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -305,6 +350,10 @@
    "url": "https://openlibrary.org/works/OL77485W",
    "demande": "Street without joy",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Bernard B. Fall"
+   },
    "scores": {
     "note": null
    },
@@ -326,6 +375,10 @@
    "url": "https://openlibrary.org/works/OL2443510W",
    "demande": "La bataille de Dien Bien Phu",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bataille de Diên Biên Phu"
+   },
    "scores": {
     "note": null
    },
@@ -347,6 +400,10 @@
    "url": "https://openlibrary.org/works/OL10001049W",
    "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Vietnam"
+   },
    "scores": {
     "note": null
    },
@@ -368,6 +425,10 @@
    "url": "https://openlibrary.org/works/OL834903W",
    "demande": "La guerre d'Indochine",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jacques Dalloz"
+   },
    "scores": {
     "note": null
    },
@@ -389,6 +450,10 @@
    "url": "https://openlibrary.org/works/OL3083530W",
    "demande": "Indochine, la colonisation ambiguë",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Indochine française"
+   },
    "scores": {
     "note": null
    },
@@ -410,6 +475,10 @@
    "url": "https://openlibrary.org/works/OL46578644W",
    "demande": "Un Américain bien tranquille",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un Américain bien tranquille (roman)"
+   },
    "scores": {
     "note": null
    },
@@ -431,6 +500,10 @@
    "url": "https://openlibrary.org/works/OL38825535W",
    "demande": "La nuit indochinoise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jean Hougron"
+   },
    "scores": {
     "note": null
    },
@@ -452,6 +525,10 @@
    "url": "https://openlibrary.org/works/OL42070158W",
    "demande": "Journal de prison",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Hô Chi Minh"
+   },
    "scores": {
     "note": null
    },
@@ -473,6 +550,10 @@
    "url": "https://openlibrary.org/works/OL6651379W",
    "demande": "Le Viêt Nam au XXe siècle",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Vietnam"
+   },
    "scores": {
     "note": null
    },

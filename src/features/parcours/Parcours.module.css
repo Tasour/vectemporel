@@ -1323,3 +1323,44 @@
     top: 84px;
   }
 }
+
+/* Liens d'œuvre : une seule ligne, libellés explicites. */
+.workLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-top: 2px;
+}
+
+.workLinks a {
+  font-size: 12px;
+  color: #8ab4f8;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.titleLink {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 25%, transparent);
+  text-underline-offset: 3px;
+}
+
+.titleLink:hover {
+  text-decoration-color: currentColor;
+}
+
+.figureMeta {
+  font-size: 11px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  opacity: 0.6;
+  margin-top: 2px;
+}

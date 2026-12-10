@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Braveheart",
+   "wiki": {
+    "lang": "fr",
+    "title": "Braveheart"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q162729",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -67,6 +72,11 @@
     "url": "https://fr.wikipedia.org/wiki/Kingdom%20of%20Heaven"
    },
    "provenance": "Kingdom of Heaven",
+   "wiki": {
+    "lang": "fr",
+    "title": "Kingdom of Heaven"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q207698",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -105,6 +115,11 @@
    },
    "exactitude": null,
    "provenance": "Le Lion en hiver",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Lion en hiver"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1195311",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -142,6 +157,11 @@
     "url": "https://fr.wikipedia.org/wiki/Les%20Aventures%20de%20Robin%20des%20Bois%20(film%2C%201938)"
    },
    "provenance": "Les Aventures de Robin des Bois (film, 1938)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Aventures de Robin des Bois (film, 1938)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q201234",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -180,6 +200,11 @@
    },
    "exactitude": null,
    "provenance": "Ivanhoé (film, 1952)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Ivanhoé (film, 1952)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q735410",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -214,6 +239,11 @@
    },
    "exactitude": null,
    "provenance": "Becket (film, 1964)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Becket (film, 1964)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q813724",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -248,6 +278,11 @@
    },
    "exactitude": null,
    "provenance": "Arn, chevalier du Temple",
+   "wiki": {
+    "lang": "fr",
+    "title": "Arn, chevalier du Temple"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1507766",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -282,6 +317,11 @@
    },
    "exactitude": null,
    "provenance": "La Tour de Nesle (film, 1955)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Tour de Nesle (film, 1955)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3213199",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -316,6 +356,11 @@
    },
    "exactitude": null,
    "provenance": "Le Moine et la Sorcière",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Moine et la Sorcière"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3224633",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -339,6 +384,10 @@
    "url": "https://openlibrary.org/works/OL284442W",
    "demande": "La Société féodale",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Marc Bloch"
+   },
    "scores": {
     "note": 4
    },
@@ -360,6 +409,10 @@
    "url": "https://openlibrary.org/works/OL1889056W",
    "demande": "Guillaume le Maréchal",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Georges Duby"
+   },
    "scores": {
     "note": 4
    },
@@ -381,6 +434,10 @@
    "url": "https://openlibrary.org/works/OL1889052W",
    "demande": "L'An Mil",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Georges Duby"
+   },
    "scores": {
     "note": null
    },
@@ -402,6 +459,10 @@
    "url": "https://openlibrary.org/works/OL2086116W",
    "demande": "La Civilisation de l'Occident médiéval",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jacques Le Goff"
+   },
    "scores": {
     "note": null
    },
@@ -423,6 +484,10 @@
    "url": "https://openlibrary.org/works/OL3527404W",
    "demande": "Les Bâtisseurs de cathédrales",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jean Gimpel"
+   },
    "scores": {
     "note": null
    },
@@ -444,6 +509,10 @@
    "url": "https://openlibrary.org/works/OL2086113W",
    "demande": "Saint Louis",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jacques Le Goff"
+   },
    "scores": {
     "note": null
    },
@@ -465,6 +534,10 @@
    "url": "https://openlibrary.org/works/OL34712202W",
    "demande": "Le Dimanche de Bouvines",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Dimanche de Bouvines"
+   },
    "scores": {
     "note": null
    },
@@ -486,6 +559,10 @@
    "url": "https://openlibrary.org/works/OL8973291W",
    "demande": "Le Temps des cathédrales",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Georges Duby"
+   },
    "scores": {
     "note": null
    },
@@ -507,6 +584,10 @@
    "url": "https://openlibrary.org/works/OL43072110W",
    "demande": "Montaillou, village occitan de 1294 à 1324",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Emmanuel Le Roy Ladurie"
+   },
    "scores": {
     "note": null
    },
@@ -528,6 +609,10 @@
    "url": "https://openlibrary.org/works/OL43260401W",
    "demande": "Les Trois Ordres ou l'imaginaire du féodalisme",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Georges Duby"
+   },
    "scores": {
     "note": null
    },

@@ -18,6 +18,10 @@
    "url": "https://openlibrary.org/works/OL6443454W",
    "demande": "The Birth of Vietnam",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Ma (fleuve)"
+   },
    "scores": {
     "note": null
    },
@@ -39,6 +43,10 @@
    "url": "https://openlibrary.org/works/OL4428623W",
    "demande": "Les États hindouisés d Indochine et d Indonésie",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -60,6 +68,10 @@
    "url": "https://openlibrary.org/works/OL4428620W",
    "demande": "Les peuples de la péninsule indochinoise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -81,6 +93,10 @@
    "url": "https://openlibrary.org/works/OL13083870W",
    "demande": "Histoire de l'Asie du Sud-Est",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bagne de Poulo Condor"
+   },
    "scores": {
     "note": null
    },
@@ -102,6 +118,10 @@
    "url": "https://openlibrary.org/works/OL15959439W",
    "demande": "Contes et légendes du Vietnam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Maurice Coyaud"
+   },
    "scores": {
     "note": null
    },

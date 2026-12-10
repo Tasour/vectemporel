@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Bang Rajan",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bang Rajan"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q806450",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Khan Kluay",
+   "wiki": {
+    "lang": "fr",
+    "title": "Khan Kluay"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3196060",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Suriyothai",
+   "wiki": {
+    "lang": "fr",
+    "title": "Suriyothai"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3085861",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "The King Maker",
+   "wiki": {
+    "lang": "fr",
+    "title": "The King Maker"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q717206",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -161,6 +181,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "King Naresuan, le souverain du Siam",
+   "wiki": {
+    "lang": "fr",
+    "title": "King Naresuan, le souverain du Siam"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1492931",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -186,6 +211,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "The King of the White Elephant",
+   "wiki": {
+    "lang": "fr",
+    "title": "The King of the White Elephant"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q6412399",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -211,6 +241,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Kunpan: Legend of the Warlord",
+   "wiki": {
+    "lang": "fr",
+    "title": "Kunpan: Legend of the Warlord"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1424898",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -230,6 +265,10 @@
    "url": "https://openlibrary.org/works/OL15102534W",
    "demande": "A History of Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Thaïlande"
+   },
    "scores": {
     "note": 5
    },
@@ -251,6 +290,10 @@
    "url": "https://openlibrary.org/works/OL4714141W",
    "demande": "Du royaume de Siam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Simon de La Loubère"
+   },
    "scores": {
     "note": null
    },
@@ -272,6 +315,10 @@
    "url": "https://openlibrary.org/works/OL18578922W",
    "demande": "Ayutthaya",
    "traductionFr": null,
+   "wiki": {
+    "lang": "en",
+    "title": "List of heads of state and government who were assassinated or executed"
+   },
    "scores": {
     "note": null
    },
@@ -293,6 +340,10 @@
    "url": "https://openlibrary.org/works/OL3420110W",
    "demande": "La France et le Siam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Prix Auguste-Furtado"
+   },
    "scores": {
     "note": null
    },
@@ -314,6 +365,10 @@
    "url": "https://openlibrary.org/works/OL42667328W",
    "demande": "Histoire naturelle et politique du royaume de Siam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Nicolas Gervaise"
+   },
    "scores": {
     "note": null
    },
@@ -335,6 +390,10 @@
    "url": "https://openlibrary.org/works/OL3786230W",
    "demande": "L'Europe et le Siam du XVIe au XVIIe siècle",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Michel Jacq-Hergoualc'h"
+   },
    "scores": {
     "note": null
    },
@@ -356,6 +415,10 @@
    "url": "https://openlibrary.org/works/OL2154237W",
    "demande": "Histoire de la Thaïlande",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire de la Thaïlande"
+   },
    "scores": {
     "note": null
    },
@@ -377,6 +440,10 @@
    "url": "https://openlibrary.org/works/OL4428620W",
    "demande": "Les peuples de la péninsule indochinoise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },

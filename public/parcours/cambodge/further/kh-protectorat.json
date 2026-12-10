@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Indochine (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Indochine (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1130644",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "La 317e Section (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La 317e Section (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1984591",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -101,6 +111,11 @@
     "url": "https://fr.wikipedia.org/wiki/Di%C3%AAn%20Bi%C3%AAn%20Phu%20(film)"
    },
    "provenance": "Diên Biên Phu (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Diên Biên Phu (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q711928",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -139,6 +154,11 @@
    },
    "exactitude": null,
    "provenance": "Deux Frères (film, 2004)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Deux Frères (film, 2004)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q231998",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -173,6 +193,11 @@
    },
    "exactitude": null,
    "provenance": "Un barrage contre le Pacifique (film, 2008)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un barrage contre le Pacifique (film, 2008)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1774388",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -202,6 +227,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Le Voyage cinématographique de Gaston Méliès dans les Mers du Sud et en Extrême-Orient",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Voyage cinématographique de Gaston Méliès dans les Mers du Sud et en Extrême-Orient"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q22000664",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -221,6 +251,10 @@
    "url": "https://openlibrary.org/works/OL5885687W",
    "demande": "Voyage au Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Louis Delaporte"
+   },
    "scores": {
     "note": null
    },
@@ -242,6 +276,10 @@
    "url": "https://openlibrary.org/works/OL3784813W",
    "demande": "Une brève histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Ponchaud"
+   },
    "scores": {
     "note": null
    },
@@ -263,6 +301,10 @@
    "url": "https://openlibrary.org/works/OL136577W",
    "demande": "Pèlerin d'Angkor",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Pierre Loti"
+   },
    "scores": {
     "note": null
    },
@@ -284,6 +326,10 @@
    "url": "https://openlibrary.org/works/OL2554632W",
    "demande": "Histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Madeleine Giteau"
+   },
    "scores": {
     "note": null
    },
@@ -305,6 +351,10 @@
    "url": "https://openlibrary.org/works/OL5885730W",
    "demande": "Histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Achille Dauphin-Meunier"
+   },
    "scores": {
     "note": null
    },
@@ -326,6 +376,10 @@
    "url": "https://openlibrary.org/works/OL733115W",
    "demande": "Le Cambodge et la colonisation française",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Protectorat français du Cambodge"
+   },
    "scores": {
     "note": null
    },
@@ -347,6 +401,10 @@
    "url": "https://openlibrary.org/works/OL23118246W",
    "demande": "Histoire religieuse du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Politique au Cambodge"
+   },
    "scores": {
     "note": null
    },
@@ -368,6 +426,10 @@
    "url": "https://openlibrary.org/works/OL19067362W",
    "demande": "Une histoire du Cambodge",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "David P. Chandler"
+   },
    "scores": {
     "note": null
    },
@@ -389,6 +451,10 @@
    "url": "https://openlibrary.org/works/OL5204831W",
    "demande": "Les jungles moï",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Henri Maitre"
+   },
    "scores": {
     "note": null
    },
@@ -410,6 +476,10 @@
    "url": "https://openlibrary.org/works/OL33078965W",
    "demande": "Le Cambodge de 1945 à nos jours",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Philippe Leclerc de Hauteclocque"
+   },
    "scores": {
     "note": null
    },

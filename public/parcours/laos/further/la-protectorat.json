@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Indochine (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Indochine (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1130644",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "La 317e Section (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "La 317e Section (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1984591",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Un Américain bien tranquille (film, 1958)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un Américain bien tranquille (film, 1958)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q431531",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -127,6 +142,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Le Bataillon noir",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Bataillon noir"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q18199080",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -146,6 +166,10 @@
    "url": "https://openlibrary.org/works/OL7319260W",
    "demande": "Histoire du Laos français",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Laos"
+   },
    "scores": {
     "note": null
    },
@@ -167,6 +191,10 @@
    "url": "https://openlibrary.org/works/OL34203069W",
    "demande": "Le Laos et le protectorat français",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Charles Gosselin (1852-1929)"
+   },
    "scores": {
     "note": null
    },
@@ -188,6 +216,10 @@
    "url": "https://openlibrary.org/works/OL10012486W",
    "demande": "Luang Prabang",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Luang Prabang"
+   },
    "scores": {
     "note": null
    },
@@ -209,6 +241,10 @@
    "url": "https://openlibrary.org/works/OL3001785W",
    "demande": "Histoire du Laos",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Histoire du Laos"
+   },
    "scores": {
     "note": null
    },
@@ -230,6 +266,10 @@
    "url": "https://openlibrary.org/works/OL31729098W",
    "demande": "Royaume du Laos, 1949-1965",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jean Deuve"
+   },
    "scores": {
     "note": null
    },
@@ -251,6 +291,10 @@
    "url": "https://openlibrary.org/works/OL44952421W",
    "demande": "Le service Action au Laos, 1945",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Service Action"
+   },
    "scores": {
     "note": null
    },
@@ -272,6 +316,7 @@
    "url": "https://openlibrary.org/works/OL44772770W",
    "demande": "Deux villes du Mékhong",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -293,6 +338,7 @@
    "url": "https://openlibrary.org/works/OL3113854W",
    "demande": "La jeune captive du Pathet Lao",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -314,6 +360,10 @@
    "url": "https://openlibrary.org/works/OL22352627W",
    "demande": "Vientiane, architectures d'une capitale",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Charles Goldblum"
+   },
    "scores": {
     "note": null
    },
@@ -335,6 +385,10 @@
    "url": "https://openlibrary.org/works/OL2301824W",
    "demande": "Histoire du Pays lao, de la préhistoire à la République",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Tai Dam"
+   },
    "scores": {
     "note": null
    },

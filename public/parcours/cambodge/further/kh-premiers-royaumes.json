@@ -18,6 +18,10 @@
    "url": "https://openlibrary.org/works/OL1197953W",
    "demande": "Histoire du Cambodge depuis le 1er siècle de notre ère",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Monarchie cambodgienne"
+   },
    "scores": {
     "note": 5
    },
@@ -39,6 +43,10 @@
    "url": "https://openlibrary.org/works/OL3784813W",
    "demande": "Une brève histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "François Ponchaud"
+   },
    "scores": {
     "note": null
    },
@@ -60,6 +68,10 @@
    "url": "https://openlibrary.org/works/OL4428623W",
    "demande": "Les États hindouisés d'Indochine et d'Indonésie",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -81,6 +93,10 @@
    "url": "https://openlibrary.org/works/OL5885730W",
    "demande": "Histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Achille Dauphin-Meunier"
+   },
    "scores": {
     "note": null
    },
@@ -102,6 +118,10 @@
    "url": "https://openlibrary.org/works/OL2554632W",
    "demande": "Histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Madeleine Giteau"
+   },
    "scores": {
     "note": null
    },
@@ -123,6 +143,10 @@
    "url": "https://openlibrary.org/works/OL7749795W",
    "demande": "Histoire sommaire du royaume de Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Monument aux morts de Phnom Penh"
+   },
    "scores": {
     "note": null
    },
@@ -144,6 +168,7 @@
    "url": "https://openlibrary.org/works/OL45936959W",
    "demande": "Un aperçu de l'histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -165,6 +190,10 @@
    "url": "https://openlibrary.org/works/OL5885739W",
    "demande": "Le Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Étienne Aymonier"
+   },
    "scores": {
     "note": null
    },
@@ -186,6 +215,10 @@
    "url": "https://openlibrary.org/works/OL45227444W",
    "demande": "L'art khmer",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Musée Guimet"
+   },
    "scores": {
     "note": null
    },
@@ -207,6 +240,10 @@
    "url": "https://openlibrary.org/works/OL22647149W",
    "demande": "Hommes et histoire du Cambodge",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Littérature cambodgienne"
+   },
    "scores": {
     "note": null
    },

@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Les Larmes du tigre noir",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Larmes du tigre noir"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3063172",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "Monrak Transistor",
+   "wiki": {
+    "lang": "fr",
+    "title": "Monrak Transistor"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1540586",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -98,6 +108,11 @@
    },
    "exactitude": null,
    "provenance": "Dang Bireley's and Young Gangsters",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dang Bireley's and Young Gangsters"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3013472",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -132,6 +147,11 @@
    },
    "exactitude": null,
    "provenance": "Santi-Vina",
+   "wiki": {
+    "lang": "fr",
+    "title": "Santi-Vina"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q23641316",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -166,6 +186,11 @@
    },
    "exactitude": null,
    "provenance": "Siamese Outlaws",
+   "wiki": {
+    "lang": "fr",
+    "title": "Siamese Outlaws"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q13012292",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -195,6 +220,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Duel aux poings",
+   "wiki": {
+    "lang": "fr",
+    "title": "Duel aux poings"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q5312192",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -220,6 +250,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Fun Bar Karaoke",
+   "wiki": {
+    "lang": "fr",
+    "title": "Fun Bar Karaoke"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3090853",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -245,6 +280,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Le Gardien d'éléphants",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Gardien d'éléphants"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q21646376",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -270,6 +310,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Angel of Bar 21",
+   "wiki": {
+    "lang": "fr",
+    "title": "Angel of Bar 21"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q13025135",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -289,6 +334,10 @@
    "url": "https://openlibrary.org/works/OL15102534W",
    "demande": "A History of Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Thaïlande"
+   },
    "scores": {
     "note": 5
    },
@@ -310,6 +359,10 @@
    "url": "https://openlibrary.org/works/OL3438701W",
    "demande": "Thailand",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Wat Phumin"
+   },
    "scores": {
     "note": null
    },
@@ -331,6 +384,10 @@
    "url": "https://openlibrary.org/works/OL11271239W",
    "demande": "L'Évolution de la Thaïlande contemporaine",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Dieudonné"
+   },
    "scores": {
     "note": null
    },
@@ -352,6 +409,10 @@
    "url": "https://openlibrary.org/works/OL26754461W",
    "demande": "Siam Mapped",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Révolution siamoise de 1932"
+   },
    "scores": {
     "note": null
    },
@@ -373,6 +434,10 @@
    "url": "https://openlibrary.org/works/OL1023759W",
    "demande": "Thaksin",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Pheu Thai"
+   },
    "scores": {
     "note": null
    },
@@ -394,6 +459,7 @@
    "url": "https://openlibrary.org/works/OL37123560W",
    "demande": "Le monde paysan thaï vu par la littérature thaïlandaise",
    "traductionFr": "édition française référencée",
+   "wiki": null,
    "scores": {
     "note": null
    },
@@ -415,6 +481,10 @@
    "url": "https://openlibrary.org/works/OL9994293W",
    "demande": "Les Musulmans de Thaïlande",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Stéphane Dovert"
+   },
    "scores": {
     "note": null
    },
@@ -436,6 +506,10 @@
    "url": "https://openlibrary.org/works/OL4428620W",
    "demande": "Les peuples de la péninsule indochinoise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },

@@ -257,6 +257,8 @@ export function validateParcours(parcours: Parcours): string[] {
 export interface ParcoursFigure {
   name: string;
   role: string;
+  /** Page Wikipédia de la personne, résolue au build. */
+  wiki?: { lang: string; title: string } | null;
   blockId: string;
   blockTitle: string;
   moduleId: string;
@@ -277,6 +279,12 @@ export interface FurtherWork {
   exactitude?: { citation: string; url: string } | null;
   traductionFr?: string | null;
   editions?: number | null;
+  /** Page Wikipédia de l'œuvre, si elle existe. */
+  wiki?: { lang: string; title: string } | null;
+  /** Fiche Open Library (livres). */
+  url?: string | null;
+  /** Entité Wikidata (films). */
+  wikidata?: string | null;
   sources?: { champ: string; url: string }[];
 }
 

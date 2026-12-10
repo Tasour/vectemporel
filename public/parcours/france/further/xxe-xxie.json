@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Les Sentiers de la gloire",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Sentiers de la gloire"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q747936",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -64,6 +69,11 @@
    },
    "exactitude": null,
    "provenance": "La Grande Illusion",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Grande Illusion"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q470336",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -101,6 +111,11 @@
     "url": "https://fr.wikipedia.org/wiki/L'Arm%C3%A9e%20des%20ombres"
    },
    "provenance": "L'Armée des ombres",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Armée des ombres"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q681225",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -139,6 +154,11 @@
    },
    "exactitude": null,
    "provenance": "Hiroshima, mon amour",
+   "wiki": {
+    "lang": "fr",
+    "title": "Hiroshima, mon amour"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q283036",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -173,6 +193,11 @@
    },
    "exactitude": null,
    "provenance": "Shoah (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Shoah (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q1720765",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -207,6 +232,11 @@
    },
    "exactitude": null,
    "provenance": "Au revoir là-haut (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Au revoir là-haut (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q23685899",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -241,6 +271,11 @@
    },
    "exactitude": null,
    "provenance": "Les Misérables (film, 2019)",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Misérables (film, 2019)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q63246549",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -273,6 +308,11 @@
     "url": "https://fr.wikipedia.org/wiki/Un%20village%20fran%C3%A7ais"
    },
    "provenance": "Un village français",
+   "wiki": {
+    "lang": "fr",
+    "title": "Un village français"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q3549122",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -307,6 +347,11 @@
    },
    "exactitude": null,
    "provenance": "Le Chagrin et la Pitié",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Chagrin et la Pitié"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q638892",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -341,6 +386,11 @@
    },
    "exactitude": null,
    "provenance": "L'Ennemi intime (film)",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Ennemi intime (film)"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q93564",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -364,6 +414,10 @@
    "url": "https://openlibrary.org/works/OL102389W",
    "demande": "Les Années",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Les Années (ouvrage d'Annie Ernaux)"
+   },
    "scores": {
     "note": 4.5
    },
@@ -385,6 +439,10 @@
    "url": "https://openlibrary.org/works/OL652911W",
    "demande": "La Condition humaine",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "La Condition humaine"
+   },
    "scores": {
     "note": 4.3
    },
@@ -406,6 +464,10 @@
    "url": "https://openlibrary.org/works/OL1308096W",
    "demande": "Suite française",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Irène Némirovsky"
+   },
    "scores": {
     "note": 4.2
    },
@@ -427,6 +489,10 @@
    "url": "https://openlibrary.org/works/OL1287903W",
    "demande": "Voyage au bout de la nuit",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Voyage au bout de la nuit"
+   },
    "scores": {
     "note": 4.1
    },
@@ -448,6 +514,10 @@
    "url": "https://openlibrary.org/works/OL1190289W",
    "demande": "À la recherche du temps perdu",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "À la recherche du temps perdu"
+   },
    "scores": {
     "note": 4.1
    },
@@ -469,6 +539,10 @@
    "url": "https://openlibrary.org/works/OL8165095W",
    "demande": "Les Bienveillantes",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Jonathan Littell"
+   },
    "scores": {
     "note": 4
    },
@@ -490,6 +564,10 @@
    "url": "https://openlibrary.org/works/OL1184047W",
    "demande": "L'Étrange Défaite",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "L'Étrange Défaite"
+   },
    "scores": {
     "note": null
    },
@@ -511,6 +589,10 @@
    "url": "https://openlibrary.org/works/OL6893163W",
    "demande": "Les Croix de bois",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Roland Dorgelès"
+   },
    "scores": {
     "note": null
    },
@@ -532,6 +614,10 @@
    "url": "https://openlibrary.org/works/OL1198313W",
    "demande": "Le Silence de la mer",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Silence de la mer"
+   },
    "scores": {
     "note": null
    },
@@ -553,6 +639,10 @@
    "url": "https://openlibrary.org/works/OL7986955W",
    "demande": "Le Feu",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Le Feu (Barbusse)"
+   },
    "scores": {
     "note": null
    },

@@ -266,6 +266,16 @@ export function ParcoursPage(): React.ReactElement {
   const openBlockRef = (ref: BlockRef): void => { openBlock(ref); };
   const onResumeFromAside = openBlock;
 
+  /** Une figure mène à sa page Wikipédia, à défaut à son bloc. */
+  const openFigure = (figure: ParcoursFigure): void => {
+    if (figure.wiki) {
+      void navigate(`/wiki/${figure.wiki.lang}/${encodeURIComponent(figure.wiki.title)}?back=${encodeURIComponent(`/parcours/${slug}/${figure.moduleId}`)}`);
+      return;
+    }
+    const ref = refs.find((item) => item.block.id === figure.blockId);
+    if (ref) openBlock(ref);
+  };
+
   const theme = state.purchases?.includes('theme-cuivre') ?? false;
   const sealed = state.purchases?.includes('sceau') ?? false;
 
@@ -396,11 +406,6 @@ export function ParcoursPage(): React.ReactElement {
               last={(refs.find((r) => r.block.id === state.lastBlockId) ?? null)}
               onResume={openBlock}
               onOpen={openModule}
-              figures={figures}
-              onOpenFigure={(blockId) => {
-                const ref = refs.find((item) => item.block.id === blockId);
-                if (ref) openBlock(ref);
-              }}
             />
           )}
 
@@ -412,6 +417,8 @@ export function ParcoursPage(): React.ReactElement {
               progress={progress}
               state={state}
               onOpenBlock={openBlock}
+              figures={figures}
+              onOpenFigure={openFigure}
             />
           )}
 
@@ -633,20 +640,20 @@ export function ParcoursPage(): React.ReactElement {
  * Les figures et les recommandations parlent de la même période : les séparer
  * en deux longues listes obligeait à faire défiler tout le parcours deux fois.
  */
-function ReperesSection({ slug, modules, figures, onOpenFigure }: {
+function ReperesSection({ slug, moduleId, moduleTitle, figures, onOpenFigure }: {
   slug: string;
-  modules: { id: string; title: string }[];
+  moduleId: string;
+  moduleTitle: string;
   figures: ParcoursFigure[];
-  onOpenFigure: (blockId: string) => void;
+  onOpenFigure: (figure: ParcoursFigure) => void;
 }): ReactElement {
-  const [moduleId, setModuleId] = useState<string | null>(modules[0]?.id ?? null);
-  // Douze visages suffisent à saisir une période ; le reste à la demande.
-  const [allFigures, setAllFigures] = useState(false);
+  const navigate = useNavigate();
   const [works, setWorks] = useState<FurtherModule | null>(null);
   const [failed, setFailed] = useState(false);
+  // Douze visages suffisent à saisir une période ; le reste à la demande.
+  const [allFigures, setAllFigures] = useState(false);
 
   useEffect(() => {
-    if (!moduleId) return;
     const guard = { cancelled: false };
     void (async () => {
       try {
@@ -662,83 +669,102 @@ function ReperesSection({ slug, modules, figures, onOpenFigure }: {
     return () => { guard.cancelled = true; };
   }, [moduleId, slug]);
 
-  const current = modules.find((module) => module.id === moduleId) ?? null;
-  const moduleFigures = figures.filter((figure) => figure.moduleId === moduleId);
+  const back = `/parcours/${slug}/${moduleId}`;
 
-  const renderWork = (work: FurtherWork, book: boolean): ReactElement => (
-    <li key={`${work.titre}-${String(work.annee ?? '')}`} className={styles['furtherWork']}>
-      <span className={styles['furtherTitle']}>
-        {work.titre}
-        {work.annee ? ` (${String(work.annee)})` : ''}
-      </span>
-      <span className={styles['furtherMeta']}>
-        {book ? (work.auteur ?? '') : [work.realisateur, work.pays].filter(Boolean).join(' · ')}
-        {work.score !== null ? ` — ${String(work.score)}/5` : ''}
-        {work.publicDetail ? ` · public ${String(work.publicDetail.note)}/5` : ''}
-        {book && work.traductionFr ? ' · traduction française' : ''}
-      </span>
-      {work.exactitude && (
-        <details className={styles['furtherQuote']}>
-          <summary>Véracité historique</summary>
-          <p>
-            « {work.exactitude.citation} »{' '}
-            <a href={work.exactitude.url} target="_blank" rel="noopener noreferrer">source</a>
-          </p>
-        </details>
-      )}
-    </li>
-  );
+  const wikiHref = (wiki: { lang: string; title: string } | undefined): string | null =>
+    (wiki ? `/wiki/${wiki.lang}/${encodeURIComponent(wiki.title)}?back=${encodeURIComponent(back)}` : null);
 
-  if (modules.length === 0) return <></>;
+  const renderWork = (work: FurtherWork, book: boolean): ReactElement => {
+    const wiki = wikiHref(work.wiki ?? undefined);
+    const external = book
+      ? [{ label: 'Open Library', url: work.url ?? '' }]
+      : [
+        ...(work.publicDetail ? [{ label: `AlloCiné — ${String(work.publicDetail.note)}/5${work.publicDetail.votes ? ` (${String(work.publicDetail.votes)} avis)` : ''}`, url: work.publicDetail.url }] : []),
+        ...(work.wikidata ? [{ label: 'Wikidata', url: work.wikidata }] : []),
+      ];
+    return (
+      <li key={`${work.titre}-${String(work.annee ?? '')}`} className={styles['furtherWork']}>
+        <span className={styles['furtherTitle']}>
+          {wiki ? (
+            <button
+              type="button"
+              className={styles['titleLink']}
+              onClick={() => { void navigate(wiki); }}
+            >
+              {work.titre}{work.annee ? ` (${String(work.annee)})` : ''}
+            </button>
+          ) : (
+            <>{work.titre}{work.annee ? ` (${String(work.annee)})` : ''}</>
+          )}
+        </span>
+        <span className={styles['furtherMeta']}>
+          {book ? (work.auteur ?? '') : [work.realisateur, work.pays].filter(Boolean).join(' · ')}
+          {work.score !== null ? ` — ${String(work.score)}/5` : ''}
+          {work.publicDetail ? ` · public ${String(work.publicDetail.note)}/5` : ''}
+          {book && work.traductionFr ? ' · traduction française' : ''}
+        </span>
+        {(external.length > 0 || work.exactitude) && (
+          <span className={styles['workLinks']}>
+            {external.filter((link) => link.url).map((link) => (
+              <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
+            ))}
+            {work.exactitude && (
+              <a href={work.exactitude.url} target="_blank" rel="noopener noreferrer">Véracité historique</a>
+            )}
+          </span>
+        )}
+        {work.exactitude && (
+          <details className={styles['furtherQuote']}>
+            <summary>Ce que dit la critique</summary>
+            <p>« {work.exactitude.citation} »</p>
+          </details>
+        )}
+      </li>
+    );
+  };
+
+  const shown = allFigures ? figures : figures.slice(0, 12);
 
   return (
     <section className={styles['reperes']} aria-label="Repères et œuvres de la période">
-      <h2 className={styles['sectionTitle']}>Repères &amp; œuvres</h2>
+      <h2 className={styles['sectionTitle']}>Repères &amp; œuvres · {moduleTitle}</h2>
       <p className={styles['sectionHint']}>
-        Choisissez une période : ses visages, ses films et ses livres.
+        Les visages de la période, puis les films et les livres qui la racontent.
       </p>
-
-      <div className={styles['chips']} role="tablist" aria-label="Périodes">
-        {modules.map((module) => (
-          <button
-            key={module.id}
-            type="button"
-            role="tab"
-            aria-selected={module.id === moduleId}
-            className={[styles['chip'], module.id === moduleId ? styles['chipActive'] : ''].filter(Boolean).join(' ')}
-            onClick={() => { setModuleId(module.id); }}
-          >
-            {module.title}
-          </button>
-        ))}
-      </div>
 
       <div className={styles['reperesBody']}>
         <div className={styles['reperesCol']}>
-          <h3 className={styles['colTitle']}>
-            Figures {current ? `· ${current.title}` : ''} ({moduleFigures.length})
-          </h3>
-          {moduleFigures.length === 0 ? (
+          <h3 className={styles['colTitle']}>Figures ({figures.length})</h3>
+          {figures.length === 0 ? (
             <p className={styles['empty']}>Aucune figure nommée dans les articles de cette période.</p>
           ) : (
             <ul className={styles['figureList']}>
-              {(allFigures ? moduleFigures : moduleFigures.slice(0, 12)).map((figure) => (
-                <li key={`${figure.blockId}::${figure.name}`}>
-                  <button
-                    type="button"
-                    className={styles['figureRow']}
-                    onClick={() => { onOpenFigure(figure.blockId); }}
-                  >
-                    <span className={styles['figureName']}>{figure.name}</span>
-                    <span className={styles['figureRole']}>{figure.role}</span>
-                  </button>
-                </li>
-              ))}
+              {shown.map((figure) => {
+                const href = wikiHref(figure.wiki ?? undefined);
+                return (
+                  <li key={`${figure.blockId}::${figure.name}`}>
+                    <button
+                      type="button"
+                      className={styles['figureRow']}
+                      onClick={() => {
+                        if (href) void navigate(href);
+                        else onOpenFigure(figure);
+                      }}
+                    >
+                      <span className={styles['figureName']}>{figure.name}</span>
+                      <span className={styles['figureRole']}>{figure.role}</span>
+                      <span className={styles['figureMeta']}>
+                        {href ? 'Wikipédia' : 'Voir le bloc'}
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
             </ul>
           )}
-          {moduleFigures.length > 12 && !allFigures && (
+          {figures.length > 12 && !allFigures && (
             <button type="button" className={styles['chip']} onClick={() => { setAllFigures(true); }}>
-              Voir les {moduleFigures.length} figures
+              Voir les {figures.length} figures
             </button>
           )}
         </div>
@@ -777,12 +803,9 @@ interface ModuleListProps {
   progress: ReturnType<typeof computeProgress>;
   balance: number;
   onOpen: (moduleId: string) => void;
-  /** Figures emblématiques, au même niveau que les modules. */
-  figures: ParcoursFigure[];
-  onOpenFigure: (blockId: string) => void;
 }
 
-function ModuleList({ parcours, openModules, last, onResume, done, total, percent, minutes, progress, balance, onOpen, figures, onOpenFigure }: ModuleListProps): React.ReactElement {
+function ModuleList({ parcours, openModules, last, onResume, done, total, percent, minutes, progress, balance, onOpen }: ModuleListProps): React.ReactElement {
   return (
     <>
       <p className={styles['subtitle']}>{parcours.subtitle}</p>
@@ -837,12 +860,6 @@ function ModuleList({ parcours, openModules, last, onResume, done, total, percen
         })}
       </div>
 
-      <ReperesSection
-        slug={parcours.slug}
-        modules={parcours.modules.map((module) => ({ id: module.id, title: module.title }))}
-        figures={figures}
-        onOpenFigure={onOpenFigure}
-      />
     </>
   );
 }
@@ -854,9 +871,12 @@ interface ModuleViewProps {
   progress: ReturnType<typeof computeProgress>;
   state: ReturnType<typeof useParcoursStore.getState>['state'];
   onOpenBlock: (ref: BlockRef) => void;
+  /** Figures de la période et leur ouverture (page wiki ou bloc). */
+  figures: ParcoursFigure[];
+  onOpenFigure: (figure: ParcoursFigure) => void;
 }
 
-function ModuleView({ parcours, moduleId, refs, progress, state, onOpenBlock }: ModuleViewProps): React.ReactElement {
+function ModuleView({ parcours, moduleId, refs, progress, state, onOpenBlock, figures, onOpenFigure }: ModuleViewProps): React.ReactElement {
   const module = parcours.modules.find((m) => m.id === moduleId);
   if (!module) return <p className={styles['notice']}>Module introuvable.</p>;
 
@@ -916,6 +936,14 @@ function ModuleView({ parcours, moduleId, refs, progress, state, onOpenBlock }: 
       <p className={styles['notice']}>
         {progress.perModule.get(module.id)?.done ?? 0} / {progress.perModule.get(module.id)?.total ?? 0} blocs validés.
       </p>
+
+      <ReperesSection
+        slug={parcours.slug}
+        moduleId={module.id}
+        moduleTitle={module.title}
+        figures={figures.filter((figure) => figure.moduleId === module.id)}
+        onOpenFigure={onOpenFigure}
+      />
     </>
   );
 }

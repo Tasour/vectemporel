@@ -71,10 +71,22 @@ node scripts/figures-report.mjs [slug...]             # couverture : 3+, 2, 1, 0
 Le validateur refuse un bloc sans figure et plus de cinq ; l'audit et le rapport
 de couverture mesurent l'écart à la cible.
 
-## Pour aller plus loin
+## Repères & œuvres (dans le module)
 
-Chaque module porte une sélection d'œuvres : films ou séries et livres qui
-traitent réellement la période.
+Chaque **fiche de module** porte ses figures et sa sélection d'œuvres : films,
+séries et livres qui traitent réellement la période. La page du parcours ne
+garde que la liste des modules.
+
+Chaque élément mène à une page réelle :
+
+- **une personne** → sa page Wikipédia **dans l'application** (`/wiki/:lang/:titre`),
+  résolue par `scripts/enrich-figures.mjs` (contrôle : catégorie de naissance) ;
+  sans résolution, la carte renvoie au bloc au lieu d'inventer un lien ;
+- **un film** → sa page Wikipédia dans l'app, plus `AlloCiné — note (avis)` et
+  Wikidata en liens externes ;
+- **un livre** → sa fiche Open Library, et sa page Wikipédia si elle existe.
+
+### Les œuvres
 
 - **Sélection curée** : `content/parcours/<slug>/further/<moduleId>.json`
   (`{ "films": [{ "titre": … }], "livres": [{ "titre": …, "auteur": … }] }`).

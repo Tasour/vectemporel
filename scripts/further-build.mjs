@@ -248,6 +248,27 @@ function relevance(setIn, span, from, to) {
   return measured ? best : null;
 }
 
+/** Page Wikipédia d'une œuvre ou d'une personne, si elle existe. */
+async function resolveWiki(query) {
+  const cachedKey = `wiki-${query.replace(/[^\p{L}\p{N}]+/gu, '-').slice(0, 80)}`;
+  return cached(cachedKey, async () => {
+    for (const lang of ['fr', 'en']) {
+      const search = await api(`${lang}.wikipedia.org`, {
+        action: 'query', list: 'search', srnamespace: '0', srsearch: query, srlimit: '1',
+      });
+      const title = search.query?.search?.[0]?.title;
+      if (title) {
+        const check = await api(`${lang}.wikipedia.org`, {
+          action: 'query', titles: title, prop: 'pageprops', redirects: '1',
+        });
+        const page = Object.values(check.query?.pages ?? {})[0];
+        if (page && !page.missing) return { lang, title: page.title ?? title };
+      }
+    }
+    return null;
+  });
+}
+
 /** Titre lisible : on retire les qualificatifs d'article (« (film, 1989) »). */
 function cleanTitle(title) {
   return title
@@ -281,11 +302,12 @@ async function books(module) {
     docs.push({ ...hit, requested: book });
   }
 
-  const rows = docs
-    .filter((doc) => doc.title)
-    .map((doc) => ({
+  const rows = [];
+  for (const doc of docs.filter((item) => item.title)) {
+    const auteur = (doc.author_name ?? []).slice(0, 2).join(', ') || null;
+    rows.push({
       titre: doc.title,
-      auteur: (doc.author_name ?? []).slice(0, 2).join(', ') || null,
+      auteur,
       annee: doc.first_publish_year ?? null,
       editions: doc.edition_count ?? null,
       note: doc.ratings_average ? Math.round(doc.ratings_average * 10) / 10 : null,
@@ -293,18 +315,19 @@ async function books(module) {
       url: `https://openlibrary.org${String(doc.key)}`,
       demande: doc.requested?.titre ?? doc.title,
       traductionFr: (doc.language ?? []).includes('fre') ? 'édition française référencée' : null,
-    }))
-    .sort((a, b) => (b.note ?? 0) - (a.note ?? 0) || (b.editions ?? 0) - (a.editions ?? 0))
-    .slice(0, 10)
-    .map((row) => ({
-      ...row,
-      // Un livre n'a pas de note de spectateurs : le nombre d'éditions mesure sa
-      // diffusion, pas sa qualité. On ne fabrique donc pas d'indice sans note.
-      scores: { note: row.note },
-      score: row.note,
-      sources: [{ champ: 'édition, auteur, notoriété', url: row.url }],
-    }));
-  return rows;
+      wiki: await resolveWiki(`${doc.title}${doc.author_name?.[0] ? ` ${doc.author_name[0]}` : ''}`),
+    });
+  }
+
+  rows.sort((a, b) => (b.note ?? 0) - (a.note ?? 0) || (b.editions ?? 0) - (a.editions ?? 0));
+  return rows.slice(0, 10).map((row) => ({
+    ...row,
+    // Un livre n'a pas de note de spectateurs : le nombre d'éditions mesure sa
+    // diffusion, pas sa qualité. On ne fabrique donc pas d'indice sans note.
+    scores: { note: row.note },
+    score: row.note,
+    sources: [{ champ: 'édition, auteur, notoriété', url: row.url }],
+  }));
 }
 
 const parcours = JSON.parse(await readFile(path.join('content', 'parcours', `${slug}.json`), 'utf8'));
@@ -358,6 +381,9 @@ for (const module of modules) {
       publicDetail: ratings ? { note: ratings.note, votes: ratings.votes, url: ratings.url, source: 'AlloCiné' } : null,
       exactitude: verdict,
       provenance: sourceOf.get(row.title) ?? null,
+      // La page Wikipédia de l'œuvre est déjà résolue : c'est le lien utile.
+      wiki: { lang: 'fr', title: row.title },
+      wikidata: `https://www.wikidata.org/wiki/${row.info.id}`,
       sources: [
         { champ: 'œuvre, date, réalisation', url: `https://www.wikidata.org/wiki/${row.info.id}` },
         ...(ratings ? [{ champ: 'note spectateurs', url: ratings.url }] : []),

@@ -30,6 +30,11 @@
    },
    "exactitude": null,
    "provenance": "Thiên mệnh anh hùng",
+   "wiki": {
+    "lang": "fr",
+    "title": "Thiên mệnh anh hùng"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q4845637",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -59,6 +64,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Khát vọng Thăng Long",
+   "wiki": {
+    "lang": "fr",
+    "title": "Khát vọng Thăng Long"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q7758259",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -84,6 +94,11 @@
    "publicDetail": null,
    "exactitude": null,
    "provenance": "Hộ linh tráng sĩ: Bí ẩn mộ vua Đinh",
+   "wiki": {
+    "lang": "fr",
+    "title": "Hộ linh tráng sĩ: Bí ẩn mộ vua Đinh"
+   },
+   "wikidata": "https://www.wikidata.org/wiki/Q141383399",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
@@ -103,6 +118,10 @@
    "url": "https://openlibrary.org/works/OL2329640W",
    "demande": "Kim Vân Kiều",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Kim-Vân-Kiêu"
+   },
    "scores": {
     "note": null
    },
@@ -124,6 +143,10 @@
    "url": "https://openlibrary.org/works/OL1026453W",
    "demande": "Nguyễn Trãi",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Yên Hòa"
+   },
    "scores": {
     "note": null
    },
@@ -145,6 +168,10 @@
    "url": "https://openlibrary.org/works/OL4428623W",
    "demande": "Les États hindouisés d Indochine et d Indonésie",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -166,6 +193,10 @@
    "url": "https://openlibrary.org/works/OL16159408W",
    "demande": "Truyện Kiều",
    "traductionFr": null,
+   "wiki": {
+    "lang": "fr",
+    "title": "Kim-Vân-Kiêu"
+   },
    "scores": {
     "note": null
    },
@@ -187,6 +218,10 @@
    "url": "https://openlibrary.org/works/OL4428620W",
    "demande": "Les peuples de la péninsule indochinoise",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "George Cœdès"
+   },
    "scores": {
     "note": null
    },
@@ -208,6 +243,10 @@
    "url": "https://openlibrary.org/works/OL13083870W",
    "demande": "Histoire de l'Asie du Sud-Est",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Bagne de Poulo Condor"
+   },
    "scores": {
     "note": null
    },
@@ -229,6 +268,10 @@
    "url": "https://openlibrary.org/works/OL15959439W",
    "demande": "Contes et légendes du Vietnam",
    "traductionFr": "édition française référencée",
+   "wiki": {
+    "lang": "fr",
+    "title": "Maurice Coyaud"
+   },
    "scores": {
     "note": null
    },
