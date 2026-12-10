@@ -8,7 +8,7 @@
  "releve": "2026-12-10",
  "films": [
   {
-   "titre": "Mort en fraude (film)",
+   "titre": "Mort en fraude",
    "article": "Mort en fraude (film)",
    "annee": 1957,
    "realisateur": "Marcel Camus",
@@ -122,10 +122,9 @@
    "demande": "Mort en fraude",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -144,10 +143,9 @@
    "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -166,10 +164,9 @@
    "demande": "Ngô Đình Diệm",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -188,10 +185,9 @@
    "demande": "Un Américain bien tranquille",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -210,14 +206,34 @@
    "demande": "Le Viêt Nam au XXe siècle",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
      "url": "https://openlibrary.org/works/OL6651379W"
+    }
+   ]
+  },
+  {
+   "titre": "La guerre du Vietnam, 1945-1975",
+   "auteur": "André Teulières",
+   "annee": 1978,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5204851W",
+   "demande": "La guerre du Vietnam 1945-1975",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "note": null
+   },
+   "score": null,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5204851W"
     }
    ]
   },
@@ -232,10 +248,9 @@
    "demande": "Indochine, la colonisation ambiguë",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

@@ -222,10 +222,9 @@
    "demande": "Voyage au Cambodge",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -244,10 +243,9 @@
    "demande": "Une brève histoire du Cambodge",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -266,10 +264,9 @@
    "demande": "Pèlerin d'Angkor",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -288,10 +285,9 @@
    "demande": "Histoire du Cambodge",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -310,10 +306,9 @@
    "demande": "Histoire du Cambodge",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -332,10 +327,9 @@
    "demande": "Le Cambodge et la colonisation française",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -354,10 +348,9 @@
    "demande": "Histoire religieuse du Cambodge",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -376,10 +369,9 @@
    "demande": "Une histoire du Cambodge",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -398,10 +390,9 @@
    "demande": "Les jungles moï",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -420,10 +411,9 @@
    "demande": "Le Cambodge de 1945 à nos jours",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

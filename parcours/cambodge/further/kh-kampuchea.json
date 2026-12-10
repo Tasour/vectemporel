@@ -351,10 +351,9 @@
    "demande": "Cambodge année zéro",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.4,
     "note": 4
    },
-   "score": 2.2,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -373,10 +372,9 @@
    "demande": "Le Portail",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -395,10 +393,9 @@
    "demande": "Comment j'ai menti aux Khmers rouges",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -417,10 +414,9 @@
    "demande": "La Machine khmère rouge",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -439,10 +435,9 @@
    "demande": "L'Élimination",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -461,10 +456,9 @@
    "demande": "Le Silence du bourreau",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -483,10 +477,9 @@
    "demande": "Le génocide au Cambodge",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -505,10 +498,9 @@
    "demande": "D'abord, ils ont tué mon père",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -527,10 +519,9 @@
    "demande": "Le génocide khmer rouge",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -549,10 +540,9 @@
    "demande": "Dictionnaire des Khmers rouges",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

@@ -367,10 +367,9 @@
    "demande": "Gargantua",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 1.4,
     "note": 4
    },
-   "score": 2.7,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -389,10 +388,9 @@
    "demande": "La Cité des dames",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.5,
     "note": 4
    },
-   "score": 2.3,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -411,10 +409,9 @@
    "demande": "L'Heptaméron",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 3.5
    },
-   "score": 4.3,
+   "score": 3.5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -433,10 +430,9 @@
    "demande": "La Reine Margot",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 3
    },
-   "score": 4,
+   "score": 3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -455,10 +451,9 @@
    "demande": "Les Rois maudits",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.8,
     "note": 3
    },
-   "score": 1.9,
+   "score": 3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -477,10 +472,9 @@
    "demande": "Chroniques",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 2.7,
     "note": null
    },
-   "score": 2.7,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -499,10 +493,9 @@
    "demande": "Les Essais",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 1.1,
     "note": null
    },
-   "score": 1.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -521,10 +514,9 @@
    "demande": "Jeanne d'Arc",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.5,
     "note": null
    },
-   "score": 0.5,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -543,10 +535,9 @@
    "demande": "La Guerre de Cent Ans",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -565,10 +556,9 @@
    "demande": "Le Testament",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

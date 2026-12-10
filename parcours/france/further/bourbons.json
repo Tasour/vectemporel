@@ -381,10 +381,9 @@
    "demande": "Le Bourgeois gentilhomme",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 3.2,
     "note": 5
    },
-   "score": 4.1,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -403,10 +402,9 @@
    "demande": "Candide",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 4
    },
-   "score": 4.5,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -425,10 +423,9 @@
    "demande": "Manon Lescaut",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 4
    },
-   "score": 4.5,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -447,10 +444,9 @@
    "demande": "Les Liaisons dangereuses",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 3.9
    },
-   "score": 4.5,
+   "score": 3.9,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -469,10 +465,9 @@
    "demande": "L'Ancien Régime et la Révolution",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 3.3,
     "note": null
    },
-   "score": 3.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -491,10 +486,9 @@
    "demande": "Mémoires",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 1.4,
     "note": null
    },
-   "score": 1.4,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -513,10 +507,9 @@
    "demande": "Le Siècle de Louis XIV",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.8,
     "note": null
    },
-   "score": 0.8,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -535,10 +528,9 @@
    "demande": "Louis XIV et vingt millions de Français",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.7,
     "note": null
    },
-   "score": 0.7,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -557,10 +549,9 @@
    "demande": "La Princesse de Clèves",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -579,10 +570,9 @@
    "demande": "Louis XIV",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

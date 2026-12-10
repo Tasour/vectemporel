@@ -360,10 +360,9 @@
    "demande": "Illusions perdues",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 3.6,
     "note": 5
    },
-   "score": 4.3,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -382,10 +381,9 @@
    "demande": "Les Misérables",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 4.3
    },
-   "score": 4.7,
+   "score": 4.3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -404,10 +402,9 @@
    "demande": "Germinal",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 4.3
    },
-   "score": 4.7,
+   "score": 4.3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -426,10 +423,9 @@
    "demande": "Mémoires d'outre-tombe",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 3.4,
     "note": 4
    },
-   "score": 3.7,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -448,10 +444,9 @@
    "demande": "Le Rouge et le Noir",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 3.9
    },
-   "score": 4.5,
+   "score": 3.9,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -470,10 +465,9 @@
    "demande": "Madame Bovary",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 3.7
    },
-   "score": 4.4,
+   "score": 3.7,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -492,10 +486,9 @@
    "demande": "Bel-Ami",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 3.6
    },
-   "score": 4.3,
+   "score": 3.6,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -514,10 +507,9 @@
    "demande": "L'Éducation sentimentale",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 5,
     "note": 3
    },
-   "score": 4,
+   "score": 3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -536,10 +528,9 @@
    "demande": "La Débâcle",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 1.1,
     "note": 3
    },
-   "score": 2.1,
+   "score": 3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -558,10 +549,9 @@
    "demande": "Le Père Goriot",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.6,
     "note": null
    },
-   "score": 0.6,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

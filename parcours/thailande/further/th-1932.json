@@ -8,7 +8,7 @@
  "releve": "2026-12-10",
  "films": [
   {
-   "titre": "Le Pont de la rivière Kwaï (film)",
+   "titre": "Le Pont de la rivière Kwaï",
    "article": "Le Pont de la rivière Kwaï (film)",
    "annee": 1957,
    "realisateur": "David Lean",
@@ -197,10 +197,9 @@
    "demande": "Le Pont de la rivière Kwaï",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 4.8,
     "note": 5
    },
-   "score": 4.9,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -219,10 +218,9 @@
    "demande": "A History of Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": 5
    },
-   "score": 2.6,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -241,10 +239,9 @@
    "demande": "Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -263,10 +260,9 @@
    "demande": "L'Évolution de la Thaïlande contemporaine",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -285,14 +281,34 @@
    "demande": "Siam Mapped",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
      "url": "https://openlibrary.org/works/OL26754461W"
+    }
+   ]
+  },
+  {
+   "titre": "Les peuples de la péninsule indochinoise",
+   "auteur": "George Cœdès",
+   "annee": 1962,
+   "editions": 1,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL4428620W",
+   "demande": "Les peuples de la péninsule indochinoise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "note": null
+   },
+   "score": null,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428620W"
     }
    ]
   }

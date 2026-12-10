@@ -8,7 +8,7 @@
  "releve": "2026-12-10",
  "films": [
   {
-   "titre": "Indochine (film)",
+   "titre": "Indochine",
    "article": "Indochine (film)",
    "annee": 1992,
    "realisateur": "Régis Wargnier",
@@ -42,7 +42,7 @@
    ]
   },
   {
-   "titre": "L'Amant (film, 1992)",
+   "titre": "L'Amant",
    "article": "L'Amant (film, 1992)",
    "annee": 1992,
    "realisateur": "Jean-Jacques Annaud",
@@ -135,7 +135,7 @@
    ]
   },
   {
-   "titre": "Un barrage contre le Pacifique (film, 2008)",
+   "titre": "Un barrage contre le Pacifique",
    "article": "Un barrage contre le Pacifique (film, 2008)",
    "annee": 2008,
    "realisateur": "Rithy Panh",
@@ -206,10 +206,9 @@
    "demande": "L'Amant",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 1.8,
     "note": 4
    },
-   "score": 2.9,
+   "score": 4,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -228,10 +227,9 @@
    "demande": "Un barrage contre le Pacifique",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -250,10 +248,9 @@
    "demande": "L'Amant de la Chine du Nord",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -272,10 +269,9 @@
    "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -294,10 +290,9 @@
    "demande": "Indochine, la colonisation ambiguë",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -316,10 +311,9 @@
    "demande": "La nuit indochinoise",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -338,14 +332,34 @@
    "demande": "Le Viêt Nam au XXe siècle",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
      "url": "https://openlibrary.org/works/OL6651379W"
+    }
+   ]
+  },
+  {
+   "titre": "Les peuples de la péninsule indochinoise",
+   "auteur": "George Cœdès",
+   "annee": 1962,
+   "editions": 1,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL4428620W",
+   "demande": "Les peuples de la péninsule indochinoise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "note": null
+   },
+   "score": null,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428620W"
     }
    ]
   }

@@ -181,10 +181,9 @@
    "demande": "Angkor",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": 5
    },
-   "score": 2.6,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -203,10 +202,9 @@
    "demande": "Les monuments du groupe d'Angkor",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -225,10 +223,9 @@
    "demande": "Angkor",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -247,10 +244,9 @@
    "demande": "Angkor",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -269,10 +265,9 @@
    "demande": "Histoire d'Angkor",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -291,10 +286,9 @@
    "demande": "Angkor et le Cambodge au XVIe siècle",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -313,10 +307,9 @@
    "demande": "Pèlerin d'Angkor",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -335,10 +328,9 @@
    "demande": "Les États hindouisés d'Indochine et d'Indonésie",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -357,10 +349,9 @@
    "demande": "L'art khmer",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -379,10 +370,9 @@
    "demande": "Angkor",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

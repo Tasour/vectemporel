@@ -8,40 +8,6 @@
  "releve": "2026-12-10",
  "films": [
   {
-   "titre": "Taxi Driver (film, 1977)",
-   "article": "Taxi Driver",
-   "annee": 1976,
-   "realisateur": "Martin Scorsese",
-   "pays": "États-Unis",
-   "type": "film",
-   "scores": {
-    "pertinence": 5,
-    "notoriete": 5,
-    "public": 4.3,
-    "qualite": null,
-    "exactitude": null
-   },
-   "score": 4.8,
-   "publicDetail": {
-    "note": 4.3,
-    "votes": 40470,
-    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=308.html",
-    "source": "AlloCiné"
-   },
-   "exactitude": null,
-   "provenance": "Taxi Driver (film, 1977)",
-   "sources": [
-    {
-     "champ": "œuvre, date, réalisation",
-     "url": "https://www.wikidata.org/wiki/Q47221"
-    },
-    {
-     "champ": "note spectateurs",
-     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=308.html"
-    }
-   ]
-  },
-  {
    "titre": "Les Larmes du tigre noir",
    "article": "Les Larmes du tigre noir",
    "annee": 2000,
@@ -324,10 +290,9 @@
    "demande": "A History of Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": 5
    },
-   "score": 2.6,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -346,10 +311,9 @@
    "demande": "Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -368,10 +332,9 @@
    "demande": "L'Évolution de la Thaïlande contemporaine",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -390,10 +353,9 @@
    "demande": "Siam Mapped",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -412,10 +374,9 @@
    "demande": "Thaksin",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -434,10 +395,9 @@
    "demande": "Le monde paysan thaï vu par la littérature thaïlandaise",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -456,14 +416,34 @@
    "demande": "Les Musulmans de Thaïlande",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
      "url": "https://openlibrary.org/works/OL9994293W"
+    }
+   ]
+  },
+  {
+   "titre": "Les peuples de la péninsule indochinoise",
+   "auteur": "George Cœdès",
+   "annee": 1962,
+   "editions": 1,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL4428620W",
+   "demande": "Les peuples de la péninsule indochinoise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "note": null
+   },
+   "score": null,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428620W"
     }
    ]
   }

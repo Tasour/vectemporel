@@ -113,36 +113,13 @@
    "demande": "A History of Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": 5
    },
-   "score": 2.6,
+   "score": 5,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
      "url": "https://openlibrary.org/works/OL15102534W"
-    }
-   ]
-  },
-  {
-   "titre": "The art of Sukhothai",
-   "auteur": "Carol Stratton, Miriam Scott",
-   "annee": 1981,
-   "editions": 7,
-   "note": null,
-   "votes": null,
-   "url": "https://openlibrary.org/works/OL6206709W",
-   "demande": "The art of Sukhothai",
-   "traductionFr": null,
-   "scores": {
-    "notoriete": 0.4,
-    "note": null
-   },
-   "score": 0.4,
-   "sources": [
-    {
-     "champ": "édition, auteur, notoriété",
-     "url": "https://openlibrary.org/works/OL6206709W"
     }
    ]
   },
@@ -157,10 +134,9 @@
    "demande": "Thailand",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.3,
     "note": null
    },
-   "score": 0.3,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -179,14 +155,55 @@
    "demande": "Dvāravatī",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
      "url": "https://openlibrary.org/works/OL18563793W"
+    }
+   ]
+  },
+  {
+   "titre": "Les états hindouisés d'Indochine et d'Indonésie",
+   "auteur": "George Cœdès",
+   "annee": 1948,
+   "editions": 2,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL4428623W",
+   "demande": "Les États hindouisés d Indochine et d Indonésie",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "note": null
+   },
+   "score": null,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428623W"
+    }
+   ]
+  },
+  {
+   "titre": "Les peuples de la péninsule indochinoise",
+   "auteur": "George Cœdès",
+   "annee": 1962,
+   "editions": 1,
+   "note": null,
+   "votes": 0,
+   "url": "https://openlibrary.org/works/OL4428620W",
+   "demande": "Les peuples de la péninsule indochinoise",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "note": null
+   },
+   "score": null,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL4428620W"
     }
    ]
   },
@@ -201,10 +218,9 @@
    "demande": "Histoire de l'Asie du Sud-Est",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -223,10 +239,9 @@
    "demande": "Contes et légendes de Thaïlande",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

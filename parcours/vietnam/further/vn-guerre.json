@@ -42,6 +42,40 @@
    ]
   },
   {
+   "titre": "Platoon",
+   "article": "Platoon",
+   "annee": 1986,
+   "realisateur": "Oliver Stone",
+   "pays": "États-Unis, Philippines",
+   "type": "film",
+   "scores": {
+    "pertinence": 5,
+    "notoriete": 5,
+    "public": 4.2,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 4.7,
+   "publicDetail": {
+    "note": 4.2,
+    "votes": 23562,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29700.html",
+    "source": "AlloCiné"
+   },
+   "exactitude": null,
+   "provenance": "Platoon",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q190643"
+    },
+    {
+     "champ": "note spectateurs",
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29700.html"
+    }
+   ]
+  },
+  {
    "titre": "Full Metal Jacket",
    "article": "Full Metal Jacket",
    "annee": 1987,
@@ -151,109 +185,41 @@
    ]
   },
   {
-   "titre": "Platoon",
-   "article": "Platoon",
-   "annee": 1986,
-   "realisateur": "Oliver Stone",
-   "pays": "États-Unis, Philippines",
-   "type": "film",
-   "scores": {
-    "pertinence": 2.8,
-    "notoriete": 5,
-    "public": 4.2,
-    "qualite": null,
-    "exactitude": null
-   },
-   "score": 4,
-   "publicDetail": {
-    "note": 4.2,
-    "votes": 23562,
-    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29700.html",
-    "source": "AlloCiné"
-   },
-   "exactitude": null,
-   "provenance": "Platoon",
-   "sources": [
-    {
-     "champ": "œuvre, date, réalisation",
-     "url": "https://www.wikidata.org/wiki/Q190643"
-    },
-    {
-     "champ": "note spectateurs",
-     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29700.html"
-    }
-   ]
-  },
-  {
-   "titre": "Nous étions soldats",
-   "article": "Nous étions soldats",
-   "annee": 2002,
-   "realisateur": "Randall Wallace",
-   "pays": "Allemagne, États-Unis",
-   "type": "film",
-   "scores": {
-    "pertinence": 2.8,
-    "notoriete": 3.8,
-    "public": 3.1,
-    "qualite": null,
-    "exactitude": null
-   },
-   "score": 3.2,
-   "publicDetail": {
-    "note": 3.1,
-    "votes": 2992,
-    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=35139.html",
-    "source": "AlloCiné"
-   },
-   "exactitude": null,
-   "provenance": "Nous étions soldats",
-   "sources": [
-    {
-     "champ": "œuvre, date, réalisation",
-     "url": "https://www.wikidata.org/wiki/Q623502"
-    },
-    {
-     "champ": "note spectateurs",
-     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=35139.html"
-    }
-   ]
-  },
-  {
-   "titre": "Air America (film)",
-   "article": "Air America (film)",
-   "annee": 1990,
-   "realisateur": "Roger Spottiswoode",
+   "titre": "Les Bérets verts",
+   "article": "Les Bérets verts",
+   "annee": 1968,
+   "realisateur": "John Wayne, Ray Kellogg, Mervyn LeRoy",
    "pays": "États-Unis",
    "type": "film",
    "scores": {
-    "pertinence": 2.8,
-    "notoriete": 2.6,
-    "public": 3.1,
+    "pertinence": 5,
+    "notoriete": 2.2,
+    "public": 2.1,
     "qualite": null,
     "exactitude": null
    },
-   "score": 2.8,
+   "score": 3.1,
    "publicDetail": {
-    "note": 3.1,
-    "votes": 522,
-    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30685.html",
+    "note": 2.1,
+    "votes": 193,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41556.html",
     "source": "AlloCiné"
    },
    "exactitude": null,
-   "provenance": "Air America (film)",
+   "provenance": "Les Bérets verts (film, 1968)",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
-     "url": "https://www.wikidata.org/wiki/Q406785"
+     "url": "https://www.wikidata.org/wiki/Q478333"
     },
     {
      "champ": "note spectateurs",
-     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=30685.html"
+     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41556.html"
     }
    ]
   },
   {
-   "titre": "Hamburger Hill (film)",
+   "titre": "Hamburger Hill",
    "article": "Hamburger Hill (film)",
    "annee": 1987,
    "realisateur": "John Irvin",
@@ -321,36 +287,52 @@
    ]
   },
   {
-   "titre": "Les Bérets verts (film, 1968)",
-   "article": "Les Bérets verts",
-   "annee": 1968,
-   "realisateur": "John Wayne, Ray Kellogg, Mervyn LeRoy",
-   "pays": "États-Unis",
+   "titre": "Cánh đồng hoang",
+   "article": "Cánh đồng hoang",
+   "annee": 1979,
+   "realisateur": "Nguyễn Hồng Sến",
+   "pays": "Vietnam",
    "type": "film",
    "scores": {
-    "pertinence": 2.8,
-    "notoriete": 2.2,
-    "public": 2.1,
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": null,
     "qualite": null,
     "exactitude": null
    },
-   "score": 2.4,
-   "publicDetail": {
-    "note": 2.1,
-    "votes": 193,
-    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41556.html",
-    "source": "AlloCiné"
-   },
+   "score": 0.6,
+   "publicDetail": null,
    "exactitude": null,
-   "provenance": "Les Bérets verts (film, 1968)",
+   "provenance": "Cánh đồng hoang",
    "sources": [
     {
      "champ": "œuvre, date, réalisation",
-     "url": "https://www.wikidata.org/wiki/Q478333"
-    },
+     "url": "https://www.wikidata.org/wiki/Q7712077"
+    }
+   ]
+  },
+  {
+   "titre": "Le 17e Parallèle",
+   "article": "Le 17e Parallèle",
+   "annee": 1968,
+   "realisateur": "Joris Ivens, Marceline Loridan-Ivens",
+   "pays": "France, Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.6,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.6,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Le 17e Parallèle",
+   "sources": [
     {
-     "champ": "note spectateurs",
-     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=41556.html"
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q4553663"
     }
    ]
   }
@@ -367,10 +349,9 @@
    "demande": "Dispatches",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 1.2,
     "note": 4.3
    },
-   "score": 2.8,
+   "score": 4.3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -389,10 +370,9 @@
    "demande": "Huế 1968",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.5,
     "note": 4.2
    },
-   "score": 2.4,
+   "score": 4.2,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -411,10 +391,9 @@
    "demande": "Les paradis aveugles",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": 3
    },
-   "score": 1.6,
+   "score": 3,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -433,10 +412,9 @@
    "demande": "Hanoi",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.5,
     "note": null
    },
-   "score": 0.5,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -455,10 +433,9 @@
    "demande": "Street without joy",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.5,
     "note": null
    },
-   "score": 0.5,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -477,14 +454,34 @@
    "demande": "Le chagrin de la guerre",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
      "url": "https://openlibrary.org/works/OL19379043W"
+    }
+   ]
+  },
+  {
+   "titre": "La guerre du Vietnam, 1945-1975",
+   "auteur": "André Teulières",
+   "annee": 1978,
+   "editions": 1,
+   "note": null,
+   "votes": null,
+   "url": "https://openlibrary.org/works/OL5204851W",
+   "demande": "La guerre du Vietnam 1945-1975",
+   "traductionFr": "édition française référencée",
+   "scores": {
+    "note": null
+   },
+   "score": null,
+   "sources": [
+    {
+     "champ": "édition, auteur, notoriété",
+     "url": "https://openlibrary.org/works/OL5204851W"
     }
    ]
   },
@@ -499,10 +496,9 @@
    "demande": "Le Sympathisant",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -521,10 +517,9 @@
    "demande": "Un Américain bien tranquille",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -543,10 +538,9 @@
    "demande": "La guerre d'Indochine",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",

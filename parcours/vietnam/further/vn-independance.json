@@ -8,7 +8,7 @@
  "releve": "2026-12-10",
  "films": [
   {
-   "titre": "La 317e Section (film)",
+   "titre": "La 317e Section",
    "article": "La 317e Section (film)",
    "annee": 1964,
    "realisateur": "Pierre Schœndœrffer",
@@ -42,7 +42,7 @@
    ]
   },
   {
-   "titre": "Diên Biên Phu (film)",
+   "titre": "Diên Biên Phu",
    "article": "Diên Biên Phu (film)",
    "annee": 1992,
    "realisateur": "Pierre Schœndœrffer",
@@ -83,7 +83,7 @@
    ]
   },
   {
-   "titre": "Un Américain bien tranquille (film, 1958)",
+   "titre": "Un Américain bien tranquille",
    "article": "Un Américain bien tranquille (film, 1958)",
    "annee": 1958,
    "realisateur": "Joseph L. Mankiewicz",
@@ -113,40 +113,6 @@
     {
      "champ": "note spectateurs",
      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=49745.html"
-    }
-   ]
-  },
-  {
-   "titre": "Soldat blanc",
-   "article": "Soldat blanc",
-   "annee": 2014,
-   "realisateur": "Érick Zonca",
-   "pays": "France",
-   "type": "film",
-   "scores": {
-    "pertinence": null,
-    "notoriete": 0.2,
-    "public": 3.7,
-    "qualite": null,
-    "exactitude": null
-   },
-   "score": 2,
-   "publicDetail": {
-    "note": 3.7,
-    "votes": 148,
-    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=227085.html",
-    "source": "AlloCiné"
-   },
-   "exactitude": null,
-   "provenance": "Soldat blanc",
-   "sources": [
-    {
-     "champ": "œuvre, date, réalisation",
-     "url": "https://www.wikidata.org/wiki/Q23899908"
-    },
-    {
-     "champ": "note spectateurs",
-     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=227085.html"
     }
    ]
   },
@@ -185,41 +151,7 @@
    ]
   },
   {
-   "titre": "Les Derniers Hommes (film)",
-   "article": "Les Derniers Hommes (film)",
-   "annee": 2023,
-   "realisateur": "David Oelhoffen",
-   "pays": "France",
-   "type": "film",
-   "scores": {
-    "pertinence": null,
-    "notoriete": 0.3,
-    "public": 3.2,
-    "qualite": null,
-    "exactitude": null
-   },
-   "score": 1.8,
-   "publicDetail": {
-    "note": 3.2,
-    "votes": 390,
-    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=267469.html",
-    "source": "AlloCiné"
-   },
-   "exactitude": null,
-   "provenance": "Les Derniers Hommes (film)",
-   "sources": [
-    {
-     "champ": "œuvre, date, réalisation",
-     "url": "https://www.wikidata.org/wiki/Q121233579"
-    },
-    {
-     "champ": "note spectateurs",
-     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=267469.html"
-    }
-   ]
-  },
-  {
-   "titre": "Porte de Chine (film)",
+   "titre": "Porte de Chine",
    "article": "Porte de Chine (film)",
    "annee": 1957,
    "realisateur": "Samuel Fuller",
@@ -253,7 +185,7 @@
    ]
   },
   {
-   "titre": "Ciel rouge (film, 2017)",
+   "titre": "Ciel rouge",
    "article": "Ciel rouge (film, 2017)",
    "annee": 2017,
    "realisateur": "Olivier Lorelle",
@@ -335,6 +267,31 @@
      "url": "https://www.wikidata.org/wiki/Q18199080"
     }
    ]
+  },
+  {
+   "titre": "Đào, phở và piano",
+   "article": "Đào, phở và piano",
+   "annee": 2024,
+   "realisateur": "Phi Tiến Sơn",
+   "pays": "Vietnam",
+   "type": "film",
+   "scores": {
+    "pertinence": null,
+    "notoriete": 0.4,
+    "public": null,
+    "qualite": null,
+    "exactitude": null
+   },
+   "score": 0.4,
+   "publicDetail": null,
+   "exactitude": null,
+   "provenance": "Đào, phở và piano",
+   "sources": [
+    {
+     "champ": "œuvre, date, réalisation",
+     "url": "https://www.wikidata.org/wiki/Q124620657"
+    }
+   ]
   }
  ],
  "livres": [
@@ -349,10 +306,9 @@
    "demande": "Street without joy",
    "traductionFr": null,
    "scores": {
-    "notoriete": 0.5,
     "note": null
    },
-   "score": 0.5,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -371,10 +327,9 @@
    "demande": "La bataille de Dien Bien Phu",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.2,
     "note": null
    },
-   "score": 0.2,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -393,10 +348,9 @@
    "demande": "Introduction à l'histoire contemporaine du Viêt Nam",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -415,10 +369,9 @@
    "demande": "La guerre d'Indochine",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -437,10 +390,9 @@
    "demande": "Indochine, la colonisation ambiguë",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -459,10 +411,9 @@
    "demande": "Un Américain bien tranquille",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -481,10 +432,9 @@
    "demande": "La nuit indochinoise",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -503,10 +453,9 @@
    "demande": "Journal de prison",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
@@ -525,10 +474,9 @@
    "demande": "Le Viêt Nam au XXe siècle",
    "traductionFr": "édition française référencée",
    "scores": {
-    "notoriete": 0.1,
     "note": null
    },
-   "score": 0.1,
+   "score": null,
    "sources": [
     {
      "champ": "édition, auteur, notoriété",
