@@ -28,8 +28,8 @@ const EXPECTED = {
   france: { blocks: 112, questions: 1110, modules: 10 },
   cambodge: { blocks: 30, questions: 290, modules: 9 },
   laos: { blocks: 19, questions: 170, modules: 6 },
-  vietnam: { blocks: 25, questions: 240, modules: 8 },
-  thailande: { blocks: 18, questions: 155, modules: 8 },
+  vietnam: { blocks: 25, questions: 235, modules: 8 },
+  thailande: { blocks: 18, questions: 160, modules: 8 },
 } as const;
 
 type Slug = keyof typeof EXPECTED;

@@ -1,93 +1,189 @@
 {
   "questions": [
     {
-      "q": "Quel type de monarchie la Thaïlande connaît-elle depuis 1932 ?",
+      "q": "Quel régime politique la Thaïlande applique-t-elle depuis 1932 ?",
       "o": [
-        "Une monarchie constitutionnelle",
-        "Une république",
-        "Un protectorat",
-        "Une fédération"
+        "monarchie constitutionnelle",
+        "monarchie absolue",
+        "république parlementaire",
+        "protectorat"
       ],
       "a": 0,
-      "e": "Elle s'inscrit d'abord au sein d'une monarchie absolue puis, depuis la révolution siamoise de 1932, d'une monarchie constitutionnelle.",
-      "kind": "event",
+      "e": "La politique en Thaïlande s'inscrit dans le cadre d'une monarchie constitutionnelle",
+      "kind": "concept",
       "w": [
-        "La révolution de 1932 instaure une monarchie constitutionnelle.",
+        "La monarchie est constitutionnelle depuis 1932.",
+        "La monarchie absolue est le régime antérieur.",
         "La république n'a jamais été proclamée.",
-        "La Thaïlande n'a jamais été un protectorat.",
-        "Le pays est un État unitaire, non fédéral."
+        "La Thaïlande n'a jamais été un protectorat."
       ]
     },
     {
-      "q": "Quel titre porte le chef de l'État thaïlandais ?",
+      "q": "Qui détient le pouvoir exécutif au nom du monarque ?",
       "o": [
-        "Roi de Thaïlande",
-        "Empereur",
-        "Sultan",
-        "Prince régent"
+        "Cabinet, dirigé par le Premier ministre",
+        "Sénat",
+        "Cour constitutionnelle",
+        "Conseil privé"
       ],
       "a": 0,
-      "e": "Le monarque et chef de l'État thaïlandais porte le titre de roi de Thaïlande",
+      "e": "Le Cabinet, dirigé par le Premier ministre, exerce le pouvoir exécutif au nom du monarque",
       "kind": "concept",
       "w": [
-        "Le souverain porte le titre de roi.",
-        "L'empereur est un titre chinois ou japonais.",
-        "Le sultan est un titre musulman.",
-        "Le prince régent gouverne seulement en cas d'absence."
+        "Le Cabinet gouverne au nom du roi.",
+        "Le Sénat détient le législatif.",
+        "La Cour juge la constitutionnalité.",
+        "Le Conseil privé conseille sans gouverner."
       ]
     },
     {
-      "q": "Quelle fonction militaire le roi exerce-t-il nominalement ?",
+      "q": "Quelle chambre du Parlement n'est pas élue ?",
       "o": [
-        "Commandant suprême des Forces armées",
-        "Ministre de la Défense",
-        "Chef d'état-major",
-        "Colonel de la garde"
+        "Sénat",
+        "Conseil privé",
+        "Cabinet",
+        "Cour suprême"
       ],
       "a": 0,
-      "e": "il est ainsi commandant suprême des Forces armées royales thaïlandaises",
+      "e": "composée d'une Chambre des représentants élue et d'un Sénat non élu",
       "kind": "concept",
       "w": [
-        "Il est commandant suprême à titre nominatif.",
-        "Le ministre de la Défense dirige réellement l'armée.",
-        "Le chef d'état-major est un militaire en poste.",
-        "La garde royale est une unité, pas une fonction d'État."
+        "Le Sénat est désigné, pas élu.",
+        "Le Conseil privé conseille le roi.",
+        "Le Cabinet relève de l'exécutif.",
+        "La Cour suprême juge les affaires."
       ]
     },
     {
-      "q": "Quelle religion le roi est-il chargé de défendre ?",
+      "q": "De quel système parlementaire la Thaïlande s'inspire-t-elle ?",
       "o": [
-        "Le bouddhisme",
-        "L'islam",
-        "Le christianisme",
-        "L'hindouisme"
+        "De Westminster",
+        "Du congrès américain",
+        "Du présidentialisme français",
+        "Du système soviétique"
       ],
       "a": 0,
-      "e": "défenseur des religions, la principale étant le bouddhisme dont il est le croyant",
+      "e": "La Thaïlande s'inspire du système parlementaire de Westminster",
       "kind": "concept",
       "w": [
-        "Le bouddhisme est la religion principale du royaume.",
-        "L'islam est minoritaire, dans le sud.",
-        "Le christianisme est très minoritaire.",
-        "L'hindouisme a disparu du royaume."
+        "Le modèle revendiqué est celui de Westminster.",
+        "Le régime américain sépare strictement les pouvoirs.",
+        "Le modèle français est semi-présidentiel.",
+        "Le système soviétique n'est pas une référence ici."
       ]
     },
     {
-      "q": "Depuis quand le roi est-il chef de la dynastie Chakri ?",
+      "q": "Quel roi meurt le 13 octobre 2016 ?",
       "o": [
+        "Bhumibol Adulyadej",
+        "Vajiralongkorn",
+        "Prajadhipok",
+        "Ananda Mahidol"
+      ],
+      "a": 0,
+      "e": "Depuis la mort, le 13 octobre 2016 de Bhumibol Adulyadej, roi de Thaïlande, Prayut Chan-o-cha occupe le pouvoir",
+      "kind": "person",
+      "f": "Bhumibol Adulyadej",
+      "frole": "roi de Thaïlande mort en 2016",
+      "w": [
+        "Bhumibol meurt en octobre 2016 après soixante-dix ans de règne.",
+        "Vajiralongkorn lui succède.",
+        "Prajadhipok abdique en 1935.",
+        "Ananda Mahidol meurt en 1946."
+      ]
+    },
+    {
+      "q": "Qui occupe le pouvoir après la mort de Bhumibol en 2016 ?",
+      "o": [
+        "Prayut Chan-o-cha",
+        "Niwatthamrong Boonsongpai",
+        "Thaksin Shinawatra",
+        "Prem Tinsulanonda"
+      ],
+      "a": 0,
+      "e": "Depuis la mort, le 13 octobre 2016 de Bhumibol Adulyadej, roi de Thaïlande, Prayut Chan-o-cha occupe le pouvoir car le prince héritier a demandé un délai",
+      "kind": "person",
+      "f": "Prayut Chan-o-cha",
+      "frole": "chef du Conseil national pour la paix, au pouvoir en 2016",
+      "w": [
+        "Prayut dirige le gouvernement issu du putsch de 2014.",
+        "Niwatthamrong est renversé en 2014.",
+        "Thaksin est exilé depuis 2006.",
+        "Prem Tinsulanonda préside le Conseil privé, sans exercer le pouvoir."
+      ]
+    },
+    {
+      "q": "Qui conduit le putsch de mai 2014 ?",
+      "o": [
+        "Prayut Chan-o-cha",
+        "Niwatthamrong Boonsongpai",
+        "Yingluck Shinawatra",
+        "Sonthi Boonyaratglin"
+      ],
+      "a": 0,
+      "e": "Le 22, un putsch conduit par Prayut Chan-o-cha et condamné par la communauté internationale, renverse le gouvernement provisoire",
+      "kind": "person",
+      "f": "Prayut Chan-o-cha",
+      "frole": "général qui renverse le gouvernement en 2014",
+      "w": [
+        "Prayut conduit le putsch de 2014.",
+        "Niwatthamrong dirige le gouvernement renversé.",
+        "Yingluck est la Première ministre destituée en 2014.",
+        "Sonthi conduit le putsch de 2006."
+      ]
+    },
+    {
+      "q": "Quel pays du Sud-Est asiatique n'a jamais été colonisé ?",
+      "o": [
+        "Thaïlande",
+        "Viêt Nam",
+        "Cambodge",
+        "Laos"
+      ],
+      "a": 0,
+      "e": "Indépendante depuis 1238, la Thaïlande, appelée officiellement royaume de Thaïlande, est le seul pays du Sud-Est asiatique qu'aucune puissance étrangère n'ait jamais colonisé",
+      "kind": "place",
+      "w": [
+        "La Thaïlande échappe à la colonisation.",
+        "Le Viêt Nam est colonisé par la France.",
+        "Le Cambodge est un protectorat français.",
+        "Le Laos est intégré à l'Indochine française."
+      ]
+    },
+    {
+      "q": "Depuis quelle année la Thaïlande est-elle indépendante selon l'article ?",
+      "o": [
+        "1238",
         "1782",
         "1932",
-        "1351",
-        "1767"
+        "1945"
       ],
       "a": 0,
-      "e": "Il est également, depuis 1782, le chef de la dynastie Chakri.",
+      "e": "Indépendante depuis 1238, la Thaïlande, appelée officiellement royaume de Thaïlande",
       "kind": "date",
       "w": [
-        "1782 marque la fondation de la dynastie.",
-        "1932 est la révolution constitutionnelle.",
-        "1351 est la fondation d'Ayutthaya.",
-        "1767 est la chute d'Ayutthaya."
+        "1238 marque la fondation du royaume de Sukhothaï.",
+        "1782 est la fondation de la dynastie Chakri.",
+        "1932 est le passage à la monarchie constitutionnelle.",
+        "1945 est la fin de la guerre, pas l'indépendance."
+      ]
+    },
+    {
+      "q": "Qui désigne les 270 sénateurs de la chambre haute ?",
+      "o": [
+        "Premier ministre",
+        "électeurs",
+        "roi",
+        "Cour suprême"
+      ],
+      "a": 0,
+      "e": "La désignation des 270 sénateurs de la Chambre haute (Wuthisaphaa ou Sénat, dont le mandat est de six ans) relève, quant à elle, de l'autorité du Premier ministre",
+      "kind": "concept",
+      "w": [
+        "Le Premier ministre désigne les sénateurs.",
+        "Le Sénat n'est justement pas élu.",
+        "Le roi nomme quelques sénateurs, pas les 270.",
+        "La Cour suprême ne désigne personne."
       ]
     }
   ]

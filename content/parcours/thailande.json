@@ -248,14 +248,13 @@
                 },
                 {
                   "id": "th-monarchie",
-                  "title": "Monarchie thaïlandaise",
+                  "title": "Politique en Thaïlande",
                   "lang": "fr",
                   "minutes": 9,
                   "objective": "Comprendre le rôle institutionnel de la monarchie",
                   "focus": {
                     "year": 1900
-                  },
-                  "figureException": "L'article « Monarchie thaïlandaise » ne nomme aucun individu : il décrit l'institution et la dynastie sans citer un seul roi."
+                  }
                 }
               ]
             }

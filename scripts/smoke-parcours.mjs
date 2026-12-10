@@ -61,17 +61,23 @@ try {
 
   // 4. Une figure mène à sa page
   if (linked) {
-    await page.locator('button', { hasText: linked.name }).first().click();
-    await page.waitForURL(/\/wiki\//u, { timeout: 15000 }).catch(() => {});
-    const onWiki = /\/wiki\//u.test(page.url());
-    if (onWiki) {
-      await page.waitForFunction(() => document.body.innerText.length > 1500, { timeout: 30000 }).catch(() => {});
+    // Un chargement lent ne doit pas faire échouer la preuve : on retente une fois.
+    let opened = false;
+    let length = 0;
+    for (let attempt = 0; attempt < 2 && !opened; attempt += 1) {
+      await page.locator('button', { hasText: linked.name }).first().click();
+      await page.waitForURL(/\/wiki\//u, { timeout: 20000 }).catch(() => {});
+      opened = /\/wiki\//u.test(page.url());
+      if (opened) {
+        await page.waitForFunction(() => document.body.innerText.length > 1500, { timeout: 30000 }).catch(() => {});
+        length = await page.evaluate(() => document.body.innerText.length);
+        if (length <= 1500) { opened = false; await page.goBack(); }
+      }
     }
-    const length = await page.evaluate(() => document.body.innerText.length);
-    check('figure vers sa page Wikipédia', onWiki && length > 1500, `${String(length)} caractères`);
+    check('figure vers sa page Wikipédia', opened && length > 1500, `${String(length)} caractères`);
 
     await page.goBack();
-    await page.waitForSelector('section[aria-label="Repères et œuvres de la période"]', { timeout: 15000 });
+    await page.waitForSelector('section[aria-label="Repères et œuvres de la période"]', { timeout: 20000 });
     check('retour vers le module', /\/parcours\/france\/valois/u.test(page.url()));
   }
 

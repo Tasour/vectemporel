@@ -13,7 +13,7 @@ Commande : `npm run test:parcours`.
 | Preuve littérale et explication des 4 options | contrat de chaque question | `src/features/parcours/parcoursContent.test.ts` |
 | Ni wikitexte ni bibliographie dans les quizz | résidus et marqueurs biblio | `src/features/parcours/parcoursContent.test.ts` |
 | Plafond de 3 questions temporelles par bloc | comptage par bloc | `src/features/parcours/parcoursContent.test.ts` |
-| 1 à 5 figures emblématiques par bloc, exception motivée | figures par bloc | `src/features/parcours/parcoursContent.test.ts` |
+| 1 à 5 figures emblématiques par bloc, sans exception | figures par bloc | `src/features/parcours/parcoursContent.test.ts` |
 | Chaque figure appuyée sur la preuve | nom littéral | `src/features/parcours/parcoursContent.test.ts` |
 | Index de figures unique et relié à Wikipédia | `figures.json` | `src/features/parcours/parcoursContent.test.ts` |
 | Repères et œuvres pour les 41 modules | un fichier par module | `src/features/parcours/parcoursContent.test.ts` |
