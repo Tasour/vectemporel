@@ -135,7 +135,9 @@ function validateQuestion(question, articleNorm, excluded, index) {
   if (kind === 'date') {
     const yearCount = options.filter(isYear).length;
     if (yearCount < 3) problems.push(`${label} : options de date non homogènes`);
-  } else if (options.filter(isYear).length >= 3) {
+  } else if (kind !== 'number' && options.filter(isYear).length >= 3) {
+    // Un décompte (« 4000 ouvriers ») n'est pas une date : le type number
+    // dispense du contrôle d'homogénéité temporelle.
     problems.push(`${label} : options de date pour un fait non daté`);
   }
   if (figure) {

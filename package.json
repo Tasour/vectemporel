@@ -40,7 +40,9 @@
     "pack:verify": "tsx scripts/verify-atlas-pack.ts",
     "pack:markers": "node scripts/build-markers-pack.mjs",
     "pack:markers:verify": "tsx scripts/verify-markers-pack.ts",
-    "research:build": "tsx scripts/build-research.ts"
+    "research:build": "tsx scripts/build-research.ts",
+    "test:parcours": "vitest run src/features/parcours",
+    "test:smoke": "node scripts/smoke-parcours.mjs"
   },
   "overrides": {
     "fast-xml-parser": "^5.3.4"

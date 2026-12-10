@@ -59,21 +59,21 @@
       }
     },
     {
-      "question": "Quand La Rochelle capitule-t-elle ?",
+      "question": "Pour quelle raison la ville capitule-t-elle sans condition en 1628 ?",
       "options": [
-        "Le 28 octobre 1628",
-        "Le 10 septembre 1627",
-        "Le 12 juillet 1627",
-        "En juin 1621"
+        "La famine",
+        "La peste",
+        "Un incendie",
+        "Une mutinerie"
       ],
       "answer": 0,
-      "evidence": "se termine par la capitulation de la cité protestante, le 28 octobre 1628",
+      "evidence": "la ville, réduite à la famine, capitule sans condition le 28 octobre 1628",
       "kind": "event",
       "why": {
-        "Le 28 octobre 1628": "28 octobre 1628 : la ville se rend après un an de siège.",
-        "Le 10 septembre 1627": "10 septembre 1627 : début du siège.",
-        "Le 12 juillet 1627": "12 juillet 1627 : débarquement anglais.",
-        "En juin 1621": "Juin 1621 : le duc d'Épernon reçoit ordre de siège."
+        "La famine": "La famine épuise la ville assiégée.",
+        "La peste": "La peste n'est pas la cause indiquée.",
+        "Un incendie": "Aucun incendie n'est mentionné.",
+        "Une mutinerie": "Aucune mutinerie n'est décrite."
       }
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "evidence": "la construction par 4000 ouvriers d’une digue longue de 1500 mètres",
-      "kind": "date",
+      "kind": "number",
       "why": {
         "1000": "40 n'a aucun rapport.",
         "2000": "40000 dépasse les moyens de l'époque.",
@@ -142,7 +142,7 @@
       ],
       "answer": 0,
       "evidence": "La Rochelle, cité riche de 28000 habitants dont près de 18000 protestants",
-      "kind": "date",
+      "kind": "number",
       "why": {
         "3000": "2000 serait une bourgade.",
         "12000": "8000 est l'effectif anglais débarqué.",
