@@ -66,6 +66,8 @@ export default function AppRoutes() {
     <Routes>
         <Route path={ROUTES.PARCOURS_INDEX} element={<ParcoursIndexPage />} />
         <Route path={ROUTES.PARCOURS} element={<ParcoursPage />} />
+        <Route path={ROUTES.PARCOURS_MODULE} element={<ParcoursPage />} />
+        <Route path={ROUTES.PARCOURS_BLOCK} element={<ParcoursPage />} />
       <Route path={ROUTES.HOME} element={<HomePage />} />
       <Route path={ROUTES.CONFIGURATION} element={<ConfigurationPage />} />
       <Route path={ROUTES.DISCOVER} element={<AppShell><DiscoverPage /></AppShell>} />

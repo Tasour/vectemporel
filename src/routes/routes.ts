@@ -10,6 +10,8 @@ export const ROUTES = {
   ARTICLE: '/article',
   PARCOURS_INDEX: '/parcours',
   PARCOURS: '/parcours/:slug',
+  PARCOURS_MODULE: '/parcours/:slug/:moduleId',
+  PARCOURS_BLOCK: '/parcours/:slug/:moduleId/:blockId',
 } as const;
 
 export type RoutePath = (typeof ROUTES)[keyof typeof ROUTES];

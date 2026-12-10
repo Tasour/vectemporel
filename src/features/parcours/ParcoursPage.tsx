@@ -63,17 +63,25 @@ function formatRange(from: number, to: number): string {
 }
 
 export function ParcoursPage(): React.ReactElement {
-  const { slug = 'france' } = useParams<{ slug: string }>();
+  const { slug = 'france', moduleId, blockId } = useParams<{
+    slug: string;
+    moduleId?: string;
+    blockId?: string;
+  }>();
   const navigate = useNavigate();
   const [parcours, setParcours] = useState<Parcours | null>(null);
   /** Figures emblématiques du parcours, servies à part du manifeste. */
   const [figures, setFigures] = useState<ParcoursFigure[]>([]);
   const [error, setError] = useState<string | null>(null);
-  const [view, setView] = useState<View>({ kind: 'list' });
+  /** Rien n'est stocké : la vue se déduit de l'URL à chaque rendu. */
   const [notice, setNotice] = useState<string | null>(null);
   const bodyRef = useRef<HTMLDivElement | null>(null);
   const [reading, setReading] = useState(0);
   const [lightbox, setLightbox] = useState<LightboxImage | null>(null);
+  /** Sommaire latéral : ouvert par défaut sur PC, mémorisé d'une visite à l'autre. */
+  const [navOpen, setNavOpen] = useState<boolean>(() => {
+    try { return localStorage.getItem('vectemporel:sommaire') !== 'closed'; } catch { return true; }
+  });
 
   /** Achat cosmétique en attente : rien n'est débité avant le « oui ». */
   const [pending, setPending] = useState<
@@ -142,6 +150,48 @@ export function ParcoursPage(): React.ReactElement {
   const stats = useMemo(() => (parcours ? parcoursStats(parcours) : null), [parcours]);
   const refs = useMemo(() => (parcours ? flattenBlocks(parcours) : []), [parcours]);
 
+  /**
+   * La vue se déduit de l'URL : les liens profonds, le bouton retour du
+   * navigateur et le rechargement retrouvent exactement le même écran.
+   */
+  const view = useMemo<View>(() => {
+    if (!parcours) return { kind: 'list' };
+    if (moduleId && blockId) {
+      // Adresse courte (`edit-de-nantes`) ou identifiant complet : les deux
+      // fonctionnent, l'URL lisible reste celle qu'on partage.
+      const scoped = refs.filter((item) => item.moduleId === moduleId);
+      const target = scoped.find((item) => item.block.id === blockId)
+        ?? scoped.find((item) => item.block.id.endsWith(`--${blockId}`))
+        ?? refs.find((item) => item.block.id.endsWith(`--${blockId}`));
+      if (target) {
+        // Une adresse peut nommer le mauvais module : on la corrige en place.
+        if (target.moduleId !== moduleId) {
+          void navigate(`/parcours/${slug}/${target.moduleId}/${blockId}`, { replace: true });
+        }
+        return { kind: 'block', target };
+      }
+    }
+    if (moduleId && parcours.modules.some((module) => module.id === moduleId)) {
+      return { kind: 'module', moduleId };
+    }
+    return { kind: 'list' };
+  }, [parcours, moduleId, blockId, refs, navigate, slug]);
+
+  /**
+   * Un lien profond peut viser un module ou un bloc jamais ouverts : on les
+   * ouvre (gratuitement) et on note la visite. Aucun état n'est posé ici.
+   */
+  useEffect(() => {
+    if (!parcours || view.kind === 'list') return;
+    const targetModule = view.kind === 'module' ? view.moduleId : view.target.moduleId;
+    if (!state.modules[targetModule]?.unlocked) buyModule(targetModule);
+    if (view.kind === 'block') {
+      const target = view.target;
+      if (isPlayable(target.block) && !state.blocks[target.block.id]?.unlocked) buyBlock(parcours, target);
+      markOpened(target.block.id);
+    }
+  }, [parcours, view, state.modules, state.blocks, buyModule, buyBlock, markOpened]);
+
   /** Questions souvent ratées : un énoncé ambigu se repère ici. */
   const hardQuestions = useMemo(() => {
     const stats = state.questionStats ?? {};
@@ -156,26 +206,13 @@ export function ParcoursPage(): React.ReactElement {
   }, [refs, state.questionStats]);
 
 
-  if (error) {
+  // Tant que le manifeste n'est pas là (ou en cas d'erreur), rien ne se déduit.
+  if (!parcours || error || !progress || !stats) {
     return (
       <div className={styles['page']}>
         <header className={styles['header']}>
           <button type="button" className={styles['back']} onClick={() => { void navigate('/'); }} aria-label="Retour">‹</button>
-          <h1 className={styles['title']}>Parcours</h1>
-        </header>
-        <div className={styles['body']}>
-          <p className={styles['notice']}>{error}</p>
-        </div>
-      </div>
-    );
-  }
-
-  if (!parcours || !progress || !stats) {
-    return (
-      <div className={styles['page']}>
-        <header className={styles['header']}>
-          <button type="button" className={styles['back']} onClick={() => { void navigate('/'); }} aria-label="Retour">‹</button>
-          <h1 className={styles['title']}>Chargement…</h1>
+          <h1 className={styles['title']}>{error ?? 'Chargement…'}</h1>
         </header>
       </div>
     );
@@ -208,7 +245,7 @@ export function ParcoursPage(): React.ReactElement {
       const refused = buyModule(moduleId);
       if (refused) { setNotice(refused); return; }
     }
-    setView({ kind: 'module', moduleId });
+    void navigate(`/parcours/${slug}/${moduleId}`);
   };
 
   /** Ouvre un bloc gratuitement : le module d'abord s'il ne l'est pas encore. */
@@ -223,7 +260,7 @@ export function ParcoursPage(): React.ReactElement {
       if (refused) { setNotice(refused); return; }
     }
     markOpened(ref.block.id);
-    setView({ kind: 'block', target: ref });
+    void navigate(`/parcours/${slug}/${ref.moduleId}/${ref.block.id}`);
   };
 
   const openBlockRef = (ref: BlockRef): void => { openBlock(ref); };
@@ -240,25 +277,109 @@ export function ParcoursPage(): React.ReactElement {
           className={styles['back']}
           aria-label="Retour"
           onClick={() => {
-            if (view.kind === 'block') setView({ kind: 'module', moduleId: view.target.moduleId });
-            else if (view.kind === 'module') setView({ kind: 'list' });
+            if (view.kind === 'block') void navigate(`/parcours/${slug}/${view.target.moduleId}`);
+            else if (view.kind === 'module') void navigate(`/parcours/${slug}`);
             else void navigate('/parcours');
           }}
         >
           ‹
         </button>
-        <h1 className={styles['title']}>
+        <div className={styles['headerText']}>
+        <nav className={styles['crumbs']} aria-label="Fil d’Ariane">
+          <button type="button" className={styles['crumbLink']} onClick={() => { void navigate('/parcours'); }}>
+            Parcours
+          </button>
+          <span aria-hidden="true">›</span>
+          <button
+            type="button"
+            className={styles['crumbLink']}
+            aria-current={view.kind === 'list' ? 'page' : undefined}
+            onClick={() => { void navigate(`/parcours/${slug}`); }}
+          >
+            {parcours.title}
+          </button>
+          {view.kind !== 'list' && (
+            <>
+              <span aria-hidden="true">›</span>
+              <button
+                type="button"
+                className={styles['crumbLink']}
+                aria-current={view.kind === 'module' ? 'page' : undefined}
+                onClick={() => {
+                  const id = view.kind === 'module' ? view.moduleId : view.target.moduleId;
+                  void navigate(`/parcours/${slug}/${id}`);
+                }}
+              >
+                {parcours.modules.find((module) => module.id === (view.kind === 'module' ? view.moduleId : view.target.moduleId))?.title ?? ''}
+              </button>
+            </>
+          )}
+          {view.kind === 'block' && (
+            <>
+              <span aria-hidden="true">›</span>
+              <span className={styles['crumbCurrent']} aria-current="page">{view.target.block.title}</span>
+            </>
+          )}
+        </nav>
+        <h1 className={view.kind === 'list' ? styles['visuallyHidden'] : styles['title']}>
           {view.kind === 'list' ? parcours.title : view.kind === 'module'
             ? (parcours.modules.find((m) => m.id === view.moduleId)?.title ?? parcours.title)
             : view.target.block.title}
           {sealed && <span className={styles['seal']} title="Sceau du parcours"> ✦</span>}
         </h1>
+        </div>
         <span className={styles['wallet']} aria-label={`Score ${String(state.balance)} écus`}>
           {state.balance} É
         </span>
       </header>
 
       <div className={styles['body']} ref={bodyRef}>
+        <aside
+          className={[styles['sommaire'], navOpen ? '' : styles['sommaireClosed']].filter(Boolean).join(' ')}
+          aria-label="Sommaire du parcours"
+        >
+          <button
+            type="button"
+            className={styles['sommaireToggle']}
+            aria-expanded={navOpen}
+            onClick={() => {
+              setNavOpen(!navOpen);
+              try { localStorage.setItem('vectemporel:sommaire', navOpen ? 'closed' : 'open'); } catch { /* stockage indisponible */ }
+            }}
+          >
+            {navOpen ? 'Masquer le sommaire' : 'Sommaire'}
+          </button>
+          {navOpen && (
+            <ol className={styles['sommaireList']}>
+              {parcours.modules.map((module) => {
+                const active = view.kind !== 'list'
+                  && (view.kind === 'module' ? view.moduleId : view.target.moduleId) === module.id;
+                return (
+                  <li key={module.id}>
+                    <button
+                      type="button"
+                      className={[styles['sommaireItem'], active ? styles['sommaireItemActive'] : ''].filter(Boolean).join(' ')}
+                      aria-current={active ? 'true' : undefined}
+                      onClick={() => { openModule(module.id); }}
+                    >
+                      {module.title}
+                    </button>
+                    {active && (
+                      <ul className={styles['sommaireChapters']}>
+                        {module.chapters.map((chapter) => (
+                          <li key={chapter.id} className={styles['sommaireChapter']}>
+                            {chapter.title}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </li>
+                );
+              })}
+            </ol>
+          )}
+        </aside>
+
         <div className={styles['main']}>
           {notice && <p className={styles['notice']} role="status">{notice}</p>}
 
@@ -308,7 +429,7 @@ export function ParcoursPage(): React.ReactElement {
                 );
                 const target = siblings[0];
                 if (!target) {
-                  setView({ kind: 'module', moduleId: view.target.moduleId });
+                  void navigate(`/parcours/${slug}/${view.target.moduleId}`);
                   return;
                 }
                 openBlock(target);
@@ -423,7 +544,7 @@ export function ParcoursPage(): React.ReactElement {
                   resetProgress();
                   setReward(null);
                   setPending(null);
-                  setView({ kind: 'list' });
+                  void navigate(`/parcours/${slug}`);
                 }
               }}
             >
@@ -449,6 +570,38 @@ export function ParcoursPage(): React.ReactElement {
           <span className={styles['readingPct']}>{Math.round(reading * 100)} %</span>
         </div>
       )}
+
+      <nav className={styles['mobileNav']} aria-label="Navigation rapide">
+        <button
+          type="button"
+          className={styles['mobileNavItem']}
+          onClick={() => { void navigate(`/parcours/${slug}`); }}
+        >
+          Parcours
+        </button>
+        <button
+          type="button"
+          className={styles['mobileNavItem']}
+          onClick={() => {
+            const target = document.querySelector('[aria-label="Repères et œuvres de la période"]');
+            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            else void navigate(`/parcours/${slug}`);
+          }}
+        >
+          Repères
+        </button>
+        <button
+          type="button"
+          className={styles['mobileNavItem']}
+          onClick={() => {
+            const target = document.querySelector('[aria-label="Boutique"]');
+            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            else void navigate(`/parcours/${slug}`);
+          }}
+        >
+          Carnet
+        </button>
+      </nav>
 
       {purchaseRequest && (
         <PurchaseDialog

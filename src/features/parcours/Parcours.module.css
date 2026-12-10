@@ -208,6 +208,17 @@
   border-radius: 8px;
 }
 
+/* Les tableaux d'infobox se lisent en défilant, pas en cassant la page. */
+.article :global(table) {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.article :global(figure) {
+  max-width: 100%;
+}
+
 .article :global(a) {
   color: #8ab4f8;
 }
@@ -615,11 +626,16 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Le cours occupe toute la largeur : le panneau d'informations vit sous la
-   liste des modules, pas à droite de l'article. */
+/* Sommaire à gauche, cours au centre, panneau d'informations en dessous. */
 @media (min-width: 900px) {
   .body {
-    display: block;
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+  }
+
+  .main {
+    flex: 1 1 auto;
   }
 
   .side {
@@ -1091,5 +1107,219 @@
 
   .moduleName {
     font-size: 15px;
+  }
+}
+
+/* ---------- Navigation : fil d'Ariane, sommaire, barre mobile ---------- */
+
+.crumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--text-secondary, #a6adb8);
+  min-width: 0;
+}
+
+.crumbLink {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  padding: 6px 2px;
+  min-height: 32px;
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 30%, transparent);
+  text-underline-offset: 3px;
+}
+
+.crumbLink:hover {
+  color: var(--text-primary, #f2f3f5);
+}
+
+.crumbCurrent {
+  color: var(--text-primary, #f2f3f5);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 46ch;
+}
+
+/* Sommaire latéral : présent sur grand écran, absent sur mobile. */
+.sommaire {
+  display: none;
+}
+
+/* Titre réservé aux lecteurs d'écran : le fil d'Ariane le montre déjà. */
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sommaireToggle {
+  width: 100%;
+  min-height: 40px;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
+  background: transparent;
+  color: inherit;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.sommaireList {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sommaireItem {
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  min-height: 40px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.sommaireItem:hover {
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+
+.sommaireItemActive {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  font-weight: 600;
+}
+
+.sommaireChapters {
+  list-style: none;
+  margin: 2px 0 6px 12px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sommaireChapter {
+  font-size: 12px;
+  color: var(--text-secondary, #a6adb8);
+  padding: 3px 0 3px 8px;
+  border-left: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.12));
+}
+
+/* Barre basse mobile : trois destinations, cibles de 48 px. */
+.mobileNav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  border-top: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.12));
+  background: color-mix(in srgb, var(--bg-primary, #0f1113) 92%, transparent);
+  backdrop-filter: blur(10px);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.mobileNavItem {
+  flex: 1 1 0;
+  min-height: 48px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+}
+
+@media (min-width: 900px) {
+  .sommaire {
+    display: block;
+    position: sticky;
+    top: 12px;
+    flex: 0 0 220px;
+    max-height: calc(100dvh - 100px);
+    overflow-y: auto;
+  }
+
+  .mobileNav {
+    display: none;
+  }
+}
+
+@media (max-width: 899px) {
+  .page {
+    padding-bottom: 108px;
+  }
+
+  /* La barre de lecture occupe déjà le bas : la navigation se pose au-dessus. */
+  .mobileNav {
+    bottom: 34px;
+  }
+
+  /* Fil d'Ariane compact : on garde le chemin parent, pas le titre courant
+     (le h1 le donne déjà) ni le retour au sommaire des parcours. */
+  .crumbs > *:nth-child(-n + 2) {
+    display: none;
+  }
+
+  .crumbCurrent,
+  .crumbs > span:has(+ .crumbCurrent) {
+    display: none;
+  }
+
+  .crumbs {
+    font-size: 13px;
+  }
+}
+
+/* En-tête : fil d'Ariane et titre empilés, score à droite. */
+.headerText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+/* Trois colonnes seulement quand la place existe vraiment. */
+@media (max-width: 1279px) {
+  .body {
+    flex-wrap: wrap;
+  }
+
+  .side {
+    flex: 1 1 100%;
+    max-width: 1180px;
+    order: 3;
+  }
+}
+
+@media (min-width: 1280px) {
+  .side {
+    flex: 0 0 300px;
+    max-width: 300px;
+    position: sticky;
+    top: 84px;
   }
 }
